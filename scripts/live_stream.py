@@ -682,6 +682,10 @@ def _list_long_videos(queue_dir: Path, stream_safe_filter: bool = False) -> list
     for p in queue_dir.glob("*.mp4"):
         if _is_short(p.name):
             continue
+        # 29.11.2026 owner: classical piano programmes are NOT meditation - never stream them under meditation titles
+        # (they were played as "Ambient Piano Meditation" on 25.11, before their own premieres)
+        if p.name.startswith(("sd_piano_", "sd_classical_", "sd_instrument_")):
+            continue
         if not _is_file_complete(p):
             log.info(f"  skip (still writing): {p.name}")
             continue
