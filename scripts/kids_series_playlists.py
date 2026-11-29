@@ -4,10 +4,11 @@ viewers on a made-for-kids channel: no end screens/cards).  Idempotent: creates 
 
     python3 scripts/kids_series_playlists.py [--dry-run]
 """
-import json, re, sys
+import json, re, sys, time
 from pathlib import Path
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "kids_series_playlists.json"
@@ -53,6 +54,7 @@ def main():
                                                                    "status": {"privacyStatus": "public"}}).execute()
             pid = pl["id"]
             state[key] = {"id": pid, "videos": []}
+            STATE.write_text(json.dumps(state, indent=1))     # keep the new id even if an insert below fails
         have = set(state[key]["videos"])
         todo = sorted([v for v in vids if re.search(pat, v[1], re.I) and not re.search(r"#shorts", v[1], re.I)
                        and v[0] not in have], key=lambda v: v[2], reverse=True)
@@ -65,8 +67,15 @@ def main():
             print(f"  {key}: + {t[:70]}")
             if dry:
                 continue
-            yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid,
-                                      "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            for attempt in range(4):     # 409 SERVICE_UNAVAILABLE / 5xx are transient (26.11.2026 run died on one)
+                try:
+                    yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid,
+                                              "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+                    break
+                except HttpError as e:
+                    if e.resp.status not in (409, 500, 503) or attempt == 3:
+                        raise
+                    time.sleep(10 * (attempt + 1))
             state[key]["videos"].append(vid)
             STATE.write_text(json.dumps(state, indent=1))
     if not dry:

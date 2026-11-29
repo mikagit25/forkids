@@ -39,6 +39,13 @@ scenes:
   - file: curid:14727347
   - file: curid:2253079
   - file: curid:14910748
+  - file: curid:66179453
+  - file: curid:66179406
+  - file: curid:66193547
+  - file: curid:67751996
+  - file: curid:66143072
+  - file: curid:62190513
+  - file: curid:43221919
 - id: immigrant
   chapter: Chapter 1
   title: The Rabbi's Son
@@ -54,13 +61,18 @@ scenes:
   - Ellis Island immigrants 1880
   - Lower East Side New York 1890
   images:
-  - file: curid:18018791
-  - file: curid:14727270
-  - file: curid:68203065
   - file: curid:50948628
   - file: curid:50949764
   - file: curid:50952421
   - file: curid:50949705
+  - file: curid:50949835
+  - file: curid:68104676
+  - file: curid:14529357
+  - file: curid:6334162
+  - file: curid:18018791
+  - file: curid:69295654
+  - file: curid:68203065
+  - file: curid:14727270
 - id: beginnings
   title: Harry Houdini
   narration: 'As a teenager, Ehrich read the memoirs of the great French magician Jean-Eugène Robert-Houdin. He made his stage name from his hero''s: Houdini. Harry probably came from Ehri, his family''s nickname for him. He started as a professional magician
@@ -165,12 +177,15 @@ scenes:
   - Houdini chains portrait
   images:
   - file: curid:66179472
-  - file: curid:2262480
   - file: curid:66179440
   - file: curid:14726774
   - file: curid:67034393
   - file: curid:67041880
   - file: curid:124309609
+  - file: curid:68089107
+  - file: curid:141151480
+  - file: curid:44970009
+  - file: curid:522491
 - id: water
   chapter: Chapter 3
   title: Failure Means a Drowning Death
@@ -276,6 +291,10 @@ scenes:
   - file: curid:37741223
   - file: curid:67108396
   - file: curid:75980738
+  - file: curid:45470098
+  - file: curid:89262529
+  - file: curid:145902663
+  - file: curid:3617903
 - id: showman
   title: The Vanishing Elephant
   narration: 'Houdini became one of the best paid performers in the world. He bought a big house in Harlem, filled it with books on magic, and wrote books himself. He crossed the Atlantic with the rich and famous. In 1914, on board the liner Imperator,
