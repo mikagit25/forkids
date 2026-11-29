@@ -18,8 +18,8 @@ import numpy as np
 import soundfile as sf
 
 SR = 24000
-SENT_PAUSE = 0.30
-SCENE_TAIL = 0.75
+SENT_PAUSE = 0.45   # 29.11.2026 owner: calmer pace (was 0.30)
+SCENE_TAIL = 0.90
 ROOT = Path(__file__).resolve().parent.parent
 
 _kokoro = None
@@ -72,8 +72,17 @@ def _trim(a: np.ndarray, thr=0.004):
     return a[s:e]
 
 
+CHANNEL_VOICE = {"backend": "kokoro", "name": "bm_george", "lang": "en-gb", "speed": 0.90}
+
+
 def voice_episode(ep_dir: Path, episode: dict):
-    voice = episode["voice"]
+    # 29.11.2026 owner: ONE voice for the whole channel (viewers remember it) at the calm pace of the 1918 flu episode.
+    # Per-episode / per-scene voices and speeds are ignored; change CHANNEL_VOICE (or channel.yaml voice:) to change all.
+    voice = {**CHANNEL_VOICE, **(episode.get("channel_voice") or {})}
+    if episode.get("voice") and {k: episode["voice"].get(k) for k in ("name", "speed")} != {k: voice[k] for k in ("name", "speed")}:
+        print(f"   (episode voice {episode['voice'].get('name')} {episode['voice'].get('speed')} ignored -> channel voice "
+              f"{voice['name']} {voice['speed']})")
+    episode["voice"] = voice
     say = BACKENDS[voice.get("backend", "kokoro")]
     out = ep_dir / "audio"
     cache = out / "cache"
@@ -82,7 +91,7 @@ def voice_episode(ep_dir: Path, episode: dict):
     base_voice = voice
     for scene in episode["scenes"]:
         sid = scene["id"]
-        voice = {**base_voice, "speed": scene["speed"]} if scene.get("speed") else base_voice   # e.g. a faster cold open
+        voice = base_voice          # no per-scene speed changes (one steady pace)
         chunks, sents, t = [], [], 0.0
         for s in split_sentences(scene["narration"]):
             key = hashlib.md5(json.dumps([s, voice], sort_keys=True).encode()).hexdigest()[:16]

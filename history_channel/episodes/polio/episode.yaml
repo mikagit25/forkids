@@ -6,11 +6,11 @@ slug: polio
 language: en
 era: [1890, 1990]
 visual_context: "poliomyelitis polio epidemic iron lung vaccine"
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
-  name: bf_emma
+  name: bm_george
   lang: en-gb
-  speed: 0.95
+  speed: 0.90
 music:
   generate: true
   seed: 1955

@@ -6,11 +6,11 @@ slug: krakatoa-1883
 language: en
 era: [1870, 1935]        # photos dated far outside this range are skipped (except 'today' scenes)
 visual_context: "Krakatoa eruption 1883 Sunda Strait Java"
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
   name: bm_george
   lang: en-gb
-  speed: 0.95
+  speed: 0.90
 music:
   generate: true
   seed: 1883

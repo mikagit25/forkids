@@ -7,11 +7,11 @@ slug: yellow-fever
 language: en
 era: [1780, 1940]        # engravings and photos from Philadelphia 1793 to the Panama Canal
 visual_context: "yellow fever history Panama Canal mosquito"   # helps the relevance check
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
-  name: am_onyx
-  lang: en-us
-  speed: 0.95
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
 music:
   generate: true
   seed: 1900

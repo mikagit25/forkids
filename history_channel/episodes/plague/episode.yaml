@@ -8,11 +8,11 @@ language: en
 era: [1300, 1920]        # wide: medieval manuscripts to the 1894 Hong Kong outbreak
 visual_context: "Black Death plague history"   # helps the relevance check
 colorize_per_scene: 1
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
   name: bm_george
   lang: en-gb
-  speed: 0.93
+  speed: 0.90
 music:
   generate: true
   seed: 1347

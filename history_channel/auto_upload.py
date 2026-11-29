@@ -108,7 +108,12 @@ def main():
             log(f"would upload {p.name} -> slot {publish.next_slot(ROOT)}")
         else:
             log(f"uploading {p.name}")
-            vid = publish.upload(p, e, client_secret=str(ROOT / "client_secret.json"))
+            want = p / "build" / "want_slot.txt"           # replacement of an earlier upload (replace_upload.py)
+            at = want.read_text().strip() if want.exists() else None
+            if at and dt.datetime.fromisoformat(at.replace("Z", "+00:00")) < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30):
+                at = None                                  # that slot has passed -> next free slot
+            vid = publish.upload(p, e, client_secret=str(ROOT / "client_secret.json"), publish_at=at)
+            want.unlink(missing_ok=True)
             log(f"{p.name} -> https://youtu.be/{vid}  publishAt {(p / 'build' / 'publish_at.txt').read_text().strip()}")
     # 2. scheduled time passed but still private -> publish
     now = dt.datetime.now(dt.timezone.utc)

@@ -6,11 +6,11 @@ era:
 - 1870
 - 1940
 visual_context: Harry Houdini escape artist 1900s 1920s
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
   name: bm_george
   lang: en-gb
-  speed: 0.95
+  speed: 0.90
 music:
   generate: true
   seed: 1926
@@ -242,7 +242,6 @@ scenes:
     date: '1912'
     note: underwater box escape
   - file: curid:69002729
-  - file: curid:66803084
   - file: curid:62155206
   - file: curid:155979989
   - file: curid:66803114
@@ -332,9 +331,6 @@ scenes:
   - file: curid:1192003
   - file: curid:18277225
   - file: curid:11160921
-  - file: curid:67714150
-  - file: curid:67714192
-  - file: curid:80626078
   - file: curid:46431042
   - file: curid:9450247
 - id: mother
@@ -365,7 +361,6 @@ scenes:
     date: 1920s
     note: fake spirit photography
   - file: curid:57898334
-  - file: curid:12503991
   - file: curid:7966341
   - file: curid:7966266
   - file: curid:7966304
@@ -549,6 +544,8 @@ scenes:
     - 0.6
     - 0.39
     match: lowered into the swimming pool
+  - file: curid:67714150
+  - file: curid:67714192
 - id: death
   title: Halloween
   narration: 'In October 1926, Houdini was on tour in Canada. On the twenty second, in his dressing room at the Princess Theatre in Montreal, a student asked if it was true that punches to his stomach did not hurt him. Houdini, lying on a couch with a
@@ -587,6 +584,9 @@ scenes:
     title: '''Personalities of the week'', The Illustrated London News, 6 November 1926'
     date: '1926-11-06'
   - file: curid:9790068
+  - file: curid:80626078
+  - file: curid:12503991
+  - file: curid:66803084
 - id: legacy
   chapter: Epilogue
   narration: 'Houdini was buried in the Machpelah Cemetery in Queens, New York, under the crest of the Society of American Magicians, of which he had been president. Before he died, he and Bess had agreed on a secret code. If there was any way to speak

@@ -6,11 +6,11 @@ era:
 - 1905
 - 1935
 visual_context: RMS Titanic 1912 White Star Line ocean liner
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
   name: bm_george
   lang: en-gb
-  speed: 0.95
+  speed: 0.90
 music:
   generate: true
   seed: 1912

@@ -8,11 +8,11 @@ period_start: 1926-12-01
 language: en
 era: [1915, 1930]
 visual_context: "newspapers December 1926"
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
-  name: am_michael
-  lang: en-us
-  speed: 0.97
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
 music:
   generate: true
   seed: 19261201

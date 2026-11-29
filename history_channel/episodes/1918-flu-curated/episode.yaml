@@ -14,11 +14,11 @@ slug: 1918-flu-curated
 language: en
 era: [1915, 1921]        # photos dated far outside this range are skipped
 visual_context: "1918 influenza pandemic"   # helps the relevance check
-voice:
-  backend: kokoro        # kokoro (free, local) | openai (paid API)
-  name: bm_george        # kokoro voices: bm_george, bm_lewis, am_michael, am_onyx, bf_emma ...
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
   lang: en-gb
-  speed: 0.93
+  speed: 0.90
 music:
   generate: true         # documentary underscore synthesized by code (pipeline/music.py), mixed under the voice
   seed: 1918

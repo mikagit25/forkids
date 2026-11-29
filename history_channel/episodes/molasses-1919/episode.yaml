@@ -6,11 +6,11 @@ slug: molasses-1919
 language: en
 era: [1910, 1925]        # photos dated far outside this range are skipped
 visual_context: "Boston 1919 molasses disaster"   # helps the relevance check
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
-  name: am_onyx
-  lang: en-us
-  speed: 0.95
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
 music:
   generate: true
   seed: 1919

@@ -6,11 +6,11 @@ slug: halifax-1917
 language: en
 era: [1910, 1922]        # photos dated far outside this range are skipped
 visual_context: "Halifax Explosion 1917"   # helps the relevance check
-voice:
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
-  name: bm_lewis
+  name: bm_george
   lang: en-gb
-  speed: 0.93
+  speed: 0.90
 music:
   generate: true
   seed: 1917

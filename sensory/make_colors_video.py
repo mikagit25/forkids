@@ -31,7 +31,7 @@ QUEUE = ROOT / "output" / "queue"
 FONT = ROOT / "assets" / "fonts" / "BebasNeue-Regular.ttf"
 VOICE = ROOT / "assets" / "audio" / "voiceover" / "en" / "colors"
 FPS, W, H = 30, 1920, 1080
-BARS_PER_COLOR, BARS_FINALE = 8, 12
+BARS_PER_COLOR, BARS_FINALE = 12, 16   # ~3.5 min (pilot with 8 bars was 2.2 min)
 GENRES = ["march", "bounce", "march", "bounce", "calypso"]
 
 # colour -> (RGB 0..1 for the word and glow, characters of that colour)
@@ -251,7 +251,7 @@ def main():
     thumbnail(q / f"thumb_{stem}.png", plan, seed)
     names = [n.replace("_", " ").title() for _, cast in plan for n in cast[:1]]
     cl = [c for c, _ in plan]
-    title = f"Learn Colors with {names[0]} & {names[2]} 🌈 {cl[0].title()}, {cl[2].title()}, {cl[4].title()} for Babies & Toddlers • {int(round(total / 60))} Minutes"
+    title = f"Learn Colors with {names[0]} & {names[2]} 🌈 {cl[0].title()}, {cl[1].title()}, {cl[2].title()} & More for Babies & Toddlers • {int(round(total / 60))} Minutes"
     meta = {
         "title": title[:100],
         "description": DESC.format(intro=f"{names[0]}, {names[1]}, {names[2]} and friends are here to help.",
