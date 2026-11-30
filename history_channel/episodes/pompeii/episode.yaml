@@ -1,0 +1,253 @@
+# Status: script v1 (30.11.2026); facts in factcheck.md; images: Chrome picks (Rijksmuseum, 19th-c. photos) + Commons
+title: "Pompeii: The City That Vesuvius Buried, and the Men Who Dug It Up"
+subtitle: "From a busy Roman town in 79 AD to Pliny's letters, the plaster casts of Fiorelli and the volcano that is still awake"
+slug: pompeii
+language: en
+era: [1700, 1950]
+visual_context: "Pompeii ruins Vesuvius eruption excavation Herculaneum"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 79
+  mood: tense
+scenes:
+- id: cold-open
+  montage: true
+  narration: >
+    In the year 79, on a day at the end of summer or the beginning of autumn, a column of smoke rose from the mountain
+    above the Bay of Naples. A young man watching from across the water said it looked like a pine tree. By the next
+    morning, two Roman towns had disappeared under ash and stone. For almost seventeen centuries, nobody knew exactly
+    where they were. Then men with spades began to dig, and they found a whole city: its streets, its bakeries, its
+    graffiti, and the shapes of the people who had not escaped. This is the story of Pompeii, told with the photographs
+    and pictures of the men who uncovered it.
+  candidates: ["Pompeii plaster cast victim", "Vesuvius eruption 19th century", "Pompeii ruins Vesuvius photograph"]
+  images:
+    - {file: "web:rijks:200146474", image: "https://iiif.micr.io/xsLew/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200146474", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op Pompei met op de achtergrond de Vesuvius", date: "1864 - 1881", note: "Pompeii and Vesuvius"}   # LoC via Chrome
+    - {file: "web:rijks:200325291", image: "https://iiif.micr.io/UYfeS/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325291", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Uitbarsting van de Vesuvius in 1872", date: "1872", note: "Vesuvius erupting, 1872 (photo) - the volcano is still alive"}   # LoC via Chrome
+- id: town
+  chapter: Chapter 1
+  title: A Roman Town by the Sea
+  narration: >
+    Pompeii was not a great city. It was a prosperous country town on the coast of Campania, south of Naples, with
+    perhaps ten or twelve thousand people. It was old even in Roman times. Oscans, Greeks and Samnites had lived there
+    before it became a Roman colony in 80 BC. Its walls had seven gates. Its streets were paved with big blocks of lava
+    stone, with high pavements and stepping stones, so that people could cross without walking in the dirt. There was a
+    forum with temples and a basilica for the law courts, two theatres, public baths, and an amphitheatre for
+    gladiators, the oldest Roman amphitheatre that still stands. Rich families lived in houses built around
+    gardens and courtyards, painted inside in deep red and black. The farms on the slopes of the mountain made wine.
+  candidates: ["Pompeii street", "Pompeii forum", "Pompeii amphitheatre", "Pompeii house atrium", "Pompeii fresco"]
+  images:
+    - {file: "web:rijks:200142680", image: "https://iiif.micr.io/eAsBv/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200142680", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Via delle Tombe in Pompei, op de achtergrond de Vesuvius", date: "1870 - 1900", note: "Street of Tombs with Vesuvius behind"}   # LoC via Chrome
+    - {file: "web:rijks:200738104", image: "https://iiif.micr.io/xoySK/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200738104", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op de ruines van Pompei met de Vesuvius op de achtergrond", date: "1879", note: "ruins and the volcano, 1879"}   # LoC via Chrome
+    - {file: "web:rijks:200744429", image: "https://iiif.micr.io/NMmAB/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200744429", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Twee gezichten te Pompei met de Vesuvius op de achtergrond", date: "1895 - 1905", note: "two views of Pompeii"}   # LoC via Chrome
+    - {file: "web:rijks:200332949", image: "https://iiif.micr.io/mUWgr/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200332949", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Forum van Pompei, met de Vesuvius op de achtergrond", date: "1861 - 1878", note: "the Forum"}   # LoC via Chrome
+    - {file: "web:rijks:200359442", image: "https://iiif.micr.io/PJCjz/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200359442", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Amfitheater te Pompei met op de achtergrond de Vesuvius", date: "1860 - 1900", note: "the amphitheatre"}   # LoC via Chrome
+    - {file: "web:rijks:200325483", image: "https://iiif.micr.io/OARiz/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325483", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Restanten van een straat in Pompei, gezien richting de Vesuvius", date: "1857 - 1914", note: "a street towards Vesuvius"}   # LoC via Chrome
+    - {file: "web:rijks:200325471", image: "https://iiif.micr.io/RMzql/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325471", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Restanten van de Herculaneumpoort te Pompei", date: "1851 - 1900", note: "Herculaneum Gate"}   # LoC via Chrome
+    - {file: "web:rijks:200325472", image: "https://iiif.micr.io/NJpNe/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325472", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht door de Herculaneumpoort te Pompei", date: "1851 - 1900", note: "through the Herculaneum Gate"}   # LoC via Chrome
+- id: life
+  title: Bread, Wine and Graffiti
+  narration: >
+    What makes Pompeii unique is that ordinary life stopped in the middle of a day. The excavators found bakeries with
+    their millstones and ovens, and in one oven, eighty one loaves of bread. They found dozens of small street bars,
+    with counters and big jars set into them, where people bought hot food and wine. And everywhere there were words
+    painted or scratched on the walls. Election posters asked people to vote for this or that candidate. Shopkeepers
+    advertised. Lovers left messages. Someone wrote that he had been here, and someone else complained about the
+    neighbours. More than ten thousand of these inscriptions have been recorded. They are the voices of a town that
+    did not know it was about to die.
+  candidates: ["Pompeii bakery mill", "Pompeii thermopolium", "Pompeii graffiti inscription", "Pompeii mosaic cave canem"]
+  images:
+    - {file: "web:rijks:200534190", image: "https://iiif.micr.io/MEVMG/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200534190", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Pompei, Casa scoperta nei nuovi scavi del 1892", date: "1896", note: "a house found in the new excavations of 1892"}   # LoC via Chrome
+- id: warning
+  title: The Mountain Nobody Feared
+  narration: >
+    The people of Pompeii did not think of Vesuvius as a volcano. It was a green mountain covered with vineyards, and
+    there had been no eruption in living memory. But on the fifth of February in the year 62, a strong earthquake shook
+    the whole region. In Pompeii, temples, houses and the water system were badly damaged. The philosopher Seneca wrote
+    about it, and a marble relief in a banker's house shows the Temple of Jupiter tilting as the ground shook.
+    Seventeen years later, the town was still rebuilding. Today we know that the earthquake was a warning. Magma was
+    moving deep under the mountain.
+  candidates: ["Pompeii earthquake relief Caecilius Iucundus", "Vesuvius vineyards Bacchus fresco", "Temple of Jupiter Pompeii"]
+  images:
+    - {file: "web:rijks:200332928", image: "https://iiif.micr.io/jVHqj/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200332928", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Napels met de baai en de Vesuvius", date: "1861 - 1878", note: "Naples and the bay"}   # LoC via Chrome
+- id: eruption
+  chapter: Chapter 2
+  title: The Pine Tree Cloud
+  narration: >
+    Around one o'clock in the afternoon, Vesuvius exploded. A column of hot gas, ash and pumice was blasted more than
+    thirty kilometres into the sky. Across the bay, at the naval base of Misenum, a seventeen year old boy saw it. His
+    name was Gaius Plinius Caecilius Secundus, and we call him Pliny the Younger. Years later he described the cloud in
+    a letter to the historian Tacitus. It rose, he wrote, like a very high trunk and then spread out into branches,
+    like an umbrella pine. Volcanologists still call this kind of eruption Plinian, after him. The wind blew towards
+    the south east, straight over Pompeii. Within hours, pumice stones and ash were falling on the town like hail.
+  candidates: ["Vesuvius eruption 1872 photograph", "Pliny the Younger", "Bay of Naples map Misenum"]
+  images:
+    - {file: "web:rijks:200608043", image: "https://iiif.micr.io/oNuGL/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200608043", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Eruptie van de Vesuvius in 1872", date: "1872", note: "eruption of 1872"}   # LoC via Chrome
+    - {file: "web:rijks:200868463", image: "https://iiif.micr.io/eRndo/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200868463", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op de uitbarsting van de Vesuvius in 1872", date: "1892 - 1904", note: "eruption of 1872"}   # LoC via Chrome
+- id: pliny
+  title: The Admiral Sails Towards the Fire
+  narration: >
+    The boy's uncle was Pliny the Elder, the author of a huge encyclopaedia of natural history, and the commander of
+    the Roman fleet at Misenum. He was curious, and he ordered a fast ship to take a closer look. Then a message
+    arrived from a woman called Rectina, whose villa lay at the foot of the mountain, begging for help. Pliny changed
+    his plan and launched the warships to rescue people. Ash and burning stones fell on the decks as they approached
+    the shore. He could not land, so he sailed on to Stabiae, to a friend's house, and tried to calm everyone by
+    bathing, dining and sleeping. In the morning, the air was full of fumes. Pliny the Elder collapsed on the beach and
+    died there. His nephew, at Misenum, survived and wrote down everything.
+  candidates: ["Pliny the Elder", "Death of Pliny the Elder painting", "Roman galley fleet Misenum"]
+  images:
+- id: surge
+  title: The Night Pompeii Died
+  narration: >
+    In Pompeii, the pumice kept falling through the afternoon and the night, almost three metres of it. Roofs collapsed
+    under the weight. Many people fled along the roads. Others stayed, sheltering indoors, perhaps waiting for it to
+    stop. Then, early the next morning, the eruption column collapsed. Avalanches of hot gas and ash, called pyroclastic
+    surges, raced down the slopes of the mountain at the speed of a car on a motorway. Herculaneum, on the coast to the
+    west, was hit first. Pompeii was reached soon after. The heat killed everyone still in the town within minutes. By
+    the time it was over, Pompeii lay under four to six metres of ash and pumice. Herculaneum lay under twenty.
+  candidates: ["Pompeii victims plaster casts", "Last Day of Pompeii Bryullov", "pyroclastic flow illustration 19th century"]
+  images:
+    - {file: "web:rijks:200146477", image: "https://iiif.micr.io/MUVeh/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200146477", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Afgietsel van een slachtoffer van de uitbarsting van de Vesuvius in het Antiquarium te Pompei", date: "1864 - 1881", note: "plaster cast of a victim (Fiorelli's casts) in the Pompeii Antiquarium"}   # LoC via Chrome
+- id: victims
+  title: Who Died, and Who Escaped
+  narration: >
+    How many people died? Nobody knows for certain. During the long hours of falling pumice, most of the people of
+    Pompeii probably left the town, carrying what they could. The remains of about eleven hundred and fifty victims
+    have been found so far, and a third of the city has never been dug. Some were found in the streets, some in
+    cellars, some just outside the gates. In a vineyard near the Nuceria Gate, now called the Garden of the Fugitives,
+    thirteen people, adults and children, were caught together as they tried to escape. Others carried coins, jewellery
+    and keys, as if they meant to come back.
+  candidates: ["Garden of the Fugitives Pompeii", "Pompeii victims casts", "Pompeii gate Nuceria"]
+  images:
+    - {file: "web:rijks:200359443", image: "https://iiif.micr.io/jgJan/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200359443", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Afgietsel van een slachtoffer van de uitbarsting van de Vesuvius in 79", date: "1860 - 1900", note: "plaster cast of a victim of 79 AD"}   # LoC via Chrome
+- id: herculaneum
+  title: The Boathouses of Herculaneum
+  narration: >
+    For a long time, archaeologists thought that almost everyone in Herculaneum had escaped, because so few bodies were
+    found in the town. Then, in the 1980s, they dug down to the ancient beach. In the stone boathouses facing the sea,
+    they found the skeletons of around three hundred people, men, women and children, crowded together. They had run
+    to the shore hoping to be rescued by boat. The surge reached them there. Because Herculaneum was buried so deep,
+    things that rotted away elsewhere survived: wooden furniture, beams and doors, and a library of burnt papyrus
+    scrolls in a great villa outside the town, which scholars are still trying to read today.
+  candidates: ["Herculaneum ruins photograph", "Herculaneum excavation 19th century", "Villa of the Papyri"]
+  images:
+    - {file: "web:rijks:200142804", image: "https://iiif.micr.io/BlqDX/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200142804", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Huizen in Herculaneum", date: "1860 - 1889", note: "Herculaneum houses"}   # LoC via Chrome
+    - {file: "web:rijks:200142807", image: "https://iiif.micr.io/KOUZn/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200142807", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Opgegraven huizen in Herculaneum", date: "1860 - 1889", note: "excavated houses, Herculaneum"}   # LoC via Chrome
+    - {file: "web:rijks:200142809", image: "https://iiif.micr.io/CBAjq/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200142809", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Casa d'Argo te Herculaneum", date: "1860 - 1889", note: "House of Argus, Herculaneum"}   # LoC via Chrome
+    - {file: "web:rijks:200146478", image: "https://iiif.micr.io/GZnFo/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200146478", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op Herculaneum", date: "1864 - 1881", note: "Herculaneum"}   # LoC via Chrome
+    - {file: "web:rijks:200146684", image: "https://iiif.micr.io/SuQNq/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200146684", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Ruines te Herculaneum", date: "1857 - 1875", note: "Herculaneum ruins"}   # LoC via Chrome
+    - {file: "web:rijks:200325459", image: "https://iiif.micr.io/GDGQP/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325459", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Restanten van het huis van Aristide te Herculaneum", date: "1851 - 1900", note: "House of Aristides, Herculaneum"}   # LoC via Chrome
+    - {file: "web:rijks:200625187", image: "https://iiif.micr.io/hDnmE/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200625187", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Sculptuur van een gesluierde vrouw, afkomstig van Herculaneum", date: "1896", note: "sculpture from Herculaneum"}   # LoC via Chrome
+- id: forgotten
+  chapter: Chapter 3
+  title: A City Forgotten
+  narration: >
+    The survivors never returned. The emperor Titus sent officials to help the region, but the towns were simply gone,
+    and the land above them became fields again. Their names survived in old books, but their exact places were
+    forgotten. In the late fifteen hundreds, an architect building a canal tunnelled right through the buried city of
+    Pompeii, and found walls and inscriptions, without realising what they were. Vesuvius, meanwhile, went on erupting.
+    In 1631, a great eruption killed thousands of people in the villages around it.
+  candidates: ["Vesuvius 1631 eruption engraving", "Campania countryside 18th century Vesuvius", "Vesuvius eruption painting"]
+  images:
+- id: rediscovery
+  title: The King's Treasure Hunt
+  narration: >
+    In 1709, a man digging a well near Naples struck the marble of the theatre of Herculaneum. In 1738, the King of
+    Naples, Charles of Bourbon, ordered proper excavations, led by a Spanish military engineer, Rocque Joaquin de
+    Alcubierre. Ten years later, in
+    1748, digging began at Pompeii. At first it was little more than a treasure hunt, for statues, paintings and bronzes
+    for the royal collection. Tunnels were dug and then filled in again. Only in 1763, when the diggers found an
+    inscription that named the town, did they know for certain that this was Pompeii. The discoveries caused a
+    sensation all over Europe. Young aristocrats on the Grand Tour came to see them. Artists painted Vesuvius smoking
+    over the bay, and Roman wall paintings changed the fashion of furniture and houses.
+  candidates: ["Pompeii excavation 18th century engraving", "Grand Tour Vesuvius painting", "Charles III of Spain Naples"]
+  images:
+    - {file: "web:rijks:200174134", image: "https://iiif.micr.io/cbCvX/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200174134", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Badhuis in de opgedolven stad Pompeii buiten Napels", date: "1800", note: "bath house - print of 1800, early excavations"}   # LoC via Chrome
+    - {file: "web:rijks:200213494", image: "https://iiif.micr.io/VjECO/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200213494", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op Pompeii", date: "1809 - 1857", note: "view of Pompeii, early 19th c."}   # LoC via Chrome
+    - {file: "web:rijks:200213803", image: "https://iiif.micr.io/oDHCZ/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200213803", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op Pompeii", date: "1809 - 1857", note: "view of Pompeii, early 19th c."}   # LoC via Chrome
+- id: hamilton
+  title: The Ambassador and the Volcano
+  narration: >
+    One of the most famous visitors was Sir William Hamilton, the British envoy at the court of Naples from 1764. He
+    climbed Vesuvius again and again, watched its eruptions, and collected Greek vases and Roman antiquities. In 1776
+    he published a book about the volcanoes of the region, called Campi Phlegraei, with coloured plates by the artist
+    Pietro Fabris. They show lava flowing at night, the smoking crater, and visitors standing at the edge with their
+    guides. Hamilton was one of the first people to study a volcano by watching it, year after year.
+  candidates: ["Campi Phlegraei Fabris", "Pietro Fabris Vesuvius", "William Hamilton envoy Naples", "Vesuvius eruption 18th century gouache"]
+  images:
+    - {file: "web:rijks:200747533", image: "https://iiif.micr.io/HUKwH/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200747533", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Man en vrouw op het geharde lava na een uitbarsting van de Vesuvius", date: "1874 - 1879", note: "tourists on hardened lava"}   # LoC via Chrome
+    - {file: "web:rijks:200747536", image: "https://iiif.micr.io/gnGrw/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200747536", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Fotoreproductie van een prent van mensen die de Vesuvius beklimmen", date: "1874 - 1879", note: "climbing Vesuvius"}   # LoC via Chrome
+- id: fiorelli
+  title: The Shapes in the Ash
+  narration: >
+    The man who turned the dig into science was Giuseppe Fiorelli, who took charge of the excavations in 1863. He
+    divided the city into regions, blocks and houses, a system still used today, and he dug from the top down, layer by
+    layer. That same year, his workers noticed hollows in the hardened ash. The bodies of the victims had decayed long
+    ago, but they had left their shapes behind. Fiorelli had liquid plaster poured into the hollows. When the ash was
+    chipped away, the plaster showed people as they had died: a man covering his face, a mother with a child, a dog
+    twisting on its chain. Photographers sold pictures of the casts to tourists, and they made Pompeii famous as a
+    human tragedy, not only a collection of ruins.
+  candidates: ["Giuseppe Fiorelli", "Pompeii plaster casts photograph 19th century", "Pompeii dog cast"]
+  images:
+    - {file: "web:rijks:200710954", image: "https://iiif.micr.io/Telqe/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200710954", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "The ruins of Pompeii : a series of eighteen photographic views", date: "1867", note: "Victorian photo album of Pompeii"}   # LoC via Chrome
+- id: volcano
+  chapter: Chapter 4
+  title: The Volcano Is Still Awake
+  narration: >
+    Vesuvius never went back to sleep. In 1841, the first volcano observatory in the world was built on its slopes. It
+    erupted in 1872, and visitors photographed the lava and the crater. A funicular railway carried tourists to the
+    top, and a song was written about it, Funiculi, Funicula. In 1906, an eruption killed more than a hundred people.
+    And in March 1944, during the Second World War, Vesuvius erupted again. The villages of San Sebastiano and Massa
+    were destroyed, and falling ash wrecked dozens of American bombers at an airfield nearby. The year before, Allied
+    bombs had also fallen on Pompeii itself, damaging the ruins.
+  candidates: ["Vesuvius 1906 eruption", "Vesuvius 1944 eruption", "Vesuvius funicular", "Vesuvius crater 19th century"]
+  images:
+    - {file: "web:rijks:200325289", image: "https://iiif.micr.io/UipZb/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325289", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Krater van de Vesuvius na de eruptie van 1872", date: "1873", note: "crater after 1872"}   # LoC via Chrome
+    - {file: "web:rijks:200143816", image: "https://iiif.micr.io/AbBfe/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200143816", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Krater van de Vesuvius", date: "1880 - 1881", note: "the crater"}   # LoC via Chrome
+    - {file: "web:rijks:200143810", image: "https://iiif.micr.io/htJqk/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200143810", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Vesuvius met kabelspoorbaan", date: "1880 - 1881", note: "the funicular up Vesuvius (1880) - tourism"}   # LoC via Chrome
+    - {file: "web:rijks:200824017", image: "https://iiif.micr.io/HNsVB/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200824017", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Tandradbaan op de Vesuvius", date: "1880 - c. 1890", note: "Vesuvius railway"}   # LoC via Chrome
+    - {file: "web:rijks:200384946", image: "https://iiif.micr.io/KeBEx/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200384946", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Keizer Wilhelm op den Vesuvius", date: "1896-04-12", note: "Kaiser Wilhelm II on Vesuvius, 1896"}   # LoC via Chrome
+- id: today
+  title: Still Digging
+  narration: >
+    Today Pompeii is a World Heritage Site, visited by millions of people a year. About two thirds of the city has
+    been uncovered, and the digging goes on. In 2018, archaeologists found a charcoal inscription on a wall that seems
+    to date from the middle of October. It suggests that the eruption happened not on the twenty fourth of August,
+    the date in the old copies of Pliny's letter, but in the autumn, perhaps on the twenty fourth of October. Some
+    six hundred thousand people now live in the red zone around Vesuvius, the area that would have to be evacuated in
+    a great eruption. The mountain is watched day and night.
+  candidates: ["Pompeii excavation", "Vesuvius from Naples", "Pompeii street Vesuvius"]
+  images:
+    - {file: "web:rijks:200718236", image: "https://iiif.micr.io/spbWQ/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200718236", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Pompeii, past and present", date: "1895", note: "Victorian guidebook"}   # LoC via Chrome
+- id: closing
+  narration: >
+    Pompeii is a warning, and it is also a gift. It shows us how fast a world can end, and how much of that world can
+    survive. If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the
+    archives.
+  candidates: ["Pompeii ruins sunset Vesuvius", "Pompeii panorama photograph"]
+  images:
+thumbnail:
+  scene: surge
+  big: "POMPEII"
+  small: "BURIED IN ONE DAY"
+tags:
+- Pompeii
+- Vesuvius
+- Herculaneum
+- 79 AD
+- Pliny the Younger
+- Pliny the Elder
+- Roman history
+- volcano
+- plaster casts
+- Fiorelli
+- history documentary
+- archive photos
+references:
+- 'Wikipedia: Pompeii; Eruption of Mount Vesuvius in 79 AD; Herculaneum; Mount Vesuvius; Pliny the Younger; Pliny the Elder; Giuseppe Fiorelli; 62 Pompeii earthquake; Villa of the Papyri; Amphitheatre of Pompeii; Excavations at Pompeii'
+- 'Pliny the Younger, Letters 6.16 and 6.20 (to Tacitus)'
+- 'Rijksmuseum, Amsterdam: 19th-century photographs of Pompeii, Herculaneum and Vesuvius (public domain)'

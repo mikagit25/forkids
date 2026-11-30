@@ -2,7 +2,7 @@
 # 19th-c. photos of the ruins, Fiorelli plaster casts of victims, Herculaneum, Vesuvius eruptions 1872 (the volcano is still alive).
 # NOTE for server: fetch.WEB_HOSTS needs  "rijks": ("iiif.micr.io", "rijksmuseum.nl")
 
-- scene: tbd
+- scene: surge
   source: rijks
   id: "200146477"
   image: "https://iiif.micr.io/MUVeh/full/max/0/default.jpg"
@@ -12,7 +12,7 @@
   date: "1864 - 1881"
   note: "plaster cast of a victim (Fiorelli's casts) in the Pompeii Antiquarium"
 
-- scene: tbd
+- scene: victims
   source: rijks
   id: "200359443"
   image: "https://iiif.micr.io/jgJan/full/max/0/default.jpg"
@@ -22,7 +22,7 @@
   date: "1860 - 1900"
   note: "plaster cast of a victim of 79 AD"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200142680"
   image: "https://iiif.micr.io/eAsBv/full/max/0/default.jpg"
@@ -32,7 +32,7 @@
   date: "1870 - 1900"
   note: "Street of Tombs with Vesuvius behind"
 
-- scene: tbd
+- scene: cold-open
   source: rijks
   id: "200146474"
   image: "https://iiif.micr.io/xsLew/full/max/0/default.jpg"
@@ -42,7 +42,7 @@
   date: "1864 - 1881"
   note: "Pompeii and Vesuvius"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200738104"
   image: "https://iiif.micr.io/xoySK/full/max/0/default.jpg"
@@ -52,7 +52,7 @@
   date: "1879"
   note: "ruins and the volcano, 1879"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200744429"
   image: "https://iiif.micr.io/NMmAB/full/max/0/default.jpg"
@@ -62,7 +62,7 @@
   date: "1895 - 1905"
   note: "two views of Pompeii"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200332949"
   image: "https://iiif.micr.io/mUWgr/full/max/0/default.jpg"
@@ -72,7 +72,7 @@
   date: "1861 - 1878"
   note: "the Forum"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200359442"
   image: "https://iiif.micr.io/PJCjz/full/max/0/default.jpg"
@@ -82,7 +82,7 @@
   date: "1860 - 1900"
   note: "the amphitheatre"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200325483"
   image: "https://iiif.micr.io/OARiz/full/max/0/default.jpg"
@@ -92,7 +92,7 @@
   date: "1857 - 1914"
   note: "a street towards Vesuvius"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200325471"
   image: "https://iiif.micr.io/RMzql/full/max/0/default.jpg"
@@ -102,7 +102,7 @@
   date: "1851 - 1900"
   note: "Herculaneum Gate"
 
-- scene: tbd
+- scene: town
   source: rijks
   id: "200325472"
   image: "https://iiif.micr.io/NJpNe/full/max/0/default.jpg"
@@ -112,7 +112,7 @@
   date: "1851 - 1900"
   note: "through the Herculaneum Gate"
 
-- scene: tbd
+- scene: life
   source: rijks
   id: "200534190"
   image: "https://iiif.micr.io/MEVMG/full/max/0/default.jpg"
@@ -122,7 +122,7 @@
   date: "1896"
   note: "a house found in the new excavations of 1892"
 
-- scene: tbd
+- scene: rediscovery
   source: rijks
   id: "200174134"
   image: "https://iiif.micr.io/cbCvX/full/max/0/default.jpg"
@@ -132,7 +132,7 @@
   date: "1800"
   note: "bath house - print of 1800, early excavations"
 
-- scene: tbd
+- scene: rediscovery
   source: rijks
   id: "200213494"
   image: "https://iiif.micr.io/VjECO/full/max/0/default.jpg"
@@ -142,7 +142,7 @@
   date: "1809 - 1857"
   note: "view of Pompeii, early 19th c."
 
-- scene: tbd
+- scene: rediscovery
   source: rijks
   id: "200213803"
   image: "https://iiif.micr.io/oDHCZ/full/max/0/default.jpg"
@@ -152,7 +152,7 @@
   date: "1809 - 1857"
   note: "view of Pompeii, early 19th c."
 
-- scene: tbd
+- scene: herculaneum
   source: rijks
   id: "200142804"
   image: "https://iiif.micr.io/BlqDX/full/max/0/default.jpg"
@@ -162,7 +162,7 @@
   date: "1860 - 1889"
   note: "Herculaneum houses"
 
-- scene: tbd
+- scene: herculaneum
   source: rijks
   id: "200142807"
   image: "https://iiif.micr.io/KOUZn/full/max/0/default.jpg"
@@ -172,7 +172,7 @@
   date: "1860 - 1889"
   note: "excavated houses, Herculaneum"
 
-- scene: tbd
+- scene: herculaneum
   source: rijks
   id: "200142809"
   image: "https://iiif.micr.io/CBAjq/full/max/0/default.jpg"
@@ -182,7 +182,7 @@
   date: "1860 - 1889"
   note: "House of Argus, Herculaneum"
 
-- scene: tbd
+- scene: herculaneum
   source: rijks
   id: "200146478"
   image: "https://iiif.micr.io/GZnFo/full/max/0/default.jpg"
@@ -192,7 +192,7 @@
   date: "1864 - 1881"
   note: "Herculaneum"
 
-- scene: tbd
+- scene: herculaneum
   source: rijks
   id: "200146684"
   image: "https://iiif.micr.io/SuQNq/full/max/0/default.jpg"
@@ -202,7 +202,7 @@
   date: "1857 - 1875"
   note: "Herculaneum ruins"
 
-- scene: tbd
+- scene: herculaneum
   source: rijks
   id: "200325459"
   image: "https://iiif.micr.io/GDGQP/full/max/0/default.jpg"
@@ -212,7 +212,7 @@
   date: "1851 - 1900"
   note: "House of Aristides, Herculaneum"
 
-- scene: tbd
+- scene: herculaneum
   source: rijks
   id: "200625187"
   image: "https://iiif.micr.io/hDnmE/full/max/0/default.jpg"
@@ -222,7 +222,7 @@
   date: "1896"
   note: "sculpture from Herculaneum"
 
-- scene: tbd
+- scene: cold-open
   source: rijks
   id: "200325291"
   image: "https://iiif.micr.io/UYfeS/full/max/0/default.jpg"
@@ -232,7 +232,7 @@
   date: "1872"
   note: "Vesuvius erupting, 1872 (photo) - the volcano is still alive"
 
-- scene: tbd
+- scene: eruption
   source: rijks
   id: "200608043"
   image: "https://iiif.micr.io/oNuGL/full/max/0/default.jpg"
@@ -242,7 +242,7 @@
   date: "1872"
   note: "eruption of 1872"
 
-- scene: tbd
+- scene: eruption
   source: rijks
   id: "200868463"
   image: "https://iiif.micr.io/eRndo/full/max/0/default.jpg"
@@ -252,7 +252,7 @@
   date: "1892 - 1904"
   note: "eruption of 1872"
 
-- scene: tbd
+- scene: volcano
   source: rijks
   id: "200325289"
   image: "https://iiif.micr.io/UipZb/full/max/0/default.jpg"
@@ -262,7 +262,7 @@
   date: "1873"
   note: "crater after 1872"
 
-- scene: tbd
+- scene: volcano
   source: rijks
   id: "200143816"
   image: "https://iiif.micr.io/AbBfe/full/max/0/default.jpg"
@@ -272,7 +272,7 @@
   date: "1880 - 1881"
   note: "the crater"
 
-- scene: tbd
+- scene: volcano
   source: rijks
   id: "200143810"
   image: "https://iiif.micr.io/htJqk/full/max/0/default.jpg"
@@ -282,7 +282,7 @@
   date: "1880 - 1881"
   note: "the funicular up Vesuvius (1880) - tourism"
 
-- scene: tbd
+- scene: volcano
   source: rijks
   id: "200824017"
   image: "https://iiif.micr.io/HNsVB/full/max/0/default.jpg"
@@ -292,7 +292,7 @@
   date: "1880 - c. 1890"
   note: "Vesuvius railway"
 
-- scene: tbd
+- scene: warning
   source: rijks
   id: "200332928"
   image: "https://iiif.micr.io/jVHqj/full/max/0/default.jpg"
@@ -302,7 +302,7 @@
   date: "1861 - 1878"
   note: "Naples and the bay"
 
-- scene: tbd
+- scene: volcano
   source: rijks
   id: "200384946"
   image: "https://iiif.micr.io/KeBEx/full/max/0/default.jpg"
@@ -312,7 +312,7 @@
   date: "1896-04-12"
   note: "Kaiser Wilhelm II on Vesuvius, 1896"
 
-- scene: tbd
+- scene: hamilton
   source: rijks
   id: "200747533"
   image: "https://iiif.micr.io/HUKwH/full/max/0/default.jpg"
@@ -322,7 +322,7 @@
   date: "1874 - 1879"
   note: "tourists on hardened lava"
 
-- scene: tbd
+- scene: hamilton
   source: rijks
   id: "200747536"
   image: "https://iiif.micr.io/gnGrw/full/max/0/default.jpg"
@@ -332,7 +332,7 @@
   date: "1874 - 1879"
   note: "climbing Vesuvius"
 
-- scene: tbd
+- scene: fiorelli
   source: rijks
   id: "200710954"
   image: "https://iiif.micr.io/Telqe/full/max/0/default.jpg"
@@ -342,7 +342,7 @@
   date: "1867"
   note: "Victorian photo album of Pompeii"
 
-- scene: tbd
+- scene: today
   source: rijks
   id: "200718236"
   image: "https://iiif.micr.io/spbWQ/full/max/0/default.jpg"
