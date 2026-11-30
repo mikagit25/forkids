@@ -67,6 +67,84 @@ scenes:
   - file: curid:74586810
   - file: curid:74587065
   - file: curid:32591516
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121301:0480/full/pct:100/0/default.jpg
+    date: '1926-12-13'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-13/ed-1/?sp=5
+    crop:
+    - 0.72
+    - 0.06
+    - 0.85
+    - 0.31
+    match: Agatha Christie
+    note: 'Dec 13, p.5: British sleuths (continued) - Conan Doyle declines, Edgar Wallace guesses, bloodhounds on the Downs'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121501:0500/full/pct:100/0/default.jpg
+    date: '1926-12-15'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-15/ed-1/?sp=1
+    match: Harrogate
+    note: 'Dec 15 front page: Missing novelist located in England'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121501:0500/full/pct:100/0/default.jpg
+    date: '1926-12-15'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-15/ed-1/?sp=1
+    crop:
+    - 0.722
+    - 0.2
+    - 0.85
+    - 0.255
+    match: Harrogate
+    note: 'headline: Missing novelist located in England has lost memory'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121501:0500/full/pct:100/0/default.jpg
+    date: '1926-12-15'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-15/ed-1/?sp=1
+    crop:
+    - 0.722
+    - 0.2
+    - 0.85
+    - 0.318
+    match: Harrogate
+    note: 'Dec 15: found at a Harrogate hydropathic hotel'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121501:0502/full/pct:100/0/default.jpg
+    date: '1926-12-15'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-15/ed-1/?sp=3
+    crop:
+    - 0.845
+    - 0.33
+    - 0.978
+    - 0.725
+    match: Harrogate
+    note: 'Dec 15 p.3: Novelist located (continued) - Colonel Christie identifies his wife'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121601:0526/full/pct:100/0/default.jpg
+    date: '1926-12-16'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-16/ed-1/?sp=13
+    crop:
+    - 0.347
+    - 0.448
+    - 0.474
+    - 0.69
+    match: Harrogate
+    note: 'Dec 16: Case of novelist not one of memory lost, experts declare - who pays for the search?'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121301:0476/full/pct:100/0/default.jpg
+    date: '1926-12-13'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-13/ed-1/?sp=1
+    match: Agatha Christie
+    note: 'Dec 13 front page, Augusta, Maine'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121601:0526/full/pct:100/0/default.jpg
+    date: '1926-12-16'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-16/ed-1/?sp=13
+    crop:
+    - 0.347
+    - 0.448
+    - 0.474
+    - 0.51
+    match: Harrogate
+    note: 'Dec 16, p.13: headline - Case of novelist not one of memory lost, experts declare'
 - id: whitestar
   chapter: II. The Titanic's Company Is Sold
   narration: Another story from the sea caught the editors' eye that week. The Literary Digest of the eleventh of December reported that the White Star Line, the company of the Olympic, the Majestic and, fourteen years earlier, the Titanic, had been sold.
@@ -167,6 +245,85 @@ scenes:
     - 0.98
     - 0.42
     match: It looked very much like a human molar
+  - file: web:ia:literary-digest_1926-12-18_91_12-19h
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n19/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'The most important fossil ever found?' - headline, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.52
+    - 0.02
+    - 1.0
+    - 0.135
+  - file: web:ia:literary-digest_1926-12-18_91_12-19t
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n19/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'Says Dr. E. E. Free...' - the geologic formation is 75,000,000 years old, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.52
+    - 0.5
+    - 1.0
+    - 0.76
+  - file: web:ia:literary-digest_1926-12-18_91_12-19e
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n19/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'But the tooth might have come from this animal's jaw': the Eupretogonia, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.04
+    - 0.68
+    - 0.6
+    - 0.85
+  - file: web:ia:literary-digest_1926-12-18_91_12-20
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n20.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n20/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "The fossil story continues, page 23, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+  - file: web:ia:literary-digest_1926-12-18_91_12-20p
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n20.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n20/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'The discoverer of the mysterious tooth': Dr. J. C. F. Siegfriedt at the Montana coal-mine, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.2
+    - 0.2
+    - 0.735
+    - 0.51
+  - file: web:ia:literary-digest_1926-12-18_91_12-20t
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n20.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n20/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'It would be premature to attempt...' - experts suspend judgment, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.0
+    - 0.05
+    - 0.34
+    - 0.57
+  - file: web:ia:literary-digest_1926-12-18_91_12-19j
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n19/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "The Eupretogonia, which flourished in Montana at the time the fossil tooth was formed, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.04
+    - 0.69
+    - 0.33
+    - 0.83
 - id: piltdown
   chapter: V. This Week in 1912
   narration: 'On the eighteenth of December 1912, at a meeting of the Geological Society in London, an amateur archaeologist named Charles Dawson presented pieces of a skull and a jaw found in a gravel pit at Piltdown, in Sussex. Together with Arthur Smith
@@ -265,6 +422,30 @@ scenes:
   - file: curid:51269816
   - file: curid:17068863
   - file: curid:66364615
+  - file: web:ia:literary-digest_1926-12-18_91_12-10h
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n10.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n10/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'Our oldest enemy sues for peace' - headline, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.0
+    - 0.03
+    - 0.5
+    - 0.2
+  - file: web:ia:literary-digest_1926-12-18_91_12-10l
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n10.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n10/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "Tony Tommy's formal letter to the President, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.0
+    - 0.49
+    - 0.5
+    - 0.7
 - id: whitehouse
   chapter: VIII. Below Stairs at the White House
   narration: 'For lighter reading, the Digest of the eleventh of December quoted the memoirs of Elizabeth Jaffray, who had kept house in the White House for seventeen years, for four presidents: Taft, Wilson, Harding and Coolidge. Her favourite story was
@@ -319,6 +500,54 @@ scenes:
     - 0.42
     match: photograph of women doing needlework
   - file: curid:80163083
+  - file: web:ia:literary-digest_1926-12-18_91_12-19a
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n19/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "The Color Cure (continued): blue and green for the nerves, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.0
+    - 0.1
+    - 0.52
+    - 0.38
+  - file: web:ia:literary-digest_1926-12-18_91_12-19b
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n19/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "The Color Cure: Peoria State Hospital, blue cottages and a black room, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.0
+    - 0.38
+    - 0.52
+    - 0.69
+  - file: web:ia:literary-digest_1926-12-18_91_12-18h
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n18.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n18/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'The Color Cure': Dr. George A. Zeller's sun-parlors at the Peoria State Hospital, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.0
+    - 0.42
+    - 1.0
+    - 0.62
+  - file: web:ia:literary-digest_1926-12-18_91_12-18r
+    image: https://archive.org/download/literary-digest_1926-12-18_91_12/page/n18.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-18_91_12/page/n18/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "'The Color Cure': Dr. Ponza's red chamber and blue chamber, The Literary Digest, 18 December 1926"
+    date: '1926-12-18'
+    crop:
+    - 0.48
+    - 0.62
+    - 1.0
+    - 0.92
 - id: jazz
   chapter: X. Two Young Men from the Band
   narration: 'On the ninth of December 1926, in Chicago, the band of the drummer Ben Pollack made a record for the Victor company. They played two dance tunes, When I First Met Mary and Deed I Do. Nobody paid much attention to the sidemen. But two of them
@@ -361,6 +590,28 @@ scenes:
     date: '1926-12-11'
   - file: curid:128222316
   - file: curid:114106095
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121401:0489/full/pct:100/0/default.jpg
+    date: '1926-12-14'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-14/ed-1/?sp=2
+    crop:
+    - 0.648
+    - 0.125
+    - 0.79
+    - 0.46
+    match: radio
+    note: 'Dec 14 radio column: George Gershwin, whose compositions in jazz rhythm..., an hour on 15 stations'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121301:0484/full/pct:100/0/default.jpg
+    date: '1926-12-13'
+    paper: Daily Kennebec Journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-13/ed-1/?sp=9
+    crop:
+    - 0.35
+    - 0.53
+    - 0.61
+    - 0.98
+    match: loudspeaker
+    note: 'Dec 13: Guest radio programs now given by modern hostelry - loud speaker in a hotel lobby'
 - id: inventions
   chapter: XI. This Week in 1901 and 1903
   narration: 'Two of the greatest inventions of the twentieth century were announced in this same week of December. On the twelfth of December 1901, on Signal Hill above St. John''s in Newfoundland, Guglielmo Marconi was listening for a signal. His aerial
@@ -427,6 +678,45 @@ scenes:
   - file: curid:66374308
   - file: curid:36249632
   - file: curid:201775994
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indianpaintbrush_ver01:data:sn83025316:00212476730:1913121301:1007/full/pct:100/0/default.jpg
+    date: '1913-12-13'
+    paper: The Daily Missoulian (Missoula, Mont.)
+    page_url: https://www.loc.gov/resource/sn83025316/1913-12-13/ed-1/?sp=1
+    match: Mona Lisa
+    note: 'front page, 13 Dec 1913'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indianpaintbrush_ver01:data:sn83025316:00212476730:1913121301:1007/full/pct:100/0/default.jpg
+    date: '1913-12-13'
+    paper: The Daily Missoulian (Missoula, Mont.)
+    page_url: https://www.loc.gov/resource/sn83025316/1913-12-13/ed-1/?sp=1
+    crop:
+    - 0.055
+    - 0.39
+    - 0.205
+    - 0.6
+    match: Louvre
+    note: 'Mona Lisa is at last found (continued): how the thief took it'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indianpaintbrush_ver01:data:sn83025316:00212476730:1913121301:1007/full/pct:100/0/default.jpg
+    date: '1913-12-13'
+    paper: The Daily Missoulian (Missoula, Mont.)
+    page_url: https://www.loc.gov/resource/sn83025316/1913-12-13/ed-1/?sp=1
+    crop:
+    - 0.055
+    - 0.59
+    - 0.205
+    - 0.8
+    match: Florence
+    note: 'Mona Lisa is at last found (end of the article)'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_indianpaintbrush_ver01:data:sn83025316:00212476730:1913121301:1007/full/pct:100/0/default.jpg
+    date: '1913-12-13'
+    paper: The Daily Missoulian (Missoula, Mont.)
+    page_url: https://www.loc.gov/resource/sn83025316/1913-12-13/ed-1/?sp=1
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 0.13
+    match: Mona Lisa
+    note: 'The Daily Missoulian, Saturday 13 December 1913'
 - id: ads
   chapter: XIII. Prices and Promises
   narration: 'And what were people buying, two weeks before Christmas 1926? A bank in Augusta, Maine, put Santa Claus on the front page of the local paper: the 1927 Christmas Club is now open, and it pays four per cent interest. You saved from twenty five
