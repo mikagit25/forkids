@@ -137,6 +137,8 @@ PROGRAMS = {
         "mutopia_brahmsj_waltz_op39_10", "mutopia_satiee_gymnopedie_3", "mutopia_beethovenlv_prelude_woo55",
         "mutopia_bachjs_prelude_9", "mutopia_bachcpe_cpe_bach_rondo", "mutopia_bachjs_bach_praeludium_10",
         "mutopia_beethovenlv_lvb_sonate_90_1"],
+    # 30.11.2026: Bach fugues (PD editions only - Goldberg / Chopin Preludes on Mutopia are CC BY-SA, not allowed)
+    6: ["bach_french_suite_no_5_in_g_major_french_suite_5", "bach_das_wohltemperierte_clavier_i_fuga_i_wtk1_fugue1", "bach_das_wohltemperierte_clavier_i_praeludium_iv_bwv849a", "bach_das_wohltemperierte_clavier_i_fuga_iv_bwv849b", "bach_das_wohltemperierte_clavier_i_fuga_iii_bwv848b", "bach_das_wohltemperierte_clavier_i_fuga_vi_bwv851_fugue06", "bach_das_wohltemperierte_clavier_i_fuga_viii_bwv853b", "bach_das_wohltemperierte_clavier_i_fuga_x_bwv855b", "bach_das_wohltemperierte_clavier_i_fuga_xi_bwv856_fugue11", "bach_das_wohltemperierte_clavier_i_fuga_xv_bwv860_fuga15", "bach_das_wohltemperierte_clavier_i_fuga_xvi_bwv861_fuga16", "bach_das_wohltemperierte_clavier_i_fuga_xvii_bach_fugue17", "bach_das_wohltemperierte_clavier_i_fuga_xx_bwv865_fuga20", "bach_das_wohltemperierte_clavier_i_fuga_xxiv_bwv869b", "bach_das_wohltemperierte_clavier_ii_fuga_i_wtk2fuga1", "bach_das_wohltemperierte_clavier_ii_fuga_ii_wtk2_fugue2", "mutopia_bachjs_contrapunctusxii"],
 }
 # 24.11.2026 owner: classical titles lead with COMPOSER and WORK (people search by composer); purpose after "|"
 TITLES = {
@@ -144,9 +146,10 @@ TITLES = {
     3: "Mozart Sonata K. 331 & Beethoven Pathétique, Appassionata | Calm Piano for Reading",
     4: "Tchaikovsky The Seasons, Chopin Études & Schumann Kinderszenen | Romantic Winter Piano",
     5: "Satie Gymnopédies, Debussy Clair de Lune, Beethoven Für Elise | Calm Piano Classics",
+    6: "Bach — Well-Tempered Clavier Fugues & French Suite No. 5 | Piano for Deep Focus",
 }
-THUMBS = {2: "BACH • STUDY & FOCUS", 3: "MOZART & BEETHOVEN", 4: "TCHAIKOVSKY • CHOPIN", 5: "GYMNOPÉDIE • CLAIR DE LUNE"}
-PORTRAITS = {2: ["bach"], 3: ["mozart", "beethoven"], 4: ["tchaikovsky", "chopin"], 5: ["satie", "debussy"]}   # assets/thumbnails/composers (PD)
+THUMBS = {6: "BACH • FUGUES FOR FOCUS", 2: "BACH • STUDY & FOCUS", 3: "MOZART & BEETHOVEN", 4: "TCHAIKOVSKY • CHOPIN", 5: "GYMNOPÉDIE • CLAIR DE LUNE"}
+PORTRAITS = {2: ["bach"], 3: ["mozart", "beethoven"], 4: ["tchaikovsky", "chopin"], 5: ["satie", "debussy"], 6: ["bach"]}   # assets/thumbnails/composers (PD)
 QUEUE_SD = ROOT / "sacred_drift" / "output" / "queue"
 CLASSICAL_DOWS = [2, 5]      # 24.11.2026: classical goes out Wed + Sat 20:00 UTC (meditation keeps Mon)
 THEMES = {   # title prefix, thumbnail text, mood for the performance, scene, opening line, tags
@@ -160,6 +163,9 @@ THEMES = {   # title prefix, thumbnail text, mood for the performance, scene, op
     5: ("Calm Piano Classics", "GYMNOPÉDIE • CLAIR DE LUNE", "calm", "lake",
         "The best-loved calm piano pieces", ["satie gymnopedie", "clair de lune", "fur elise", "debussy piano",
         "calm piano", "relaxing classical piano"]),
+    6: ("Bach Fugues for Deep Focus", "BACH • FUGUES FOR FOCUS", "calm", "lake",
+        "Bach's fugues from the Well-Tempered Clavier, the French Suite No. 5 and the Art of Fugue",
+        ["bach fugue", "well tempered clavier", "bach french suite", "art of fugue", "bach for studying", "focus music", "bach piano"]),
     4: ("Romantic Piano for a Winter Evening ❄️", "WINTER EVENING PIANO", "calm", "window",
         "Romantic piano for a winter evening",
         ["tchaikovsky the seasons", "chopin piano", "winter piano music", "romantic piano", "cozy classical music"]),

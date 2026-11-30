@@ -66,6 +66,7 @@ scenes:
     date: '1926-12-18'
   - file: curid:74586810
   - file: curid:74587065
+  - file: curid:32591516
 - id: whitestar
   chapter: II. The Titanic's Company Is Sold
   narration: Another story from the sea caught the editors' eye that week. The Literary Digest of the eleventh of December reported that the White Star Line, the company of the Olympic, the Majestic and, fourteen years earlier, the Titanic, had been sold.
@@ -89,6 +90,13 @@ scenes:
     date: '1926-12-11'
   - file: curid:66921471
   - file: curid:2990781
+  - file: curid:137076862
+  - file: curid:19659069
+  - file: curid:100612837
+  - file: curid:110536152
+  - file: curid:19050968
+  - file: curid:100611865
+  - file: curid:56826846
 - id: nobel
   chapter: III. The Prizes of 1926
   narration: 'On the tenth of December, the Nobel Prizes for 1926 were awarded. The Peace Prize went to two men who had been enemies only eight years earlier: Aristide Briand of France and Gustav Stresemann of Germany, for the Locarno treaties, which were
@@ -219,6 +227,8 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: '''Edison looks down on the skyscraper'', The Literary Digest, 11 December 1926'
     date: '1926-12-11'
+  - file: curid:36577860
+  - file: curid:35864952
 - id: seminole
   chapter: VII. A Hundred Years' War
   narration: 'From Florida came an unusual letter. Under the headline Our oldest enemy sues for peace, the Literary Digest reported that a Seminole chief, Tony Tommy, had written to the President. He wanted to end the long war between the United States
@@ -252,6 +262,9 @@ scenes:
   - file: curid:31388876
   - file: curid:66388278
   - file: curid:31412948
+  - file: curid:51269816
+  - file: curid:17068863
+  - file: curid:66364615
 - id: whitehouse
   chapter: VIII. Below Stairs at the White House
   narration: 'For lighter reading, the Digest of the eleventh of December quoted the memoirs of Elizabeth Jaffray, who had kept house in the White House for seventeen years, for four presidents: Taft, Wilson, Harding and Coolidge. Her favourite story was
@@ -305,6 +318,7 @@ scenes:
     - 1.0
     - 0.42
     match: photograph of women doing needlework
+  - file: curid:80163083
 - id: jazz
   chapter: X. Two Young Men from the Band
   narration: 'On the ninth of December 1926, in Chicago, the band of the drummer Ben Pollack made a record for the Victor company. They played two dance tunes, When I First Met Mary and Deed I Do. Nobody paid much attention to the sidemen. But two of them
@@ -345,6 +359,8 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Brunswick Panatrope phonograph advertisement, The Literary Digest, 11 December 1926
     date: '1926-12-11'
+  - file: curid:128222316
+  - file: curid:114106095
 - id: inventions
   chapter: XI. This Week in 1901 and 1903
   narration: 'Two of the greatest inventions of the twentieth century were announced in this same week of December. On the twelfth of December 1901, on Signal Hill above St. John''s in Newfoundland, Guglielmo Marconi was listening for a signal. His aerial
@@ -410,6 +426,7 @@ scenes:
   - file: curid:11817640
   - file: curid:66374308
   - file: curid:36249632
+  - file: curid:201775994
 - id: ads
   chapter: XIII. Prices and Promises
   narration: 'And what were people buying, two weeks before Christmas 1926? A bank in Augusta, Maine, put Santa Claus on the front page of the local paper: the 1927 Christmas Club is now open, and it pays four per cent interest. You saved from twenty five
@@ -559,6 +576,7 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: The Spice of Life, The Literary Digest, 18 December 1926
     date: '1926-12-18'
+  - file: curid:114110798
 thumbnail:
   scene: christie
   big: '1926'

@@ -5,6 +5,18 @@ Wellcome "Public Domain Mark" or CC BY. No NC / ND / SA. Newspapers only up to 1
 pages — skip that site. **Avoid Met Museum images** (bot check on our server).
 yellow-fever is rendered (uploads today). Smallpox, Halifax done. Thank you!
 
+
+## NOW 30.11 — please download in Chrome (NLM is behind a bot check; the server never tries to pass it)
+
+Save each as `inbox/other/nlm_nlmuid-<id>-img.jpg` (largest JPEG from https://collections.nlm.nih.gov/catalog/nlm:nlmuid-<id>-img), commit + push.
+
+1. **polio** (episode is being rendered next — highest priority), 12 images: 101392842, 101403745, 101407761, 101434140, 101434141, 101440666, 101442594, 101442825, 101442826, 101444157, 101444408, 101447553
+2. **lobotomy** (next new topic), 21 images: 101393358, 101394076, 101395421, 101395462, 101397236, 101401622, 101403701, 101403849, 101403960, 101404056, 101404615, 101424980, 101435140, 101435729, 101436545, 101436547, 101447508, 101447512, 101447911, 101448957, 101449066
+3. **100 Years Ago #3 (21–31 Dec 1926, out 21.12)** — Chronicling America pages 21–31 Dec 1926 (loc.gov search is blocked
+   for the server, page images on tile.loc.gov work): Christmas 1926, end-of-year reviews, Winnie-the-Pooh (published Oct 1926),
+   Baird television, Goddard rocket, Hirohito becomes Emperor (25 Dec 1926), anything with photos → `picks/news-1926-12-d3-news.yaml`
+   (same format as d2: kind: newspaper, image, crop, page_url, date, paper, note).
+
 ## REPLY from the Chrome session 24.11 (morning)
 - 100 Years Ago: committed `picks/news-1926-12-w1-news.yaml` (9 clippings: Hall-Mills quashed + 'Unsolved Mysteries' cartoon,
   bachelor tax, Coolidge banner, Wilson sails 1918, sleeping-sickness 'serum' 1926, Doan's Pills ad, meat prices 1927),
