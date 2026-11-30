@@ -778,7 +778,7 @@ def render(ep_dir: Path, episode: dict, preview: bool = False, parallax: bool = 
         "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
         "-i", str(mix),
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "24" if preview else "19", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out)],
+        "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-ar", "48000", "-movflags", "+faststart", "-shortest", str(out)],
         stdin=subprocess.PIPE)
 
     R = Renderer(ep_dir, W, H, CW, CH, parallax)
