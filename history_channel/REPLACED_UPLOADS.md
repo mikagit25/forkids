@@ -1,0 +1,1 @@
+- 2026-11-30 smallpox: old PUBLIC video https://youtu.be/2qIAfSY0b3Q (premiered 25.11, 14 views, fast bf_emma voice) set PRIVATE on owner's request 30.11; re-render with channel voice uploaded for 2026-12-04 18:00.

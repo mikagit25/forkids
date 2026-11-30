@@ -87,6 +87,8 @@ def main():
         elif step == "upload":
             at = sys.argv[sys.argv.index("--at") + 1] if "--at" in sys.argv else None
             publish.upload(ep_dir, episode, publish_at=at)
+        elif "--at" in sys.argv and step == sys.argv[sys.argv.index("--at") + 1]:
+            continue                      # the value of --at, not a step
         elif not step.startswith("--"):
             sys.exit(f"unknown step: {step}")
 
