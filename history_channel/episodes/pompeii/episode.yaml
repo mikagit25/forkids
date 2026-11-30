@@ -28,6 +28,13 @@ scenes:
   images:
     - {file: "web:rijks:200146474", image: "https://iiif.micr.io/xsLew/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200146474", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op Pompei met op de achtergrond de Vesuvius", date: "1864 - 1881", note: "Pompeii and Vesuvius"}   # LoC via Chrome
     - {file: "web:rijks:200325291", image: "https://iiif.micr.io/UYfeS/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325291", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Uitbarsting van de Vesuvius in 1872", date: "1872", note: "Vesuvius erupting, 1872 (photo) - the volcano is still alive"}   # LoC via Chrome
+    - file: "curid:134784984"
+    - file: "curid:31257665"
+    - file: "curid:44053457"
+    - file: "curid:68089931"
+    - file: "curid:134785012"
+    - file: "curid:118035221"
+    - file: "curid:9400174"
 - id: town
   chapter: Chapter 1
   title: A Roman Town by the Sea
@@ -49,6 +56,10 @@ scenes:
     - {file: "web:rijks:200325483", image: "https://iiif.micr.io/OARiz/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325483", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Restanten van een straat in Pompei, gezien richting de Vesuvius", date: "1857 - 1914", note: "a street towards Vesuvius"}   # LoC via Chrome
     - {file: "web:rijks:200325471", image: "https://iiif.micr.io/RMzql/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325471", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Restanten van de Herculaneumpoort te Pompei", date: "1851 - 1900", note: "Herculaneum Gate"}   # LoC via Chrome
     - {file: "web:rijks:200325472", image: "https://iiif.micr.io/NJpNe/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325472", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht door de Herculaneumpoort te Pompei", date: "1851 - 1900", note: "through the Herculaneum Gate"}   # LoC via Chrome
+    - file: "curid:33050167"
+    - file: "curid:151918364"
+    - file: "curid:81911666"
+    - file: "curid:81911676"
 - id: life
   title: Bread, Wine and Graffiti
   narration: >
@@ -62,6 +73,16 @@ scenes:
   candidates: ["Pompeii bakery mill", "Pompeii thermopolium", "Pompeii graffiti inscription", "Pompeii mosaic cave canem"]
   images:
     - {file: "web:rijks:200534190", image: "https://iiif.micr.io/MEVMG/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200534190", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Pompei, Casa scoperta nei nuovi scavi del 1892", date: "1896", note: "a house found in the new excavations of 1892"}   # LoC via Chrome
+    - file: "curid:97355282"
+    - file: "curid:118521963"
+    - file: "curid:43455598"
+    - file: "curid:145346198"
+    - file: "curid:31085292"
+    - file: "curid:43499151"
+    - file: "curid:43463657"
+    - file: "curid:43501785"
+    - file: "curid:161243676"
+    - file: "curid:161243639"
 - id: warning
   title: The Mountain Nobody Feared
   narration: >
@@ -74,6 +95,13 @@ scenes:
   candidates: ["Pompeii earthquake relief Caecilius Iucundus", "Vesuvius vineyards Bacchus fresco", "Temple of Jupiter Pompeii"]
   images:
     - {file: "web:rijks:200332928", image: "https://iiif.micr.io/jVHqj/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200332928", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Napels met de baai en de Vesuvius", date: "1861 - 1878", note: "Naples and the bay"}   # LoC via Chrome
+    - file: "curid:81821906"
+    - file: "curid:97463575"
+    - file: "curid:116179192"
+    - file: "curid:60862286"
+    - file: "europeana:2059209/7436_11306537665_4bdd41b078_o_jpg"
+    - file: "curid:60879484"
+    - file: "curid:61143032"
 - id: eruption
   chapter: Chapter 2
   title: The Pine Tree Cloud
@@ -88,6 +116,13 @@ scenes:
   images:
     - {file: "web:rijks:200608043", image: "https://iiif.micr.io/oNuGL/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200608043", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Eruptie van de Vesuvius in 1872", date: "1872", note: "eruption of 1872"}   # LoC via Chrome
     - {file: "web:rijks:200868463", image: "https://iiif.micr.io/eRndo/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200868463", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op de uitbarsting van de Vesuvius in 1872", date: "1892 - 1904", note: "eruption of 1872"}   # LoC via Chrome
+    - file: "curid:74216713"
+    - file: "curid:42072484"
+    - file: "curid:162737434"
+    - file: "curid:16073284"
+    - file: "curid:65553743"
+    - file: "curid:67710858"
+    - file: "curid:15542403"
 - id: pliny
   title: The Admiral Sails Towards the Fire
   narration: >
@@ -100,6 +135,17 @@ scenes:
     died there. His nephew, at Misenum, survived and wrote down everything.
   candidates: ["Pliny the Elder", "Death of Pliny the Elder painting", "Roman galley fleet Misenum"]
   images:
+    - file: "curid:156210328"
+    - file: "curid:36415025"
+    - file: "curid:31232619"
+    - file: "curid:200782101"
+    - file: "curid:68132627"
+    - file: "europeana:90402/RP_P_1905_2220"
+    - file: "curid:29168120"
+    - file: "curid:9466113"
+    - file: "curid:65198581"
+    - file: "curid:70242083"
+    - file: "europeana:15508/https___id_kulturpool_at_d331ddfe_167d_4e90_95a1_f9ff5636700f_cho"
 - id: surge
   title: The Night Pompeii Died
   narration: >
@@ -112,6 +158,14 @@ scenes:
   candidates: ["Pompeii victims plaster casts", "Last Day of Pompeii Bryullov", "pyroclastic flow illustration 19th century"]
   images:
     - {file: "web:rijks:200146477", image: "https://iiif.micr.io/MUVeh/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200146477", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Afgietsel van een slachtoffer van de uitbarsting van de Vesuvius in het Antiquarium te Pompei", date: "1864 - 1881", note: "plaster cast of a victim (Fiorelli's casts) in the Pompeii Antiquarium"}   # LoC via Chrome
+    - file: "curid:21863469"
+    - file: "curid:203279118"
+    - file: "curid:134784998"
+    - file: "curid:22146610"
+    - file: "curid:22205155"
+    - file: "curid:98810646"
+    - file: "curid:6959039"
+    - file: "cleveland:127224"
 - id: victims
   title: Who Died, and Who Escaped
   narration: >
@@ -124,6 +178,13 @@ scenes:
   candidates: ["Garden of the Fugitives Pompeii", "Pompeii victims casts", "Pompeii gate Nuceria"]
   images:
     - {file: "web:rijks:200359443", image: "https://iiif.micr.io/jgJan/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200359443", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Afgietsel van een slachtoffer van de uitbarsting van de Vesuvius in 79", date: "1860 - 1900", note: "plaster cast of a victim of 79 AD"}   # LoC via Chrome
+    - file: "curid:118035154"
+    - file: "curid:118035158"
+    - file: "curid:43500040"
+    - file: "curid:134785030"
+    - file: "curid:85538777"
+    - file: "curid:85539001"
+    - file: "curid:64935922"
 - id: herculaneum
   title: The Boathouses of Herculaneum
   narration: >
@@ -142,6 +203,7 @@ scenes:
     - {file: "web:rijks:200146684", image: "https://iiif.micr.io/SuQNq/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200146684", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Ruines te Herculaneum", date: "1857 - 1875", note: "Herculaneum ruins"}   # LoC via Chrome
     - {file: "web:rijks:200325459", image: "https://iiif.micr.io/GDGQP/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200325459", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Restanten van het huis van Aristide te Herculaneum", date: "1851 - 1900", note: "House of Aristides, Herculaneum"}   # LoC via Chrome
     - {file: "web:rijks:200625187", image: "https://iiif.micr.io/hDnmE/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200625187", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Sculptuur van een gesluierde vrouw, afkomstig van Herculaneum", date: "1896", note: "sculpture from Herculaneum"}   # LoC via Chrome
+    - file: "europeana:90402/RP_F_F01087_AH"
 - id: forgotten
   chapter: Chapter 3
   title: A City Forgotten
@@ -153,6 +215,12 @@ scenes:
     In 1631, a great eruption killed thousands of people in the villages around it.
   candidates: ["Vesuvius 1631 eruption engraving", "Campania countryside 18th century Vesuvius", "Vesuvius eruption painting"]
   images:
+    - file: "curid:6937830"
+    - file: "curid:48376397"
+    - file: "curid:180909198"
+    - file: "curid:180908946"
+    - file: "curid:32644386"
+    - file: "curid:68378377"
 - id: rediscovery
   title: The King's Treasure Hunt
   narration: >
@@ -169,6 +237,15 @@ scenes:
     - {file: "web:rijks:200174134", image: "https://iiif.micr.io/cbCvX/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200174134", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Badhuis in de opgedolven stad Pompeii buiten Napels", date: "1800", note: "bath house - print of 1800, early excavations"}   # LoC via Chrome
     - {file: "web:rijks:200213494", image: "https://iiif.micr.io/VjECO/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200213494", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op Pompeii", date: "1809 - 1857", note: "view of Pompeii, early 19th c."}   # LoC via Chrome
     - {file: "web:rijks:200213803", image: "https://iiif.micr.io/oDHCZ/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200213803", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Gezicht op Pompeii", date: "1809 - 1857", note: "view of Pompeii, early 19th c."}   # LoC via Chrome
+    - file: "curid:18635661"
+    - file: "curid:1660729"
+    - file: "curid:23603590"
+    - file: "curid:9397577"
+    - file: "curid:9397951"
+    - file: "curid:91870890"
+    - file: "curid:21986730"
+    - file: "curid:60939209"
+    - file: "curid:77879955"
 - id: hamilton
   title: The Ambassador and the Volcano
   narration: >
@@ -181,6 +258,14 @@ scenes:
   images:
     - {file: "web:rijks:200747533", image: "https://iiif.micr.io/HUKwH/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200747533", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Man en vrouw op het geharde lava na een uitbarsting van de Vesuvius", date: "1874 - 1879", note: "tourists on hardened lava"}   # LoC via Chrome
     - {file: "web:rijks:200747536", image: "https://iiif.micr.io/gnGrw/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200747536", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Fotoreproductie van een prent van mensen die de Vesuvius beklimmen", date: "1874 - 1879", note: "climbing Vesuvius"}   # LoC via Chrome
+    - file: "curid:34835238"
+    - file: "curid:34835237"
+    - file: "curid:34835265"
+    - file: "curid:36575133"
+    - file: "curid:36575169"
+    - file: "curid:36575088"
+    - file: "curid:36575262"
+    - file: "curid:43950485"
 - id: fiorelli
   title: The Shapes in the Ash
   narration: >
@@ -194,6 +279,16 @@ scenes:
   candidates: ["Giuseppe Fiorelli", "Pompeii plaster casts photograph 19th century", "Pompeii dog cast"]
   images:
     - {file: "web:rijks:200710954", image: "https://iiif.micr.io/Telqe/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200710954", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "The ruins of Pompeii : a series of eighteen photographic views", date: "1867", note: "Victorian photo album of Pompeii"}   # LoC via Chrome
+    - file: "curid:134785110"
+    - file: "curid:69599582"
+    - file: "curid:21992705"
+    - file: "curid:141861559"
+    - file: "curid:60504166"
+    - file: "curid:27485343"
+    - file: "curid:80953189"
+    - file: "curid:80953211"
+    - file: "curid:57028880"
+    - file: "curid:131579215"
 - id: volcano
   chapter: Chapter 4
   title: The Volcano Is Still Awake
@@ -211,6 +306,12 @@ scenes:
     - {file: "web:rijks:200143810", image: "https://iiif.micr.io/htJqk/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200143810", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Vesuvius met kabelspoorbaan", date: "1880 - 1881", note: "the funicular up Vesuvius (1880) - tourism"}   # LoC via Chrome
     - {file: "web:rijks:200824017", image: "https://iiif.micr.io/HNsVB/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200824017", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Tandradbaan op de Vesuvius", date: "1880 - c. 1890", note: "Vesuvius railway"}   # LoC via Chrome
     - {file: "web:rijks:200384946", image: "https://iiif.micr.io/KeBEx/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200384946", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Keizer Wilhelm op den Vesuvius", date: "1896-04-12", note: "Kaiser Wilhelm II on Vesuvius, 1896"}   # LoC via Chrome
+    - file: "curid:43716156"
+    - file: "curid:43715568"
+    - file: "curid:53201509"
+    - file: "curid:103122720"
+    - file: "curid:85385411"
+    - file: "curid:159124620"
 - id: today
   title: Still Digging
   narration: >
@@ -223,6 +324,13 @@ scenes:
   candidates: ["Pompeii excavation", "Vesuvius from Naples", "Pompeii street Vesuvius"]
   images:
     - {file: "web:rijks:200718236", image: "https://iiif.micr.io/spbWQ/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200718236", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Pompeii, past and present", date: "1895", note: "Victorian guidebook"}   # LoC via Chrome
+    - file: "curid:81911683"
+    - file: "europeana:2024914/photography_ProvidedCHO_Ajuntament_de_Girona_346469"
+    - file: "europeana:2024914/photography_ProvidedCHO_Ajuntament_de_Girona_346473"
+    - file: "curid:33048343"
+    - file: "curid:65880065"
+    - file: "curid:113274940"
+    - file: "curid:79496967"
 - id: closing
   narration: >
     Pompeii is a warning, and it is also a gift. It shows us how fast a world can end, and how much of that world can
@@ -230,6 +338,10 @@ scenes:
     archives.
   candidates: ["Pompeii ruins sunset Vesuvius", "Pompeii panorama photograph"]
   images:
+    - file: "curid:97355377"
+    - file: "curid:97459942"
+    - file: "curid:85539293"
+    - file: "curid:53769884"
 thumbnail:
   scene: surge
   big: "POMPEII"
