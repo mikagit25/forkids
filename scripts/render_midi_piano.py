@@ -38,8 +38,12 @@ BAROQUE = ("BachJS", "HandelGF", "ScarlattiD", "CouperinF", "RameauJP", "Teleman
 
 
 def scores():
-    rows = list(csv.DictReader(open(INDEX, encoding="utf-8-sig")))
-    return [r for r in rows if "ShareAlike" not in r["license"] and (MUSIC / f"{r['file_base']}.mid").exists()]
+    rows = []
+    for f in sorted(MUSIC.glob("_licenses*.csv")):      # all score batches (30.11.2026: was batch4 only)
+        rows += list(csv.DictReader(open(f, encoding="utf-8-sig")))
+    bad = ("ShareAlike", "NonCommercial", "NoDeriv")
+    return [r for r in rows if r.get("file_base") and not any(b in r.get("license", "") for b in bad)
+            and (MUSIC / f"{r['file_base']}.mid").exists()]
 
 
 def notes_from_midi(path: Path):
