@@ -1,1 +1,2 @@
 - 2026-11-30 smallpox: old PUBLIC video https://youtu.be/2qIAfSY0b3Q (premiered 25.11, 14 views, fast bf_emma voice) set PRIVATE on owner's request 30.11; re-render with channel voice uploaded for 2026-12-04 18:00.
+- 2026-11-30 plague: PUBLIC https://youtu.be/XsX93rMdBn4 played without sound after its 30.11 premiere (file had full mono 24 kHz audio); set private on owner's request, same render remuxed to stereo 48 kHz uploaded PUBLIC.
