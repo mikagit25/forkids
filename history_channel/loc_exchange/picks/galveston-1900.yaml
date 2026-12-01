@@ -1,7 +1,8 @@
 # galveston-1900 picks - Chrome session 2026-12-01, Library of Congress P&P. scene: tbd. Stereographs & photos 1900 (pre-1930), Bain 1915.
+# 1.12 assigned by Claude Code. EXCLUDED: #23 (bodies visible on the wagon - checked by eye), #24 (cremation of bodies; preview 404, not usable).
 # Items marked SENSITIVE show burial/cremation of victims - check framing before use (owner: no close-ups of bodies).
 
-- scene: tbd
+- scene: night
   lccn: "2014645198"
   image: "https://tile.loc.gov/storage-services/service/pnp/pga/05800/05845v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -10,7 +11,7 @@
   date: "c1900"
   note: "the storm surge as the public saw it"
 
-- scene: tbd
+- scene: night
   lccn: "98502105"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c20000/3c20300/3c20391v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -19,7 +20,7 @@
   date: "1900"
   note: "during"
 
-- scene: tbd
+- scene: cold-open
   lccn: "2022652511"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45630v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -28,7 +29,7 @@
   date: "1900"
   note: "overview"
 
-- scene: tbd
+- scene: cold-open
   lccn: "2022652639"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45757v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -37,7 +38,7 @@
   date: "1900"
   note: "overview"
 
-- scene: tbd
+- scene: sunday
   lccn: "2004670906"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45754v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -46,7 +47,7 @@
   date: "c1900"
   note: "the swept zone"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652606"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45724v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -55,7 +56,7 @@
   date: "1900"
   note: "wreckage"
 
-- scene: tbd
+- scene: sunday
   lccn: "2002706250"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45731v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -64,7 +65,7 @@
   date: "c1900"
   note: "wreckage"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652580"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45698v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -73,7 +74,7 @@
   date: "1900"
   note: "wreckage"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652490"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45609v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -82,7 +83,7 @@
   date: "1900"
   note: "shelter that held"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652506"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45625v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -91,7 +92,7 @@
   date: "1900"
   note: "churches"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652508"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45627v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -100,7 +101,7 @@
   date: "1900"
   note: "churches"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652487"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45606v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -109,7 +110,7 @@
   date: "1900"
   note: "city hall"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652504"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45623v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -118,7 +119,7 @@
   date: "1900"
   note: "opera house"
 
-- scene: tbd
+- scene: sunday
   lccn: "2022652604"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45722v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -127,7 +128,7 @@
   date: "1900"
   note: "ships thrown inland"
 
-- scene: tbd
+- scene: sunday
   lccn: "2006688497"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a47000/3a47300/3a47306v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -136,7 +137,7 @@
   date: "1900"
   note: "ships"
 
-- scene: tbd
+- scene: sunday
   lccn: "2004680405"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b04000/3b04200/3b04292v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -145,7 +146,7 @@
   date: "1900"
   note: "ships"
 
-- scene: tbd
+- scene: sunday
   lccn: "98503906"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45693v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -154,7 +155,7 @@
   date: "c1900"
   note: "survivors - human scale"
 
-- scene: tbd
+- scene: white-city
   lccn: "00651085"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45752v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -163,7 +164,7 @@
   date: "c1900"
   note: "tents"
 
-- scene: tbd
+- scene: white-city
   lccn: "00651084"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45692v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -172,7 +173,7 @@
   date: "c1900"
   note: "exodus"
 
-- scene: tbd
+- scene: white-city
   lccn: "00651008"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45718v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -181,7 +182,7 @@
   date: "c1900"
   note: "relief"
 
-- scene: tbd
+- scene: white-city
   lccn: "98508945"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45747v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -190,7 +191,7 @@
   date: "c1900"
   note: "recovery"
 
-- scene: tbd
+- scene: white-city
   lccn: "2022652489"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45608v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -199,7 +200,7 @@
   date: "1900"
   note: "recovery"
 
-- scene: tbd
+- scene: dead
   lccn: "2022652601"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45719v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -208,7 +209,7 @@
   date: "1900"
   note: "clearing"
 
-- scene: tbd
+- scene: excluded
   lccn: "98508678"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c20000/3c20900/3c20938v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -217,7 +218,7 @@
   date: "1900"
   note: "burial at sea - SENSITIVE (no bodies visible? check before use)"
 
-- scene: tbd
+- scene: excluded
   lccn: "2004680407"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b04000/3b04200/3b04290v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -226,7 +227,7 @@
   date: "1900"
   note: "funeral pyres - SENSITIVE, check framing"
 
-- scene: tbd
+- scene: cline-house
   lccn: "2014699675"
   image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19700/19744v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -235,7 +236,7 @@
   date: "1900"
   note: "wreckage"
 
-- scene: tbd
+- scene: cline-house
   lccn: "2014699677"
   image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19700/19746v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -244,7 +245,7 @@
   date: "1900"
   note: "wreckage"
 
-- scene: tbd
+- scene: seawall
   lccn: "2015646656"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a18000/3a18500/3a18529v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -253,7 +254,7 @@
   date: "c1909"
   note: "the seawall"
 
-- scene: tbd
+- scene: test
   lccn: "2014699779"
   image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19800/19848v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -262,7 +263,7 @@
   date: "1915"
   note: "the 1915 storm: the seawall held"
 
-- scene: tbd
+- scene: test
   lccn: "2014699777"
   image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19800/19846v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"

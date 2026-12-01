@@ -1,0 +1,313 @@
+# Status: script v1 (1.12.2026); facts in factcheck.md; images: LoC stereographs/photos 1900 (Chrome picks, No known restrictions) + Commons PD
+# Tone: respectful; no close-ups of the dead; burial barge / pyres only as distant views, checked by eye.
+title: "The Galveston Hurricane of 1900: The Deadliest Disaster in American History"
+subtitle: "A rich island city, a storm nobody named, and the wall Galveston built so it would never happen again"
+slug: galveston-1900
+language: en
+era: [1890, 1916]
+visual_context: "Galveston Texas 1900 hurricane ruins stereograph wreckage seawall"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1900
+  mood: tense
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    On the evening of the eighth of September, 1900, the sea rose over an entire city. By morning, Galveston, the
+    richest city in Texas, was a field of broken wood. Somewhere between six and twelve thousand people were dead. It
+    is still the deadliest natural disaster in the history of the United States. This is the story of the storm, of
+    the people who lived through that night, and of how a city lifted itself out of the sea.
+  candidates: ["Galveston 1900 storm ruins", "Galveston hurricane 1900 wreckage", "Galveston 1900 stereograph"]
+  images:
+    - {file: "loc:2022652511", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45630v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "A ruined city where 8,000 lives went out in the fury of one night, Sept. 8, 1900", date: "1900", note: "overview"}   # LoC via Chrome
+    - {file: "loc:2022652639", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45757v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "General view, showing the storm's work, Galveston", date: "1900", note: "overview"}   # LoC via Chrome
+- id: island
+  chapter: Chapter 1
+  title: The Wall Street of the Southwest
+  narration: >
+    Galveston stands on a long, low island off the coast of Texas, little more than a giant sandbar. In 1900, its
+    highest point was less than nine feet above the sea. But it was a boomtown. Almost thirty eight thousand people lived
+    there, and its income per person was among the highest in the country. Cotton from all over Texas left through its
+    harbour, one of the busiest ports in the nation. Its business street, the Strand, was called the Wall Street of the
+    Southwest. Immigrants arrived there from Europe, and people called it the Ellis Island of the West. There were
+    mansions, a grand opera house, and a long beach on the Gulf.
+  candidates: ["Galveston Texas 1890s", "Strand Galveston 19th century", "Galveston wharf cotton", "Galveston beach bathing 1890s", "Bishop's Palace Galveston"]
+  images:
+    - file: "curid:95257073"
+    - file: "curid:724473"
+    - file: "curid:724502"
+- id: warnings
+  title: A Crazy Idea
+  narration: >
+    The danger was not unknown. In 1875, a hurricane nearly wiped out the Texas port of Indianola, down the coast. It
+    was rebuilt, and in 1886 another storm finished it. Some people in Galveston asked for a seawall. But in 1891, the
+    head of the local Weather Bureau office, Isaac Cline, wrote in the Galveston Daily News that the idea of a
+    hurricane seriously damaging the city was, in his words, an absurd delusion. No wall was built. Builders even cut down sand dunes along the shore to
+    fill low ground in the town. The island's only natural barrier was carted away.
+  candidates: ["Indianola Texas 1875 hurricane", "Isaac Cline", "Galveston Weather Bureau 1900", "Galveston beach 1890s"]
+  images:
+    - file: "curid:184951423"
+    - file: "curid:171072387"
+    - file: "curid:175543044"
+- id: cline
+  title: Isaac Cline
+  narration: >
+    Isaac Cline was thirty eight. He was a careful scientist and a doctor of medicine, who taught at the local medical
+    college and Sunday school at his church. He lived with his wife, Cora, and three daughters in a strong house near
+    the beach, built to stand up to storms. His younger brother Joseph worked with him at the weather office. Cora was
+    pregnant with their fourth child.
+  candidates: ["Isaac Cline meteorologist", "Weather Bureau 1900 office instruments", "Galveston house 1890s"]
+  images:
+    - file: "curid:23200241"
+    - file: "curid:170513812"
+- id: cuba
+  title: The Warnings from Havana
+  narration: >
+    At the end of August, a tropical storm crossed the Caribbean. It passed over Hispaniola and Cuba. In Havana, the
+    Jesuit observatory at the Colegio de Belén was one of the best weather stations in the world. Its director watched a
+    red sky and high clouds moving north, and judged that the storm was heading for the Gulf of Mexico and the coast of
+    Texas. But the head of the United States Weather Bureau, Willis Moore, had blocked Cuban weather reports from the
+    American telegraph system, after the war with Spain two years earlier. His forecasters expected the storm to turn
+    north over Florida and run up the Atlantic coast. Warnings went up from Florida to the Carolinas. In the warm water
+    of the Gulf, the storm grew into a great hurricane.
+  candidates: ["Belen observatory Havana", "Havana 1900", "Weather Bureau 1900 map", "Willis Moore Weather Bureau"]
+  images:
+    - file: "curid:170637939"
+    - file: "curid:170637938"
+    - file: "curid:170637941"
+    - file: "curid:170637942"
+    - file: "curid:170637945"
+- id: morning
+  chapter: Chapter 2
+  title: Saturday Morning
+  narration: >
+    On the morning of Saturday the eighth of September, the sky over Galveston was only partly cloudy. But long, heavy
+    swells kept rolling in from the Gulf. The weather seemed unremarkable, and rain clouds that came in by mid-morning
+    worried almost no one. Very few people crossed the bridges to the mainland. Isaac Cline later wrote that he drove along the beach warning people to go
+    to higher ground. No other witness ever confirmed that ride, and historians doubt it. But around noon, he did raise
+    a hurricane warning without waiting for permission from Washington.
+  candidates: ["Galveston beach bathhouse 1900", "Galveston street 1900 flood", "Galveston 1900 before storm"]
+  images:
+    - file: "curid:172451270"
+    - file: "curid:170513816"
+- id: train
+  title: The Last Train
+  narration: >
+    The sea was already cutting the island off. A train from Houston found its tracks washed out and crawled the last
+    miles through debris. On the Bolivar Peninsula, across the bay, ninety five passengers from Beaumont waited for a
+    ferry that could not dock in the heavy sea. When their train tried to go back, the water blocked the way. Ten of
+    them walked to the Point Bolivar lighthouse, where nearly two hundred local people were already sheltering. The
+    eighty five who stayed with the train were drowned when the water rose over the cars. Everyone inside the
+    lighthouse survived.
+  candidates: ["Point Bolivar lighthouse", "Galveston train 1900 wreck", "Bolivar Peninsula 1900"]
+  images:
+    - file: "curid:96347151"
+    - file: "curid:108923494"
+- id: night
+  title: The Night
+  narration: >
+    The water rose steadily all afternoon. Just after six in the evening, the weather office measured
+    winds of a hundred miles an hour, and then the instrument was blown off the roof. The real winds were stronger:
+    people saw bricks, slates and heavy timbers flying through the air. At about half past seven, witnesses said the water
+    rose four feet in a few seconds. A storm surge more than fifteen feet high swept over the whole island. Houses
+    lifted off their foundations, broke apart, and became battering rams that smashed the houses behind them. In the
+    weather office, the observer John Blagden stayed at his post, reading the barometer every five minutes. His
+    lowest reading was the lowest ever recorded in the country at that time.
+  candidates: ["Galveston 1900 storm illustration", "Galveston's awful calamity", "hurricane 1900 illustration", "During the storm Galveston"]
+  images:
+    - {file: "loc:2014645198", image: "https://tile.loc.gov/storage-services/service/pnp/pga/05800/05845v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston's awful calamity - Gulf tidal wave, September 8th 1900 (print)", date: "c1900", note: "the storm surge as the public saw it"}   # LoC via Chrome
+    - {file: "loc:98502105", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c20000/3c20300/3c20391v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "During the storm", date: "1900", note: "during"}   # LoC via Chrome
+    - {file: "curid:171866329"}
+- id: cline-house
+  title: The House by the Beach
+  narration: >
+    About fifty people took shelter in Isaac Cline's house, one of the strongest buildings near the beach. That
+    night, battered by the waves and the wreckage they carried, it collapsed. Thirty two of the people inside died.
+    Cora Cline was one of them. Isaac was nearly drowned, but he survived and saved his youngest daughter, six year old
+    Esther. His brother Joseph saved the two older girls, twelve year old Allie May and eleven year old Rosemary. Their
+    mother never knew that her children had lived.
+  candidates: ["Galveston 1900 ruins houses", "Galveston wreckage 1900 debris", "Avenue Galveston ruins 1900"]
+  images:
+    - {file: "loc:2014699675", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19700/19744v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston 1900 - 18th and N Sts. (Bain)", date: "1900", note: "wreckage"}   # LoC via Chrome
+    - {file: "loc:2014699677", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19700/19746v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston 1900 - Tremont St. & Ave. P (Bain)", date: "1900", note: "wreckage"}   # LoC via Chrome
+- id: orphans
+  title: Queen of the Waves
+  narration: >
+    Near the beach stood Saint Mary's Orphan Asylum, run by the Sisters of Charity of the Incarnate Word.
+    That night ninety three children and ten sisters were inside. As the water came up, the sisters moved everyone into
+    the newer girls' dormitory and had the children sing a hymn, Queen of the Waves, again and again, to calm
+    them. When it was clear the building would fall, each sister tied herself with clothesline to six or eight children,
+    so that they would not be separated. The building collapsed. Only three children survived. None of the sisters did.
+    A hundred years later, the sisters sang Queen of the Waves again at a memorial for the ten sisters and ninety
+    children who died that night.
+  candidates: ["St Mary's Orphan Asylum Galveston", "Sisters of Charity of the Incarnate Word", "Ursuline Academy Galveston 1900", "Galveston church ruins 1900"]
+  images:
+- id: sunday
+  chapter: Chapter 3
+  title: Sunday Morning
+  narration: >
+    On Sunday morning the water went down, and the survivors walked out into a city that was no longer there. A wall of
+    wreckage about three miles long and thirty feet high lay across the island. Beyond it, along the Gulf, a strip of
+    nearly two thousand acres was swept completely bare. About thirty six hundred homes were destroyed, and every home
+    in the city was damaged. Of thirty nine churches, twenty five were gone. Ships had been thrown
+    across railway bridges and onto dry land. People wandered through the ruins looking for the place where their home
+    had stood.
+  candidates: ["Galveston 1900 ruins general view", "Galveston 1900 swept clean", "steamer Roma Galveston", "Galveston 1900 church ruins", "Galveston city hall ruins 1900"]
+  images:
+    - {file: "loc:2004670906", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45754v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Looking toward the gulf, showing space swept clean by the storm", date: "c1900", note: "the swept zone"}   # LoC via Chrome
+    - {file: "loc:2022652606", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45724v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The storm demon's fury - a fairy city wrecked in a single night - Ave. O and 19th St.", date: "1900", note: "wreckage"}   # LoC via Chrome
+    - {file: "loc:2002706250", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45731v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Looking up 22d St. from Avenue T, ruins of Galveston", date: "c1900", note: "wreckage"}   # LoC via Chrome
+    - {file: "loc:2022652580", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45698v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Houses turned over by storm, Ave. M", date: "1900", note: "wreckage"}   # LoC via Chrome
+    - {file: "loc:2022652490", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45609v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The Ursuline Academy, where many were saved from the fury of the storm", date: "1900", note: "shelter that held"}   # LoC via Chrome
+    - {file: "loc:2022652506", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45625v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "As the hurricane left it - the Catholic Cathedral of Galveston", date: "1900", note: "churches"}   # LoC via Chrome
+    - {file: "loc:2022652508", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45627v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Patrick's Church on 34th St., destroyed by storm", date: "1900", note: "churches"}   # LoC via Chrome
+    - {file: "loc:2022652487", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45606v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Ruins of Galveston's city hall", date: "1900", note: "city hall"}   # LoC via Chrome
+    - {file: "loc:2022652504", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45623v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "All that is left of the Grand Opera House", date: "1900", note: "opera house"}   # LoC via Chrome
+    - {file: "loc:2022652604", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45722v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The stranded steamer 'Roma' driven by the storm over three railway bridges", date: "1900", note: "ships thrown inland"}   # LoC via Chrome
+    - {file: "loc:2006688497", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a47000/3a47300/3a47306v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Wreckage of Spanish steamer at 20th St. wharf after the storm", date: "1900", note: "ships"}   # LoC via Chrome
+    - {file: "loc:2004680405", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b04000/3b04200/3b04292v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Wrecked schooners at 23rd St. after the storm", date: "1900", note: "ships"}   # LoC via Chrome
+    - {file: "loc:98503906", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45693v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Trying to find where their home stood", date: "c1900", note: "survivors - human scale"}   # LoC via Chrome
+    - {file: "curid:1823752"}
+    - {file: "curid:1823466"}
+    - {file: "curid:1823484"}
+- id: message
+  title: The City Is in Ruins
+  narration: >
+    No one on the mainland knew. The bridges and telegraph lines were gone. On Sunday morning one of the few ships to survive,
+    the Pherabe, carried a group of messengers across the bay to the mainland. Early on Monday they reached a working
+    telegraph in Houston. Their message went to the Governor of Texas and to President McKinley. I have been
+    deputized by the mayor and the citizens' committee of Galveston, it said, to inform you that the city of
+    Galveston is in ruins. They guessed that five hundred people were dead. At first, even that number was thought to
+    be an exaggeration.
+  candidates: ["Galveston 1900 newspaper", "Houston 1900 telegraph", "President McKinley 1900"]
+  images:
+    - file: "curid:170513818"
+    - file: "curid:170513825"
+- id: dead
+  title: Too Many to Bury
+  narration: >
+    The truth was far worse. Perhaps one person in five on the island had died. There were too many dead to bury, and in
+    the heat there was no time. Gangs of men, many of them Black men forced into the work at gunpoint, loaded the bodies
+    onto barges, and about seven hundred were buried at sea. But the currents carried many back onto the beaches. So for
+    weeks afterwards, funeral pyres burned on the beaches and in the ruins, day and night. Many families never learned
+    what had happened to the people they loved.
+  candidates: ["Galveston 1900 burial at sea wharf", "Galveston 1900 funeral pyre", "Galveston 1900 recovery workers"]
+  images:
+    - {file: "loc:2022652601", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45719v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Where the storm-driven wave swept over Galveston - workers removing wreckage", date: "1900", note: "clearing"}   # LoC via Chrome
+- id: white-city
+  title: The White City on the Beach
+  narration: >
+    About ten thousand people had lost their homes. Thousands lived in rows of white army tents along the shore, and
+    people began to call it the White City on the Beach. Others built shacks from storm lumber pulled out of the
+    wreckage. Water was the most urgent problem: salt water had flooded every cistern in the city. Clara Barton, the
+    seventy eight year old founder of the American Red Cross, arrived with a small team. It was the last disaster she
+    worked on. Money poured in from across the country and from abroad. Within three weeks, cotton was being shipped
+    from the port again.
+  candidates: ["Galveston 1900 tents shelter", "Clara Barton Galveston 1900", "Galveston 1900 relief commissary", "Galveston 1900 people leaving"]
+  images:
+    - {file: "loc:00651085", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45752v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Shelter for the homeless", date: "c1900", note: "tents"}   # LoC via Chrome
+    - {file: "loc:00651084", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45692v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "People leaving city after flood", date: "c1900", note: "exodus"}   # LoC via Chrome
+    - {file: "loc:00651008", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45718v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston flood, Sept. 1900 - Commissary Dept.", date: "c1900", note: "relief"}   # LoC via Chrome
+    - {file: "loc:98508945", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45747v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Merchants drying goods after flood", date: "c1900", note: "recovery"}   # LoC via Chrome
+    - {file: "loc:2022652489", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45608v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The water works repaired in a rush to save the city", date: "1900", note: "recovery"}   # LoC via Chrome
+    - {file: "curid:31401354"}
+    - {file: "curid:67540680"}
+- id: seawall
+  chapter: Chapter 4
+  title: The Wall
+  narration: >
+    Galveston decided not to leave, but to fight the sea. Three engineers, Alfred Noble, Henry Martyn Robert and
+    H. C. Ripley, proposed a solid concrete wall along the Gulf. In 1902, the voters approved the bonds by three
+    thousand and eighty five votes to twenty one. The first three miles of the Galveston Seawall, seventeen feet high and
+    sixteen feet thick at the base, were finished in July 1904. Over the following decades it grew to more than ten
+    miles long.
+  candidates: ["Galveston seawall construction", "Galveston sea wall 1904", "new sea-wall of Galveston", "Galveston seawall 1900s postcard"]
+  images:
+    - {file: "loc:2015646656", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a18000/3a18500/3a18529v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The new sea-wall of Galveston - a precaution against a repetition of the disaster", date: "c1909", note: "the seawall"}   # LoC via Chrome
+    - {file: "curid:67884833"}
+    - {file: "curid:66694383"}
+    - {file: "curid:17425957"}
+    - {file: "curid:95257075"}
+    - {file: "curid:95257077"}
+    - {file: "curid:95257080"}
+- id: raising
+  title: Lifting a City
+  narration: >
+    Then they did something even bolder. They raised the city itself. Dredges pumped about fifteen million cubic yards of
+    sand from the shipping channel through pipes laid across the streets, and filled the town from underneath, by as
+    much as seventeen feet near the wall. More than two thousand buildings were lifted, and sand was pumped in beneath
+    them, among them Saint Patrick's Church, which weighed three thousand tons. Whole neighbourhoods lived for years in
+    the middle of a building site. By 1911, about five hundred city blocks had been raised.
+  candidates: ["Galveston grade raising", "Galveston raising buildings 1900s", "St Patrick church Galveston raised", "Galveston dredge sand fill"]
+  images:
+    - file: "curid:95257071"
+- id: test
+  title: The Test of 1915
+  narration: >
+    In August 1915, another powerful hurricane came almost the same way. The waves tore granite blocks of twenty tons
+    from the stones in front of the wall and threw them into the streets, and houses outside its shelter were
+    destroyed. Fifty three people died on the island. That was fifty three too many, but it was not eight thousand. The
+    seawall had held.
+  candidates: ["Galveston storm 1915", "Galveston 1915 hurricane bath houses", "Galveston 1915 seawall damage"]
+  images:
+    - {file: "loc:2014699779", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19800/19848v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston storm 1915 - wrecked bath houses on Boulevard", date: "1915", note: "the 1915 storm: the seawall held"}   # LoC via Chrome
+    - {file: "loc:2014699777", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/19800/19846v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "After Galveston storm 1915 - Pier 19", date: "1915", note: "1915 storm"}   # LoC via Chrome
+    - {file: "curid:35325159"}
+- id: houston
+  title: Houston Rises
+  narration: >
+    The wall saved the city, but not its old future. Investors no longer trusted an island in the path of hurricanes.
+    In January 1901 oil gushed out of the ground at Spindletop, near Beaumont, and the money of Texas moved inland. A
+    ship channel was dug to Houston and opened in 1914. Houston became one of the great cities of America, and Galveston
+    never again became the capital of Texas trade. Its new city government by commission, created to rebuild after
+    the storm, was copied by about five hundred American cities.
+  candidates: ["Spindletop 1901 gusher", "Houston ship channel 1914", "Houston 1900s street", "Galveston 1900s rebuilt"]
+  images:
+    - file: "curid:3425193"
+    - file: "curid:67794887"
+    - file: "curid:10082991"
+    - file: "curid:66750882"
+- id: today
+  title: Storms with Names
+  narration: >
+    In 1900, hurricanes had no names, no satellites watched them, and a forecaster's warning travelled by telegraph and
+    flags. Isaac Cline moved to New Orleans and spent the rest of his long life studying floods and storms. Today
+    hurricanes are tracked from space for days before they reach land, and whole cities are evacuated ahead of them.
+    The wall still stands, and on its top runs a road and a long walk beside the sea. Along it, a memorial
+    remembers the people of 1900, and the night when the Gulf of Mexico came into the streets of Galveston.
+  candidates: ["Galveston seawall today", "1900 Storm memorial Galveston", "hurricane satellite image Gulf of Mexico", "Galveston Strand today"]
+  images:
+    - file: "curid:33638294"
+    - file: "curid:24184568"
+    - file: "curid:95257078"
+thumbnail:
+  scene: sunday
+  big: "GALVESTON 1900"
+  small: "THE DEADLIEST STORM IN AMERICAN HISTORY"
+tags:
+- Galveston hurricane
+- 1900 Galveston hurricane
+- Great Storm of 1900
+- Galveston
+- Texas history
+- Isaac Cline
+- Isaac's Storm
+- deadliest natural disaster
+- hurricane history
+- Galveston Seawall
+- grade raising
+- Clara Barton
+- St. Mary's Orphan Asylum
+- storm surge
+- history documentary
+- archive photos
+references:
+- 'Wikipedia: 1900 Galveston hurricane; Isaac Cline; Galveston Seawall; Galveston, Texas; 1915 Galveston hurricane; Houston Ship Channel; History of tropical cyclone naming'
+- 'Library of Congress, Prints and Photographs: stereographs and photographs of Galveston, 1900 (No known restrictions)'

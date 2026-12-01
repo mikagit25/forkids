@@ -310,3 +310,13 @@ Rights as always: PD / CC0 / CC BY / "No known restrictions" only; newspapers �
 - `press`: Illustrated Police News / Penny Illustrated / Punch / Puck pages Sept–Nov 1888 that show crowds, police, newsboys, maps — not bodies.
 - `east-end` / `doss`: lodging-house interiors 1880s–1900s, Salvation Army shelters, Whitechapel market, Jewish East End (Petticoat Lane, synagogues) — LoC, Wellcome, BL (PD).
 **malaria** (`episodes/malaria/episode.yaml`, 19 scenes, 56 Wellcome images): still missing `war` (WWII US Army malaria posters, "Private Snafu" stills — US govt PD), `ddt` / `silent-spring` (DDT spraying 1940s–50s NARA, Rachel Carson PD photo), `project-523` / `artemisinin` (Artemisia annua botanical plates PD), `panama` (Culebra Cut, French canal 1880s), `bad-air` (Roman Campagna / Pontine Marshes paintings & photos pre-1930).
+
+### Request 1.12 late night — galveston-1900 (script written; 28 LoC picks imported, thanks!; put `scene:` directly)
+**galveston-1900** (`episodes/galveston-1900/episode.yaml`, 19 scenes, 68 images, need ~140). **No bodies** — #23 (burial wagon, 3c20938) excluded after checking: bodies visible on the wagon. Pyres also excluded.
+- `island`: Galveston before the storm 1880s–1899 — the Strand, wharves with cotton bales, Tremont Hotel, Grand Opera House, Bishop's Palace, Beach Hotel, bathhouses/beach, streetcars (Detroit Publishing / LoC / Rosenberg PD).
+- `orphans` (0 images): St. Mary's Orphan Asylum (Galveston, before 1900), Sisters of Charity of the Incarnate Word 1890s, the beach west of town; any 1900 memorial print — no bodies.
+- `cline` / `morning`: Isaac Cline & Joseph Cline photos, the Levy Building weather office, Weather Bureau storm-warning flags / signal tower c. 1900.
+- `train` / `message`: Bolivar Peninsula 1900, Galveston bay bridges 1890s–1900 (and wrecked bridges after), Houston 1900 street / telegraph office, Texas City 1900.
+- `dead` (only 1): distant views of clearing parties, debris lines, wagons with timber — workers, NOT bodies.
+- `raising` (only 1): grade raising 1903–1911 — buildings on stilts, sand-fill pipes, dredges (LoC Detroit Publishing has several), St. Patrick's Church being raised.
+- `houston` / `today`: Houston Ship Channel opening 1914, Spindletop 1901–1903 derricks; 1900 Storm Memorial on the Seawall (CC BY), Galveston Seawall today (CC BY).
