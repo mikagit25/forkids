@@ -3,7 +3,7 @@
 # NOT included: NLM portraits of Walter Freeman (101415440/44/45/47/49) and Egas Moniz (101423966/68, 101450950) are 'may be under copyright' -
 #   server: check Wikimedia Commons for PD portraits (Moniz Nobel 1949). Also excluded: Daily Oklahoman 1946 mental-hospital series (copyright).
 
-- scene: tbd
+- scene: asylums
   source: nlm
   id: '101393358'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101393358-img
@@ -13,7 +13,7 @@
   date: '1784'
   note: "18th-c. image of a 'madman' in restraints - how madness was seen"
 
-- scene: tbd
+- scene: asylums
   source: nlm
   id: '101436547'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101436547-img
@@ -23,17 +23,17 @@
   date: '1838'
   note: "chained patient in Bedlam - the old 'treatment'"
 
-- scene: tbd
-  source: nlm
-  id: '101436545'
-  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101436545-img
-  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101436545-img
-  rights: The National Library of Medicine believes this item to be in the public domain.
-  title: "Idiot (Esquirol, Paris)"
-  date: '1838'
-  note: "early psychiatric illustration"
-
-- scene: tbd
+# EXCLUDED (offensive title, restrained patient) -> not used
+# - scene: tbd
+#   source: nlm
+#   id: '101436545'
+#   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101436545-img
+#   page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101436545-img
+#   rights: The National Library of Medicine believes this item to be in the public domain.
+#   title: "Idiot (Esquirol, Paris)"
+#   date: '1838'
+#   note: "early psychiatric illustration"
+- scene: asylums
   source: nlm
   id: '101394076'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101394076-img
@@ -43,7 +43,7 @@
   date: '18th c.'
   note: "Bedlam as spectacle"
 
-- scene: tbd
+- scene: asylums
   source: nlm
   id: '101403701'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101403701-img
@@ -53,7 +53,7 @@
   date: '182-?'
   note: "the asylum era begins"
 
-- scene: tbd
+- scene: asylums
   source: nlm
   id: '101403849'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101403849-img
@@ -63,7 +63,7 @@
   date: '184-?'
   note: "asylum architecture"
 
-- scene: tbd
+- scene: asylums
   source: nlm
   id: '101403960'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101403960-img
@@ -73,7 +73,7 @@
   date: '1850?'
   note: "Kirkbride-style asylum"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101404056'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101404056-img
@@ -83,7 +83,7 @@
   date: '185-?'
   note: "giant state asylums"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101395462'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101395462-img
@@ -93,7 +93,7 @@
   date: '19th c.'
   note: "asylum"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101448957'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448957-img
@@ -103,7 +103,7 @@
   date: '19th c.'
   note: "Blackwell's Island (Nellie Bly, 1887)"
 
-- scene: tbd
+- scene: asylums
   source: nlm
   id: '101404615'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101404615-img
@@ -113,7 +113,7 @@
   date: '19th c.'
   note: "European asylums - for UK viewers"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101435140'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435140-img
@@ -123,7 +123,7 @@
   date: '1865-12-02'
   note: "lunatics' ball"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101447911'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447911-img
@@ -133,7 +133,7 @@
   date: '19th c.'
   note: "asylum life"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101435729'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435729-img
@@ -143,7 +143,7 @@
   date: '1869'
   note: "asylum"
 
-- scene: tbd
+- scene: asylums
   source: nlm
   id: '101395421'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101395421-img
@@ -153,7 +153,7 @@
   date: '1874-02-28'
   note: "asylum"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101449066'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101449066-img
@@ -163,7 +163,7 @@
   date: '1888'
   note: "overcrowded state hospitals"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101424980'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101424980-img
@@ -173,7 +173,7 @@
   date: '1900-1901?'
   note: "ward interior - why doctors were desperate for a 'cure'"
 
-- scene: tbd
+- scene: freeman
   source: nlm
   id: '101447512'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447512-img
@@ -183,7 +183,7 @@
   date: '1910?'
   note: "St. Elizabeths - where Walter Freeman worked as lab director"
 
-- scene: tbd
+- scene: frontal
   source: nlm
   id: '101397236'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101397236-img
@@ -193,7 +193,7 @@
   date: '1918'
   note: "WWI shell-shock / mental casualties"
 
-- scene: tbd
+- scene: peak
   source: nlm
   id: '101401622'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101401622-img
@@ -203,7 +203,7 @@
   date: '1940s'
   note: "WWII mental patients - the post-war surge in lobotomies"
 
-- scene: tbd
+- scene: crowded
   source: nlm
   id: '101447508'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447508-img
@@ -215,7 +215,7 @@
 
 # --- added 2026-12-01 (Chrome): Wellcome 'stone of folly' images for the cold open (pdm) ---
 
-- scene: tbd
+- scene: cold-open
   source: wellcome
   id: V0017593
   image: "https://iiif.wellcomecollection.org/image/V0017593/full/max/0/default.jpg"
@@ -225,7 +225,7 @@
   date: "ca. 1561"
   note: "cold open idea: 500 years of cutting the head to cure madness"
 
-- scene: tbd
+- scene: asylums
   source: wellcome
   id: V0011992
   image: "https://iiif.wellcomecollection.org/image/V0011992/full/max/0/default.jpg"
@@ -235,7 +235,7 @@
   date: "1663"
   note: "old idea of fixing the head"
 
-- scene: tbd
+- scene: asylums
   source: wellcome
   id: V0011658
   image: "https://iiif.wellcomecollection.org/image/V0011658/full/max/0/default.jpg"

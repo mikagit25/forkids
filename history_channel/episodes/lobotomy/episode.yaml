@@ -1,0 +1,320 @@
+# Status: script v1 (1.12.2026); facts in factcheck.md; images: NLM via Chrome (picks/lobotomy.yaml, inbox/other) + Commons/LoC (PD only)
+# Tone: respectful to patients, no graphic detail, no photos of the operation (none PD anyway).
+title: "The Lobotomy: The Operation That Won a Nobel Prize"
+subtitle: "How doctors desperate to empty the asylums cut into the brain, and why the world turned against them"
+slug: lobotomy
+language: en
+era: [1700, 1975]
+visual_context: "lunatic asylum psychiatric hospital 19th century 1940s mental patients ward neurology"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1949
+  mood: somber
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    In 1949, the Nobel Prize in Medicine went to a Portuguese doctor for an operation on the human brain. That same
+    year, more than five thousand Americans had it. Within a few decades, the operation had become a symbol of
+    everything that can go wrong in medicine. Its name was the lobotomy.
+  candidates: ["psychiatric hospital ward 1940s", "lunatic asylum 19th century", "Egas Moniz portrait", "Nobel Prize medal"]
+  images:
+    - {file: "web:wellcome:V0017593", image: "https://iiif.wellcomecollection.org/image/V0017593/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/svksyjnn", rights: "Public Domain Mark (public domain)", title: "A surgeon extracting the stone of folly. Oil painting by Pieter Huys, ca. 1561", date: "ca. 1561", note: "cold open idea: 500 years of cutting the head to cure madness"}   # LoC via Chrome
+- id: asylums
+  chapter: Chapter 1
+  title: The Age of the Asylum
+  narration: >
+    To understand the lobotomy, we have to start with the asylums. For centuries, people with serious mental illness
+    were kept out of sight. In London, the hospital of Bethlem, known as Bedlam, had taken in the mad since the Middle
+    Ages, and for a time visitors paid to look at the patients, as if at a zoo. In the nineteenth century, reformers
+    such as the American Dorothea Dix fought for something better: large, clean hospitals in the countryside, with
+    gardens, fresh air and work. Great buildings went up across America and Europe. In Washington, the Government
+    Hospital for the Insane, later called St Elizabeths, opened in 1855. But the hospitals filled faster than they
+    could be built. By the twentieth century, they were overcrowded, understaffed and full of people who had been
+    there for years, with no real treatment and little hope of leaving.
+  candidates: ["Bethlem Hospital Bedlam engraving", "Hogarth Rake's Progress Bedlam", "Dorothea Dix portrait", "Kirkbride asylum 19th century", "St Elizabeths Hospital Washington"]
+  images:
+    - {file: "web:nlm:101393358", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101393358-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101393358-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[The Incurable] - print, W. Humphry, London", date: "1784", note: "18th-c. image of a 'madman' in restraints - how madness was seen"}   # LoC via Chrome
+    - {file: "web:nlm:101436547", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101436547-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101436547-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Aliene enchaine a Bedlam (Esquirol, Paris)", date: "1838", note: "chained patient in Bedlam - the old 'treatment'"}   # LoC via Chrome
+    - {file: "web:nlm:101394076", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101394076-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101394076-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "The Rake's Progress: Scene in Bedlam (Hogarth)", date: "18th c.", note: "Bedlam as spectacle"}   # LoC via Chrome
+    - {file: "web:nlm:101403701", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101403701-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101403701-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "McLean Asylum for the Insane, Somerville, Mass.: general view", date: "182-?", note: "the asylum era begins"}   # LoC via Chrome
+    - {file: "web:nlm:101403849", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101403849-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101403849-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Central Ohio Lunatic Asylum, Columbus", date: "184-?", note: "asylum architecture"}   # LoC via Chrome
+    - {file: "web:nlm:101403960", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101403960-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101403960-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "State Asylum for the Insane, Morristown, N.J.: perspective view", date: "1850?", note: "Kirkbride-style asylum"}   # LoC via Chrome
+    - {file: "web:nlm:101404615", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101404615-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101404615-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "London. County Lunatic Asylum, Colney Hatch: general view", date: "19th c.", note: "European asylums - for UK viewers"}   # LoC via Chrome
+    - {file: "web:nlm:101395421", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101395421-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101395421-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "The State Homeopathic Asylum for the Insane, Middletown, New York", date: "1874-02-28", note: "asylum"}   # LoC via Chrome
+    - {file: "web:wellcome:V0011992", image: "https://iiif.wellcomecollection.org/image/V0011992/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/atvz4dqy", rights: "Public Domain Mark (public domain)", title: "The heads of women are reforged in a workshop; a brutal 'cure' for madness (print 1663)", date: "1663", note: "old idea of fixing the head"}   # LoC via Chrome
+    - {file: "web:wellcome:V0011658", image: "https://iiif.wellcomecollection.org/image/V0011658/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/z2e2ks8b", rights: "Public Domain Mark (public domain)", title: "The heads of women are reforged in a workshop by the sea (print)", date: "1713-1741", note: "old idea of fixing the head"}   # LoC via Chrome
+    - {file: "curid:20039814"}
+    - {file: "curid:69104381"}
+    - {file: "curid:147810674"}
+    - {file: "curid:33864274"}
+- id: crowded
+  title: Hospitals Without Cures
+  narration: >
+    By the middle of the twentieth century, St Elizabeths alone held more than eight thousand patients. In 1955, the
+    United States had about three hundred and forty psychiatric hospital beds for every hundred thousand people. Some
+    patients had schizophrenia, some severe depression, some dementia caused by syphilis. Doctors could feed them, wash them and keep them calm, but they could not cure them.
+    Psychiatry was a profession that felt powerless. And when doctors feel powerless, they are tempted by anything that
+    promises a cure.
+  candidates: ["mental hospital ward 1930s patients", "psychiatric hospital overcrowded 1940s", "state hospital patients dayroom", "nurse psychiatric hospital 1930s"]
+  images:
+    - {file: "web:nlm:101404056", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101404056-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101404056-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "State Lunatic Asylum, Utica, N.Y.: panoramic view", date: "185-?", note: "giant state asylums"}   # LoC via Chrome
+    - {file: "web:nlm:101395462", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101395462-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101395462-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Lunatic Asylum, New York", date: "19th c.", note: "asylum"}   # LoC via Chrome
+    - {file: "web:nlm:101448957", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448957-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448957-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "View of the Lunatic Asylum and Mad House on Blackwell's Island, New York", date: "19th c.", note: "Blackwell's Island (Nellie Bly, 1887)"}   # LoC via Chrome
+    - {file: "web:nlm:101435140", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435140-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435140-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Invalids - Recreation and Entertainment: Dancing by Lunatics", date: "1865-12-02", note: "lunatics' ball"}   # LoC via Chrome
+    - {file: "web:nlm:101447911", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447911-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447911-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Dance in a Madhouse]", date: "19th c.", note: "asylum life"}   # LoC via Chrome
+    - {file: "web:nlm:101435729", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435729-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435729-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Inebriate Asylum, Ward's Island, New York", date: "1869", note: "asylum"}   # LoC via Chrome
+    - {file: "web:nlm:101449066", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101449066-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101449066-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Willard Asylum for the Insane in 1888", date: "1888", note: "overcrowded state hospitals"}   # LoC via Chrome
+    - {file: "web:nlm:101424980", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101424980-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101424980-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Insane Ward]", date: "1900-1901?", note: "ward interior - why doctors were desperate for a 'cure'"}   # LoC via Chrome
+    - {file: "web:nlm:101447508", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447508-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447508-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Nurse monitoring patients in baths], St. Elizabeths, Washington D.C.", date: "1950?", note: "hydrotherapy - the treatments before and alongside lobotomy"}   # LoC via Chrome
+    - {file: "curid:5911498"}
+    - {file: "curid:71162239"}
+- id: heroic
+  title: The Heroic Cures
+  narration: >
+    In the years between the two world wars, a wave of bold new physical treatments swept through psychiatry. In 1917,
+    the Austrian doctor Julius Wagner-Jauregg deliberately infected patients dying of syphilis of the brain with
+    malaria. The high fevers often stopped the disease, though the treatment itself killed about one patient in seven.
+    In 1927 he became the first psychiatrist to win the Nobel Prize. Then came insulin coma: patients were injected
+    with insulin until they fell unconscious, day after day for weeks. Then came drugs that caused convulsions, and in
+    1938, in Rome, Ugo Cerletti and Lucio Bini used electricity instead. Cerletti said the idea came to him when he
+    saw pigs being stunned with electric shocks before slaughter. Each treatment came closer to the brain itself.
+  candidates: ["Julius Wagner-Jauregg", "insulin coma therapy 1930s", "electroconvulsive therapy apparatus Cerletti Bini", "malaria therapy paresis", "Manfred Sakel"]
+  images:
+    - file: "curid:146066821"
+    - file: "curid:7549098"
+    - file: "curid:98220337"
+- id: frontal
+  chapter: Chapter 2
+  title: The Silent Lobes
+  narration: >
+    At the front of the brain lie the frontal lobes. For a long time, scientists called them the silent lobes, because
+    damaging them in animals seemed to change very little. But after the First World War, doctors saw soldiers with
+    wounds to the front of the head whose personalities had changed. In 1935, at an international congress of
+    neurology in London, an American scientist, John Fulton, described two chimpanzees, Becky and Lucy, whose frontal
+    lobes had been removed. Before the operation, Becky threw tantrums when she failed a test. Afterwards, she was
+    calm. Fulton later said that a Portuguese neurologist in the audience stood up and asked whether the same could be
+    done to people. Historians now doubt that this famous story happened as Fulton told it. But the Portuguese
+    neurologist was real.
+  candidates: ["chimpanzee laboratory 1930s Yale", "John Farquhar Fulton", "human brain frontal lobe illustration", "neurology congress London 1935"]
+  images:
+    - {file: "web:nlm:101397236", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101397236-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101397236-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "U.S. Army Base Hospital No. 33, Portsmouth, England: handling insane patient at asylum", date: "1918", note: "WWI shell-shock / mental casualties"}   # LoC via Chrome
+    - {file: "curid:36579545"}
+- id: moniz
+  title: Egas Moniz
+  narration: >
+    His name was António Egas Moniz. He was sixty, a professor in Lisbon, a former politician and diplomat, and
+    already famous for inventing a way to see the blood vessels of the brain on an X-ray. He believed that mental
+    illness was caused by fixed, stuck pathways between brain cells, circuits that kept repeating the same obsessive
+    thoughts. If those connections were cut, he argued, the brain would rebuild itself in a healthier way. There was
+    no real evidence for this idea. But Moniz wanted to try. His hands were crippled by gout, so the operations would
+    be done by a younger colleague, the neurosurgeon Pedro Almeida Lima.
+  candidates: ["Egas Moniz", "Lisbon 1930s", "cerebral angiography Moniz", "University of Lisbon medicine 1930s"]
+  images:
+    - file: "curid:58677779"
+    - file: "curid:67525032"
+- id: first
+  title: Lisbon, November 1935
+  narration: >
+    On the twelfth of November 1935, at the Santa Marta hospital in Lisbon, Lima drilled into the skull of a woman
+    with severe depression and anxiety and injected pure alcohol into the white matter of her frontal lobes, to destroy
+    the fibres there. Moniz declared her cured, although she never left the mental hospital. Over the next three
+    months, they operated on twenty patients, soon using a thin instrument with a wire loop that cut small circles of
+    tissue. Moniz called it a leucotome, and the operation a leucotomy. In March 1936 he published his results: seven
+    patients much improved, seven somewhat improved, six unchanged. The doctor who had sent him the patients disagreed.
+    He said they came back diminished, their personalities degraded.
+  candidates: ["Lisbon hospital 1930s", "surgical instruments neurosurgery 1930s", "Egas Moniz Almeida Lima", "Portugal 1935 hospital"]
+  images:
+- id: freeman
+  chapter: Chapter 3
+  title: Walter Freeman
+  narration: >
+    In America, one man read Moniz's report with great excitement. Walter Freeman was a neurologist in Washington, the
+    grandson of a famous Civil War surgeon. For years he had run the research laboratories of St Elizabeths hospital,
+    searching the brain for a physical cause of madness, and finding nothing. He had met Moniz at
+    the London congress, where their exhibits stood side by side. Now he wrote to him: having your authority, I expect
+    to go ahead. Freeman was not a surgeon, so he worked with a young neurosurgeon, James Watts. On the fourteenth of
+    September 1936, at George Washington University Hospital, they operated on a housewife from Topeka, Kansas, named
+    Alice Hood Hammatt, who suffered from anxiety, insomnia and depression. It was the first lobotomy in the United
+    States.
+  candidates: ["Walter Freeman neurologist", "James W. Watts neurosurgeon", "George Washington University Hospital 1930s", "Washington D.C. 1936"]
+  images:
+    - {file: "web:nlm:101447512", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447512-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447512-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "A chemistry laboratory in St. Elizabeths Hospital's Blackburn Laboratory of Pathology, Washington", date: "1910?", note: "St. Elizabeths - where Walter Freeman worked as lab director"}   # LoC via Chrome
+- id: precision
+  title: The Precision Method
+  narration: >
+    Freeman and Watts gave the operation a new name, lobotomy, and a new technique, which they called the precision
+    method. Through small holes drilled in the skull, Watts cut the fibres with a thin blade. By 1942 they had
+    performed more than two hundred operations and published a book claiming that most of their patients had improved.
+    Freeman was a brilliant speaker and a born showman. Newspapers and magazines wrote about the new operation as a
+    miracle. But even at its best, the operation worked by taking something away. A British psychiatrist who studied three
+    hundred patients said that it reduced the complexity of mental life. Freeman himself called the result a surgically
+    induced childhood.
+  candidates: ["Freeman Watts lobotomy 1941", "neurosurgery operating room 1940s", "newspaper science 1930s brain", "psychiatric patients 1940s"]
+  images:
+    - file: "curid:24641455"
+    - file: "curid:24641458"
+    - file: "curid:36014336"
+- id: rosemary
+  title: Rosemary
+  narration: >
+    One of their patients came from one of the most famous families in America. Rosemary Kennedy was the eldest
+    daughter of Joseph Kennedy, and the sister of a future president. She had learned to sit up and walk later than
+    other children, and as a young woman she had become restless and moody. In November 1941, when she was twenty
+    three, her father arranged a lobotomy, without telling her mother. Freeman and Watts operated while she was awake,
+    and stopped when she could no longer speak clearly. The operation destroyed much of what she had been. She could no
+    longer walk or speak properly. She spent the rest of her long life in care, at a convent home in Wisconsin, and for
+    years her own brothers and sisters did not know where she was. Rosemary died in 2005, at the age of eighty six.
+  candidates: ["Kennedy family 1930s", "Rosemary Kennedy", "St. Coletta Jefferson Wisconsin", "Joseph P. Kennedy 1938"]
+  images:
+    - file: "curid:12806756"
+    - file: "curid:162617949"
+- id: icepick
+  chapter: Chapter 4
+  title: The Ice Pick
+  narration: >
+    Freeman wanted to go further. Most patients lived in state hospitals that had no operating rooms, no surgeons and
+    no money. Freeman believed they were the people who needed the operation most. In Italy, a doctor named Amarro
+    Fiamberti had already reached the frontal lobes through the eye sockets. In 1945, Freeman took an ice pick from his
+    own kitchen and practised the idea on grapefruit and on cadavers. In 1946, in Washington, he
+    performed the first transorbital lobotomy on a woman named Sallie Ellen Ionesco. Instead of anaesthetic, he used an
+    electroshock machine to make the patient unconscious. The whole thing could take less than ten minutes. It needed
+    no surgeon at all.
+  candidates: ["electroshock machine 1940s", "psychiatric hospital 1946", "doctor's office 1940s Washington", "orbitoclast instrument"]
+  images:
+- id: watts
+  title: A Partnership Ends
+  narration: >
+    James Watts was horrified. He was a trained surgeon and believed that no one should operate on the brain outside an
+    operating room, without sterile conditions, and certainly not a neurologist with no surgical training. Freeman had
+    tried the new method on ten patients before he even told his partner. Watts asked him to stop. Freeman refused. By
+    the end of the decade, the partnership was over. Freeman went on alone. He drove from state to state, visiting
+    mental hospitals, demonstrating the operation to their doctors, often for no fee, and taking photographs of his
+    patients. He usually wore no gloves and no mask.
+  candidates: ["state mental hospital 1940s exterior", "American highway 1940s car", "mental hospital doctors 1940s group", "state hospital ward 1950"]
+  images:
+- id: peak
+  title: The Lobotomy Boom
+  narration: >
+    The years after the war were the peak. Between 1940 and 1944, about seven hundred lobotomies were performed in the
+    United States. In 1949 alone, there were more than five thousand. By 1951, almost twenty thousand Americans had
+    been lobotomised, and in the end the total reached about forty thousand. Britain performed some seventeen thousand,
+    and the Scandinavian countries, for their size, even more. Most of the patients were women. Many were not
+    dangerous, only depressed, anxious or difficult. In the 1940s, around one patient in twenty died from the
+    operation. Some went home and returned to work. Many more were left quiet, passive and without initiative, easier
+    to look after, but no longer quite themselves.
+  candidates: ["women psychiatric ward 1940s", "state hospital patients 1949", "mental hospital Sweden 1940s", "psychiatric nurse patients 1950"]
+  images:
+    - {file: "web:nlm:101401622", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101401622-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101401622-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "U.S. Army Darnall General Hospital, Danville, Kentucky: fenced-in playground for mental patients", date: "1940s", note: "WWII mental patients - the post-war surge in lobotomies"}   # LoC via Chrome
+- id: nobel
+  chapter: Chapter 5
+  title: The Prize
+  narration: >
+    In 1949, the Nobel Committee awarded the Prize in Physiology or Medicine to Egas Moniz, for the discovery of the
+    therapeutic value of leucotomy in certain psychoses. He shared it with the Swiss physiologist Walter Hess. By then
+    Moniz was seventy five. Ten years earlier, he had been shot several times by one of his own patients, and survived. He died in 1955. To this day, families of lobotomy patients have asked the
+    Nobel Foundation to take the prize back. It never has. The neuroscientist and Nobel laureate Torsten Wiesel later
+    called it a terrible mistake.
+  candidates: ["Egas Moniz Nobel 1949", "Nobel Prize ceremony Stockholm 1949", "Walter Rudolf Hess", "Egas Moniz wheelchair"]
+  images:
+    - file: "curid:35107932"
+    - file: "curid:36580128"
+- id: doubts
+  title: Voices Against
+  narration: >
+    Not everyone was convinced. Many American neurosurgeons opposed the operation from the start. In 1948, the
+    mathematician Norbert Wiener wrote that lobotomy made the care of patients easier, and added that killing them would
+    make it easier still. In the Soviet Union, psychiatrists studied the reports and were alarmed. In December 1950, the
+    Soviet Union banned the operation as contrary to the principles of humanity. In the West, the change
+    came more slowly, and it came not from a law but from a pill.
+  candidates: ["Norbert Wiener", "Moscow psychiatry 1950", "psychiatric conference 1950", "Soviet hospital 1950"]
+  images:
+    - file: "curid:69276278"
+    - file: "curid:91469026"
+- id: pill
+  title: The Pill That Ended an Era
+  narration: >
+    In December 1950, a French chemist at the company Rhône-Poulenc made a new compound while searching for better
+    sedatives for surgery. It was called chlorpromazine. In January 1952, in Paris, it was given to a twenty four year
+    old man with severe mania. Three weeks later he went home. That year, the psychiatrists Jean Delay and Pierre
+    Deniker tested it on thirty eight psychotic patients, with dramatic results. The drug went on sale in 1953 and soon
+    reached America under the name Thorazine. For the first time, doctors had a medicine that could calm the worst
+    symptoms of psychosis without cutting into the brain. Within a few years, the number of lobotomies fell sharply.
+  candidates: ["chlorpromazine Thorazine 1950s", "pharmaceutical laboratory 1950s France", "Sainte-Anne hospital Paris", "psychiatric patients 1950s medication"]
+  images:
+    - file: "curid:16041923"
+- id: howard
+  title: Howard
+  narration: >
+    Freeman did not stop. In 1960, a twelve year old boy from California named Howard Dully was brought to him
+    by his father and stepmother. Other doctors had found nothing wrong with Howard except an unhappy home. Freeman
+    diagnosed childhood schizophrenia and performed a transorbital lobotomy for two hundred dollars. Howard spent years
+    in institutions, then in prison and on the streets. Decades later he became sober, earned a college degree, and in
+    his fifties went looking for the truth about what had been done to him. In 2005 he told his story on American public
+    radio, and two years later he published a book called My Lobotomy.
+  candidates: ["California 1960 family", "Agnews State Hospital", "San Jose California 1960", "boy 1960 portrait"]
+  images:
+- id: end
+  title: The Last Operation
+  narration: >
+    In February 1967, Walter Freeman performed his last lobotomy. The patient was a woman named Helen Mortensen, and it
+    was her third operation by him. She died of bleeding in the brain, as had perhaps a hundred of his patients before
+    her. He was banned from operating. By then he had performed several thousand lobotomies, perhaps as
+    many as four thousand, in twenty three states. To the end, he believed that lobotomy worked better than the new
+    drugs. He died in 1972. By the end of that decade, the operation had almost disappeared.
+  candidates: ["Walter Freeman 1960s", "psychiatric hospital 1967", "hospital corridor 1960s", "medical records archive"]
+  images:
+- id: legacy
+  title: After the Asylums
+  narration: >
+    The lobotomy left a long shadow. In 1962, Ken Kesey's novel One Flew Over the Cuckoo's Nest made it a symbol of
+    power over helpless people. In 1963, President John F. Kennedy, Rosemary's brother, signed the Community Mental
+    Health Act, which helped move patients out of the great hospitals and into their communities. In 1955 America had
+    three hundred and forty psychiatric beds for every hundred thousand people. Fifty years later it had seventeen.
+    The old asylums emptied. Many of their buildings now stand abandoned. Not everyone who left them found the care that
+    was promised outside.
+  candidates: ["John F. Kennedy signing 1963", "abandoned state hospital", "Kirkbride building abandoned", "deinstitutionalization 1960s"]
+  images:
+- id: today
+  title: What Remains
+  narration: >
+    Brain surgery for mental illness did not vanish completely. Today, in a few centres, very small operations guided
+    by imaging are used for people with severe depression or obsessive compulsive disorder that nothing else has
+    helped, and doctors are testing electrodes that stimulate the brain instead of destroying it. Every one of these
+    patients must give consent, and every operation is watched by ethics committees. Those rules exist partly because
+    of the lobotomy. It is a reminder that doctors can be clever, sincere and wrong at the same time, and that the
+    people who cannot speak for themselves are the ones who most need someone to ask questions. If you enjoyed this
+    journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
+  candidates: ["brain MRI", "neurosurgery modern stereotactic", "hospital ethics committee", "St Elizabeths Hospital today"]
+  images:
+thumbnail:
+  scene: icepick
+  big: "LOBOTOMY"
+  small: "THE NOBEL PRIZE MISTAKE"
+tags:
+- lobotomy
+- Walter Freeman
+- Egas Moniz
+- Nobel Prize 1949
+- ice pick lobotomy
+- transorbital lobotomy
+- Rosemary Kennedy
+- Howard Dully
+- history of psychiatry
+- asylums
+- Bedlam
+- St Elizabeths Hospital
+- chlorpromazine
+- history of medicine
+- history documentary
+- archive photos
+references:
+- 'Wikipedia: Lobotomy; Walter Jackson Freeman II; Egas Moniz; James W. Watts; Rosemary Kennedy; Howard Dully; Insulin shock therapy; Julius Wagner-Jauregg; Electroconvulsive therapy; Chlorpromazine; Psychosurgery; Deinstitutionalisation; Bethlem Royal Hospital; St. Elizabeths Hospital; John Farquhar Fulton'
+- 'Jack El-Hai, The Lobotomist (2004); Howard Dully and Charles Fleming, My Lobotomy (2007)'
+- 'National Library of Medicine, Digital Collections (public domain images)'

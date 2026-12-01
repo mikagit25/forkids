@@ -40,6 +40,7 @@ scenes:
       For a long time the disease had no single name. It was called dental paralysis, infantile spinal paralysis, creeping paralysis, and the paralysis of the morning. In 1789, a British doctor, Michael Underwood, gave the first clinical description. In 1840, the German doctor Jakob Heine wrote the first medical report, and in 1890 the Swedish doctor Karl Oskar Medin was the first to study an epidemic. For a time it was known as Heine–Medin disease.
     candidates: ["Egyptian stele polio","Walter Scott childhood","Michael Underwood diseases of children","infantile paralysis treatise","poliomyelitis spinal cord"]
     images:
+      - {file: "web:nlm:101434140", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101434140-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101434140-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Poliomyelitis Anterior Acuta (photomechanical plate)", note: "second plate of the same series"}   # LoC via Chrome
       - {file: "curid:1650090", match: "Ancient Egyptian paintings and carvings"}   # Egyptian stele of a man with a withered leg, 18th dynasty (CDC PHIL, PD)
       - {file: "curid:24971320", match: "the Scottish novelist Sir Walter Scott"}   # Sir Walter Scott, Henry Raeburn, 1822 (PD)
       - {file: "curid:115966590"}   # infantile paralysis, 1897 (PD)
@@ -89,6 +90,9 @@ scenes:
       From then on, polio returned almost every summer, somewhere in the country.
     candidates: ["Brooklyn 1916","infantile paralysis 1916","quarantine 1916 New York","New York 1916 street children","polio epidemic 1916"]
     images:
+      - {file: "web:nlm:101392842", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101392842-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101392842-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Acute anterior poliomyelitis: keep out of this house (Board of Health quarantine card, San Francisco)", date: "c. 1910", note: "quarantine placard on a family's door - early epidemics, 1910s"}   # LoC via Chrome
+      - {file: "web:nlm:101444408", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444408-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444408-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Quarantine Poliomyelitis (placard)", note: "quarantine notice - the 1916 epidemic era"}   # LoC via Chrome
+      - {file: "web:nlm:101444157", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444157-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444157-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Infantile Paralysis: This Notice is Posted in Compliance with Law", note: "legal quarantine notice for 'infantile paralysis'"}   # LoC via Chrome
       - {file: "curid:7730153", match: "announced an epidemic of infantile paralysis in Brooklyn"}   # Brooklyn Daily Eagle, 1916 (PD)
       - {file: "curid:121971007"}   # The Town Crier, 2 September 1916 (PD)
       - {file: "curid:43430591"}   # orthopaedic illustration, 1916 (no restrictions)
@@ -153,6 +157,8 @@ scenes:
       Some never left. Paul Alexander, from Dallas, caught polio at the age of six in 1952. He lived in an iron lung for seventy-two years. He taught himself a special breathing technique that let him leave the machine for short periods. He finished school from home, earned a law degree from the University of Texas, and represented clients in court. He spent eight years writing a memoir, tapping the keys with a stick held in his mouth. He died in March 2024, at the age of seventy-eight.
     candidates: ["iron lung ward 1950s", "Drinker respirator 1928", "iron lung patient mirror", "Emerson iron lung"]
     images:
+      - {file: "web:nlm:101407761", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101407761-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101407761-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Patient in iron lung] - a nurse and two corpsmen attend a polio patient, US Army", date: "1949", note: "the iron lung - key image of the polio era"}   # LoC via Chrome
+      - {file: "web:nlm:101442594", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442594-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442594-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Sgt. Clarence Stewart demonstrates an iron lung to visitors, Armed Forces Day, Denver", date: "1960", note: "boys touching an iron lung - fear and fascination"}   # LoC via Chrome
       - {file: "curid:95962417"}   # polio patient in an iron lung (National Museum of Health and Medicine, CC BY 2.0)
       - {file: "curid:95961179"}   # boy in an Emerson respirator (NMHM, CC BY 2.0)
       - {file: "curid:66625464"}   # iron lung at the Scots Mission Hospital, 1940 (LoC, PD)
@@ -206,6 +212,8 @@ scenes:
       Many doctors resisted. But her results were hard to argue with. She settled in Minnesota, founded an institute, and slowly her method became the standard treatment. Hydrotherapy pools, braces, crutches and new rehabilitation hospitals followed, built for a generation of children who had to learn to walk again.
     candidates: ["Elizabeth Kenny nurse", "Sister Kenny Institute", "polio hot packs therapy", "polio patient Hubbard tank", "polio braces crutches child"]
     images:
+      - {file: "web:nlm:101403745", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101403745-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101403745-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Poliomyelitis patient in Hubbard Tub] with a physiotherapist", date: "1948", note: "rehabilitation in the 1940s"}   # LoC via Chrome
+      - {file: "web:nlm:101442825", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442825-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442825-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Lowering a poliomyelitis patient into a pool for exercise]", note: "hydrotherapy - Warm Springs style treatment"}   # LoC via Chrome
       - {file: "curid:1305601", match: "Her name was Elizabeth Kenny"}   # Elizabeth Kenny, 1950 (NYWTS, LoC, PD)
       - {file: "curid:53015303", match: "the rural outback of Queensland"}   # Sister Kenny Clinic, Rockhampton Hospital, Queensland, 1939 (PD)
       - {file: "curid:12658491"}   # Sister Elizabeth Kenny, c. 1951 (State Library of Queensland, PD)
@@ -250,6 +258,7 @@ scenes:
       Salk never made money from the vaccine.
     candidates: ["polio pioneers 1954","Thomas Francis Ann Arbor 1955","Salk vaccine 1955 injection children","polio vaccine field trial school","polio vaccination 1955"]
     images:
+      - {file: "web:nlm:101440666", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101440666-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101440666-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Mary Lasker and Dr. Jonas Salk]", date: "1950s", note: "Salk - the vaccine man"}   # LoC via Chrome
       - {file: "curid:183709742"}   # Canada will start trials of polio vaccine, NFB 7 April 1955 (PD)
       - {file: "curid:192154867"}   # White House press release: citations to Dr Jonas Salk, 22 April 1955 (PD)
       - {file: "curid:17102770"}   # Eleanor Roosevelt, Albert Sabin, Jonas Salk and Basil O'Connor, 1958 (PD)
@@ -311,6 +320,7 @@ scenes:
       Polio also changed medicine. It gave us the March of Dimes model of fundraising, modern rehabilitation therapy, the ventilator and the intensive care unit, and the largest field trial ever held.
     candidates: ["polio survivor wheelchair","disability rights protest","polio braces child","rehabilitation 1950s polio","wheelchair 1960s"]
     images:
+      - {file: "web:nlm:101442826", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442826-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442826-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Group of poliomyelitis and arthritic patients on the sun deck", note: "rows of beds on a hospital roof deck"}   # LoC via Chrome
       - {file: "curid:40647230"}   # a victim of infantile paralysis, 1942 (LoC, PD)
       - {file: "curid:40647267"}   # with both arms and legs affected by infantile paralysis, 1942 (LoC, PD)
       - {file: "curid:66153989"}
@@ -331,6 +341,7 @@ scenes:
       Today, wild poliovirus survives in only two countries, Pakistan and Afghanistan.
     candidates: ["polio vaccination Africa", "oral polio vaccine drops child", "polio eradication campaign", "Rotary polio"]
     images:
+      - {file: "web:nlm:101447553", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447553-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447553-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Providing oral polio vaccine to children in Africa]", date: "1982", note: "oral vaccine campaigns - the eradication drive (closing)"}   # LoC via Chrome
       - {file: "curid:4510545"}   # Somali boy receives a polio vaccination, 1993 (PD)
       - {file: "curid:110361"}   # polio vaccination in India, 2002 (PD)
       - {file: "curid:70818195"}   # polio vaccine in the DR Congo, 2007 (PD)
