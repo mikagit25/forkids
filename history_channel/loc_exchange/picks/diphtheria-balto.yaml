@@ -1,0 +1,40 @@
+# diphtheria-balto picks - Chrome session 2026-12-01. Part 1: Wellcome (pdm / cc-by). Nome 1925, Seppala, Kaasen & Balto from LoC/Chronicling America later.
+
+- scene: tbd
+  source: wellcome
+  id: V0031087
+  image: "https://iiif.wellcomecollection.org/image/V0031087/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/r8dzek8h"
+  rights: "Public Domain Mark (public domain)"
+  title: "Public information notice with a diphtheria quarantine card, Pennsylvania"
+  date: "1910-1930"
+  note: "quarantine placards - what Nome feared"
+
+- scene: tbd
+  source: wellcome
+  id: mff3hsaw
+  page_url: "https://wellcomecollection.org/works/mff3hsaw"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "A ghostly skeleton trying to strangle a sick child; representing diphtheria (watercolour by R. Cooper)"
+  date: ""
+  note: "'the strangling angel of children'"
+
+- scene: tbd
+  source: wellcome
+  id: V0048930
+  image: "https://iiif.wellcomecollection.org/image/V0048930/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/j9pz7k87"
+  rights: "Public Domain Mark (public domain)"
+  title: "Saint Blaise blessing a baby with a dangerous throat disease (such as diphtheria), line engraving"
+  date: "18th c."
+  note: "old throat-disease protection"
+
+- scene: tbd
+  source: wellcome
+  id: V0010311ER
+  image: "https://iiif.wellcomecollection.org/image/V0010311ER/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/q6f6wpty"
+  rights: "Public Domain Mark (public domain)"
+  title: "Dissections of a diseased pharynx, larynx and tracheae (chromolithograph, W. Gummelt)"
+  date: "ca. 1897"
+  note: "the membrane that chokes"
