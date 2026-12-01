@@ -1,0 +1,72 @@
+# jack-the-ripper picks - Chrome session 2026-12-01. Part 1: Wellcome (pdm). LoC/press illustrations 1888 to follow when loc.gov lets me in again.
+# No mortuary photos of the victims (owner rule).
+
+- scene: tbd
+  source: wellcome
+  id: L0000878
+  image: "https://iiif.wellcomecollection.org/image/L0000878/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/hw56vnvj"
+  rights: "Public Domain Mark (public domain)"
+  title: "Wentworth Street, Whitechapel (photograph)"
+  date: ""
+  note: "Wentworth St - the Goulston Street graffito / apron piece was found next to it (30 Sept 1888)"
+
+- scene: tbd
+  source: wellcome
+  id: L0000880
+  image: "https://iiif.wellcomecollection.org/image/L0000880/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/rrzh4pda"
+  rights: "Public Domain Mark (public domain)"
+  title: "Opium den, East End"
+  date: ""
+  note: "East End atmosphere"
+
+- scene: tbd
+  source: wellcome
+  id: L0002066
+  image: "https://iiif.wellcomecollection.org/image/L0002066/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/bvpkpcn9"
+  rights: "Public Domain Mark (public domain)"
+  title: "Child welfare: Ragged School, Whitechapel, 19th c."
+  date: ""
+  note: "Whitechapel poverty"
+
+- scene: tbd
+  source: wellcome
+  id: V0050594
+  image: "https://iiif.wellcomecollection.org/image/V0050594/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/xhqwfbnk"
+  rights: "Public Domain Mark (public domain)"
+  title: "The London Hospital, Whitechapel: exterior (engraving)"
+  date: "1800-1899"
+  note: "London Hospital on Whitechapel Road (the 'From Hell' kidney was examined here, Oct 1888)"
+
+- scene: tbd
+  source: wellcome
+  id: V0013772
+  image: "https://iiif.wellcomecollection.org/image/V0013772/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/patpr9cx"
+  rights: "Public Domain Mark (public domain)"
+  title: "The London Hospital, Whitechapel: the medical college and nursing home (wood engraving 1887)"
+  date: "1887"
+  note: "London Hospital 1887"
+
+- scene: tbd
+  source: wellcome
+  id: V0041006
+  image: "https://iiif.wellcomecollection.org/image/V0041006/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/faakr6dh"
+  rights: "Public Domain Mark (public domain)"
+  title: "Steam-driven vehicles along Whitechapel Road, London (colour print)"
+  date: ""
+  note: "Whitechapel Road"
+
+- scene: tbd
+  source: wellcome
+  id: V0014677
+  image: "https://iiif.wellcomecollection.org/image/V0014677/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/jjtrduqh"
+  rights: "Public Domain Mark (public domain)"
+  title: "Tiles found in the new wards for homeless poor, Whitechapel, 1866 (watercolour)"
+  date: "1866"
+  note: "workhouse / homeless poor"
