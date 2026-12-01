@@ -301,3 +301,12 @@ Rights as always: PD / CC0 / CC BY / "No known restrictions" only; newspapers �
 - `humboldt` / `sierra`: Humboldt River & Sink (O'Sullivan 1867–68 ≥ 900 px), Truckee River, Paiute people 19th c.
 - `forlorn-hope` / `unthinkable` / `first-relief` / `last-rescues`: McGlashan 1879 and Houghton 1911 book illustrations (archive.org), Johnson's Ranch / Bear Valley, Sierra winter scenes 1860s–1900.
 - `cold-open`: dramatic Sierra snow / Donner Lake views (horizontal).
+
+### Request 1.12 night — jack-the-ripper & malaria (scripts written; put `scene:` directly)
+**jack-the-ripper** (`episodes/jack-the-ripper/episode.yaml`, 19 scenes, 41 images, need ~150). **No mortuary photos, no drawings of bodies or attacks.**
+- `police` / `investigation`: Charles Warren, Frederick Abberline, Donald Swanson, Robert Anderson portraits (PD), Metropolitan Police H Division / Leman Street station 1880s–90s, constables with lanterns.
+- `polly` / `annie` / `double-event` / `mary-jane`: street views of Buck's Row (Durward St), Hanbury St, Berner St, Mitre Square, Dorset St / Miller's Court, Thrawl St, Flower and Dean St — 1880s–1920s photos (no bodies).
+- `dear-boss` / `from-hell`: facsimiles of the Dear Boss letter, Saucy Jacky postcard, From Hell letter (National Archives facsimiles printed before 1930 / PD), George Lusk portrait.
+- `press`: Illustrated Police News / Penny Illustrated / Punch / Puck pages Sept–Nov 1888 that show crowds, police, newsboys, maps — not bodies.
+- `east-end` / `doss`: lodging-house interiors 1880s–1900s, Salvation Army shelters, Whitechapel market, Jewish East End (Petticoat Lane, synagogues) — LoC, Wellcome, BL (PD).
+**malaria** (`episodes/malaria/episode.yaml`, 19 scenes, 56 Wellcome images): still missing `war` (WWII US Army malaria posters, "Private Snafu" stills — US govt PD), `ddt` / `silent-spring` (DDT spraying 1940s–50s NARA, Rachel Carson PD photo), `project-523` / `artemisinin` (Artemisia annua botanical plates PD), `panama` (Culebra Cut, French canal 1880s), `bad-air` (Roman Campagna / Pontine Marshes paintings & photos pre-1930).
