@@ -1,0 +1,299 @@
+# Status: script v1 (1.12.2026); facts in factcheck.md; images: LoC via Chrome (picks/donner-party.yaml) + Commons (PD only)
+# Tone: the cannibalism is told plainly but briefly, no graphic detail; the victims (incl. Luis and Salvador) are named.
+title: "The Donner Party: Trapped in the Snow of the Sierra Nevada"
+subtitle: "In 1846 a wagon train took a shortcut to California. Only 48 of its 87 people came out of the mountains alive"
+slug: donner-party
+language: en
+era: [1840, 1920]
+visual_context: "wagon train pioneers 1840s Sierra Nevada Donner Lake snow emigrants California trail"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1846
+  mood: tense
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    In February 1847, seven rescuers struggled over a snowbound pass in the Sierra Nevada. Near a frozen lake they
+    began to shout. A woman climbed out of a hole in the snow, stared at them, and asked: are you men from California,
+    or do you come from heaven? She had been trapped there with her family for almost four months.
+  candidates: ["Donner Lake snow Sierra Nevada 19th century", "Sierra Nevada winter snow 1860s", "Donner Pass stereograph"]
+  images:
+- id: west
+  chapter: Chapter 1
+  title: The Road to California
+  narration: >
+    In the 1840s, thousands of American families decided to start a new life in the far west. Oregon and California
+    could be reached only by a long voyage around South America or by a journey of two thousand miles across the
+    continent in a wagon pulled by oxen. California still belonged to Mexico, but settlers were already arriving, and
+    many Americans believed that the whole continent was theirs to settle. The wagon trains left from Independence,
+    Missouri, in spring, when there was grass for the animals. They covered about fifteen miles a day and took four to
+    six months. Timing was everything. Leave too early, and the wagons sank in the mud. Leave too late, and the snow
+    would be waiting in the mountains at the end of the trail.
+  candidates: ["covered wagon emigrants 1840s engraving", "Oregon Trail wagon train", "Independence Missouri 1840s", "prairie schooner oxen", "emigrants crossing plains Currier Ives"]
+  images:
+    - {file: "loc:2002723810", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28342v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Teaming down the Summit on the Donner Lake wagon road", date: "1866", note: "wagons in the Sierra"}   # LoC via Chrome
+    - {file: "loc:2002719809", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27689v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Teams on the Summit, Dutch Flat and Donner Lake Wagon Road", date: "1866", note: "wagons on the pass"}   # LoC via Chrome
+    - {file: "curid:66409419"}
+    - {file: "curid:97755568"}
+    - {file: "curid:194231243"}
+- id: families
+  title: The Donners and the Reeds
+  narration: >
+    In the spring of 1846, two well-off families from Springfield, Illinois, joined the great migration. George Donner
+    was about sixty, a comfortable settler living near Springfield, travelling with his wife Tamsen, a former schoolteacher, and their children.
+    His younger brother Jacob came too, with his own family. James Reed was a businessman, forty five years old, who had once served in a militia
+    company with Abraham Lincoln. He travelled with his
+    wife Margret, who was often ill, and four children, among them thirteen year old Virginia and eight year old Patty.
+    Margret's mother, Sarah Keyes, came along too. She was seventy and dying of tuberculosis, and she died at the end of
+    May, on the trail, and was buried beside it. On the twelfth of May, their nine wagons left Independence, at the very
+    back of almost five hundred wagons heading west that year.
+  candidates: ["Springfield Illinois 1840s", "pioneer family portrait 1850s daguerreotype", "James F. Reed", "Tamsen Donner", "covered wagon family"]
+  images:
+    - file: "curid:9817919"
+- id: guide
+  title: The Emigrants' Guide
+  narration: >
+    Many emigrants carried a book called The Emigrants' Guide to Oregon and California, written by a young adventurer
+    named Lansford Hastings. Hastings promised a shortcut. Instead of the usual route north through Idaho, travellers
+    could turn south of the Great Salt Lake and go straight across the desert to California. What the book did not say
+    was that Hastings himself had never taken wagons along this route. He first walked part of it only in the spring of
+    1846, the same year the Donners set out. In July, a rider brought the wagon train a letter from Hastings. He had
+    worked out, he wrote, a new and better road to California, and he would wait at Fort Bridger to guide them.
+  candidates: ["Lansford Hastings Emigrants Guide 1845", "Fort Bridger 1840s", "Great Salt Lake 1850s engraving", "map California trail 1846"]
+  images:
+    - {file: "loc:2007680984", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44649v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Title page of Hastings' 'Emigrant's Guide' (Bancroft Library copy)", date: "1845", note: "the book that sent them on the Hastings Cutoff"}   # LoC via Chrome
+- id: warnings
+  title: Warnings Ignored
+  narration: >
+    Not everyone believed him. An old mountain man, James Clyman, who had just come along the route from California,
+    told Reed that wagons would never make it through. A journalist named Edwin Bryant left letters at Fort Bridger
+    warning the families not to take the shortcut. The letters were never delivered. Jim Bridger, who ran the trading
+    post and would profit if travellers came his way, told them the new road was smooth and easy. Tamsen Donner was
+    gloomy and sad about leaving the main trail. But Reed was convinced. On the twentieth of July, most of the wagon
+    train continued on the old road. A smaller group chose the shortcut and elected George Donner as its captain. From
+    that day it was known as the Donner Party.
+  candidates: ["Jim Bridger portrait", "Fort Bridger trading post", "mountain man 1840s", "Wyoming South Pass emigrants"]
+  images:
+- id: wasatch
+  chapter: Chapter 2
+  title: The Shortcut
+  narration: >
+    The shortcut was a disaster from the start. Hastings had gone ahead with another wagon train and was not waiting
+    for them. In the Wasatch Mountains there was no road at all. The men had to cut through forests, move boulders and
+    clear brush, and the wagons crawled forward at a mile and a half a day. Another family, the Graveses, caught up
+    with them, bringing the party to eighty seven people. It took them almost a month to cross mountains that Hastings
+    had made sound easy. When they finally saw the Great Salt Lake, it was the twentieth of August, and there were
+    still hundreds of miles to go.
+  candidates: ["Wasatch Mountains 19th century photograph", "Weber Canyon 1860s", "Great Salt Lake 1860s photograph", "Utah mountains wagon road 1860s"]
+  images:
+    - file: "curid:43822023"
+    - file: "curid:43822003"
+    - file: "curid:14680243"
+- id: desert
+  title: The Salt Desert
+  narration: >
+    Next came the Great Salt Lake Desert. Hastings had said it would take two days. It took six. In the heat of the day,
+    water rose under the salt crust and turned it into a sticky paste that swallowed the wheels up to the hubs. The
+    nights were freezing. Some people saw lakes and wagon trains that were not there. The water ran out, and the oxen,
+    mad with thirst, broke loose and ran off into the desert. James Reed lost nine of his ten oxen. Wagons were
+    abandoned in the salt. No one died, but when they reached the other side, they had lost dozens of animals, many of
+    their supplies, and their faith in Hastings.
+  candidates: ["Great Salt Lake Desert salt flats", "Bonneville salt flats 19th century", "desert crossing emigrants engraving", "dead oxen trail"]
+  images:
+    - file: "curid:32862264"
+    - file: "curid:85546712"
+    - file: "curid:194591917"
+- id: humboldt
+  title: Blood on the Humboldt
+  narration: >
+    At the end of September, two months after leaving the main trail, they rejoined it along the Humboldt River in what
+    is now Nevada. The shortcut had cost them about a month. Tempers were raw. On a steep slope, two teams of oxen
+    became tangled, and a young driver named John Snyder began to beat Reed with the handle of his whip. Reed drew his
+    knife and killed him. The others voted to banish Reed from the party, alone, leaving his family behind. His
+    stepdaughter Virginia rode out after him in secret and brought him a rifle and food. Reed rode ahead to California,
+    promising to come back with help.
+  candidates: ["Humboldt River Nevada 1860s", "Nevada desert emigrant trail", "Humboldt Sink", "wagon train camp night engraving"]
+  images:
+- id: sierra
+  chapter: Chapter 3
+  title: The Last Mountains
+  narration: >
+    The party was falling apart. An old man named Hardkoop, put out of a wagon, was left behind and never seen again.
+    Paiute warriors stole and shot dozens of cattle. Families who had lost their wagons walked, carrying their
+    children. Then came good news. Charles Stanton, who had gone ahead to Sutter's Fort in California, came back with
+    mules, food, and two Miwok men named Luis and Salvador to guide them. Only one range of mountains was left, the
+    Sierra Nevada. They were told the pass would stay open until the middle of November. It was the end of October.
+  candidates: ["Sutter's Fort 1847", "Truckee River 1860s", "Sierra Nevada eastern slope 1860s", "Miwok people 19th century"]
+  images:
+    - {file: "loc:2005682917", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00515v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake, 110 miles from Sacramento; eastern summits", date: "1865-1870", note: "stereograph"}   # LoC via Chrome
+    - {file: "loc:2005682955", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00560v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Truckee River below Truckee Station, looking west toward Donner Lake", date: "1865-1870", note: "Truckee River route"}   # LoC via Chrome
+    - {file: "loc:2005682977", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00583v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Castle Peak from railroad, above Donner Lake", date: "1865-1870", note: "Sierra peaks"}   # LoC via Chrome
+    - {file: "loc:2003680699", image: "https://tile.loc.gov/storage-services/service/pnp/pga/03500/03551v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Sutter's Fort, Sacramento, Cal. 1847 (lithograph)", date: "c1866", note: "Sutter's Fort"}   # LoC via Chrome
+    - {file: "curid:9818242"}
+- id: snow
+  title: Snow at the Lake
+  narration: >
+    It started to snow early that year. At the end of October, the first families reached a lake below the pass, now
+    called Donner Lake. They tried to cross, but the snowdrifts were five to ten feet deep and they could not even find
+    the trail. They turned back to the lake. The Donner brothers' wagons had fallen behind after an axle broke, and
+    George Donner cut his hand making a new one. Their families camped five miles back, at Alder Creek, in tents. On the
+    fourth of November, a storm began that lasted eight days. The pass was closed. They were trapped.
+  candidates: ["Donner Lake 1866 Lawrence Houseworth", "Donner Lake from the summit", "Sierra Nevada snow storm", "Summit Valley snow"]
+  images:
+    - {file: "loc:2002723483", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28266v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Reflection in Donner Lake - Mount Lincoln, Donner Peak", date: "1866", note: "the lake"}   # LoC via Chrome
+    - {file: "loc:2002720109", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27700/3a27739v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake, from the Summit", date: "1866", note: "view from the pass they could not cross"}   # LoC via Chrome
+    - {file: "loc:2002723484", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28267v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake and Eastern Summit, from the road on the western summit", date: "1866", note: "the lake camp"}   # LoC via Chrome
+    - {file: "curid:27400499"}
+- id: winter
+  title: The Winter Camp
+  narration: >
+    Sixty people lived at the lake, in three rough cabins with dirt floors and roofs of canvas and hides. Twenty nine of
+    them were children. The cattle died in the snow, and their frozen bodies were stacked and eaten. When that was gone,
+    the families boiled the hides of the oxen into a kind of glue, and boiled the bones again and again until they
+    crumbled. The Murphy children picked apart the hide rug in front of their fire, roasted it and ate it. Patrick
+    Breen, a farmer from Iowa, began to keep a diary. At first he wrote only about the weather. Gradually his entries
+    became prayers. Years later, photographers at the lake found the stumps of trees the families had cut for firewood,
+    standing far above the ground. They had been cut at the level of the snow.
+  candidates: ["stumps cut by the Donner Party Summit Valley", "log cabin snow 1850s", "Donner Lake winter", "Patrick Breen diary"]
+  images:
+    - {file: "loc:2002723866", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28397v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Stumps of trees cut by the Donner Party in Summit Valley, Placer County (Lawrence & Houseworth)", date: "1866", note: "the stumps show how deep the snow was - KEY image"}   # LoC via Chrome
+    - {file: "loc:2002719292", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27666v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Moonlight on the beach at Donner Lake", date: "1866", note: "atmosphere"}   # LoC via Chrome
+    - {file: "loc:2002723486", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28269v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "View from foot of Donner Lake, Nevada County", date: "1866", note: "lake camp area (cabins stood near the foot of the lake)"}   # LoC via Chrome
+    - {file: "loc:2002723144", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28100/3a28191v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The old dug-out at the foot of Donner Lake", date: "1866", note: "early structure at the lake"}   # LoC via Chrome
+    - {file: "curid:49332679"}
+- id: forlorn-hope
+  chapter: Chapter 4
+  title: The Forlorn Hope
+  narration: >
+    In December, Franklin Graves made fourteen pairs of snowshoes from oxbows and hide. On the sixteenth of December,
+    seventeen people set out to cross the mountains on foot and bring help. Two turned back on the first day. The
+    others carried six days' food, a rifle and a blanket each. A historian later gave them their name: the Forlorn
+    Hope. They walked over snow twelve feet deep. By the third day most were snow blind. Charles Stanton, who had come
+    back to help the party when he could have stayed safe in California, fell behind and did not get up again.
+  candidates: ["snowshoes 19th century", "Sierra Nevada snow summit 1860s", "Summit of Sierra Nevada snow sheds", "winter mountains engraving 1850s"]
+  images:
+    - file: "curid:9818054"
+- id: unthinkable
+  title: The Unthinkable
+  narration: >
+    Then a blizzard caught them without food. Several of them died. And the survivors did what has made the Donner
+    Party remembered ever since: to stay alive, they ate the bodies of the dead. They made sure that no one had to eat
+    their own family. Later, the survivors discussed killing their Miwok guides, Luis and Salvador. William Eddy warned
+    them, and they slipped away. But days later the starving party found them again, close to death, and William
+    Foster shot them both. No one was ever punished. After thirty three days in the mountains, seven survivors, two men
+    and five women, reached a Native American village. The people there gave them acorns and pine nuts, and helped
+    William Eddy reach a ranch at the edge of the Sacramento Valley.
+  candidates: ["Sacramento Valley 1840s", "Johnson's Ranch Bear River", "California Native village 19th century", "acorns Miwok"]
+  images:
+- id: reed-returns
+  title: Reed Tries to Return
+  narration: >
+    Meanwhile James Reed had reached Sutter's Fort, starving but alive. He gathered men and horses and tried to cross
+    back into the mountains, but deep snow stopped them twelve miles from the top of the pass. California
+    was at war. The United States had invaded Mexico that year, and most of the able-bodied men were with the army.
+    Reed went from town to town asking for help. The people of San Jose petitioned the Navy. In Yerba Buena, the small
+    town that would soon be called San Francisco, residents raised thirteen hundred dollars for a rescue.
+  candidates: ["Sutter's Fort New Helvetia", "Yerba Buena San Francisco 1847", "San Jose California 1840s", "Mexican American War California 1846"]
+  images:
+    - {file: "loc:90710772", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00200/3c00236v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Sutter's Fort, California (1847)", date: "1847", note: "Sutter's Fort - where the rescue relief parties started"}   # LoC via Chrome
+    - {file: "loc:2006684328", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a48000/3a48200/3a48289v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Sutter's Fort - New Helvetia, frontal view", date: "1849", note: "Sutter's Fort 1849"}   # LoC via Chrome
+    - {file: "curid:9818204"}
+    - {file: "curid:73463172"}
+- id: first-relief
+  chapter: Chapter 5
+  title: The First Relief
+  narration: >
+    On the eighteenth of February 1847, the first rescue party reached the lake, and Mrs. Murphy asked them if they
+    came from heaven. Thirteen people at the camps had died. The rescuers gave out food in small portions, afraid that
+    the starving might die if they ate too much. They led twenty three people out. Two of the Reed children, Patty and
+    Tommy, were too weak and had to be taken back to the cabins. Patty, eight years old, told her mother: well, mother,
+    if you never see me again, do the best you can. Days later, on the trail down, the rescued group met a second
+    rescue party coming up. Among the rescuers was James Reed. When Margret Reed heard her husband's voice, she sank
+    into the snow.
+  candidates: ["rescue party snow Sierra 1847", "Donner Lake cabin site", "mountain rescue snow engraving", "Bear Valley Sierra"]
+  images:
+- id: last-rescues
+  title: The Last Rescues
+  narration: >
+    Reed found Patty and Tommy alive. But in the camps, people had begun to eat the dead there too. More rescue parties
+    came in March. On the way out, a blizzard trapped one group at a place that became known as Starved Camp. A rescuer
+    named John Stark refused to leave them behind and carried children down the mountain two at a time. Tamsen Donner
+    could have left with the rescuers. Instead she sent her three little daughters out and stayed with her dying
+    husband George. Both of them died at the lake. In April, a salvage party found only one man still alive, Lewis
+    Keseberg. For the rest of his life, people called him a murderer and a cannibal. A historian who later studied the
+    evidence concluded that he had not murdered anyone.
+  candidates: ["Donner Lake spring", "Truckee 1860s", "Sierra Nevada spring snowmelt", "Lewis Keseberg"]
+  images:
+    - file: "curid:9817946"
+    - file: "curid:9818223"
+- id: survivors
+  title: Forty Eight
+  narration: >
+    Of the eighty seven people who entered the Wasatch Mountains, forty eight survived. Most of those who died were men;
+    in the snowshoe party, eight of the ten men died, and all five women lived. Women needed less food and had more
+    body fat, and families who stayed together shared what they had. The Reeds and the Breens survived together, every one of them. In May
+    1847, Virginia Reed wrote to a cousin back in Illinois. She had not written half the trouble, she said, but enough to
+    let her know that she didn't know what trouble was. Don't let this letter dishearten anybody, she wrote. Never take
+    no cutoffs, and hurry along as fast as you can.
+  candidates: ["Virginia Reed", "Patty Reed", "pioneer women 1850s portrait", "Sacramento 1849"]
+  images:
+    - file: "curid:178785345"
+- id: after
+  title: What Became of Them
+  narration: >
+    Two years later, gold was found in California, and twenty five thousand people went west in 1849 alone. James Reed
+    grew rich in the gold rush and settled in San Jose. The Breens bought an adobe house in San Juan Bautista and ran it
+    as an inn. Eliza Donner, who had been three that winter, wrote a book about it in 1911. The youngest survivor,
+    Isabella Breen, lived until 1935. Lansford Hastings received death threats. When one emigrant confronted him, all he
+    could say was that he was very sorry, and that he had meant well.
+  candidates: ["California gold rush 1849", "San Jose California 1850s", "San Juan Bautista adobe", "Eliza Donner Houghton"]
+  images:
+    - {file: "loc:2007680988", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44653v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Mrs. Leanna Donner App, last survivor of the Donner party", date: "n.d.", note: "survivor portrait (photo of an old print; check date - pre-1930)"}   # LoC via Chrome
+    - {file: "curid:43695741"}
+- id: pass
+  title: Donner Pass
+  narration: >
+    The pass where they were trapped now carries their name. In 1868, Chinese workers of the Central Pacific Railroad
+    blasted tunnels through its granite, and the first railroad across America ran over Donner Pass. Later came a
+    highway, and today Interstate 80. In 1918, a monument of a pioneer family was raised where one of the cabins had
+    stood. Its stone base is twenty two feet high, the depth of the snow in that winter. Every year, thousands of
+    travellers cross the pass in a few minutes, warm in their cars, above the lake where sixty people waited for spring.
+    If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
+  candidates: ["Central Pacific Railroad Donner Pass snow sheds", "Summit Tunnel Central Pacific", "Pioneer Monument Donner Lake", "Donner Lake railroad 1870s"]
+  images:
+    - {file: "loc:2003668259", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56300/56317v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Summit of Sierra Nevada - snow sheds, Donner Lake in the distance, Central Pacific", date: "1868", note: "the pass, 20 years later"}   # LoC via Chrome
+    - {file: "loc:2005682916", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00514v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake and eastern summit, from top of Summit Tunnel", date: "1865-1870", note: "stereograph"}   # LoC via Chrome
+    - {file: "curid:47213831"}
+    - {file: "curid:8401929"}
+    - {file: "curid:9801437"}
+thumbnail:
+  scene: snow
+  big: "DONNER PARTY"
+  small: "TRAPPED IN THE SNOW"
+tags:
+- Donner Party
+- Donner Pass
+- Donner Lake
+- Hastings Cutoff
+- Sierra Nevada
+- pioneers
+- wagon train
+- California Trail
+- 1846
+- Virginia Reed
+- Forlorn Hope
+- American West
+- survival story
+- history documentary
+- archive photos
+references:
+- 'Wikipedia: Donner Party; Hastings Cutoff; Lansford Hastings; James F. Reed; Tamsen Donner; Patrick Breen; Lewis Keseberg; Donner Pass; Donner Memorial State Park; Sutter''s Fort; Charles Fayette McGlashan'
+- 'Virginia Reed, letter to Mary Keyes, 16 May 1847; C. F. McGlashan, History of the Donner Party (1879); Eliza P. Donner Houghton, The Expedition of the Donner Party (1911)'
+- 'Library of Congress, Prints & Photographs: Lawrence & Houseworth views of Donner Lake (1866)'

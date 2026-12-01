@@ -2,7 +2,7 @@
 # Lawrence & Houseworth 1866 views of Donner Lake / Summit Valley, stereographs 1865-70, Sutter's Fort 1847-49. All published before 1930.
 # Not on LoC: portraits of Patty/Virginia/James Reed, Eliza Donner, McGlashan 1879 illustrations -> Commons / archive.org please.
 
-- scene: tbd
+- scene: winter
   lccn: "2002723866"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28397v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -11,7 +11,7 @@
   date: "1866"
   note: "the stumps show how deep the snow was - KEY image"
 
-- scene: tbd
+- scene: after
   lccn: "2007680988"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44653v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -20,7 +20,7 @@
   date: "n.d."
   note: "survivor portrait (photo of an old print; check date - pre-1930)"
 
-- scene: tbd
+- scene: guide
   lccn: "2007680984"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44649v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -29,7 +29,7 @@
   date: "1845"
   note: "the book that sent them on the Hastings Cutoff"
 
-- scene: tbd
+- scene: pass
   lccn: "2003668259"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56300/56317v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -38,7 +38,7 @@
   date: "1868"
   note: "the pass, 20 years later"
 
-- scene: tbd
+- scene: snow
   lccn: "2002723483"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28266v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -47,7 +47,7 @@
   date: "1866"
   note: "the lake"
 
-- scene: tbd
+- scene: snow
   lccn: "2002720109"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27700/3a27739v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -56,7 +56,7 @@
   date: "1866"
   note: "view from the pass they could not cross"
 
-- scene: tbd
+- scene: snow
   lccn: "2002723484"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28267v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -65,7 +65,7 @@
   date: "1866"
   note: "the lake camp"
 
-- scene: tbd
+- scene: winter
   lccn: "2002719292"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27666v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -74,7 +74,7 @@
   date: "1866"
   note: "atmosphere"
 
-- scene: tbd
+- scene: winter
   lccn: "2002723486"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28269v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -83,7 +83,7 @@
   date: "1866"
   note: "lake camp area (cabins stood near the foot of the lake)"
 
-- scene: tbd
+- scene: winter
   lccn: "2002723144"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28100/3a28191v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -92,7 +92,7 @@
   date: "1866"
   note: "early structure at the lake"
 
-- scene: tbd
+- scene: pass
   lccn: "2005682916"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00514v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -101,7 +101,7 @@
   date: "1865-1870"
   note: "stereograph"
 
-- scene: tbd
+- scene: sierra
   lccn: "2005682917"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00515v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -110,7 +110,7 @@
   date: "1865-1870"
   note: "stereograph"
 
-- scene: tbd
+- scene: sierra
   lccn: "2005682955"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00560v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -119,7 +119,7 @@
   date: "1865-1870"
   note: "Truckee River route"
 
-- scene: tbd
+- scene: sierra
   lccn: "2005682977"
   image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00583v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -128,7 +128,7 @@
   date: "1865-1870"
   note: "Sierra peaks"
 
-- scene: tbd
+- scene: west
   lccn: "2002723810"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28342v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -137,7 +137,7 @@
   date: "1866"
   note: "wagons in the Sierra"
 
-- scene: tbd
+- scene: west
   lccn: "2002719809"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27689v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -146,7 +146,7 @@
   date: "1866"
   note: "wagons on the pass"
 
-- scene: tbd
+- scene: reed-returns
   lccn: "90710772"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00200/3c00236v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -155,7 +155,7 @@
   date: "1847"
   note: "Sutter's Fort - where the rescue relief parties started"
 
-- scene: tbd
+- scene: reed-returns
   lccn: "2006684328"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a48000/3a48200/3a48289v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -164,7 +164,7 @@
   date: "1849"
   note: "Sutter's Fort 1849"
 
-- scene: tbd
+- scene: sierra
   lccn: "2003680699"
   image: "https://tile.loc.gov/storage-services/service/pnp/pga/03500/03551v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
