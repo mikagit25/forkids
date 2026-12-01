@@ -164,7 +164,6 @@ scenes:
     - file: "curid:22146610"
     - file: "curid:22205155"
     - file: "curid:98810646"
-    - file: "curid:6959039"
     - file: "cleveland:127224"
 - id: victims
   title: Who Died, and Who Escaped
@@ -181,7 +180,6 @@ scenes:
     - file: "curid:118035154"
     - file: "curid:118035158"
     - file: "curid:43500040"
-    - file: "curid:134785030"
     - file: "curid:85538777"
     - file: "curid:85539001"
     - file: "curid:64935922"
@@ -194,6 +192,9 @@ scenes:
     to the shore hoping to be rescued by boat. The surge reached them there. Because Herculaneum was buried so deep,
     things that rotted away elsewhere survived: wooden furniture, beams and doors, and a library of burnt papyrus
     scrolls in a great villa outside the town, which scholars are still trying to read today.
+    More than a thousand scrolls were found there in the 1750s, turned to charcoal by the heat. They are so fragile
+    that opening them can destroy them. In 2023, using X-ray scans and computer programs, researchers read a whole word
+    from inside a scroll that has never been unrolled. The word was purple.
   candidates: ["Herculaneum ruins photograph", "Herculaneum excavation 19th century", "Villa of the Papyri"]
   images:
     - {file: "web:rijks:200142804", image: "https://iiif.micr.io/BlqDX/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200142804", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Huizen in Herculaneum", date: "1860 - 1889", note: "Herculaneum houses"}   # LoC via Chrome
@@ -211,15 +212,18 @@ scenes:
     The survivors never returned. The emperor Titus sent officials to help the region, but the towns were simply gone,
     and the land above them became fields again. Their names survived in old books, but their exact places were
     forgotten. In the late fifteen hundreds, an architect building a canal tunnelled right through the buried city of
-    Pompeii, and found walls and inscriptions, without realising what they were. Vesuvius, meanwhile, went on erupting.
+    Pompeii, and found walls and inscriptions, without realising what they were. Local people called the low hill above it la Civita, the city, but nobody dug
+    to find out why. Vesuvius, meanwhile, went on erupting.
     In 1631, a great eruption killed thousands of people in the villages around it.
   candidates: ["Vesuvius 1631 eruption engraving", "Campania countryside 18th century Vesuvius", "Vesuvius eruption painting"]
   images:
+    - file: "curid:107023927"
     - file: "curid:6937830"
+    - file: "curid:84730176"
     - file: "curid:48376397"
     - file: "curid:180909198"
     - file: "curid:180908946"
-    - file: "curid:32644386"
+    - file: "curid:36574947"
     - file: "curid:68378377"
 - id: rediscovery
   title: The King's Treasure Hunt
@@ -242,7 +246,6 @@ scenes:
     - file: "curid:23603590"
     - file: "curid:9397577"
     - file: "curid:9397951"
-    - file: "curid:91870890"
     - file: "curid:21986730"
     - file: "curid:60939209"
     - file: "curid:77879955"
@@ -283,11 +286,9 @@ scenes:
     - file: "curid:69599582"
     - file: "curid:21992705"
     - file: "curid:141861559"
-    - file: "curid:60504166"
     - file: "curid:27485343"
     - file: "curid:80953189"
     - file: "curid:80953211"
-    - file: "curid:57028880"
     - file: "curid:131579215"
 - id: volcano
   chapter: Chapter 4
@@ -318,7 +319,9 @@ scenes:
     Today Pompeii is a World Heritage Site, visited by millions of people a year. About two thirds of the city has
     been uncovered, and the digging goes on. In 2018, archaeologists found a charcoal inscription on a wall that seems
     to date from the middle of October. It suggests that the eruption happened not on the twenty fourth of August,
-    the date in the old copies of Pliny's letter, but in the autumn, perhaps on the twenty fourth of October. Some
+    the date in the old copies of Pliny's letter, but in the autumn, perhaps on the twenty fourth of October. New
+    rooms are still being opened. In 2023, a freshly uncovered wall painting showed a silver tray with wine, fruit
+    and a round flatbread, a distant ancestor of the pizza. Some
     six hundred thousand people now live in the red zone around Vesuvius, the area that would have to be evacuated in
     a great eruption. The mountain is watched day and night.
   candidates: ["Pompeii excavation", "Vesuvius from Naples", "Pompeii street Vesuvius"]
