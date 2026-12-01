@@ -36,6 +36,13 @@ scenes:
     children born in the East End died before the age of five. Drink, violence and hunger were everyday things.
   candidates: ["Whitechapel 1880s street photograph", "Spitalfields 1880s", "East End London slum 19th century", "Jewish immigrants East End 1890s", "London docks 1880s"]
   images:
+    - file: "curid:110732484"
+    - file: "curid:110732515"
+    - file: "curid:110732525"
+    - file: "curid:110732618"
+    - file: "curid:110791106"
+    - file: "curid:110791195"
+    - file: "curid:110732606"
 - id: doss
   title: Fourpence a Night
   narration: >
@@ -47,6 +54,13 @@ scenes:
     streets until morning.
   candidates: ["common lodging house London 1880s", "doss house Whitechapel illustration", "homeless London 19th century", "Thrawl Street", "hop picking Kent Victorian"]
   images:
+    - file: "curid:110732479"
+    - file: "curid:110732699"
+    - file: "curid:110732707"
+    - file: "curid:110758931"
+    - file: "curid:110732755"
+    - file: "curid:110759089"
+    - file: "curid:110759165"
 - id: police
   title: The Police of 1888
   narration: >
@@ -57,6 +71,7 @@ scenes:
     shoe leather.
   candidates: ["Charles Warren Metropolitan Police commissioner", "Metropolitan Police constable 1880s", "Bloody Sunday Trafalgar Square 1887", "Scotland Yard 1880s"]
   images:
+    - file: "curid:110732746"
 - id: before
   title: Before the Autumn
   narration: >
@@ -68,6 +83,8 @@ scenes:
     died are now known as the canonical five.
   candidates: ["Osborn Street Whitechapel", "George Yard Buildings", "London Hospital Whitechapel 1880s", "Whitechapel 1888 map"]
   images:
+    - file: "curid:110732631"
+    - file: "curid:110732559"
 - id: polly
   chapter: Chapter 2
   title: Polly
@@ -101,6 +118,7 @@ scenes:
     Vigilance Committee to patrol the streets at night and offered their own reward.
   candidates: ["Leather Apron 1888 newspaper", "Whitechapel Vigilance Committee", "Illustrated Police News September 1888", "Victorian crowd Whitechapel"]
   images:
+    - file: "curid:8468653"
 - id: dear-boss
   chapter: Chapter 3
   title: Dear Boss
@@ -126,6 +144,7 @@ scenes:
     Shortly before, they had split their last sixpence: fourpence for his bed, twopence for hers.
   candidates: ["Mitre Square City of London", "Berner Street Whitechapel", "Elizabeth Stride", "Catherine Eddowes", "Gothenburg 1860s"]
   images:
+    - file: "curid:79443469"
 - id: chalk
   title: Writing on the Wall
   narration: >
@@ -158,6 +177,7 @@ scenes:
     Show, the landlord's man went to collect her rent. She had been killed in her room. It was the last of the five.
   candidates: ["Miller's Court Dorset Street", "Dorset Street Spitalfields", "Lord Mayor's Show 1888", "Mary Jane Kelly"]
   images:
+    - file: "curid:32926255"
 - id: investigation
   title: The Hunt
   narration: >
@@ -168,6 +188,7 @@ scenes:
     solitary habits, with no real anatomical skill. The killer was never found.
   candidates: ["Frederick Abberline", "Metropolitan Police H Division", "Scotland Yard detectives 1888", "police constable Whitechapel 1888"]
   images:
+    - file: "curid:79386850"
 - id: press
   title: The Newspaper Murders
   narration: >
@@ -179,6 +200,7 @@ scenes:
     nowhere to sleep.
   candidates: ["Illustrated Police News 1888 front page", "Punch 1888 Nemesis of Neglect", "Penny Illustrated Paper 1888", "newspaper boys London 1888"]
   images:
+    - file: "curid:146006243"
 - id: suspects
   title: Over a Hundred Suspects
   narration: >
@@ -189,6 +211,7 @@ scenes:
     was, and almost certainly nobody ever will.
   candidates: ["Melville Macnaghten", "Victorian gentleman silhouette", "Scotland Yard files", "Whitechapel 1890s street"]
   images:
+    - file: "curid:79386878"
 - id: slums
   chapter: Chapter 5
   title: What Changed
@@ -200,6 +223,12 @@ scenes:
     under new names.
   candidates: ["Charles Booth poverty map 1889", "Flower and Dean Street", "Rothschild Buildings Spitalfields", "slum clearance London 1890s"]
   images:
+    - file: "curid:36298851"
+    - file: "curid:194444725"
+    - file: "curid:194433898"
+    - file: "curid:110791230"
+    - file: "curid:110791235"
+    - file: "curid:110791207"
 - id: legend
   title: The Legend
   narration: >
@@ -209,6 +238,8 @@ scenes:
     Ripper Museum opened in east London in 2015, it was met with protests and criticism from the local mayor.
   candidates: ["Ten Bells pub Spitalfields", "Commercial Street Spitalfields", "Whitechapel today", "Christ Church Spitalfields"]
   images:
+    - file: "curid:268397"
+    - file: "curid:110732735"
 - id: women
   title: The Women
   narration: >
@@ -219,6 +250,11 @@ scenes:
     If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
   candidates: ["Victorian women East End 1890s", "Spitalfields women 1880s", "flower seller London Victorian", "Whitechapel street women 1900"]
   images:
+    - file: "curid:110791294"
+    - file: "curid:110791056"
+    - file: "curid:110791261"
+    - file: "curid:110791175"
+    - file: "curid:110732508"
 thumbnail:
   scene: press
   big: "JACK THE RIPPER"
