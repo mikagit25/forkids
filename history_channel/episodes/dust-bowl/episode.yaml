@@ -24,6 +24,11 @@ scenes:
     day turned into night. People could not see their own hands. The soil of a whole region was flying away.
   candidates: ["dust storm 1935 black wall", "dust storm approaching town 1930s", "Dust Bowl dust cloud Texas", "Rothstein dust storm Cimarron County"]
   images:
+    - file: "curid:144926823"
+    - file: "curid:16630338"
+    - file: "curid:235910"
+    - file: "curid:16630343"
+    - file: "curid:16630377"
 - id: grass
   chapter: Chapter 1
   title: The Great American Desert
@@ -38,6 +43,10 @@ scenes:
     many animals on the range pushed more and more landowners to plough.
   candidates: ["Great Plains prairie grass 19th century", "buffalo herd plains photograph", "homesteaders sod house Nebraska", "Union Pacific railroad 1869 plains", "cattle drive Kansas 1880s"]
   images:
+    - file: "curid:44243970"
+    - file: "curid:43667325"
+    - file: "curid:11097416"
+    - file: "curid:11097420"
 - id: rain
   title: Rain Follows the Plow
   narration: >
@@ -50,6 +59,15 @@ scenes:
     been wrong.
   candidates: ["sod house family Great Plains 1900s", "breaking prairie sod plow horses", "Kansas wheat harvest 1910", "homestead family Oklahoma 1900", "settlers wagon Great Plains"]
   images:
+    - file: "curid:67562329"
+    - file: "curid:67562401"
+    - file: "curid:26584757"
+    - file: "curid:26584493"
+    - file: "curid:26584494"
+    - file: "curid:26584758"
+    - file: "curid:4107336"
+    - file: "curid:4115898"
+    - file: "curid:17798172"
 - id: plow
   title: The Great Plow-Up
   narration: >
@@ -63,6 +81,13 @@ scenes:
     nothing left to hold it.
   candidates: ["tractor plowing Great Plains 1920s", "combine harvester wheat Kansas 1920s", "wheat will win the war poster", "wheat field harvest Texas Panhandle", "Fordson tractor 1920s farm"]
   images:
+    - file: "curid:17797924"
+    - file: "curid:43345092"
+    - file: "curid:17080008"
+    - file: "curid:157958573"
+    - file: "curid:43510456"
+    - file: "curid:43058087"
+    - file: "curid:43262977"
 - id: drought
   title: The Rains Stop
   narration: >
@@ -74,6 +99,7 @@ scenes:
     blows.
   candidates: ["drought dead crops 1930s farm", "dry cracked field 1930s Oklahoma", "grasshoppers plague 1930s Kansas", "farmer dry wheat field 1934", "Great Depression farm auction"]
   images:
+    - file: "curid:43632143"
 - id: blizzards
   chapter: Chapter 2
   title: Black Blizzards
@@ -86,6 +112,11 @@ scenes:
     England. People on the plains called the storms black blizzards, or black rollers.
   candidates: ["dust storm approaching 1934", "black blizzard dust cloud farm", "dust storm Kansas 1935", "dust cloud over town 1930s", "dust storm Colorado Springfield 1935"]
   images:
+    - file: "curid:16630381"
+    - file: "curid:145083044"
+    - file: "curid:23809011"
+    - file: "curid:146041675"
+    - file: "curid:16630372"
 - id: living
   title: Living With the Dust
   narration: >
@@ -98,6 +129,12 @@ scenes:
     the hope of possessions.
   candidates: ["fence buried dust drift 1936", "farm buried in dust Oklahoma", "woman sweeping dust 1930s", "dust drifts farmhouse Dust Bowl", "abandoned farm dust buried machinery"]
   images:
+    - file: "curid:29986379"
+    - file: "curid:30116971"
+    - file: "curid:2246882"
+    - file: "curid:98539379"
+    - file: "curid:60417512"
+    - file: "curid:65885744"
 - id: pneumonia
   title: Dust Pneumonia
   narration: >
@@ -122,6 +159,9 @@ scenes:
     estimated that this one storm carried away three hundred thousand tons of topsoil.
   candidates: ["Black Sunday dust storm April 14 1935", "dust storm Spearman Texas 1935", "dust storm Boise City Oklahoma", "dust storm Amarillo 1935", "wall of dust 1935 photograph"]
   images:
+    - file: "curid:16630355"
+    - file: "curid:16630348"
+    - file: "curid:145520041"
 - id: name
   title: A Name for the Disaster
   narration: >
@@ -133,6 +173,7 @@ scenes:
     weeks after Black Sunday, Congress passed a law creating a permanent Soil Conservation Service.
   candidates: ["Boise City Oklahoma 1930s main street", "Cimarron County Oklahoma 1936", "Texas Panhandle town 1930s", "Dust Bowl map Soil Conservation Service", "Dalhart Texas 1930s"]
   images:
+    - file: "curid:146284819"
 - id: exodus
   chapter: Chapter 4
   title: The Road West
@@ -145,6 +186,13 @@ scenes:
     called them Okies, whether they came from Oklahoma, Texas, Arkansas or Missouri. And the name was not kind.
   candidates: ["migrant family car Route 66 1936", "Okie family truck belongings California", "Dust Bowl refugees highway", "migrants leaving Oklahoma 1936", "family car loaded household goods 1930s"]
   images:
+    - file: "curid:16630141"
+    - file: "curid:11158853"
+    - file: "curid:145804211"
+    - file: "curid:49179580"
+    - file: "curid:147156873"
+    - file: "curid:146600020"
+    - file: "curid:18393298"
 - id: california
   title: Not Welcome in California
   narration: >
@@ -158,6 +206,17 @@ scenes:
     workers.
   candidates: ["migrant camp California 1936 tent", "squatter camp Bakersfield 1930s", "Arvin migratory labor camp", "pea pickers California 1936", "cotton pickers California 1930s", "Kern County migrant camp FSA"]
   images:
+    - file: "curid:42870426"
+    - file: "curid:11160335"
+    - file: "curid:147157630"
+    - file: "curid:146996758"
+    - file: "curid:17209709"
+    - file: "curid:17209711"
+    - file: "curid:17209708"
+    - file: "curid:17209365"
+    - file: "curid:11159681"
+    - file: "curid:65458236"
+    - file: "curid:17209403"
 - id: lange
   title: Migrant Mother
   narration: >
@@ -172,6 +231,12 @@ scenes:
     that the whole world knew.
   candidates: ["Migrant Mother Dorothea Lange Nipomo 1936", "Dorothea Lange pea pickers Nipomo", "Dorothea Lange photographer portrait", "pea pickers camp California 1936"]
   images:
+    - file: "curid:60494953"
+    - file: "curid:6334759"
+    - file: "curid:76704124"
+    - file: "curid:8652700"
+    - file: "curid:7425652"
+    - file: "curid:16188255"
 - id: fsa
   title: The Camera Goes to Work
   narration: >
@@ -184,6 +249,14 @@ scenes:
     the Library of Congress, free for everyone. Almost every image in this film comes from them.
   candidates: ["Arthur Rothstein farmer sons dust storm Cimarron", "Roy Stryker FSA", "Russell Lee Dust Bowl photograph", "Walker Evans farm 1936", "FSA photographer camera 1930s"]
   images:
+    - file: "curid:146035952"
+    - file: "curid:146003858"
+    - file: "curid:146913809"
+    - file: "curid:107035545"
+    - file: "curid:93412864"
+    - file: "curid:146628014"
+    - file: "curid:8311607"
+    - file: "curid:76065839"
 - id: plow-film
   title: The Plow That Broke the Plains
   narration: >
@@ -195,6 +268,7 @@ scenes:
     of them had been turned into a dust bowl.
   candidates: ["The Plow That Broke the Plains 1936 still", "abandoned farm machinery dust 1936", "Pare Lorentz", "Resettlement Administration poster 1936"]
   images:
+    - file: "curid:74988157"
 - id: bennett
   chapter: Chapter 5
   title: Saving the Soil
@@ -208,6 +282,16 @@ scenes:
     worst region had joined. By 1938, the amount of blowing soil had fallen by sixty five percent.
   candidates: ["Hugh Hammond Bennett soil conservation", "contour plowing 1930s Soil Conservation Service", "terracing farm 1930s", "strip cropping 1930s", "Soil Conservation Service demonstration 1936"]
   images:
+    - file: "curid:17797890"
+    - file: "curid:17797898"
+    - file: "curid:184618349"
+    - file: "curid:67425996"
+    - file: "curid:17160942"
+    - file: "curid:24831813"
+    - file: "curid:24871341"
+    - file: "curid:24831822"
+    - file: "curid:65885778"
+    - file: "curid:184618470"
 - id: shelterbelt
   title: A Wall of Trees
   narration: >
@@ -219,6 +303,13 @@ scenes:
     In the autumn of 1939, after nearly ten years of dust, the rain finally came back.
   candidates: ["shelterbelt planting 1930s Great Plains", "Civilian Conservation Corps tree planting", "Prairie States Forestry Project windbreak", "CCC camp workers 1930s", "shelterbelt trees Nebraska"]
   images:
+    - file: "curid:17425334"
+    - file: "curid:24195265"
+    - file: "curid:16629949"
+    - file: "curid:17221887"
+    - file: "curid:17221897"
+    - file: "curid:21868368"
+    - file: "curid:21867642"
 - id: songs
   title: Songs and Stories
   narration: >
@@ -231,6 +322,10 @@ scenes:
     been good to know you.
   candidates: ["Woody Guthrie 1940s", "John Steinbeck 1939", "Grapes of Wrath 1940 film", "migrant family 1939 California", "Okie family Oklahoma 1939"]
   images:
+    - file: "curid:611125"
+    - file: "curid:17209396"
+    - file: "curid:86209378"
+    - file: "curid:76518348"
 - id: after
   title: What Happened Next
   narration: >
@@ -242,6 +337,13 @@ scenes:
     national grasslands.
   candidates: ["shipyard workers California 1942", "aircraft factory workers 1940s California", "national grassland Oklahoma Texas", "Great Plains farm 1940s", "Florence Owens Thompson"]
   images:
+    - file: "curid:88829555"
+    - file: "curid:145600722"
+    - file: "curid:6800121"
+    - file: "curid:105605805"
+    - file: "curid:8775326"
+    - file: "curid:105771527"
+    - file: "curid:105783029"
 - id: today
   title: The Water Under the Plains
   narration: >
@@ -255,6 +357,14 @@ scenes:
     stories in the archives.
   candidates: ["center pivot irrigation Great Plains aerial", "Ogallala aquifer irrigation well", "Kansas wheat field", "Dust Bowl farmer waiting for rain 1936", "Great Plains landscape"]
   images:
+    - file: "curid:105041219"
+    - file: "curid:68779306"
+    - file: "curid:58942581"
+    - file: "curid:105680410"
+    - file: "curid:105587757"
+    - file: "curid:105844606"
+    - file: "curid:105655436"
+    - file: "curid:105870697"
 thumbnail:
   scene: black-sunday
   big: "THE DUST BOWL"

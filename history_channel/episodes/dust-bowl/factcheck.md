@@ -50,7 +50,7 @@ The Plow That Broke the Plains; The Grapes of Wrath; Dust Bowl Ballads; Dust pne
 | 40 | lange | Не получила денег за снимок, была недовольна | ✅ | Dust Bowl |
 | 41 | fsa | Рой Страйкер (бывший преподаватель Колумбийского ун-та) — фотоотдел; цель «introducing America to Americans» | ✅ | FSA; Arthur Rothstein |
 | 42 | fsa | Ротштейн — первый фотограф, посланный Страйкером; выпуск Columbia 1935 | ✅ | Arthur Rothstein |
-| 43 | fsa | Снимок «Farmer and sons walking in the face of a dust storm», Cimarron County, OK, 1936 | ⏳ | проверить подпись LoC при подборе фото |
+| 43 | fsa | Снимок «Farmer and sons walking in the face of a dust storm», Cimarron County, OK, апрель 1936 | ✅ | LoC (Commons curid:146035952) |
 | 44 | fsa | Эванс, Ли, Пост Уолкотт, Паркс и др.; 1935–1944; ~250 000 снимков; LoC | ✅ | FSA; Arthur Rothstein |
 | 45 | plow-film | Лоренц, съёмки с сентября 1935 от Монтаны до панхендла Техаса; Голливуд отказал в хронике; 1936 — первый фильм правительства США для коммерческого проката | ✅ | Plow That Broke the Plains |
 | 46 | plow-film | «settler, plow at your peril»; «seemed inexhaustible, yet in 50 years we turned a part of it into a Dust Bowl» | ✅ | Plow That Broke the Plains |
