@@ -273,3 +273,16 @@ Rights as always: PD / CC0 / CC BY / "No known restrictions" only; newspapers �
 | `lindbergh-1927` | 16 | Spirit of St. Louis, Roosevelt Field 20 May 1927, Le Bourget crowds, ticker-tape parade NY, Orteig Prize; newspapers 20–23 May 1927 |
 | `tunguska-1908` | — | Kulik expeditions 1927–1930 photos (felled forest) — **only with clear PD status** |
 | `news-1926-12-d3` | 21.12 | 100 Years Ago #3: newspapers/magazines 21–31 Dec 1926 (already requested) |
+
+### dust-bowl — gaps after server picks (1.12 evening). Script is in `episodes/dust-bowl/episode.yaml`; please put `scene:` ids:
+| scene | missing | what fits (LoC FSA/OWI, NARA, USDA — PD) |
+|---|---|---|
+| `drought` | ~7 | dead/withered wheat and corn 1934–36, dry stock ponds, cattle dying 1934, grasshopper swarms, farm auctions / foreclosure sales 1930s |
+| `pneumonia` | ~7 | Red Cross dust masks 1935 (Kansas/Oklahoma), children with masks, rural doctors/hospitals 1930s, schoolchildren on the plains |
+| `black-sunday` | ~8 | any 14.04.1935 storm photos not on Commons (Boise City, Guymon, Hooker, Dodge City), people in the storm, cars with headlights at noon |
+| `name` | ~8 | Boise City / Cimarron County 1930s streets, Texas & Oklahoma panhandle towns 1935–38, Dalhart, SCS map of the "Dust Bowl" region |
+| `lange` | ~6 | other Lange 1936 photos at Nipomo and on Highway 101, pea pickers, Lange with her camera (portrait, PD) |
+| `plow-film` | ~7 | stills / frames from "The Plow That Broke the Plains" (1936, US govt film — PD), buried farm machinery, abandoned farms 1936 |
+| `songs` | ~6 | Woody Guthrie 1930s–40s (PD only), Steinbeck 1939 (≥900 px), Sanora Babb, Tom Collins at Arvin camp, migrants reading newspapers |
+| `after` | ~4 | California war industry 1942–43 (OWI: shipyards, aircraft plants, women workers), Modesto 1940s |
+| `today` | ~3 | historic aerial photos of the plains, Kansas wheat 1940s–50s (PD) |
