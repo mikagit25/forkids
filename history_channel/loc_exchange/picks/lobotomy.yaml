@@ -212,3 +212,35 @@
   title: "[Nurse monitoring patients in baths], St. Elizabeths, Washington D.C."
   date: '1950?'
   note: "hydrotherapy - the treatments before and alongside lobotomy"
+
+# --- added 2026-12-01 (Chrome): Wellcome 'stone of folly' images for the cold open (pdm) ---
+
+- scene: tbd
+  source: wellcome
+  id: V0017593
+  image: "https://iiif.wellcomecollection.org/image/V0017593/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/svksyjnn"
+  rights: "Public Domain Mark (public domain)"
+  title: "A surgeon extracting the stone of folly. Oil painting by Pieter Huys, ca. 1561"
+  date: "ca. 1561"
+  note: "cold open idea: 500 years of cutting the head to cure madness"
+
+- scene: tbd
+  source: wellcome
+  id: V0011992
+  image: "https://iiif.wellcomecollection.org/image/V0011992/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/atvz4dqy"
+  rights: "Public Domain Mark (public domain)"
+  title: "The heads of women are reforged in a workshop; a brutal 'cure' for madness (print 1663)"
+  date: "1663"
+  note: "old idea of fixing the head"
+
+- scene: tbd
+  source: wellcome
+  id: V0011658
+  image: "https://iiif.wellcomecollection.org/image/V0011658/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/z2e2ks8b"
+  rights: "Public Domain Mark (public domain)"
+  title: "The heads of women are reforged in a workshop by the sea (print)"
+  date: "1713-1741"
+  note: "old idea of fixing the head"
