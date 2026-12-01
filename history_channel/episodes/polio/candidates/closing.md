@@ -11,4 +11,5 @@ For most families today, polio is a word from their grandparents' stories: iron 
 | 5 | `curid:16145534` | commons | 2011-01-16 17:45 | 1944×2592 | CC BY 2.0 | [Salk Institute (2)](https://commons.wikimedia.org/wiki/File:Salk_Institute_(2).jpg) |
 | 6 | `curid:16145475` | commons | 2011-01-16 17:23 | 1944×2592 | CC BY 2.0 | [Salk Institute (1)](https://commons.wikimedia.org/wiki/File:Salk_Institute_(1).jpg) |
 | 7 | `curid:82562787` | commons | 2016-08-11 16:21 | 4608×3456 | CC BY 2.0 | [Salk Institute (31704101984)](https://commons.wikimedia.org/wiki/File:Salk_Institute_(31704101984).jpg) |
-| 8 | `curid:12875140` | commons | between 1907 and 192 | 3379×2170 | Public domain | [Fred C Palmer Boys Brigade 001](https://commons.wikimedia.org/wiki/File:Fred_C_Palmer_Boys_Brigade_001.jpg) |
+| 8 | `curid:82562782` | commons | 2016-08-11 16:23 | 4608×3456 | CC BY 2.0 | [Salk Institute (32547956075)](https://commons.wikimedia.org/wiki/File:Salk_Institute_(32547956075).jpg) |
+| 9 | `curid:12875140` | commons | between 1907 and 192 | 3379×2170 | Public domain | [Fred C Palmer Boys Brigade 001](https://commons.wikimedia.org/wiki/File:Fred_C_Palmer_Boys_Brigade_001.jpg) |

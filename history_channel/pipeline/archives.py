@@ -140,6 +140,7 @@ def _commons_record(p: dict) -> dict | None:
         "page_url": ii.get("descriptionurl"), "download_url": ii.get("thumburl") or ii.get("url"),
         "license": lic, "credit": ", ".join(x for x in (artist, credit) if x)[:200] or "Wikimedia Commons",
         "width": ii.get("width"), "height": ii.get("height"),
+        "download_fallbacks": _commons_thumb_fallback(ii),
     }
 
 
@@ -203,6 +204,7 @@ def commons_file(title: str) -> dict | None:
         "page_url": ii.get("descriptionurl"), "download_url": ii.get("thumburl") or ii.get("url"),
         "license": lic, "credit": ", ".join(x for x in (artist, credit) if x)[:200] or "Wikimedia Commons",
         "width": ii.get("width"), "height": ii.get("height"),
+        "download_fallbacks": _commons_thumb_fallback(ii),
     }
 
 
@@ -588,3 +590,12 @@ def search_all(query: str, sources=DEFAULT_SOURCES) -> list[dict]:
             if i < len(l):
                 out.append(l[i])
     return out
+
+
+def _commons_thumb_fallback(ii: dict) -> list[str]:
+    """Some Commons originals are truncated JPEGs; a re-encoded 1920px server thumbnail of them is intact."""
+    url = (ii.get("url") or "").split("?")[0]
+    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/(\w/\w\w)/(.+)$", url)
+    if not m or (ii.get("width") or 0) <= 1920 or url.lower().endswith((".tif", ".tiff", ".pdf", ".djvu")):
+        return []
+    return [f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m[1]}/{m[2]}/1920px-{m[2]}"]
