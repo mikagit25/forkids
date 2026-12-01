@@ -223,3 +223,33 @@ Notes:
 - Lobotomy: NLM portraits of Freeman/Moniz are 'may be under copyright' — NOT included; please look for PD portraits on Wikimedia Commons. No photos of the operation itself found as PD.
 - Pompeii needs fetch.WEB_HOSTS "rijks": ("iiif.micr.io","rijksmuseum.nl"); lobotomy (NLM) images must be downloaded in Chrome -> inbox/ when the episode is scheduled — tell me.
 - Trends reminder (US, Donner Party=100): Titanic ~6900, Houdini ~1460, Lobotomy ~1170, Pompeii ~1000, Jack the Ripper ~600. UK: Pompeii 165, Houdini 107 (Black Death=100). DE/NL: Titanic dominant, Pompeii strong.
+
+
+## Request 1.12.2026 (server) — new topics in release order (see TOPICS.md «План новых тем»)
+
+**0. STILL MISSING from the 30.11 request — please download into `inbox/other/` (name `nlm_nlmuid-<id>-img.jpg`):**
+- lobotomy: all 21 NLM ids from `picks/lobotomy.yaml` (episode starts now; ~10.12).
+- polio (already rendered without them — only if easy): 101434141, 101434140, 101392842, 101444408, 101444157, 101407761,
+  101442594, 101403745, 101442825, 101440666, 101442826, 101447553.
+
+**1. dust-bowl (next, ~8.12)** → `picks/dust-bowl.yaml`. loc.gov search is blocked for the server; tile.loc.gov downloads work,
+so LoC ids/URLs are enough. FSA/OWI (all PD): Arthur Rothstein (Cimarron County 1936 "Fleeing a dust storm", skull, buried
+fences), Dorothea Lange (Migrant Mother series + migrants on Route 66, Oklahoma/Texas 1936–38, California camps, Weedpatch),
+Russell Lee, Walker Evans. Also: Black Sunday 14 Apr 1935 dust-cloud photos (Spearman/Stratford TX), Soil Conservation
+Service / Hugh Bennett, CCC shelterbelt planting, Resettlement Administration posters, "The Plow That Broke the Plains" (1936,
+US govt film stills). Newspapers ≤1928 only — so none for the 1930s; that's fine.
+
+**2. lobotomy (~10.12)**: PD portraits of Walter Freeman, James Watts, Egas Moniz (Commons or NARA/Harris & Ewing);
+transorbital "ice pick" instrument photos only if PD; state hospitals 1930s–50s (Pilgrim State, Western State, St. Elizabeths),
+Rosemary Kennedy family photos if PD (JFK Library: check rights — skip if © ); 1949 Nobel ceremony.
+
+**3. donner-party (~12.12)**: Donner Lake / Truckee 1860s–1900 photos (Watkins, Muybridge), survivors' portraits (Patty Reed,
+Virginia Reed, Eliza Donner, James Reed), 1840s emigrant wagon engravings, Sutter's Fort, Hastings Cutoff / Great Salt Lake
+desert, McGlashan's History of the Donner Party (1879) illustrations.
+
+**4. jack-the-ripper (~14.12)**: Illustrated Police News / Penny Illustrated / Punch 1888 pages (archive.org, British Library
+if PD), Whitechapel & Spitalfields street photos 1880s–1900s (Jack London's People of the Abyss 1903 photos), "Dear Boss"
+letter facsimile, H Division police, Charles Warren, Abberline. **No mortuary photos of the victims.**
+
+Then (lower priority): galveston-1900, typhoid-mary, lizzie-borden (no photos of the bodies), mary-celeste, malaria (Ross,
+Panama, WWII posters).
