@@ -1,0 +1,310 @@
+# Status: script v1 (1.12.2026); facts in factcheck.md; images: Wellcome via Chrome (picks/malaria.yaml, 58) + Commons/NARA/LoC
+title: "Malaria: The Oldest Killer and the Tiny Mosquito Behind It"
+subtitle: "From Roman fever and the Jesuits' bark to Ronald Ross, the Panama Canal, DDT and a Nobel Prize for a Chinese herbal remedy"
+slug: malaria
+language: en
+era: [1600, 1975]
+visual_context: "malaria mosquito cinchona quinine Ronald Ross Panama Canal mosquito control 19th century"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1897
+  mood: mysterious
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    It killed princes of the Medici and pilgrims on the road to Rome. It emptied the coasts of Italy and killed thousands
+    of the men who first tried to dig the Panama Canal. Even today, it kills more than half a million people every year,
+    many of them small children.
+    And for thousands of years, nobody knew that it was carried by a mosquito.
+  candidates: ["Anopheles mosquito illustration", "Roman Campagna marsh 19th century", "Panama Canal construction 1910", "malaria parasite microscope"]
+  images:
+- id: ancient
+  chapter: Chapter 1
+  title: The Fever That Came and Went
+  narration: >
+    Malaria is older than humanity. Its parasites have been found in mosquitoes trapped in amber thirty million years
+    ago, and our ancestors carried the disease out of Africa. When people began to farm, about ten thousand years ago,
+    malaria became one of the great killers. Ancient doctors knew it by its strange rhythm. Hippocrates, in Greece,
+    described fevers that returned every third day, and fevers that returned every fourth day. In China, a medical
+    book more than two thousand years old described the same repeating fevers. In Egypt, DNA studies have found the
+    deadliest form of the parasite in ancient mummies.
+  candidates: ["Hippocrates engraving", "ancient Egypt mummy", "fever patient engraving 17th century", "Greek medicine ancient"]
+  images:
+- id: bad-air
+  title: Bad Air
+  narration: >
+    In Rome, the disease was so common that it was simply called Roman fever. It haunted the marshes around the city,
+    the Campagna, for two thousand years. People believed it came from poisonous vapours rising from the swamps, and in
+    medieval Italian it was called mal aria, bad air. The name stuck. Fever may have helped weaken Rome itself. In
+    the year 835, the Pope moved the feast of All Saints from May to November, partly because Rome in summer was too
+    dangerous for pilgrims. Four members of the Medici family of Florence died of it. And it was not only a southern
+    disease. In the marshes of England, along the Thames, people suffered from the ague, as they called it, well into
+    the age of Queen Victoria. Shakespeare mentioned it in eight of his plays.
+  candidates: ["Roman Campagna marsh painting", "Pontine Marshes 19th century", "Thames marshes 18th century", "Medici Florence portrait", "malaria Campagna peasants"]
+  images:
+- id: bark
+  chapter: Chapter 2
+  title: The Fever Tree
+  narration: >
+    The first real medicine came from the other side of the world. In the Andes of Peru and Ecuador, the Quechua people
+    used the bark of a tree to stop shivering. Jesuit missionaries noticed that it also stopped fevers. A Jesuit
+    apothecary in Lima, Agostino Salumbrino, studied it, and in 1632 the bark reached Spain and Rome. Europeans called
+    it Jesuits' bark or Peruvian bark. A famous story said that it cured the Countess of Chinchón, the wife of the
+    Spanish viceroy of Peru, and when the botanist Carl Linnaeus named the tree in 1742, he called it cinchona after
+    her. Historians now think the story is probably a legend. The bark, however, was very real.
+  candidates: ["cinchona bark engraving", "cinchona tree Peru engraving", "Countess of Chinchon", "Jesuit missionaries Peru 17th century", "Lima 17th century"]
+  images:
+    - {file: "web:wellcome:V0030654", image: "https://iiif.wellcomecollection.org/image/V0030654/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/m42e2za8", rights: "Public Domain Mark (public domain)", title: "Peru: a cinchona forest; a shelter and figures in a clearing (engraving)", date: "1750-1850", note: "cinchona: the bark from the Andes"}   # LoC via Chrome
+    - {file: "web:wellcome:V0043209", image: "https://iiif.wellcomecollection.org/image/V0043209/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/werf33s3", rights: "Public Domain Mark (public domain)", title: "The gathering and drying of cinchona bark in a Peruvian forest. Wood engraving by C. Laplante", date: "c. 1867", note: "bark hunters"}   # LoC via Chrome
+    - {file: "web:wellcome:L0016709", image: "https://iiif.wellcomecollection.org/image/L0016709/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/cuz3x83r", rights: "Public Domain Mark (public domain)", title: "Episodes in the history of cinchona 1: the count of Chinchon receives the febrifuge from his native servant (oil painting)", note: "the Chinchon legend (a myth - say so)"}   # LoC via Chrome
+    - {file: "web:wellcome:V0048080", image: "https://iiif.wellcomecollection.org/image/V0048080/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/nqaqnkj9", rights: "Public Domain Mark (public domain)", title: "Episodes in the history of cinchona 2: the countess of Chinchon takes cinchona (oil painting)", note: "the countess legend"}   # LoC via Chrome
+    - {file: "web:wellcome:V0010839", image: "https://iiif.wellcomecollection.org/image/V0010839/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/zsuea9j4", rights: "Public Domain Mark (public domain)", title: "The imaginary castle of the Countess of Chinchon, where cinchona was allegedly discovered (watercolour)", note: "the myth"}   # LoC via Chrome
+    - {file: "web:wellcome:V0010837", image: "https://iiif.wellcomecollection.org/image/V0010837/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/w3nt5va7", rights: "Public Domain Mark (public domain)", title: "Map of Paraguay and surrounding area, where cinchona was allegedly first discovered", note: "map"}   # LoC via Chrome
+    - {file: "web:wellcome:L0010560EA", image: "https://iiif.wellcomecollection.org/image/L0010560EA/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/xpvm2vfc", rights: "Public Domain Mark (public domain)", title: "Second illustration, published in Europe, of a Cinchona tree", note: "early European knowledge"}   # LoC via Chrome
+- id: quinine
+  title: Quinine
+  narration: >
+    For almost two hundred years, the bark was simply dried, ground into powder and mixed with wine. It was bitter,
+    expensive, and its strength varied from tree to tree. In 1820, two French chemists, Pierre Pelletier and Joseph
+    Caventou, separated its active ingredient and named it quinine. Now doctors could give exact doses. Demand
+    exploded. The trees grew only in the Andes, and the countries there forbade the export of seeds. An Aymara man
+    named Manuel Incra Mamani spent four years collecting seeds in Bolivia for an English trader, Charles Ledger. The
+    Dutch bought them and planted the trees in Java. By the end of the century, the Dutch controlled almost all the
+    quinine in the world. Mamani was caught by Bolivian officials and beaten, and he died of it.
+  candidates: ["quinine bark mill engraving", "cinchona plantation Java", "cinchona plantation India", "Pelletier Caventou", "quinine bottle 19th century"]
+  images:
+    - {file: "web:wellcome:V0043951", image: "https://iiif.wellcomecollection.org/image/V0043951/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/wf7dgrzb", rights: "Public Domain Mark (public domain)", title: "Cinchona plant (Cinchona officinalis): flowering stem, coloured lithograph", date: "1839-42", note: "botanical"}   # LoC via Chrome
+    - {file: "web:wellcome:V0024523", image: "https://iiif.wellcomecollection.org/image/V0024523/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/nhsnsqt6", rights: "Public Domain Mark (public domain)", title: "Cross-section through a mill which pulverises quinine bark (engraving)", date: "c. 1640", note: "Jesuit's bark trade"}   # LoC via Chrome
+    - {file: "web:wellcome:L0019168", image: "https://iiif.wellcomecollection.org/image/L0019168/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/eaun7ns5", rights: "Public Domain Mark (public domain)", title: "Quinine plant, from Medicinal Plants by Robert Bentley", date: "1880", note: "botanical"}   # LoC via Chrome
+    - {file: "web:wellcome:V0027531", image: "https://iiif.wellcomecollection.org/image/V0027531/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/mw3w47td", rights: "Public Domain Mark (public domain)", title: "Quinine researchers of the 19th century (process print after A. Tschirch)", note: "quinine isolated 1820 (Pelletier & Caventou)"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030292", image: "https://iiif.wellcomecollection.org/image/V0030292/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/fwxrkmvu", rights: "Public Domain Mark (public domain)", title: "Cinchona plantation workers in front of a hut, Bengal", date: "1910-1920", note: "workers"}   # LoC via Chrome
+- id: empire
+  title: Medicine of Empire
+  narration: >
+    Quinine changed history in a way that was not entirely good. For European soldiers and settlers, West Africa had
+    been known as the white man's grave. With quinine, armies and administrators could survive in the tropics, and
+    the scramble for Africa followed. The British grew their own cinchona in India, in plantations in the hills of
+    Bengal. Soldiers in India were given their daily quinine, and, according to tradition, some mixed their bitter
+    quinine tonic with gin. That was the origin of the gin and tonic. But quinine only treated the fever. It did not explain where it came from.
+  candidates: ["cinchona plantation Bengal", "British soldiers India 19th century", "mosquito net soldier Ashanti 1873", "quinine tonic advertisement Victorian"]
+  images:
+    - {file: "web:wellcome:V0030284", image: "https://iiif.wellcomecollection.org/image/V0030284/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/b2yuzvz9", rights: "Public Domain Mark (public domain)", title: "Munsong cinchona plantation, Kalimpong, Bengal: Cinchona succirubra trees", date: "1905-1920", note: "British India's quinine plantations"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030282", image: "https://iiif.wellcomecollection.org/image/V0030282/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/r3e6xpmd", rights: "Public Domain Mark (public domain)", title: "Munsong cinchona plantation: scraping cinchona bark", date: "1905-1920", note: "plantation work"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030288", image: "https://iiif.wellcomecollection.org/image/V0030288/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/nkyaf8xf", rights: "Public Domain Mark (public domain)", title: "A cinchona nursery planted in rows on a mountainside, India", date: "1910-1920", note: "plantation"}   # LoC via Chrome
+    - {file: "web:wellcome:V0047880", image: "https://iiif.wellcomecollection.org/image/V0047880/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/fmmaxkw9", rights: "Public Domain Mark (public domain)", title: "A man recommends a tonic (quinine) to an ill lady by a fireplace", date: "1880", note: "quinine in Victorian homes"}   # LoC via Chrome
+- id: laveran
+  chapter: Chapter 3
+  title: The Parasite in the Blood
+  narration: >
+    The first breakthrough came in 1880, in a military hospital in Constantine, in French Algeria. An army doctor,
+    Alphonse Laveran, was looking at the blood of a feverish soldier under his microscope when he saw something moving
+    inside the red blood cells: tiny living bodies, with whips that lashed back and forth. He was convinced that this
+    was the cause of malaria, a parasite. Most scientists did not believe him. It took better microscopes and new
+    stains in the following decade before they could see it too. Italian scientists in Rome worked out the life cycle
+    in the blood, and gave the parasite its name, Plasmodium. In 1907 Laveran received the Nobel Prize.
+  candidates: ["Alphonse Laveran portrait", "malaria parasites blood microscope lithograph", "Constantine Algeria 19th century", "microscope 1880s"]
+  images:
+    - {file: "web:wellcome:V0003414", image: "https://iiif.wellcomecollection.org/image/V0003414/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/sm7k84dp", rights: "Public Domain Mark (public domain)", title: "Charles Louis Alphonse Laveran. Etching by E. Boilvin, 1894", date: "1894", note: "Laveran, Algeria 1880: the parasite in the blood"}   # LoC via Chrome
+    - {file: "web:wellcome:V0026681", image: "https://iiif.wellcomecollection.org/image/V0026681/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/hx52abvz", rights: "Public Domain Mark (public domain)", title: "Charles Louis Alphonse Laveran. Process print", note: "Laveran"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030693", image: "https://iiif.wellcomecollection.org/image/V0030693/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/nd46cjh5", rights: "Public Domain Mark (public domain)", title: "Malarial infection: cross-section of blood cells (from the work of Laveran). Photograph", date: "ca. 1890", note: "what Laveran saw"}   # LoC via Chrome
+    - {file: "web:wellcome:V0010370EL", image: "https://iiif.wellcomecollection.org/image/V0010370EL/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/zfmexpdb", rights: "Public Domain Mark (public domain)", title: "Malaria parasites seen through a microscope. Colour lithograph after R. Fielding-Ould", date: "ca. 1905", note: "parasites"}   # LoC via Chrome
+    - {file: "web:wellcome:L0004369", image: "https://iiif.wellcomecollection.org/image/L0004369/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/vecth6tc", rights: "CC BY 4.0 (Wellcome Collection)", title: "Stamp showing C.L.A. Laveran, Algeria 1954", date: "1954", note: "Laveran remembered"}   # LoC via Chrome
+- id: manson
+  title: The Mosquito Theory
+  narration: >
+    But how did the parasite get into the blood? In London, a Scottish doctor named Patrick Manson had already shown,
+    years earlier in China, that mosquitoes could carry tiny parasitic worms. He suspected they might carry malaria
+    too. In 1894, a young army surgeon on leave from India came to see him. His name was Ronald Ross. Ross was an
+    unusual doctor. He wrote poems, novels and music, and had not been especially interested in medicine. But Manson
+    showed him the malaria parasite under the microscope, and Ross went back to India determined to find it in a
+    mosquito.
+  candidates: ["Patrick Manson portrait", "Ronald Ross photograph 1890", "London School of Tropical Medicine", "mosquito drawing 19th century"]
+  images:
+    - {file: "web:wellcome:V0027527", image: "https://iiif.wellcomecollection.org/image/V0027527/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/tv6j8mjx", rights: "Public Domain Mark (public domain)", title: "Sir Ronald Ross. Photograph, c.1890", date: "c. 1890", note: "Ross as a young army surgeon"}   # LoC via Chrome
+    - {file: "web:wellcome:L0027821", image: "https://iiif.wellcomecollection.org/image/L0027821/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/cnasgkhv", rights: "Public Domain Mark (public domain)", title: "Sir Patrick Manson, letter from Ronald Ross", note: "Ross-Manson letters"}   # LoC via Chrome
+    - {file: "web:wellcome:L0011946", image: "https://iiif.wellcomecollection.org/image/L0011946/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/tram5926", rights: "CC BY 4.0 (Wellcome Collection)", title: "Sir Ronald Ross at his desk, London, 1904", date: "1904", note: "after the Nobel Prize (1902)"}   # LoC via Chrome
+- id: ross
+  title: Mosquito Day
+  narration: >
+    For two years he caught mosquitoes, let them bite malaria patients, and dissected them one by one, looking for the
+    parasite. Most of his mosquitoes were the wrong kind. Then, in Secunderabad, he tried a mosquito he called the
+    dappled wing. On the twentieth of August 1897, in the wall of its stomach, he found the dark pigmented cells of the
+    malaria parasite. It was the proof that the mosquito carried malaria. The date is still remembered as World
+    Mosquito Day. Ross then showed how the parasite travels to the mosquito's salivary glands, using birds with bird
+    malaria. In 1902 he received the Nobel Prize.
+  candidates: ["Ronald Ross Secunderabad laboratory", "Ronald Ross microscope", "Ronald Ross Calcutta 1898", "dissection malariated mosquito Ross"]
+  images:
+    - {file: "web:wellcome:V0010370ER", image: "https://iiif.wellcomecollection.org/image/V0010370ER/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/p5heqyah", rights: "Public Domain Mark (public domain)", title: "Malaria parasites in the tissues of anopheles mosquitoes, seen through a microscope (colour lithograph)", date: "ca. 1905", note: "parasite in the mosquito"}   # LoC via Chrome
+    - {file: "web:wellcome:M0012598", image: "https://iiif.wellcomecollection.org/image/M0012598/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/affdqsfw", rights: "CC BY 4.0 (Wellcome Collection)", title: "Ronald Ross and Mrs. Ross, Calcutta, 1898", date: "1898", note: "Calcutta 1898 - bird malaria"}   # LoC via Chrome
+    - {file: "web:wellcome:L0029063", image: "https://iiif.wellcomecollection.org/image/L0029063/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/y6c85pm4", rights: "CC BY 4.0 (Wellcome Collection)", title: "Ronald Ross, Hospital at Secunderabad, India", note: "Secunderabad 1897"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030926", image: "https://iiif.wellcomecollection.org/image/V0030926/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/jnmqmegf", rights: "CC BY 4.0 (Wellcome Collection)", title: "Secunderabad, India: the room in which Ronald Ross attributed the transmission of the malaria parasite to the mosquito", note: "'Mosquito Day' 20 Aug 1897 - the room"}   # LoC via Chrome
+    - {file: "web:wellcome:L0029052", image: "https://iiif.wellcomecollection.org/image/L0029052/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/z4k9w6u8", rights: "CC BY 4.0 (Wellcome Collection)", title: "Ronald Ross with a microscope", note: "the discovery"}   # LoC via Chrome
+    - {file: "web:wellcome:L0027605", image: "https://iiif.wellcomecollection.org/image/L0027605/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/pdpfek9c", rights: "CC BY 4.0 (Wellcome Collection)", title: "Dissection of malariated mosquito, R. Ross", note: "Ross's own drawing"}   # LoC via Chrome
+    - {file: "web:wellcome:L0027604", image: "https://iiif.wellcomecollection.org/image/L0027604/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/jnn58fgj", rights: "CC BY 4.0 (Wellcome Collection)", title: "A dissection of malariated mosquito, R. Ross", note: "Ross's own drawing"}   # LoC via Chrome
+    - {file: "web:wellcome:L0027603", image: "https://iiif.wellcomecollection.org/image/L0027603/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/ztfjy4gv", rights: "CC BY 4.0 (Wellcome Collection)", title: "Scheme of proteosoma, R. Ross", note: "bird-malaria scheme"}   # LoC via Chrome
+    - {file: "web:wellcome:L0011944", image: "https://iiif.wellcomecollection.org/image/L0011944/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/ehx8dx9u", rights: "CC BY 4.0 (Wellcome Collection)", title: "Sir R. Ross: discovery of malaria parasite", note: "discovery"}   # LoC via Chrome
+    - {file: "web:wellcome:V0028781", image: "https://iiif.wellcomecollection.org/image/V0028781/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/ha2szfgz", rights: "Public Domain Mark (public domain)", title: "Sir Ronald Ross. Photograph", note: "portrait"}   # LoC via Chrome
+    - {file: "web:wellcome:L0011716", image: "https://iiif.wellcomecollection.org/image/L0011716/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/d58t9hcw", rights: "CC BY 4.0 (Wellcome Collection)", title: "Ronald Ross Gate of Commemoration at Calcutta, 1927", date: "1927", note: "memorial"}   # LoC via Chrome
+- id: grassi
+  title: The Italian Proof
+  narration: >
+    In Rome, the zoologist Giovanni Battista Grassi showed that only one kind of mosquito, the Anopheles, carries
+    human malaria. In December 1898, his team announced that a healthy man had caught malaria from a mosquito that had
+    fed on a patient. A bitter quarrel over who deserved the credit followed between Ross and Grassi, and it lasted for
+    years. Meanwhile, British researchers set up an experimental hut near Ostia, in the fever marshes outside Rome, to test the
+    theory in the open. And in London, Patrick Manson let infected Anopheles mosquitoes bite his own eldest son. The
+    young man fell ill with malaria. The case was closed.
+  candidates: ["Giovanni Battista Grassi portrait", "Roman Campagna malaria commission hut Ostia", "Anopheles mosquito drawing Terzi", "Roman Campagna 1900 photograph"]
+  images:
+    - {file: "web:wellcome:V0022613", image: "https://iiif.wellcomecollection.org/image/V0022613/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/pz5qmgv2", rights: "Public Domain Mark (public domain)", title: "Three researchers outside the British experimental hut near Ostia to verify the mosquito-malaria theory", date: "1900", note: "Roman Campagna experiment 1900 (Sambon & Low lived in a screened hut)"}   # LoC via Chrome
+    - {file: "web:wellcome:V0022614", image: "https://iiif.wellcomecollection.org/image/V0022614/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/q9zk7bjt", rights: "Public Domain Mark (public domain)", title: "Three members of the Roman Campagna Malaria Commission carrying their gear (pen drawing by A. Terzi)", date: "1900", note: "Italy 1900"}   # LoC via Chrome
+    - {file: "web:wellcome:V0022615", image: "https://iiif.wellcomecollection.org/image/V0022615/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/w5rczz8g", rights: "Public Domain Mark (public domain)", title: "Roman Campagna Malaria Commission with a lady carrying their gear (A. Terzi)", date: "1900", note: "Italy 1900"}   # LoC via Chrome
+    - {file: "web:wellcome:V0022549", image: "https://iiif.wellcomecollection.org/image/V0022549/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/hdm4e5bw", rights: "Public Domain Mark (public domain)", title: "A Culicinae mosquito (Aedes aegypti). Coloured drawing by A.J.E. Terzi", date: "1901", note: "mosquito (note: Aedes, not Anopheles)"}   # LoC via Chrome
+- id: panama
+  chapter: Chapter 4
+  title: The Canal
+  narration: >
+    Now the enemy was known, and it could be fought. The greatest test came at the Panama Canal. The French had tried
+    to build a canal there between 1881 and 1889. Yellow fever, malaria and accidents killed an estimated twenty two
+    thousand workers. When the Americans took over in 1904, the army doctor William Gorgas was put in charge of health. His men drained swamps, cut the
+    grass along the ditches, sprayed oil on standing water to kill the larvae, and put screens on the windows and
+    porches of every house. Malaria fell dramatically, and the canal opened in 1914. It was the first time the
+    mosquito had been beaten on such a scale.
+  candidates: ["Panama Canal construction Culebra Cut", "Panama Canal Zone mosquito oil larvicide", "William Crawford Gorgas", "Panama Canal screened houses", "French Panama Canal 1880s"]
+  images:
+    - {file: "web:wellcome:V0030885", image: "https://iiif.wellcomecollection.org/image/V0030885/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/k6nubkxy", rights: "Public Domain Mark (public domain)", title: "Miraflores, Panama Canal Zone: a man sprays larvicide into a ditch (mosquito control)", date: "1910", note: "Gorgas in Panama"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030886", image: "https://iiif.wellcomecollection.org/image/V0030886/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/bb3v62kw", rights: "Public Domain Mark (public domain)", title: "Miraflores, Panama Canal Zone: men burn grass away from the side of a ditch", date: "1910", note: "Panama mosquito brigades"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030424", image: "https://iiif.wellcomecollection.org/image/V0030424/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/cpj9d8gg", rights: "Public Domain Mark (public domain)", title: "Ancon, Panama Canal Zone: a mosquito oil plant with rows of barrels", date: "1910", note: "oiling ponds"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030428", image: "https://iiif.wellcomecollection.org/image/V0030428/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/ykmrngj8", rights: "Public Domain Mark (public domain)", title: "Panama Canal Zone: 'mosquito-proofed' houses with screened porches", date: "ca. 1910", note: "screens"}   # LoC via Chrome
+    - {file: "web:wellcome:V0026456", image: "https://iiif.wellcomecollection.org/image/V0026456/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/u7xrgadd", rights: "Public Domain Mark (public domain)", title: "General William Crawford Gorgas. Photograph by Harris & Ewing", note: "Gorgas"}   # LoC via Chrome
+    - {file: "web:wellcome:V0026461", image: "https://iiif.wellcomecollection.org/image/V0026461/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/zhefte23", rights: "Public Domain Mark (public domain)", title: "General William Crawford Gorgas. Photograph", note: "Gorgas"}   # LoC via Chrome
+    - {file: "web:wellcome:L0011949", image: "https://iiif.wellcomecollection.org/image/L0011949/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/x57mhugv", rights: "CC BY 4.0 (Wellcome Collection)", title: "Sir R. Ross, W.C. Gorgas and Henry Claye Weeks", note: "Ross and Gorgas together"}   # LoC via Chrome
+- id: fever-cure
+  title: Fever as a Cure
+  narration: >
+    Strangely, malaria was also used as a medicine. In 1917, the Austrian psychiatrist Julius Wagner-Jauregg began to
+    infect patients dying of syphilis of the brain with a mild form of malaria. The high fevers killed the syphilis
+    bacteria, and the malaria was then cured with quinine. About fifteen percent of the patients died, but without the
+    treatment almost all of them would have died. Wagner-Jauregg received the Nobel Prize in 1927. It was the third
+    Nobel Prize connected with malaria, and there would be more.
+  candidates: ["Julius Wagner-Jauregg", "Vienna clinic 1920s", "psychiatric hospital Vienna 1920s"]
+  images:
+- id: war
+  title: Malaria at War
+  narration: >
+    In the Second World War, malaria was one of the most dangerous enemies of all. In the South Pacific, about five
+    hundred thousand American servicemen caught it. Scientists raced to find new drugs to replace
+    quinine. One of them was a drug developed in
+    Germany in the 1930s and officially named chloroquine in 1946. It was cheap and powerful. Armies printed posters,
+    made cartoons and handed out mosquito nets and tablets. In Italy and North Africa, soldiers sprayed a new chemical
+    whose effect on insects had been discovered only in 1939.
+  candidates: ["World War II malaria poster", "soldiers mosquito net Pacific 1943", "malaria control unit Army 1944", "Atabrine tablets soldiers", "power spraying huts Algeria 1944"]
+  images:
+    - {file: "web:wellcome:V0030275", image: "https://iiif.wellcomecollection.org/image/V0030275/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/bry73c75", rights: "Public Domain Mark (public domain)", title: "Trinidad: a mosquito net for head and neck modelled by a man wearing a hat", date: "1900-1920", note: "protection"}   # LoC via Chrome
+    - {file: "web:wellcome:V0030263ER", image: "https://iiif.wellcomecollection.org/image/V0030263ER/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/ucwb62nv", rights: "Public Domain Mark (public domain)", title: "Mosquito headnet with cap, modelled by a man smoking a pipe", date: "1902-1918", note: "protection"}   # LoC via Chrome
+    - {file: "web:wellcome:L0011631", image: "https://iiif.wellcomecollection.org/image/L0011631/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/pdfnmrhe", rights: "CC BY 4.0 (Wellcome Collection)", title: "Soldiers and quinine", note: "soldiers' quinine ration"}   # LoC via Chrome
+- id: ddt
+  title: DDT
+  narration: >
+    The chemical was DDT. Paul Müller, a Swiss chemist, had discovered that it killed insects on contact, and in 1948
+    he received the Nobel Prize. In 1944, in Castel Volturno near Naples and then in the delta of the Tiber, teams
+    sprayed DDT on the inside walls of every house. A single coat kept killing mosquitoes for weeks. After the war,
+    Italy and the island of Sardinia were sprayed from end to end. Malaria, which had haunted Rome for two thousand
+    years, disappeared. In the United States, a national programme between 1947 and 1952 ended it there too.
+  candidates: ["DDT spraying 1940s house", "Sardinia malaria campaign 1946", "DDT spraying Italy 1944", "Paul Hermann Müller"]
+  images:
+    - {file: "web:wellcome:V0030245", image: "https://iiif.wellcomecollection.org/image/V0030245/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/qgkwuzar", rights: "Public Domain Mark (public domain)", title: "The anti-malaria school, Nettuno, Italy: a mosquito breeding cage in a classroom", date: "1918-1937", note: "Italy: teaching children"}   # LoC via Chrome
+- id: eradication
+  title: The Dream of Eradication
+  narration: >
+    In 1955, the World Health Organization set an extraordinary goal: to wipe malaria off the face of the earth. The
+    Global Malaria Eradication Programme sprayed millions of homes. Malaria disappeared from Europe, the Soviet Union,
+    Taiwan, much of the Caribbean and the Balkans. In Sri Lanka, there had been about a million cases a year. In 1963,
+    there were eighteen. Then the money ran out and the spraying stopped. By 1969, Sri Lanka was back to hundreds of
+    thousands of cases. Mosquitoes had become resistant to DDT, and parasites resistant to chloroquine. In tropical Africa,
+    where malaria was worst, eradication was tried only in small pilot projects and soon given up.
+  candidates: ["malaria eradication stamp 1962", "world united against malaria stamp", "WHO DDT spraying 1950s", "Ceylon malaria 1950s"]
+  images:
+    - {file: "web:wellcome:L0074987", image: "https://iiif.wellcomecollection.org/image/L0074987/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/vzygwq22", rights: "CC BY 4.0 (Wellcome Collection)", title: "Malaria eradication: the world united against malaria - Pakistan stamp", date: "1962", note: "WHO eradication campaign 1962 stamps"}   # LoC via Chrome
+    - {file: "web:wellcome:L0074983", image: "https://iiif.wellcomecollection.org/image/L0074983/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/r2245dwa", rights: "CC BY 4.0 (Wellcome Collection)", title: "The world united against malaria - Palestine/UAR stamp", date: "1962", note: "WHO 1962"}   # LoC via Chrome
+    - {file: "web:wellcome:L0074986", image: "https://iiif.wellcomecollection.org/image/L0074986/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/d2fckd5n", rights: "CC BY 4.0 (Wellcome Collection)", title: "Le monde uni contre le paludisme - Haiti stamp", date: "1962", note: "WHO 1962"}   # LoC via Chrome
+- id: silent-spring
+  title: Silent Spring
+  narration: >
+    DDT had another problem. In 1962, the American biologist Rachel Carson published Silent Spring, a book about what
+    the massive spraying of pesticides on farms was doing to birds, fish and the whole natural world. It started the
+    modern environmental movement, and in 1972 the United States banned DDT for use in agriculture. It was never banned
+    for fighting malaria, and small amounts are still sprayed inside homes in some countries today.
+  candidates: ["Rachel Carson 1940s", "crop dusting DDT 1950s", "DDT spraying field 1950s"]
+  images:
+- id: project-523
+  chapter: Chapter 5
+  title: Project 523
+  narration: >
+    The answer to drug resistance came from an unexpected place. On the twenty third of May 1967, during the Vietnam
+    War, when North Vietnamese soldiers were dying of drug-resistant malaria, the Chinese government started a secret
+    programme to find a new malaria drug, called Project 523. A young
+    pharmacologist, Tu Youyou, led a team that tested more than two thousand traditional Chinese remedies. One of them
+    used sweet wormwood, qinghao. It worked, but not reliably. Tu went back to an ancient text, a handbook of emergency
+    prescriptions written by the physician Ge Hong in the fourth century. It said: take a handful of qinghao, soak it
+    in two litres of water, wring out the juice and drink it all. The key, Tu realised, was cold water. Heat destroyed
+    the active ingredient. Her team extracted it at low temperature, and called it artemisinin.
+  candidates: ["Artemisia annua plant", "Tu Youyou", "Chinese pharmacy traditional herbs", "Chinese medicine manuscript"]
+  images:
+- id: artemisinin
+  title: A Nobel Prize for a Herb
+  narration: >
+    The first successful trials in people were published in 1979. In 1985, another Chinese team combined a form of
+    artemisinin with a second drug in a single tablet. Today, artemisinin combination therapies are the standard
+    treatment for the deadliest form of malaria all over the world. In Africa, after they were introduced, malaria
+    deaths fell by half. In 2015, Tu Youyou became the first woman from the People's Republic of China to receive a Nobel
+    Prize. She had no postgraduate degree and had never studied abroad.
+  candidates: ["artemisinin tablets", "Tu Youyou Nobel 2015", "malaria treatment Africa", "Artemisia annua field"]
+  images:
+    - {file: "web:wellcome:B0008751", image: "https://iiif.wellcomecollection.org/image/B0008751/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/u27jejrv", rights: "CC BY 4.0 (Wellcome Collection)", title: "Blister pack of chloroquine antimalarial tablets", note: "chloroquine and resistance"}   # LoC via Chrome
+- id: today
+  title: The War Goes On
+  narration: >
+    Malaria has not gone away. In 2024 there were about two hundred and eighty million cases and six hundred thousand
+    deaths. Almost all of them were in Africa, and young children are the most at risk. A famous claim says that
+    malaria has killed half of all the people who ever lived. Statisticians who looked for the source of that number
+    could not find one, and their own estimate is closer to one death in twenty. That is still more than almost any
+    other disease. There is new hope. In 2023, a second malaria vaccine, R21, was recommended for children, with an
+    efficacy of more than seventy five percent in trials. Mosquito nets treated with insecticide hang over millions of beds.
+    Europe has been free of malaria since 2015. The oldest killer can be beaten. It is a matter of time, money and
+    will. If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the
+    archives.
+  candidates: ["mosquito net bed Africa", "malaria vaccine child", "Anopheles mosquito modern photo", "children Africa clinic"]
+  images:
+    - {file: "web:wellcome:B0008756", image: "https://iiif.wellcomecollection.org/image/B0008756/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/dynpuf65", rights: "CC BY 4.0 (Wellcome Collection)", title: "Mosquito (Anopheles stephensi) - modern micrograph", note: "today: the vector"}   # LoC via Chrome
+    - {file: "web:wellcome:B0010254", image: "https://iiif.wellcomecollection.org/image/B0010254/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/bx9pv7cj", rights: "CC BY 4.0 (Wellcome Collection)", title: "Plasmodium ookinetes, malaria parasite life cycle, SEM", note: "today: the parasite"}   # LoC via Chrome
+thumbnail:
+  scene: ross
+  big: "MALARIA"
+  small: "THE OLDEST KILLER"
+tags:
+- malaria
+- history of malaria
+- Ronald Ross
+- mosquito
+- quinine
+- cinchona
+- Laveran
+- Panama Canal
+- DDT
+- Tu Youyou
+- artemisinin
+- malaria vaccine
+- history of medicine
+- history documentary
+- archive photos
+references:
+- 'Wikipedia: Malaria; History of malaria; Malaria eradication; Quinine; Cinchona; Jesuit''s bark; Charles Louis Alphonse Laveran; Ronald Ross; Patrick Manson; Giovanni Battista Grassi; William C. Gorgas; DDT; Chloroquine; Tu Youyou; Artemisinin; RTS,S; Malaria vaccine (R21/Matrix-M)'
+- 'Wellcome Collection (public domain / CC BY images)'

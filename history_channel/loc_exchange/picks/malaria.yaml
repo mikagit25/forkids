@@ -2,7 +2,7 @@
 # id = Wellcome image number; image = IIIF full/max. Items without an image number: use page_url (works/<id>).
 # Not on Wellcome as PD: WWII US Army malaria posters, Private Snafu stills, Tu Youyou -> Commons / NARA / NLM please.
 
-- scene: tbd
+- scene: bark
   source: wellcome
   id: V0030654
   image: "https://iiif.wellcomecollection.org/image/V0030654/full/max/0/default.jpg"
@@ -12,7 +12,7 @@
   date: "1750-1850"
   note: "cinchona: the bark from the Andes"
 
-- scene: tbd
+- scene: bark
   source: wellcome
   id: V0043209
   image: "https://iiif.wellcomecollection.org/image/V0043209/full/max/0/default.jpg"
@@ -22,7 +22,7 @@
   date: "c. 1867"
   note: "bark hunters"
 
-- scene: tbd
+- scene: bark
   source: wellcome
   id: L0016709
   image: "https://iiif.wellcomecollection.org/image/L0016709/full/max/0/default.jpg"
@@ -32,7 +32,7 @@
   date: ""
   note: "the Chinchon legend (a myth - say so)"
 
-- scene: tbd
+- scene: bark
   source: wellcome
   id: V0048080
   image: "https://iiif.wellcomecollection.org/image/V0048080/full/max/0/default.jpg"
@@ -42,7 +42,7 @@
   date: ""
   note: "the countess legend"
 
-- scene: tbd
+- scene: bark
   source: wellcome
   id: V0010839
   image: "https://iiif.wellcomecollection.org/image/V0010839/full/max/0/default.jpg"
@@ -52,7 +52,7 @@
   date: ""
   note: "the myth"
 
-- scene: tbd
+- scene: bark
   source: wellcome
   id: V0010837
   image: "https://iiif.wellcomecollection.org/image/V0010837/full/max/0/default.jpg"
@@ -62,7 +62,7 @@
   date: ""
   note: "map"
 
-- scene: tbd
+- scene: bark
   source: wellcome
   id: L0010560EA
   image: "https://iiif.wellcomecollection.org/image/L0010560EA/full/max/0/default.jpg"
@@ -72,7 +72,7 @@
   date: ""
   note: "early European knowledge"
 
-- scene: tbd
+- scene: quinine
   source: wellcome
   id: V0043951
   image: "https://iiif.wellcomecollection.org/image/V0043951/full/max/0/default.jpg"
@@ -82,7 +82,7 @@
   date: "1839-42"
   note: "botanical"
 
-- scene: tbd
+- scene: quinine
   source: wellcome
   id: V0024523
   image: "https://iiif.wellcomecollection.org/image/V0024523/full/max/0/default.jpg"
@@ -92,7 +92,7 @@
   date: "c. 1640"
   note: "Jesuit's bark trade"
 
-- scene: tbd
+- scene: quinine
   source: wellcome
   id: L0019168
   image: "https://iiif.wellcomecollection.org/image/L0019168/full/max/0/default.jpg"
@@ -102,7 +102,7 @@
   date: "1880"
   note: "botanical"
 
-- scene: tbd
+- scene: quinine
   source: wellcome
   id: V0027531
   image: "https://iiif.wellcomecollection.org/image/V0027531/full/max/0/default.jpg"
@@ -112,7 +112,7 @@
   date: ""
   note: "quinine isolated 1820 (Pelletier & Caventou)"
 
-- scene: tbd
+- scene: empire
   source: wellcome
   id: V0030284
   image: "https://iiif.wellcomecollection.org/image/V0030284/full/max/0/default.jpg"
@@ -122,7 +122,7 @@
   date: "1905-1920"
   note: "British India's quinine plantations"
 
-- scene: tbd
+- scene: empire
   source: wellcome
   id: V0030282
   image: "https://iiif.wellcomecollection.org/image/V0030282/full/max/0/default.jpg"
@@ -132,7 +132,7 @@
   date: "1905-1920"
   note: "plantation work"
 
-- scene: tbd
+- scene: empire
   source: wellcome
   id: V0030288
   image: "https://iiif.wellcomecollection.org/image/V0030288/full/max/0/default.jpg"
@@ -142,7 +142,7 @@
   date: "1910-1920"
   note: "plantation"
 
-- scene: tbd
+- scene: quinine
   source: wellcome
   id: V0030292
   image: "https://iiif.wellcomecollection.org/image/V0030292/full/max/0/default.jpg"
@@ -152,7 +152,7 @@
   date: "1910-1920"
   note: "workers"
 
-- scene: tbd
+- scene: empire
   source: wellcome
   id: V0047880
   image: "https://iiif.wellcomecollection.org/image/V0047880/full/max/0/default.jpg"
@@ -162,7 +162,7 @@
   date: "1880"
   note: "quinine in Victorian homes"
 
-- scene: tbd
+- scene: laveran
   source: wellcome
   id: V0003414
   image: "https://iiif.wellcomecollection.org/image/V0003414/full/max/0/default.jpg"
@@ -172,7 +172,7 @@
   date: "1894"
   note: "Laveran, Algeria 1880: the parasite in the blood"
 
-- scene: tbd
+- scene: laveran
   source: wellcome
   id: V0026681
   image: "https://iiif.wellcomecollection.org/image/V0026681/full/max/0/default.jpg"
@@ -182,7 +182,7 @@
   date: ""
   note: "Laveran"
 
-- scene: tbd
+- scene: laveran
   source: wellcome
   id: V0030693
   image: "https://iiif.wellcomecollection.org/image/V0030693/full/max/0/default.jpg"
@@ -192,7 +192,7 @@
   date: "ca. 1890"
   note: "what Laveran saw"
 
-- scene: tbd
+- scene: laveran
   source: wellcome
   id: V0010370EL
   image: "https://iiif.wellcomecollection.org/image/V0010370EL/full/max/0/default.jpg"
@@ -202,7 +202,7 @@
   date: "ca. 1905"
   note: "parasites"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: V0010370ER
   image: "https://iiif.wellcomecollection.org/image/V0010370ER/full/max/0/default.jpg"
@@ -212,7 +212,7 @@
   date: "ca. 1905"
   note: "parasite in the mosquito"
 
-- scene: tbd
+- scene: manson
   source: wellcome
   id: V0027527
   image: "https://iiif.wellcomecollection.org/image/V0027527/full/max/0/default.jpg"
@@ -222,7 +222,7 @@
   date: "c. 1890"
   note: "Ross as a young army surgeon"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: M0012598
   image: "https://iiif.wellcomecollection.org/image/M0012598/full/max/0/default.jpg"
@@ -232,7 +232,7 @@
   date: "1898"
   note: "Calcutta 1898 - bird malaria"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: L0029063
   image: "https://iiif.wellcomecollection.org/image/L0029063/full/max/0/default.jpg"
@@ -242,7 +242,7 @@
   date: ""
   note: "Secunderabad 1897"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: V0030926
   image: "https://iiif.wellcomecollection.org/image/V0030926/full/max/0/default.jpg"
@@ -252,7 +252,7 @@
   date: ""
   note: "'Mosquito Day' 20 Aug 1897 - the room"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: L0029052
   image: "https://iiif.wellcomecollection.org/image/L0029052/full/max/0/default.jpg"
@@ -262,7 +262,7 @@
   date: ""
   note: "the discovery"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: L0027605
   image: "https://iiif.wellcomecollection.org/image/L0027605/full/max/0/default.jpg"
@@ -272,7 +272,7 @@
   date: ""
   note: "Ross's own drawing"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: L0027604
   image: "https://iiif.wellcomecollection.org/image/L0027604/full/max/0/default.jpg"
@@ -282,7 +282,7 @@
   date: ""
   note: "Ross's own drawing"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: L0027603
   image: "https://iiif.wellcomecollection.org/image/L0027603/full/max/0/default.jpg"
@@ -292,7 +292,7 @@
   date: ""
   note: "bird-malaria scheme"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: L0011944
   image: "https://iiif.wellcomecollection.org/image/L0011944/full/max/0/default.jpg"
@@ -302,7 +302,7 @@
   date: ""
   note: "discovery"
 
-- scene: tbd
+- scene: manson
   source: wellcome
   id: L0027821
   image: "https://iiif.wellcomecollection.org/image/L0027821/full/max/0/default.jpg"
@@ -312,7 +312,7 @@
   date: ""
   note: "Ross-Manson letters"
 
-- scene: tbd
+- scene: manson
   source: wellcome
   id: L0011946
   image: "https://iiif.wellcomecollection.org/image/L0011946/full/max/0/default.jpg"
@@ -322,7 +322,7 @@
   date: "1904"
   note: "after the Nobel Prize (1902)"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: V0028781
   image: "https://iiif.wellcomecollection.org/image/V0028781/full/max/0/default.jpg"
@@ -332,7 +332,7 @@
   date: ""
   note: "portrait"
 
-- scene: tbd
+- scene: ross
   source: wellcome
   id: L0011716
   image: "https://iiif.wellcomecollection.org/image/L0011716/full/max/0/default.jpg"
@@ -342,7 +342,7 @@
   date: "1927"
   note: "memorial"
 
-- scene: tbd
+- scene: grassi
   source: wellcome
   id: V0022613
   image: "https://iiif.wellcomecollection.org/image/V0022613/full/max/0/default.jpg"
@@ -352,7 +352,7 @@
   date: "1900"
   note: "Roman Campagna experiment 1900 (Sambon & Low lived in a screened hut)"
 
-- scene: tbd
+- scene: grassi
   source: wellcome
   id: V0022614
   image: "https://iiif.wellcomecollection.org/image/V0022614/full/max/0/default.jpg"
@@ -362,7 +362,7 @@
   date: "1900"
   note: "Italy 1900"
 
-- scene: tbd
+- scene: grassi
   source: wellcome
   id: V0022615
   image: "https://iiif.wellcomecollection.org/image/V0022615/full/max/0/default.jpg"
@@ -372,7 +372,7 @@
   date: "1900"
   note: "Italy 1900"
 
-- scene: tbd
+- scene: ddt
   source: wellcome
   id: V0030245
   image: "https://iiif.wellcomecollection.org/image/V0030245/full/max/0/default.jpg"
@@ -382,7 +382,7 @@
   date: "1918-1937"
   note: "Italy: teaching children"
 
-- scene: tbd
+- scene: grassi
   source: wellcome
   id: V0022549
   image: "https://iiif.wellcomecollection.org/image/V0022549/full/max/0/default.jpg"
@@ -392,7 +392,7 @@
   date: "1901"
   note: "mosquito (note: Aedes, not Anopheles)"
 
-- scene: tbd
+- scene: empire
   source: wellcome
   id: kk93fhkz
   page_url: "https://wellcomecollection.org/works/kk93fhkz"
@@ -401,7 +401,7 @@
   date: "1873"
   note: "'white man's grave' - Africa"
 
-- scene: tbd
+- scene: war
   source: wellcome
   id: V0030275
   image: "https://iiif.wellcomecollection.org/image/V0030275/full/max/0/default.jpg"
@@ -411,7 +411,7 @@
   date: "1900-1920"
   note: "protection"
 
-- scene: tbd
+- scene: war
   source: wellcome
   id: V0030263ER
   image: "https://iiif.wellcomecollection.org/image/V0030263ER/full/max/0/default.jpg"
@@ -421,7 +421,7 @@
   date: "1902-1918"
   note: "protection"
 
-- scene: tbd
+- scene: panama
   source: wellcome
   id: V0030885
   image: "https://iiif.wellcomecollection.org/image/V0030885/full/max/0/default.jpg"
@@ -431,7 +431,7 @@
   date: "1910"
   note: "Gorgas in Panama"
 
-- scene: tbd
+- scene: panama
   source: wellcome
   id: V0030886
   image: "https://iiif.wellcomecollection.org/image/V0030886/full/max/0/default.jpg"
@@ -441,7 +441,7 @@
   date: "1910"
   note: "Panama mosquito brigades"
 
-- scene: tbd
+- scene: panama
   source: wellcome
   id: V0030424
   image: "https://iiif.wellcomecollection.org/image/V0030424/full/max/0/default.jpg"
@@ -451,7 +451,7 @@
   date: "1910"
   note: "oiling ponds"
 
-- scene: tbd
+- scene: panama
   source: wellcome
   id: V0030428
   image: "https://iiif.wellcomecollection.org/image/V0030428/full/max/0/default.jpg"
@@ -461,7 +461,7 @@
   date: "ca. 1910"
   note: "screens"
 
-- scene: tbd
+- scene: panama
   source: wellcome
   id: V0026456
   image: "https://iiif.wellcomecollection.org/image/V0026456/full/max/0/default.jpg"
@@ -471,7 +471,7 @@
   date: ""
   note: "Gorgas"
 
-- scene: tbd
+- scene: panama
   source: wellcome
   id: V0026461
   image: "https://iiif.wellcomecollection.org/image/V0026461/full/max/0/default.jpg"
@@ -481,7 +481,7 @@
   date: ""
   note: "Gorgas"
 
-- scene: tbd
+- scene: panama
   source: wellcome
   id: L0011949
   image: "https://iiif.wellcomecollection.org/image/L0011949/full/max/0/default.jpg"
@@ -491,7 +491,7 @@
   date: ""
   note: "Ross and Gorgas together"
 
-- scene: tbd
+- scene: war
   source: wellcome
   id: gw9brf46
   page_url: "https://wellcomecollection.org/works/gw9brf46"
@@ -500,7 +500,7 @@
   date: "1944"
   note: "WWII spraying (DDT era)"
 
-- scene: tbd
+- scene: eradication
   source: wellcome
   id: L0074987
   image: "https://iiif.wellcomecollection.org/image/L0074987/full/max/0/default.jpg"
@@ -510,7 +510,7 @@
   date: "1962"
   note: "WHO eradication campaign 1962 stamps"
 
-- scene: tbd
+- scene: eradication
   source: wellcome
   id: L0074983
   image: "https://iiif.wellcomecollection.org/image/L0074983/full/max/0/default.jpg"
@@ -520,7 +520,7 @@
   date: "1962"
   note: "WHO 1962"
 
-- scene: tbd
+- scene: eradication
   source: wellcome
   id: L0074986
   image: "https://iiif.wellcomecollection.org/image/L0074986/full/max/0/default.jpg"
@@ -530,7 +530,7 @@
   date: "1962"
   note: "WHO 1962"
 
-- scene: tbd
+- scene: laveran
   source: wellcome
   id: L0004369
   image: "https://iiif.wellcomecollection.org/image/L0004369/full/max/0/default.jpg"
@@ -540,7 +540,7 @@
   date: "1954"
   note: "Laveran remembered"
 
-- scene: tbd
+- scene: war
   source: wellcome
   id: L0011631
   image: "https://iiif.wellcomecollection.org/image/L0011631/full/max/0/default.jpg"
@@ -550,7 +550,7 @@
   date: ""
   note: "soldiers' quinine ration"
 
-- scene: tbd
+- scene: today
   source: wellcome
   id: B0008756
   image: "https://iiif.wellcomecollection.org/image/B0008756/full/max/0/default.jpg"
@@ -560,7 +560,7 @@
   date: ""
   note: "today: the vector"
 
-- scene: tbd
+- scene: today
   source: wellcome
   id: B0010254
   image: "https://iiif.wellcomecollection.org/image/B0010254/full/max/0/default.jpg"
@@ -570,7 +570,7 @@
   date: ""
   note: "today: the parasite"
 
-- scene: tbd
+- scene: artemisinin
   source: wellcome
   id: B0008751
   image: "https://iiif.wellcomecollection.org/image/B0008751/full/max/0/default.jpg"
