@@ -201,6 +201,9 @@ scenes:
       - {file: "curid:129393867"}
       - {file: "curid:35859204"}
       - {file: "curid:35859207"}
+      - {file: "curid:29223558"}
+      - {file: "curid:29123269"}
+      - {file: "curid:29223874"}
 
   - id: kenny
     chapter: "VIII. Sister Kenny"
@@ -240,6 +243,11 @@ scenes:
       - {file: "curid:46892464"}
       - {file: "curid:46910463"}
       - {file: "curid:46894300"}
+      - {file: "curid:232733", match: "a young researcher in New York"}
+      - {file: "curid:158322407", match: "made a vaccine from virus grown in monkey spinal cords"}
+      - {file: "curid:18503046"}
+      - {file: "curid:550715", match: "The breakthrough came in Boston"}
+      - {file: "curid:47310225", match: "At the University of Pittsburgh"}
 
   - id: trial
     chapter: "X. The Polio Pioneers"
