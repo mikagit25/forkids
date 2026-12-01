@@ -1,0 +1,245 @@
+# Status: script v1 (1.12.2026); facts in factcheck.md; images: Illustrated Police News / Punch / Booth map / LoC / Commons (PD) + Chrome
+# Tone: no wound descriptions, no mortuary photos, no "solving" the case; the five women are the centre of the story.
+title: "Jack the Ripper: The Autumn of Terror in Victorian London"
+subtitle: "Five women, one square mile of poverty, and the newspapers that turned an unknown killer into a legend"
+slug: jack-the-ripper
+language: en
+era: [1870, 1910]
+visual_context: "Whitechapel East End London 1880s slum lodging house Victorian police newspaper illustration"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1888
+  mood: tense
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    In the autumn of 1888, in the poorest streets of London, five women were murdered in ten weeks. Newspapers sold a
+    million copies a day. A letter signed with a strange name arrived at a news agency. The killer was never caught,
+    and that name has never been forgotten.
+  candidates: ["Whitechapel 1888 street night illustration", "Illustrated Police News 1888 Whitechapel", "Victorian London fog street", "Dear Boss letter"]
+  images:
+- id: east-end
+  chapter: Chapter 1
+  title: The Other London
+  narration: >
+    In 1888, London was the largest and richest city in the world, the capital of an empire. But a short walk east of
+    the banks of the City lay another London. Whitechapel and Spitalfields were packed with the poorest people in
+    England: dock workers, market porters, Irish families, and from 1882, thousands of Jewish refugees fleeing
+    persecution in the Russian Empire. About eighty thousand people lived in Whitechapel alone. More than half the
+    children born in the East End died before the age of five. Drink, violence and hunger were everyday things.
+  candidates: ["Whitechapel 1880s street photograph", "Spitalfields 1880s", "East End London slum 19th century", "Jewish immigrants East End 1890s", "London docks 1880s"]
+  images:
+- id: doss
+  title: Fourpence a Night
+  narration: >
+    Thousands of people had no home at all. Every night, about eight thousand five hundred of them slept in the two
+    hundred and thirty three common lodging houses of Whitechapel. A bed in a shared dormitory cost fourpence. For
+    twopence, you could sleep sitting on a bench, leaning over a rope stretched across the room. Many women who had
+    lost husbands, homes or work survived any way they could: cleaning, selling small things on the street, hop picking
+    in Kent in the summer, and sometimes selling themselves. If they could not find the fourpence, they walked the
+    streets until morning.
+  candidates: ["common lodging house London 1880s", "doss house Whitechapel illustration", "homeless London 19th century", "Thrawl Street", "hop picking Kent Victorian"]
+  images:
+- id: police
+  title: The Police of 1888
+  narration: >
+    The streets were watched by the Metropolitan Police, a force less than sixty years old. Its commissioner was Sir
+    Charles Warren, a former army officer, unpopular after police had broken up a demonstration in Trafalgar Square
+    the year before, on a day remembered as Bloody Sunday. There were no fingerprints, no photographs of suspects at
+    the scene, and no way of telling one person's blood from another's. Detectives relied on witnesses, informers and
+    shoe leather.
+  candidates: ["Charles Warren Metropolitan Police commissioner", "Metropolitan Police constable 1880s", "Bloody Sunday Trafalgar Square 1887", "Scotland Yard 1880s"]
+  images:
+- id: before
+  title: Before the Autumn
+  narration: >
+    Violence against women in the East End was not new. In April 1888, Emma Smith was attacked by a gang of two or three
+    men in Osborn Street and died the next day in the London Hospital. In August, Martha Tabram was found dead on a
+    staircase in George Yard. Police later put these cases, and others up to 1891, into a single file known as the
+    Whitechapel murders: eleven women in all. Whether one man was responsible for any of them has been argued about
+    ever since. But five deaths in the autumn of 1888 came to be seen as the work of a single killer, and the women who
+    died are now known as the canonical five.
+  candidates: ["Osborn Street Whitechapel", "George Yard Buildings", "London Hospital Whitechapel 1880s", "Whitechapel 1888 map"]
+  images:
+- id: polly
+  chapter: Chapter 2
+  title: Polly
+  narration: >
+    Mary Ann Nichols, known as Polly, was born in London in 1845, the daughter of a locksmith. At eighteen she married a
+    printer's machinist, and they had five children. The marriage broke down, and Polly drifted between workhouses,
+    lodging houses and jobs as a servant. In the summer of 1888 she was sharing a bed in a lodging house in Thrawl
+    Street. On the night of the thirtieth of August, she was turned away because she did not have fourpence. She was
+    in good spirits. Look what a jolly bonnet I've got now, she said, and went out to earn the money. In the early hours
+    of the thirty first of August, she was found dead in Buck's Row. She was forty three.
+  candidates: ["Buck's Row Whitechapel", "Mary Ann Nichols", "Thrawl Street Spitalfields 1880s", "Whitechapel Road 1880s"]
+  images:
+- id: annie
+  title: Annie
+  narration: >
+    Annie Chapman was the daughter of a soldier. She had married a coachman and lived for a time in Windsor, near the
+    royal castle, where her husband worked on a country estate. They had three children; their eldest daughter died at
+    twelve. Annie drank, and in 1884 she and her husband separated. When he died at Christmas 1886, the weekly ten shillings
+    he had sent her stopped. She sold crochet work and flowers, and lived in a lodging house on Dorset Street. Early on the
+    eighth of September, she was found in the back yard of 29 Hanbury Street. A witness had seen her outside a short
+    time before, talking to a man in a dark coat and a deerstalker hat.
+  candidates: ["Hanbury Street Spitalfields", "Annie Chapman", "Dorset Street Spitalfields 1890s", "Windsor 1880s"]
+  images:
+- id: leather-apron
+  title: Leather Apron
+  narration: >
+    Panic swept the East End. Newspapers wrote about a mysterious figure the locals called Leather Apron. The stories
+    were full of invention, and many hinted that the killer must be a foreigner or a Jew. A Jewish bootmaker named John
+    Pizer, who really was known by that nickname, was arrested, though the inspector reported that there was no
+    evidence against him. He was released when his alibis were confirmed. Local businessmen formed a Whitechapel
+    Vigilance Committee to patrol the streets at night and offered their own reward.
+  candidates: ["Leather Apron 1888 newspaper", "Whitechapel Vigilance Committee", "Illustrated Police News September 1888", "Victorian crowd Whitechapel"]
+  images:
+- id: dear-boss
+  chapter: Chapter 3
+  title: Dear Boss
+  narration: >
+    On the twenty seventh of September, the Central News Agency in London received a letter written in red ink. It
+    began Dear Boss, and boasted about the murders in a mocking, cheerful tone. It was signed: yours truly, Jack the
+    Ripper. Most police officers believed it was a hoax, probably written by a journalist to sell newspapers. Years
+    later, a senior police officer named the journalist he believed had written it. But once the letter was published,
+    the name spread across the world. Hundreds of copycat letters followed. The
+    name Jack was already familiar to Londoners from an older legend, Spring-heeled Jack, a phantom said to leap over
+    walls. After 1888, newspapers would give nicknames to murderers all over the world, and many of them would be
+    called rippers.
+  candidates: ["Dear Boss letter 1888", "Central News Agency London", "Victorian newspaper office", "Saucy Jacky postcard"]
+  images:
+- id: double-event
+  title: The Double Event
+  narration: >
+    Three nights later, on the thirtieth of September, two women were killed within an hour of each other. Elizabeth
+    Stride was born on a farm near Gothenburg in Sweden. She had come to London in 1866, married a ship's carpenter, and
+    spoke English, a friend said, as well as an Englishwoman. Friends called her Long Liz. She was found at one in the morning in a yard off Berner
+    Street. Three quarters of an hour later, Catherine Eddowes was found in Mitre Square, inside the City of London.
+    She came from Wolverhampton, had been orphaned at fifteen, and spent summers picking hops in Kent with her partner.
+    Shortly before, they had split their last sixpence: fourpence for his bed, twopence for hers.
+  candidates: ["Mitre Square City of London", "Berner Street Whitechapel", "Elizabeth Stride", "Catherine Eddowes", "Gothenburg 1860s"]
+  images:
+- id: chalk
+  title: Writing on the Wall
+  narration: >
+    That same night, a policeman found a piece of Eddowes's apron in a doorway in Goulston Street. Above it, on the
+    wall, someone had written in chalk a strange sentence about the Jews. Nobody knows if the killer wrote it. Sir
+    Charles Warren, afraid that it might start riots against the Jewish community, ordered it washed away before dawn,
+    before it could be photographed. Officers of the City Police protested that it was
+    evidence. The newspapers called that night the double event, a
+    phrase that appeared in a postcard signed Saucy Jacky, received the next day.
+  candidates: ["Goulston Street Whitechapel", "Whitechapel synagogue 1880s", "chalk wall Victorian street", "Petticoat Lane 1880s"]
+  images:
+- id: from-hell
+  title: From Hell
+  narration: >
+    On the sixteenth of October, George Lusk, the head of the Vigilance Committee, received a small box in the post.
+    Inside was half of a human kidney, preserved in spirits, and a letter in crude handwriting that began: From hell.
+    It was not signed Jack the Ripper, and it was very different from the other letters. A doctor at the London
+    Hospital said the kidney was human. Whether it really came from Catherine Eddowes, or was a medical student's
+    grim joke, has been argued about ever since.
+  candidates: ["From Hell letter 1888", "George Lusk", "London Hospital Whitechapel 1880s", "Whitechapel Vigilance Committee"]
+  images:
+- id: mary-jane
+  chapter: Chapter 4
+  title: Mary Jane
+  narration: >
+    Mary Jane Kelly was the youngest, about twenty five. She told friends she had been born in Ireland, around 1863, and
+    later lived in Wales, where she married a young miner who was killed in an explosion. In London she lived with a fish porter from
+    Billingsgate market, Joseph Barnett, in a single small room at 13 Miller's Court, off Dorset Street. They had quarrelled because she
+    had let a homeless woman sleep in their room. On the morning of the ninth of November, the day of the Lord Mayor's
+    Show, the landlord's man went to collect her rent. She had been killed in her room. It was the last of the five.
+  candidates: ["Miller's Court Dorset Street", "Dorset Street Spitalfields", "Lord Mayor's Show 1888", "Mary Jane Kelly"]
+  images:
+- id: investigation
+  title: The Hunt
+  narration: >
+    The police carried out the largest manhunt London had ever seen. Detective Inspector Frederick Abberline was sent
+    from Scotland Yard to lead the work on the ground. Officers went from house to house. More than two thousand people
+    were questioned, more than three hundred investigated, and eighty detained. Seventy six butchers and slaughtermen
+    were checked. A police surgeon, Thomas Bond, wrote what is now considered the earliest surviving offender profile: a man of
+    solitary habits, with no real anatomical skill. The killer was never found.
+  candidates: ["Frederick Abberline", "Metropolitan Police H Division", "Scotland Yard detectives 1888", "police constable Whitechapel 1888"]
+  images:
+- id: press
+  title: The Newspaper Murders
+  narration: >
+    Jack the Ripper was not the first serial killer, but he was the first to become a worldwide media sensation. By
+    1888, school was compulsory, more working people could read, and cheap newspapers cost as little as halfpenny. At the
+    height of the panic, more than a million copies of papers covering the murders were sold every day. The Illustrated
+    Police News printed dramatic drawings on every front page. Much of what they printed was invented, and many stories
+    blamed foreigners and Jews. But the coverage also forced readers to see the poverty that left these women with
+    nowhere to sleep.
+  candidates: ["Illustrated Police News 1888 front page", "Punch 1888 Nemesis of Neglect", "Penny Illustrated Paper 1888", "newspaper boys London 1888"]
+  images:
+- id: suspects
+  title: Over a Hundred Suspects
+  narration: >
+    In 1894, a senior police officer, Melville Macnaghten, wrote a memorandum naming three suspects, but the evidence
+    against each of them was thin. Since then, writers have accused more than a hundred people, from a Whitechapel barber
+    named Aaron Kosminski to the painter Walter Sickert and even the author of Alice in Wonderland. DNA tests have been
+    claimed, and criticised, and none has been accepted. The truth is simple and uncomfortable: nobody knows who he
+    was, and almost certainly nobody ever will.
+  candidates: ["Melville Macnaghten", "Victorian gentleman silhouette", "Scotland Yard files", "Whitechapel 1890s street"]
+  images:
+- id: slums
+  chapter: Chapter 5
+  title: What Changed
+  narration: >
+    The murders did something that years of reports had not. They made respectable London look at the East End. The
+    shipowner Charles Booth was already mapping London's poverty, colouring every street from bright colours for the
+    comfortable to dark ones for the poorest. The streets where the five women had lived were among the darkest. In the
+    two decades after the murders, the worst of these slums were cleared and demolished. Some of the streets survive,
+    under new names.
+  candidates: ["Charles Booth poverty map 1889", "Flower and Dean Street", "Rothschild Buildings Spitalfields", "slum clearance London 1890s"]
+  images:
+- id: legend
+  title: The Legend
+  narration: >
+    The Ripper became a children's bogeyman, then a character in films, plays, operas, songs and hundreds of books. In
+    the twentieth century he was often pictured in a top hat and cape, as a gentleman preying on the poor, an image that
+    has no basis in the evidence. Guided tours still walk the streets of Spitalfields every night. When a Jack the
+    Ripper Museum opened in east London in 2015, it was met with protests and criticism from the local mayor.
+  candidates: ["Ten Bells pub Spitalfields", "Commercial Street Spitalfields", "Whitechapel today", "Christ Church Spitalfields"]
+  images:
+- id: women
+  title: The Women
+  narration: >
+    Their names were Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly. They
+    were daughters, wives and mothers. One sold crochet work. One had come from a Swedish farm. One went hop picking
+    every summer. They lived in a city that had no room for them, and for more than a century they were remembered
+    mostly as the victims of a man without a name. Perhaps the best way to tell their story is to remember them first.
+    If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
+  candidates: ["Victorian women East End 1890s", "Spitalfields women 1880s", "flower seller London Victorian", "Whitechapel street women 1900"]
+  images:
+thumbnail:
+  scene: press
+  big: "JACK THE RIPPER"
+  small: "THE AUTUMN OF TERROR"
+tags:
+- Jack the Ripper
+- Whitechapel murders
+- Victorian London
+- East End
+- 1888
+- Mary Ann Nichols
+- Annie Chapman
+- Elizabeth Stride
+- Catherine Eddowes
+- Mary Jane Kelly
+- Dear Boss letter
+- From Hell letter
+- Frederick Abberline
+- Illustrated Police News
+- history documentary
+- archive photos
+references:
+- 'Wikipedia: Jack the Ripper; Whitechapel murders; Mary Ann Nichols; Annie Chapman; Elizabeth Stride; Catherine Eddowes; Mary Jane Kelly; Frederick Abberline; Charles Warren; Dear Boss letter; From Hell letter; Whitechapel Vigilance Committee; Goulston Street graffito'
+- 'Charles Booth, Descriptive Map of London Poverty (1889); Punch, 29 September 1888'
