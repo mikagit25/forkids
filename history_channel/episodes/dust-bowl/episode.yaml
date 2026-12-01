@@ -29,6 +29,9 @@ scenes:
     - file: "curid:235910"
     - file: "curid:16630343"
     - file: "curid:16630377"
+    - {file: "loc:2017768822", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31200/8b31255v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm, Elkhart, Kansas, May 1937 (FSA)"}   # LoC via Chrome
+    - {file: "loc:2017783392", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21900/8b21967v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm approaching Lubbock, Texas, 1939 (Russell Lee)"}   # LoC via Chrome
+    - {file: "loc:2017768829", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31200/8b31262v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm, Elkhart, Kansas, 21 May 1937"}   # LoC via Chrome
 - id: grass
   chapter: Chapter 1
   title: The Great American Desert
@@ -47,6 +50,17 @@ scenes:
     - file: "curid:43667325"
     - file: "curid:11097416"
     - file: "curid:11097420"
+    - file: "curid:17160630"
+    - file: "curid:173575667"
+    - file: "curid:17160597"
+    - file: "curid:16047445"
+    - file: "curid:97755924"
+    - file: "curid:61525922"
+    - file: "curid:44111665"
+    - {file: "loc:90713029", image: "https://tile.loc.gov/storage-services/service/pnp/pga/04700/04738v.jpg", rights: "No known restrictions on publication (LoC)", note: "Currier & Ives: The Buffalo Hunt - surrounding the herd (19th c.)"}   # LoC via Chrome
+    - {file: "loc:2006688690", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a47000/3a47500/3a47529v.jpg", rights: "No known restrictions on publication (LoC)", note: "buffalo herd grazing (c1907)"}   # LoC via Chrome
+    - {file: "loc:2016653553", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a33000/3a33700/3a33701v.jpg", rights: "No known restrictions on publication (LoC)", note: "Monarch of the plains (c1923)"}   # LoC via Chrome
+    - {file: "loc:2013646067", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a15000/3a15900/3a15944v.jpg", rights: "No known restrictions on publication (LoC)", note: "Pioneer life in 1882"}   # LoC via Chrome
 - id: rain
   title: Rain Follows the Plow
   narration: >
@@ -68,6 +82,12 @@ scenes:
     - file: "curid:4107336"
     - file: "curid:4115898"
     - file: "curid:17798172"
+    - {file: "loc:2005693378", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08372v.jpg", rights: "No known restrictions on publication (LoC)", note: "Sylvester Rawding family in front of sod house, Custer County, Nebraska (Solomon Butcher, 1886)"}   # LoC via Chrome
+    - {file: "loc:2005693389", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08379v.jpg", rights: "No known restrictions on publication (LoC)", note: "J.C. Cram sod house, Loup County, Nebraska (Butcher 1886)"}   # LoC via Chrome
+    - {file: "loc:2005693385", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08382v.jpg", rights: "No known restrictions on publication (LoC)", note: "Haumont family, two-story sod house, Nebraska (Butcher 1886)"}   # LoC via Chrome
+    - {file: "loc:2021649096", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a12000/3a12300/3a12376v.jpg", rights: "No known restrictions on publication (LoC)", note: "sod house, Dakota, c1885"}   # LoC via Chrome
+    - {file: "loc:2004680438", image: "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03400/03484v.jpg", rights: "No known restrictions on publication (LoC)", note: "the only remaining sod school house, Decatur County, Kansas (c1907)"}   # LoC via Chrome
+    - {file: "loc:2005693387", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08373v.jpg", rights: "No known restrictions on publication (LoC)", note: "Coburgh post office, Nebraska (Butcher ca. 1889)"}   # LoC via Chrome
 - id: plow
   title: The Great Plow-Up
   narration: >
@@ -88,6 +108,12 @@ scenes:
     - file: "curid:43510456"
     - file: "curid:43058087"
     - file: "curid:43262977"
+    - {file: "loc:2012646392", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a30000/3a30000/3a30041v.jpg", rights: "No known restrictions on publication (LoC)", note: "a Kansas wheat field, harvester combine in action (ca. 1900)"}   # LoC via Chrome
+    - {file: "loc:2003662114", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b18000/3b18800/3b18852v.jpg", rights: "No known restrictions on publication (LoC)", note: "modern American harvesting in the great western wheat fields (1902 stereograph)"}   # LoC via Chrome
+    - {file: "loc:2012646378", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a40000/3a40700/3a40750v.jpg", rights: "No known restrictions on publication (LoC)", note: "harvesting wheat in Kansas"}   # LoC via Chrome
+    - {file: "loc:2017739514", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a25000/8a25700/8a25725v.jpg", rights: "No known restrictions on publication (LoC)", note: "breaking virgin soil with tractor and plow, El Indio, Texas (1939, Russell Lee)"}   # LoC via Chrome
+    - {file: "loc:2017782600", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21200/8b21221v.jpg", rights: "No known restrictions on publication (LoC)", note: "disk plow drawn by tractor breaking virgin sod, Texas (1939)"}   # LoC via Chrome
+    - {file: "loc:2017770132", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b37000/8b37500/8b37590v.jpg", rights: "No known restrictions on publication (LoC)", note: "mechanization: tractor pulling a riding plow (Lange 1937)"}   # LoC via Chrome
 - id: drought
   title: The Rains Stop
   narration: >
@@ -100,6 +126,16 @@ scenes:
   candidates: ["drought dead crops 1930s farm", "dry cracked field 1930s Oklahoma", "grasshoppers plague 1930s Kansas", "farmer dry wheat field 1934", "Great Depression farm auction"]
   images:
     - file: "curid:43632143"
+    - {file: "loc:2017760325", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38340v.jpg", rights: "No known restrictions on publication (LoC)", note: "a badly blown area, Cimarron County, Oklahoma (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760353", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38296v.jpg", rights: "No known restrictions on publication (LoC)", note: "severely blown field, Boise City, Oklahoma (1936)"}   # LoC via Chrome
+    - {file: "loc:2017784159", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b22000/8b22700/8b22724v.jpg", rights: "No known restrictions on publication (LoC)", note: "old combine unused for several years, Gray County, Kansas (1939)"}   # LoC via Chrome
+    - {file: "loc:2017770015", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31900/8b31958v.jpg", rights: "No known restrictions on publication (LoC)", note: "West Texas 'family farm' on edge of the Dust Bowl (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017725442", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a11000/8a11600/8a11640v.jpg", rights: "No known restrictions on publication (LoC)", note: "grasshoppers, Richland County, Montana (Rothstein 1939)"}   # LoC via Chrome
+    - {file: "loc:2017725450", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a11000/8a11600/8a11648v.jpg", rights: "No known restrictions on publication (LoC)", note: "grasshoppers on side of barn (Rothstein 1939)"}   # LoC via Chrome
+    - {file: "loc:2017770084", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32000/8b32003v.jpg", rights: "No known restrictions on publication (LoC)", note: "farmers sack grasshopper bait, Oklahoma (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017760899", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b28000/8b28000/8b28047v.jpg", rights: "No known restrictions on publication (LoC)", note: "drought cattle at the stockyards, below average (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017779746", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b19000/8b19500/8b19551v.jpg", rights: "No known restrictions on publication (LoC)", note: "farmers' cars line the highway near a farm auction, Nebraska (Rothstein 1940)"}   # LoC via Chrome
+    - {file: "loc:2017732493", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18700/8a18739v.jpg", rights: "No known restrictions on publication (LoC)", note: "waiting for the farm auction to begin (Ben Shahn 1938)"}   # LoC via Chrome
 - id: blizzards
   chapter: Chapter 2
   title: Black Blizzards
@@ -117,6 +153,13 @@ scenes:
     - file: "curid:23809011"
     - file: "curid:146041675"
     - file: "curid:16630372"
+    - {file: "loc:2017760339", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27555v.jpg", rights: "No known restrictions on publication (LoC)", note: "approaching dust storm, Randall County, Texas (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760340", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27556v.jpg", rights: "No known restrictions on publication (LoC)", note: "approaching dust storm, Randall County, Texas (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760337", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38289v.jpg", rights: "No known restrictions on publication (LoC)", note: "autos turn on lights in the gloom of a dust storm, Amarillo (1936)"}   # LoC via Chrome
+    - {file: "loc:2017760341", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c29000/3c29700/3c29775v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm - heavy metal signs blown out by wind, Amarillo (1936)"}   # LoC via Chrome
+    - {file: "loc:2017759935", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30900/3c30920v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm, New Mexico, spring 1935 (Lange)"}   # LoC via Chrome
+    - {file: "loc:2017760257", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03700/8e03710v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm near Mills, New Mexico (Lange 1935)"}   # LoC via Chrome
+    - {file: "loc:2017780797", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b20000/8b20000/8b20041v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm near Williston, North Dakota (Lee 1937)"}   # LoC via Chrome
 - id: living
   title: Living With the Dust
   narration: >
@@ -135,6 +178,18 @@ scenes:
     - file: "curid:98539379"
     - file: "curid:60417512"
     - file: "curid:65885744"
+    - {file: "loc:2017760327", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27553v.jpg", rights: "No known restrictions on publication (LoC)", note: "farm machinery buried under sand, Cimarron County (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760349", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38294v.jpg", rights: "No known restrictions on publication (LoC)", note: "buried farm implements, Cimarron County (1936)"}   # LoC via Chrome
+    - {file: "loc:2017760334", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38287v.jpg", rights: "No known restrictions on publication (LoC)", note: "farmer raising fence to keep it from being buried, Cimarron County (1936)"}   # LoC via Chrome
+    - {file: "loc:2017759845", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27200/8b27279v.jpg", rights: "No known restrictions on publication (LoC)", note: "fence almost completely buried under drifts of soil, near Liberal, Kansas (1936)"}   # LoC via Chrome
+    - {file: "loc:2017759919", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27300/8b27352v.jpg", rights: "No known restrictions on publication (LoC)", note: "fence corner and outbuilding being buried by dust (Lange 1935)"}   # LoC via Chrome
+    - {file: "loc:2017759855", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c29000/3c29000/3c29049v.jpg", rights: "No known restrictions on publication (LoC)", note: "drifts of soil piled against a farmer's barn (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760329", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38341v.jpg", rights: "No known restrictions on publication (LoC)", note: "sand piled up in front of outhouse, Cimarron County (1936)"}   # LoC via Chrome
+    - {file: "loc:2017780754", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38030v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen window stuffed with towels and clothing, dust storm area, North Dakota (Lee 1937)"}   # LoC via Chrome
+    - {file: "loc:2017780755", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38031v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen with window sealed with towels (Lee 1937)"}   # LoC via Chrome
+    - {file: "loc:2017760336", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38288v.jpg", rights: "No known restrictions on publication (LoC)", note: "chickens take shelter from sand (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760332", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c29000/3c29000/3c29097v.jpg", rights: "No known restrictions on publication (LoC)", note: "stock watering hole covered by shifting topsoil (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017770562", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32300/8b32342v.jpg", rights: "No known restrictions on publication (LoC)", note: "mailbox in the Dust Bowl, north of Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
 - id: pneumonia
   title: Dust Pneumonia
   narration: >
@@ -145,6 +200,10 @@ scenes:
     would sing about it in a song called Dust Pneumonia Blues.
   candidates: ["dust mask Red Cross 1935", "children dust masks Kansas", "Red Cross dust storm relief", "school children 1930s Oklahoma", "country doctor 1930s"]
   images:
+    - {file: "loc:2017760331", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38283v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust is too much for this farmer's son, Cimarron County (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760330", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30100/3c30123v.jpg", rights: "No known restrictions on publication (LoC)", note: "son of farmer in dust bowl area, Cimarron County (1936)"}   # LoC via Chrome
+    - {file: "loc:2017760647", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27800/8b27809v.jpg", rights: "No known restrictions on publication (LoC)", note: "children of farmer in dust storm area (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760319", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38279v.jpg", rights: "No known restrictions on publication (LoC)", note: "one of the pioneer women of the Oklahoma Panhandle dust bowl (1936)"}   # LoC via Chrome
 - id: black-sunday
   chapter: Chapter 3
   title: Black Sunday
@@ -162,6 +221,11 @@ scenes:
     - file: "curid:16630355"
     - file: "curid:16630348"
     - file: "curid:145520041"
+    - {file: "loc:2017759522", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26900/8b26995v.jpg", rights: "No known restrictions on publication (LoC)", note: "Baca County, Colorado, 14 April 1935 - dust storm (J.H. Ward) - BLACK SUNDAY itself"}   # LoC via Chrome
+    - {file: "loc:2017759527", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03000/8e03000v.jpg", rights: "No known restrictions on publication (LoC)", note: "Prowers County, Colorado, dust storm, April 1935"}   # LoC via Chrome
+    - {file: "loc:2017759524", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26900/8b26997v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm, Baca County, Colorado, 1935"}   # LoC via Chrome
+    - {file: "loc:2017760086", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03200/8e03296v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm headline montage (1935-36, Resettlement Administration)"}   # LoC via Chrome
+    - {file: "loc:2024665902", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a17000/3a17400/3a17436v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm headline collage"}   # LoC via Chrome
 - id: name
   title: A Name for the Disaster
   narration: >
@@ -174,6 +238,10 @@ scenes:
   candidates: ["Boise City Oklahoma 1930s main street", "Cimarron County Oklahoma 1936", "Texas Panhandle town 1930s", "Dust Bowl map Soil Conservation Service", "Dalhart Texas 1930s"]
   images:
     - file: "curid:146284819"
+    - {file: "loc:2017760350", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27561v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm, Boise City, Oklahoma (Rothstein 1936) - the town where Geiger was on Black Sunday"}   # LoC via Chrome
+    - {file: "loc:2017760351", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27562v.jpg", rights: "No known restrictions on publication (LoC)", note: "cows moved into the city still get plenty of dust, Boise City (1936)"}   # LoC via Chrome
+    - {file: "loc:2017766884", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27550v.jpg", rights: "No known restrictions on publication (LoC)", note: "Cimarron County, Oklahoma, April 1936 (Rothstein)"}   # LoC via Chrome
+    - {file: "loc:2017770620", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30634v.jpg", rights: "No known restrictions on publication (LoC)", note: "Dust Bowl farm, Coldwater District north of Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
 - id: exodus
   chapter: Chapter 4
   title: The Road West
@@ -193,6 +261,15 @@ scenes:
     - file: "curid:147156873"
     - file: "curid:146600020"
     - file: "curid:18393298"
+    - {file: "loc:2017760347", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38292v.jpg", rights: "No known restrictions on publication (LoC)", note: "abandoned farm in the dust bowl area, Oklahoma (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760358", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38302v.jpg", rights: "No known restrictions on publication (LoC)", note: "an abandoned farm, Cimarron County (1936)"}   # LoC via Chrome
+    - {file: "loc:2017770640", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32404v.jpg", rights: "No known restrictions on publication (LoC)", note: "abandoned farm in the Dust Bowl, near Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017770606", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30100/3c30176v.jpg", rights: "No known restrictions on publication (LoC)", note: "family walking on highway, five children, started from Idabel, Oklahoma (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017769965", image: "https://tile.loc.gov/storage-services/service/pnp/ds/05400/05446v.jpg", rights: "No known restrictions on publication (LoC)", note: "three related drought refugee families stalled near Lordsburg, New Mexico (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017769966", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31900/8b31925v.jpg", rights: "No known restrictions on publication (LoC)", note: "Oklahoma drought refugees stalled on highway near Lordsburg (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017763308", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29900/8b29930v.jpg", rights: "No known restrictions on publication (LoC)", note: "drought refugee's car on U.S. 99 (Lange 1936)"}   # LoC via Chrome
+    - {file: "loc:2017769814", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31789v.jpg", rights: "No known restrictions on publication (LoC)", note: "along a California highway, a dust bowl refugee bound for Oregon (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017769948", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31900/8b31908v.jpg", rights: "No known restrictions on publication (LoC)", note: "migrant family stalled on an Arizona highway (Lange 1937)"}   # LoC via Chrome
 - id: california
   title: Not Welcome in California
   narration: >
@@ -217,6 +294,18 @@ scenes:
     - file: "curid:11159681"
     - file: "curid:65458236"
     - file: "curid:17209403"
+    - {file: "loc:2017769866", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31800/8b31838v.jpg", rights: "No known restrictions on publication (LoC)", note: "drought refugees stopped at the inspection station, Yuma, Arizona (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017769867", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31800/8b31839v.jpg", rights: "No known restrictions on publication (LoC)", note: "refugees stopped at inspection station on the California-Arizona line (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017759222", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26800/8b26856v.jpg", rights: "No known restrictions on publication (LoC)", note: "roadside camp near Bakersfield - 'Come to California' (Lange 1935)"}   # LoC via Chrome
+    - {file: "loc:2017759223", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26800/8b26857v.jpg", rights: "No known restrictions on publication (LoC)", note: "squatters along highway near Bakersfield - penniless refugees from the dust bowl (Lange 1935)"}   # LoC via Chrome
+    - {file: "loc:2017769785", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31762v.jpg", rights: "No known restrictions on publication (LoC)", note: "squatter camp near Calipatria - forty families from the dust bowl (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017769779", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31756v.jpg", rights: "No known restrictions on publication (LoC)", note: "auto camp north of Calipatria, ~80 families from the Dust Bowl (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017769823", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31798v.jpg", rights: "No known restrictions on publication (LoC)", note: "Oklahomans in a southern California squatter's camp (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017763224", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29800/8b29855v.jpg", rights: "No known restrictions on publication (LoC)", note: "Tom Collins, manager of Kern migrant camp, with refugee family (Lange 1936) - Steinbeck's source"}   # LoC via Chrome
+    - {file: "loc:2017770962", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b15000/8b15400/8b15435v.jpg", rights: "No known restrictions on publication (LoC)", note: "Arvin camp for migrant workers, FSA (Lange 1938) - the 'Weedpatch' camp"}   # LoC via Chrome
+    - {file: "loc:2017763258", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38500/8b38521v.jpg", rights: "No known restrictions on publication (LoC)", note: "ditch bank camp, squatters near Arvin (Lange 1936)"}   # LoC via Chrome
+    - {file: "loc:2017769760", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31739v.jpg", rights: "No known restrictions on publication (LoC)", note: "real estate sign along the highway of the migrants (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017759545", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27000/8b27016v.jpg", rights: "No known restrictions on publication (LoC)", note: "'We was starved out' - dust bowl refugee in California (Lange 1936)"}   # LoC via Chrome
 - id: lange
   title: Migrant Mother
   narration: >
@@ -237,6 +326,15 @@ scenes:
     - file: "curid:8652700"
     - file: "curid:7425652"
     - file: "curid:16188255"
+    - {file: "loc:2017762891", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29516v.jpg", rights: "No known restrictions on publication (LoC)", note: "Destitute pea pickers - mother of seven children, Nipomo (MIGRANT MOTHER, Lange 1936, fsa 8b29516)"}   # LoC via Chrome
+    - {file: "loc:2017762903", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29523v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series - with children (Lange 1936)"}   # LoC via Chrome
+    - {file: "loc:2017762905", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29525v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
+    - {file: "loc:2017762907", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29527v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
+    - {file: "loc:2017762908", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/03000/03054v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
+    - {file: "loc:2017769854", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31800/8b31827v.jpg", rights: "No known restrictions on publication (LoC)", note: "drought refugees at work in the pea fields near Nipomo (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017759800", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c28000/3c28900/3c28944v.jpg", rights: "No known restrictions on publication (LoC)", note: "Dorothea Lange, Resettlement Administration photographer, in California (Feb 1936)"}   # LoC via Chrome
+    - {file: "loc:2017759634", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27000/8b27077v.jpg", rights: "No known restrictions on publication (LoC)", note: "one pea picker's home, half a mile off Highway 101 at Nipomo (Lange Feb 1936)"}   # LoC via Chrome
+    - {file: "loc:2017769843", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38600/8b38631v.jpg", rights: "No known restrictions on publication (LoC)", note: "pea picker carrying a hamper to the weighmaster, Nipomo (Lange 1937)"}   # LoC via Chrome
 - id: fsa
   title: The Camera Goes to Work
   narration: >
@@ -257,6 +355,15 @@ scenes:
     - file: "curid:146628014"
     - file: "curid:8311607"
     - file: "curid:76065839"
+    - {file: "loc:2017760335", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/00200/00241v.jpg", rights: "No known restrictions on publication (LoC)", note: "Farmer and sons walking in the face of a dust storm, Cimarron County (ROTHSTEIN 1936 - the famous one)"}   # LoC via Chrome
+    - {file: "loc:2017760345", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38290v.jpg", rights: "No known restrictions on publication (LoC)", note: "results of a dust storm, Cimarron County (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760322", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27549v.jpg", rights: "No known restrictions on publication (LoC)", note: "sand dunes on farm, Cimarron County (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017769808", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31783v.jpg", rights: "No known restrictions on publication (LoC)", note: "refugee from Chickasaw, Oklahoma: 'Black Sunday ... that was the start of it' (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017770647", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32409v.jpg", rights: "No known restrictions on publication (LoC)", note: "Dust Bowl farmer driving tractor with young son, New Mexico (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017737174", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a23000/8a23400/8a23415v.jpg", rights: "No known restrictions on publication (LoC)", note: "Roy E. Stryker, photograph chief of the FSA (Russell Lee 1938)"}   # LoC via Chrome
+    - {file: "loc:2017821943", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8c26000/8c26300/8c26323v.jpg", rights: "No known restrictions on publication (LoC)", note: "portrait of Roy E. Stryker, Washington (John Collier Jr. 1941)"}   # LoC via Chrome
+    - {file: "loc:2017714338", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a00000/8a00500/8a00519v.jpg", rights: "No known restrictions on publication (LoC)", note: "John Carter, Roy Stryker and Major Lewis of the Resettlement Administration (Mydans 1935)"}   # LoC via Chrome
+    - {file: "loc:2011660017", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31900/31917v.jpg", rights: "No known restrictions on publication (LoC)", note: "Roy Emerson Stryker looking through photographs (1935-40s)"}   # LoC via Chrome
 - id: plow-film
   title: The Plow That Broke the Plains
   narration: >
@@ -269,6 +376,11 @@ scenes:
   candidates: ["The Plow That Broke the Plains 1936 still", "abandoned farm machinery dust 1936", "Pare Lorentz", "Resettlement Administration poster 1936"]
   images:
     - file: "curid:74988157"
+    - {file: "loc:2017759224", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26800/8b26858v.jpg", rights: "No known restrictions on publication (LoC)", note: "on location of the Resettlement Administration film near Bakersfield, Nov 1935 (Lange) - Pare Lorentz's film crew"}   # LoC via Chrome
+    - {file: "loc:88706324", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a20000/3a20400/3a20480v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Years of dust' - Resettlement Administration poster by Ben Shahn, 1936"}   # LoC via Chrome
+    - {file: "loc:97520475", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05986v.jpg", rights: "No known restrictions on publication (LoC)", note: "Resettlement Administration poster: 'A mule and a plow' (Bernarda Bryson)"}   # LoC via Chrome
+    - {file: "loc:2017769398", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e11000/8e11100/8e11198v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Then Came the Cattle' - scene from 'The Plow That Broke the Plains' (Resettlement Administration film still)"}   # LoC via Chrome
+    - {file: "loc:2017760361", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30635v.jpg", rights: "No known restrictions on publication (LoC)", note: "'The plow that broke the plains; look at it now.' Oklahoma (Rothstein 1936)"}   # LoC via Chrome
 - id: bennett
   chapter: Chapter 5
   title: Saving the Soil
@@ -292,6 +404,13 @@ scenes:
     - file: "curid:24831822"
     - file: "curid:65885778"
     - file: "curid:184618470"
+    - {file: "loc:2017770617", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30633v.jpg", rights: "No known restrictions on publication (LoC)", note: "furrowing against the wind to check the drift of sand, Dalhart (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017770558", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32300/8b32338v.jpg", rights: "No known restrictions on publication (LoC)", note: "leveling hummocks in the Dust Bowl, Dalhart (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017760366", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27566v.jpg", rights: "No known restrictions on publication (LoC)", note: "fighting the dust with irrigation, Cimarron County (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017770584", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32300/8b32363v.jpg", rights: "No known restrictions on publication (LoC)", note: "contour plowing on mechanized farms, Childress County, Texas Panhandle (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017770662", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32420v.jpg", rights: "No known restrictions on publication (LoC)", note: "contour plowing, Texas Panhandle (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017760402", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27596v.jpg", rights: "No known restrictions on publication (LoC)", note: "contour plowing, Douglas County, Kansas (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017761433", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b28000/8b28600/8b28610v.jpg", rights: "No known restrictions on publication (LoC)", note: "terraced fields to prevent soil erosion (Rothstein 1937)"}   # LoC via Chrome
 - id: shelterbelt
   title: A Wall of Trees
   narration: >
@@ -310,6 +429,8 @@ scenes:
     - file: "curid:17221897"
     - file: "curid:21868368"
     - file: "curid:21867642"
+    - {file: "loc:2017809240", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8c16000/8c16500/8c16506v.jpg", rights: "No known restrictions on publication (LoC)", note: "trees planted for windbreak around a field (Marion Post Wolcott 1941)"}   # LoC via Chrome
+    - {file: "loc:2017809241", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8c36000/8c36000/8c36002v.jpg", rights: "No known restrictions on publication (LoC)", note: "windbreak trees around alfalfa field (Wolcott 1941)"}   # LoC via Chrome
 - id: songs
   title: Songs and Stories
   narration: >
@@ -326,6 +447,8 @@ scenes:
     - file: "curid:17209396"
     - file: "curid:86209378"
     - file: "curid:76518348"
+    - {file: "loc:2017740310", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a26000/8a26500/8a26518v.jpg", rights: "No known restrictions on publication (LoC)", note: "migrant family eating lunch on the highway, Oklahoma (Lee 1939) - the Joads' world"}   # LoC via Chrome
+    - {file: "loc:2017770050", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31900/8b31975v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Assembly of God' tent by the roadside, Oklahoma (Lange 1937)"}   # LoC via Chrome
 - id: after
   title: What Happened Next
   narration: >
@@ -344,6 +467,13 @@ scenes:
     - file: "curid:8775326"
     - file: "curid:105771527"
     - file: "curid:105783029"
+    - {file: "loc:2017817603", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8c24000/8c24100/8c24126v.jpg", rights: "No known restrictions on publication (LoC)", note: "sign 'Dust Bowl' in Arizona - reminiscent of home for agricultural laborers (Lee 1942)"}   # LoC via Chrome
+    - {file: "loc:2017784218", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b22000/8b22700/8b22780v.jpg", rights: "No known restrictions on publication (LoC)", note: "farmer in a field of sudan grass, Baca County - land being restored (Lee 1939)"}   # LoC via Chrome
+    - {file: "loc:2017784259", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b22000/8b22800/8b22817v.jpg", rights: "No known restrictions on publication (LoC)", note: "grass struggling through the drifting sand near Syracuse, Kansas (Lee 1939)"}   # LoC via Chrome
+    - {file: "loc:2017770067", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38600/8b38644v.jpg", rights: "No known restrictions on publication (LoC)", note: "1937: floods and heavy rain in the Dust Bowl (Lange)"}   # LoC via Chrome
+    - {file: "loc:2017697450", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b08000/8b08400/8b08494v.jpg", rights: "No known restrictions on publication (LoC)", note: "California shipyard workers, day shift at Richmond (Ann Rosener 1943) - migrants found war jobs"}   # LoC via Chrome
+    - {file: "loc:2017697452", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b08000/8b08400/8b08496v.jpg", rights: "No known restrictions on publication (LoC)", note: "thousands of workers bound for the Richmond shipyards (Rosener 1943)"}   # LoC via Chrome
+    - {file: "loc:2017860131", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8d31000/8d31900/8d31935v.jpg", rights: "No known restrictions on publication (LoC)", note: "Richmond, California: women shipyard workers riding to the yards (1943)"}   # LoC via Chrome
 - id: today
   title: The Water Under the Plains
   narration: >
@@ -365,6 +495,9 @@ scenes:
     - file: "curid:105844606"
     - file: "curid:105655436"
     - file: "curid:105870697"
+    - {file: "loc:2017760367", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38306v.jpg", rights: "No known restrictions on publication (LoC)", note: "fighting drought with irrigation - pumping well water (Rothstein 1936) - before the Ogallala"}   # LoC via Chrome
+    - {file: "loc:2017760368", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27567v.jpg", rights: "No known restrictions on publication (LoC)", note: "irrigation, Cimarron County (1936)"}   # LoC via Chrome
+    - {file: "loc:2017847706", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8d26000/8d26600/8d26630v.jpg", rights: "No known restrictions on publication (LoC)", note: "Argonia, Kansas: crossing wheat fields on the Santa Fe railroad (Delano 1943) - green plains again"}   # LoC via Chrome
 thumbnail:
   scene: black-sunday
   big: "THE DUST BOWL"
