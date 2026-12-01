@@ -38,3 +38,159 @@
   title: "Dissections of a diseased pharynx, larynx and tracheae (chromolithograph, W. Gummelt)"
   date: "ca. 1897"
   note: "the membrane that chokes"
+
+# --- added 2026-12-01 (Chrome): Library of Congress - Nome 1900-1916 (Frank & Frances Carpenter coll., no known restrictions) ---
+# Not found on LoC P&P: Balto, Togo, Seppala, Kaasen 1925 photos -> Chronicling America Jan-Feb 1925 next loc.gov session.
+
+- scene: tbd
+  lccn: "2017760251"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03600/8e03688v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2017760251/"
+  title: "Nome, Alaska, 1900"
+  date: "1900"
+  note: "gold-rush Nome"
+
+- scene: tbd
+  lccn: "2007661326"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pan/6a00000/6a00400/6a00450v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2007661326/"
+  title: "Nome, Alaska, Oct. 1908 (panorama)"
+  date: "1908-10"
+  note: "Nome"
+
+- scene: tbd
+  lccn: "99614397"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01672v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614397/"
+  title: "Bird's eye view of Nome with snow"
+  date: "1900s-1910s"
+  note: "Nome in winter"
+
+- scene: tbd
+  lccn: "99614402"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01677v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614402/"
+  title: "Front Street covered with snow, Nome"
+  date: "1900s-1910s"
+  note: "Nome winter street"
+
+- scene: tbd
+  lccn: "99614624"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01800/01899v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614624/"
+  title: "View of Nome with snow on ground"
+  date: "1916"
+  note: "Nome"
+
+- scene: tbd
+  lccn: "99614955"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02230v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614955/"
+  title: "Mid-winter sun, Nome"
+  date: "1916-01"
+  note: "Arctic winter light: why planes could not fly"
+
+- scene: tbd
+  lccn: "99614597"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38900/3a38917v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614597/"
+  title: "Positions of the sun at 10 a.m.-2 p.m. in December, Nome"
+  date: "c1911"
+  note: "short winter days"
+
+- scene: tbd
+  lccn: "99614323"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01598v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614323/"
+  title: "John Johnson dog team, winners of the Seventh All Alaska Sweepstakes"
+  date: "1914-04-13"
+  note: "sled-dog racing in Nome (Seppala won 1915-17)"
+
+- scene: tbd
+  lccn: "99615002"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02400/02484v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99615002/"
+  title: "Dog team at the Seventh All Alaska Sweepstakes"
+  date: "1914-04-13"
+  note: "sled dogs"
+
+- scene: tbd
+  lccn: "99614958"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02233v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614958/"
+  title: "Awaiting the finish at the Sixth All Alaska Sweepstakes"
+  date: "1913"
+  note: "race crowd"
+
+- scene: tbd
+  lccn: "99614335"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01610v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614335/"
+  title: "Ralph and Helen Lomen on dog sled, ready for race"
+  date: "1915-03-06"
+  note: "sled"
+
+- scene: tbd
+  lccn: "99614336"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01611v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614336/"
+  title: "People with dog teams meeting the S.S. Corwin at 11 P.M."
+  date: "1914-06-01"
+  note: "ice-bound port: ships only in summer"
+
+- scene: tbd
+  lccn: "99614400"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01675v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614400/"
+  title: "Wireless station, Nome"
+  date: "1916"
+  note: "the radio call for help (Jan 1925)"
+
+- scene: tbd
+  lccn: "99614706"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01900/01981v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99614706/"
+  title: "Public school, Nome"
+  date: "1912"
+  note: "the children at risk"
+
+- scene: tbd
+  lccn: "99615029"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02282v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99615029/"
+  title: "Child in fur outfit, Nome"
+  date: "1900s-1910s"
+  note: "children"
+
+- scene: tbd
+  lccn: "99615051"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02300/02303v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99615051/"
+  title: "Three Eskimo children seated side by side"
+  date: "1900s-1910s"
+  note: "Native children - most diphtheria victims in 1925 were Alaska Native children"
+
+- scene: tbd
+  lccn: "98515890"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21500/3c21517v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/98515890/"
+  title: "Roald Amundsen arriving in Nome"
+  date: "c1926"
+  note: "Nome 1926 - the Norwegian connection (Seppala was Norwegian)"
