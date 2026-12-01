@@ -253,3 +253,23 @@ letter facsimile, H Division police, Charles Warren, Abberline. **No mortuary ph
 
 Then (lower priority): galveston-1900, typhoid-mary, lizzie-borden (no photos of the bodies), mary-celeste, malaria (Ross,
 Panama, WWII posters).
+
+### Request 1.12 (cont.) — all other planned topics (scene plans in `PLANS.md`; one file per topic in `picks/<slug>.yaml`, scene: tbd)
+Rights as always: PD / CC0 / CC BY / "No known restrictions" only; newspapers ≤1928; no NC/ND/SA.
+
+| slug | priority | what to look for |
+|---|---|---|
+| `malaria` | 5 | Ronald Ross (portraits, Calcutta lab 1897), Laveran, Grassi; cinchona bark / quinine ads; Panama Canal mosquito brigades (Gorgas); WWII Army malaria posters ("Ann" & "Private Snafu" stills are US govt → PD); WHO DDT spraying 1950s (if PD) |
+| `galveston-1900` | 6 | LoC stereographs & photos Sept 1900 (wreckage, funeral pyres, St. Mary's orphanage), Isaac Cline portrait, seawall & grade raising 1902–11; Chronicling America 9–15 Sept 1900 front pages |
+| `typhoid-mary` | 7 | Mary Mallon in NY American 20 June 1909 (illustration + photo), George Soper, North Brother Island / Riverside Hospital, Sloane Hospital 1915 outbreak; Chronicling America 1907–1915 |
+| `lizzie-borden` | 8 | Borden house (Second St., Fall River), Maplecroft, trial at New Bedford 1893 (courtroom sketches), portraits of Lizzie/Andrew/Abby/Emma, newspapers Aug 1892–June 1893. **No photos of the bodies.** |
+| `mary-celeste` | 9 | engravings of the ship, Capt. Benjamin Briggs & family portraits, Dei Gratia, Gibraltar 1872–73, Conan Doyle "J. Habakuk Jephson's Statement" (Cornhill 1884) pages, 1873 newspapers |
+| `diphtheria-balto` | 10 | Nome 1925, Leonhard Seppala & Togo, Gunnar Kaasen & Balto, mushers, Dr. Curtis Welch, Central Park statue Dec 1925; Chronicling America / LoC Jan–Feb 1925; diphtheria antitoxin, Schick test posters (NLM) |
+| `franklin-1845` | 11 | ILN 1845–1859 (Erebus/Terror, search expeditions, Lady Jane Franklin), daguerreotypes of the officers (Beard 1845), Beechey Island graves, Victory Point note, John Rae |
+| `mississippi-1927` | 12 | flood photos Apr–May 1927 (Greenville MS, refugee camps, levees, Caernarvon dynamite), Herbert Hoover, Red Cross; newspapers 1927 ✔ |
+| `radium-girls-1927` | 13 | (NLM picks exist) — add: US Radium Corp. Orange NJ, Grace Fryer, Katherine Schaub, Radium Dial Co. Ottawa IL, Undark ads, newspapers 1925–1928 |
+| `lusitania-1915` | 14 | LoC Bain: the ship in NY, passengers, the German embassy warning ad (1 May 1915), sinking illustrations, Queenstown funerals, recruiting posters "Remember the Lusitania"; newspapers May 1915 |
+| `hindenburg-1937` | 15 | PD photos only (US Navy, Lakehurst; check rights, many press photos are ©); earlier zeppelins (Graf Zeppelin 1928–29 ✔ newspapers), Lakehurst hangar. No 1937 newspapers. |
+| `lindbergh-1927` | 16 | Spirit of St. Louis, Roosevelt Field 20 May 1927, Le Bourget crowds, ticker-tape parade NY, Orteig Prize; newspapers 20–23 May 1927 |
+| `tunguska-1908` | — | Kulik expeditions 1927–1930 photos (felled forest) — **only with clear PD status** |
+| `news-1926-12-d3` | 21.12 | 100 Years Ago #3: newspapers/magazines 21–31 Dec 1926 (already requested) |
