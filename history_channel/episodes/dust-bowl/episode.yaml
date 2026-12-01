@@ -58,9 +58,6 @@ scenes:
     - file: "curid:61525922"
     - file: "curid:44111665"
     - {file: "loc:90713029", image: "https://tile.loc.gov/storage-services/service/pnp/pga/04700/04738v.jpg", rights: "No known restrictions on publication (LoC)", note: "Currier & Ives: The Buffalo Hunt - surrounding the herd (19th c.)"}   # LoC via Chrome
-    - {file: "loc:2006688690", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a47000/3a47500/3a47529v.jpg", rights: "No known restrictions on publication (LoC)", note: "buffalo herd grazing (c1907)"}   # LoC via Chrome
-    - {file: "loc:2016653553", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a33000/3a33700/3a33701v.jpg", rights: "No known restrictions on publication (LoC)", note: "Monarch of the plains (c1923)"}   # LoC via Chrome
-    - {file: "loc:2013646067", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a15000/3a15900/3a15944v.jpg", rights: "No known restrictions on publication (LoC)", note: "Pioneer life in 1882"}   # LoC via Chrome
 - id: rain
   title: Rain Follows the Plow
   narration: >
@@ -85,7 +82,6 @@ scenes:
     - {file: "loc:2005693378", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08372v.jpg", rights: "No known restrictions on publication (LoC)", note: "Sylvester Rawding family in front of sod house, Custer County, Nebraska (Solomon Butcher, 1886)"}   # LoC via Chrome
     - {file: "loc:2005693389", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08379v.jpg", rights: "No known restrictions on publication (LoC)", note: "J.C. Cram sod house, Loup County, Nebraska (Butcher 1886)"}   # LoC via Chrome
     - {file: "loc:2005693385", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08382v.jpg", rights: "No known restrictions on publication (LoC)", note: "Haumont family, two-story sod house, Nebraska (Butcher 1886)"}   # LoC via Chrome
-    - {file: "loc:2021649096", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a12000/3a12300/3a12376v.jpg", rights: "No known restrictions on publication (LoC)", note: "sod house, Dakota, c1885"}   # LoC via Chrome
     - {file: "loc:2004680438", image: "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03400/03484v.jpg", rights: "No known restrictions on publication (LoC)", note: "the only remaining sod school house, Decatur County, Kansas (c1907)"}   # LoC via Chrome
     - {file: "loc:2005693387", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08373v.jpg", rights: "No known restrictions on publication (LoC)", note: "Coburgh post office, Nebraska (Butcher ca. 1889)"}   # LoC via Chrome
 - id: plow
@@ -108,9 +104,6 @@ scenes:
     - file: "curid:43510456"
     - file: "curid:43058087"
     - file: "curid:43262977"
-    - {file: "loc:2012646392", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a30000/3a30000/3a30041v.jpg", rights: "No known restrictions on publication (LoC)", note: "a Kansas wheat field, harvester combine in action (ca. 1900)"}   # LoC via Chrome
-    - {file: "loc:2003662114", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b18000/3b18800/3b18852v.jpg", rights: "No known restrictions on publication (LoC)", note: "modern American harvesting in the great western wheat fields (1902 stereograph)"}   # LoC via Chrome
-    - {file: "loc:2012646378", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a40000/3a40700/3a40750v.jpg", rights: "No known restrictions on publication (LoC)", note: "harvesting wheat in Kansas"}   # LoC via Chrome
     - {file: "loc:2017739514", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a25000/8a25700/8a25725v.jpg", rights: "No known restrictions on publication (LoC)", note: "breaking virgin soil with tractor and plow, El Indio, Texas (1939, Russell Lee)"}   # LoC via Chrome
     - {file: "loc:2017782600", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21200/8b21221v.jpg", rights: "No known restrictions on publication (LoC)", note: "disk plow drawn by tractor breaking virgin sod, Texas (1939)"}   # LoC via Chrome
     - {file: "loc:2017770132", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b37000/8b37500/8b37590v.jpg", rights: "No known restrictions on publication (LoC)", note: "mechanization: tractor pulling a riding plow (Lange 1937)"}   # LoC via Chrome
@@ -225,7 +218,6 @@ scenes:
     - {file: "loc:2017759527", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03000/8e03000v.jpg", rights: "No known restrictions on publication (LoC)", note: "Prowers County, Colorado, dust storm, April 1935"}   # LoC via Chrome
     - {file: "loc:2017759524", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26900/8b26997v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm, Baca County, Colorado, 1935"}   # LoC via Chrome
     - {file: "loc:2017760086", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03200/8e03296v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm headline montage (1935-36, Resettlement Administration)"}   # LoC via Chrome
-    - {file: "loc:2024665902", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a17000/3a17400/3a17436v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm headline collage"}   # LoC via Chrome
 - id: name
   title: A Name for the Disaster
   narration: >
@@ -377,7 +369,6 @@ scenes:
   images:
     - file: "curid:74988157"
     - {file: "loc:2017759224", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26800/8b26858v.jpg", rights: "No known restrictions on publication (LoC)", note: "on location of the Resettlement Administration film near Bakersfield, Nov 1935 (Lange) - Pare Lorentz's film crew"}   # LoC via Chrome
-    - {file: "loc:88706324", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a20000/3a20400/3a20480v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Years of dust' - Resettlement Administration poster by Ben Shahn, 1936"}   # LoC via Chrome
     - {file: "loc:97520475", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05986v.jpg", rights: "No known restrictions on publication (LoC)", note: "Resettlement Administration poster: 'A mule and a plow' (Bernarda Bryson)"}   # LoC via Chrome
     - {file: "loc:2017769398", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e11000/8e11100/8e11198v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Then Came the Cattle' - scene from 'The Plow That Broke the Plains' (Resettlement Administration film still)"}   # LoC via Chrome
     - {file: "loc:2017760361", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30635v.jpg", rights: "No known restrictions on publication (LoC)", note: "'The plow that broke the plains; look at it now.' Oklahoma (Rothstein 1936)"}   # LoC via Chrome
