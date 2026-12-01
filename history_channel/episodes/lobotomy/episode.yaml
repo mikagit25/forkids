@@ -119,6 +119,8 @@ scenes:
   images:
     - file: "curid:58677779"
     - file: "curid:67525032"
+    - file: "curid:65504329"
+    - file: "curid:84680411"
 - id: first
   title: Lisbon, November 1935
   narration: >
@@ -131,6 +133,10 @@ scenes:
     He said they came back diminished, their personalities degraded.
   candidates: ["Lisbon hospital 1930s", "surgical instruments neurosurgery 1930s", "Egas Moniz Almeida Lima", "Portugal 1935 hospital"]
   images:
+    - file: "curid:82175353"
+    - file: "curid:82175107"
+    - file: "curid:109301134"
+    - file: "curid:74075204"
 - id: freeman
   chapter: Chapter 3
   title: Walter Freeman
@@ -188,6 +194,7 @@ scenes:
     no surgeon at all.
   candidates: ["electroshock machine 1940s", "psychiatric hospital 1946", "doctor's office 1940s Washington", "orbitoclast instrument"]
   images:
+    - file: "curid:17047055"
 - id: watts
   title: A Partnership Ends
   narration: >
@@ -212,6 +219,8 @@ scenes:
   candidates: ["women psychiatric ward 1940s", "state hospital patients 1949", "mental hospital Sweden 1940s", "psychiatric nurse patients 1950"]
   images:
     - {file: "web:nlm:101401622", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101401622-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101401622-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "U.S. Army Darnall General Hospital, Danville, Kentucky: fenced-in playground for mental patients", date: "1940s", note: "WWII mental patients - the post-war surge in lobotomies"}   # LoC via Chrome
+    - {file: "curid:17047803"}
+    - {file: "curid:96509881"}
 - id: nobel
   chapter: Chapter 5
   title: The Prize
@@ -281,6 +290,7 @@ scenes:
     was promised outside.
   candidates: ["John F. Kennedy signing 1963", "abandoned state hospital", "Kirkbride building abandoned", "deinstitutionalization 1960s"]
   images:
+    - file: "curid:56201287"
 - id: today
   title: What Remains
   narration: >
