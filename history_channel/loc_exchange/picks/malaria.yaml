@@ -1,0 +1,581 @@
+# malaria picks - Chrome session 2026-12-01, Wellcome Collection (licence pdm / cc-by only). scene: tbd (no script yet).
+# id = Wellcome image number; image = IIIF full/max. Items without an image number: use page_url (works/<id>).
+# Not on Wellcome as PD: WWII US Army malaria posters, Private Snafu stills, Tu Youyou -> Commons / NARA / NLM please.
+
+- scene: tbd
+  source: wellcome
+  id: V0030654
+  image: "https://iiif.wellcomecollection.org/image/V0030654/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/m42e2za8"
+  rights: "Public Domain Mark (public domain)"
+  title: "Peru: a cinchona forest; a shelter and figures in a clearing (engraving)"
+  date: "1750-1850"
+  note: "cinchona: the bark from the Andes"
+
+- scene: tbd
+  source: wellcome
+  id: V0043209
+  image: "https://iiif.wellcomecollection.org/image/V0043209/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/werf33s3"
+  rights: "Public Domain Mark (public domain)"
+  title: "The gathering and drying of cinchona bark in a Peruvian forest. Wood engraving by C. Laplante"
+  date: "c. 1867"
+  note: "bark hunters"
+
+- scene: tbd
+  source: wellcome
+  id: L0016709
+  image: "https://iiif.wellcomecollection.org/image/L0016709/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cuz3x83r"
+  rights: "Public Domain Mark (public domain)"
+  title: "Episodes in the history of cinchona 1: the count of Chinchon receives the febrifuge from his native servant (oil painting)"
+  date: ""
+  note: "the Chinchon legend (a myth - say so)"
+
+- scene: tbd
+  source: wellcome
+  id: V0048080
+  image: "https://iiif.wellcomecollection.org/image/V0048080/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/nqaqnkj9"
+  rights: "Public Domain Mark (public domain)"
+  title: "Episodes in the history of cinchona 2: the countess of Chinchon takes cinchona (oil painting)"
+  date: ""
+  note: "the countess legend"
+
+- scene: tbd
+  source: wellcome
+  id: V0010839
+  image: "https://iiif.wellcomecollection.org/image/V0010839/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zsuea9j4"
+  rights: "Public Domain Mark (public domain)"
+  title: "The imaginary castle of the Countess of Chinchon, where cinchona was allegedly discovered (watercolour)"
+  date: ""
+  note: "the myth"
+
+- scene: tbd
+  source: wellcome
+  id: V0010837
+  image: "https://iiif.wellcomecollection.org/image/V0010837/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/w3nt5va7"
+  rights: "Public Domain Mark (public domain)"
+  title: "Map of Paraguay and surrounding area, where cinchona was allegedly first discovered"
+  date: ""
+  note: "map"
+
+- scene: tbd
+  source: wellcome
+  id: L0010560EA
+  image: "https://iiif.wellcomecollection.org/image/L0010560EA/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/xpvm2vfc"
+  rights: "Public Domain Mark (public domain)"
+  title: "Second illustration, published in Europe, of a Cinchona tree"
+  date: ""
+  note: "early European knowledge"
+
+- scene: tbd
+  source: wellcome
+  id: V0043951
+  image: "https://iiif.wellcomecollection.org/image/V0043951/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/wf7dgrzb"
+  rights: "Public Domain Mark (public domain)"
+  title: "Cinchona plant (Cinchona officinalis): flowering stem, coloured lithograph"
+  date: "1839-42"
+  note: "botanical"
+
+- scene: tbd
+  source: wellcome
+  id: V0024523
+  image: "https://iiif.wellcomecollection.org/image/V0024523/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/nhsnsqt6"
+  rights: "Public Domain Mark (public domain)"
+  title: "Cross-section through a mill which pulverises quinine bark (engraving)"
+  date: "c. 1640"
+  note: "Jesuit's bark trade"
+
+- scene: tbd
+  source: wellcome
+  id: L0019168
+  image: "https://iiif.wellcomecollection.org/image/L0019168/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/eaun7ns5"
+  rights: "Public Domain Mark (public domain)"
+  title: "Quinine plant, from Medicinal Plants by Robert Bentley"
+  date: "1880"
+  note: "botanical"
+
+- scene: tbd
+  source: wellcome
+  id: V0027531
+  image: "https://iiif.wellcomecollection.org/image/V0027531/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mw3w47td"
+  rights: "Public Domain Mark (public domain)"
+  title: "Quinine researchers of the 19th century (process print after A. Tschirch)"
+  date: ""
+  note: "quinine isolated 1820 (Pelletier & Caventou)"
+
+- scene: tbd
+  source: wellcome
+  id: V0030284
+  image: "https://iiif.wellcomecollection.org/image/V0030284/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/b2yuzvz9"
+  rights: "Public Domain Mark (public domain)"
+  title: "Munsong cinchona plantation, Kalimpong, Bengal: Cinchona succirubra trees"
+  date: "1905-1920"
+  note: "British India's quinine plantations"
+
+- scene: tbd
+  source: wellcome
+  id: V0030282
+  image: "https://iiif.wellcomecollection.org/image/V0030282/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/r3e6xpmd"
+  rights: "Public Domain Mark (public domain)"
+  title: "Munsong cinchona plantation: scraping cinchona bark"
+  date: "1905-1920"
+  note: "plantation work"
+
+- scene: tbd
+  source: wellcome
+  id: V0030288
+  image: "https://iiif.wellcomecollection.org/image/V0030288/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/nkyaf8xf"
+  rights: "Public Domain Mark (public domain)"
+  title: "A cinchona nursery planted in rows on a mountainside, India"
+  date: "1910-1920"
+  note: "plantation"
+
+- scene: tbd
+  source: wellcome
+  id: V0030292
+  image: "https://iiif.wellcomecollection.org/image/V0030292/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/fwxrkmvu"
+  rights: "Public Domain Mark (public domain)"
+  title: "Cinchona plantation workers in front of a hut, Bengal"
+  date: "1910-1920"
+  note: "workers"
+
+- scene: tbd
+  source: wellcome
+  id: V0047880
+  image: "https://iiif.wellcomecollection.org/image/V0047880/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/fmmaxkw9"
+  rights: "Public Domain Mark (public domain)"
+  title: "A man recommends a tonic (quinine) to an ill lady by a fireplace"
+  date: "1880"
+  note: "quinine in Victorian homes"
+
+- scene: tbd
+  source: wellcome
+  id: V0003414
+  image: "https://iiif.wellcomecollection.org/image/V0003414/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/sm7k84dp"
+  rights: "Public Domain Mark (public domain)"
+  title: "Charles Louis Alphonse Laveran. Etching by E. Boilvin, 1894"
+  date: "1894"
+  note: "Laveran, Algeria 1880: the parasite in the blood"
+
+- scene: tbd
+  source: wellcome
+  id: V0026681
+  image: "https://iiif.wellcomecollection.org/image/V0026681/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/hx52abvz"
+  rights: "Public Domain Mark (public domain)"
+  title: "Charles Louis Alphonse Laveran. Process print"
+  date: ""
+  note: "Laveran"
+
+- scene: tbd
+  source: wellcome
+  id: V0030693
+  image: "https://iiif.wellcomecollection.org/image/V0030693/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/nd46cjh5"
+  rights: "Public Domain Mark (public domain)"
+  title: "Malarial infection: cross-section of blood cells (from the work of Laveran). Photograph"
+  date: "ca. 1890"
+  note: "what Laveran saw"
+
+- scene: tbd
+  source: wellcome
+  id: V0010370EL
+  image: "https://iiif.wellcomecollection.org/image/V0010370EL/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zfmexpdb"
+  rights: "Public Domain Mark (public domain)"
+  title: "Malaria parasites seen through a microscope. Colour lithograph after R. Fielding-Ould"
+  date: "ca. 1905"
+  note: "parasites"
+
+- scene: tbd
+  source: wellcome
+  id: V0010370ER
+  image: "https://iiif.wellcomecollection.org/image/V0010370ER/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/p5heqyah"
+  rights: "Public Domain Mark (public domain)"
+  title: "Malaria parasites in the tissues of anopheles mosquitoes, seen through a microscope (colour lithograph)"
+  date: "ca. 1905"
+  note: "parasite in the mosquito"
+
+- scene: tbd
+  source: wellcome
+  id: V0027527
+  image: "https://iiif.wellcomecollection.org/image/V0027527/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/tv6j8mjx"
+  rights: "Public Domain Mark (public domain)"
+  title: "Sir Ronald Ross. Photograph, c.1890"
+  date: "c. 1890"
+  note: "Ross as a young army surgeon"
+
+- scene: tbd
+  source: wellcome
+  id: M0012598
+  image: "https://iiif.wellcomecollection.org/image/M0012598/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/affdqsfw"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Ronald Ross and Mrs. Ross, Calcutta, 1898"
+  date: "1898"
+  note: "Calcutta 1898 - bird malaria"
+
+- scene: tbd
+  source: wellcome
+  id: L0029063
+  image: "https://iiif.wellcomecollection.org/image/L0029063/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/y6c85pm4"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Ronald Ross, Hospital at Secunderabad, India"
+  date: ""
+  note: "Secunderabad 1897"
+
+- scene: tbd
+  source: wellcome
+  id: V0030926
+  image: "https://iiif.wellcomecollection.org/image/V0030926/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/jnmqmegf"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Secunderabad, India: the room in which Ronald Ross attributed the transmission of the malaria parasite to the mosquito"
+  date: ""
+  note: "'Mosquito Day' 20 Aug 1897 - the room"
+
+- scene: tbd
+  source: wellcome
+  id: L0029052
+  image: "https://iiif.wellcomecollection.org/image/L0029052/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/z4k9w6u8"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Ronald Ross with a microscope"
+  date: ""
+  note: "the discovery"
+
+- scene: tbd
+  source: wellcome
+  id: L0027605
+  image: "https://iiif.wellcomecollection.org/image/L0027605/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/pdpfek9c"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Dissection of malariated mosquito, R. Ross"
+  date: ""
+  note: "Ross's own drawing"
+
+- scene: tbd
+  source: wellcome
+  id: L0027604
+  image: "https://iiif.wellcomecollection.org/image/L0027604/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/jnn58fgj"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "A dissection of malariated mosquito, R. Ross"
+  date: ""
+  note: "Ross's own drawing"
+
+- scene: tbd
+  source: wellcome
+  id: L0027603
+  image: "https://iiif.wellcomecollection.org/image/L0027603/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ztfjy4gv"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Scheme of proteosoma, R. Ross"
+  date: ""
+  note: "bird-malaria scheme"
+
+- scene: tbd
+  source: wellcome
+  id: L0011944
+  image: "https://iiif.wellcomecollection.org/image/L0011944/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ehx8dx9u"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Sir R. Ross: discovery of malaria parasite"
+  date: ""
+  note: "discovery"
+
+- scene: tbd
+  source: wellcome
+  id: L0027821
+  image: "https://iiif.wellcomecollection.org/image/L0027821/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cnasgkhv"
+  rights: "Public Domain Mark (public domain)"
+  title: "Sir Patrick Manson, letter from Ronald Ross"
+  date: ""
+  note: "Ross-Manson letters"
+
+- scene: tbd
+  source: wellcome
+  id: L0011946
+  image: "https://iiif.wellcomecollection.org/image/L0011946/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/tram5926"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Sir Ronald Ross at his desk, London, 1904"
+  date: "1904"
+  note: "after the Nobel Prize (1902)"
+
+- scene: tbd
+  source: wellcome
+  id: V0028781
+  image: "https://iiif.wellcomecollection.org/image/V0028781/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ha2szfgz"
+  rights: "Public Domain Mark (public domain)"
+  title: "Sir Ronald Ross. Photograph"
+  date: ""
+  note: "portrait"
+
+- scene: tbd
+  source: wellcome
+  id: L0011716
+  image: "https://iiif.wellcomecollection.org/image/L0011716/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/d58t9hcw"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Ronald Ross Gate of Commemoration at Calcutta, 1927"
+  date: "1927"
+  note: "memorial"
+
+- scene: tbd
+  source: wellcome
+  id: V0022613
+  image: "https://iiif.wellcomecollection.org/image/V0022613/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/pz5qmgv2"
+  rights: "Public Domain Mark (public domain)"
+  title: "Three researchers outside the British experimental hut near Ostia to verify the mosquito-malaria theory"
+  date: "1900"
+  note: "Roman Campagna experiment 1900 (Sambon & Low lived in a screened hut)"
+
+- scene: tbd
+  source: wellcome
+  id: V0022614
+  image: "https://iiif.wellcomecollection.org/image/V0022614/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/q9zk7bjt"
+  rights: "Public Domain Mark (public domain)"
+  title: "Three members of the Roman Campagna Malaria Commission carrying their gear (pen drawing by A. Terzi)"
+  date: "1900"
+  note: "Italy 1900"
+
+- scene: tbd
+  source: wellcome
+  id: V0022615
+  image: "https://iiif.wellcomecollection.org/image/V0022615/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/w5rczz8g"
+  rights: "Public Domain Mark (public domain)"
+  title: "Roman Campagna Malaria Commission with a lady carrying their gear (A. Terzi)"
+  date: "1900"
+  note: "Italy 1900"
+
+- scene: tbd
+  source: wellcome
+  id: V0030245
+  image: "https://iiif.wellcomecollection.org/image/V0030245/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/qgkwuzar"
+  rights: "Public Domain Mark (public domain)"
+  title: "The anti-malaria school, Nettuno, Italy: a mosquito breeding cage in a classroom"
+  date: "1918-1937"
+  note: "Italy: teaching children"
+
+- scene: tbd
+  source: wellcome
+  id: V0022549
+  image: "https://iiif.wellcomecollection.org/image/V0022549/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/hdm4e5bw"
+  rights: "Public Domain Mark (public domain)"
+  title: "A Culicinae mosquito (Aedes aegypti). Coloured drawing by A.J.E. Terzi"
+  date: "1901"
+  note: "mosquito (note: Aedes, not Anopheles)"
+
+- scene: tbd
+  source: wellcome
+  id: kk93fhkz
+  page_url: "https://wellcomecollection.org/works/kk93fhkz"
+  rights: "Public Domain Mark (public domain)"
+  title: "Ashanti War, 1873: a British soldier resting beneath a mosquito net (wood engraving)"
+  date: "1873"
+  note: "'white man's grave' - Africa"
+
+- scene: tbd
+  source: wellcome
+  id: V0030275
+  image: "https://iiif.wellcomecollection.org/image/V0030275/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/bry73c75"
+  rights: "Public Domain Mark (public domain)"
+  title: "Trinidad: a mosquito net for head and neck modelled by a man wearing a hat"
+  date: "1900-1920"
+  note: "protection"
+
+- scene: tbd
+  source: wellcome
+  id: V0030263ER
+  image: "https://iiif.wellcomecollection.org/image/V0030263ER/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ucwb62nv"
+  rights: "Public Domain Mark (public domain)"
+  title: "Mosquito headnet with cap, modelled by a man smoking a pipe"
+  date: "1902-1918"
+  note: "protection"
+
+- scene: tbd
+  source: wellcome
+  id: V0030885
+  image: "https://iiif.wellcomecollection.org/image/V0030885/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/k6nubkxy"
+  rights: "Public Domain Mark (public domain)"
+  title: "Miraflores, Panama Canal Zone: a man sprays larvicide into a ditch (mosquito control)"
+  date: "1910"
+  note: "Gorgas in Panama"
+
+- scene: tbd
+  source: wellcome
+  id: V0030886
+  image: "https://iiif.wellcomecollection.org/image/V0030886/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/bb3v62kw"
+  rights: "Public Domain Mark (public domain)"
+  title: "Miraflores, Panama Canal Zone: men burn grass away from the side of a ditch"
+  date: "1910"
+  note: "Panama mosquito brigades"
+
+- scene: tbd
+  source: wellcome
+  id: V0030424
+  image: "https://iiif.wellcomecollection.org/image/V0030424/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cpj9d8gg"
+  rights: "Public Domain Mark (public domain)"
+  title: "Ancon, Panama Canal Zone: a mosquito oil plant with rows of barrels"
+  date: "1910"
+  note: "oiling ponds"
+
+- scene: tbd
+  source: wellcome
+  id: V0030428
+  image: "https://iiif.wellcomecollection.org/image/V0030428/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ykmrngj8"
+  rights: "Public Domain Mark (public domain)"
+  title: "Panama Canal Zone: 'mosquito-proofed' houses with screened porches"
+  date: "ca. 1910"
+  note: "screens"
+
+- scene: tbd
+  source: wellcome
+  id: V0026456
+  image: "https://iiif.wellcomecollection.org/image/V0026456/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/u7xrgadd"
+  rights: "Public Domain Mark (public domain)"
+  title: "General William Crawford Gorgas. Photograph by Harris & Ewing"
+  date: ""
+  note: "Gorgas"
+
+- scene: tbd
+  source: wellcome
+  id: V0026461
+  image: "https://iiif.wellcomecollection.org/image/V0026461/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zhefte23"
+  rights: "Public Domain Mark (public domain)"
+  title: "General William Crawford Gorgas. Photograph"
+  date: ""
+  note: "Gorgas"
+
+- scene: tbd
+  source: wellcome
+  id: L0011949
+  image: "https://iiif.wellcomecollection.org/image/L0011949/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/x57mhugv"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Sir R. Ross, W.C. Gorgas and Henry Claye Weeks"
+  date: ""
+  note: "Ross and Gorgas together"
+
+- scene: tbd
+  source: wellcome
+  id: gw9brf46
+  page_url: "https://wellcomecollection.org/works/gw9brf46"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Annaba, Algeria: power spraying thatched huts to stop mosquitoes. Photograph 1944"
+  date: "1944"
+  note: "WWII spraying (DDT era)"
+
+- scene: tbd
+  source: wellcome
+  id: L0074987
+  image: "https://iiif.wellcomecollection.org/image/L0074987/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/vzygwq22"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Malaria eradication: the world united against malaria - Pakistan stamp"
+  date: "1962"
+  note: "WHO eradication campaign 1962 stamps"
+
+- scene: tbd
+  source: wellcome
+  id: L0074983
+  image: "https://iiif.wellcomecollection.org/image/L0074983/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/r2245dwa"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "The world united against malaria - Palestine/UAR stamp"
+  date: "1962"
+  note: "WHO 1962"
+
+- scene: tbd
+  source: wellcome
+  id: L0074986
+  image: "https://iiif.wellcomecollection.org/image/L0074986/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/d2fckd5n"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Le monde uni contre le paludisme - Haiti stamp"
+  date: "1962"
+  note: "WHO 1962"
+
+- scene: tbd
+  source: wellcome
+  id: L0004369
+  image: "https://iiif.wellcomecollection.org/image/L0004369/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/vecth6tc"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Stamp showing C.L.A. Laveran, Algeria 1954"
+  date: "1954"
+  note: "Laveran remembered"
+
+- scene: tbd
+  source: wellcome
+  id: L0011631
+  image: "https://iiif.wellcomecollection.org/image/L0011631/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/pdfnmrhe"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Soldiers and quinine"
+  date: ""
+  note: "soldiers' quinine ration"
+
+- scene: tbd
+  source: wellcome
+  id: B0008756
+  image: "https://iiif.wellcomecollection.org/image/B0008756/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/dynpuf65"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Mosquito (Anopheles stephensi) - modern micrograph"
+  date: ""
+  note: "today: the vector"
+
+- scene: tbd
+  source: wellcome
+  id: B0010254
+  image: "https://iiif.wellcomecollection.org/image/B0010254/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/bx9pv7cj"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Plasmodium ookinetes, malaria parasite life cycle, SEM"
+  date: ""
+  note: "today: the parasite"
+
+- scene: tbd
+  source: wellcome
+  id: B0008751
+  image: "https://iiif.wellcomecollection.org/image/B0008751/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/u27jejrv"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Blister pack of chloroquine antimalarial tablets"
+  date: ""
+  note: "chloroquine and resistance"
