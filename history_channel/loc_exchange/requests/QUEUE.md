@@ -286,3 +286,18 @@ Rights as always: PD / CC0 / CC BY / "No known restrictions" only; newspapers �
 | `songs` | ~6 | Woody Guthrie 1930s–40s (PD only), Steinbeck 1939 (≥900 px), Sanora Babb, Tom Collins at Arvin camp, migrants reading newspapers |
 | `after` | ~4 | California war industry 1942–43 (OWI: shipyards, aircraft plants, women workers), Modesto 1940s |
 | `today` | ~3 | historic aerial photos of the plains, Kansas wheat 1940s–50s (PD) |
+
+### Request 1.12 late evening — scripts now written, scene ids exist (put `scene:` directly)
+**lobotomy** (`episodes/lobotomy/episode.yaml`, 20 scenes, ~33 images so far, need ~170). PD/CC BY only, no photos of the operation itself:
+- `moniz` / `first` / `nobel`: Egas Moniz photos that are clearly PD (Portuguese, pre-1950, author unknown/died >70 y), Hospital de Santa Marta Lisbon, 1949 Nobel ceremony.
+- `freeman` / `precision` / `icepick` / `watts` / `end`: Freeman & Watts (Harris & Ewing / LoC, NARA, press photos without renewal), George Washington University Hospital 1930s, Washington DC 1936–46.
+- `peak` / `crowded`: US state hospitals 1930s–50s (wards, dayrooms, nurses) — NARA, LoC, NLM (PD).
+- `pill`: chlorpromazine / Thorazine 1950s (ads before 1964 without notice are PD), Sainte-Anne hospital Paris.
+- `howard`: Agnews State Hospital, San Jose 1950s–60s. `legacy` / `today`: abandoned Kirkbride hospitals (CC BY), deinstitutionalization 1960s–70s.
+
+**donner-party** (`episodes/donner-party/episode.yaml`, 19 scenes, 42 images, need ~175):
+- `families` / `survivors` / `after`: portraits of Patty Reed, Virginia Reed, the Breens, Eliza Donner Houghton, Mary Graves, Tamsen Donner (any PD image), Springfield IL 1840s.
+- `guide` / `warnings`: Lansford Hastings, James Clyman, Edwin Bryant, Jim Bridger, Fort Bridger, Fort Laramie 1840s–60s.
+- `humboldt` / `sierra`: Humboldt River & Sink (O'Sullivan 1867–68 ≥ 900 px), Truckee River, Paiute people 19th c.
+- `forlorn-hope` / `unthinkable` / `first-relief` / `last-rescues`: McGlashan 1879 and Houghton 1911 book illustrations (archive.org), Johnson's Ranch / Bear Valley, Sierra winter scenes 1860s–1900.
+- `cold-open`: dramatic Sierra snow / Donner Lake views (horizontal).
