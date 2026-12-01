@@ -1,0 +1,283 @@
+# Status: script v1 (1.12.2026); facts in factcheck.md; images: FSA/OWI (LoC, PD) via candidates + Chrome picks (picks/dust-bowl.yaml)
+title: "The Dust Bowl: When the Sky Turned Black Over America"
+subtitle: "How the plow, a war and a drought turned the Great Plains into a desert, and the photographs that showed it to the world"
+slug: dust-bowl
+language: en
+era: [1880, 1945]
+visual_context: "Dust Bowl 1930s Great Plains dust storm drought farm migrants FSA photograph"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1935
+  mood: somber
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    On a Sunday afternoon in April 1935, the sky over the southern plains was clear and still. Then birds began to fly
+    south in panic. Behind them came a black wall, thousands of feet high, rolling over the ground. When it arrived,
+    day turned into night. People could not see their own hands. The soil of a whole region was flying away.
+  candidates: ["dust storm 1935 black wall", "dust storm approaching town 1930s", "Dust Bowl dust cloud Texas", "Rothstein dust storm Cimarron County"]
+  images:
+- id: grass
+  chapter: Chapter 1
+  title: The Great American Desert
+  narration: >
+    The story begins with grass. West of the hundredth meridian, on the High Plains of America, less than twenty inches
+    of rain falls in a year. Early explorers looked at this treeless country and called it the Great American Desert.
+    But it was not a desert. It was a sea of short grass, with roots that went deep into the ground and held the soil
+    together through drought and wind. Buffalo grazed it for thousands of years. The land was dry, but it was alive.
+    Then the government decided that it should be farmed. The Homestead Act of 1862 offered settlers a hundred and
+    sixty acres of free land. After the Civil War ended and the first railroad crossed the continent in 1869, wave
+    after wave of settlers came west. Cattle ranchers came first, but hard winters from 1886, a drought in 1890 and too
+    many animals on the range pushed more and more landowners to plough.
+  candidates: ["Great Plains prairie grass 19th century", "buffalo herd plains photograph", "homesteaders sod house Nebraska", "Union Pacific railroad 1869 plains", "cattle drive Kansas 1880s"]
+  images:
+- id: rain
+  title: Rain Follows the Plow
+  narration: >
+    A strange idea spread across the plains. Some wet years had come, and land agents told settlers that the climate
+    itself had changed. Rain, they said, follows the plow. Break the sod, plant crops, and the rain will come. The
+    government believed it too. In 1909, the Enlarged Homestead Act doubled the free land to three hundred and twenty
+    acres, because a family could not live on less in such dry country. New settlers arrived from the east and from
+    Europe. They broke the prairie with horses and steel ploughs and built houses of sod, because there was no wood.
+    For a while, the rain did come, and the wheat grew tall. Each good year seemed to prove that the old warnings had
+    been wrong.
+  candidates: ["sod house family Great Plains 1900s", "breaking prairie sod plow horses", "Kansas wheat harvest 1910", "homestead family Oklahoma 1900", "settlers wagon Great Plains"]
+  images:
+- id: plow
+  title: The Great Plow-Up
+  narration: >
+    Then came the First World War. Europe was at war, Russia fell into revolution, and the world needed wheat. Prices
+    soared. Farmers were told that wheat would win the war, and they ploughed more and more of the grassland. After the
+    war came machines: small gasoline tractors, and combine harvesters that could cut and thresh in one pass. One man
+    could now farm land that had needed many hands. In the Llano Estacado of eastern New Mexico and western Texas, the
+    farmland doubled between 1900 and 1920, and then tripled again between 1925 and 1930. Millions of acres of grass
+    that had held the soil for thousands of years were turned upside down. Cotton farmers left their fields bare
+    through the winter, when the winds are strongest. The plains looked rich. But under the wheat, the soil had
+    nothing left to hold it.
+  candidates: ["tractor plowing Great Plains 1920s", "combine harvester wheat Kansas 1920s", "wheat will win the war poster", "wheat field harvest Texas Panhandle", "Fordson tractor 1920s farm"]
+  images:
+- id: drought
+  title: The Rains Stop
+  narration: >
+    In 1929 the stock market crashed, and the Great Depression began. Wheat prices collapsed. Farmers ploughed even
+    more land to grow more wheat and pay their debts. And in the summer of 1930, the rain stopped. The drought came in
+    waves, in 1934, in 1936 and again in 1939 and 1940, and some parts of the plains stayed dry for eight years. In
+    1934, Oklahoma had thirty six days in a row above a hundred degrees. Crops died in the fields. Then grasshoppers came
+    and ate what was left. The ploughed soil dried and turned into fine powder. And on the plains, the wind always
+    blows.
+  candidates: ["drought dead crops 1930s farm", "dry cracked field 1930s Oklahoma", "grasshoppers plague 1930s Kansas", "farmer dry wheat field 1934", "Great Depression farm auction"]
+  images:
+- id: blizzards
+  chapter: Chapter 2
+  title: Black Blizzards
+  narration: >
+    The first great dust storm of the decade was recorded in September 1930. It was not like a sandstorm in a desert. The
+    cloud was black or grey, and it rolled along the ground. Inside it, people could not see their hands in front of
+    their faces. More storms followed every year. In May 1934, a storm lasting two days lifted soil from the northern
+    plains and carried it east. In Chicago, it dropped about twelve million pounds of dust. Two days later, the same
+    cloud darkened the sky over Cleveland, Buffalo, Boston, New York and Washington. That winter, red snow fell in New
+    England. People on the plains called the storms black blizzards, or black rollers.
+  candidates: ["dust storm approaching 1934", "black blizzard dust cloud farm", "dust storm Kansas 1935", "dust cloud over town 1930s", "dust storm Colorado Springfield 1935"]
+  images:
+- id: living
+  title: Living With the Dust
+  narration: >
+    The dust found its way into everything, even into houses that were closed tight. It left a coating on the food,
+    on the furniture, on people's skin. Drifts of soil buried fences, machinery and the doors of sheds. A Kansas wheat
+    farmer named Lawrence Svobida later described how a storm looked from far away: like a great cumulus cloud, but
+    black instead of white, hanging low and hugging the earth, rolling over itself as it came. Small birds flew before
+    it until they were exhausted, he wrote, then fell to the ground, and thousands of jackrabbits died of suffocation.
+    Another witness wrote: we live with the dust, eat it, sleep with it, and watch it strip us of our possessions and
+    the hope of possessions.
+  candidates: ["fence buried dust drift 1936", "farm buried in dust Oklahoma", "woman sweeping dust 1930s", "dust drifts farmhouse Dust Bowl", "abandoned farm dust buried machinery"]
+  images:
+- id: pneumonia
+  title: Dust Pneumonia
+  narration: >
+    The dust also entered people's lungs. Doctors called it dust pneumonia. The fine soil went deep into the lungs, and
+    the body could not clear it out. People had high fevers, chest pain and terrible coughs. Many of them died,
+    and nobody ever counted the dead properly. In 1935 alone, dozens of people died of it in Kansas. Red Cross volunteers
+    made and handed out thousands of dust masks, though some farmers refused to wear them. Years later, Woody Guthrie
+    would sing about it in a song called Dust Pneumonia Blues.
+  candidates: ["dust mask Red Cross 1935", "children dust masks Kansas", "Red Cross dust storm relief", "school children 1930s Oklahoma", "country doctor 1930s"]
+  images:
+- id: black-sunday
+  chapter: Chapter 3
+  title: Black Sunday
+  narration: >
+    Then came the fourteenth of April, 1935. The morning was clear and warm, and after weeks of dust, people went out
+    outside and let down their guard. But a cold front was sweeping south from Canada, lifting dust from the
+    Dakotas and pushing it across the plains at sixty miles an hour. The only warning was the crackle of static
+    electricity and the birds and rabbits racing south. The storm hit Beaver, Oklahoma, around four in the afternoon,
+    Boise City at a quarter past five, and Amarillo in Texas at twenty past seven. When it arrived, afternoon became
+    midnight. As one witness wrote, people caught in their own yards groped for the doorstep, and cars came to a
+    standstill, because no light in the world could get through. Scientists later
+    estimated that this one storm carried away three hundred thousand tons of topsoil.
+  candidates: ["Black Sunday dust storm April 14 1935", "dust storm Spearman Texas 1935", "dust storm Boise City Oklahoma", "dust storm Amarillo 1935", "wall of dust 1935 photograph"]
+  images:
+- id: name
+  title: A Name for the Disaster
+  narration: >
+    An Associated Press reporter from Denver, Robert Geiger, happened to be in Boise City, Oklahoma, that day. He was
+    writing a series of stories about the dust. When his editor in Kansas City, Edward Stanley, rewrote his report, he
+    used two words that stayed: the Dust Bowl. At first it meant a place, the area around the Oklahoma and Texas
+    panhandles, with parts of Kansas, Colorado and New Mexico. Today it means the whole disaster. In all, about a
+    hundred million acres were damaged. By 1936, the losses were estimated at twenty five million dollars a day. Two
+    weeks after Black Sunday, Congress passed a law creating a permanent Soil Conservation Service.
+  candidates: ["Boise City Oklahoma 1930s main street", "Cimarron County Oklahoma 1936", "Texas Panhandle town 1930s", "Dust Bowl map Soil Conservation Service", "Dalhart Texas 1930s"]
+  images:
+- id: exodus
+  chapter: Chapter 4
+  title: The Road West
+  narration: >
+    For many families, it was the end. They could not grow crops, so they could not pay their mortgages, and the banks
+    took their farms. More than five hundred thousand Americans were left homeless. Between 1930 and 1940, about three
+    and a half million people moved out of the Plains states. Most moved only a short distance, to the next county or
+    a nearby town. But hundreds of thousands loaded everything they owned onto old cars and trucks and drove west, on
+    Route 66, towards California, where they had heard there was work picking fruit and cotton. In California people
+    called them Okies, whether they came from Oklahoma, Texas, Arkansas or Missouri. And the name was not kind.
+  candidates: ["migrant family car Route 66 1936", "Okie family truck belongings California", "Dust Bowl refugees highway", "migrants leaving Oklahoma 1936", "family car loaded household goods 1930s"]
+  images:
+- id: california
+  title: Not Welcome in California
+  narration: >
+    California was in the Depression too. In 1936 the Los Angeles police chief, James Davis, sent his officers to the
+    state borders with Arizona, Nevada and Oregon, to turn migrants back. It became known as the bum
+    blockade. It ended after a wave of bad publicity and a lawsuit. Those who got through found work for a few weeks at
+    a time, picking peas, cotton, grapes and lettuce, for very little pay. They lived in squatter camps beside the
+    irrigation ditches, in tents and shacks made of boards and tin, with no running water. Disease spread quickly.
+    In the mid-1930s the government built a model camp at Arvin, south of Bakersfield, later known as Weedpatch, with clean
+    water, showers and a community hall. It became the pattern for a whole programme of federal camps for migrant
+    workers.
+  candidates: ["migrant camp California 1936 tent", "squatter camp Bakersfield 1930s", "Arvin migratory labor camp", "pea pickers California 1936", "cotton pickers California 1930s", "Kern County migrant camp FSA"]
+  images:
+- id: lange
+  title: Migrant Mother
+  narration: >
+    One afternoon in March 1936, a photographer named Dorothea Lange was driving home in the rain after weeks on the
+    road. She worked for a small government agency, the Resettlement Administration. She passed a sign that said
+    Pea-Pickers Camp, drove on for twenty miles, and then turned around. In the camp at Nipomo, the pea crop had been
+    ruined by freezing rain, and thousands of people had no work. Lange found a woman in a tent with her children. She
+    took only a few pictures, moving closer each time. One of the last became the most famous photograph of the Great
+    Depression. For more than forty years, nobody knew the woman's name. In 1978 a journalist found her: Florence
+    Owens Thompson, born in Indian Territory, in what is now Oklahoma, a widow who had raised her children by picking
+    cotton, cooking and working wherever she could. She later said that she was never paid anything for the picture
+    that the whole world knew.
+  candidates: ["Migrant Mother Dorothea Lange Nipomo 1936", "Dorothea Lange pea pickers Nipomo", "Dorothea Lange photographer portrait", "pea pickers camp California 1936"]
+  images:
+- id: fsa
+  title: The Camera Goes to Work
+  narration: >
+    Lange was not alone. In Washington, a former teacher named Roy Stryker ran a photo unit with a simple goal: to
+    introduce America to Americans. The first photographer he sent out was a young man from New York, Arthur Rothstein,
+    only just out of Columbia University. In Cimarron County, Oklahoma, in 1936, Rothstein photographed a farmer and his
+    two small sons walking against the wind, bent forward, towards a shed half buried in dust. Walker Evans, Russell Lee,
+    Marion Post Wolcott, Gordon Parks and others followed. Over nine years, the photographers of the Resettlement
+    Administration, later the Farm Security Administration, made around a quarter of a million pictures. They are now in
+    the Library of Congress, free for everyone. Almost every image in this film comes from them.
+  candidates: ["Arthur Rothstein farmer sons dust storm Cimarron", "Roy Stryker FSA", "Russell Lee Dust Bowl photograph", "Walker Evans farm 1936", "FSA photographer camera 1930s"]
+  images:
+- id: plow-film
+  title: The Plow That Broke the Plains
+  narration: >
+    The government also made a film. In 1935 a young critic named Pare Lorentz travelled with cameramen from Montana to
+    the Texas Panhandle, filming dust storms, abandoned farms and buried machinery. Hollywood studios refused to sell
+    him stock footage, because they saw the film as propaganda. He finished it anyway, and in 1936 The Plow That Broke
+    the Plains became the first film made by the United States government for commercial release. Its narrator warned
+    settlers that they ploughed at their peril. The plains, he said, had seemed inexhaustible, yet in fifty years a part
+    of them had been turned into a dust bowl.
+  candidates: ["The Plow That Broke the Plains 1936 still", "abandoned farm machinery dust 1936", "Pare Lorentz", "Resettlement Administration poster 1936"]
+  images:
+- id: bennett
+  chapter: Chapter 5
+  title: Saving the Soil
+  narration: >
+    The man who fought back hardest was a soil scientist from North Carolina, Hugh Hammond Bennett. For years he had
+    warned that soil erosion was a national menace. Most of his colleagues did not believe him. One supervisor told him
+    that soil was the one resource that could never be exhausted. In 1933 Bennett was put in charge of a new Soil
+    Erosion Service, and in 1935 it became the Soil Conservation Service. Its experts taught farmers to plough along the
+    contours of the land instead of in straight lines, to plant in strips, to build terraces and rotate crops. The
+    government paid farmers a dollar an acre to try the new methods. By May 1936, almost forty thousand farmers in the
+    worst region had joined. By 1938, the amount of blowing soil had fallen by sixty five percent.
+  candidates: ["Hugh Hammond Bennett soil conservation", "contour plowing 1930s Soil Conservation Service", "terracing farm 1930s", "strip cropping 1930s", "Soil Conservation Service demonstration 1936"]
+  images:
+- id: shelterbelt
+  title: A Wall of Trees
+  narration: >
+    President Franklin Roosevelt had an even bigger idea: a wall of trees across the plains to break the wind. In March
+    1935, the first tree of the Great Plains Shelterbelt, an Austrian pine, was planted on a farm near Willow, Oklahoma.
+    Workers of the Civilian Conservation Corps and the Works Progress Administration planted red cedar, green ash and
+    many other trees along the edges of fields. By 1942 there were more than thirty thousand shelterbelts, with two
+    hundred and twenty million trees, in a band a hundred miles wide from the Canadian border in North Dakota to Texas.
+    In the autumn of 1939, after nearly ten years of dust, the rain finally came back.
+  candidates: ["shelterbelt planting 1930s Great Plains", "Civilian Conservation Corps tree planting", "Prairie States Forestry Project windbreak", "CCC camp workers 1930s", "shelterbelt trees Nebraska"]
+  images:
+- id: songs
+  title: Songs and Stories
+  narration: >
+    By then, the Dust Bowl had entered American culture. In 1939, John Steinbeck published The Grapes of Wrath, the
+    story of the Joad family driven from Oklahoma to California. Steinbeck had borrowed closely from the field notes
+    of a government worker, Sanora Babb, whose own novel about the migrants was not published until 2004. The Grapes of
+    Wrath was the best-selling book of 1939 and won the Pulitzer Prize. A year later, John Ford made it into a film with
+    Henry Fonda. In April 1940, a young singer from Oklahoma, Woody Guthrie, recorded an album called Dust Bowl Ballads.
+    One song began on the fourteenth day of April of 1935. Another said goodbye to the dusty old dust: so long, it's
+    been good to know you.
+  candidates: ["Woody Guthrie 1940s", "John Steinbeck 1939", "Grapes of Wrath 1940 film", "migrant family 1939 California", "Okie family Oklahoma 1939"]
+  images:
+- id: after
+  title: What Happened Next
+  narration: >
+    When the Second World War began, many of the migrants found well-paid jobs in California's war
+    industries. Their children grew up as Californians. By 2007, about one in eight people in California had Okie roots.
+    Florence Owens Thompson settled in Modesto and lived until 1983. On the plains, the land never fully recovered. In
+    the worst counties, land values fell and stayed low for decades. In many places, more than three quarters of the
+    topsoil had blown away. Some of the worst land was taken out of farming and returned to grass, and today it forms
+    national grasslands.
+  candidates: ["shipyard workers California 1942", "aircraft factory workers 1940s California", "national grassland Oklahoma Texas", "Great Plains farm 1940s", "Florence Owens Thompson"]
+  images:
+- id: today
+  title: The Water Under the Plains
+  narration: >
+    Today the plains are green again, but much of that green comes from below. After the war, farmers began to pump
+    water from the Ogallala Aquifer, one of the largest underground water stores in the world, and to spread it with
+    huge circular sprinklers. About a third of the groundwater used for irrigation in the United States now comes from
+    it. Once it is used up, it would take more than six thousand years to refill by rain. Some historians see the Dust
+    Bowl as a story of people who endured and recovered. Others see it as a warning that has not been fully heard. The
+    photographs are still here to remind us. In them, a whole generation looks back at us, standing in the dust,
+    waiting for rain. If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more
+    stories in the archives.
+  candidates: ["center pivot irrigation Great Plains aerial", "Ogallala aquifer irrigation well", "Kansas wheat field", "Dust Bowl farmer waiting for rain 1936", "Great Plains landscape"]
+  images:
+thumbnail:
+  scene: black-sunday
+  big: "THE DUST BOWL"
+  small: "WHEN THE SKY TURNED BLACK"
+tags:
+- Dust Bowl
+- Black Sunday 1935
+- Great Depression
+- dust storm
+- Okies
+- Migrant Mother
+- Dorothea Lange
+- Arthur Rothstein
+- Farm Security Administration
+- Grapes of Wrath
+- Woody Guthrie
+- Hugh Hammond Bennett
+- Soil Conservation Service
+- Great Plains Shelterbelt
+- 1930s America
+- history documentary
+- archive photos
+references:
+- 'Wikipedia: Dust Bowl; Black Sunday (storm); Migrant Mother; Florence Owens Thompson; Dorothea Lange; Arthur Rothstein; Farm Security Administration; Hugh Hammond Bennett; Natural Resources Conservation Service; Great Plains Shelterbelt; Civilian Conservation Corps; Okie; Arvin Federal Government Camp; Los Angeles Police Department; The Plow That Broke the Plains; The Grapes of Wrath; Dust Bowl Ballads; Dust pneumonia; Ogallala Aquifer'
+- 'Lawrence Svobida, Farming the Dust Bowl (memoir)'
+- 'Library of Congress, Farm Security Administration / Office of War Information photograph collection (public domain)'
