@@ -339,3 +339,11 @@ Rules: check the **publication year on the title page** (not the uploader's lice
 - **malaria**: Ronald Ross, *The Prevention of Malaria* (1910/1911); Patrick Manson, *Tropical Diseases* (pre-1929 eds.); Panama Canal photo books 1905–1914 (`panama`), Roman Campagna plates (`bad-air`).
 - **jack-the-ripper**: 1888–1910 books/magazines with East End street views and lodging houses (no bodies, no attacks).
 - Not for **lobotomy** (Freeman & Watts books are 1942+, may be in copyright).
+
+### Method 2.12 — blog posts (LiveJournal etc., e.g. humus.livejournal.com) as LEADS only
+Blogs repost scans without provenance (often agency scans, colorizations, watermarks) → **never take the image from the blog.**
+1. Open a post on one of our topics, note the photos that fit a scene (caption, place, year).
+2. Reverse-search each photo (Google Lens / TinEye) or search the caption in LoC, NARA, Commons, Wellcome, national archives, archive.org pre-1929 books.
+3. Found in a primary archive with PD / CC0 / CC BY / "No known restrictions" → send it in the normal pick format of that archive (loc / ia / nara / commons / wellcome …), with `note: "lead: <blog post url>"`.
+4. Not found, only on agencies (Getty, Alamy, Mary Evans, Shorpy…), or only colorized → skip.
+Owner may add post links under a topic here; topics now: galveston-1900, jack-the-ripper, donner-party, malaria, lobotomy (only clearly PD), dust-bowl.
