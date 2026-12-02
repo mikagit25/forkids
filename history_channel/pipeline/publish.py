@@ -35,7 +35,11 @@ def thumbnail(ep_dir: Path, episode: dict) -> Path:
     im.paste(Image.new("RGB", (W, H), (8, 8, 10)), (0, 0), grad.resize((W, H)))
     d = ImageDraw.Draw(im)
     big, small = cfg.get("big", "1918"), cfg.get("small", "THE FORGOTTEN PANDEMIC")
-    fb = font("Oswald.ttf", 250, 700)
+    size_b = 250
+    fb = font("Oswald.ttf", size_b, 700)
+    while size_b > 120 and d.textlength(big, font=fb) > W - 58 - 40:   # long titles must fit the frame
+        size_b -= 10
+        fb = font("Oswald.ttf", size_b, 700)
     d.text((58, 40), big, font=fb, fill=GOLD)
     fs = font("Oswald.ttf", 78, 600)
     y = 330
