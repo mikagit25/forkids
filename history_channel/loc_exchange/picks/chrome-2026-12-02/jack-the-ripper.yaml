@@ -1,0 +1,197 @@
+# Chrome session 2026-12-02 - additions for picks/jack-the-ripper.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/jack-the-ripper.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: east-end
+  lccn: "2019639039"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22761v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2019639039/"
+  title: "A typical poor district of the East End, London"
+  date: "c1926"
+  note: "East End street (1926, published)"
+
+# --- added 2026-12-02 (Chrome): Jack London, The People of the Abyss (New York, 1903) - East End photographs (PD, published 1903).
+#     Each plate is one of two facing scan leaves (the other is blank) - both numbers given as $A/$B in note; captions are printed on the plate (often sideways).
+#     Only some captions could be read by OCR. Street scenes 1902 - ~14 years after 1888, but the same streets. No bodies. ---
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p33"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$33/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n32"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - verified photo (street scene)"
+  date: "1903"
+  note: "plate on leaf $33 or $34 - if this one is blank use the other; verified photo (street scene)"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p87"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$87/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n86"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - verified photo"
+  date: "1903"
+  note: "plate on leaf $87 or $88 - if this one is blank use the other; verified photo"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p103"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$103/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n102"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $103 or $104 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p119"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$119/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n118"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $119 or $120 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p145"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$145/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n144"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $145 or $146 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p150"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$150/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n149"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - caption 'Under the Arches'"
+  date: "1903"
+  note: "plate on leaf $149 or $150 - if this one is blank use the other; caption 'Under the Arches'"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p153"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$153/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n152"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $153 or $154 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p157"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$157/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n156"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $157 or $158 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p161"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$161/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n160"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $161 or $162 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p187"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$187/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n186"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $187 or $188 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p201"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$201/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n200"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - caption 'The municipal dwellings not far from Lemon Street'"
+  date: "1903"
+  note: "plate on leaf $201 or $202 - if this one is blank use the other; caption 'The municipal dwellings not far from Lemon Street'"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p260"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$260/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n259"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - caption 'Devonshire Place, Lisson Grove'"
+  date: "1903"
+  note: "plate on leaf $259 or $260 - if this one is blank use the other; caption 'Devonshire Place, Lisson Grove'"
+
+- scene: doss
+  source: ia
+  id: "peopleofabyss00londiala-p266"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$266/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n265"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - caption 'A two-relay system lodging house'"
+  date: "1903"
+  note: "plate on leaf $265 or $266 - if this one is blank use the other; caption 'A two-relay system lodging house'"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p273"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$273/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n272"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $273 or $274 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p283"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$283/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n282"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - caption 'View in Wapping'"
+  date: "1903"
+  note: "plate on leaf $283 or $284 - if this one is blank use the other; caption 'View in Wapping'"
+
+- scene: doss
+  source: ia
+  id: "peopleofabyss00londiala-p294"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$294/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n293"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate - caption 'A small doss-house'"
+  date: "1903"
+  note: "plate on leaf $293 or $294 - if this one is blank use the other; caption 'A small doss-house'"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p299"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$299/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n298"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $299 or $300 - if this one is blank use the other; caption on plate"
+
+- scene: east-end
+  source: ia
+  id: "peopleofabyss00londiala-p331"
+  image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$331/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/peopleofabyss00londiala/page/n330"
+  rights: "Public domain (Jack London, The People of the Abyss, New York 1903)"
+  title: "The People of the Abyss plate"
+  date: "1903"
+  note: "plate on leaf $331 or $332 - if this one is blank use the other; caption on plate"
