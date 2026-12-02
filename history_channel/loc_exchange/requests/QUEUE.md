@@ -320,3 +320,22 @@ Rights as always: PD / CC0 / CC BY / "No known restrictions" only; newspapers �
 - `dead` (only 1): distant views of clearing parties, debris lines, wagons with timber — workers, NOT bodies.
 - `raising` (only 1): grade raising 1903–1911 — buildings on stilts, sand-fill pipes, dredges (LoC Detroit Publishing has several), St. Patrick's Church being raised.
 - `houston` / `today`: Houston Ship Channel opening 1914, Spindletop 1901–1903 derricks; 1900 Storm Memorial on the Seawall (CC BY), Galveston Seawall today (CC BY).
+
+### Request 2.12 — Internet Archive (archive.org) book/magazine scans, PUBLISHED BEFORE 1929 only
+Format (loc-import already supports it) — one item per illustration, cropped to the picture (no page text):
+```yaml
+- scene: orphans
+  source: ia
+  id: "storyofgalveston00gree-p112"            # identifier + page
+  image: "https://iiif.archive.org/iiif/storyofgalveston00gree$112/full/full/0/default.jpg"   # or with a region: .../x,y,w,h/full/0/default.jpg (crop to the plate)
+  page_url: "https://archive.org/details/storyofgalveston00gree/page/n112"
+  rights: "Public domain (published 1900, before 1929)"
+  title: "caption printed under the plate"
+  date: "1900"
+```
+Rules: check the **publication year on the title page** (not the uploader's licence field); ≥ 900 px on the short side after cropping; no bodies.
+- **galveston-1900** (priority): Nathan C. Green, *Story of the Galveston Flood* (1900); Clarence Ousley, *Galveston in Nineteen Hundred* (1900); Paul Lester, *The Great Galveston Disaster* (1900); Murat Halstead, *Galveston: The Horrors of a Stricken City* (1900). Needed: `island` (city before the storm), `orphans` (St. Mary's Orphan Asylum, the sisters), `cline` / `morning`, `train` / `message`, `dead` (clearing debris — no bodies), `white-city`, `raising` (grade raising articles 1904–1911 in magazines: Scientific American, Engineering News).
+- **donner-party**: C. F. McGlashan, *History of the Donner Party* (1879/1880 eds.); Eliza P. Donner Houghton, *The Expedition of the Donner Party and Its Tragic Fate* (1911) — portraits and plates for `families`, `forlorn-hope`, `first-relief`, `last-rescues`, `survivors`.
+- **malaria**: Ronald Ross, *The Prevention of Malaria* (1910/1911); Patrick Manson, *Tropical Diseases* (pre-1929 eds.); Panama Canal photo books 1905–1914 (`panama`), Roman Campagna plates (`bad-air`).
+- **jack-the-ripper**: 1888–1910 books/magazines with East End street views and lodging houses (no bodies, no attacks).
+- Not for **lobotomy** (Freeman & Watts books are 1942+, may be in copyright).
