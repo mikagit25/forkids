@@ -1,0 +1,270 @@
+# Chrome session 2026-12-02 - additions for picks/malaria.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/malaria.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+
+# --- added 2026-12-02 (Chrome): NLM WWII posters (US Army/Navy/GPO), DDT spraying 1944-45, 1883 La Malaria, Brazil 1930. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: war
+  source: nlm
+  id: '101439358'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101439358-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101439358-img
+  inbox: inbox/other/nlm_nlmuid-101439358-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "This is Ann--: she drinks blood! (US Army booklet, Theodor Geisel/Dr. Seuss)"
+  date: '1943'
+  note: "'Ann' the Anopheles - Dr. Seuss for the Army"
+
+- scene: war
+  source: nlm
+  id: '101393951'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101393951-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101393951-img
+  inbox: inbox/other/nlm_nlmuid-101393951-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Malaria (US Army poster)"
+  date: '1943'
+  note: "WWII army poster"
+
+- scene: war
+  source: nlm
+  id: '101454783'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101454783-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101454783-img
+  inbox: inbox/other/nlm_nlmuid-101454783-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Don't go to bed with a malaria mosquito (US GPO poster)"
+  date: '1944'
+  note: "WWII poster"
+
+- scene: war
+  source: nlm
+  id: '101454784'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101454784-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101454784-img
+  inbox: inbox/other/nlm_nlmuid-101454784-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Don't be a dummy - avoid malaria: keep covered, use repellent! (US GPO poster)"
+  date: '1944'
+  note: "WWII poster"
+
+- scene: war
+  source: nlm
+  id: '101438599'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101438599-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101438599-img
+  inbox: inbox/other/nlm_nlmuid-101438599-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "The mosquito is little but has bugs in her spittle: repellent and spray will keep her away (US Navy BuMed poster)"
+  date: '1945'
+  note: "WWII poster"
+
+- scene: war
+  source: nlm
+  id: '101438600'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101438600-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101438600-img
+  inbox: inbox/other/nlm_nlmuid-101438600-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Man-made malaria (US Navy BuMed poster)"
+  date: '1945'
+  note: "WWII poster"
+
+- scene: war
+  source: nlm
+  id: '101438598'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101438598-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101438598-img
+  inbox: inbox/other/nlm_nlmuid-101438598-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Malaria don'ts after sundown (US Navy BuMed poster)"
+  date: '1945'
+  note: "WWII poster"
+
+- scene: war
+  source: nlm
+  id: '101450916'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101450916-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101450916-img
+  inbox: inbox/other/nlm_nlmuid-101450916-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Malaria Control (US Army photograph)"
+  date: '1944-02-06'
+  note: "army malaria control unit"
+
+- scene: war
+  source: nlm
+  id: '101442806'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442806-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442806-img
+  inbox: inbox/other/nlm_nlmuid-101442806-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Malaria control (Army Institute of Pathology photo)"
+  date: '194-'
+  note: "army malaria control"
+
+- scene: ddt
+  source: nlm
+  id: '101442814'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442814-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442814-img
+  inbox: inbox/other/nlm_nlmuid-101442814-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Spraying enlisted men's barracks with DDT, 26th Field Hospital"
+  date: '1944'
+  note: "DDT arrives in the war"
+
+- scene: ddt
+  source: nlm
+  id: '101442816'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442816-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442816-img
+  inbox: inbox/other/nlm_nlmuid-101442816-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "A malaria control detachment sprays billets at Amirabad Post, Teheran, with 5% DDT"
+  date: '194-'
+  note: "DDT spraying"
+
+- scene: ddt
+  source: nlm
+  id: '101442813'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442813-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442813-img
+  inbox: inbox/other/nlm_nlmuid-101442813-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Equipment used to spray DDT kerosene insecticide, Tehran, Iran"
+  date: '194-'
+  note: "DDT equipment"
+
+- scene: ddt
+  source: nlm
+  id: '101442815'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442815-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442815-img
+  inbox: inbox/other/nlm_nlmuid-101442815-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "DDT is sprayed in the Amirabad Cemetery"
+  date: '1945'
+  note: "DDT everywhere"
+
+- scene: bad-air
+  source: nlm
+  id: '101392768'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101392768-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101392768-img
+  inbox: inbox/other/nlm_nlmuid-101392768-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "La Malaria (France, 1883 - after Ernest Hebert's painting of the Roman Campagna)"
+  date: '1883'
+  note: "'mal aria' - the bad air of the Campagna"
+
+- scene: eradication
+  source: nlm
+  id: '101584931X81'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584931X81-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584931X81-img
+  inbox: inbox/other/nlm_nlmuid-101584931X81-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Swamp near Natal, Brazil, where Anopheles gambiae mosquitoes were first found in the Western Hemisphere"
+  date: '1930-06-09'
+  note: "Brazil 1930: gambiae invasion, eradicated by Soper 1939-40"
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: panama
+  lccn: "2021639860"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s34000/1s34900/1s34961v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2021639860/"
+  title: "The great Culebra Cut from the south ridge - the French excavation the US inherited"
+  date: "1904"
+  note: "the French-era cut"
+
+- scene: panama
+  lccn: "2021639884"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s34000/1s34900/1s34988v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2021639884/"
+  title: "The Culebra Cut, near the Pacific end of the Isthmian Canal"
+  date: "1904"
+  note: "1904"
+
+- scene: panama
+  lccn: "2003677394"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s34000/1s34900/1s34960v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2003677394/"
+  title: "Laborers at work on the Panama Canal at the Culebra Cut"
+  date: "c1904"
+  note: "the workers malaria killed"
+
+- scene: panama
+  lccn: "2010649455"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s02000/1s02300/1s02355v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2010649455/"
+  title: "President Roosevelt running an American steam-shovel at Culebra Cut"
+  date: "1906-11"
+  note: "Roosevelt in Panama 1906"
+
+- scene: panama
+  lccn: "2021639833"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s34000/1s34900/1s34933v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2021639833/"
+  title: "'Making the dirt fly' - construction gang and steam shovels in Culebra Cut"
+  date: "1907"
+  note: "construction"
+
+- scene: panama
+  lccn: "2021639832"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s34000/1s34900/1s34932v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2021639832/"
+  title: "Work trains in the great Culebra Cut hauling dirt"
+  date: "1907"
+  note: "construction"
+
+- scene: panama
+  lccn: "2016870858"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/13500/13520v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016870858/"
+  title: "Culebra Cut: gang of 150 men shifting track by hand"
+  date: "1912-01"
+  note: "labour force"
+
+- scene: panama
+  lccn: "96520552"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s03000/1s03700/1s03754v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/96520552/"
+  title: "Spanish laborers at work in Culebra Cut"
+  date: "1914-08"
+  note: "labourers"
+
+- scene: panama
+  lccn: "2016796140"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a24000/4a24600/4a24682v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016796140/"
+  title: "Culebra Cut, deepest section, Panama Canal (Detroit Publishing)"
+  date: "1905-1915"
+  note: "the cut"
+
+- scene: panama
+  lccn: "2007663294"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c28000/3c28500/3c28560v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2007663294/"
+  title: "The Great Culebra Cut with Gold Hill, showing landslide"
+  date: "ca. 1913"
+  note: "the cut"
+
+- scene: panama
+  lccn: "2002697834"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s34000/1s34900/1s34978v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2002697834/"
+  title: "The S.S. PANAMA in Culebra Cut, Feb. 7 1915 - first ship through"
+  date: "1915"
+  note: "canal opens"
