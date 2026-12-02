@@ -1,0 +1,529 @@
+# Chrome session 2026-12-02 - additions for picks/galveston-1900.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/galveston-1900.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+
+# --- added 2026-12-02 (Chrome): NLM Marine Hospital. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: island
+  source: nlm
+  id: '101448954'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448954-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448954-img
+  inbox: inbox/other/nlm_nlmuid-101448954-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Marine Hospital, Galveston, Texas"
+  date: ''
+  note: "Galveston before the storm (Marine Hospital)"
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: orphans
+  lccn: "2022652529"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45648v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652529/"
+  title: "Galveston disaster, orphans' home"
+  date: "1900"
+  note: "the orphans' home after the storm"
+
+- scene: orphans
+  lccn: "2022652498"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45617v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652498/"
+  title: "Orphans' home which was filled with children, most of whom were saved"
+  date: "1900"
+  note: "(note: Galveston Orphans' Home, not St. Mary's - check script wording)"
+
+- scene: island
+  lccn: "2013646251"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ds/02600/02660v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2013646251/"
+  title: "Panoramic view of Galveston's gulf front, from Murdoch's Bath House at foot of Tremont Street"
+  date: "1913"
+  note: "beach & bathhouses (rebuilt)"
+
+- scene: island
+  lccn: "00651045"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c24000/3c24500/3c24596v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/00651045/"
+  title: "Bathing in the Gulf of Mexico at Galveston"
+  date: "c1914"
+  note: "beach life"
+
+- scene: island
+  lccn: "2022652643"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45761v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652643/"
+  title: "Looking east from 13th Street and Broadway, Galveston"
+  date: "1900"
+  note: "Broadway"
+
+- scene: message
+  lccn: "99403562"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45738v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99403562/"
+  title: "Floating wreckage near Texas City - typical scene for miles along the water front"
+  date: "1900"
+  note: "what the messengers saw crossing the bay"
+
+- scene: message
+  lccn: "2022652653"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45771v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652653/"
+  title: "Galveston disaster, survivors from flood on Mallory wharf"
+  date: "1900"
+  note: "survivors at the wharf"
+
+- scene: white-city
+  lccn: "2022652661"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45780v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652661/"
+  title: "Pier 16 and relief boat, Galveston"
+  date: "1900"
+  note: "relief arrives"
+
+- scene: white-city
+  lccn: "2022652655"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45773v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652655/"
+  title: "First company of soldiers leaving Galveston after the cyclone"
+  date: "1900"
+  note: "militia"
+
+- scene: dead
+  lccn: "00651011"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45760v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/00651011/"
+  title: "An opened passageway in the debris, north on 19th Street"
+  date: "c1900"
+  note: "clearing the debris line (no bodies visible - check)"
+
+- scene: dead
+  lccn: "2022652647"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45765v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652647/"
+  title: "'Topsy Turvey' - a scene in one of the worst stricken districts"
+  date: "1900"
+  note: "debris"
+
+- scene: seawall
+  lccn: "2016810317"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a24000/4a24900/4a24976v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016810317/"
+  title: "Seawall and beach, Galveston (Detroit Publishing)"
+  date: "1910-1920"
+  note: "the seawall"
+
+# --- added 2026-12-02 (Chrome): Internet Archive book plates, published 1900 (QUEUE request 2.12). Full page given;
+#     pages marked 'crop' hold several photos - please crop to the one plate. Album p.42 (bodies on barge) deliberately excluded.
+#     NB: IIIF '$N' = scan file _000N (1-based) = BookReader page n(N-1). ---
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p2"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$2/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n1"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Galveston County Court House - stood the storm practically uninjured"
+  date: "1900"
+  note: "before"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p3"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$3/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n2"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Banking House of Hutchings, Sealy & Co."
+  date: "1900"
+  note: "the Strand bankers"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p4"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$4/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n3"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "The dashing, foaming, delightful surf at Galveston"
+  date: "1900"
+  note: "the beach resort"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p5"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$5/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n4"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Murdoch's famous bath house - swept from the face of the earth"
+  date: "1900"
+  note: "beach bathhouse (gone)"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p6"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$6/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n5"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Harbor view, showing grain and coal elevators, warehouses"
+  date: "1900"
+  note: "the port"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p7"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$7/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n6"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Hogan's Alley crowded with big steamers from all parts of the world"
+  date: "1900"
+  note: "the port"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p8"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$8/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n7"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Wharf scene at Galveston"
+  date: "1900"
+  note: "wharves"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p9"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$9/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n8"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Cotton jammers at work in hold of vessel"
+  date: "1900"
+  note: "cotton port"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p10"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$10/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n9"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "City Park, showing Ball High School and Tremont Hotel"
+  date: "1900"
+  note: "city"
+
+- scene: night
+  source: ia
+  id: "albumofgalveston00unse-p17"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$17/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n16"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Ursuline Academy - the refuge of over 2000 people"
+  date: "1900"
+  note: "shelter on the night"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p23"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$23/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n22"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Figure of Peace on the Texas Heroes' Monument, Galveston"
+  date: "1900"
+  note: "city"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p24"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$24/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n23"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Beautiful Galveston homes"
+  date: "1900"
+  note: "homes before"
+
+- scene: night
+  source: ia
+  id: "albumofgalveston00unse-p25"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$25/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n24"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "The hotel that was 'the refuge' of hundreds during the storm (Tremont Hotel)"
+  date: "1900"
+  note: "Tremont Hotel shelter"
+
+- scene: cline
+  source: ia
+  id: "albumofgalveston00unse-p26"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$26/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n25"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Levy Office Building - uninjured"
+  date: "1900"
+  note: "the Levy Building: the Weather Bureau office was here"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p34"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$34/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n33"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Residence of Mr. Geo. Sealy"
+  date: "1900"
+  note: "mansions"
+
+- scene: island
+  source: ia
+  id: "albumofgalveston00unse-p40"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$40/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n39"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "The old colonial home of Mrs. Kopperl with tropical palms"
+  date: "1900"
+  note: "homes"
+
+- scene: sunday
+  source: ia
+  id: "albumofgalveston00unse-p41"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$41/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n40"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Beauty, ruin and restoration - Galveston as it was the day before and the day after (montage page)"
+  date: "1900"
+  note: "before/after page - crop"
+
+- scene: message
+  source: ia
+  id: "albumofgalveston00unse-p42"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$42/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n41"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "All that is left of the county bridge across the bay, 2 1/7 miles long (page with several photos - crop)"
+  date: "1900"
+  note: "the bridges were gone: no way off the island"
+
+- scene: sunday
+  source: ia
+  id: "albumofgalveston00unse-p44"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$44/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n43"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Ruins of Lucas Terrace, where eighteen escaped out of two hundred (page with several photos)"
+  date: "1900"
+  note: "crop; check no bodies"
+
+- scene: sunday
+  source: ia
+  id: "albumofgalveston00unse-p45"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$45/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n44"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Capsized yawl at foot of Tremont St.; ruins of Grand Opera House (several photos)"
+  date: "1900"
+  note: "crop"
+
+- scene: sunday
+  source: ia
+  id: "albumofgalveston00unse-p46"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$46/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n45"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Statue of St. Joseph's Church - edifice demolished; ruins of St. Patrick's (several photos)"
+  date: "1900"
+  note: "crop"
+
+- scene: dead
+  source: ia
+  id: "albumofgalveston00unse-p47"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$47/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n46"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Bath Avenue school wreck; wreckage on the wharf; wreck of the gas plant (several photos)"
+  date: "1900"
+  note: "debris - crop"
+
+- scene: sunday
+  source: ia
+  id: "albumofgalveston00unse-p48"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$48/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n47"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "In the East End; Denver Resurvey School - total wreck, 18 US soldiers lost (several photos)"
+  date: "1900"
+  note: "crop"
+
+- scene: sunday
+  source: ia
+  id: "albumofgalveston00unse-p49"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$49/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n48"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Ruins of St. John's Methodist Church; ruins of First Baptist (several photos)"
+  date: "1900"
+  note: "crop"
+
+- scene: dead
+  source: ia
+  id: "albumofgalveston00unse-p50"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$50/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n49"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Eighteenth Street; Nineteenth and N looking southeast (several photos)"
+  date: "1900"
+  note: "debris streets - crop"
+
+- scene: orphans
+  source: ia
+  id: "albumofgalveston00unse-p51"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$51/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n50"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Wreck and ruins of the Orphan's Home; wreckage on the bay fronts"
+  date: "1900"
+  note: "ORPHANS - crop the orphans' home photo"
+
+- scene: sunday
+  source: ia
+  id: "albumofgalveston00unse-p52"
+  image: "https://iiif.archive.org/iiif/albumofgalveston00unse$52/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/albumofgalveston00unse/page/n51"
+  rights: "Public domain (Album of Galveston the day before and the day after the great storm, published 1900)"
+  title: "Total wreck of the Blum Building, Mechanic and 24th Sts."
+  date: "1900"
+  note: "crop"
+
+- scene: island
+  source: ia
+  id: "galvestoninninet00ousl-p13"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$13/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n12"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Ball High School before the storm"
+  date: "1900"
+  note: "before"
+
+- scene: island
+  source: ia
+  id: "galvestoninninet00ousl-p17"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$17/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n16"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Cathedral (before the storm)"
+  date: "1900"
+  note: "before"
+
+- scene: sunday
+  source: ia
+  id: "galvestoninninet00ousl-p133"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$133/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n132"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Rosenberg School before and after storm - a refuge"
+  date: "1900"
+  note: "before/after - crop"
+
+- scene: island
+  source: ia
+  id: "galvestoninninet00ousl-p147"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$147/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n146"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Sealy Hospital (before storm)"
+  date: "1900"
+  note: "before"
+
+- scene: island
+  source: ia
+  id: "galvestoninninet00ousl-p158"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$158/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n157"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "View from Elevator 'A'"
+  date: "1900"
+  note: "panorama of the city"
+
+- scene: island
+  source: ia
+  id: "galvestoninninet00ousl-p159"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$159/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n158"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "View from brewery looking west, rope works, cotton compress"
+  date: "1900"
+  note: "city panorama"
+
+- scene: warnings
+  source: ia
+  id: "galvestoninninet00ousl-p181"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$181/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n180"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Quarantine station, jetty works and life saving station"
+  date: "1900"
+  note: "the exposed shore"
+
+- scene: island
+  source: ia
+  id: "galvestoninninet00ousl-p183"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$183/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n182"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Mechanic Street east (Willis Bros. building etc.)"
+  date: "1900"
+  note: "business district"
+
+- scene: orphans
+  source: ia
+  id: "galvestoninninet00ousl-p189"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$189/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n188"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "H. Rosenberg public school; Orphans' Home; Woman's Home (page with photos)"
+  date: "1900"
+  note: "ORPHANS before - crop"
+
+- scene: sunday
+  source: ia
+  id: "galvestoninninet00ousl-p221"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$221/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n220"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "After storm: everything except track was swept away, track twisted and buried"
+  date: "1900"
+  note: "before/after beach pages (streetcar line on the beach, not the mainland railway) - crop"
+
+- scene: island
+  source: ia
+  id: "galvestoninninet00ousl-p225"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$225/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n224"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Court of Appeals and County Court-house - slightly injured; three thousand took refuge"
+  date: "1900"
+  note: "refuge"
+
+- scene: sunday
+  source: ia
+  id: "galvestoninninet00ousl-p251"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$251/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n250"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "The Galveston Medical College before and after the storm"
+  date: "1900"
+  note: "before/after - crop"
+
+- scene: white-city
+  source: ia
+  id: "galvestoninninet00ousl-p263"
+  image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$263/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/galvestoninninet00ousl/page/n262"
+  rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)"
+  title: "Members of the Central Relief Committee"
+  date: "1900"
+  note: "relief committee"
