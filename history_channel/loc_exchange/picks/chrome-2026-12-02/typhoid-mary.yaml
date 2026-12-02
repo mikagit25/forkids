@@ -1,0 +1,36 @@
+# Chrome session 2026-12-02 - additions for picks/typhoid-mary.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/typhoid-mary.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+# typhoid-mary picks - Chrome session 2026-12-02. Part 1: NLM placards (files in inbox/other/). Chronicling America 1907-1915 next.
+
+- scene: tbd
+  source: nlm
+  id: '101584655X109'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X109-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584655X109-img
+  inbox: inbox/other/nlm_nlmuid-101584655X109-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Typhoid Fever (Connecticut health office placard)"
+  date: 'ca. 1905'
+  note: "typhoid placard of Mary Mallon's era"
+
+- scene: tbd
+  source: nlm
+  id: '101444413'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444413-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444413-img
+  inbox: inbox/other/nlm_nlmuid-101444413-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Typhoid Fever: This Notice is Posted in Compliance with Law"
+  date: ''
+  note: "quarantine notice"
+
+- scene: tbd
+  source: nlm
+  id: '101447746'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447746-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447746-img
+  inbox: inbox/other/nlm_nlmuid-101447746-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Family receives inoculations against typhoid fever"
+  date: '1930?'
+  note: "typhoid vaccination"
