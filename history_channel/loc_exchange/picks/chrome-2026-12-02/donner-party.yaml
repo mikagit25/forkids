@@ -1,0 +1,388 @@
+# Chrome session 2026-12-02 - additions for picks/donner-party.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/donner-party.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: humboldt
+  lccn: "2004661640"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04818v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2004661640/"
+  title: "Humboldt River Valley"
+  date: "1859"
+  note: "the Humboldt"
+
+- scene: humboldt
+  lccn: "2022636691"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a23000/3a23400/3a23400v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022636691/"
+  title: "Palisade Bluffs, Humboldt River"
+  date: "1870"
+  note: "the Humboldt"
+
+- scene: humboldt
+  lccn: "2005683034"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00619v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683034/"
+  title: "Lower crossing of the Humboldt River, 254 miles from Sacramento"
+  date: "1865-1870"
+  note: "the Humboldt"
+
+- scene: humboldt
+  lccn: "2005683009"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00616v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683009/"
+  title: "Water train opposite Humboldt Lake"
+  date: "1865-1870"
+  note: "Humboldt Sink area"
+
+- scene: humboldt
+  lccn: "2005683013"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00622v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683013/"
+  title: "Scene on the Humboldt Desert"
+  date: "1865-1870"
+  note: "the 40-mile desert"
+
+- scene: snow
+  lccn: "2005683015"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00624v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683015/"
+  title: "Commencement of a snow storm, east of second crossing of Humboldt"
+  date: "1865-1870"
+  note: "early snow"
+
+- scene: guide
+  lccn: "2003668243"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g11000/3g11300/3g11384v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2003668243/"
+  title: "Church Buttes, near Fort Bridger, Wyoming Territory"
+  date: "1868-1870s"
+  note: "the road to Fort Bridger"
+
+- scene: guide
+  lccn: "2017779707"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b19000/8b19500/8b19515v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2017779707/"
+  title: "Fort Bridger, Wyoming (FSA)"
+  date: "1940"
+  note: "Fort Bridger - where they took the Hastings Cutoff"
+
+- scene: guide
+  lccn: "2017779822"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38018v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2017779822/"
+  title: "Pony Express stables at Fort Bridger (FSA)"
+  date: "1940"
+  note: "Fort Bridger"
+
+# --- added 2026-12-02 (Chrome): Internet Archive book plates (McGlashan 1880, Houghton 1911) - QUEUE request 2.12.
+#     Full plate pages; please crop to the picture. IIIF '$N' = scan file N; page_url n = N-1. Plates matched to the List of Illustrations; p.83 and p.116 checked visually. ---
+
+- scene: survivors
+  source: ia
+  id: "historyofdonnerp00mcglrich-p27"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$27/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n26"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "Eliza P. Donner (Mrs. S. O. Houghton) - portrait plate"
+  date: "1880"
+  note: "McGlashan 1880"
+
+- scene: survivors
+  source: ia
+  id: "historyofdonnerp00mcglrich-p33"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$33/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n32"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "Georgia A. Donner (Mrs. W. A. Babcock), 1879"
+  date: "1880"
+  note: "McGlashan 1880"
+
+- scene: families
+  source: ia
+  id: "historyofdonnerp00mcglrich-p59"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$59/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n58"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "The Breen family: Patrick Sr., Margaret, John, Edward P., Patrick Jr. and others"
+  date: "1880"
+  note: "McGlashan 1880"
+
+- scene: survivors
+  source: ia
+  id: "historyofdonnerp00mcglrich-p83"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$83/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n82"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "Virginia E. Reed (Mrs. J. M. Murphy), 1880"
+  date: "1880"
+  note: "McGlashan 1880 - verified"
+
+- scene: survivors
+  source: ia
+  id: "historyofdonnerp00mcglrich-p119"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$119/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n118"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "Mary A. Graves (Mrs. J. T. Clark), 1879"
+  date: "1880"
+  note: "forlorn hope survivor"
+
+- scene: forlorn-hope
+  source: ia
+  id: "historyofdonnerp00mcglrich-p143"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$143/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n142"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "C. T. Stanton - photographed from an oil painting, 1844"
+  date: "1880"
+  note: "Stanton went ahead for help and came back - died with the Forlorn Hope"
+
+- scene: families
+  source: ia
+  id: "historyofdonnerp00mcglrich-p169"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$169/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n168"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "James F. Reed"
+  date: "1880"
+  note: "Reed - banished after the killing, came back with relief"
+
+- scene: families
+  source: ia
+  id: "historyofdonnerp00mcglrich-p185"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$185/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n184"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "Mrs. Margaret W. Reed"
+  date: "1880"
+  note: "Margaret Reed"
+
+- scene: last-rescues
+  source: ia
+  id: "historyofdonnerp00mcglrich-p211"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$211/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n210"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "Nicholas Clark, 1879"
+  date: "1880"
+  note: "relief party member"
+
+- scene: survivors
+  source: ia
+  id: "historyofdonnerp00mcglrich-p231"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$231/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n230"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "W. C. Graves, 1879"
+  date: "1880"
+  note: "survivor"
+
+- scene: last-rescues
+  source: ia
+  id: "historyofdonnerp00mcglrich-p251"
+  image: "https://iiif.archive.org/iiif/historyofdonnerp00mcglrich$251/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/historyofdonnerp00mcglrich/page/n250"
+  rights: "Public domain (C. F. McGlashan, History of the Donner Party, 1880)"
+  title: "Lewis Keseberg, 1879"
+  date: "1880"
+  note: "the last one found at the lake (April 1847)"
+
+- scene: survivors
+  source: ia
+  id: "expeditionofdonn00hougrich-p34"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$34/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n33"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Eliza P. Donner Houghton (frontispiece portrait)"
+  date: "1911"
+  note: "author, survivor (aged 3 in 1846)"
+
+- scene: humboldt
+  source: ia
+  id: "expeditionofdonn00hougrich-p43"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$43/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n42"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "The camp attacked by Indians (plate)"
+  date: "1911"
+  note: "trail danger - check page order"
+
+- scene: west
+  source: ia
+  id: "expeditionofdonn00hougrich-p56"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$56/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n55"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Corral such as was formed by each section for the protection of its cattle"
+  date: "1911"
+  note: "wagon corral"
+
+- scene: guide
+  source: ia
+  id: "expeditionofdonn00hougrich-p65"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$65/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n64"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Fort Laramie as it appeared when visited by the Donner Party"
+  date: "1911"
+  note: "Fort Laramie 1846"
+
+- scene: west
+  source: ia
+  id: "expeditionofdonn00hougrich-p66"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$66/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n65"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Chimney Rock"
+  date: "1911"
+  note: "the trail landmark"
+
+- scene: families
+  source: ia
+  id: "expeditionofdonn00hougrich-p76"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$76/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n75"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Frances Donner (Mrs. Wm. R. Wilder) and Georgia Ann Donner (Mrs. W. A. Babcock)"
+  date: "1911"
+  note: "Donner girls"
+
+- scene: west
+  source: ia
+  id: "expeditionofdonn00hougrich-p99"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$99/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n98"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "March of the caravan"
+  date: "1911"
+  note: "wagon train"
+
+- scene: desert
+  source: ia
+  id: "expeditionofdonn00hougrich-p100"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$100/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n99"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "United States troops crossing the desert"
+  date: "1911"
+  note: "desert crossing"
+
+- scene: sierra
+  source: ia
+  id: "expeditionofdonn00hougrich-p115"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$115/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n114"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Pass in the Sierra Nevadas of California"
+  date: "1911"
+  note: "the pass"
+
+- scene: winter
+  source: ia
+  id: "expeditionofdonn00hougrich-p116"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$116/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n115"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Camp at Donner Lake, November, 1846 (printed sideways - rotate 90 deg)"
+  date: "1911"
+  note: "THE lake camp - verified"
+
+- scene: first-relief
+  source: ia
+  id: "expeditionofdonn00hougrich-p125"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$125/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n124"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Bear Valley, from Emigrant Gap"
+  date: "1911"
+  note: "relief route"
+
+- scene: forlorn-hope
+  source: ia
+  id: "expeditionofdonn00hougrich-p126"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$126/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n125"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "The trackless mountains"
+  date: "1911"
+  note: "snowbound Sierra"
+
+- scene: first-relief
+  source: ia
+  id: "expeditionofdonn00hougrich-p141"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$141/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n140"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Sutter's Fort"
+  date: "1911"
+  note: "where relief parties set out"
+
+- scene: first-relief
+  source: ia
+  id: "expeditionofdonn00hougrich-p157"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$157/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n156"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Arrival of relief party, February 18, 1847"
+  date: "1911"
+  note: "first relief reaches the lake"
+
+- scene: after
+  source: ia
+  id: "expeditionofdonn00hougrich-p158"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$158/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n157"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Donner Lake"
+  date: "1911"
+  note: "the lake"
+
+- scene: survivors
+  source: ia
+  id: "expeditionofdonn00hougrich-p189"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$189/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n188"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Elitha Donner (Mrs. Benjamin Wilder)"
+  date: "1911"
+  note: "survivor"
+
+- scene: survivors
+  source: ia
+  id: "expeditionofdonn00hougrich-p190"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$190/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n189"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Leanna Donner (Mrs. John App), Mary Donner, George Donner (nephew)"
+  date: "1911"
+  note: "survivors"
+
+- scene: cold-open
+  source: ia
+  id: "expeditionofdonn00hougrich-p363"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$363/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n362"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "Pines of the Sierras (photograph by Lynwood Abbott)"
+  date: "1911"
+  note: "atmosphere"
+
+- scene: pass
+  source: ia
+  id: "expeditionofdonn00hougrich-p387"
+  image: "https://iiif.archive.org/iiif/expeditionofdonn00hougrich$387/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/expeditionofdonn00hougrich/page/n386"
+  rights: "Public domain (E. P. Donner Houghton, The Expedition of the Donner Party, Chicago 1911)"
+  title: "The cross at Donner Lake (photograph by Lynwood Abbott)"
+  date: "1911"
+  note: "memorial"
