@@ -79,9 +79,9 @@ scenes:
     - file: "curid:4107336"
     - file: "curid:4115898"
     - file: "curid:17798172"
-    - {file: "loc:2005693378", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08372v.jpg", rights: "No known restrictions on publication (LoC)", note: "Sylvester Rawding family in front of sod house, Custer County, Nebraska (Solomon Butcher, 1886)"}   # LoC via Chrome
-    - {file: "loc:2005693389", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08379v.jpg", rights: "No known restrictions on publication (LoC)", note: "J.C. Cram sod house, Loup County, Nebraska (Butcher 1886)"}   # LoC via Chrome
-    - {file: "loc:2005693385", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08382v.jpg", rights: "No known restrictions on publication (LoC)", note: "Haumont family, two-story sod house, Nebraska (Butcher 1886)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2005693378", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08372v.jpg", rights: "No known restrictions on publication (LoC)", note: "Sylvester Rawding family in front of sod house, Custer County, Nebraska (Solomon Butcher, 1886)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2005693389", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08379v.jpg", rights: "No known restrictions on publication (LoC)", note: "J.C. Cram sod house, Loup County, Nebraska (Butcher 1886)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2005693385", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08382v.jpg", rights: "No known restrictions on publication (LoC)", note: "Haumont family, two-story sod house, Nebraska (Butcher 1886)"}   # LoC via Chrome
     - {file: "loc:2004680438", image: "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03400/03484v.jpg", rights: "No known restrictions on publication (LoC)", note: "the only remaining sod school house, Decatur County, Kansas (c1907)"}   # LoC via Chrome
     - {file: "loc:2005693387", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08300/08373v.jpg", rights: "No known restrictions on publication (LoC)", note: "Coburgh post office, Nebraska (Butcher ca. 1889)"}   # LoC via Chrome
 - id: plow
@@ -254,7 +254,7 @@ scenes:
     - file: "curid:18393298"
     - {file: "loc:2017760347", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38292v.jpg", rights: "No known restrictions on publication (LoC)", note: "abandoned farm in the dust bowl area, Oklahoma (Rothstein 1936)"}   # LoC via Chrome
     - {file: "loc:2017760358", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38302v.jpg", rights: "No known restrictions on publication (LoC)", note: "an abandoned farm, Cimarron County (1936)"}   # LoC via Chrome
-    - {file: "loc:2017770640", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32404v.jpg", rights: "No known restrictions on publication (LoC)", note: "abandoned farm in the Dust Bowl, near Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017770640", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32404v.jpg", rights: "No known restrictions on publication (LoC)", note: "abandoned farm in the Dust Bowl, near Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
     - {file: "loc:2017770606", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30100/3c30176v.jpg", rights: "No known restrictions on publication (LoC)", note: "family walking on highway, five children, started from Idabel, Oklahoma (Lange 1938)"}   # LoC via Chrome
     - {file: "loc:2017769965", image: "https://tile.loc.gov/storage-services/service/pnp/ds/05400/05446v.jpg", rights: "No known restrictions on publication (LoC)", note: "three related drought refugee families stalled near Lordsburg, New Mexico (Lange 1937)"}   # LoC via Chrome
     - {file: "loc:2017769966", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31900/8b31925v.jpg", rights: "No known restrictions on publication (LoC)", note: "Oklahoma drought refugees stalled on highway near Lordsburg (Lange 1937)"}   # LoC via Chrome
@@ -313,11 +313,11 @@ scenes:
     - file: "curid:8652700"
     - file: "curid:7425652"
     - file: "curid:16188255"
-    - {file: "loc:2017762891", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29516v.jpg", rights: "No known restrictions on publication (LoC)", note: "Destitute pea pickers - mother of seven children, Nipomo (MIGRANT MOTHER, Lange 1936, fsa 8b29516)"}   # LoC via Chrome
-    - {file: "loc:2017762903", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29523v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series - with children (Lange 1936)"}   # LoC via Chrome
-    - {file: "loc:2017762905", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29525v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
-    - {file: "loc:2017762907", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29527v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
-    - {file: "loc:2017762908", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/03000/03054v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017762891", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29516v.jpg", rights: "No known restrictions on publication (LoC)", note: "Destitute pea pickers - mother of seven children, Nipomo (MIGRANT MOTHER, Lange 1936, fsa 8b29516)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017762903", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29523v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series - with children (Lange 1936)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017762905", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29525v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017762907", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29527v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017762908", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/03000/03054v.jpg", rights: "No known restrictions on publication (LoC)", note: "Migrant Mother series (Lange 1936)"}   # LoC via Chrome
     - {file: "loc:2017769854", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31800/8b31827v.jpg", rights: "No known restrictions on publication (LoC)", note: "drought refugees at work in the pea fields near Nipomo (Lange 1937)"}   # LoC via Chrome
     - {file: "loc:2017759800", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c28000/3c28900/3c28944v.jpg", rights: "No known restrictions on publication (LoC)", note: "Dorothea Lange, Resettlement Administration photographer, in California (Feb 1936)"}   # LoC via Chrome
     - {file: "loc:2017759634", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27000/8b27077v.jpg", rights: "No known restrictions on publication (LoC)", note: "one pea picker's home, half a mile off Highway 101 at Nipomo (Lange Feb 1936)"}   # LoC via Chrome
@@ -334,23 +334,23 @@ scenes:
     the Library of Congress, free for everyone. Almost every image in this film comes from them.
   candidates: ["Arthur Rothstein farmer sons dust storm Cimarron", "Roy Stryker FSA", "Russell Lee Dust Bowl photograph", "Walker Evans farm 1936", "FSA photographer camera 1930s"]
   images:
+    - {file: "loc:2017714338", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a00000/8a00500/8a00519v.jpg", rights: "No known restrictions on publication (LoC)", note: "John Carter, Roy Stryker and Major Lewis of the Resettlement Administration (Mydans 1935)"}   # LoC via Chrome
+    - {file: "loc:2011660017", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31900/31917v.jpg", rights: "No known restrictions on publication (LoC)", note: "Roy Emerson Stryker looking through photographs (1935-40s)"}   # LoC via Chrome
     - file: "curid:146035952"
-    - file: "curid:146003858"
-    - file: "curid:146913809"
+    # dup 2.12: - file: "curid:146003858"
+    # dup 2.12: - file: "curid:146913809"
     - file: "curid:107035545"
     - file: "curid:93412864"
     - file: "curid:146628014"
     - file: "curid:8311607"
     - file: "curid:76065839"
-    - {file: "loc:2017760335", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/00200/00241v.jpg", rights: "No known restrictions on publication (LoC)", note: "Farmer and sons walking in the face of a dust storm, Cimarron County (ROTHSTEIN 1936 - the famous one)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017760335", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/00200/00241v.jpg", rights: "No known restrictions on publication (LoC)", note: "Farmer and sons walking in the face of a dust storm, Cimarron County (ROTHSTEIN 1936 - the famous one)"}   # LoC via Chrome
     - {file: "loc:2017760345", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38290v.jpg", rights: "No known restrictions on publication (LoC)", note: "results of a dust storm, Cimarron County (Rothstein 1936)"}   # LoC via Chrome
     - {file: "loc:2017760322", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27549v.jpg", rights: "No known restrictions on publication (LoC)", note: "sand dunes on farm, Cimarron County (Rothstein 1936)"}   # LoC via Chrome
     - {file: "loc:2017769808", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31783v.jpg", rights: "No known restrictions on publication (LoC)", note: "refugee from Chickasaw, Oklahoma: 'Black Sunday ... that was the start of it' (Lange 1937)"}   # LoC via Chrome
     - {file: "loc:2017770647", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32409v.jpg", rights: "No known restrictions on publication (LoC)", note: "Dust Bowl farmer driving tractor with young son, New Mexico (Lange 1938)"}   # LoC via Chrome
-    - {file: "loc:2017737174", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a23000/8a23400/8a23415v.jpg", rights: "No known restrictions on publication (LoC)", note: "Roy E. Stryker, photograph chief of the FSA (Russell Lee 1938)"}   # LoC via Chrome
+    # dup 2.12: - {file: "loc:2017737174", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a23000/8a23400/8a23415v.jpg", rights: "No known restrictions on publication (LoC)", note: "Roy E. Stryker, photograph chief of the FSA (Russell Lee 1938)"}   # LoC via Chrome
     - {file: "loc:2017821943", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8c26000/8c26300/8c26323v.jpg", rights: "No known restrictions on publication (LoC)", note: "portrait of Roy E. Stryker, Washington (John Collier Jr. 1941)"}   # LoC via Chrome
-    - {file: "loc:2017714338", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a00000/8a00500/8a00519v.jpg", rights: "No known restrictions on publication (LoC)", note: "John Carter, Roy Stryker and Major Lewis of the Resettlement Administration (Mydans 1935)"}   # LoC via Chrome
-    - {file: "loc:2011660017", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31900/31917v.jpg", rights: "No known restrictions on publication (LoC)", note: "Roy Emerson Stryker looking through photographs (1935-40s)"}   # LoC via Chrome
 - id: plow-film
   title: The Plow That Broke the Plains
   narration: >
@@ -364,7 +364,7 @@ scenes:
   images:
     - file: "curid:74988157"
     - {file: "loc:2017759224", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26800/8b26858v.jpg", rights: "No known restrictions on publication (LoC)", note: "on location of the Resettlement Administration film near Bakersfield, Nov 1935 (Lange) - Pare Lorentz's film crew"}   # LoC via Chrome
-    - {file: "loc:97520475", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05986v.jpg", rights: "No known restrictions on publication (LoC)", note: "Resettlement Administration poster: 'A mule and a plow' (Bernarda Bryson)"}   # LoC via Chrome
+    # dropped 2.12 (fetch fails repeatedly): - {file: "loc:97520475", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05986v.jpg", rights: "No known restrictions on publication (LoC)", note: "Resettlement Administration poster: 'A mule and a plow' (Bernarda Bryson)"}   # LoC via Chrome
     - {file: "loc:2017769398", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e11000/8e11100/8e11198v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Then Came the Cattle' - scene from 'The Plow That Broke the Plains' (Resettlement Administration film still)"}   # LoC via Chrome
     - {file: "loc:2017760361", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30635v.jpg", rights: "No known restrictions on publication (LoC)", note: "'The plow that broke the plains; look at it now.' Oklahoma (Rothstein 1936)"}   # LoC via Chrome
     - file: "curid:103729048"
