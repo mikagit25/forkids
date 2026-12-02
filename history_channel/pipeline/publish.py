@@ -184,6 +184,37 @@ def next_slot(root: Path, gap_days: int = 2, hour: int = 18):
     return when.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+
+def _resumable_insert(yt, body, mp4: Path, chunk_mb: int = 32, tries: int = 12) -> str:
+    """Upload in chunks; a dropped connection (SSL EOF, reset, 5xx) resumes the same session instead of failing
+    the whole multi-GB file (dust-bowl 2.12.2026 died at 21:15 on one SSLEOFError)."""
+    import time, ssl, socket, http.client
+    from googleapiclient.http import MediaFileUpload
+    from googleapiclient.errors import HttpError
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(mp4), resumable=True, chunksize=chunk_mb * 1024 * 1024))
+    resp, fails = None, 0
+    while resp is None:
+        try:
+            status, resp = req.next_chunk(num_retries=3)
+            fails = 0
+            if status:
+                print(f"   upload {status.progress() * 100:.0f}%", flush=True)
+        except HttpError as e:
+            if e.resp.status not in (500, 502, 503, 504):
+                raise
+            err = e
+        except (ssl.SSLError, ConnectionError, socket.timeout, http.client.HTTPException, OSError) as e:
+            err = e
+        else:
+            continue
+        fails += 1
+        if fails > tries:
+            raise err
+        print(f"   ! upload interrupted ({err.__class__.__name__}), retry {fails}/{tries}", flush=True)
+        time.sleep(min(10 * 2 ** (fails - 1), 300))
+    return resp["id"]
+
 def upload(ep_dir: Path, episode: dict, client_secret: str = "client_secret.json", publish_at: str | None = None,
            public: bool = False):
     """Uploads as PRIVATE with captions + thumbnail, scheduled to go public at publish_at (default: next free slot,
@@ -204,8 +235,8 @@ def upload(ep_dir: Path, episode: dict, client_secret: str = "client_secret.json
     if publish_at != "none":
         publish_at = publish_at or next_slot(ep_dir.parent.parent)
         body["status"]["publishAt"] = publish_at
-    vid = yt.videos().insert(part="snippet,status", body=body,
-                             media_body=MediaFileUpload(str(b / f"{episode['slug']}.mp4"), resumable=True)).execute()["id"]
+    vid = _resumable_insert(yt, body, b / f"{episode['slug']}.mp4")
+    (b / "youtube_id.txt").write_text(vid + "\n")      # at once: a later failure must never cause a second upload
     if publish_at != "none":
         (b / "publish_at.txt").write_text(publish_at + "\n")
     try:
@@ -214,7 +245,6 @@ def upload(ep_dir: Path, episode: dict, client_secret: str = "client_secret.json
         print(f"   ! thumbnail upload skipped ({e.__class__.__name__}: {e}) — set manually in YouTube Studio")
     yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "en", "name": "English"}},
                          media_body=MediaFileUpload(str(b / "subtitles.en.srt"))).execute()
-    (b / "youtube_id.txt").write_text(vid + "\n")      # Shorts link back to the full episode
     if episode.get("localizations"):
         localize(ep_dir, episode, client_secret, vid, yt)
     if public:
