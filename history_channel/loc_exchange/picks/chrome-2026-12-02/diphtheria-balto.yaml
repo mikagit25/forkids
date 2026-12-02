@@ -1,0 +1,48 @@
+# Chrome session 2026-12-02 - additions for picks/diphtheria-balto.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/diphtheria-balto.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+
+# --- added 2026-12-02 (Chrome): NLM diphtheria placards and antitoxin. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: tbd
+  source: nlm
+  id: '101584655X3'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X3-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584655X3-img
+  inbox: inbox/other/nlm_nlmuid-101584655X3-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Carrier of Diphtheria (San Francisco health dept. placard)"
+  date: 'ca. 1910'
+  note: "placard"
+
+- scene: tbd
+  source: nlm
+  id: '101444409'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444409-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444409-img
+  inbox: inbox/other/nlm_nlmuid-101444409-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Quarantine Diphtheria (placard)"
+  date: ''
+  note: "quarantine"
+
+- scene: tbd
+  source: nlm
+  id: '101447009'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447009-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447009-img
+  inbox: inbox/other/nlm_nlmuid-101447009-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Bottle of diphtheria anti-toxin"
+  date: ''
+  note: "the serum Nome needed"
+
+- scene: tbd
+  source: nlm
+  id: '101392845'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101392845-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101392845-img
+  inbox: inbox/other/nlm_nlmuid-101392845-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Diphtheria: Keep Out Of This House (San Francisco placard)"
+  date: '191-'
+  note: "placard"
