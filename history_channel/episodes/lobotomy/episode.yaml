@@ -137,6 +137,7 @@ scenes:
     - file: "curid:82175107"
     - file: "curid:109301134"
     - file: "curid:74075204"
+    - file: "curid:140150868"
 - id: freeman
   chapter: Chapter 3
   title: Walter Freeman
@@ -167,6 +168,7 @@ scenes:
     - file: "curid:24641455"
     - file: "curid:24641458"
     - file: "curid:36014336"
+    - file: "curid:140150867"
 - id: rosemary
   title: Rosemary
   narration: >
@@ -221,6 +223,8 @@ scenes:
     - {file: "web:nlm:101401622", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101401622-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101401622-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "U.S. Army Darnall General Hospital, Danville, Kentucky: fenced-in playground for mental patients", date: "1940s", note: "WWII mental patients - the post-war surge in lobotomies"}   # LoC via Chrome
     - {file: "curid:17047803"}
     - {file: "curid:96509881"}
+    - {file: "curid:183196007"}
+    - {file: "curid:183196012"}
 - id: nobel
   chapter: Chapter 5
   title: The Prize
@@ -258,6 +262,7 @@ scenes:
   candidates: ["chlorpromazine Thorazine 1950s", "pharmaceutical laboratory 1950s France", "Sainte-Anne hospital Paris", "psychiatric patients 1950s medication"]
   images:
     - file: "curid:16041923"
+    - file: "curid:146015860"
 - id: howard
   title: Howard
   narration: >
