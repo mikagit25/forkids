@@ -395,3 +395,5 @@ No photos where bodies are visible.
 | raising | +5 | grade raising 1903-1911: dredge, fill canal, houses on stilts, St Patrick's church lifted |
 | houston | +3 | Houston Ship Channel 1914, Spindletop 1901, Houston c.1910 |
 | today | +3 | seawall postcards 1910s-1920s, Pleasure Pier, Galvez Hotel 1911 |
+Note on stereo cards: LoC keeps them only as a 1024 px card (one half ≈ 440 px), so we show the whole card.
+Use them sparingly; prefer full-size photo plates (archive.org books, NARA, Commons scans ≥ 1500 px).

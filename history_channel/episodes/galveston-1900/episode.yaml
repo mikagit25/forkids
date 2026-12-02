@@ -28,6 +28,7 @@ scenes:
   images:
     - {file: "loc:2022652511", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45630v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "A ruined city where 8,000 lives went out in the fury of one night, Sept. 8, 1900", date: "1900", note: "overview"}   # LoC via Chrome
     - {file: "loc:2022652639", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45757v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "General view, showing the storm's work, Galveston", date: "1900", note: "overview"}   # LoC via Chrome
+    - {file: "loc:2022652643", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45761v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Looking east from 13th Street and Broadway, Galveston", date: "1900", note: "Broadway"}   # LoC via Chrome
 - id: island
   chapter: Chapter 1
   title: The Wall Street of the Southwest
@@ -45,7 +46,6 @@ scenes:
     - file: "curid:724502"
     # dropped 2.12 (after 1900 / strip panorama): - {file: "web:nlm:101448954", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448954-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448954-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Marine Hospital, Galveston, Texas", note: "Galveston before the storm (Marine Hospital)"}   # LoC via Chrome
     # dropped 2.12 (after 1900 / strip panorama): - {file: "loc:2013646251", image: "https://tile.loc.gov/storage-services/service/pnp/ds/02600/02660v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Panoramic view of Galveston's gulf front, from Murdoch's Bath House at foot of Tremont Street", date: "1913", note: "beach & bathhouses (rebuilt)"}   # LoC via Chrome
-    - {file: "loc:2022652643", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45761v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Looking east from 13th Street and Broadway, Galveston", date: "1900", note: "Broadway"}   # LoC via Chrome
 - id: warnings
   title: A Crazy Idea
   narration: >
@@ -152,8 +152,8 @@ scenes:
     children who died that night.
   candidates: ["St Mary's Orphan Asylum Galveston", "Sisters of Charity of the Incarnate Word", "Ursuline Academy Galveston 1900", "Galveston church ruins 1900"]
   images:
-    - {file: "loc:2022652529", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45648v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston disaster, orphans' home", date: "1900", note: "the orphans' home after the storm"}   # LoC via Chrome
-    - {file: "loc:2022652498", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45617v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Orphans' home which was filled with children, most of whom were saved", date: "1900", note: "(note: Galveston Orphans' Home, not St. Mary's - check script wording)"}   # LoC via Chrome
+    - {file: "loc:2022652529", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45648v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston disaster, orphans' home", date: "1900", note: "the orphans' home after the storm"}   # LoC via Chrome
+    - {file: "loc:2022652498", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45617v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Orphans' home which was filled with children, most of whom were saved", date: "1900", note: "(note: Galveston Orphans' Home, not St. Mary's - check script wording)"}   # LoC via Chrome
 - id: sunday
   chapter: Chapter 3
   title: Sunday Morning
@@ -195,8 +195,8 @@ scenes:
   images:
     - file: "curid:170513818"
     - file: "curid:170513825"
-    - {file: "loc:99403562", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45738v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Floating wreckage near Texas City - typical scene for miles along the water front", date: "1900", note: "what the messengers saw crossing the bay"}   # LoC via Chrome
-    - {file: "loc:2022652653", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45771v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston disaster, survivors from flood on Mallory wharf", date: "1900", note: "survivors at the wharf"}   # LoC via Chrome
+    - {file: "loc:99403562", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45738v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Floating wreckage near Texas City - typical scene for miles along the water front", date: "1900", note: "what the messengers saw crossing the bay"}   # LoC via Chrome
+    - {file: "loc:2022652653", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45771v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Galveston disaster, survivors from flood on Mallory wharf", date: "1900", note: "survivors at the wharf"}   # LoC via Chrome
 - id: dead
   title: Too Many to Bury
   narration: >
@@ -208,8 +208,8 @@ scenes:
   candidates: ["Galveston 1900 burial at sea wharf", "Galveston 1900 funeral pyre", "Galveston 1900 recovery workers"]
   images:
     - {file: "loc:2022652601", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45719v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Where the storm-driven wave swept over Galveston - workers removing wreckage", date: "1900", note: "clearing"}   # LoC via Chrome
-    - {file: "loc:00651011", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45760v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "An opened passageway in the debris, north on 19th Street", date: "c1900", note: "clearing the debris line (no bodies visible - check)"}   # LoC via Chrome
-    - {file: "loc:2022652647", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45765v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "'Topsy Turvey' - a scene in one of the worst stricken districts", date: "1900", note: "debris"}   # LoC via Chrome
+    - {file: "loc:00651011", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45760v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "An opened passageway in the debris, north on 19th Street", date: "c1900", note: "clearing the debris line (no bodies visible - check)"}   # LoC via Chrome
+    - {file: "loc:2022652647", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45765v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "'Topsy Turvey' - a scene in one of the worst stricken districts", date: "1900", note: "debris"}   # LoC via Chrome
 - id: white-city
   title: The White City on the Beach
   narration: >
@@ -228,8 +228,8 @@ scenes:
     - {file: "loc:2022652489", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45608v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The water works repaired in a rush to save the city", date: "1900", note: "recovery"}   # LoC via Chrome
     - {file: "curid:31401354"}
     - {file: "curid:67540680"}
-    - {file: "loc:2022652661", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45780v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Pier 16 and relief boat, Galveston", date: "1900", note: "relief arrives"}   # LoC via Chrome
-    - {file: "loc:2022652655", crop: [0.06, 0.06, 0.49, 0.77], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45773v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "First company of soldiers leaving Galveston after the cyclone", date: "1900", note: "militia"}   # LoC via Chrome
+    - {file: "loc:2022652661", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45780v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Pier 16 and relief boat, Galveston", date: "1900", note: "relief arrives"}   # LoC via Chrome
+    - {file: "loc:2022652655", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45773v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "First company of soldiers leaving Galveston after the cyclone", date: "1900", note: "militia"}   # LoC via Chrome
 - id: seawall
   chapter: Chapter 4
   title: The Wall

@@ -43,6 +43,7 @@ scenes:
     - file: "curid:110791106"
     - file: "curid:110791195"
     - file: "curid:110732606"
+    - {file: "loc:2019639039", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22761v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "A typical poor district of the East End, London", date: "c1926", note: "East End street (1926, published)"}   # LoC via Chrome
 - id: doss
   title: Fourpence a Night
   narration: >
