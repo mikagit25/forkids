@@ -371,3 +371,27 @@ Many LoC items are online only as a 640 px "reference" scan (`...r.jpg`); the `.
 Those are too small for 1080p (we need ≥ 900 px on the short side). Before sending a LoC pick, open the
 `image:` link (`…v.jpg`) in the browser: if it is 404, skip the item or look for another scan (Commons, NARA, archive.org).
 Dropped this time for this reason: donner-party 13 items, galveston 3 items.
+
+## Request 2.12 (late) — Galveston 1900: still ~63 photos short (after voice, 14.0 min)
+Thanks for the 13 picks. After the voice-over, each scene needs this many MORE photos (≥ 900 px, pre-1929 for
+1900-1915 scenes; stereo cards are fine, we crop one half). Best sources: the 1900 storm books on archive.org
+(Green, Ousley, Lester, Halstead — full-page photo plates), LoC stereographs **with a working v.jpg**, Rosenberg Library / Portal to Texas History only if the item says public domain / no known restrictions.
+No photos where bodies are visible.
+
+| scene | needs | what the narration shows |
+|---|---|---|
+| cold-open | +7 | wreckage panoramas, ruined streets, the storm aftermath (montage) |
+| island | +3 | Galveston before 1900: Strand, wharves, cotton, beach, Grand Opera House |
+| warnings | +5 | Indianola ruins 1875/1886, Galveston low streets, sand dunes, the Weather Bureau |
+| cline | +2 | Weather Bureau office Galveston, weather instruments c.1900 |
+| cuba | +4 | Havana c.1900, Belen observatory, telegraph office, weather maps |
+| morning | +5 | Galveston beach/streets morning Sept 8, waves on the beach, people watching surf |
+| train | +5 | Bolivar Point lighthouse, ferry, railroad trestle to the mainland, train in water |
+| night | +5 | flooded streets, wind damage, houses torn apart |
+| cline-house | +4 | Cline house site, the ruins along 25th St, wreckage mounds |
+| orphans | +6 | St. Mary's Orphan Asylum (before/after), Sisters of Charity, the beach where it stood |
+| message | +3 | Texas City, Houston telegraph, relief boats arriving |
+| dead | +3 | debris lines, work gangs clearing debris (NO bodies) |
+| raising | +5 | grade raising 1903-1911: dredge, fill canal, houses on stilts, St Patrick's church lifted |
+| houston | +3 | Houston Ship Channel 1914, Spindletop 1901, Houston c.1910 |
+| today | +3 | seawall postcards 1910s-1920s, Pleasure Pier, Galvez Hotel 1911 |
