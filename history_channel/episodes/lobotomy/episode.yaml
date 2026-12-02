@@ -54,6 +54,12 @@ scenes:
     - {file: "curid:69104381"}
     - {file: "curid:147810674"}
     - {file: "curid:33864274"}
+    - {file: "web:nlm:101434352", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101434352-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101434352-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Interior view of ward at the State Hospital for the Insane, Norristown, Pa.", date: "1890", note: "state hospital ward 1890"}   # LoC via Chrome
+    - {file: "web:nlm:101434350", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101434350-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101434350-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Interior view of corridor in a typical ward, State Hospital for the Insane, Norristown, Pa.", date: "1896", note: "ward corridor"}   # LoC via Chrome
+    # blueprint, dropped 2.12: - {file: "loc:2013648652", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00809v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Government Hospital for the Insane (St. Elizabeths), Washington: Center Building", date: "1853", note: "St. Elizabeths - Freeman's hospital (he was lab director 1924-33)"}   # LoC via Chrome
+    # blueprint, dropped 2.12: - {file: "loc:2013648662", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00811v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: East Lodge", date: "1887", note: "St. Elizabeths"}   # LoC via Chrome
+    # blueprint, dropped 2.12: - {file: "loc:2013648659", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00814v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: dining hall", date: "ca. 1885", note: "patients' dining hall"}   # LoC via Chrome
+    # blueprint, dropped 2.12: - {file: "loc:2013648666", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00815v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: Atkins Hall", date: "1899", note: "St. Elizabeths"}   # LoC via Chrome
 - id: crowded
   title: Hospitals Without Cures
   narration: >
@@ -75,6 +81,10 @@ scenes:
     - {file: "web:nlm:101447508", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447508-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447508-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Nurse monitoring patients in baths], St. Elizabeths, Washington D.C.", date: "1950?", note: "hydrotherapy - the treatments before and alongside lobotomy"}   # LoC via Chrome
     - {file: "curid:5911498"}
     - {file: "curid:71162239"}
+    - {file: "web:nlm:101435558", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435558-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435558-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Excited Ward, Infirmary, and Observation Ward, Boston Insane Hospital", date: "1903-01-31", note: "the 'excited ward'"}   # LoC via Chrome
+    - {file: "loc:2016652053", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00885v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: Male Receiving Building", date: "ca. 1934", note: "1930s expansion"}   # LoC via Chrome
+    # blueprint, dropped 2.12: - {file: "loc:2016649928", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00879v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: Center Building", date: "1938", note: "1938"}   # LoC via Chrome
+    # blueprint, dropped 2.12: - {file: "loc:2016649923", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00874v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: hydrotherapy", date: "ca. 1900-1930", note: "hydrotherapy - treatments before lobotomy"}   # LoC via Chrome
 - id: heroic
   title: The Heroic Cures
   narration: >
@@ -153,6 +163,7 @@ scenes:
   candidates: ["Walter Freeman neurologist", "James W. Watts neurosurgeon", "George Washington University Hospital 1930s", "Washington D.C. 1936"]
   images:
     - {file: "web:nlm:101447512", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447512-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447512-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "A chemistry laboratory in St. Elizabeths Hospital's Blackburn Laboratory of Pathology, Washington", date: "1910?", note: "St. Elizabeths - where Walter Freeman worked as lab director"}   # LoC via Chrome
+    # blueprint, dropped 2.12: - {file: "loc:2016649930", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00881v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: laboratory", date: "ca. 1910", note: "the lab Freeman later directed"}   # LoC via Chrome
 - id: precision
   title: The Precision Method
   narration: >
