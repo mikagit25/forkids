@@ -1,0 +1,111 @@
+# Chrome session 2026-12-02 - additions for picks/lobotomy.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/lobotomy.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+
+# --- added 2026-12-02 (Chrome): NLM state hospital wards 1890-1903. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: asylums
+  source: nlm
+  id: '101434352'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101434352-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101434352-img
+  inbox: inbox/other/nlm_nlmuid-101434352-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Interior view of ward at the State Hospital for the Insane, Norristown, Pa."
+  date: '1890'
+  note: "state hospital ward 1890"
+
+- scene: asylums
+  source: nlm
+  id: '101434350'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101434350-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101434350-img
+  inbox: inbox/other/nlm_nlmuid-101434350-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Interior view of corridor in a typical ward, State Hospital for the Insane, Norristown, Pa."
+  date: '1896'
+  note: "ward corridor"
+
+- scene: crowded
+  source: nlm
+  id: '101435558'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435558-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435558-img
+  inbox: inbox/other/nlm_nlmuid-101435558-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Excited Ward, Infirmary, and Observation Ward, Boston Insane Hospital"
+  date: '1903-01-31'
+  note: "the 'excited ward'"
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: asylums
+  lccn: "2013648652"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00809v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2013648652/"
+  title: "Government Hospital for the Insane (St. Elizabeths), Washington: Center Building"
+  date: "1853"
+  note: "St. Elizabeths - Freeman's hospital (he was lab director 1924-33)"
+
+- scene: asylums
+  lccn: "2013648662"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00811v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2013648662/"
+  title: "St. Elizabeths Hospital: East Lodge"
+  date: "1887"
+  note: "St. Elizabeths"
+
+- scene: asylums
+  lccn: "2013648659"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00814v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2013648659/"
+  title: "St. Elizabeths Hospital: dining hall"
+  date: "ca. 1885"
+  note: "patients' dining hall"
+
+- scene: asylums
+  lccn: "2013648666"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00815v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2013648666/"
+  title: "St. Elizabeths Hospital: Atkins Hall"
+  date: "1899"
+  note: "St. Elizabeths"
+
+- scene: freeman
+  lccn: "2016649930"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00881v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016649930/"
+  title: "St. Elizabeths Hospital: laboratory"
+  date: "ca. 1910"
+  note: "the lab Freeman later directed"
+
+- scene: crowded
+  lccn: "2016652053"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00885v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016652053/"
+  title: "St. Elizabeths Hospital: Male Receiving Building"
+  date: "ca. 1934"
+  note: "1930s expansion"
+
+- scene: crowded
+  lccn: "2016649928"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00879v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016649928/"
+  title: "St. Elizabeths Hospital: Center Building"
+  date: "1938"
+  note: "1938"
+
+- scene: crowded
+  lccn: "2016649923"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00874v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016649923/"
+  title: "St. Elizabeths Hospital: hydrotherapy"
+  date: "ca. 1900-1930"
+  note: "hydrotherapy - treatments before lobotomy"
