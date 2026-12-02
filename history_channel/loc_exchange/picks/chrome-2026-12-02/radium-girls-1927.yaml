@@ -1,0 +1,26 @@
+# Chrome session 2026-12-02 - additions for picks/radium-girls-1927.yaml (kept in a separate file because GitHub's upload of the merged file got stuck).
+# Please import like picks/radium-girls-1927.yaml; if the commit 'picks: +85 Chrome 2.12' also lands, entries are identical - de-duplicate by id/lccn.
+
+# --- added 2026-12-02 (Chrome): NLM Curie / radium 1903. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: tbd
+  source: nlm
+  id: '101448039'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448039-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448039-img
+  inbox: inbox/other/nlm_nlmuid-101448039-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "M. and Mme. Curie experimenting with radium"
+  date: ''
+  note: "radium's discoverers"
+
+- scene: tbd
+  source: nlm
+  id: '101460234'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101460234-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101460234-img
+  inbox: inbox/other/nlm_nlmuid-101460234-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "The discoverer of radium and a great experimenter in conference (London 1903)"
+  date: '1903'
+  note: "radium craze begins"
