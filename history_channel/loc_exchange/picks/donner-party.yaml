@@ -172,3 +172,86 @@
   title: "Sutter's Fort, Sacramento, Cal. 1847 (lithograph)"
   date: "c1866"
   note: "Sutter's Fort"
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: humboldt
+  lccn: "2004661640"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04818v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2004661640/"
+  title: "Humboldt River Valley"
+  date: "1859"
+  note: "the Humboldt"
+
+- scene: humboldt
+  lccn: "2022636691"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a23000/3a23400/3a23400v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022636691/"
+  title: "Palisade Bluffs, Humboldt River"
+  date: "1870"
+  note: "the Humboldt"
+
+- scene: humboldt
+  lccn: "2005683034"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00619v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683034/"
+  title: "Lower crossing of the Humboldt River, 254 miles from Sacramento"
+  date: "1865-1870"
+  note: "the Humboldt"
+
+- scene: humboldt
+  lccn: "2005683009"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00616v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683009/"
+  title: "Water train opposite Humboldt Lake"
+  date: "1865-1870"
+  note: "Humboldt Sink area"
+
+- scene: humboldt
+  lccn: "2005683013"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00622v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683013/"
+  title: "Scene on the Humboldt Desert"
+  date: "1865-1870"
+  note: "the 40-mile desert"
+
+- scene: snow
+  lccn: "2005683015"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00624v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2005683015/"
+  title: "Commencement of a snow storm, east of second crossing of Humboldt"
+  date: "1865-1870"
+  note: "early snow"
+
+- scene: guide
+  lccn: "2003668243"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g11000/3g11300/3g11384v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2003668243/"
+  title: "Church Buttes, near Fort Bridger, Wyoming Territory"
+  date: "1868-1870s"
+  note: "the road to Fort Bridger"
+
+- scene: guide
+  lccn: "2017779707"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b19000/8b19500/8b19515v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2017779707/"
+  title: "Fort Bridger, Wyoming (FSA)"
+  date: "1940"
+  note: "Fort Bridger - where they took the Hastings Cutoff"
+
+- scene: guide
+  lccn: "2017779822"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38018v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2017779822/"
+  title: "Pony Express stables at Fort Bridger (FSA)"
+  date: "1940"
+  note: "Fort Bridger"

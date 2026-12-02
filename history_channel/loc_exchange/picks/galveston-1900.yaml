@@ -271,3 +271,126 @@
   title: "After Galveston storm 1915 - Pier 19"
   date: "1915"
   note: "1915 storm"
+
+# --- added 2026-12-02 (Chrome): NLM Marine Hospital. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: island
+  source: nlm
+  id: '101448954'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448954-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448954-img
+  inbox: inbox/other/nlm_nlmuid-101448954-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "Marine Hospital, Galveston, Texas"
+  date: ''
+  note: "Galveston before the storm (Marine Hospital)"
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: orphans
+  lccn: "2022652529"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45648v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652529/"
+  title: "Galveston disaster, orphans' home"
+  date: "1900"
+  note: "the orphans' home after the storm"
+
+- scene: orphans
+  lccn: "2022652498"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45600/1s45617v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652498/"
+  title: "Orphans' home which was filled with children, most of whom were saved"
+  date: "1900"
+  note: "(note: Galveston Orphans' Home, not St. Mary's - check script wording)"
+
+- scene: island
+  lccn: "2013646251"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ds/02600/02660v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2013646251/"
+  title: "Panoramic view of Galveston's gulf front, from Murdoch's Bath House at foot of Tremont Street"
+  date: "1913"
+  note: "beach & bathhouses (rebuilt)"
+
+- scene: island
+  lccn: "00651045"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c24000/3c24500/3c24596v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/00651045/"
+  title: "Bathing in the Gulf of Mexico at Galveston"
+  date: "c1914"
+  note: "beach life"
+
+- scene: island
+  lccn: "2022652643"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45761v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652643/"
+  title: "Looking east from 13th Street and Broadway, Galveston"
+  date: "1900"
+  note: "Broadway"
+
+- scene: message
+  lccn: "99403562"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45738v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/99403562/"
+  title: "Floating wreckage near Texas City - typical scene for miles along the water front"
+  date: "1900"
+  note: "what the messengers saw crossing the bay"
+
+- scene: message
+  lccn: "2022652653"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45771v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652653/"
+  title: "Galveston disaster, survivors from flood on Mallory wharf"
+  date: "1900"
+  note: "survivors at the wharf"
+
+- scene: white-city
+  lccn: "2022652661"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45780v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652661/"
+  title: "Pier 16 and relief boat, Galveston"
+  date: "1900"
+  note: "relief arrives"
+
+- scene: white-city
+  lccn: "2022652655"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45773v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652655/"
+  title: "First company of soldiers leaving Galveston after the cyclone"
+  date: "1900"
+  note: "militia"
+
+- scene: dead
+  lccn: "00651011"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45760v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/00651011/"
+  title: "An opened passageway in the debris, north on 19th Street"
+  date: "c1900"
+  note: "clearing the debris line (no bodies visible - check)"
+
+- scene: dead
+  lccn: "2022652647"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45765v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2022652647/"
+  title: "'Topsy Turvey' - a scene in one of the worst stricken districts"
+  date: "1900"
+  note: "debris"
+
+- scene: seawall
+  lccn: "2016810317"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a24000/4a24900/4a24976v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2016810317/"
+  title: "Seawall and beach, Galveston (Detroit Publishing)"
+  date: "1910-1920"
+  note: "the seawall"

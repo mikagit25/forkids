@@ -70,3 +70,27 @@
   rights: The National Library of Medicine believes this item to be in the public domain.
   title: "Only x-ray, radium, surgery ever cured cancer - US Public Health Service poster"
   note: "later: radium in cancer treatment"
+
+# --- added 2026-12-02 (Chrome): NLM Curie / radium 1903. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: tbd
+  source: nlm
+  id: '101448039'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448039-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448039-img
+  inbox: inbox/other/nlm_nlmuid-101448039-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "M. and Mme. Curie experimenting with radium"
+  date: ''
+  note: "radium's discoverers"
+
+- scene: tbd
+  source: nlm
+  id: '101460234'
+  image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101460234-img
+  page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101460234-img
+  inbox: inbox/other/nlm_nlmuid-101460234-img.jpg
+  rights: The National Library of Medicine believes this item to be in the public domain.
+  title: "The discoverer of radium and a great experimenter in conference (London 1903)"
+  date: '1903'
+  note: "radium craze begins"

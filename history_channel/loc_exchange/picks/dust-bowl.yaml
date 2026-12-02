@@ -886,3 +886,158 @@
   rights: "No known restrictions on publication (LoC)"
   page_url: "https://www.loc.gov/item/2017847706/"
   note: "Argonia, Kansas: crossing wheat fields on the Santa Fe railroad (Delano 1943) - green plains again"
+
+# --- added 2026-12-02 (Chrome): LoC FSA for gap scenes name/drought/plow-film/songs (Dalhart, Guymon, drought committee 1936, Woody Guthrie 1943, Steinbeck Committee 1938). NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
+
+- scene: name
+  lccn: "2017760991"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b28000/8b28100/8b28142v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017760991/"
+  title: "Abandoned farm near Dalhart, Texas (Rothstein)"
+  date: "1936 July"
+  note: "Dalhart 1936"
+
+- scene: name
+  lccn: "2017760992"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b28000/8b28100/8b28143v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017760992/"
+  title: "View near Dalhart, Texas"
+  date: "1936 July"
+  note: "Dalhart country"
+
+- scene: name
+  lccn: "2017740964"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a27000/8a27100/8a27176v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017740964/"
+  title: "Service station, Dalhart, Texas (Lee)"
+  date: "1939 Sept"
+  note: "Dalhart town"
+
+- scene: name
+  lccn: "2017740966"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a27000/8a27100/8a27178v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017740966/"
+  title: "Church, Dalhart, Texas (Lee)"
+  date: "1939 Sept"
+  note: "Dalhart town"
+
+- scene: name
+  lccn: "2017759846"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27200/8b27280v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017759846/"
+  title: "Removing drifts of soil which block the highways near Guymon, Oklahoma"
+  date: "1936 Mar"
+  note: "Panhandle roads buried"
+
+- scene: name
+  lccn: "2017759847"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27200/8b27281v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017759847/"
+  title: "Removing drifts of soil which block the highways near Guymon, Oklahoma"
+  date: "1936 Mar"
+  note: "Panhandle roads buried"
+
+- scene: drought
+  lccn: "2017761029"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b28000/8b28100/8b28185v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017761029/"
+  title: "Drought committee visits sand dunes near Dalhart, Texas"
+  date: "1936 July-Aug"
+  note: "Roosevelt's Great Plains Drought Committee 1936"
+
+- scene: drought
+  lccn: "2017761032"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38395v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017761032/"
+  title: "Dr. Cooke, chairman of drought committee, at abandoned farm near Guymon, Oklahoma"
+  date: "1936 July-Aug"
+  note: "drought committee"
+
+- scene: drought
+  lccn: "2017761034"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b28000/8b28100/8b28188v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017761034/"
+  title: "Mr. Page and Colonel Harrington of drought committee at farm near Guymon"
+  date: "1936 July-Aug"
+  note: "drought committee"
+
+- scene: plow-film
+  lccn: "2017760986"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38391v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017760986/"
+  title: "Abandoned farm near Dalhart, Texas"
+  date: "1936 July"
+  note: "abandoned farm 1936"
+
+- scene: plow-film
+  lccn: "2017770646"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32400/8b32408v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017770646/"
+  title: "This farm was abandoned in 1937, near Dalhart (Lange)"
+  date: "1938 June"
+  note: "abandoned farm"
+
+- scene: plow-film
+  lccn: "2017770644"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38600/8b38693v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017770644/"
+  title: "Leveling hummocks, Dalhart. Farmer: 'Every dime I got is tied up right here...' (Lange)"
+  date: "1938 June"
+  note: "quote in caption"
+
+- scene: songs
+  lccn: "2002709330"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74700/74705v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2002709330/"
+  title: "Woody Guthrie playing a guitar with a sticker 'This machine kills fascists' (NY World-Telegram, LoC: no known restrictions)"
+  date: "1943-03-08"
+  note: "Woody Guthrie"
+
+- scene: songs
+  lccn: "95503348"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74700/74704v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/95503348/"
+  title: "Woody Guthrie, holding guitar (NY World-Telegram)"
+  date: "1943"
+  note: "Woody Guthrie"
+
+- scene: songs
+  lccn: "2017770803"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32500/8b32541v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017770803/"
+  title: "Conference called by the Steinbeck Committee to Aid Agricultural Organization during the cotton strike (Lange)"
+  date: "1938 Nov"
+  note: "Steinbeck Committee"
+
+- scene: songs
+  lccn: "2017770866"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32600/8b32602v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017770866/"
+  title: "Outside the Labor Temple, Steinbeck Committee conference (Lange)"
+  date: "1938 Nov"
+  note: "Steinbeck Committee"
+
+- scene: songs
+  lccn: "2017770800"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32500/8b32538v.jpg"
+  rights: "No known restrictions on publication (LoC)"
+  page_url: "https://www.loc.gov/item/2017770800/"
+  title: "Listening to the speaker at the Steinbeck Committee conference (Lange)"
+  date: "1938 Nov"
+  note: "migrants organising"

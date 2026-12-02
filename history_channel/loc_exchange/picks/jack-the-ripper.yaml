@@ -70,3 +70,14 @@
   title: "Tiles found in the new wards for homeless poor, Whitechapel, 1866 (watercolour)"
   date: "1866"
   note: "workhouse / homeless poor"
+
+# --- added 2026-12-02 (Chrome): LoC P&P for gap scenes (image = v.jpg; if 404 use r.jpg) ---
+
+- scene: east-end
+  lccn: "2019639039"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22761v.jpg"
+  rights: "No known restrictions on publication / published before 1930 (LoC)"
+  page_url: "https://www.loc.gov/item/2019639039/"
+  title: "A typical poor district of the East End, London"
+  date: "c1926"
+  note: "East End street (1926, published)"
