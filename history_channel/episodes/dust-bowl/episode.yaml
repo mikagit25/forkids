@@ -167,7 +167,6 @@ scenes:
   images:
     - file: "curid:29986379"
     - file: "curid:30116971"
-    - file: "curid:2246882"
     - file: "curid:98539379"
     - file: "curid:60417512"
     - file: "curid:65885744"
@@ -178,11 +177,6 @@ scenes:
     - {file: "loc:2017759919", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27300/8b27352v.jpg", rights: "No known restrictions on publication (LoC)", note: "fence corner and outbuilding being buried by dust (Lange 1935)"}   # LoC via Chrome
     - {file: "loc:2017759855", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c29000/3c29000/3c29049v.jpg", rights: "No known restrictions on publication (LoC)", note: "drifts of soil piled against a farmer's barn (Rothstein 1936)"}   # LoC via Chrome
     - {file: "loc:2017760329", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38300/8b38341v.jpg", rights: "No known restrictions on publication (LoC)", note: "sand piled up in front of outhouse, Cimarron County (1936)"}   # LoC via Chrome
-    - {file: "loc:2017780754", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38030v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen window stuffed with towels and clothing, dust storm area, North Dakota (Lee 1937)"}   # LoC via Chrome
-    - {file: "loc:2017780755", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38031v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen with window sealed with towels (Lee 1937)"}   # LoC via Chrome
-    - {file: "loc:2017760336", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38288v.jpg", rights: "No known restrictions on publication (LoC)", note: "chickens take shelter from sand (Rothstein 1936)"}   # LoC via Chrome
-    - {file: "loc:2017760332", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c29000/3c29000/3c29097v.jpg", rights: "No known restrictions on publication (LoC)", note: "stock watering hole covered by shifting topsoil (Rothstein 1936)"}   # LoC via Chrome
-    - {file: "loc:2017770562", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32300/8b32342v.jpg", rights: "No known restrictions on publication (LoC)", note: "mailbox in the Dust Bowl, north of Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
 - id: pneumonia
   title: Dust Pneumonia
   narration: >
@@ -197,6 +191,8 @@ scenes:
     - {file: "loc:2017760330", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30100/3c30123v.jpg", rights: "No known restrictions on publication (LoC)", note: "son of farmer in dust bowl area, Cimarron County (1936)"}   # LoC via Chrome
     - {file: "loc:2017760647", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27800/8b27809v.jpg", rights: "No known restrictions on publication (LoC)", note: "children of farmer in dust storm area (Rothstein 1936)"}   # LoC via Chrome
     - {file: "loc:2017760319", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38279v.jpg", rights: "No known restrictions on publication (LoC)", note: "one of the pioneer women of the Oklahoma Panhandle dust bowl (1936)"}   # LoC via Chrome
+    - {file: "loc:2017780754", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38030v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen window stuffed with towels and clothing, dust storm area, North Dakota (Lee 1937)"}   # LoC via Chrome
+    - {file: "loc:2017780755", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38031v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen with window sealed with towels (Lee 1937)"}   # LoC via Chrome
 - id: black-sunday
   chapter: Chapter 3
   title: Black Sunday
@@ -234,6 +230,9 @@ scenes:
     - {file: "loc:2017760351", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27562v.jpg", rights: "No known restrictions on publication (LoC)", note: "cows moved into the city still get plenty of dust, Boise City (1936)"}   # LoC via Chrome
     - {file: "loc:2017766884", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27500/8b27550v.jpg", rights: "No known restrictions on publication (LoC)", note: "Cimarron County, Oklahoma, April 1936 (Rothstein)"}   # LoC via Chrome
     - {file: "loc:2017770620", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30634v.jpg", rights: "No known restrictions on publication (LoC)", note: "Dust Bowl farm, Coldwater District north of Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
+    - {file: "loc:2017760336", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38200/8b38288v.jpg", rights: "No known restrictions on publication (LoC)", note: "chickens take shelter from sand (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017760332", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c29000/3c29000/3c29097v.jpg", rights: "No known restrictions on publication (LoC)", note: "stock watering hole covered by shifting topsoil (Rothstein 1936)"}   # LoC via Chrome
+    - {file: "loc:2017770562", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32300/8b32342v.jpg", rights: "No known restrictions on publication (LoC)", note: "mailbox in the Dust Bowl, north of Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
 - id: exodus
   chapter: Chapter 4
   title: The Road West
@@ -293,11 +292,7 @@ scenes:
     - {file: "loc:2017769785", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31762v.jpg", rights: "No known restrictions on publication (LoC)", note: "squatter camp near Calipatria - forty families from the dust bowl (Lange 1937)"}   # LoC via Chrome
     - {file: "loc:2017769779", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31756v.jpg", rights: "No known restrictions on publication (LoC)", note: "auto camp north of Calipatria, ~80 families from the Dust Bowl (Lange 1937)"}   # LoC via Chrome
     - {file: "loc:2017769823", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31798v.jpg", rights: "No known restrictions on publication (LoC)", note: "Oklahomans in a southern California squatter's camp (Lange 1937)"}   # LoC via Chrome
-    - {file: "loc:2017763224", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29800/8b29855v.jpg", rights: "No known restrictions on publication (LoC)", note: "Tom Collins, manager of Kern migrant camp, with refugee family (Lange 1936) - Steinbeck's source"}   # LoC via Chrome
-    - {file: "loc:2017770962", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b15000/8b15400/8b15435v.jpg", rights: "No known restrictions on publication (LoC)", note: "Arvin camp for migrant workers, FSA (Lange 1938) - the 'Weedpatch' camp"}   # LoC via Chrome
-    - {file: "loc:2017763258", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38500/8b38521v.jpg", rights: "No known restrictions on publication (LoC)", note: "ditch bank camp, squatters near Arvin (Lange 1936)"}   # LoC via Chrome
     - {file: "loc:2017769760", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31700/8b31739v.jpg", rights: "No known restrictions on publication (LoC)", note: "real estate sign along the highway of the migrants (Lange 1937)"}   # LoC via Chrome
-    - {file: "loc:2017759545", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27000/8b27016v.jpg", rights: "No known restrictions on publication (LoC)", note: "'We was starved out' - dust bowl refugee in California (Lange 1936)"}   # LoC via Chrome
 - id: lange
   title: Migrant Mother
   narration: >
@@ -372,6 +367,9 @@ scenes:
     - {file: "loc:97520475", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05986v.jpg", rights: "No known restrictions on publication (LoC)", note: "Resettlement Administration poster: 'A mule and a plow' (Bernarda Bryson)"}   # LoC via Chrome
     - {file: "loc:2017769398", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e11000/8e11100/8e11198v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Then Came the Cattle' - scene from 'The Plow That Broke the Plains' (Resettlement Administration film still)"}   # LoC via Chrome
     - {file: "loc:2017760361", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30635v.jpg", rights: "No known restrictions on publication (LoC)", note: "'The plow that broke the plains; look at it now.' Oklahoma (Rothstein 1936)"}   # LoC via Chrome
+    - file: "curid:103729048"
+    - file: "curid:2246882"
+    - file: "curid:145600722"
 - id: bennett
   chapter: Chapter 5
   title: Saving the Soil
@@ -440,6 +438,10 @@ scenes:
     - file: "curid:76518348"
     - {file: "loc:2017740310", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a26000/8a26500/8a26518v.jpg", rights: "No known restrictions on publication (LoC)", note: "migrant family eating lunch on the highway, Oklahoma (Lee 1939) - the Joads' world"}   # LoC via Chrome
     - {file: "loc:2017770050", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31900/8b31975v.jpg", rights: "No known restrictions on publication (LoC)", note: "'Assembly of God' tent by the roadside, Oklahoma (Lange 1937)"}   # LoC via Chrome
+    - {file: "loc:2017763224", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29800/8b29855v.jpg", rights: "No known restrictions on publication (LoC)", note: "Tom Collins, manager of Kern migrant camp, with refugee family (Lange 1936) - Steinbeck's source"}   # LoC via Chrome
+    - {file: "loc:2017770962", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b15000/8b15400/8b15435v.jpg", rights: "No known restrictions on publication (LoC)", note: "Arvin camp for migrant workers, FSA (Lange 1938) - the 'Weedpatch' camp"}   # LoC via Chrome
+    - {file: "loc:2017763258", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38500/8b38521v.jpg", rights: "No known restrictions on publication (LoC)", note: "ditch bank camp, squatters near Arvin (Lange 1936)"}   # LoC via Chrome
+    - {file: "loc:2017759545", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b27000/8b27000/8b27016v.jpg", rights: "No known restrictions on publication (LoC)", note: "'We was starved out' - dust bowl refugee in California (Lange 1936)"}   # LoC via Chrome
 - id: after
   title: What Happened Next
   narration: >
@@ -452,7 +454,6 @@ scenes:
   candidates: ["shipyard workers California 1942", "aircraft factory workers 1940s California", "national grassland Oklahoma Texas", "Great Plains farm 1940s", "Florence Owens Thompson"]
   images:
     - file: "curid:88829555"
-    - file: "curid:145600722"
     - file: "curid:6800121"
     - file: "curid:105605805"
     - file: "curid:8775326"
