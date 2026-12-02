@@ -82,6 +82,14 @@ def weekly_due(eps, ep=None):
 
 
 def main():
+    import fcntl
+    global _lock                     # one run at a time: a 2 GB upload can outlast the 30-min cron interval
+    _lock = open("/tmp/archive_auto_upload.lock", "w")      # (2.12.2026: the 22:15 run started a duplicate)
+    try:
+        fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        log("previous run still uploading, skip")
+        return
     research.load_env()
     eps = sorted(p for p in (ROOT / "episodes").iterdir() if (p / "episode.yaml").exists())
     allep = [(p, load(p)) for p in eps]
