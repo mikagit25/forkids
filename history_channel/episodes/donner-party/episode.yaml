@@ -38,8 +38,8 @@ scenes:
     would be waiting in the mountains at the end of the trail.
   candidates: ["covered wagon emigrants 1840s engraving", "Oregon Trail wagon train", "Independence Missouri 1840s", "prairie schooner oxen", "emigrants crossing plains Currier Ives"]
   images:
-    - {file: "loc:2002723810", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28342v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Teaming down the Summit on the Donner Lake wagon road", date: "1866", note: "wagons in the Sierra"}   # LoC via Chrome
-    - {file: "loc:2002719809", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27689v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Teams on the Summit, Dutch Flat and Donner Lake Wagon Road", date: "1866", note: "wagons on the pass"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002723810", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28342v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Teaming down the Summit on the Donner Lake wagon road", date: "1866", note: "wagons in the Sierra"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002719809", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27689v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Teams on the Summit, Dutch Flat and Donner Lake Wagon Road", date: "1866", note: "wagons on the pass"}   # LoC via Chrome
     - {file: "curid:66409419"}
     - {file: "curid:97755568"}
     - {file: "curid:194231243"}
@@ -68,7 +68,10 @@ scenes:
     worked out, he wrote, a new and better road to California, and he would wait at Fort Bridger to guide them.
   candidates: ["Lansford Hastings Emigrants Guide 1845", "Fort Bridger 1840s", "Great Salt Lake 1850s engraving", "map California trail 1846"]
   images:
-    - {file: "loc:2007680984", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44649v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Title page of Hastings' 'Emigrant's Guide' (Bancroft Library copy)", date: "1845", note: "the book that sent them on the Hastings Cutoff"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2007680984", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44649v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Title page of Hastings' 'Emigrant's Guide' (Bancroft Library copy)", date: "1845", note: "the book that sent them on the Hastings Cutoff"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2003668243", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g11000/3g11300/3g11384v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Church Buttes, near Fort Bridger, Wyoming Territory", date: "1868-1870s", note: "the road to Fort Bridger"}   # LoC via Chrome
+    # dropped 2.12 (1940s museum sign / railroad in Nevada, not 1846): - {file: "loc:2017779707", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b19000/8b19500/8b19515v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Fort Bridger, Wyoming (FSA)", date: "1940", note: "Fort Bridger - where they took the Hastings Cutoff"}   # LoC via Chrome
+    - {file: "loc:2017779822", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38018v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Pony Express stables at Fort Bridger (FSA)", date: "1940", note: "Fort Bridger"}   # LoC via Chrome
 - id: warnings
   title: Warnings Ignored
   narration: >
@@ -121,6 +124,10 @@ scenes:
     promising to come back with help.
   candidates: ["Humboldt River Nevada 1860s", "Nevada desert emigrant trail", "Humboldt Sink", "wagon train camp night engraving"]
   images:
+    - {file: "loc:2004661640", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04818v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Humboldt River Valley", date: "1859", note: "the Humboldt"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2022636691", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a23000/3a23400/3a23400v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Palisade Bluffs, Humboldt River", date: "1870", note: "the Humboldt"}   # LoC via Chrome
+    # dropped 2.12 (1940s museum sign / railroad in Nevada, not 1846): - {file: "loc:2005683034", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00619v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Lower crossing of the Humboldt River, 254 miles from Sacramento", date: "1865-1870", note: "the Humboldt"}   # LoC via Chrome
+    # dropped 2.12 (1940s museum sign / railroad in Nevada, not 1846): - {file: "loc:2005683009", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00616v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Water train opposite Humboldt Lake", date: "1865-1870", note: "Humboldt Sink area"}   # LoC via Chrome
 - id: sierra
   chapter: Chapter 3
   title: The Last Mountains
@@ -147,9 +154,9 @@ scenes:
     fourth of November, a storm began that lasted eight days. The pass was closed. They were trapped.
   candidates: ["Donner Lake 1866 Lawrence Houseworth", "Donner Lake from the summit", "Sierra Nevada snow storm", "Summit Valley snow"]
   images:
-    - {file: "loc:2002723483", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28266v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Reflection in Donner Lake - Mount Lincoln, Donner Peak", date: "1866", note: "the lake"}   # LoC via Chrome
-    - {file: "loc:2002720109", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27700/3a27739v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake, from the Summit", date: "1866", note: "view from the pass they could not cross"}   # LoC via Chrome
-    - {file: "loc:2002723484", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28267v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake and Eastern Summit, from the road on the western summit", date: "1866", note: "the lake camp"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002723483", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28266v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Reflection in Donner Lake - Mount Lincoln, Donner Peak", date: "1866", note: "the lake"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002720109", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27700/3a27739v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake, from the Summit", date: "1866", note: "view from the pass they could not cross"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002723484", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28267v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake and Eastern Summit, from the road on the western summit", date: "1866", note: "the lake camp"}   # LoC via Chrome
     - {file: "curid:27400499"}
 - id: winter
   title: The Winter Camp
@@ -163,10 +170,10 @@ scenes:
     standing far above the ground. They had been cut at the level of the snow.
   candidates: ["stumps cut by the Donner Party Summit Valley", "log cabin snow 1850s", "Donner Lake winter", "Patrick Breen diary"]
   images:
-    - {file: "loc:2002723866", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28397v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Stumps of trees cut by the Donner Party in Summit Valley, Placer County (Lawrence & Houseworth)", date: "1866", note: "the stumps show how deep the snow was - KEY image"}   # LoC via Chrome
-    - {file: "loc:2002719292", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27666v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Moonlight on the beach at Donner Lake", date: "1866", note: "atmosphere"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002723866", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28397v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Stumps of trees cut by the Donner Party in Summit Valley, Placer County (Lawrence & Houseworth)", date: "1866", note: "the stumps show how deep the snow was - KEY image"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002719292", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a27000/3a27600/3a27666v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Moonlight on the beach at Donner Lake", date: "1866", note: "atmosphere"}   # LoC via Chrome
     - {file: "loc:2002723486", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28200/3a28269v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "View from foot of Donner Lake, Nevada County", date: "1866", note: "lake camp area (cabins stood near the foot of the lake)"}   # LoC via Chrome
-    - {file: "loc:2002723144", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28100/3a28191v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The old dug-out at the foot of Donner Lake", date: "1866", note: "early structure at the lake"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002723144", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28100/3a28191v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The old dug-out at the foot of Donner Lake", date: "1866", note: "early structure at the lake"}   # LoC via Chrome
     - {file: "curid:49332679"}
 - id: forlorn-hope
   chapter: Chapter 4
@@ -203,7 +210,7 @@ scenes:
   candidates: ["Sutter's Fort New Helvetia", "Yerba Buena San Francisco 1847", "San Jose California 1840s", "Mexican American War California 1846"]
   images:
     - {file: "loc:90710772", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00200/3c00236v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Sutter's Fort, California (1847)", date: "1847", note: "Sutter's Fort - where the rescue relief parties started"}   # LoC via Chrome
-    - {file: "loc:2006684328", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a48000/3a48200/3a48289v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Sutter's Fort - New Helvetia, frontal view", date: "1849", note: "Sutter's Fort 1849"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2006684328", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a48000/3a48200/3a48289v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Sutter's Fort - New Helvetia, frontal view", date: "1849", note: "Sutter's Fort 1849"}   # LoC via Chrome
     - {file: "curid:9818204"}
     - {file: "curid:73463172"}
 - id: first-relief
@@ -255,7 +262,7 @@ scenes:
     could say was that he was very sorry, and that he had meant well.
   candidates: ["California gold rush 1849", "San Jose California 1850s", "San Juan Bautista adobe", "Eliza Donner Houghton"]
   images:
-    - {file: "loc:2007680988", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44653v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Mrs. Leanna Donner App, last survivor of the Donner party", date: "n.d.", note: "survivor portrait (photo of an old print; check date - pre-1930)"}   # LoC via Chrome
+    # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2007680988", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44653v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Mrs. Leanna Donner App, last survivor of the Donner party", date: "n.d.", note: "survivor portrait (photo of an old print; check date - pre-1930)"}   # LoC via Chrome
     - {file: "curid:43695741"}
 - id: pass
   title: Donner Pass
@@ -271,6 +278,8 @@ scenes:
     - {file: "loc:2003668259", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56300/56317v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Summit of Sierra Nevada - snow sheds, Donner Lake in the distance, Central Pacific", date: "1868", note: "the pass, 20 years later"}   # LoC via Chrome
     - {file: "loc:2005682916", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00514v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake and eastern summit, from top of Summit Tunnel", date: "1865-1870", note: "stereograph"}   # LoC via Chrome
     - {file: "curid:47213831"}
+    - {file: "loc:2005683013", crop: [0.06, 0.06, 0.49, 0.80], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00622v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Scene on the Humboldt Desert", date: "1865-1870", note: "the 40-mile desert"}   # LoC via Chrome
+    - {file: "loc:2005683015", crop: [0.06, 0.06, 0.49, 0.80], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00624v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Commencement of a snow storm, east of second crossing of Humboldt", date: "1865-1870", note: "early snow"}   # LoC via Chrome
     - {file: "curid:8401929"}
     - {file: "curid:9801437"}
 thumbnail:

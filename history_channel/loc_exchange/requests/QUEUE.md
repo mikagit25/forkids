@@ -365,3 +365,9 @@ Owner may add post links under a topic here; topics now: galveston-1900, jack-th
 
 NLM files for all NLM picks are in `inbox/other/` (commits 3f0f9e1 etc.). IA pages: '$N' = scan file N, many pages need a crop (noted). Album of Galveston p.42 (bodies) excluded.
 Not found yet: Freeman/Watts PD portraits, Red Cross dust masks 1935, Isaac Cline photo, Balto/Seppala 1925 (-> Chronicling America next), Ross 1910 / Manson plates (next session).
+
+## Note 2.12 — check that LoC items have a LARGE image
+Many LoC items are online only as a 640 px "reference" scan (`...r.jpg`); the `...v.jpg` link then gives 404.
+Those are too small for 1080p (we need ≥ 900 px on the short side). Before sending a LoC pick, open the
+`image:` link (`…v.jpg`) in the browser: if it is 404, skip the item or look for another scan (Commons, NARA, archive.org).
+Dropped this time for this reason: donner-party 13 items, galveston 3 items.
