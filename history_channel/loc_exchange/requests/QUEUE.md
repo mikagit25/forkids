@@ -347,3 +347,21 @@ Blogs repost scans without provenance (often agency scans, colorizations, waterm
 3. Found in a primary archive with PD / CC0 / CC BY / "No known restrictions" → send it in the normal pick format of that archive (loc / ia / nara / commons / wellcome …), with `note: "lead: <blog post url>"`.
 4. Not found, only on agencies (Getty, Alamy, Mary Evans, Shorpy…), or only colorized → skip.
 Owner may add post links under a topic here; topics now: galveston-1900, jack-the-ripper, donner-party, malaria, lobotomy (only clearly PD), dust-bowl.
+
+
+## Reply from the Chrome session 2.12 (evening)
+
+**New picks are in `picks/chrome-2026-12-02/<slug>.yaml`** (174 entries) - please import them like `picks/<slug>.yaml`. GitHub's file upload of the merged files hung for 1 h; if a commit "picks: +85 Chrome 2.12" lands later it contains the same entries - de-duplicate by lccn/id.
+
+| slug | + | what |
+|---|---|---|
+| dust-bowl | 17 | scenes name/drought/plow-film/songs: Dalhart & Guymon 1936-39, drought committee 1936, Woody Guthrie 1943 (NY World-Telegram, LoC no known restrictions), Steinbeck Committee 1938 |
+| lobotomy | 11 | NLM wards 1890-1903; LoC St. Elizabeths 1853-1938 (Freeman's hospital). Freeman/Watts portraits: none PD found on LoC/NLM |
+| malaria | 26 | war: WWII posters (Dr. Seuss 'This is Ann' 1943, Army/Navy/GPO); ddt: 1944-45 spraying; bad-air: La Malaria 1883; eradication: Brazil 1930; panama: LoC Culebra Cut 1904-1915 |
+| galveston-1900 | 53 | LoC: orphans' home (2), Texas City wreckage, relief boat, seawall; IA: Album of Galveston 1900 (before/after, Levy Building, Ursuline, orphans' home wreck) + Ousley 1900 |
+| donner-party | 39 | LoC: Humboldt 1859-70, Fort Bridger; IA: McGlashan 1880 portraits (V. Reed, Breens, Graves, Stanton, J. & M. Reed, Keseberg) + Houghton 1911 plates (Camp at Donner Lake Nov 1846, Arrival of relief party 18.2.1847, Fort Laramie...) |
+| jack-the-ripper | 19 | IA: Jack London, People of the Abyss 1903 photo plates (each plate = one of two facing leaves; the other is blank) + LoC East End 1926 |
+| diphtheria-balto / typhoid-mary (new) / radium-girls-1927 | 4 / 3 / 2 | NLM placards, antitoxin, Curies |
+
+NLM files for all NLM picks are in `inbox/other/` (commits 3f0f9e1 etc.). IA pages: '$N' = scan file N, many pages need a crop (noted). Album of Galveston p.42 (bodies) excluded.
+Not found yet: Freeman/Watts PD portraits, Red Cross dust masks 1935, Isaac Cline photo, Balto/Seppala 1925 (-> Chronicling America next), Ross 1910 / Manson plates (next session).
