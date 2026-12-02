@@ -397,3 +397,31 @@ No photos where bodies are visible.
 | today | +3 | seawall postcards 1910s-1920s, Pleasure Pier, Galvez Hotel 1911 |
 Note on stereo cards: LoC keeps them only as a 1024 px card (one half ≈ 440 px), so we show the whole card.
 Use them sparingly; prefer full-size photo plates (archive.org books, NARA, Commons scans ≥ 1500 px).
+
+## Request 2.12 (late) — Lobotomy: voiced 17.7 min, ~120 photos short
+Thanks for the 11 picks (we kept the NLM ward/corridor/observation-ward views and the Male Receiving Building;
+the 7 architectural blueprints were dropped — plans are not photos). asylums/crowded are now FULL.
+Rules: PD / CC0 / CC BY / "No known restrictions" only; no photo of the operation itself, no patient faces
+in distress, respectful tone. Era/place atmosphere is welcome (see the "what" column). LoC FSA/OWI (1935-45) and
+NARA are public domain — very good here. Check LoC `v.jpg` opens (not 404).
+
+| scene | needs | what the narration shows |
+|---|---|---|
+| cold-open | +3 | 1949 Nobel ceremony / Stockholm 1940s, Egas Moniz portrait, American state hospital 1940s |
+| heroic | +7 | Wagner-Jauregg, malaria fever therapy, insulin coma ward, Metrazol, ECT apparatus 1940s, Sakel, Cerletti |
+| frontal | +8 | brain anatomy plates (pre-1929 atlases: Gray, Sobotta), WWI head-wound soldiers (no gore), London 1935 congress, Fulton chimpanzees Becky/Lucy (Yale) |
+| moniz | +3 | Moniz portraits, cerebral angiography X-rays 1927-30s, Lisbon 1930s, University of Lisbon |
+| first | +4 | Santa Marta hospital Lisbon, Almeida Lima, Lisbon streets 1935, 1930s operating-room exterior/instruments (not an operation) |
+| freeman | +8 | Walter Freeman portraits, W. W. Keen (grandfather), St Elizabeths 1930s, George Washington University, Washington DC 1936 (FSA) |
+| precision | +4 | Freeman & Watts together, their book "Psychosurgery" (1942) title page, GWU hospital, 1940s Washington |
+| rosemary | +7 | Kennedy family photos (JFK Library, public domain items only), Joseph Kennedy as ambassador 1938-40 (LoC/Harris & Ewing), Rosemary presented at court 1938 |
+| icepick | +8 | state hospitals 1940s with no operating rooms (FSA/OWI), wards, Fiamberti, orbitoclast/leucotome instruments, Freeman with camera / travelling |
+| watts | +8 | James W. Watts portrait, GWU neurosurgery, 1940s operating theatre (empty), sterile instruments |
+| peak | +5 | US state hospitals 1946-49 (Life-style exposés only if PD), Freeman's "lobotomobile" van trips, crowded postwar hospitals |
+| nobel | +6 | 1949 Nobel Prize, Walter Rudolf Hess, Stockholm Concert Hall, Moniz aged 75, Portuguese stamp/medal |
+| doubts | +4 | Norbert Wiener, Soviet ban 1950 (Moscow 1950 photos), Nolan Lewis, newspaper headlines (pre-1929 rule does not apply to images we cannot use anyway — skip newspapers) |
+| pill | +7 | Rhône-Poulenc lab 1950s, chlorpromazine/Largactil/Thorazine boxes and ads (PD/CC BY only), Delay & Deniker, Sainte-Anne hospital Paris |
+| howard | +8 | California 1960 (atmosphere), Freeman in the 1960s, Agnews State Hospital, Los Altos 1960 |
+| end | +7 | Herrick Memorial Hospital Berkeley, Freeman late life, closed asylums, empty corridors |
+| legacy | +7 | JFK signing Community Mental Health Act 1963 (JFK Library PD), deinstitutionalization, abandoned state hospitals (CC BY) |
+| today | +9 | modern MRI, deep brain stimulation electrodes (CC BY), stereotactic frame, modern hospital, brain imaging |
