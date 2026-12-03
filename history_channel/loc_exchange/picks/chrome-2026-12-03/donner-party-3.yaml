@@ -1,0 +1,46 @@
+# Chrome session 3.12 (10) - Lansford W. Hastings, The Emigrants' Guide to Oregon and California (Cincinnati, 1845), Bancroft Library copy - public domain
+
+- scene: guide
+  source: ia
+  id: "emigrantsguideto04hast-p7"
+  image: "https://iiif.archive.org/iiif/emigrantsguideto04hast$7/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/emigrantsguideto04hast/page/n6"
+  rights: "Public domain (published 1845)"
+  title: "Cover of the 1845 Emigrants' Guide, inscribed \"L.W. Hastings, California and Oregon, 1842-1843\""
+  date: "1845"
+
+- scene: guide
+  source: ia
+  id: "emigrantsguideto04hast-p9"
+  image: "https://iiif.archive.org/iiif/emigrantsguideto04hast$9/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/emigrantsguideto04hast/page/n8"
+  rights: "Public domain (published 1845)"
+  title: "Opening page of The Emigrants' Guide to Oregon and California, chapter I (worn copy)"
+  date: "1845"
+
+- scene: guide
+  source: ia
+  id: "emigrantsguideto04hast-p138"
+  image: "https://iiif.archive.org/iiif/emigrantsguideto04hast$138/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/emigrantsguideto04hast/page/n137"
+  rights: "Public domain (published 1845)"
+  title: "Chapter XIV, \"A description of the different routes\""
+  date: "1845"
+
+- scene: guide
+  source: ia
+  id: "emigrantsguideto04hast-p139"
+  image: "https://iiif.archive.org/iiif/emigrantsguideto04hast$139/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/emigrantsguideto04hast/page/n138"
+  rights: "Public domain (published 1845)"
+  title: "Route page: Fort Laramie - Green River - Bear River - Fort Hall"
+  date: "1845"
+
+- scene: guide
+  source: ia
+  id: "emigrantsguideto04hast-p141"
+  image: "https://iiif.archive.org/iiif/emigrantsguideto04hast$141/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/emigrantsguideto04hast/page/n140"
+  rights: "Public domain (published 1845)"
+  title: "Page 137: the passage proposing a shorter route via the Great Salt Lake (the \"Hastings Cutoff\" idea)"
+  date: "1845"
