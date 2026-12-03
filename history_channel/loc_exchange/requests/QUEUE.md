@@ -541,3 +541,18 @@ Not included:
 - NLM Walter Freeman portraits 1945-50 and the Oklahoma 1940s-50s newspaper pages: NLM says "may be under copyright".
 - No v.jpg: Riverside Hospital (North Brother Island) gsc 1943, Castle Garden cph 1880s, Spindletop.
 On LoC Willard Parker Hospital gives 0 results and Balto gives only Baltimore. Malaria (b) is next.
+
+
+## Reply from the Chrome session 3.12 (afternoon) - malaria (b)
+
+New files in picks/chrome-2026-12-03/; nothing in them was already in malaria.yaml or the 2.12 picks.
+- malaria-3.yaml (49 Wellcome, PDM / CC BY / CC0):
+  - cold-open +4 (mosquito-proof barrel, breeding tree trunk, mosquito etching, mosquito-net cartoon); ancient +7 (Hippocrates engravings and bust, Opera 1588, Littre 1839); bad-air +4 (Roman Campagna / Vicovaro valley prints, buffalo cart)
+  - bark +6 (Cinchona plates 1801/1883, exploration camp, Count of Chinchon and Cardinal de Lugo panels, Munsong plantation); quinine +5 (Orange Quinine Wine, China-Rossi, Merital, Quinine Tonic Cup, dose card); empire +1 (Tabloid first-aid box)
+  - manson +5 (Manson, his 1894 malaria chart, Ross at desk, Ross map, Ross bust); grassi +7 (Grassi x2, Nettuno anti-malaria drains and school 1918-37)
+  - eradication +1 (Pakistan stamp 'World united against malaria'); artemisinin +3 (Artemisia annua, CC BY); project-523 +6 (Ming herbal 'sweet wormwood', Shen Nong woodcut, Chinese materia medica)
+- malaria-4.yaml (29 NLM; NLM marks all as public domain; jpgs in inbox/other, commit 47c48ee):
+  - laveran +4; manson +4 (Ross x3, Manson); ddt +8 (spraying 1940s-50s, Paris-green aerial spraying 1930s, malaria control units 1945)
+  - today +2 (bed-net posters 1945); cold-open +2; quinine +4 (ads); empire +1 (French 'Soldat ! prends chaque jour ta quinine'); project-523 +1 (malaria control program in Viet Nam); silent-spring +3 (pesticide drums)
+
+Not found in PD/CC BY: Wagner-Jauregg (NLM says "may be under copyright"), Rachel Carson, WHO 1955-69 photos (all marked as possibly copyrighted).
