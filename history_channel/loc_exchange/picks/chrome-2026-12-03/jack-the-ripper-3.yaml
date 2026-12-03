@@ -1,0 +1,109 @@
+# Chrome session 3.12 (10) - Wellcome; streets, buildings, press, police only (no bodies)
+
+- scene: chalk
+  source: wellcome
+  id: "L0000878"
+  image: "https://iiif.wellcomecollection.org/image/L0000878/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/hw56vnvj"
+  rights: "Public Domain Mark"
+  title: "Wentworth st, Whitechapel"
+  date: ""
+
+- scene: polly
+  source: wellcome
+  id: "V0013764"
+  image: "https://iiif.wellcomecollection.org/image/V0013764/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mu7fu2qy"
+  rights: "Public Domain Mark"
+  title: "The London Hospital, Whitechapel: the facade. Engraving, 1826, after J. Greig,"
+  date: ""
+
+- scene: polly
+  source: wellcome
+  id: "V0041006"
+  image: "https://iiif.wellcomecollection.org/image/V0041006/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/faakr6dh"
+  rights: "Public Domain Mark"
+  title: "A variety of steam-driven vehicles with passengers travelling along Whitechape"
+  date: ""
+
+- scene: before
+  source: wellcome
+  id: "V0019167"
+  image: "https://iiif.wellcomecollection.org/image/V0019167/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zhdzysu5"
+  rights: "Public Domain Mark"
+  title: "An opium den in London's East End with a reclining smoker being watched by a g"
+  date: "[1872]"
+
+- scene: before
+  source: wellcome
+  id: "V0019172"
+  image: "https://iiif.wellcomecollection.org/image/V0019172/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mbre27qu"
+  rights: "Public Domain Mark"
+  title: "An opium den in London's East End with men lying on wooden bunks as a smoker e"
+  date: "[1880]"
+
+- scene: before
+  source: wellcome
+  id: "V0019253"
+  image: "https://iiif.wellcomecollection.org/image/V0019253/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/spyrcpxx"
+  rights: "Public Domain Mark"
+  title: "An opium den in London's East End with smokers lying on wooden bunks and slouc"
+  date: "[1880]"
+
+- scene: police
+  source: wellcome
+  id: "V0025509"
+  image: "https://iiif.wellcomecollection.org/image/V0025509/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/sss9reqj"
+  rights: "Public Domain Mark"
+  title: "A pair of police constables, wearing stovepipe hats, rushing to send a telegra"
+  date: ""
+
+- scene: police
+  source: wellcome
+  id: "V0019439"
+  image: "https://iiif.wellcomecollection.org/image/V0019439/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/j39t3m7h"
+  rights: "Public Domain Mark"
+  title: "Policemen apprehend a pickpocket taking a license from a publican; representin"
+  date: "24 May 189"
+
+- scene: suspects
+  source: wellcome
+  id: "V0013732"
+  image: "https://iiif.wellcomecollection.org/image/V0013732/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/stfg2rvq"
+  rights: "Public Domain Mark"
+  title: "The Hospital of Bethlem [Bedlam], St. George's Fields, Lambeth. Wood engraving"
+  date: "1848"
+
+- scene: legend
+  source: wellcome
+  id: "V0010880"
+  image: "https://iiif.wellcomecollection.org/image/V0010880/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mtjtuxwm"
+  rights: "Public Domain Mark"
+  title: "A man covering his mouth with a handkerchief, walking through a smoggy London "
+  date: ""
+
+- scene: dear-boss
+  source: wellcome
+  id: "V0041054"
+  image: "https://iiif.wellcomecollection.org/image/V0041054/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/tgznr3d2"
+  rights: "Public Domain Mark"
+  title: "Groups of people are gathered outside a building reading newspapers and letter"
+  date: ""
+
+- scene: dear-boss
+  source: wellcome
+  id: "V0050149"
+  image: "https://iiif.wellcomecollection.org/image/V0050149/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/usvhpuvx"
+  rights: "Public Domain Mark"
+  title: "An American man reads from a newspaper with amazement the latest news on the M"
+  date: "1851"
