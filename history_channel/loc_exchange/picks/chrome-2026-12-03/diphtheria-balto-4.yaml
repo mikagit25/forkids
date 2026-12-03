@@ -1,0 +1,151 @@
+# Chrome session 3.12 (6) - Wellcome
+
+- scene: strangler
+  source: wellcome
+  id: "V0048930"
+  image: "https://iiif.wellcomecollection.org/image/V0048930/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/j9pz7k87"
+  rights: "Public Domain Mark"
+  title: "Saint Blaise blessing a baby with a dangerous throat disease (such as diphtheria"
+  date: "[between 170"
+
+- scene: strangler
+  source: wellcome
+  id: "V0048931"
+  image: "https://iiif.wellcomecollection.org/image/V0048931/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/jcn9pg8j"
+  rights: "Public Domain Mark"
+  title: "Saint Blaise blessing a baby with a dangerous throat disease (such as diphtheria"
+  date: "[between 160"
+
+- scene: strangler
+  source: wellcome
+  id: "V0031087"
+  image: "https://iiif.wellcomecollection.org/image/V0031087/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/r8dzek8h"
+  rights: "Public Domain Mark"
+  title: "Public information notice, featuring a diphtheria quarantine card, Pennsylvania."
+  date: "[1910/1930?]"
+
+- scene: membrane
+  source: wellcome
+  id: "L0002869EA"
+  image: "https://iiif.wellcomecollection.org/image/L0002869EA/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ay2c74pg"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Medallion on monument to \"Trois Medecins Touraugeaux\""
+  date: ""
+
+- scene: membrane
+  source: wellcome
+  id: "V0027108"
+  image: "https://iiif.wellcomecollection.org/image/V0027108/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/j2cmzuu2"
+  rights: "Public Domain Mark"
+  title: "Pierre Paul Emile Roux. Photogravure."
+  date: ""
+
+- scene: membrane
+  source: wellcome
+  id: "V0005124"
+  image: "https://iiif.wellcomecollection.org/image/V0005124/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/jhzzehgg"
+  rights: "Public Domain Mark"
+  title: "Pierre Paul mile Roux. Lithograph by J. Veber."
+  date: ""
+
+- scene: membrane
+  source: wellcome
+  id: "V0027107"
+  image: "https://iiif.wellcomecollection.org/image/V0027107/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/dscge2nj"
+  rights: "Public Domain Mark"
+  title: "Pierre Paul Emile Roux. Photograph by Pierre Petit."
+  date: ""
+
+- scene: membrane
+  source: wellcome
+  id: "L0016609"
+  image: "https://iiif.wellcomecollection.org/image/L0016609/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/kbgedjph"
+  rights: "Public Domain Mark"
+  title: "A. E. J. Yersin, photograph"
+  date: ""
+
+- scene: membrane
+  source: wellcome
+  id: "V0027362"
+  image: "https://iiif.wellcomecollection.org/image/V0027362/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/psrj7ktm"
+  rights: "Public Domain Mark"
+  title: "Alexandre Emile Jean Yersin. Photograph by Kaufmann/Fabry, 1933, after P. Besson"
+  date: "1933"
+
+- scene: membrane
+  source: wellcome
+  id: "L0078048"
+  image: "https://iiif.wellcomecollection.org/image/L0078048/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/x2gp7wnb"
+  rights: "Public Domain Mark"
+  title: "Plate XI, Surgical instruments used for laryngotomy and tracheotomy."
+  date: ""
+
+- scene: membrane
+  source: nlm
+  id: "101424854"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101424854-img"
+  inbox: "inbox/other/nlm-101424854.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101424854-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Joseph O'Dwyer, M.D"
+  date: ""
+
+- scene: membrane
+  source: nlm
+  id: "101420557"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101420557-img"
+  inbox: "inbox/other/nlm-101420557.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101420557-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Edwin Klebs]"
+  date: "Knigsberg. : Gottheil & Sohn. "
+
+- scene: membrane
+  source: nlm
+  id: "101420559"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101420559-img"
+  inbox: "inbox/other/nlm-101420559.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101420559-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Edwin Klebs]"
+  date: "Berlin-Charlottenburg. : Adolf"
+
+- scene: membrane
+  source: nlm
+  id: "101420560"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101420560-img"
+  inbox: "inbox/other/nlm-101420560.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101420560-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Edwin Klebs]"
+  date: "1913"
+
+- scene: vaccine
+  source: nlm
+  id: "101438736"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101438736-img"
+  inbox: "inbox/other/nlm-101438736.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101438736-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: ""
+  date: ""
+
+- scene: vaccine
+  source: nlm
+  id: "101443658"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101443658-img"
+  inbox: "inbox/other/nlm-101443658.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101443658-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[School Immunization]"
+  date: "[Georgia: Department of Public"
