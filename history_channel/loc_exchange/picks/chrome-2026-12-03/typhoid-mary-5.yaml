@@ -1,0 +1,73 @@
+# Chrome session 3.12 (7) - LoC, v.jpg checked
+
+- scene: trail
+  lccn: "2025671356"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a00000/1a09000/1a09500/1a09576v.jpg"
+  rights: "published 1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2025671356/"
+  title: "West Lake Drive, Tuxedo Park, N.Y."
+  date: "[ca. 1911]"
+  note: "v.jpg checked"
+
+- scene: trail
+  lccn: "2025671359"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a00000/1a09000/1a09500/1a09579v.jpg"
+  rights: "published 1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2025671359/"
+  title: "The Warwick Brook, Tuxedo Park, N.Y."
+  date: "[ca. 1911]"
+  note: "v.jpg checked"
+
+- scene: trail
+  lccn: "2025671355"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a00000/1a09000/1a09500/1a09575v.jpg"
+  rights: "published 1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2025671355/"
+  title: "Entrance to Grounds of Richard Mortimer, Esq., Tuxedo Park, N.Y."
+  date: "[ca. 1911]"
+  note: "v.jpg checked"
+
+- scene: trail
+  lccn: "2007685943"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/16200/16252v.jpg"
+  rights: "published 1897-1899 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2007685943/"
+  title: "[George Fisher Baker house, Tuxedo Park, New York. Rockery pool]"
+  date: "[ca. 1913]"
+  note: "v.jpg checked"
+
+- scene: baker-later
+  lccn: "2010650523"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c39000/3c39300/3c39331v.jpg"
+  rights: "published before 1929 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2010650523/"
+  title: "The milk stations were by far the most important work of the Red Cross, as they were entirely responsible for saving the lives of thousands of babies"
+  date: "1922."
+  note: "v.jpg checked"
+
+- scene: baker-later
+  lccn: "2017672198"
+  image: "https://tile.loc.gov/storage-services/service/pnp/anrc/06300/06389v.jpg"
+  rights: "American National Red Cross - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2017672198/"
+  title: "[Department of Health. Infants milk station]"
+  date: "[between 1917 and 1920]"
+  note: "v.jpg checked"
+
+- scene: baker-later
+  lccn: "2017672199"
+  image: "https://tile.loc.gov/storage-services/service/pnp/anrc/06300/06390v.jpg"
+  rights: "American National Red Cross - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2017672199/"
+  title: "Department of Health. Infants milk station"
+  date: "[between 1917 and 1920]"
+  note: "v.jpg checked"
+
+- scene: baker-later
+  lccn: "2017672207"
+  image: "https://tile.loc.gov/storage-services/service/pnp/anrc/06300/06398v.jpg"
+  rights: "American National Red Cross - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2017672207/"
+  title: "[Department of Health. Infants milk station]"
+  date: "[between 1917 and 1920]"
+  note: "v.jpg checked"
