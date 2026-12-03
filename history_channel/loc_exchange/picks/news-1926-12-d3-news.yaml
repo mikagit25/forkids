@@ -1,0 +1,118 @@
+# 100 Years Ago #3 (news-1926-12-d3) - Chronicling America clippings (Chrome session 3.12). crop = x0,y0,x1,y1 fractions, checked visually.
+
+- scene: poison
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926123101:0680/full/pct:100/0/default.jpg
+  crop: [0.68, 0.142, 1, 0.382]
+  page_url: https://www.loc.gov/resource/sn82014248/1926-12-31/ed-1/?sp=1
+  date: '1926-12-31'
+  paper: "Daily Kennebec journal (Augusta, Me.)"
+  note: "Mellon moves to change denaturant for industrial alcohol; 'To be nasty but not poisonous'"
+
+- scene: poison
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123101:1071/full/pct:100/0/default.jpg
+  crop: [0.68, 0.083, 1, 0.323]
+  page_url: https://www.loc.gov/resource/sn82014519/1926-12-31/ed-1/?sp=1
+  date: '1926-12-31'
+  paper: "New Britain herald (New Britain, Conn.)"
+  note: "Wheeler loudly protests elimination of poisons from industrial alcohol"
+
+- scene: poison
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123001:1053/full/pct:100/0/default.jpg
+  crop: [0.008, 0.097, 0.328, 0.337]
+  page_url: https://www.loc.gov/resource/sn82014519/1926-12-30/ed-1/?sp=1
+  date: '1926-12-30'
+  paper: "New Britain herald (New Britain, Conn.)"
+  note: "Mellon forbids using poisons in alcohol just to enforce dry statutes"
+
+- scene: poison
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122801:0650/full/pct:100/0/default.jpg
+  crop: [0.355, 0.111, 0.695, 0.351]
+  page_url: https://www.loc.gov/resource/sn82014248/1926-12-28/ed-1/?sp=1
+  date: '1926-12-28'
+  paper: "Daily Kennebec journal (Augusta, Me.)"
+  note: "Mellon defends denaturing of alcohol in death of imbibers caused by poisoned liquor"
+
+- scene: poison
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122801:1017/full/pct:100/0/default.jpg
+  crop: [0.439, 0.093, 0.759, 0.373]
+  page_url: https://www.loc.gov/resource/sn82014519/1926-12-28/ed-1/?sp=1
+  date: '1926-12-28'
+  paper: "New Britain herald (New Britain, Conn.)"
+  note: "'23 deaths from poisonous booze - this is New York's holiday toll'"
+
+- scene: poison
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_ellis_ver01:data:sn82015313:00383348961:1926123001:0430/full/pct:100/0/default.jpg
+  crop: [0.112, 0.483, 0.432, 0.723]
+  page_url: https://www.loc.gov/resource/sn82015313/1926-12-30/ed-1/?sp=1
+  date: '1926-12-30'
+  paper: "The Indianapolis times (Indianapolis [Ind.])"
+  note: "U.S. bans poisoned alcohol"
+
+- scene: mikado
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122501:0626/full/pct:100/0/default.jpg
+  crop: [0.58, 0.092, 0.94, 0.332]
+  page_url: https://www.loc.gov/resource/sn82014248/1926-12-25/ed-1/?sp=1
+  date: '1926-12-25'
+  paper: "Daily Kennebec journal (Augusta, Me.)"
+  note: "'Japanese Emperor dies on Christmas morn; eldest son succeeds to throne'"
+
+- scene: mikado
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122401:0977/full/pct:100/0/default.jpg
+  crop: [0.543, 0.246, 0.863, 0.486]
+  page_url: https://www.loc.gov/resource/sn82014519/1926-12-24/ed-1/?sp=1
+  date: '1926-12-24'
+  paper: "New Britain herald (New Britain, Conn.)"
+  note: "'Prince now is ruler' - Crown Prince Hirohito becomes Japan's 124th emperor"
+
+- scene: nicaragua
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kiwi_ver03:data:sn86071063:00529041287:1926122701:1033/full/pct:100/0/default.jpg
+  crop: [0.364, 0.161, 0.684, 0.401]
+  page_url: https://www.loc.gov/resource/sn86071063/1926-12-27/ed-1/?sp=1
+  date: '1926-12-27'
+  paper: "The Union daily times (Union, S.C.)"
+  note: "'No trouble over landing in Nicaragua' (next column: 'Poison liquor takes toll of drinkers')"
+
+- scene: nicaragua
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342109:1926122701:0791/full/pct:100/0/default.jpg
+  crop: [0.189, 0.551, 0.509, 0.791]
+  page_url: https://www.loc.gov/resource/sn83045499/1926-12-27/ed-1/?sp=1
+  date: '1926-12-27'
+  paper: "The daily Alaska empire (Juneau, Alaska)"
+  note: "'Landing of U.S. Marines is resented' (Sacasa envoy Vaca)"
+
+- scene: baseball
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_arguingmatch_ver02:data:sn95060744:00383341930:1926122201:0717/full/pct:100/0/default.jpg
+  crop: [0.034, 0.244, 0.354, 0.484]
+  page_url: https://www.loc.gov/resource/sn95060744/1926-12-22/ed-1/?sp=1
+  date: '1926-12-22'
+  paper: "Winslow daily mail (Winslow, Navajo County, Ariz.)"
+  note: "'Speaker named with Ty Cobb in Landis charges' - accused of betting and 'throwing' a game"
+
+- scene: baseball
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659204:1926122101:0170/full/pct:100/0/default.jpg
+  crop: [0.101, 0.245, 0.421, 0.485]
+  page_url: https://www.loc.gov/resource/sn83045462/1926-12-21/ed-1/?sp=1
+  date: '1926-12-21'
+  paper: "Evening star (Washington, D.C.)"
+  note: "'Cobb and Speaker linked in plot to \"fix\" game on bet' - said to have conspired with Leonard and Wood in crucial 1919 contest"
+
+- scene: baseball
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:gu:batch_gu_grouch_ver01:data:2022239700:00517010406:1926122101:0191/full/pct:100/0/default.jpg
+  crop: [0.11, 0.265, 0.43, 0.505]
+  page_url: https://www.loc.gov/resource/2022239700/1926-12-21/ed-1/?sp=1
+  date: '1926-12-21'
+  paper: "The Cordele dispatch (Cordele, Georgia)"
+  note: "'Cobb and Speaker mentioned in game probe' - out of reach in latest charges"
