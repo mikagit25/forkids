@@ -226,6 +226,9 @@ scenes:
     - {file: "web:nlm:101424980", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101424980-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101424980-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Insane Ward]", date: "1900-1901?", note: "ward interior - why doctors were desperate for a 'cure'"}   # LoC via Chrome
     - {file: "web:nlm:101447508", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447508-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447508-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "[Nurse monitoring patients in baths], St. Elizabeths, Washington D.C.", date: "1950?", note: "hydrotherapy - the treatments before and alongside lobotomy"}   # LoC via Chrome
     - {file: "curid:5911498"}
+    - {file: "loc:2015631730", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/31600/31655v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "The Trans-Allegheny Lunatic Asylum in Weston, West Virginia", date: "2015-05-03.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2015631731", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/31600/31656v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "The Trans-Allegheny Lunatic Asylum in Weston, West Virginia", date: "2015-05-03.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2015631729", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/31600/31654v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "The Trans-Allegheny Lunatic Asylum in Weston, West Virginia", date: "2015-05-03.", note: "v.jpg checked"}   # LoC via Chrome
 - id: watts
   title: A Partnership Ends
   narration: >
@@ -237,6 +240,9 @@ scenes:
     patients. He usually wore no gloves and no mask.
   candidates: ["state mental hospital 1940s exterior", "American highway 1940s car", "mental hospital doctors 1940s group", "state hospital ward 1950"]
   images:
+    # dropped 3.12 (download failed): - {file: "loc:2020720073", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61301v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "Entrance, Hitchcock Hall, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C.", date: "2019-12-04.", note: "v.jpg checked"}   # LoC via Chrome
+    # dropped 3.12 (download failed): - {file: "loc:2020720084", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61312v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "Gate one, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C.", date: "2019-12-04.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2020720089", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61317v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "Greenhouse ruins, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C.", date: "2019-12-04.", note: "v.jpg checked"}   # LoC via Chrome
 - id: peak
   title: The Lobotomy Boom
   narration: >

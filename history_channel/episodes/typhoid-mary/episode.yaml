@@ -44,6 +44,12 @@ scenes:
   images:
     - {file: "web:nlm:101584655X109", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X109-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584655X109-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Typhoid Fever (Connecticut health office placard)", date: "ca. 1905", note: "typhoid placard of Mary Mallon's era"}   # LoC via Chrome
     - {file: "web:nlm:101444413", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444413-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444413-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Typhoid Fever: This Notice is Posted in Compliance with Law", note: "quarantine notice"}   # LoC via Chrome
+    - {file: "loc:2017678704", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/13300/13332v.jpg", rights: "American National Red Cross - no known restrictions", title: "U.S. Public Health Service. Typhoid fever is spread by the contaminated bed clothes of a typhoid fever patient", date: "[between 1919 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2017678722", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/13300/13350v.jpg", rights: "American National Red Cross - no known restrictions", title: "U.S. Public Health Service. How typhoid fever, dysentery and cholera spread from person to person", date: "[between 1919 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2017678711", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/13300/13339v.jpg", rights: "American National Red Cross - no known restrictions", title: "Sanitary type of privy (front view) showing fly-proof cover; an important precaution against typhoid and other", date: "[between 1919 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "web:nlm:101393027", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101393027-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101393027-img", rights: "NLM believes this item to be in the public domain", title: "A Board of Health doctor in a New York tenement (Harper's Weekly cover)", date: "1870s-80s"}   # LoC via Chrome
+    - {file: "web:nlm:101435155", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435155-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435155-img", rights: "NLM believes this item to be in the public domain", title: "Public Health: The Hygiene of New York City", date: "1865"}   # LoC via Chrome
+    - {file: "web:nlm:101435808", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435808-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435808-img", rights: "NLM believes this item to be in the public domain", title: "[New York (City) Board of Health] tenement", date: "1873"}   # LoC via Chrome
 - id: immigrant
   title: A Girl from Tyrone
   narration: >
@@ -54,6 +60,8 @@ scenes:
     immigrant woman, few other careers were open.
   candidates: ["Cookstown Ireland 1880s", "Irish emigrants ship 1880s", "Castle Garden immigrants", "Irish cook servant 1890s"]
   images:
+    - {file: "loc:2023631214", image: "https://tile.loc.gov/storage-services/service/pnp/ds/16100/16193v.jpg", rights: "No known restrictions on publication (NY World-Telegram & Sun)", title: "Immigrants landing at Castle Garden", date: "May 29, 1880.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:90709503", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00000/3c00020v.jpg", rights: "published 1868 - public domain", title: "The labor exchange--emigrants on the Battery in front of Castle Garden, New York The labor exchange--interior", date: "1868 August 15.", note: "v.jpg checked"}   # LoC via Chrome
 - id: first-jobs
   title: Bad Luck
   narration: >
@@ -64,6 +72,10 @@ scenes:
     hospital with typhoid. Each case, on its own, looked like bad luck.
   candidates: ["Mamaroneck 1900", "East Hampton 1900", "New York townhouse 1900s", "laundress 1900s"]
   images:
+    - {file: "loc:2016795758", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a20000/4a20900/4a20954v.jpg", rights: "Detroit Publishing - no known restrictions", title: "[Calloway residence, interior, desk and mantle, Mamaroneck, N.Y.]", date: "[between 1900 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016812664", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a20000/4a20900/4a20948v.jpg", rights: "Detroit Publishing - no known restrictions", title: "[Calloway residence, stable, Mamaroneck, N.Y.]", date: "[between 1900 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016812667", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a20000/4a20900/4a20951v.jpg", rights: "Detroit Publishing - no known restrictions", title: "[Calloway residence, back & side with tree & flower bed, Mamaroneck, N.Y.]", date: "[between 1900 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016812669", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a20000/4a20900/4a20953v.jpg", rights: "Detroit Publishing - no known restrictions", title: "[Calloway residence, interior, round table, Mamaroneck, N.Y.]", date: "[between 1900 and 19", note: "v.jpg checked"}   # LoC via Chrome
 - id: kitchens
   title: Summer Houses
   narration: >
@@ -84,6 +96,9 @@ scenes:
     ever rent it again. He hired an expert to find out what had happened.
   candidates: ["Oyster Bay 1900s", "Long Island summer house 1906", "Sagamore Hill", "Oyster Bay harbor"]
   images:
+    - {file: "loc:2016813094", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a21000/4a21400/4a21499v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Soub [sic], Oyster Bay June races", date: "1898 July 12.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016813420", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a21000/4a21800/4a21856v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Seawanhaka, trial races, Oyster Bay", date: "1898 July 12, c1898", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016813421", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a21000/4a21800/4a21857v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Seawanhaka, trial races, Oyster Bay", date: "1898 July 12, c1898", note: "v.jpg checked"}   # LoC via Chrome
 - id: soper
   title: The Epidemic Fighter
   narration: >
@@ -115,6 +130,8 @@ scenes:
     her, the accusation made no sense at all.
   candidates: ["New York kitchen 1900s", "Third Avenue elevated 1900s", "New York rooming house 1900s", "cook 1900s"]
   images:
+    - {file: "loc:2018677311", image: "https://tile.loc.gov/storage-services/service/pnp/nclc/04200/04267v.jpg", rights: "Lewis Hine / NCLC - no known restrictions", title: "Woman making Turkish Trophy cigarette cases in the kitchen of her East Side Tenement home. Food Scattered abou", date: "1912 December.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2018677052", image: "https://tile.loc.gov/storage-services/service/pnp/nclc/04200/04201v.jpg", rights: "Lewis Hine / NCLC - no known restrictions", title: "Yetta Leider, making hair-goods for Mowshowitz (of 178 E. 2nd St., N.Y., see photo 2878) 2nd floor front in di", date: "1912 February.", note: "v.jpg checked"}   # LoC via Chrome
 - id: baker
   title: Doctor Baker
   narration: >
@@ -191,6 +208,9 @@ scenes:
     life?
   candidates: ["New York Department of Health 1910s", "immigrants New York 1910s", "public health inspector 1910s", "bakery New York 1910s"]
   images:
+    # dropped 3.12 (1870s cartoon with ethnic caricatures): - {file: "web:nlm:101435147", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435147-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435147-img", rights: "NLM believes this item to be in the public domain", title: "[New York City Board of Health: caricature]", date: "1865"}   # LoC via Chrome
+    - {file: "web:nlm:101435804", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435804-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435804-img", rights: "NLM believes this item to be in the public domain", title: "[New York (City) Board of Health] market inspection", date: "1873"}   # LoC via Chrome
+    - {file: "web:nlm:101436281", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101436281-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101436281-img", rights: "NLM believes this item to be in the public domain", title: "[New York, Board of Health] inspectors", date: "1868"}   # LoC via Chrome
 - id: carriers
   title: The Hidden Germ
   narration: >
@@ -203,6 +223,10 @@ scenes:
   candidates: ["bacteriology laboratory 1930s", "Salmonella typhi microscope", "public health laboratory", "typhoid bacillus culture"]
   images:
     - file: "curid:7137472"
+    - {file: "loc:2017728523", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a14000/8a14700/8a14744v.jpg", rights: "FSA/OWI - public domain", title: "Typhoid inoculation at Marianna, Arkansas", date: "1937 Feb.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2025162245", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/21200/21237v.jpg", rights: "American National Red Cross - no known restrictions", title: "The typhoid innoculation has been carried on in this area under the direction of Dr. George E. Taylor, City He", date: "[1935]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2017867826", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8d42000/8d42900/8d42948v.jpg", rights: "FSA/OWI - public domain", title: "U.S. Office of War Information (OWI) employees receiving free inoculation against smallpox, diptheria and typh", date: "1943 Jan.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "web:nlm:101394479", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101394479-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101394479-img", rights: "NLM believes this item to be in the public domain", title: "[Bottling typhoid vaccine]", date: "1944"}   # LoC via Chrome
 - id: death
   title: The End
   narration: >
@@ -234,6 +258,13 @@ scenes:
   candidates: ["water filtration plant 1910s", "Jersey City water 1908", "typhoid vaccination army 1911", "Almroth Wright"]
   images:
     - {file: "web:nlm:101447746", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447746-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447746-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Family receives inoculations against typhoid fever", date: "1930?", note: "typhoid vaccination"}   # LoC via Chrome
+    - {file: "loc:2016868639", image: "https://tile.loc.gov/storage-services/service/pnp/hec/09900/09986v.jpg", rights: "Harris & Ewing - no known restrictions", title: "ARMY, U.S. ARMY MEDICAL SCHOOL; TYPHOID VACCINE", date: "1917.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016868641", image: "https://tile.loc.gov/storage-services/service/pnp/hec/09900/09988v.jpg", rights: "Harris & Ewing - no known restrictions", title: "ARMY, U.S. ARMY MEDICAL SCHOOL; TYPHOID VACCINE", date: "1917.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016868643", image: "https://tile.loc.gov/storage-services/service/pnp/hec/09900/09990v.jpg", rights: "Harris & Ewing - no known restrictions", title: "ARMY, U.S. ARMY MEDICAL SCHOOL; TYPHOID VACCINE", date: "1917.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2017670046", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/04000/04089v.jpg", rights: "American National Red Cross - no known restrictions", title: "Preparing the arm for the injection of Typhoid Vaccine. Guatemala City", date: "May 1918 [date recei", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "web:nlm:101394329", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101394329-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101394329-img", rights: "NLM believes this item to be in the public domain", title: "[First typhoid inoculation]", date: "1909"}   # LoC via Chrome
+    - {file: "web:nlm:101416864", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101416864-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101416864-img", rights: "NLM believes this item to be in the public domain", title: "[Inoculation: typhoid vaccine for U.S. soldiers]", date: "191-"}   # LoC via Chrome
+    - {file: "web:nlm:101416865", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101416865-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101416865-img", rights: "NLM believes this item to be in the public domain", title: "[Inoculation: anti-typhoid vaccination]"}   # LoC via Chrome
 - id: today
   title: The Island Today
   narration: >
