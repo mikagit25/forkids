@@ -1,0 +1,267 @@
+# Chrome session 3.12 (6) - Wellcome
+
+- scene: defeat
+  source: wellcome
+  id: "V0028231"
+  image: "https://iiif.wellcomecollection.org/image/V0028231/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/pt8webs9"
+  rights: "Public Domain Mark"
+  title: "Anti-typhoid vaccination in World war I. Photograph."
+  date: ""
+
+- scene: defeat
+  source: wellcome
+  id: "V0028232"
+  image: "https://iiif.wellcomecollection.org/image/V0028232/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/yy2bdqh4"
+  rights: "Public Domain Mark"
+  title: "Anti-typhoid vaccination in World war I. Photograph."
+  date: ""
+
+- scene: second-exile
+  source: wellcome
+  id: "L0009078"
+  image: "https://iiif.wellcomecollection.org/image/L0009078/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/q4w5qvea"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "US army: transportable bacteriological laboratory"
+  date: ""
+
+- scene: second-exile
+  source: wellcome
+  id: "L0009113"
+  image: "https://iiif.wellcomecollection.org/image/L0009113/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/s6q3j592"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "World War One: mobile bacteriological laboratory"
+  date: ""
+
+- scene: second-exile
+  source: wellcome
+  id: "L0009115"
+  image: "https://iiif.wellcomecollection.org/image/L0009115/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/fbw677c8"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "World War One: interior of mobile bacteriological laboratory"
+  date: ""
+
+- scene: cold-open
+  source: wellcome
+  id: "L0031123"
+  image: "https://iiif.wellcomecollection.org/image/L0031123/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/xavsxsmp"
+  rights: "Public Domain Mark"
+  title: "Bellevue Hospital, New York City: a wharf on the East River with buildings. Phot"
+  date: "[ca. 1885/18"
+
+- scene: cold-open
+  source: wellcome
+  id: "L0031125"
+  image: "https://iiif.wellcomecollection.org/image/L0031125/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/v5azvfwr"
+  rights: "Public Domain Mark"
+  title: "Bellevue Hospital, New York City: hospital buildings seen from above with the Ea"
+  date: "[ca. 1885/18"
+
+- scene: cold-open
+  source: wellcome
+  id: "L0031130"
+  image: "https://iiif.wellcomecollection.org/image/L0031130/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/y69zkaqr"
+  rights: "Public Domain Mark"
+  title: "Bellevue Hospital, New York City: a lodge on a pier over the river, with two men"
+  date: "[ca. 1885/18"
+
+- scene: cold-open
+  source: wellcome
+  id: "L0031120"
+  image: "https://iiif.wellcomecollection.org/image/L0031120/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/khppu7bc"
+  rights: "Public Domain Mark"
+  title: "Bellevue Hospital, New York City: a quay on the East River near the hospital, wi"
+  date: "[ca. 1885/18"
+
+- scene: cold-open
+  source: wellcome
+  id: "L0031122"
+  image: "https://iiif.wellcomecollection.org/image/L0031122/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/a8pmxue2"
+  rights: "Public Domain Mark"
+  title: "Bellevue Hospital, New York City: a street corner with hospital buildings and pe"
+  date: "[ca. 1885/18"
+
+- scene: cold-open
+  source: wellcome
+  id: "V0038563"
+  image: "https://iiif.wellcomecollection.org/image/V0038563/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/vczbkyz9"
+  rights: "Public Domain Mark"
+  title: "New York City: rooftops of buildings by the Hudson River. Photograph, ca. 1880."
+  date: "1880"
+
+- scene: baker
+  source: wellcome
+  id: "L0031119"
+  image: "https://iiif.wellcomecollection.org/image/L0031119/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/fefggn4t"
+  rights: "Public Domain Mark"
+  title: "Bellevue Hospital, New York City: the entrance gateway. Photograph."
+  date: "[ca. 1885/18"
+
+- scene: mary-brown
+  source: wellcome
+  id: "V0014021ER"
+  image: "https://iiif.wellcomecollection.org/image/V0014021ER/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/waqewpnq"
+  rights: "Public Domain Mark"
+  title: "Nursery and Child's Hospital, New York. Coloured wood engraving."
+  date: ""
+
+- scene: mary-brown
+  source: wellcome
+  id: "V0013993"
+  image: "https://iiif.wellcomecollection.org/image/V0013993/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/nq3drqht"
+  rights: "Public Domain Mark"
+  title: "Asylum for Lying-in-Women. Coloured wood engraving."
+  date: ""
+
+- scene: baker-later
+  source: nlm
+  id: "101643121"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101643121-img"
+  inbox: "inbox/other/nlm-101643121.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101643121-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Well Baby Clinic, Red Cross Headquarters, New York]"
+  date: "NY, NY : Fotofolio, [between 1"
+
+- scene: baker-later
+  source: nlm
+  id: "101434285"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101434285-img"
+  inbox: "inbox/other/nlm-101434285.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101434285-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Sara Josephine Baker]"
+  date: ""
+
+- scene: baker-later
+  source: nlm
+  id: "101409664"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101409664-img"
+  inbox: "inbox/other/nlm-101409664.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101409664-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[S. Josephine Baker, M.D.]"
+  date: "1922"
+
+- scene: baker
+  source: nlm
+  id: "101425879"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101425879-img"
+  inbox: "inbox/other/nlm-101425879.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101425879-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Willard Parker]"
+  date: "[18--]"
+
+- scene: baker
+  source: nlm
+  id: "101425886"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101425886-img"
+  inbox: "inbox/other/nlm-101425886.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101425886-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Willard Parker"
+  date: ""
+
+- scene: second-exile
+  source: nlm
+  id: "101395469"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101395469-img"
+  inbox: "inbox/other/nlm-101395469.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101395469-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Nursing Staff, Riverside Hospital, New York"
+  date: ""
+
+- scene: cold-open
+  source: nlm
+  id: "101419818"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101419818-img"
+  inbox: "inbox/other/nlm-101419818.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101419818-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[New York. Bellevue Hospital]: The Bellevue Hospital"
+  date: ""
+
+- scene: cold-open
+  source: nlm
+  id: "101419827"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101419827-img"
+  inbox: "inbox/other/nlm-101419827.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101419827-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[New York. Bellevue Hospital]"
+  date: ""
+
+- scene: cold-open
+  source: nlm
+  id: "101435923"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435923-img"
+  inbox: "inbox/other/nlm-101435923.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435923-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Old Bellevue Hospital from the Water Front"
+  date: "New York: Putnam, 1907-1912"
+
+- scene: others
+  source: nlm
+  id: "101447561"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447561-img"
+  inbox: "inbox/other/nlm-101447561.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447561-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[John Earnshaw, an inspector with the Bureau of Chemistry, inspecting a creamery"
+  date: "1910?"
+
+- scene: others
+  source: nlm
+  id: "101447568"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447568-img"
+  inbox: "inbox/other/nlm-101447568.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447568-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[John Earnshaw, an inspector with the Bureau of Chemistry, inspecting eggs in an"
+  date: "1910?"
+
+- scene: others
+  source: nlm
+  id: "101435595"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435595-img"
+  inbox: "inbox/other/nlm-101435595.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435595-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Food adulteration and inspection: Swill milk]"
+  date: "Aug. 17, 1878"
+
+- scene: others
+  source: nlm
+  id: "101451939"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101451939-img"
+  inbox: "inbox/other/nlm-101451939.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101451939-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Milk is the best of all foods"
+  date: "New York City : National Child"
+
+- scene: death
+  source: nlm
+  id: "101448238"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101448238-img"
+  inbox: "inbox/other/nlm-101448238.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448238-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Interior of hospital ward]"
+  date: ""
