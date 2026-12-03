@@ -586,3 +586,10 @@ Failed downloads to re-check (v.jpg): typhoid-mary trail loc:2025671359; diphthe
 **diphtheria-balto** (14.9 min): still short kaasen +7, cold-open +12 (Nome winter / ice / Alaska 1920s), evans +4, norton-sound +5 (sea ice, Bering coast), saved +5, togo +5, vaccine +5 (1920s-40s immunization, PD only), welch +4, plan +4, fame +4 (Balto 1925-27 press photos, Cleveland zoo only if PD), today +4.
 
 **typhoid-mary** (14.6 min, 88 photos): kitchens 0 → +7 (Dark Harbor Maine / Islesboro c.1900-1910, Sands Point / Long Island estates, servants' kitchens c.1900), soper 0 → +7 (George Soper portrait if PD, sanitary engineers, NYC health dept c.1907), release 0 → +4 (North Brother Island, ferries East River 1910), today +5, immigrant +4, fork +4, island +4, mary-brown +4, death +4 (Riverside Hospital, North Brother Island 1930s), others/baker +1.
+
+## Request 3.12 (evening, b) — malaria: 155 photos in, ~30 short (thanks for malaria-3/-4)
+
+Dropped: the 1945 bed-net pin-up calendar (wrong tone), a duplicate cinchona panel, the 1588 text page.
+- **fever-cure** (now 2 → +5): Wagner-Jauregg is not PD, so atmosphere instead: Vienna c.1900-1925 (LoC photochroms / Detroit Pub.), Am Steinhof asylum Vienna (postcards before 1929), Vienna General Hospital, syphilis public-health posters 1910s-1920s (NLM, PD), Nobel medal or Stockholm Concert Hall 1920s if PD.
+- **today** +8 (bed-net posters before 1960 OK, malaria-control field photos, African village health work from NLM/CDC PHIL public domain; no sick children close-ups).
+- **bad-air** +4 (Roman Campagna marshes, Pontine Marshes before reclamation, malaria in Italy prints), **eradication** +2 (WHO-era only if PD: US CDC/NLM spraying 1950s), **silent-spring** +3 (crop dusting 1950s, DDT ads 1940s-50s), **project-523** +3, **artemisinin** +3 (Artemisia plant photos CC BY / CC0).
