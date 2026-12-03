@@ -49,6 +49,9 @@ def import_picks(ep_dir: Path, episode: dict):
     subprocess.run(["git", "-C", str(ROOT), "pull", "--rebase", "--autostash", "-q"], check=False)
     slug = episode["slug"]
     files = [f for f in (X / "picks" / f"{slug}.yaml", X / "picks" / f"{slug}-news.yaml") if f.exists()]
+    # Chrome also drops dated batches: picks/chrome-YYYY-MM-DD/<slug>.yaml, <slug>-2.yaml ... (duplicates are skipped below)
+    files += sorted(f for f in (X / "picks").glob(f"chrome-*/{slug}*.yaml")
+                    if re.fullmatch(rf"{re.escape(slug)}(-\d+|-news)?", f.stem))
     if not files:
         raise SystemExit(f"no picks/{slug}.yaml or picks/{slug}-news.yaml yet")
     picks = [p for f in files for p in (yaml.safe_load(f.read_text()) or [])]
