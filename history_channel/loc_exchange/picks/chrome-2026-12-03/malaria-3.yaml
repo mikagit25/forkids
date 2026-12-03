@@ -1,0 +1,442 @@
+# Chrome session 3.12 (4) - Wellcome (pdm / cc-by / cc-0), new ids only
+
+- scene: cold-open
+  source: wellcome
+  id: "V0030420"
+  image: "https://iiif.wellcomecollection.org/image/V0030420/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/n6m3s8m3"
+  rights: "Public Domain Mark"
+  title: "A mosquito-proof water barrel with a tap; residents in the background. Photograph, 19"
+  date: "1900-1920"
+
+- scene: cold-open
+  source: wellcome
+  id: "V0030418"
+  image: "https://iiif.wellcomecollection.org/image/V0030418/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zwzpy82p"
+  rights: "Public Domain Mark"
+  title: "Mosquito breeding ground in a hole in a tree trunk: museum exhibit. Photograph, 1900/"
+  date: "1900-1930"
+
+- scene: cold-open
+  source: wellcome
+  id: "V0020946"
+  image: "https://iiif.wellcomecollection.org/image/V0020946/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/gb5hruup"
+  rights: "Public Domain Mark"
+  title: "Two slender biting insects (mosquitos). Coloured etching by R. P. Nodder."
+  date: ""
+
+- scene: cold-open
+  source: wellcome
+  id: "L0011684"
+  image: "https://iiif.wellcomecollection.org/image/L0011684/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/gksxyk3q"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Cartoon showing effects of sleeping below a mosquito net."
+  date: ""
+
+- scene: ancient
+  source: wellcome
+  id: "V0002785"
+  image: "https://iiif.wellcomecollection.org/image/V0002785/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/fapg2tur"
+  rights: "Public Domain Mark"
+  title: "Hippocrates. Line engraving."
+  date: ""
+
+- scene: ancient
+  source: wellcome
+  id: "V0002786"
+  image: "https://iiif.wellcomecollection.org/image/V0002786/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/uhdx4jrn"
+  rights: "Public Domain Mark"
+  title: "Hippocrates. Lithograph by J. Llanta, 1835."
+  date: "1835"
+
+- scene: ancient
+  source: wellcome
+  id: "L0027045"
+  image: "https://iiif.wellcomecollection.org/image/L0027045/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cu7umr9f"
+  rights: "Public Domain Mark"
+  title: "Hippocrates, Opera quae extant, 1588"
+  date: ""
+
+- scene: ancient
+  source: wellcome
+  id: "V0002789"
+  image: "https://iiif.wellcomecollection.org/image/V0002789/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/c26b38uu"
+  rights: "Public Domain Mark"
+  title: "Hippocrates. Line engraving by P. Aubry II."
+  date: "1600-1699"
+
+- scene: ancient
+  source: wellcome
+  id: "V0002782"
+  image: "https://iiif.wellcomecollection.org/image/V0002782/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/xkd28ffk"
+  rights: "Public Domain Mark"
+  title: "Hippocrates. Stipple engraving by M. Bovi, 1796, after A. Day."
+  date: ""
+
+- scene: ancient
+  source: wellcome
+  id: "L0015831"
+  image: "https://iiif.wellcomecollection.org/image/L0015831/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cg8jpw9e"
+  rights: "Public Domain Mark"
+  title: "Title page from Littre (ed), Oeuvres d'Hippocrate, 1839."
+  date: ""
+
+- scene: ancient
+  source: wellcome
+  id: "L0019898"
+  image: "https://iiif.wellcomecollection.org/image/L0019898/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/vwddf6h8"
+  rights: "Public Domain Mark"
+  title: "Portrait medallion of Hippocrates from Fulvius, Imagines et Elogia Vivorum Illustrium"
+  date: ""
+
+- scene: bad-air
+  source: wellcome
+  id: "V0050113"
+  image: "https://iiif.wellcomecollection.org/image/V0050113/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zxvm9f56"
+  rights: "Public Domain Mark"
+  title: "A valley with the convent of San Cosimato, near Vicovaro, Lazio. Drawing attributed t"
+  date: "[between 178"
+
+- scene: bad-air
+  source: wellcome
+  id: "V0050112"
+  image: "https://iiif.wellcomecollection.org/image/V0050112/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zx5zqraj"
+  rights: "Public Domain Mark"
+  title: "A valley with the convent of San Cosimato, near Vicovaro, Lazio. Etching and engravin"
+  date: "[between 178"
+
+- scene: bad-air
+  source: wellcome
+  id: "V0042437"
+  image: "https://iiif.wellcomecollection.org/image/V0042437/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/utdewynm"
+  rights: "Public Domain Mark"
+  title: "Roman ruins in a landscape being admired by two young women and a man holding a book."
+  date: ""
+
+- scene: bad-air
+  source: wellcome
+  id: "V0041027"
+  image: "https://iiif.wellcomecollection.org/image/V0041027/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/xgkx8pjx"
+  rights: "Public Domain Mark"
+  title: "Two men securing a large block of stone on a cart drawn by four buffalo. Etching by A"
+  date: "1800-1899"
+
+- scene: bark
+  source: wellcome
+  id: "V0044031EL"
+  image: "https://iiif.wellcomecollection.org/image/V0044031EL/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/j5zk9bfn"
+  rights: "Public Domain Mark"
+  title: "Cinchona plant (Cinchona lancifolia): flowering and fruiting stem. Lithograph, c. 188"
+  date: "[1883]"
+
+- scene: bark
+  source: wellcome
+  id: "V0044302EL"
+  image: "https://iiif.wellcomecollection.org/image/V0044302EL/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/nc74ktyy"
+  rights: "Public Domain Mark"
+  title: "Cinchona plant (Cinchona caribbaea): flowering and fruiting branch. Coloured etching "
+  date: "24 July 1801"
+
+- scene: bark
+  source: wellcome
+  id: "V0030272"
+  image: "https://iiif.wellcomecollection.org/image/V0030272/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/yfsfs9d5"
+  rights: "Public Domain Mark"
+  title: "A cinchona (used to produce the anti-malarial drug quinine) exploration camp in an In"
+  date: "1905-1920"
+
+- scene: bark
+  source: wellcome
+  id: "L0016711"
+  image: "https://iiif.wellcomecollection.org/image/L0016711/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/d442mcpe"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Episodes in the history of cinchona 3: Cardinal de Lugo orders the use of cinchona in"
+  date: ""
+
+- scene: bark
+  source: wellcome
+  id: "V0048079"
+  image: "https://iiif.wellcomecollection.org/image/V0048079/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/kw9x994v"
+  rights: "Public Domain Mark"
+  title: "Episodes in the history of cinchona 1: the count of Chinchn receives the febrifuge fr"
+  date: ""
+
+- scene: bark
+  source: wellcome
+  id: "V0030283"
+  image: "https://iiif.wellcomecollection.org/image/V0030283/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/u3vcd8uy"
+  rights: "Public Domain Mark"
+  title: "Sowing cinchona seeds in a nursery bed, Munsong plantation."
+  date: "1905-1920"
+
+- scene: quinine
+  source: wellcome
+  id: "L0031626"
+  image: "https://iiif.wellcomecollection.org/image/L0031626/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/h9dz64et"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "LABEL: Orange Quinine Wine. Prepared accord"
+  date: ""
+
+- scene: quinine
+  source: wellcome
+  id: "L0015046"
+  image: "https://iiif.wellcomecollection.org/image/L0015046/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/pcqph2fr"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Handbill: advertisement for the Quinine Tonic Cup."
+  date: ""
+
+- scene: quinine
+  source: wellcome
+  id: "L0063770"
+  image: "https://iiif.wellcomecollection.org/image/L0063770/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/s4m7sfr9"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "A woman riding a horse uses a bottle of China-Rossi tonic as a whip. Colour lithograp"
+  date: "[between 190"
+
+- scene: quinine
+  source: wellcome
+  id: "L0030506"
+  image: "https://iiif.wellcomecollection.org/image/L0030506/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/vpnkbxnm"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Showcard advertising Merital quinine compound tablets."
+  date: ""
+
+- scene: quinine
+  source: wellcome
+  id: "L0011627"
+  image: "https://iiif.wellcomecollection.org/image/L0011627/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/t8gzzgpg"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Record card showing patient's doses of quinine."
+  date: ""
+
+- scene: empire
+  source: wellcome
+  id: "L0041239"
+  image: "https://iiif.wellcomecollection.org/image/L0041239/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/a248hsmb"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Tabloid First Aid Box: Burroughs Wellcome and Company product"
+  date: ""
+
+- scene: manson
+  source: wellcome
+  id: "V0026809"
+  image: "https://iiif.wellcomecollection.org/image/V0026809/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/gpvf5hqj"
+  rights: "Public Domain Mark"
+  title: "Sir Patrick Manson. Photograph."
+  date: ""
+
+- scene: manson
+  source: wellcome
+  id: "L0027819"
+  image: "https://iiif.wellcomecollection.org/image/L0027819/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/yera6gvb"
+  rights: "Public Domain Mark"
+  title: "Dr Patrick Manson's Malaria Chart from the British Medical Journal, 1 December 1894."
+  date: ""
+
+- scene: manson
+  source: wellcome
+  id: "L0011942"
+  image: "https://iiif.wellcomecollection.org/image/L0011942/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cgjt87bh"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Portrait of Sir Ronald Ross at his desk"
+  date: ""
+
+- scene: manson
+  source: wellcome
+  id: "L0027602"
+  image: "https://iiif.wellcomecollection.org/image/L0027602/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cg9fnnjn"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Map of area around Kalhutti, R. Ross."
+  date: ""
+
+- scene: manson
+  source: wellcome
+  id: "V0027104"
+  image: "https://iiif.wellcomecollection.org/image/V0027104/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/frt44sak"
+  rights: "Public Domain Mark"
+  title: "Sir Ronald Ross. Photograph by Grove, Son & Boulton after Janko Bragovitch, 1926."
+  date: ""
+
+- scene: grassi
+  source: wellcome
+  id: "V0026474"
+  image: "https://iiif.wellcomecollection.org/image/V0026474/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/wp7at5tj"
+  rights: "Public Domain Mark"
+  title: "Giovanni Battista Grassi. Photograph."
+  date: ""
+
+- scene: grassi
+  source: wellcome
+  id: "V0027740"
+  image: "https://iiif.wellcomecollection.org/image/V0027740/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/twazcaju"
+  rights: "Public Domain Mark"
+  title: "Giovanni Battista Grassi. Photograph, 1925."
+  date: ""
+
+- scene: grassi
+  source: wellcome
+  id: "V0030252"
+  image: "https://iiif.wellcomecollection.org/image/V0030252/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/qgxk59en"
+  rights: "Public Domain Mark"
+  title: "Nettuno, Italy: a long, narrow drain (to aid mosquito control) in a field. Photograph"
+  date: "1918-1937"
+
+- scene: grassi
+  source: wellcome
+  id: "V0030249"
+  image: "https://iiif.wellcomecollection.org/image/V0030249/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/eg6xec7d"
+  rights: "Public Domain Mark"
+  title: "Nettuno, Italy: an earthenware drain (to aid mosquito control) leading to a muddy poo"
+  date: "1918-1937"
+
+- scene: grassi
+  source: wellcome
+  id: "V0030248"
+  image: "https://iiif.wellcomecollection.org/image/V0030248/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mqpx9xqp"
+  rights: "Public Domain Mark"
+  title: "Nettuno, Italy: a drain made of mortar (to aid mosquito control) leading to a muddy p"
+  date: "1918-1937"
+
+- scene: grassi
+  source: wellcome
+  id: "V0030243"
+  image: "https://iiif.wellcomecollection.org/image/V0030243/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/hgc8zxjd"
+  rights: "Public Domain Mark"
+  title: "The anti-malaria school, Nettuno, Italy: tools used in malaria control. Photograph, 1"
+  date: "1918-1937"
+
+- scene: grassi
+  source: wellcome
+  id: "V0030244ER"
+  image: "https://iiif.wellcomecollection.org/image/V0030244ER/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/bdzznqcb"
+  rights: "Public Domain Mark"
+  title: "The anti-malaria school, Nettuno, Italy: oil cans used in malaria control work. Photo"
+  date: "1918-1937"
+
+- scene: eradication
+  source: wellcome
+  id: "L0074988"
+  image: "https://iiif.wellcomecollection.org/image/L0074988/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/t9a8bgx7"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Malaria eradication : the world united against malaria : 13 paisa postage / Pakistan."
+  date: ""
+
+- scene: artemisinin
+  source: wellcome
+  id: "N0021587"
+  image: "https://iiif.wellcomecollection.org/image/N0021587/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mtq2jxt9"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Artemisia annua (Sweet wormwood)"
+  date: ""
+
+- scene: artemisinin
+  source: wellcome
+  id: "N0021588"
+  image: "https://iiif.wellcomecollection.org/image/N0021588/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/n5th49t7"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Artemisia annua (Sweet wormwood)"
+  date: ""
+
+- scene: artemisinin
+  source: wellcome
+  id: "N0021589"
+  image: "https://iiif.wellcomecollection.org/image/N0021589/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/f2mrfmy6"
+  rights: "CC BY 4.0 (credit: Wellcome Collection)"
+  title: "Artemisia annua (Sweet wormwood)"
+  date: ""
+
+- scene: project-523
+  source: wellcome
+  id: "L0039414"
+  image: "https://iiif.wellcomecollection.org/image/L0039414/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/w9vmr53d"
+  rights: "Public Domain Mark"
+  title: "Ming herbal: (painting): Sweet wormwood"
+  date: ""
+
+- scene: project-523
+  source: wellcome
+  id: "L0039313"
+  image: "https://iiif.wellcomecollection.org/image/L0039313/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/fevczv94"
+  rights: "Public Domain Mark"
+  title: "Chinese woodcut, Famous medical figures: Shen Nong"
+  date: ""
+
+- scene: project-523
+  source: wellcome
+  id: "L0039334"
+  image: "https://iiif.wellcomecollection.org/image/L0039334/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/xubfvsuu"
+  rights: "Public Domain Mark"
+  title: "Chinese Materia medica, C17: Plant drugs, First page"
+  date: ""
+
+- scene: project-523
+  source: wellcome
+  id: "V0018490"
+  image: "https://iiif.wellcomecollection.org/image/V0018490/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ug6zghv8"
+  rights: "Public Domain Mark"
+  title: "Yao Shang, Chinese sage, wearing traditional costume and holding a medicine container"
+  date: "1800-1899"
+
+- scene: project-523
+  source: wellcome
+  id: "L0039983"
+  image: "https://iiif.wellcomecollection.org/image/L0039983/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/exgqkteq"
+  rights: "Public Domain Mark"
+  title: "Drug preparation, C16 Chinese painted book illustration"
+  date: ""
+
+- scene: project-523
+  source: wellcome
+  id: "L0039610"
+  image: "https://iiif.wellcomecollection.org/image/L0039610/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/nrf7jwu9"
+  rights: "Public Domain Mark"
+  title: "C14 Chinese medication chart: Vomiting, coughing etc."
+  date: ""
