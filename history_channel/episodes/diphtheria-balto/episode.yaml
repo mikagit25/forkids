@@ -41,8 +41,11 @@ scenes:
     many families lost all of them. People called it the strangling angel of children.
   candidates: ["diphtheria 18th century", "throat distemper", "Saint Blaise throat blessing", "diphtheria skeleton child watercolour"]
   images:
+    - {file: "web:nlm:101420560", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101420560-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101420560-img", rights: "NLM believes this item to be in the public domain", title: "[Edwin Klebs]", date: "1913"}   # LoC via Chrome
+    - {file: "web:nlm:101420559", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101420559-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101420559-img", rights: "NLM believes this item to be in the public domain", title: "[Edwin Klebs]", date: "Berlin-Charlottenburg. : Adolf"}   # LoC via Chrome
     - {file: "web:wellcome:V0048930", image: "https://iiif.wellcomecollection.org/image/V0048930/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/j9pz7k87", rights: "Public Domain Mark (public domain)", title: "Saint Blaise blessing a baby with a dangerous throat disease (such as diphtheria), line engraving", date: "18th c.", note: "old throat-disease protection"}   # LoC via Chrome
     - {file: "web:nlm:101425218", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101425218-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101425218-img", rights: "NLM believes this item to be in the public domain", title: "[Map of deaths from diphtheria, City of New York]", date: "19th c."}   # LoC via Chrome
+    - {file: "web:wellcome:V0048931", image: "https://iiif.wellcomecollection.org/image/V0048931/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/jcn9pg8j", rights: "Public Domain Mark", title: "Saint Blaise blessing a baby with a dangerous throat disease (such as diphtheria", date: "[between 160"}   # LoC via Chrome
 - id: membrane
   title: The Leather in the Throat
   narration: >
@@ -56,6 +59,14 @@ scenes:
     - {file: "web:wellcome:V0010311ER", image: "https://iiif.wellcomecollection.org/image/V0010311ER/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/q6f6wpty", rights: "Public Domain Mark (public domain)", title: "Dissections of a diseased pharynx, larynx and tracheae (chromolithograph, W. Gummelt)", date: "ca. 1897", note: "the membrane that chokes"}   # LoC via Chrome
     - {file: "web:nlm:101421865", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101421865-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101421865-img", rights: "NLM believes this item to be in the public domain", title: "F. Loeffler (portrait, Berlin-Charlottenburg)"}   # LoC via Chrome
     - {file: "web:nlm:101421871", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101421871-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101421871-img", rights: "NLM believes this item to be in the public domain", title: "[Friedrich Loeffler] (portrait)"}   # LoC via Chrome
+    - {file: "web:wellcome:L0002869EA", image: "https://iiif.wellcomecollection.org/image/L0002869EA/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/ay2c74pg", rights: "CC BY 4.0 (credit: Wellcome Collection)", title: "Medallion on monument to \"Trois Medecins Touraugeaux\""}   # LoC via Chrome
+    - {file: "web:wellcome:V0027108", image: "https://iiif.wellcomecollection.org/image/V0027108/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/j2cmzuu2", rights: "Public Domain Mark", title: "Pierre Paul Emile Roux. Photogravure."}   # LoC via Chrome
+    - {file: "web:wellcome:V0005124", image: "https://iiif.wellcomecollection.org/image/V0005124/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/jhzzehgg", rights: "Public Domain Mark", title: "Pierre Paul mile Roux. Lithograph by J. Veber."}   # LoC via Chrome
+    - {file: "web:wellcome:V0027107", image: "https://iiif.wellcomecollection.org/image/V0027107/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/dscge2nj", rights: "Public Domain Mark", title: "Pierre Paul Emile Roux. Photograph by Pierre Petit."}   # LoC via Chrome
+    - {file: "web:wellcome:L0016609", image: "https://iiif.wellcomecollection.org/image/L0016609/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/kbgedjph", rights: "Public Domain Mark", title: "A. E. J. Yersin, photograph"}   # LoC via Chrome
+    - {file: "web:wellcome:V0027362", image: "https://iiif.wellcomecollection.org/image/V0027362/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/psrj7ktm", rights: "Public Domain Mark", title: "Alexandre Emile Jean Yersin. Photograph by Kaufmann/Fabry, 1933, after P. Besson", date: "1933"}   # LoC via Chrome
+    - {file: "web:wellcome:L0078048", image: "https://iiif.wellcomecollection.org/image/L0078048/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/x2gp7wnb", rights: "Public Domain Mark", title: "Plate XI, Surgical instruments used for laryngotomy and tracheotomy."}   # LoC via Chrome
+    - {file: "web:nlm:101424854", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101424854-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101424854-img", rights: "NLM believes this item to be in the public domain", title: "Joseph O'Dwyer, M.D"}   # LoC via Chrome
 - id: antitoxin
   title: The Serum from Horses
   narration: >
@@ -67,6 +78,7 @@ scenes:
     saviour of children.
   candidates: ["Emil von Behring", "Kitasato Shibasaburo", "antitoxin horse serum", "Paul Ehrlich", "serum institute horses"]
   images:
+    - {file: "web:nlm:101420557", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101420557-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101420557-img", rights: "NLM believes this item to be in the public domain", title: "[Edwin Klebs]", date: "Knigsberg. : Gottheil & Sohn. "}   # LoC via Chrome
     - {file: "web:nlm:101447009", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447009-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447009-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Bottle of diphtheria anti-toxin", note: "the serum Nome needed"}   # LoC via Chrome
     - {file: "curid:66951640"}
     - {file: "curid:58625826"}
@@ -148,6 +160,11 @@ scenes:
     black with frostbite. He warmed the serum by the fire, rested four hours, and went on. Three of his dogs died.
   candidates: ["Alaska dog team winter 1920s", "Tanana River winter", "musher frostbite Alaska", "roadhouse Alaska 1920s"]
   images:
+    - {file: "loc:2016823050", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/28000/28022v.jpg", rights: "National Photo Co. - no known restrictions", title: "U.S. Mail crossing Yukon with mail at Tanana Mission, [Alaska], Oct. 24", date: "[between 1909 and 1940]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016823053", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/28000/28025v.jpg", rights: "National Photo Co. - no known restrictions", title: "U.S. Mail, Tanana, Alaska, mail teams leave for the interior", date: "[between 1909 and 1940]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614640", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01900/01915v.jpg", rights: "No known restrictions on publication", title: "Tanana Club House interior", date: "1916.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2016853727", image: "https://tile.loc.gov/storage-services/service/pnp/hec/06700/06761v.jpg", rights: "Harris & Ewing - no known restrictions", title: "TANANA PADDLE WHEEL BOAT", date: "[ca. 1915]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614855", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02100/02130v.jpg", rights: "No known restrictions on publication", title: "[Tanana building]", date: "[between ca. 1900 and 1916]", note: "v.jpg checked"}   # LoC via Chrome
 - id: relay
   title: The Mail Carriers
   narration: >
@@ -166,6 +183,9 @@ scenes:
     - {file: "loc:99614989", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02264v.jpg", rights: "No known restrictions on publication", title: "Seward and Susitna mail team", date: "[between ca. 1900 an", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2005676025", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s49000/1s49500/1s49514v.jpg", rights: "No known restrictions on publication", title: "Street scene and dog team, Alaska", date: "1926.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2016821815", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/20200/20261v.jpg", rights: "National Photo Co. - no known restrictions", title: "Dog team leaving Anchorage, Alaska; these teams carried $265000 in gold [...]", date: "[between 1909 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614872", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02100/02147v.jpg", rights: "No known restrictions on publication", title: "In front of Haly's Road House, Jim Haly holds a dog", date: "[between ca. 1900 and 1916]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614455", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01700/01730v.jpg", rights: "No known restrictions on publication", title: "Haly's Roadhouse - Jim Haly in foreground", date: "[between ca. 1900 and 1916]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2005680645", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08600/08698v.jpg", rights: "published 1897-1899 - public domain", title: "Scow and dogs", date: "c1897 Dec. 10.", note: "v.jpg checked"}   # LoC via Chrome
 - id: evans
   title: The Portage
   narration: >
@@ -177,7 +197,9 @@ scenes:
     the antitoxin was gone.
   candidates: ["Unalakleet Alaska", "Kaltag Alaska", "Inupiat dog team", "Norton Sound coast winter"]
   images:
+    - {file: "loc:2023636017", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s49000/1s49500/1s49520v.jpg", rights: "No known restrictions on publication", title: "Scene at Nulato, Yukon River, Alaska", date: "1899.", note: "v.jpg checked"}   # LoC via Chrome
     - file: "curid:42092215"
+    - {file: "loc:99614321", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01596v.jpg", rights: "No known restrictions on publication", title: "Eskimo dog team", date: "[between ca. 1900 and ca. 1930]", note: "v.jpg checked"}   # LoC via Chrome
 - id: seppala
   title: Seppala and Togo
   narration: >
@@ -192,6 +214,9 @@ scenes:
     - {file: "loc:99615002", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02400/02484v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Dog team at the Seventh All Alaska Sweepstakes", date: "1914-04-13", note: "sled dogs"}   # LoC via Chrome
     - {file: "curid:93981964"}
     - {file: "loc:2011661548", image: "https://tile.loc.gov/storage-services/service/pnp/ds/01200/01258v.jpg", rights: "No known restrictions on publication (NY World-Telegram & Sun)", title: "Lake Placid, N. Y. Leonhard Seppala winner of the first annual sled dog race held at the Lake Placid Club Seve", date: "1928 January 23.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614325", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01600v.jpg", rights: "No known restrictions on publication", title: "Mr. Bowen and Mr. Delezene with racing sled in an All Alaska Sweepstakes", date: "[between ca. 1900 and 1927]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2025661664", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a00000/1a00000/1a00000/1a00064v.jpg", rights: "published 1908 - public domain", title: "Husky Dog Team, Alaska", date: "[between 1908 and 1928]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614303", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01578v.jpg", rights: "No known restrictions on publication", title: "Dog team", date: "[between ca. 1900 and ca. 1930]", note: "v.jpg checked"}   # LoC via Chrome
 - id: norton-sound
   title: Across the Ice
   narration: >
@@ -203,6 +228,8 @@ scenes:
     the ridges of Little McKinley Mountain and handed the serum on at Golovin.
   candidates: ["Norton Sound ice", "Bering Sea ice Alaska", "Golovin Alaska", "dog team ice storm"]
   images:
+    - {file: "loc:91732318", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c03000/3c03500/3c03517v.jpg", rights: "published before 1929 - public domain", title: "Dog sleds of the Stefansson-Anderson Canadian-Arctic expedition.  Built in Nome, Alaska, 1913", date: "c1913.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614301", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01576v.jpg", rights: "No known restrictions on publication", title: "Dog sled team barking", date: "1920.", note: "v.jpg checked"}   # LoC via Chrome
 - id: kaasen
   title: Balto
   narration: >
@@ -214,6 +241,7 @@ scenes:
     February, he stopped on Front Street in Nome. Not one vial was broken.
   candidates: ["Gunnar Kaasen Balto", "Balto dog 1925", "Nome Front Street winter", "Point Safety Alaska"]
   images:
+    - {file: "loc:99614287", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01562v.jpg", rights: "No known restrictions on publication", title: "McDeuitts road house", date: "1916.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:99614402", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01677v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Front Street covered with snow, Nome", date: "1900s-1910s", note: "Nome winter street"}   # LoC via Chrome
 - id: saved
   title: The Town Was Saved
@@ -252,6 +280,8 @@ scenes:
     way, were almost forgotten. For Edgar Kalland, it was just an everyday occurrence.
   candidates: ["Togo Seppala 1926", "Madison Square Garden 1920s", "Roald Amundsen", "Togo mounted Wasilla"]
   images:
+    - {file: "loc:98519202", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c22000/3c22000/3c22067v.jpg", rights: "published before 1929 - public domain", title: "[Deck of Capt. Amundsen's ship \"GJA,\" Nome, Sep. 1st, 1906]", date: "c1906.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:99614298", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01573v.jpg", rights: "No known restrictions on publication", title: "Puppies which will some day pull dog sleds", date: "[between ca. 1900 and 1923]", note: "v.jpg checked"}   # LoC via Chrome
     # dropped 3.12 (download failed, no large scan): - {file: "loc:98515890", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21500/3c21517v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Roald Amundsen arriving in Nome", date: "c1926", note: "Nome 1926 - the Norwegian connection (Seppala was Norwegian)"}   # LoC via Chrome
 - id: vaccine
   title: The End of the Strangler
@@ -265,6 +295,7 @@ scenes:
   candidates: ["diphtheria immunization 1930s poster", "Schick test", "diphtheria vaccination children 1940s", "toxoid vaccine"]
   images:
     - {file: "web:nlm:101444154", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444154-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444154-img", rights: "NLM believes this item to be in the public domain", title: "Prevent Diphtheria: Give Toxoid To Your Child (Baltimore City Health Dept. poster)"}   # LoC via Chrome
+    - {file: "web:nlm:101443658", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101443658-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101443658-img", rights: "NLM believes this item to be in the public domain", title: "[School Immunization]", date: "[Georgia: Department of Public"}   # LoC via Chrome
 - id: today
   title: The Trail Today
   narration: >

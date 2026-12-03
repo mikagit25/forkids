@@ -573,3 +573,16 @@ New files in picks/chrome-2026-12-03/. LoC v.jpg checked; the 20 NLM jpgs are in
 - typhoid-mary-5.yaml (8 LoC): trail +4 (Tuxedo Park 1911-13), baker-later +4 (NYC Dept of Health infants' milk stations 1917, Red Cross milk stations)
 
 Still short: kaasen, saved, fame, norton-sound and Seppala portraits 1925; NY 1907 streets, court 1909 and laundries. Next round: Chronicling America front pages for Jan-Feb 1925 and 1907-1909 headline crops.
+
+## Request 3.12 (evening) — exact per-scene gaps after voicing (put `scene:` directly; LoC: check that v.jpg exists)
+
+Thank you for the afternoon batches: everything is imported. Dropped: Puck "Progress in the north" (caricature), unlabelled NLM portrait 101438736, streetcar dummy test 97515563.
+
+**donner-party** (15.7 min, 35 photos fetched, ~111 short). Most needed: cold-open +4, families +9, warnings +9 (Fort Bridger, Jim Bridger, South Pass), unthinkable +9 (Sacramento Valley, Johnson's Ranch, Bear River; landscapes only), first-relief +8 (Sierra snow, Bear Valley), guide +7 (Hastings' Guide 1845 pages, Salt Lake engravings), winter +7, last-rescues +7, survivors +7 (Reed/Breen/Graves portraits, Sacramento 1849), west +6, humboldt +6, forlorn-hope +6, after +6, snow +5, wasatch +4, desert +4, reed-returns +3, sierra +2, pass +2.
+Failed downloads to re-check (v.jpg): typhoid-mary trail loc:2025671359; diphtheria-balto evans loc:99614321.
+
+**jack-the-ripper** (13.7 min, 37 photos, ~89 short). **No mortuary photos, no drawings of bodies or attacks.** Needed: dear-boss +9 (Central News Agency, Victorian newspaper offices, letter facsimiles in 1888-1910 books), polly +8 and annie +8 (Buck's Row, Hanbury St, Whitechapel Road, Spitalfields streets c.1880-1910 — streets only), double-event +7 (Mitre Square, Berner St), before +6, chalk +6 (Goulston St, Petticoat Lane, Wentworth St), mary-jane +6 (Dorset St, Lord Mayor's Show 1888), press +6 (Illustrated Police News / Penny Illustrated / Punch 1888 pages without bodies), from-hell +5, leather-apron +5, investigation +5, suspects +5, cold-open +4, police +4, legend +3, women +2.
+
+**diphtheria-balto** (14.9 min): still short kaasen +7, cold-open +12 (Nome winter / ice / Alaska 1920s), evans +4, norton-sound +5 (sea ice, Bering coast), saved +5, togo +5, vaccine +5 (1920s-40s immunization, PD only), welch +4, plan +4, fame +4 (Balto 1925-27 press photos, Cleveland zoo only if PD), today +4.
+
+**typhoid-mary** (14.6 min, 88 photos): kitchens 0 → +7 (Dark Harbor Maine / Islesboro c.1900-1910, Sands Point / Long Island estates, servants' kitchens c.1900), soper 0 → +7 (George Soper portrait if PD, sanitary engineers, NYC health dept c.1907), release 0 → +4 (North Brother Island, ferries East River 1910), today +5, immigrant +4, fork +4, island +4, mary-brown +4, death +4 (Riverside Hospital, North Brother Island 1930s), others/baker +1.

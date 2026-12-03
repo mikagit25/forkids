@@ -69,7 +69,9 @@ scenes:
     Charles Warren, a former army officer, unpopular after police had broken up a demonstration in Trafalgar Square
     the year before, on a day remembered as Bloody Sunday. There were no fingerprints, no photographs of suspects at
     the scene, and no way of telling one person's blood from another's. Detectives relied on witnesses, informers and
-    shoe leather.
+    shoe leather. The City of London, the old square mile next to Whitechapel, had its own separate police force, and
+    before the autumn was over both forces would be hunting the same man. Warren himself would not see the end of it:
+    his resignation was announced on the ninth of November, the same day the last of the five women was found.
   candidates: ["Charles Warren Metropolitan Police commissioner", "Metropolitan Police constable 1880s", "Bloody Sunday Trafalgar Square 1887", "Scotland Yard 1880s"]
   images:
     - file: "curid:110732746"
