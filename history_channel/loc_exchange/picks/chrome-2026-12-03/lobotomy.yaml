@@ -1,0 +1,222 @@
+# lobotomy additions - Chrome session 2026-12-03 (QUEUE request 2.12 late). Wellcome Collection, licence pdm / CC BY only.
+# Not found on Wellcome: Wagner-Jauregg, insulin coma, Metrazol, Sakel, Cerletti, Moniz, Largactil (none PD/CC BY there). ---
+
+- scene: heroic
+  source: wellcome
+  id: L0070534
+  image: "https://iiif.wellcomecollection.org/image/L0070534/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/n76whrxq"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Electroconvulsive therapy machine"
+  date: ""
+  note: "ECT apparatus"
+
+- scene: frontal
+  source: wellcome
+  id: V0008403
+  image: "https://iiif.wellcomecollection.org/image/V0008403/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/zs4acajs"
+  rights: "Public Domain Mark (public domain)"
+  title: "Brain: dissection showing the lateral ventricles and mid-brain. Coloured line engraving by W.H. Lizars"
+  date: "1820-1827"
+  note: "anatomy plate"
+
+- scene: frontal
+  source: wellcome
+  id: V0008404
+  image: "https://iiif.wellcomecollection.org/image/V0008404/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ru7a3vd7"
+  rights: "Public Domain Mark (public domain)"
+  title: "Brain: dissection showing a horizontal section. Coloured line engraving by W.H. Lizars"
+  date: "1820-1827"
+  note: "anatomy plate"
+
+- scene: frontal
+  source: wellcome
+  id: V0008410
+  image: "https://iiif.wellcomecollection.org/image/V0008410/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/fk5bnkpq"
+  rights: "Public Domain Mark (public domain)"
+  title: "Brain: dissection showing the gyri, seen from above (Lizars)"
+  date: "1820-1827"
+  note: "anatomy plate"
+
+- scene: frontal
+  source: wellcome
+  id: V0008412
+  image: "https://iiif.wellcomecollection.org/image/V0008412/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cqtj2a96"
+  rights: "Public Domain Mark (public domain)"
+  title: "Brain: dissection showing a section of the right hemisphere (watercolour after Lizars)"
+  date: "1820-1827"
+  note: "anatomy plate"
+
+- scene: frontal
+  source: wellcome
+  id: V0008397
+  image: "https://iiif.wellcomecollection.org/image/V0008397/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mtjk2745"
+  rights: "Public Domain Mark (public domain)"
+  title: "Brain: cross-section through head and neck, lateral view of the brain (Lizars)"
+  date: "1820-1827"
+  note: "where the frontal lobes sit"
+
+- scene: frontal
+  source: wellcome
+  id: V0008422
+  image: "https://iiif.wellcomecollection.org/image/V0008422/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ty5w8fy9"
+  rights: "Public Domain Mark (public domain)"
+  title: "Cerebrum: view of the mid-brain, including the gyri. Line engraving by Campbell"
+  date: "1800-1830"
+  note: "anatomy plate"
+
+- scene: frontal
+  source: wellcome
+  id: V0009497
+  image: "https://iiif.wellcomecollection.org/image/V0009497/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/mkqa82jn"
+  rights: "Public Domain Mark (public domain)"
+  title: "Two sections of the brain, divided into lobes and faculties (Hollander, 1902)"
+  date: "1902"
+  note: "old ideas of the frontal lobe"
+
+- scene: frontal
+  source: wellcome
+  id: V0009496
+  image: "https://iiif.wellcomecollection.org/image/V0009496/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cxejamjg"
+  rights: "Public Domain Mark (public domain)"
+  title: "The human brain divided according to Bernard Hollander's system (process print)"
+  date: ""
+  note: "old ideas of the brain"
+
+- scene: nobel
+  source: wellcome
+  id: L0002313
+  image: "https://iiif.wellcomecollection.org/image/L0002313/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/hjvbu2f7"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "King of Sweden presents Nobel prizes in Stockholm"
+  date: ""
+  note: "Nobel ceremony (check date - generic ceremony image)"
+
+- scene: nobel
+  source: wellcome
+  id: L0002373
+  image: "https://iiif.wellcomecollection.org/image/L0002373/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cq2eavdm"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Henry Dale: Nobel prize awarded in 1936 (diploma)"
+  date: "1936"
+  note: "what a Nobel diploma looks like (1930s)"
+
+- scene: peak
+  source: wellcome
+  id: L0015466
+  image: "https://iiif.wellcomecollection.org/image/L0015466/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/ghbwhc75"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Ward for men, a mental hospital in Britain"
+  date: ""
+  note: "crowded ward"
+
+- scene: peak
+  source: wellcome
+  id: L0015465
+  image: "https://iiif.wellcomecollection.org/image/L0015465/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/gbdags39"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Ward for women, a mental hospital in Britain"
+  date: ""
+  note: "crowded ward"
+
+- scene: end
+  source: wellcome
+  id: L0015464
+  image: "https://iiif.wellcomecollection.org/image/L0015464/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/cmq642sz"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Infirmary ward for female patients, Prestwich"
+  date: ""
+  note: "ward"
+
+- scene: end
+  source: wellcome
+  id: L0015467
+  image: "https://iiif.wellcomecollection.org/image/L0015467/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/b3q8amnn"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Ward in hospital villa, Heath Asylum, Bexley"
+  date: ""
+  note: "ward"
+
+- scene: end
+  source: wellcome
+  id: L0015469
+  image: "https://iiif.wellcomecollection.org/image/L0015469/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/vmzwqx2u"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Facade of mental hospital, Nottingham"
+  date: ""
+  note: "asylum building"
+
+- scene: end
+  source: wellcome
+  id: L0015470
+  image: "https://iiif.wellcomecollection.org/image/L0015470/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/wujqf4sz"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Aerial view of Horton Road Hospital, Gloucester"
+  date: ""
+  note: "asylum from the air"
+
+- scene: today
+  source: wellcome
+  id: B0010353
+  image: "https://iiif.wellcomecollection.org/image/B0010353/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/yyxj87d4"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Healthy brain, composite of tractography, MRI and artwork"
+  date: ""
+  note: "modern brain imaging"
+
+- scene: today
+  source: wellcome
+  id: B0010370
+  image: "https://iiif.wellcomecollection.org/image/B0010370/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/gqxb3v3s"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Healthy adult human brain viewed face on, tractography"
+  date: ""
+  note: "modern imaging"
+
+- scene: today
+  source: wellcome
+  id: B0010349
+  image: "https://iiif.wellcomecollection.org/image/B0010349/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/qvje92k6"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Healthy adult human brain viewed from above, MRI"
+  date: ""
+  note: "MRI"
+
+- scene: today
+  source: wellcome
+  id: B0008806
+  image: "https://iiif.wellcomecollection.org/image/B0008806/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/wu3pn3zp"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "Brain and blood vessels of a healthy female adult, MRI"
+  date: ""
+  note: "modern angiography (cf. Moniz)"
+
+- scene: today
+  source: wellcome
+  id: B0008397
+  image: "https://iiif.wellcomecollection.org/image/B0008397/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/works/kcx7b5tt"
+  rights: "CC BY 4.0 (Wellcome Collection)"
+  title: "White matter fibres of the uncinate fasciculus (links frontal lobe)"
+  date: ""
+  note: "the fibres lobotomy cut"
