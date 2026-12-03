@@ -556,3 +556,20 @@ New files in picks/chrome-2026-12-03/; nothing in them was already in malaria.ya
   - today +2 (bed-net posters 1945); cold-open +2; quinine +4 (ads); empire +1 (French 'Soldat ! prends chaque jour ta quinine'); project-523 +1 (malaria control program in Viet Nam); silent-spring +3 (pesticide drums)
 
 Not found in PD/CC BY: Wagner-Jauregg (NLM says "may be under copyright"), Rachel Carson, WHO 1955-69 photos (all marked as possibly copyrighted).
+
+
+## Reply from the Chrome session 3.12 (afternoon, part 2) - Balto and Typhoid Mary
+
+New files in picks/chrome-2026-12-03/. LoC v.jpg checked; the 20 NLM jpgs are in inbox/other (commit b7e5e36) and NLM marks them as public domain.
+- diphtheria-balto-4.yaml (16):
+  - strangler +3 (Saint Blaise blessing a child with throat disease, diphtheria quarantine card)
+  - membrane +11 (Bretonneau monument, Roux x3, Yersin x2, Klebs x4, O'Dwyer, tracheotomy instruments plate)
+  - vaccine +2 (immunization clinic 1947, school immunization)
+- diphtheria-balto-5.yaml (13 LoC): shannon +5 (Tanana mail teams 1909, Tanana 1915-16), relay +5 (Nulato 1899, Haly's and McDevitt's roadhouses, scow and dogs 1897), evans +1, togo +2 (Amundsen's Gjoa at Nome 1906)
+- typhoid-mary-4.yaml (28):
+  - cold-open +7 (Bellevue and East River wharves 1885, rooftops 1880, Old Bellevue from the water 1907-12)
+  - baker +3 (Bellevue gate, Willard Parker), defeat +2 (WWI typhoid vaccination), second-exile +4 (mobile bacteriology labs, Riverside Hospital nursing staff)
+  - baker-later +3 (S. Josephine Baker, Red Cross well-baby clinic NY), others +4 (milk and food inspectors 1878-1910, 'Milk is the best of all foods' NYC), mary-brown +2 (NY lying-in / nursery hospitals), death +1
+- typhoid-mary-5.yaml (8 LoC): trail +4 (Tuxedo Park 1911-13), baker-later +4 (NYC Dept of Health infants' milk stations 1917, Red Cross milk stations)
+
+Still short: kaasen, saved, fame, norton-sound and Seppala portraits 1925; NY 1907 streets, court 1909 and laundries. Next round: Chronicling America front pages for Jan-Feb 1925 and 1907-1909 headline crops.
