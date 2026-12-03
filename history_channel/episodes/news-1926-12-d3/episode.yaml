@@ -1,0 +1,750 @@
+title: '100 Years Ago: Poison Christmas, a New Emperor and Two Presidents (Late December 1926)'
+subtitle: What the newspapers said between the 21st and the 31st of December 1926
+slug: news-1926-12-d3
+series: 100-years-ago
+period_start: '1926-12-21'
+language: en
+era:
+- 1895
+- 1930
+visual_context: newspapers December 1926
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 19261221
+  mood: light
+thumbnail:
+  scene: poison
+  big: '1926'
+  small: '100 YEARS AGO: CHRISTMAS'
+tags:
+- 100 years ago
+- '1926'
+- old newspapers
+- Prohibition
+- poisoned alcohol
+- Emperor Hirohito
+- Teapot Dome
+- Ty Cobb
+- Nicaragua
+- Claude Monet
+- Gaudi
+- first crossword
+- Lumiere brothers
+- history
+- Archive Tales
+hashtags:
+- '#100YearsAgo'
+- '#history'
+- '#archives'
+summary: 'What were the newspapers saying between the 21st and the 31st of December 1926? Poisoned Christmas liquor in New
+  York and a government accused of murder, the death of Japan''s Emperor and the start of the Showa era, the Teapot Dome verdict,
+  a country with two presidents, Ty Cobb and Tris Speaker accused, the Pan-American goodwill flight, Monet and Gaudi remembered,
+  a river about to break its levees, the first crossword (1913) and the first paid film show (1895) - with the original magazine
+  pages.
+
+  '
+references:
+- The Literary Digest, 25 December 1926, 1, 8 and 15 January 1927 (Internet Archive)
+- 'Wikipedia: Prohibition in the United States; Teapot Dome scandal; Albert B. Fall; Emperor Taisho; Hirohito; United States
+  occupation of Nicaragua; Ty Cobb; Tris Speaker; Pan American Goodwill Flight; Claude Monet; Antoni Gaudi; Sagrada Familia;
+  Great Mississippi Flood of 1927; Crossword; Arthur Wynne; Auguste and Louis Lumiere; John Logie Baird; Robert H. Goddard;
+  Gertrude Ederle; Rudolph Valentino; Winnie-the-Pooh; Harry Houdini'
+scenes:
+- id: cold-open
+  montage: true
+  narration: 'Christmas 1926. In New York, poisoned liquor kills more than twenty people, and the newspapers accuse the government
+    itself. In Tokyo, an emperor dies on Christmas morning, and his son begins a reign that will last sixty two years. American
+    sailors land in Nicaragua, two of the greatest names in baseball are accused of fixing a game, and a river in the South
+    is rising. This is what the papers told their readers in the last days of 1926, one hundred years ago.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-15_92_3-3a
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n3.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n3/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: New York American, two days after Christmas, reproduced in, The Literary Digest, 15 January 1927
+    date: '1927-01-15'
+    crop:
+    - 0
+    - 0
+    - 1
+    - 0.2
+  - file: web:ia:literary-digest_1926-12-25_91_13-0
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n0/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1927-01-08_92_2-8b
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n8.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n8/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The new order in Japan, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+    crop:
+    - 0.62
+    - 0.12
+    - 1
+    - 0.5
+- id: christmas
+  chapter: I. A Christmas Tree for Fifty Cents
+  narration: 'The Literary Digest of the twenty fifth of December 1926 had Christmas on its cover and Christmas trees in its
+    science pages. Foresters were worried about the young trees cut along the roads every December, and some towns had bought
+    a thousand trees at a time to decorate their streets, only to burn them after the holidays. The magazine''s advice was
+    to plant your own. A good spruce or fir cost between a dollar fifty and five dollars in the South and the Middle West,
+    and a scrub pine from fifty cents to a dollar. A grower who planted five thousand trees to an acre could sell them in
+    five to seven years. The same page showed trees being gathered in German forests for export to England, a symbol, the
+    caption said, of peace and good will, eight years after the war. And from Tokyo came a photograph of children singing
+    carols around a Christmas tree in the Ginza church. The cartoonists did their part too, with Santa Claus, empty pocketbooks,
+    and the same present as last year.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1926-12-25_91_13-14
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n14.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n14/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: For safe and sane Christmas-trees, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1926-12-25_91_13-15a
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n15.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n15/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Germany again sending Christmas-trees to England, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+    crop:
+    - 0
+    - 0.02
+    - 1
+    - 0.33
+  - file: web:ia:literary-digest_1926-12-25_91_13-14a
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n14.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n14/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The Christmas-tree in the land of cherry-blossoms, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+    crop:
+    - 0.3
+    - 0.4
+    - 0.72
+    - 0.82
+  - file: web:ia:literary-digest_1926-12-25_91_13-8
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n8.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n8/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Merry Christmas thoughts from the cartoonists, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1926-12-25_91_13-15
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n15.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n15/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Christmas-trees, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+- id: poison
+  chapter: II. Poison Christmas
+  narration: 'But for many families, Christmas 1926 ended in tragedy. The sale of alcohol had been banned in the United States
+    for almost seven years. Industrial alcohol, made for factories, was still legal, but by law it had to be denatured: mixed
+    with chemicals, among them wood alcohol, to make it undrinkable. Bootleggers stole millions of gallons of it, tried to
+    clean it, and sold it as whisky and gin. Over the Christmas holidays in New York, people began to die. Two days after
+    Christmas, the New York American ran the headline: Poison Christmas liquor kills eleven. By the twenty seventh of December,
+    the known death toll in the city had reached twenty three. The papers were furious, and not only with the bootleggers.
+    The government, they said, knew that its alcohol would be drunk. The Chicago Tribune wrote that no government would put
+    rat poison on a cheese sandwich to catch a mail robber. The New York World called it the most loathsome by-product of
+    Prohibition. The drys answered that the government had warned the public, and that anyone who drank bootleg liquor did
+    so at their own risk. And a new formula that came into force on the first of January actually doubled the wood alcohol,
+    from two to four percent. On the thirtieth of December, the Secretary of the Treasury, Andrew Mellon, said that the government
+    did not want to poison its citizens, and was looking for a denaturant that would taste horrible without being deadly.
+    Prohibition lasted until December 1933.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-15_92_3-3
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n3.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n3/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Suicide or murder?'', The Literary Digest, 15 January 1927'
+    date: '1927-01-15'
+  - file: web:ia:literary-digest_1927-01-15_92_3-3b
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n3.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n3/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Poison Christmas liquor kills eleven - New York American, The Literary Digest, 15 January 1927
+    date: '1927-01-15'
+    crop:
+    - 0
+    - 0
+    - 1
+    - 0.2
+  - file: web:ia:literary-digest_1927-01-08_92_2-64
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n64.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n64/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events: the death toll from poisonous holiday liquor, The Literary Digest, 8 January 1927'
+    date: '1927-01-08'
+  - file: web:ia:literary-digest_1926-12-25_91_13-5
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n5.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n5/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: What we may learn from Ontario, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1927-01-15_92_3-77
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n77.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n77/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events: Mellon on poisoned alcohol, The Literary Digest, 15 January 1927'
+    date: '1927-01-15'
+  - file: web:ia:literary-digest_1927-01-15_92_3-4
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Suicide or murder? (continued), The Literary Digest, 15 January 1927
+    date: '1927-01-15'
+- id: teapot
+  chapter: III. Acquitted, But Not Vindicated
+  narration: 'The biggest political story of the month was a verdict. Albert Fall, the former Secretary of the Interior, and
+    Edward Doheny, an oil millionaire, had been tried for conspiracy. In 1922, Fall had leased the navy''s oil reserve at
+    Elk Hills in California to Doheny''s company, without competitive bidding. Not long before, Doheny had sent Fall one hundred
+    thousand dollars in cash, carried by his son in a little black bag. Doheny said it was a loan to an old friend. On the
+    sixteenth of December 1926, a jury in Washington found both men not guilty. The Digest summed up the reaction of the press
+    in four words: acquitted, but not vindicated. A former Secretary of the Navy said the real thing he wanted to say would
+    have to be printed on asbestos. The story was not over. In 1929, Albert Fall was convicted of accepting a bribe, and became
+    the first member of a president''s cabinet to go to prison for crimes committed in office. A year later, Edward Doheny
+    was acquitted of giving the very same bribe.
+
+    '
+  candidates:
+  - Albert B. Fall 1920s
+  - Edward L. Doheny
+  - Teapot Dome cartoon 1924
+  images:
+  - file: web:ia:literary-digest_1926-12-25_91_13-2
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n2/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Fall and Doheny acquitted, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1926-12-25_91_13-3
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n3.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n3/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Our bulwark and our shield'' - Harding in the Brooklyn Eagle, The Literary Digest, 25 December 1926'
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1926-12-25_91_13-2a
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n2/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Not guilty'' of conspiracy, The Literary Digest, 25 December 1926'
+    date: '1926-12-25'
+    crop:
+    - 0.3
+    - 0.35
+    - 0.72
+    - 0.75
+- id: mikado
+  chapter: IV. The Last of the Old Mikados
+  narration: 'On Christmas Day 1926, early in the morning, the Emperor Yoshihito of Japan died, at forty seven. He had been
+    ill for years, and since 1921 his eldest son, Hirohito, had ruled as regent. The Digest called Yoshihito the last of the
+    Mikados of his kind, and described his son as a man of the modern type, who played tennis and golf and had toured the
+    world. Hirohito became the one hundred and twenty fourth emperor of Japan. His reign was given the name Showa, which means
+    enlightened peace. Readers learned the customs of the court: a year of mourning, the coffin lying in state beside the
+    sword, the mirror and the jewel, the three sacred treasures, and a funeral procession lit by hundreds of torches. Three
+    days after Christmas, the new emperor''s brother, Prince Chichibu, arrived in New York on his way home from England. The
+    Showa era would last sixty two years, until 1989, and it would include the war in the Pacific. No one could see that in
+    December 1926.
+
+    '
+  candidates:
+  - Emperor Taisho portrait
+  - Hirohito 1926
+  - Tokyo 1920s street
+  - Imperial Palace Tokyo 1920s
+  images:
+  - file: web:ia:literary-digest_1927-01-08_92_2-8
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n8.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n8/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The last of the old Mikados, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+  - file: web:ia:literary-digest_1927-01-08_92_2-8a
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n8.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n8/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The old order in Japan - Yoshihito, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+    crop:
+    - 0.03
+    - 0.15
+    - 0.33
+    - 0.5
+  - file: web:ia:literary-digest_1927-01-08_92_2-8b
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n8.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n8/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The new order in Japan - Hirohito, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+    crop:
+    - 0.62
+    - 0.12
+    - 1
+    - 0.5
+- id: nicaragua
+  chapter: V. A Country With Two Presidents
+  narration: 'In Central America, Nicaragua had two presidents. Adolfo Diaz, recognized by Washington, governed from Managua.
+    On the Caribbean coast, the Liberal Juan Bautista Sacasa had declared himself president, and Mexico supported him. On
+    the twenty third of December, the State Department announced that American sailors had landed at Rio Grande Bar to protect
+    American lives and property. The next day, someone tried to assassinate President Diaz; the driver of his carriage was
+    mortally wounded. On Christmas Day, the American admiral at Puerto Cabezas declared the town a neutral zone and ordered
+    Sacasa and his troops to disarm or leave. Not everyone in Washington approved. Senator William Borah, the chairman of
+    the Foreign Relations Committee, warned of an attempt to drag the country into a shameless, cowardly little war with Mexico.
+    American marines would stay in Nicaragua until 1933, fighting a rebel general, Augusto Sandino, who refused to lay down
+    his arms.
+
+    '
+  candidates:
+  - Adolfo Diaz Nicaragua
+  - US Marines Nicaragua 1927
+  - Puerto Cabezas
+  - Managua 1920s
+  images:
+  - file: web:ia:literary-digest_1927-01-01_92_1-10
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n10.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Nicaragua's rival presidents, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-01_92_1-10a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n10.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: A two-president state (map), The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.32
+    - 0.12
+    - 1
+    - 0.62
+  - file: web:ia:literary-digest_1927-01-08_92_2-0a
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: American 'imperialism' in Nicaragua, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+    crop:
+    - 0
+    - 0.1
+    - 1
+    - 0.5
+  - file: web:ia:literary-digest_1927-01-08_92_2-0
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Topics of the Day, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+- id: baseball
+  chapter: VI. The Georgia Peach Accused
+  narration: 'On the twenty first of December, the baseball commissioner, Judge Kenesaw Mountain Landis, made public a scandal.
+    Ty Cobb and Tris Speaker, two of the greatest players in the history of the game, were accused of fixing a match between
+    Detroit and Cleveland, played on the twenty fifth of September 1919. The charge came from a former pitcher, Dutch Leonard,
+    who produced letters about a bet on the game. Both men had quietly left their clubs a few weeks earlier, and now the reason
+    came out. They denied everything. Leonard refused to come and testify, and in January 1927 Landis cleared them both. Cobb
+    went on to play for the Philadelphia Athletics, and Speaker for Washington. When the Baseball Hall of Fame held its first
+    election in 1936, Ty Cobb received more votes than anyone else, more even than Babe Ruth.
+
+    '
+  candidates:
+  - Ty Cobb 1920s
+  - Tris Speaker
+  - Navin Field Detroit
+  - Dunn Field Cleveland 1920s
+  images:
+  - file: web:ia:literary-digest_1927-01-08_92_2-63
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events, 21 December: Cobb and Speaker accused, The Literary Digest, 8 January 1927'
+    date: '1927-01-08'
+- id: flyers
+  chapter: VII. Twenty Thousand Miles
+  narration: 'On the same day, five army planes took off from San Antonio, Texas, on a goodwill flight around the whole of
+    South America, twenty thousand miles. They were amphibians, open cockpit biplanes that could land on water. By the twenty
+    third of December, one of the crews, Captain Ira Eaker and Lieutenant Muir Fairchild, had reached Vera Cruz, and on the
+    twenty seventh the flyers were received by the President of Mexico. The flight took more than four months. Over Buenos
+    Aires, two of the planes collided in the air, and two of the pilots were killed. When the survivors landed in Washington
+    in May 1927, President Coolidge presented them with a new medal, the first Distinguished Flying Crosses ever awarded.
+    Ira Eaker would later command the American Eighth Air Force in the Second World War.
+
+    '
+  candidates:
+  - Pan American Goodwill Flight 1926
+  - Loening OA-1 amphibian
+  - Ira Eaker 1920s
+  - San Antonio 1920s Kelly Field
+  images:
+  - file: web:ia:literary-digest_1927-01-08_92_2-63
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events: the Pan-American flyers, The Literary Digest, 8 January 1927'
+    date: '1927-01-08'
+- id: monet
+  chapter: VIII. The King of the Impressionists
+  narration: 'The arts pages of the new year''s issue said goodbye to Claude Monet, who had died at Giverny on the fifth of
+    December, at the age of eighty six. The Digest pointed out a moral: the painter had led a movement that was once reviled,
+    and he had starved for his ideas, and now he was called old fashioned by the young. Americans, the magazine said proudly,
+    had been among the first to buy the Impressionists. Not everything in the tributes was true. One newspaper told its readers
+    that Monet had been a soldier until he was middle aged. In fact, he had served about a year in Algeria, in his early twenties.
+    His last great work, the huge panels of water lilies he gave to France, was installed in the Orangerie in Paris and opened
+    to the public in May 1927.
+
+    '
+  candidates:
+  - Claude Monet 1920s photograph
+  - Giverny Monet garden 1920s
+  - Monet water lilies Orangerie
+  images:
+  - file: web:ia:literary-digest_1927-01-01_92_1-17
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n17.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n17/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The king of the impressionists gone, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-01_92_1-17a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n17.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n17/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Monet in his atelier, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0
+    - 0.05
+    - 1
+    - 0.35
+- id: gaudi
+  chapter: IX. The World's Most Fantastic City
+  narration: 'The same issues looked at Barcelona, which the Digest called the world''s most fantastic city, because of the
+    work of one architect. The photographs showed a corner apartment house that seemed to move like the sea, turrets like
+    toadstools in the Park Guell, and the unfinished towers of a great church, the Sagrada Familia. Its architect, Antoni
+    Gaudi, had died that summer. On the seventh of June 1926, he was hit by a tram. He was so poorly dressed that at first
+    he was taken for a beggar, and he died three days later. Only one of the church''s towers had been completed. The Sagrada
+    Familia is still being built, and its builders planned to complete its tallest tower in 2026, one hundred years after
+    Gaudi''s death.
+
+    '
+  candidates:
+  - Sagrada Familia 1920s
+  - Casa Mila 1910s
+  - Park Guell 1910s
+  - Antoni Gaudi
+  images:
+  - file: web:ia:literary-digest_1926-12-25_91_13-17
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n17.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n17/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The world's most fantastic city, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1926-12-25_91_13-17a
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n17.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n17/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Barcelona's new cathedral, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+    crop:
+    - 0.3
+    - 0.15
+    - 0.75
+    - 0.62
+  - file: web:ia:literary-digest_1926-12-25_91_13-18a
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n18.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n18/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Turrets in Park Guell, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+    crop:
+    - 0.55
+    - 0.05
+    - 1
+    - 0.45
+  - file: web:ia:literary-digest_1926-12-25_91_13-18b
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n18.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n18/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: A corner apartment house in Barcelona, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+    crop:
+    - 0
+    - 0.6
+    - 0.5
+    - 0.95
+- id: river
+  chapter: X. When the Father of Waters Spills Over
+  narration: 'The Digest of the twenty fifth of December also explained how Americans fought floods on the Mississippi, the
+    Father of Waters. Engineers raised the levees, the earth walls along its banks, and in high water whole crews worked under
+    army discipline to stop the leaks with sandbags and barges. Two days after Christmas came news of floods in the lowlands
+    of Kentucky, Tennessee, Arkansas, Mississippi and Alabama, with six dead. It was a warning. In the spring of 1927, the
+    river broke through the levees in well over a hundred places. It became the most destructive river flood in American history,
+    and it drove hundreds of thousands of people from their homes.
+
+    '
+  candidates:
+  - Mississippi levee 1920s
+  - Mississippi river flood 1927
+  - levee sandbags flood 1920s
+  - steamboat Mississippi 1920s
+  images:
+  - file: web:ia:literary-digest_1926-12-25_91_13-24
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n24.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n24/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: When the 'Father of Waters' spills over, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+  - file: web:ia:literary-digest_1926-12-25_91_13-24a
+    image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n24.jpg
+    page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n24/mode/1up
+    rights: Public domain (published 1926, US)
+    credit: The Literary Digest, via Internet Archive
+    title: When the levee gives way, The Literary Digest, 25 December 1926
+    date: '1926-12-25'
+    crop:
+    - 0
+    - 0.03
+    - 1
+    - 0.33
+- id: science
+  chapter: XI. A Machine That Writes the Story of Your Heart
+  narration: 'In science, the Digest reported on the inventions of the Bell Telephone Laboratories. One photograph showed
+    a Harvard doctor, Richard Cabot, using an electrical stethoscope connected to a recorder, a machine that writes the story
+    of your heart. Another device, the audiometer, could test the hearing of a whole classroom at once: the children listened
+    to a phonograph through telephone receivers and wrote down what they heard. Many children who seemed dull, the engineers
+    said, simply could not hear their teacher. And there was a hint of something bigger. Every weekend for months, the engineers
+    had been holding experimental telephone conversations between New York and London, by radio. Another article compared
+    the efficiency of lamps. Of the energy in the coal burned at a power station, only about half of one percent came out
+    of an electric bulb as light. A firefly, the scientists said, gives out nothing but visible light.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-01_92_1-35
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n35.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n35/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Improvements in the telephone, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-01_92_1-35a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n35.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n35/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: A machine that writes the story of your heart, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.3
+    - 0.25
+    - 0.75
+    - 0.6
+  - file: web:ia:literary-digest_1927-01-01_92_1-14a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n14.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n14/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The smallest lamps in the world, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0
+    - 0.05
+    - 1
+    - 0.37
+  - file: web:ia:literary-digest_1927-01-01_92_1-42
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n42.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n42/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The artificial larynx, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-01_92_1-14
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n14.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n14/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Science and Invention, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+- id: crossword
+  chapter: XII. Fun
+  narration: 'Some December anniversaries were still young in 1926. On the twenty first of December 1913, the New York World
+    printed a new puzzle in its Sunday supplement, Fun. Its author, Arthur Wynne, an editor born in Liverpool, called it a
+    word cross. It was shaped like a diamond, and the first clue was: what bargain hunters enjoy. Within ten years the crossword
+    had become a craze. In 1924 a young publishing house, Simon and Schuster, began with a book of crosswords, and it was
+    a best seller. The New York Times called the fashion a sinful waste of time, and only printed its own crossword in 1942.
+
+    '
+  candidates:
+  - first crossword puzzle 1913 New York World Fun
+  - crossword craze 1924
+  - Arthur Wynne crossword
+  images:
+  - query: first crossword puzzle New York World 1913
+    count: 1
+  - query: crossword puzzle craze 1924 1925
+    count: 2
+- id: cinema
+  chapter: XIII. Ten Films for One Franc
+  narration: 'And on the twenty eighth of December 1895, in Paris, in a basement room of the Grand Cafe on the Boulevard des
+    Capucines, the brothers Auguste and Louis Lumiere showed moving pictures to a paying audience for the first time. Thirty
+    three people paid one franc each. They saw ten short films, each less than a minute long, beginning with the workers leaving
+    the Lumiere factory in Lyon. There is a famous story that audiences ran from the screen when they saw a train coming towards
+    them. That film was not shown on the first night, and the story is probably a legend. But within a few weeks there were
+    queues in the street.
+
+    '
+  candidates:
+  - Lumiere Cinematographe 1895
+  - Grand Cafe Boulevard des Capucines
+  - Sortie de l'usine Lumiere
+  images:
+  - query: Cinematographe Lumiere poster 1895 1896
+    count: 1
+  - query: Lumiere brothers Auguste Louis portrait
+    count: 1
+  - query: Workers leaving the Lumiere factory 1895 frame
+    count: 1
+  - query: Boulevard des Capucines Paris 1890s
+    count: 1
+- id: year
+  chapter: XIV. The Year That Was
+  narration: 'So what kind of year was 1926? In January, in a room in Soho in London, John Logie Baird showed moving pictures
+    by television to members of the Royal Institution. In March, in a snowy field in Massachusetts, Robert Goddard launched
+    the first rocket powered by liquid fuel. It flew for two and a half seconds. In August, Gertrude Ederle became the first
+    woman to swim the English Channel, two hours faster than any man before her, and the actor Rudolph Valentino died at thirty
+    one, and crowds filled the streets of New York for his funeral. In October, a bear of very little brain appeared in a
+    book called Winnie the Pooh. And on Halloween, Harry Houdini died in Detroit of a burst appendix, a few days after a student
+    had punched him in the stomach. His story is told in another episode on this channel.
+
+    '
+  candidates:
+  - Goddard rocket 1926
+  - Baird televisor 1926
+  - Gertrude Ederle 1926 channel swim
+  - Valentino funeral crowd 1926
+  - Houdini
+  images:
+  - query: Robert Goddard liquid fuel rocket 1926
+    count: 1
+  - query: John Logie Baird television 1926
+    count: 1
+  - query: Gertrude Ederle 1926
+    count: 2
+  - query: Rudolph Valentino funeral 1926
+    count: 1
+  - query: Houdini 1926
+    count: 1
+- id: ads
+  chapter: XV. What Money Could Buy
+  narration: 'And what were people buying? A New York paper cost three cents. Chevrolet promised quality at low cost. Chrysler
+    explained that the numbers in the names of its cars meant miles per hour: the Imperial Eighty could do eighty. An electric
+    range promised that the same wires that lit your home would do all your cooking. And an ointment for colds advertised
+    itself, very reasonably, with the words: don''t neglect a cold.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-01_92_1-22
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n22.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n22/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Chevrolet advertisement, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-01_92_1-28
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n28.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n28/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Chrysler Imperial 80 advertisement, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-08_92_2-64
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n64.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n64/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Campbell's electric fireless cooker range advertisement, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+  - file: web:ia:literary-digest_1927-01-08_92_2-63
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Advertisements, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+  - file: web:ia:literary-digest_1927-01-01_92_1-0
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-15_92_3-0
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 15 January 1927
+    date: '1927-01-15'
+- id: closing
+  chapter: Next Time
+  narration: 'Next time: the first days of 1927. A telephone call across the Atlantic that anyone could make, if they could
+    pay for it. If you enjoyed this look through the old newspapers, subscribe, and come back in ten days for the next one
+    hundred years ago.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-08_92_2-0
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Topics of the Day, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+  - file: web:ia:literary-digest_1927-01-01_92_1-0
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
