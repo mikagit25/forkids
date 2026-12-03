@@ -173,7 +173,7 @@ def main():
     seq = ", ".join(f"{i} {T.FRUITS[f][0] if i == 1 else T.FRUITS[f][1]}" for i, f in enumerate(P.fruits, start=1))
     import yaml
     meta = {
-        "title": f"Number Train 1 to 10 🚂 Count Fruits with Happy Bear • Counting for Toddlers • {round(total / 60)} Minutes"[:100],
+        "title": f"Number Train 1 to 10 🚂 Count Fruits with Happy Bear • Toddler Counting • {round(total / 60)} Minutes",
         "description": DESC.format(seq=seq),
         "tags": ["number train", "counting for kids", "learn to count", "1 to 10", "train for kids", "choo choo train",
                  "toddler learning", "preschool numbers", "counting fruits", "baby sensory", "happy bear kids",

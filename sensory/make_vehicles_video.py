@@ -637,7 +637,7 @@ Subscribe for counting, colours, trains and bedtime videos every week! 🐻💛
 
 #trucksforkids #firetruck #vehiclesfortoddlers #kidsvideo #toddlerlearning #firstwords #happybearkids #schoolbus #digger #beepbeep"""
     import yaml
-    meta = {"title": f"Helper Trucks for Toddlers 🚒 Fire Truck, School Bus, Digger & More • Learn Vehicles • {round(total / 60)} Minutes"[:100],
+    meta = {"title": f"Helper Trucks 🚒 Fire Truck, School Bus, Digger & More • Vehicles for Toddlers • {round(total / 60)} Minutes",
             "description": desc,
             "tags": ["trucks for kids", "vehicles for toddlers", "fire truck", "school bus", "digger", "garbage truck",
                      "ice cream truck", "police car", "ambulance", "learn vehicles", "first words", "happy bear kids",
