@@ -1,0 +1,28 @@
+# Chrome session 3.12 (11) - LoC, v.jpg checked
+
+- scene: dear-boss
+  lccn: "2003669946"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22773v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2003669946/"
+  title: "Fleet Street, London, England"
+  date: "c1901."
+  note: "v.jpg checked"
+
+- scene: dear-boss
+  lccn: "2019639049"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22771v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2019639049/"
+  title: "Fleet Street, London, England"
+  date: "c1896."
+  note: "v.jpg checked"
+
+- scene: dear-boss
+  lccn: "2019639047"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22769v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2019639047/"
+  title: "Fleet St., rich in literary associations: e. past St. Bride's to St. Paul's, London"
+  date: "c1913."
+  note: "v.jpg checked"
