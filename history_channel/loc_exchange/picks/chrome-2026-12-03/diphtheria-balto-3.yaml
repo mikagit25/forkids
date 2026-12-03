@@ -1,0 +1,270 @@
+# Chrome session 3.12 (3). LoC: each v.jpg loaded in the browser before sending.
+
+- scene: nome
+  lccn: "99614397"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01672v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614397/"
+  title: "Bird's eye view of Nome with snow"
+  date: "[between ca. 1900 an"
+  note: "v.jpg checked"
+
+- scene: nome
+  lccn: "99614700"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01900/01975v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614700/"
+  title: "Aerial tramway"
+  date: "[between ca. 1900 an"
+  note: "v.jpg checked"
+
+- scene: nome
+  lccn: "99614624"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01800/01899v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614624/"
+  title: "View of Nome with snow on ground"
+  date: "1916."
+  note: "v.jpg checked"
+
+- scene: nome
+  lccn: "99614376"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01651v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614376/"
+  title: "Mining on beach"
+  date: "[between ca. 1900 an"
+  note: "v.jpg checked"
+
+- scene: nome
+  lccn: "2023636863"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s49000/1s49700/1s49729v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2023636863/"
+  title: "Beach mining, Nome, Alaska"
+  date: "1902."
+  note: "v.jpg checked"
+
+- scene: nome
+  lccn: "2017760251"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03600/8e03688v.jpg"
+  rights: "FSA/OWI - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2017760251/"
+  title: "Nome, Alaska, 1900"
+  date: "1900."
+  note: "v.jpg checked"
+
+- scene: nome
+  lccn: "99614706"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01900/01981v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614706/"
+  title: "Public school"
+  date: "1912."
+  note: "v.jpg checked"
+
+- scene: telegram
+  lccn: "99614400"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01675v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614400/"
+  title: "Wireless station"
+  date: "1916."
+  note: "v.jpg checked"
+
+- scene: cold-open
+  lccn: "99614958"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02233v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614958/"
+  title: "Awaiting the finish at the Sixth All Alaska Sweepstakes"
+  date: "1913."
+  note: "v.jpg checked"
+
+- scene: cold-open
+  lccn: "99615002"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02400/02484v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99615002/"
+  title: "Dog team at Seventh All Alaska Sweepstakes, April 13, 1914"
+  date: "1914 April 13."
+  note: "v.jpg checked"
+
+- scene: cold-open
+  lccn: "99614323"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01598v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614323/"
+  title: "John Johnson dog team, winners of the Seventh All Alaska Sweepstakes, April 13, 1914"
+  date: "1914 April 13."
+  note: "v.jpg checked"
+
+- scene: relay
+  lccn: "99614302"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01577v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614302/"
+  title: "Dog team carrying mail"
+  date: "[between ca. 1900 an"
+  note: "v.jpg checked"
+
+- scene: relay
+  lccn: "99614329"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01604v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614329/"
+  title: "Erick Johnson with U.S. mail team"
+  date: "[between ca. 1900 an"
+  note: "v.jpg checked"
+
+- scene: relay
+  lccn: "99614989"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02264v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614989/"
+  title: "Seward and Susitna mail team"
+  date: "[between ca. 1900 an"
+  note: "v.jpg checked"
+
+- scene: relay
+  lccn: "2005676025"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s49000/1s49500/1s49514v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005676025/"
+  title: "Street scene and dog team, Alaska"
+  date: "1926."
+  note: "v.jpg checked"
+
+- scene: relay
+  lccn: "2016821815"
+  image: "https://tile.loc.gov/storage-services/service/pnp/npcc/20200/20261v.jpg"
+  rights: "National Photo Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016821815/"
+  title: "Dog team leaving Anchorage, Alaska; these teams carried $265000 in gold [...]"
+  date: "[between 1909 and 19"
+  note: "v.jpg checked"
+
+- scene: seppala
+  lccn: "2011661548"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ds/01200/01258v.jpg"
+  rights: "No known restrictions on publication (NY World-Telegram & Sun)"
+  page_url: "https://www.loc.gov/pictures/item/2011661548/"
+  title: "Lake Placid, N. Y. Leonhard Seppala winner of the first annual sled dog race held at the Lake Placid Club Seve"
+  date: "1928 January 23."
+  note: "v.jpg checked"
+
+- scene: plan
+  lccn: "2016827085"
+  image: "https://tile.loc.gov/storage-services/service/pnp/npcc/00200/00257v.jpg"
+  rights: "National Photo Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016827085/"
+  title: "A St. looking north, Nenana, Alaska"
+  date: "1917."
+  note: "v.jpg checked"
+
+- scene: plan
+  lccn: "2016821822"
+  image: "https://tile.loc.gov/storage-services/service/pnp/npcc/20200/20268v.jpg"
+  rights: "National Photo Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016821822/"
+  title: "A St. looking north, Nenana, Alaska"
+  date: "[between 1909 and 19"
+  note: "v.jpg checked"
+
+- scene: plan
+  lccn: "99614937"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02212v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614937/"
+  title: "Main office of A.E.C."
+  date: "1916."
+  note: "v.jpg checked"
+
+- scene: plan
+  lccn: "99614573"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01800/01848v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/99614573/"
+  title: "Waterfront"
+  date: "1916."
+  note: "v.jpg checked"
+
+- scene: antitoxin
+  source: nlm
+  id: "101408591"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101408591-img"
+  inbox: "inbox/other/nlm-101408591.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101408591-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Emil Adolph von Behring (portrait)"
+  date: ""
+
+- scene: membrane
+  source: nlm
+  id: "101421865"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101421865-img"
+  inbox: "inbox/other/nlm-101421865.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101421865-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "F. Loeffler (portrait, Berlin-Charlottenburg)"
+  date: ""
+
+- scene: membrane
+  source: nlm
+  id: "101421871"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101421871-img"
+  inbox: "inbox/other/nlm-101421871.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101421871-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Friedrich Loeffler] (portrait)"
+  date: ""
+
+- scene: strangler
+  source: nlm
+  id: "101425218"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101425218-img"
+  inbox: "inbox/other/nlm-101425218.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101425218-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Map of deaths from diphtheria, City of New York]"
+  date: "19th c."
+
+- scene: antitoxin
+  source: nlm
+  id: "101435524"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435524-img"
+  inbox: "inbox/other/nlm-101435524.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435524-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[New York - Pasteur Institute] laboratory"
+  date: "1895"
+
+- scene: vaccine
+  source: nlm
+  id: "101444154"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444154-img"
+  inbox: "inbox/other/nlm-101444154.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444154-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Prevent Diphtheria: Give Toxoid To Your Child (Baltimore City Health Dept. poster)"
+  date: ""
+
+- scene: saved
+  source: nlm
+  id: "101447047"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447047-img"
+  inbox: "inbox/other/nlm-101447047.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447047-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Turn-of-the-century packaging for antitetanic serum]"
+  date: ""
+
+- scene: antitoxin
+  source: nlm
+  id: "101447740"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447740-img"
+  inbox: "inbox/other/nlm-101447740.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447740-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "Bottle of diphtheria antitoxin produced by the Hygienic Laboratory"
+  date: "1895"
