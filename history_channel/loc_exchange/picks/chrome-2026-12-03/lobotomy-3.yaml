@@ -1,0 +1,65 @@
+# Chrome session 3.12 (3). LoC: each v.jpg loaded in the browser before sending.
+
+- scene: icepick
+  lccn: "2015631730"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/31600/31655v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2015631730/"
+  title: "The Trans-Allegheny Lunatic Asylum in Weston, West Virginia"
+  date: "2015-05-03."
+  note: "v.jpg checked"
+
+- scene: icepick
+  lccn: "2015631731"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/31600/31656v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2015631731/"
+  title: "The Trans-Allegheny Lunatic Asylum in Weston, West Virginia"
+  date: "2015-05-03."
+  note: "v.jpg checked"
+
+- scene: icepick
+  lccn: "2015631729"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/31600/31654v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2015631729/"
+  title: "The Trans-Allegheny Lunatic Asylum in Weston, West Virginia"
+  date: "2015-05-03."
+  note: "v.jpg checked"
+
+- scene: watts
+  lccn: "2020720073"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61301v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2020720073/"
+  title: "Entrance, Hitchcock Hall, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C."
+  date: "2019-12-04."
+  note: "v.jpg checked"
+
+- scene: watts
+  lccn: "2020720084"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61312v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2020720084/"
+  title: "Gate one, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C."
+  date: "2019-12-04."
+  note: "v.jpg checked"
+
+- scene: watts
+  lccn: "2020720089"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61317v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2020720089/"
+  title: "Greenhouse ruins, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C."
+  date: "2019-12-04."
+  note: "v.jpg checked"
+
+- scene: heroic
+  source: nlm
+  id: "101447508"
+  image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447508-img"
+  inbox: "inbox/other/nlm-101447508.jpg"
+  page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447508-img"
+  rights: "NLM believes this item to be in the public domain"
+  title: "[Nurse monitoring baths - hydrotherapy room, no patients visible]"
+  date: "1950?"
