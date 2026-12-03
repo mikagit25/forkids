@@ -1,0 +1,353 @@
+# galveston-1900 additions - Chrome session 2026-12-03 (QUEUE request 2.12 late). Internet Archive book plates, published 1900.
+# IIIF '$N' = scan file N; page_url n = N-1. Plates checked on a contact sheet; captions read from the plate. Lester plates are printed sideways - rotate 90 deg.
+# EXCLUDED (bodies visible / burial): Lester $43, $65, $66, $67, $107, $109, $185. ---
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p21"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$21/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n20"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Hotel Grand and its environs - Galveston (after the storm)"
+  date: "1900"
+  note: "Lester 1900 plate"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p44"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$44/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n43"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Avenue L and Fifteenth Street - showing destruction done by the hurricane"
+  date: "1900"
+  note: "wreckage"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p63"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$63/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n62"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Post Office Street, showing Harmony Club building and Masonic Temple"
+  date: "1900"
+  note: "ruined street"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p69"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$69/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n68"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Wreckage on the wharf, Pier 20 - Spanish steamer in the background"
+  date: "1900"
+  note: "wharf"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p128"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$128/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n127"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Wreckage near the Galveston Garden Verein, Twenty-seventh Street (caption partly read)"
+  date: "1900"
+  note: "wreckage"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p260"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$260/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n259"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "'Completely destroyed' (plate)"
+  date: "1900"
+  note: "wreckage panorama"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p286"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$286/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n285"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Lucas Terrace (ruins)"
+  date: "1900"
+  note: "the apartment block where most died"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p203"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$203/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n202"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "View of Pier 23, showing vessel overturned by the gale"
+  date: "1900"
+  note: "ships"
+
+- scene: cold-open
+  source: ia
+  id: "greatgalvestondi00lestrich-p282"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$282/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n281"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Tremont Street, looking north from Avenue O 1/2"
+  date: "1900"
+  note: "ruined street"
+
+- scene: island
+  source: ia
+  id: "greatgalvestondi00lestrich-p127"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$127/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n126"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Galveston Court House; Tremont Street showing Tremont Hotel (two photos - crop)"
+  date: "1900"
+  note: "city before / just after"
+
+- scene: night
+  source: ia
+  id: "greatgalvestondi00lestrich-p39"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$39/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n38"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "First Baptist Church, Galveston, after the storm"
+  date: "1900"
+  note: "churches fell in the night"
+
+- scene: night
+  source: ia
+  id: "greatgalvestondi00lestrich-p41"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$41/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n40"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Avenue L and Twenty-sixth Street, showing the Ursuline Convent, the refuge of hundreds of people"
+  date: "1900"
+  note: "refuge on the night"
+
+- scene: night
+  source: ia
+  id: "greatgalvestondi00lestrich-p42"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$42/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n41"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Ruins of the gas works at Thirty-third and Market Streets"
+  date: "1900"
+  note: "the city went dark"
+
+- scene: night
+  source: ia
+  id: "greatgalvestondi00lestrich-p68"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$68/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n67"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Wreck of the Church of the Sacred Heart, the largest in Galveston"
+  date: "1900"
+  note: "wind damage"
+
+- scene: night
+  source: ia
+  id: "greatgalvestondi00lestrich-p70"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$70/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n69"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Scene at Avenue K and Sixteenth Street - house overturned by the wind"
+  date: "1900"
+  note: "houses torn apart"
+
+- scene: night
+  source: ia
+  id: "greatgalvestondi00lestrich-p106"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$106/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n105"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "A residence carried from its foundation by the rush of waters"
+  date: "1900"
+  note: "houses torn apart"
+
+- scene: cline-house
+  source: ia
+  id: "greatgalvestondi00lestrich-p45"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$45/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n44"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Tangled mass of ruins (plate)"
+  date: "1900"
+  note: "wreckage mound - the debris wall like the one that crushed Cline's house"
+
+- scene: cline-house
+  source: ia
+  id: "greatgalvestondi00lestrich-p64"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$64/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n63"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Destruction at Avenue I between Eighteenth and Nineteenth Streets"
+  date: "1900"
+  note: "wreckage"
+
+- scene: cline-house
+  source: ia
+  id: "greatgalvestondi00lestrich-p104"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$104/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n103"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Terrible devastation on Avenue I, between Twelfth and Thirteenth Streets"
+  date: "1900"
+  note: "wreckage"
+
+- scene: cline-house
+  source: ia
+  id: "greatgalvestondi00lestrich-p186"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$186/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n185"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Wrecked residences (two photos - crop)"
+  date: "1900"
+  note: "wreckage"
+
+- scene: orphans
+  source: ia
+  id: "greatgalvestondi00lestrich-p205"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$205/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n204"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Destruction of Galveston Orphans' Home"
+  date: "1900"
+  note: "NB: Galveston Orphans' Home (not St. Mary's Orphan Asylum)"
+
+- scene: orphans
+  source: ia
+  id: "greatgalvestondi00lestrich-p108"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$108/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n107"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "General view along the Galveston beach after the flood"
+  date: "1900"
+  note: "the beach west of town where St. Mary's stood (generic beach - check)"
+
+- scene: train
+  source: ia
+  id: "greatgalvestondi00lestrich-p40"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$40/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n39"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Wreckage of cars of grain - Galveston"
+  date: "1900"
+  note: "railway wreckage"
+
+- scene: message
+  source: ia
+  id: "greatgalvestondi00lestrich-p285"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$285/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n284"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Clara Barton (portrait)"
+  date: "1900"
+  note: "the Red Cross came - Clara Barton, aged 78"
+
+- scene: message
+  source: ia
+  id: "greatgalvestondi00lestrich-p22"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$22/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n21"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Bringing the injured to the hospital for treatment"
+  date: "1900"
+  note: "relief (no bodies)"
+
+- scene: dead
+  source: ia
+  id: "greatgalvestondi00lestrich-p46"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$46/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n45"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Volunteers removing debris on Twenty-first Street, looking south"
+  date: "1900"
+  note: "work gangs clearing debris"
+
+- scene: dead
+  source: ia
+  id: "greatgalvestondi00lestrich-p258"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$258/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n257"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Wreckage at Centre Street, looking north from Avenue O 1/2"
+  date: "1900"
+  note: "debris line"
+
+- scene: night
+  source: ia
+  id: "greatgalvestondi00lestrich-p259"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$259/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n258"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Ruins of public school, Twenty-fifth Street"
+  date: "1900"
+  note: "schools destroyed"
+
+- scene: warnings
+  source: ia
+  id: "greatgalvestondi00lestrich-p283"
+  image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$283/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n282"
+  rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)"
+  title: "Wreck of Fort Crockett"
+  date: "1900"
+  note: "the coastal fort the storm destroyed"
+
+- scene: cuba
+  source: ia
+  id: "recuerdodelahaba00broo-p11"
+  image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$11/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n10"
+  rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)"
+  title: "Hoisting the American flag at Morro Castle, Havana, 1 January 1899 (signal tower and lighthouse)"
+  date: "1900"
+  note: "Havana 1899 - the signal station"
+
+- scene: cuba
+  source: ia
+  id: "recuerdodelahaba00broo-p13"
+  image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$13/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n12"
+  rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)"
+  title: "Plaza de Armas and the Palace, Havana"
+  date: "1900"
+  note: "Havana c.1900"
+
+- scene: cuba
+  source: ia
+  id: "recuerdodelahaba00broo-p17"
+  image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$17/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n16"
+  rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)"
+  title: "The Cathedral, Havana"
+  date: "1900"
+  note: "Havana c.1900"
+
+- scene: cuba
+  source: ia
+  id: "recuerdodelahaba00broo-p21"
+  image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$21/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n20"
+  rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)"
+  title: "Boat landing, Havana harbour"
+  date: "1900"
+  note: "Havana c.1900"
+
+- scene: cuba
+  source: ia
+  id: "recuerdodelahaba00broo-p23"
+  image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$23/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n22"
+  rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)"
+  title: "Parque Central - Hotel Inglaterra and Tacon Theatre, Havana"
+  date: "1900"
+  note: "Havana c.1900"
+
+- scene: cuba
+  source: ia
+  id: "recuerdodelahaba00broo-p25"
+  image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$25/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n24"
+  rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)"
+  title: "The Prado, Havana"
+  date: "1900"
+  note: "Havana c.1900"
