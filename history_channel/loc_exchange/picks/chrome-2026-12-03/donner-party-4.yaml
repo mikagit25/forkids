@@ -1,0 +1,181 @@
+# Chrome session 3.12 (11) - LoC, v.jpg checked; landscapes only
+
+- scene: warnings
+  lccn: "2017688472"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/38500/38580v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2017688472/"
+  title: "Statue of \"mountain man\" Jim Bridger outside Fort Bridger, a Wyoming state historical site in the tiny Uinta County town of the same name in the south"
+  date: "2016-05-24."
+  note: "v.jpg checked"
+
+- scene: warnings
+  lccn: "2017688358"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/38400/38466v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2017688358/"
+  title: "\"Mountain man\" Jim Bridger's trading post and stockade, recreated at Fort Bridger, a Wyoming state historical site in the tiny Uinta County town of th"
+  date: "2016-05-24."
+  note: "v.jpg checked"
+
+- scene: warnings
+  lccn: "2017688089"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/38100/38197v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2017688089/"
+  title: "Covered wagon at Fort Bridger, a Wyoming state historical site in the tiny Uinta County town of the same name in the southwestern corner of that state"
+  date: "2016-05-24."
+  note: "v.jpg checked"
+
+- scene: snow
+  lccn: "2005682945"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00549v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005682945/"
+  title: "Bluff and snow bank in Donner Pass. Western summit, altitude 1,092 feet"
+  date: "[between 1865 and 1869]"
+  note: "v.jpg checked"
+
+- scene: snow
+  lccn: "2005682946"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00550v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005682946/"
+  title: "Melting of a snow bank. Scene on the summits in August"
+  date: "[between 1865 and 1869]"
+  note: "v.jpg checked"
+
+- scene: after
+  lccn: "2013633943"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/23400/23486v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2013633943/"
+  title: "Donner Pass memorial in Truckee, an unincorporated town in Nevada County, California, a few miles north of Lake Tahoe"
+  date: "2012."
+  note: "v.jpg checked"
+
+- scene: after
+  lccn: "2018645591"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s10000/1s10000/1s10800/1s10828v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2018645591/"
+  title: "Donner monument, California"
+  date: "[1926]"
+  note: "v.jpg checked"
+
+- scene: after
+  lccn: "2013633829"
+  image: "https://tile.loc.gov/storage-services/service/pnp/highsm/23300/23372v.jpg"
+  rights: "Carol M. Highsmith Archive - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2013633829/"
+  title: "The Donner Party memorial in Truckee, an unincorporated town in Nevada County, California, a few miles north of Lake Tahoe"
+  date: "2012."
+  note: "v.jpg checked"
+
+- scene: first-relief
+  lccn: "2005682957"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00562v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005682957/"
+  title: "Profile Rock, near the first crossing of the Truckee River"
+  date: "[between 1865 and 1869]"
+  note: "v.jpg checked"
+
+- scene: first-relief
+  lccn: "2005682992"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00598v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005682992/"
+  title: "Looking across Truckee Meadows, toward Sierra Nevada Mountains, near Camp 37"
+  date: "[between 1865 and 1869]"
+  note: "v.jpg checked"
+
+- scene: first-relief
+  lccn: "2005682995"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00601v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005682995/"
+  title: "Below Camp 37, lower canyon of Truckee"
+  date: "[between 1865 and 1869]"
+  note: "v.jpg checked"
+
+- scene: first-relief
+  lccn: "2005683001"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00607v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005683001/"
+  title: "Pleasant Valley, looking east. Lower Canyon of Truckee River"
+  date: "[between 1865 and 1869]"
+  note: "v.jpg checked"
+
+- scene: desert
+  lccn: "2017779721"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b19000/8b19500/8b19527v.jpg"
+  rights: "FSA/OWI - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2017779721/"
+  title: "Sign on road leading to Great Salt Lake Desert. Utah"
+  date: "1940 Mar."
+  note: "v.jpg checked"
+
+- scene: humboldt
+  lccn: "2005683021"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00630v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005683021/"
+  title: "View across river and canyon. From top of Palisades"
+  date: "[between 1865 and 1869]"
+  note: "v.jpg checked"
+
+- scene: wasatch
+  lccn: "2003668250"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56300/56316v.jpg"
+  rights: "published 1869 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2003668250/"
+  title: "Wilhelmina's Pass - distant view of serrated rocks or Devil's Slide, Weber Caon, Utah"
+  date: "[1869]"
+  note: "v.jpg checked"
+
+- scene: wasatch
+  lccn: "2003668252"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g11000/3g11300/3g11393v.jpg"
+  rights: "published before 1929 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2003668252/"
+  title: "Tunnel no. 3 - Weber Caon, Utah"
+  date: "[between 1868 and 1869]"
+  note: "v.jpg checked"
+
+- scene: wasatch
+  lccn: "2003668249"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g11000/3g11300/3g11390v.jpg"
+  rights: "published before 1929 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2003668249/"
+  title: "Thousand Mile Tree - Wilhelmina's Pass"
+  date: "[1869]"
+  note: "v.jpg checked"
+
+- scene: wasatch
+  lccn: "2005686937"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s01000/1s01200/1s01280v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2005686937/"
+  title: "Weber Canyon"
+  date: "[between 1861 and 1870]"
+  note: "v.jpg checked"
+
+- scene: survivors
+  lccn: "2018645832"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s10000/1s10000/1s10500/1s10537v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2018645832/"
+  title: "Inside Sutter's Fort, showing Sutter's rooms and office, Sacramento, Calif."
+  date: "c1926."
+  note: "v.jpg checked"
+
+- scene: survivors
+  lccn: "2018645831"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s10000/1s10000/1s10500/1s10536v.jpg"
+  rights: "No known restrictions on publication"
+  page_url: "https://www.loc.gov/pictures/item/2018645831/"
+  title: "Sutter's Fort. Sacramento, Calif."
+  date: "c1926."
+  note: "v.jpg checked"
