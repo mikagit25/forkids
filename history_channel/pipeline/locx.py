@@ -146,8 +146,8 @@ def import_picks(ep_dir: Path, episode: dict):
     web_have = {r.get("image") for s in data["scenes"] for r in (s.get("images") or []) if str(r.get("file", "")).startswith("web:")}
     seen |= {sig(p) for p in picks if p.get("kind") == "newspaper" or f"loc:{p.get('lccn')}" in have
              or p.get("image") in web_have}
-    seen_f.write_text(json.dumps(sorted(seen), indent=0))
-    if not added:
+    if not added:            # mark as seen only when nothing is pending: a failed insert below must not lose picks
+        seen_f.write_text(json.dumps(sorted(seen), indent=0))
         print("nothing new to add"); [print(f"   skipped {l}: {w}") for l, w in bad]
         return
     # append as flow-style lines at the end of each scene's images: keeps the hand-written yaml as it is

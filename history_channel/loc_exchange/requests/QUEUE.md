@@ -447,3 +447,30 @@ heroic +6, moniz +3, first +4, freeman +5, precision +4, rosemary +1, icepick +1
 Ideas: NIH/NLM photo archives of 1950s psychiatric drugs and wards (PD), NARA 1960s California/state hospitals,
 JFK Library PD photos (1963 Mental Health Act signing, Kennedy family pre-1941), Wellcome (CC BY) for ECT, insulin
 therapy, leucotomes, Thorazine/Largactil packaging, Sainte-Anne hospital; LoC Harris & Ewing / FSA for 1930s-40s Washington.
+
+## Request 3.12 — NEW episode diphtheria-balto (script ready: episodes/diphtheria-balto/episode.yaml, ~15 min, needs ~140 photos, has ~35)
+Thanks for the 2.12 picks — all used (scenes assigned). Rules as always: PD / CC0 / CC BY / "No known restrictions";
+LoC only with a working v.jpg; newspapers only up to 1928 (1925 pages are fine!). No photos of sick or dead children.
+Scenes and what they show (approx. photos still needed):
+| scene | needs | what |
+|---|---|---|
+| cold-open | +6 | Nome winter, dog teams in snow, 1925 headlines (Chronicling America Jan-Feb 1925: "Dog teams race with death") |
+| strangler | +6 | old diphtheria prints, 18th-19th c. children's illness, Spanish/New England 1700s prints, "throat distemper" |
+| membrane | +6 | Bretonneau, Klebs, Loeffler, Roux, Yersin portraits; Pasteur Institute 1890s; laryngeal intubation (O'Dwyer tubes) |
+| antitoxin | +3 | horses bled for serum (serum institutes 1890s-1920s, NLM/Wellcome), Mulford/Parke-Davis antitoxin labs, Paul Ehrlich |
+| nome | +5 | Nome gold rush beach 1900, Front Street, Bering Sea ice, Iditarod trail roadhouses, mail dog sled |
+| welch | +5 | Dr Curtis Welch, Maynard Columbus Hospital, nurses Nome, Nome 1920s winter |
+| telegram | +4 | radio telegraph 1920s, Signal Corps Alaska (WAMCATS), 1918 flu in Alaska (no bodies) |
+| plan | +6 | Alaska Railroad 1920s, Nenana station, Anchorage 1920s, early Alaska biplanes (Ben Eielson 1924), Gov. Scott Bone |
+| shannon | +6 | Tanana River in winter, mail team on river ice, roadhouses (Minto, Tolovana, Manley Hot Springs) |
+| relay | +5 | Athabaskan mushers, Yukon River villages, mail carriers 1920s, Ruby/Galena/Nulato |
+| evans | +6 | Koyukuk/Kaltag/Unalakleet 1900-1930, Inupiat dog teams, Norton Sound coast |
+| seppala | +6 | Leonhard Seppala portraits 1910s-20s, his Siberian huskies, All Alaska Sweepstakes 1914-1917 (Seppala won 1915-17) |
+| norton-sound | +7 | Norton Sound ice, Shaktoolik, Golovin, Bering Sea ice floes, dog team on sea ice |
+| kaasen | +6 | Gunnar Kaasen and Balto 1925 (press photos, PD as published 1925 without renewal - check), Nome Front Street 1925 |
+| saved | +6 | serum cylinder/antitoxin box 1925, Nome children 1920s, Alaska Native villages 1920s, 1925 headlines |
+| fame | +4 | Balto in Los Angeles 1925, Mary Pickford, Coolidge, Central Park statue unveiling Dec 1925, Balto at Cleveland Zoo 1927 |
+| togo | +5 | Togo 1926 tour, Madison Square Garden, Roald Amundsen in Nome 1926 (v.jpg failed for 98515890 — another scan?), Poland Spring kennel |
+| vaccine | +7 | diphtheria immunization posters 1920s-40s (NLM!), Schick test, school vaccination 1930s, Glenny, toxoid |
+| today | +3 | Iditarod (CC BY), Nome today, Seppala Drive / monument |
+Note: Chronicling America front pages Jan 28 – Feb 3, 1925 are probably the best source for kaasen/saved/cold-open (headline crops).

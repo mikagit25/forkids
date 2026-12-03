@@ -1,0 +1,266 @@
+# Status: script v1 (3.12.2026); facts in factcheck.md (sources: private/ba_*.txt, Wikipedia)
+# Tone: warm but exact; children died — no photos of sick or dead children; the throat chromolithograph only once.
+title: "The Serum Run to Nome, 1925: Balto, Togo and the Race Against Diphtheria"
+subtitle: "A frozen town, a dying supply of medicine, and twenty mushers who carried it 674 miles through the Alaskan winter"
+slug: diphtheria-balto
+language: en
+era: [1880, 1935]
+visual_context: "Nome Alaska 1925 dog sled team musher snow diphtheria antitoxin"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1925
+  mood: tense
+thumbnail:
+  scene: kaasen
+  big: "NOME 1925"
+  small: "THE RACE AGAINST DEATH"
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    In January 1925, the only doctor in a small Alaskan town looked into the throat of a sick child and saw a grey
+    membrane that he knew could kill. His medicine had expired. The sea was frozen, the nearest railway was almost
+    seven hundred miles away, and the only aircraft in the territory had been taken apart for the winter. What happened
+    next became one of the most famous races in history. This is the story of the serum run to Nome.
+  candidates: ["Nome Alaska 1925", "dog sled team Alaska 1920s", "Leonhard Seppala dogs", "Balto dog 1925"]
+  images:
+    - {file: "loc:99614955", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02230v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Mid-winter sun, Nome", date: "1916-01", note: "Arctic winter light: why planes could not fly"}   # LoC via Chrome
+- id: strangler
+  title: The Strangling Angel
+  narration: >
+    The disease was called diphtheria, and it was one of the oldest killers of children. Hippocrates described it more
+    than two thousand years ago. In 1613, Spain suffered an epidemic so terrible that the year was remembered as the
+    Year of Strangulations. In 1735 it swept through New England, where in one New Hampshire town almost a third of
+    all children under ten died. Noah Webster later wrote that it was literally the plague among children, and that
+    many families lost all of them. People called it the strangling angel of children.
+  candidates: ["diphtheria 18th century", "throat distemper", "Saint Blaise throat blessing", "diphtheria skeleton child watercolour"]
+  images:
+    - {file: "web:wellcome:V0048930", image: "https://iiif.wellcomecollection.org/image/V0048930/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/j9pz7k87", rights: "Public Domain Mark (public domain)", title: "Saint Blaise blessing a baby with a dangerous throat disease (such as diphtheria), line engraving", date: "18th c.", note: "old throat-disease protection"}   # LoC via Chrome
+- id: membrane
+  title: The Leather in the Throat
+  narration: >
+    The name came from a French doctor, Pierre Bretonneau, who in 1826 called it diphtherite, from the Greek word for
+    leather. That was what doctors saw: a tough grey membrane growing across the throat until the child could no
+    longer breathe. In 1883 Edwin Klebs found the bacterium in that membrane, and a year later Friedrich Loeffler grew
+    it in his laboratory. Loeffler suspected that the bacteria did their damage with a poison. In 1888, at the Pasteur
+    Institute in Paris, Emile Roux and Alexandre Yersin proved it. The killer was a toxin.
+  candidates: ["Pierre Bretonneau", "Friedrich Loeffler", "Emile Roux", "Alexandre Yersin", "diphtheria larynx chromolithograph"]
+  images:
+    - {file: "web:wellcome:V0010311ER", image: "https://iiif.wellcomecollection.org/image/V0010311ER/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/q6f6wpty", rights: "Public Domain Mark (public domain)", title: "Dissections of a diseased pharynx, larynx and tracheae (chromolithograph, W. Gummelt)", date: "ca. 1897", note: "the membrane that chokes"}   # LoC via Chrome
+- id: antitoxin
+  title: The Serum from Horses
+  narration: >
+    In 1890, Emil von Behring and the Japanese scientist Kitasato Shibasaburo injected weakened toxin into
+    guinea pigs, goats and horses. The animals became immune, and the serum from their blood could cure the disease in
+    other animals. They called it antitoxin. By 1894 it was saving children, and horses were kept and immunized to make
+    it. Paul Ehrlich created a standard unit to measure its strength, the first standard ever made for a
+    biological medicine. In 1901, Behring received the very first Nobel Prize in Medicine. He became known as the
+    saviour of children.
+  candidates: ["Emil von Behring", "Kitasato Shibasaburo", "antitoxin horse serum", "Paul Ehrlich", "serum institute horses"]
+  images:
+    - {file: "web:nlm:101447009", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447009-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447009-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Bottle of diphtheria anti-toxin", note: "the serum Nome needed"}   # LoC via Chrome
+    - {file: "curid:66951640"}
+    - {file: "curid:58625826"}
+    - {file: "curid:149173692"}
+    - {file: "curid:36580468"}
+    - {file: "curid:115401221"}
+    - {file: "curid:46397109"}
+- id: nome
+  title: The Town at the Edge of the Ice
+  narration: >
+    Nome lies on the coast of the Bering Sea, just two degrees south of the Arctic Circle. During the gold rush at
+    the turn of the century, twenty thousand people had crowded its beaches. By 1925 it was much smaller, with about
+    fourteen hundred people, but it was still the largest town in northern Alaska. From November to July the sea
+    around it froze, and no ship could reach it. The only link with the outside world in winter was the Iditarod
+    Trail, nearly a thousand miles of snow, and the mail came the way it always had, by dog sled.
+  candidates: ["Nome Alaska 1900", "Nome gold rush beach", "Nome Front Street", "Iditarod trail dog sled mail"]
+  images:
+    - {file: "loc:2017760251", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03600/8e03688v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Nome, Alaska, 1900", date: "1900", note: "gold-rush Nome"}   # LoC via Chrome
+    # dropped 3.12 (thin strip panorama): - {file: "loc:2007661326", image: "https://tile.loc.gov/storage-services/service/pnp/pan/6a00000/6a00400/6a00450v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Nome, Alaska, Oct. 1908 (panorama)", date: "1908-10", note: "Nome"}   # LoC via Chrome
+    - {file: "loc:99614397", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01672v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Bird's eye view of Nome with snow", date: "1900s-1910s", note: "Nome in winter"}   # LoC via Chrome
+    # dropped 3.12 (download failed, no large scan): - {file: "loc:99614597", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38900/3a38917v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Positions of the sun at 10 a.m.-2 p.m. in December, Nome", date: "c1911", note: "short winter days"}   # LoC via Chrome
+- id: welch
+  title: The Only Doctor
+  narration: >
+    Curtis Welch was the only doctor in Nome. With four nurses, he ran the small Maynard Columbus Hospital. That
+    winter he discovered that the hospital's whole supply of diphtheria antitoxin had expired. He ordered more, but the
+    ice closed the port before it came. In December, a few children fell ill with sore throats, and several died. In
+    the middle of January 1925 he finally confirmed diphtheria in a three year old boy. The next day a seven year old
+    girl showed the same signs. Welch gave her some of the old, expired serum. She died a few hours later.
+  candidates: ["Nome hospital 1920s", "Alaska doctor 1925", "nurses 1920s Alaska", "Nome 1925 winter"]
+  images:
+    - {file: "web:nlm:101392845", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101392845-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101392845-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Diphtheria: Keep Out Of This House (San Francisco placard)", date: "191-", note: "placard"}   # LoC via Chrome
+    - {file: "loc:99614624", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01800/01899v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "View of Nome with snow on ground", date: "1916", note: "Nome"}   # LoC via Chrome
+    - {file: "loc:99614706", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01900/01981v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Public school, Nome", date: "1912", note: "the children at risk"}   # LoC via Chrome
+    # dropped 3.12 (download failed, no large scan): - {file: "loc:99615029", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02282v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Child in fur outfit, Nome", date: "1900s-1910s", note: "children"}   # LoC via Chrome
+- id: telegram
+  title: A Million Units
+  narration: >
+    That evening the town council met and placed Nome under quarantine. On the twenty second of January, Welch sent a
+    radio telegram to Washington. An epidemic of diphtheria is almost inevitable here, it said. I am in urgent need of
+    one million units of diphtheria antitoxin. Mail is only form of transportation. Everyone remembered what had
+    happened seven years earlier, when the influenza of 1918 had killed about half of the native people of Nome.
+    Without the serum, doctors feared that in the ten thousand people of the region, almost no one who caught the
+    disease would survive.
+  candidates: ["radio telegram 1925", "telegraph office Alaska", "Nome quarantine", "1918 influenza Alaska"]
+  images:
+    - {file: "web:wellcome:V0031087", image: "https://iiif.wellcomecollection.org/image/V0031087/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/r8dzek8h", rights: "Public Domain Mark (public domain)", title: "Public information notice with a diphtheria quarantine card, Pennsylvania", date: "1910-1930", note: "quarantine placards - what Nome feared"}   # LoC via Chrome
+    - {file: "web:nlm:101584655X3", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X3-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584655X3-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Carrier of Diphtheria (San Francisco health dept. placard)", date: "ca. 1910", note: "placard"}   # LoC via Chrome
+    - {file: "web:nlm:101444409", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444409-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444409-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Quarantine Diphtheria (placard)", note: "quarantine"}   # LoC via Chrome
+    - {file: "loc:99614400", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01675v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Wireless station, Nome", date: "1916", note: "the radio call for help (Jan 1925)"}   # LoC via Chrome
+- id: plan
+  title: Dogs or Planes
+  narration: >
+    The board of health met on the twenty fourth. Some wanted to fly the serum in. But the only aircraft in Alaska
+    were three old biplanes, taken apart for the winter, with open cockpits and engines cooled by water. No plane had
+    ever flown half that distance in an Alaskan winter. The board voted for dogs. Then a piece of luck: three hundred
+    thousand forgotten units of antitoxin were found in a hospital in Anchorage. They were packed in glass vials,
+    wrapped in quilts and sealed in a metal cylinder weighing about twenty pounds, and sent north by train to Nenana,
+    the end of the railway. From there to Nome was six hundred and seventy four miles.
+  candidates: ["Alaska Railroad 1920s", "Nenana Alaska", "Anchorage 1920s", "biplane Alaska 1924"]
+  images:
+- id: shannon
+  title: Fifty Below
+  narration: >
+    At nine in the evening on the twenty seventh of January, at the station in Nenana, the cylinder was handed to the
+    first musher, Wild Bill Shannon. It was fifty degrees below zero. He set off at once into the dark with nine young
+    dogs, led by a dog called Blackie. Shannon ran beside the sled to keep warm, but the cold kept falling. When he
+    reached Minto at three in the morning, the thermometer showed sixty two below, and parts of his face had turned
+    black with frostbite. He warmed the serum by the fire, rested four hours, and went on. Three of his dogs died.
+  candidates: ["Alaska dog team winter 1920s", "Tanana River winter", "musher frostbite Alaska", "roadhouse Alaska 1920s"]
+  images:
+- id: relay
+  title: The Mail Carriers
+  narration: >
+    The relay was run by the men who carried the mail, the best dog drivers in Alaska. Across the interior, most of
+    them were Athabaskan, the descendants of the first people to drive dogs in that country. At Tolovana, Edgar
+    Kalland's hands froze to the handlebar of his sled, and a roadhouse keeper had to pour hot water over the wood to
+    free them. Every few hours the cylinder was warmed by a stove and passed on. By now the story was on the front page
+    of newspapers from San Francisco to New York, and families listened for news on their new radio sets.
+  candidates: ["Athabaskan dog team", "Yukon River dog sled", "Alaska mail carrier dog team", "1925 newspaper serum Nome"]
+  images:
+    - {file: "loc:99614958", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02233v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Awaiting the finish at the Sixth All Alaska Sweepstakes", date: "1913", note: "race crowd"}   # LoC via Chrome
+    # dropped 3.12 (download failed, no large scan): - {file: "loc:99614335", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01610v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Ralph and Helen Lomen on dog sled, ready for race", date: "1915-03-06", note: "sled"}   # LoC via Chrome
+    - {file: "loc:99614336", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01611v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "People with dog teams meeting the S.S. Corwin at 11 P.M.", date: "1914-06-01", note: "ice-bound port: ships only in summer"}   # LoC via Chrome
+- id: evans
+  title: The Portage
+  narration: >
+    Near the Koyukuk River, Charlie Evans drove through ice fog where water had broken through and flooded over the
+    ice. His two lead dogs collapsed with frostbite, and Evans took their place in the harness and pulled the sled
+    himself. Both dogs died. The serum left the Yukon and crossed the portage to the coast. At Unalakleet, Myles
+    Gonangnan saw a storm coming and refused to risk the sea ice. He went over the hills instead, through snow so
+    thick that his dogs seemed to be wading through a river. In Nome, the number of cases had reached twenty seven, and
+    the antitoxin was gone.
+  candidates: ["Unalakleet Alaska", "Kaltag Alaska", "Inupiat dog team", "Norton Sound coast winter"]
+  images:
+    - file: "curid:42092215"
+- id: seppala
+  title: Seppala and Togo
+  narration: >
+    The best musher in Alaska was already on the trail. Leonhard Seppala was a Norwegian who had come to Nome for the
+    gold rush in 1900 and had won the All Alaska Sweepstakes three times. He had set out from Nome to meet the serum
+    halfway, driving his finest dogs. His leader was Togo, twelve years old and only about forty eight pounds, a dog
+    that had looked too small and too wild to ever lead a team. As a puppy he had broken out of his kennel to follow
+    Seppala's sled, and on his first day in harness he ran seventy five miles. Seppala called him a born leader.
+  candidates: ["Leonhard Seppala", "Togo sled dog", "Seppala Siberian huskies", "All Alaska Sweepstakes Nome"]
+  images:
+    - {file: "loc:99614323", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01598v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "John Johnson dog team, winners of the Seventh All Alaska Sweepstakes", date: "1914-04-13", note: "sled-dog racing in Nome (Seppala won 1915-17)"}   # LoC via Chrome
+    - {file: "loc:99615002", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02400/02484v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Dog team at the Seventh All Alaska Sweepstakes", date: "1914-04-13", note: "sled dogs"}   # LoC via Chrome
+    - {file: "curid:93981964"}
+- id: norton-sound
+  title: Across the Ice
+  narration: >
+    Near Shaktoolik, Seppala almost passed the musher who was carrying the serum. The serum, Henry Ivanoff shouted, I
+    have it here. Seppala turned around. It was dark, and a gale was blowing, but he chose the short way back, twenty
+    miles straight across the open ice of Norton Sound. Togo led the team through the darkness and they reached the
+    roadhouse on the far shore at eight in the evening. They had run eighty four miles in one day. That night, the
+    storm broke up the ice and blew it out to sea. The path they had crossed was gone. Next morning they climbed over
+    the ridges of Little McKinley Mountain and handed the serum on at Golovin.
+  candidates: ["Norton Sound ice", "Bering Sea ice Alaska", "Golovin Alaska", "dog team ice storm"]
+  images:
+- id: kaasen
+  title: Balto
+  narration: >
+    The blizzard was now so strong that Welch ordered the relay to stop. But the telegraph lines went dead before the
+    message reached everyone. At Bluff, Gunnar Kaasen waited until ten at night, then set off into the storm with a team
+    led by a black dog called Balto. Kaasen could not even see the dogs nearest to his sled. The wind flipped the sled
+    over, and the cylinder fell into the snow. He found it with his bare hands. At Point Safety the next driver was
+    asleep, believing the relay had stopped, so Kaasen kept going. At half past five in the morning on the second of
+    February, he stopped on Front Street in Nome. Not one vial was broken.
+  candidates: ["Gunnar Kaasen Balto", "Balto dog 1925", "Nome Front Street winter", "Point Safety Alaska"]
+  images:
+    - {file: "loc:99614402", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01677v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Front Street covered with snow, Nome", date: "1900s-1910s", note: "Nome winter street"}   # LoC via Chrome
+- id: saved
+  title: The Town Was Saved
+  narration: >
+    Twenty mushers and about a hundred and fifty dogs had carried the serum six hundred and seventy four miles in
+    five and a half days, in temperatures far below zero. The journey normally took weeks. Several dogs died on the
+    way. The serum was thawed and ready by noon, and within days the epidemic was under control. A second, larger
+    shipment followed by sled later that month. Officially, between five and seven people died in Nome. But Welch
+    believed that at least a hundred more cases had gone unrecorded in the native camps outside the town.
+  candidates: ["Nome 1925 serum arrival", "diphtheria antitoxin vial 1920s", "Curtis Welch Nome", "Alaska native village 1920s"]
+  images:
+    - {file: "loc:99615051", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02300/02303v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Three Eskimo children seated side by side", date: "1900s-1910s", note: "Native children - most diphtheria victims in 1925 were Alaska Native children"}   # LoC via Chrome
+- id: fame
+  title: The Most Famous Dog in America
+  narration: >
+    The country went wild. President Coolidge sent letters to every musher, and the Senate paused to honour them.
+    Balto became the most famous dog in America after Rin Tin Tin. He starred in a film, the actress Mary Pickford
+    placed a wreath around his neck in Los Angeles, and in December 1925 a bronze statue of him was unveiled in Central
+    Park in New York, with Balto himself at the ceremony. But fame did not last. Within two years Balto and his team
+    were living in misery in a sideshow, until the people of Cleveland, with the help of their children, raised the
+    money to buy them. Balto lived out his life at the Cleveland Zoo.
+  candidates: ["Balto statue Central Park", "Balto Cleveland 1927", "Mary Pickford 1925", "Calvin Coolidge 1925"]
+  images:
+    - file: "curid:64139651"
+    - file: "curid:3599555"
+    - file: "curid:59197901"
+    - file: "curid:11673902"
+- id: togo
+  title: The Forgotten Hero
+  narration: >
+    Leonhard Seppala was hurt. Balto's team had run about fifty five miles. Togo had led his team more than two
+    hundred and sixty, across the most dangerous parts of the trail. In 1926 Seppala took Togo on tour, and they filled
+    Madison Square Garden in New York, where the explorer Roald Amundsen gave Togo a gold medal. I never had a better
+    dog than Togo, Seppala said. The Athabaskan and Inupiat drivers, who had carried the serum for two thirds of the
+    way, were almost forgotten. For Edgar Kalland, it was just an everyday occurrence.
+  candidates: ["Togo Seppala 1926", "Madison Square Garden 1920s", "Roald Amundsen", "Togo mounted Wasilla"]
+  images:
+    # dropped 3.12 (download failed, no large scan): - {file: "loc:98515890", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21500/3c21517v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Roald Amundsen arriving in Nome", date: "c1926", note: "Nome 1926 - the Norwegian connection (Seppala was Norwegian)"}   # LoC via Chrome
+- id: vaccine
+  title: The End of the Strangler
+  narration: >
+    The serum could save a child who was already sick. What the world needed was a way to stop children getting sick
+    at all. In 1914, William Park mixed toxin and antitoxin into the first diphtheria vaccine, and in 1926
+    Alexander Glenny made a much better one from a weakened toxin, called a toxoid. In the 1920s, the
+    United States still saw up to two hundred thousand cases of diphtheria a year. As vaccination spread in the 1930s
+    and 40s, the strangling angel retreated. But it never left. When vaccination fell in the former Soviet Union in
+    the 1990s, as many as two hundred thousand people caught it again.
+  candidates: ["diphtheria immunization 1930s poster", "Schick test", "diphtheria vaccination children 1940s", "toxoid vaccine"]
+  images:
+- id: today
+  title: The Trail Today
+  narration: >
+    The serum run also showed how much Alaska needed aircraft. Within a decade, bush pilots carried the mail, and the
+    last government dog sled mail route closed in 1963. But in 1973 a new race was born on the old trail, the Iditarod,
+    a thousand miles from Anchorage to Nome. Seppala was its honorary musher. Today Balto stands in the Cleveland Museum
+    of Natural History, Togo in a glass case at the Iditarod headquarters in Wasilla, and the bronze dog still waits in
+    Central Park for the children who visit him. If you enjoyed this journey into the past, subscribe to
+    Archive Tales. There are many more stories in the archives.
+  candidates: ["Iditarod race Nome", "Balto Cleveland Museum of Natural History", "Balto statue Central Park children", "bush pilot Alaska 1930s"]
+  images:
+    - file: "curid:131708096"
+    - file: "curid:4273648"
+    - file: "curid:151415715"
+    - file: "curid:12144862"
+tags: [serum run, Nome 1925, Balto, Togo, diphtheria, Leonhard Seppala, Gunnar Kaasen, Iditarod, sled dogs, Alaska history,
+  Great Race of Mercy, history documentary, Archive Tales, antitoxin, Emil von Behring]
+references:
+- 'Wikipedia: 1925 serum run to Nome; Balto; Togo (dog); Leonhard Seppala; Gunnar Kaasen; Diphtheria; Emil von Behring; DPT vaccine; Iditarod Trail Sled Dog Race; Nome, Alaska'
+- 'Gay Salisbury and Laney Salisbury, The Cruelest Miles (2003)'

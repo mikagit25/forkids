@@ -1,6 +1,6 @@
 # diphtheria-balto picks - Chrome session 2026-12-01. Part 1: Wellcome (pdm / cc-by). Nome 1925, Seppala, Kaasen & Balto from LoC/Chronicling America later.
 
-- scene: tbd
+- scene: telegram
   source: wellcome
   id: V0031087
   image: "https://iiif.wellcomecollection.org/image/V0031087/full/max/0/default.jpg"
@@ -10,7 +10,7 @@
   date: "1910-1930"
   note: "quarantine placards - what Nome feared"
 
-- scene: tbd
+- scene: strangler
   source: wellcome
   id: mff3hsaw
   page_url: "https://wellcomecollection.org/works/mff3hsaw"
@@ -19,7 +19,7 @@
   date: ""
   note: "'the strangling angel of children'"
 
-- scene: tbd
+- scene: strangler
   source: wellcome
   id: V0048930
   image: "https://iiif.wellcomecollection.org/image/V0048930/full/max/0/default.jpg"
@@ -29,7 +29,7 @@
   date: "18th c."
   note: "old throat-disease protection"
 
-- scene: tbd
+- scene: membrane
   source: wellcome
   id: V0010311ER
   image: "https://iiif.wellcomecollection.org/image/V0010311ER/full/max/0/default.jpg"
@@ -42,7 +42,7 @@
 # --- added 2026-12-01 (Chrome): Library of Congress - Nome 1900-1916 (Frank & Frances Carpenter coll., no known restrictions) ---
 # Not found on LoC P&P: Balto, Togo, Seppala, Kaasen 1925 photos -> Chronicling America Jan-Feb 1925 next loc.gov session.
 
-- scene: tbd
+- scene: nome
   lccn: "2017760251"
   image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8e03000/8e03600/8e03688v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -51,7 +51,7 @@
   date: "1900"
   note: "gold-rush Nome"
 
-- scene: tbd
+- scene: nome
   lccn: "2007661326"
   image: "https://tile.loc.gov/storage-services/service/pnp/pan/6a00000/6a00400/6a00450v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -60,7 +60,7 @@
   date: "1908-10"
   note: "Nome"
 
-- scene: tbd
+- scene: nome
   lccn: "99614397"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01672v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -69,7 +69,7 @@
   date: "1900s-1910s"
   note: "Nome in winter"
 
-- scene: tbd
+- scene: kaasen
   lccn: "99614402"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01677v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -78,7 +78,7 @@
   date: "1900s-1910s"
   note: "Nome winter street"
 
-- scene: tbd
+- scene: welch
   lccn: "99614624"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01800/01899v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -87,7 +87,7 @@
   date: "1916"
   note: "Nome"
 
-- scene: tbd
+- scene: cold-open
   lccn: "99614955"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02230v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -96,7 +96,7 @@
   date: "1916-01"
   note: "Arctic winter light: why planes could not fly"
 
-- scene: tbd
+- scene: nome
   lccn: "99614597"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38900/3a38917v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -105,7 +105,7 @@
   date: "c1911"
   note: "short winter days"
 
-- scene: tbd
+- scene: seppala
   lccn: "99614323"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01598v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -114,7 +114,7 @@
   date: "1914-04-13"
   note: "sled-dog racing in Nome (Seppala won 1915-17)"
 
-- scene: tbd
+- scene: seppala
   lccn: "99615002"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02400/02484v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -123,7 +123,7 @@
   date: "1914-04-13"
   note: "sled dogs"
 
-- scene: tbd
+- scene: relay
   lccn: "99614958"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02233v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -132,7 +132,7 @@
   date: "1913"
   note: "race crowd"
 
-- scene: tbd
+- scene: relay
   lccn: "99614335"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01610v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -141,7 +141,7 @@
   date: "1915-03-06"
   note: "sled"
 
-- scene: tbd
+- scene: relay
   lccn: "99614336"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01611v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -150,7 +150,7 @@
   date: "1914-06-01"
   note: "ice-bound port: ships only in summer"
 
-- scene: tbd
+- scene: telegram
   lccn: "99614400"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01675v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -159,7 +159,7 @@
   date: "1916"
   note: "the radio call for help (Jan 1925)"
 
-- scene: tbd
+- scene: welch
   lccn: "99614706"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01900/01981v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -168,7 +168,7 @@
   date: "1912"
   note: "the children at risk"
 
-- scene: tbd
+- scene: welch
   lccn: "99615029"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02282v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -177,7 +177,7 @@
   date: "1900s-1910s"
   note: "children"
 
-- scene: tbd
+- scene: saved
   lccn: "99615051"
   image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02300/02303v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -186,7 +186,7 @@
   date: "1900s-1910s"
   note: "Native children - most diphtheria victims in 1925 were Alaska Native children"
 
-- scene: tbd
+- scene: togo
   lccn: "98515890"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21500/3c21517v.jpg"
   rights: "No known restrictions on publication / published before 1930 (LoC)"
@@ -197,7 +197,7 @@
 
 # --- added 2026-12-02 (Chrome): NLM diphtheria placards and antitoxin. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
 
-- scene: tbd
+- scene: telegram
   source: nlm
   id: '101584655X3'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X3-img
@@ -208,7 +208,7 @@
   date: 'ca. 1910'
   note: "placard"
 
-- scene: tbd
+- scene: telegram
   source: nlm
   id: '101444409'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444409-img
@@ -219,7 +219,7 @@
   date: ''
   note: "quarantine"
 
-- scene: tbd
+- scene: antitoxin
   source: nlm
   id: '101447009'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447009-img
@@ -230,7 +230,7 @@
   date: ''
   note: "the serum Nome needed"
 
-- scene: tbd
+- scene: welch
   source: nlm
   id: '101392845'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101392845-img

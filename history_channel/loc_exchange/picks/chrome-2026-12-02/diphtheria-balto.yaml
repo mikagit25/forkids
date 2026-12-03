@@ -3,7 +3,7 @@
 
 # --- added 2026-12-02 (Chrome): NLM diphtheria placards and antitoxin. NLM files are already in inbox/other/ (commit 'inbox: 28 NLM images'). ---
 
-- scene: tbd
+- scene: telegram
   source: nlm
   id: '101584655X3'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X3-img
@@ -14,7 +14,7 @@
   date: 'ca. 1910'
   note: "placard"
 
-- scene: tbd
+- scene: telegram
   source: nlm
   id: '101444409'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444409-img
@@ -25,7 +25,7 @@
   date: ''
   note: "quarantine"
 
-- scene: tbd
+- scene: antitoxin
   source: nlm
   id: '101447009'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447009-img
@@ -36,7 +36,7 @@
   date: ''
   note: "the serum Nome needed"
 
-- scene: tbd
+- scene: welch
   source: nlm
   id: '101392845'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101392845-img
