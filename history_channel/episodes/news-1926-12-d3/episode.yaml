@@ -64,18 +64,6 @@ scenes:
 
     '
   images:
-  - file: web:ia:literary-digest_1927-01-15_92_3-3a
-    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n3.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n3/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: New York American, two days after Christmas, reproduced in, The Literary Digest, 15 January 1927
-    date: '1927-01-15'
-    crop:
-    - 0
-    - 0
-    - 1
-    - 0.2
   - file: web:ia:literary-digest_1926-12-25_91_13-0
     image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n0.jpg
     page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n0/mode/1up
@@ -83,18 +71,37 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Cover, The Literary Digest, 25 December 1926
     date: '1926-12-25'
-  - file: web:ia:literary-digest_1927-01-08_92_2-8b
-    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n8.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n8/mode/1up
+  - file: web:ia:literary-digest_1927-01-15_92_3-2h
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n2/mode/1up
     rights: Public domain (published 1927, US)
     credit: The Literary Digest, via Internet Archive
-    title: The new order in Japan, The Literary Digest, 8 January 1927
+    title: '''Murder'' by poison bootleg liquor, The Literary Digest, 15 January 1927'
+    date: '1927-01-15'
+    crop:
+    - 0
+    - 0
+    - 1
+    - 0.32
+  - file: web:ia:literary-digest_1927-01-08_92_2-63e
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Current Events, 24-25 December 1926, The Literary Digest, 8 January 1927
     date: '1927-01-08'
     crop:
-    - 0.62
-    - 0.12
-    - 1
-    - 0.5
+    - 0.34
+    - 0.22
+    - 0.65
+    - 0.47
+  - file: web:ia:literary-digest_1927-01-22_92_4-3
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n3.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n3/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The trouble is so close to him (cartoon), The Literary Digest, 22 January 1927
+    date: '1927-01-22'
 - id: christmas
   chapter: I. A Christmas Tree for Fifty Cents
   narration: 'The Literary Digest of the twenty fifth of December 1926 had Christmas on its cover and Christmas trees in its
@@ -136,10 +143,10 @@ scenes:
     title: The Christmas-tree in the land of cherry-blossoms, The Literary Digest, 25 December 1926
     date: '1926-12-25'
     crop:
-    - 0.3
-    - 0.4
-    - 0.72
-    - 0.82
+    - 0.28
+    - 0.28
+    - 0.74
+    - 0.6
   - file: web:ia:literary-digest_1926-12-25_91_13-8
     image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n8.jpg
     page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n8/mode/1up
@@ -219,6 +226,13 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Suicide or murder? (continued), The Literary Digest, 15 January 1927
     date: '1927-01-15'
+  - file: web:ia:literary-digest_1927-01-15_92_3-2
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Murder'' by poison bootleg liquor, The Literary Digest, 15 January 1927'
+    date: '1927-01-15'
 - id: teapot
   chapter: III. Acquitted, But Not Vindicated
   narration: 'The biggest political story of the month was a verdict. Albert Fall, the former Secretary of the Interior, and
@@ -263,6 +277,12 @@ scenes:
     - 0.35
     - 0.72
     - 0.75
+  - file: curid:67509977
+  - file: curid:7969610
+  - file: curid:66434622
+  - file: curid:130862881
+  - file: curid:67668193
+  - file: curid:67824382
 - id: mikado
   chapter: IV. The Last of the Old Mikados
   narration: 'On Christmas Day 1926, early in the morning, the Emperor Yoshihito of Japan died, at forty seven. He had been
@@ -313,6 +333,32 @@ scenes:
     - 0.12
     - 1
     - 0.5
+  - file: web:ia:literary-digest_1927-01-22_92_4-35
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n35.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n35/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: How Hirohito brought conjugal love to Japan, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+  - file: web:ia:literary-digest_1927-01-22_92_4-35a
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n35.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n35/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Hirohito and the Empress Nagako, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.33
+    - 0.25
+    - 1
+    - 0.62
+  - file: curid:118770209
+  - file: curid:46517382
+  - file: curid:15405569
+  - file: curid:9393556
+  - file: curid:67645184
+  - file: curid:67763312
+  - file: curid:67414307
 - id: nicaragua
   chapter: V. A Country With Two Presidents
   narration: 'In Central America, Nicaragua had two presidents. Adolfo Diaz, recognized by Washington, governed from Managua.
@@ -370,6 +416,32 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Topics of the Day, The Literary Digest, 8 January 1927
     date: '1927-01-08'
+  - file: web:ia:literary-digest_1927-01-08_92_2-1
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n1.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n1/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Where the United States 'intervenes' (map), The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+  - file: web:ia:literary-digest_1927-01-08_92_2-2
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Portrait of an American imperialist, The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+  - file: web:ia:literary-digest_1927-01-22_92_4-4
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Nicaragua, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+  - file: curid:160349190
+  - file: curid:2171756
+  - file: curid:15984191
+  - file: curid:15984218
+  - file: curid:15984328
 - id: baseball
   chapter: VI. The Georgia Peach Accused
   narration: 'On the twenty first of December, the baseball commissioner, Judge Kenesaw Mountain Landis, made public a scandal.
@@ -387,13 +459,22 @@ scenes:
   - Navin Field Detroit
   - Dunn Field Cleveland 1920s
   images:
-  - file: web:ia:literary-digest_1927-01-08_92_2-63
+  - file: web:ia:literary-digest_1927-01-08_92_2-63c
     image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
     rights: Public domain (published 1927, US)
     credit: The Literary Digest, via Internet Archive
     title: 'Current Events, 21 December: Cobb and Speaker accused, The Literary Digest, 8 January 1927'
     date: '1927-01-08'
+    crop:
+    - 0.34
+    - 0.68
+    - 0.65
+    - 0.86
+  - file: curid:149080337
+  - file: curid:67527976
+  - file: curid:67528050
+  - file: curid:117240458
 - id: flyers
   chapter: VII. Twenty Thousand Miles
   narration: 'On the same day, five army planes took off from San Antonio, Texas, on a goodwill flight around the whole of
@@ -411,13 +492,24 @@ scenes:
   - Ira Eaker 1920s
   - San Antonio 1920s Kelly Field
   images:
-  - file: web:ia:literary-digest_1927-01-08_92_2-63
+  - file: web:ia:literary-digest_1927-01-08_92_2-63a
     image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
     rights: Public domain (published 1927, US)
     credit: The Literary Digest, via Internet Archive
     title: 'Current Events: the Pan-American flyers, The Literary Digest, 8 January 1927'
     date: '1927-01-08'
+    crop:
+    - 0.34
+    - 0.03
+    - 0.65
+    - 0.22
+  - file: curid:45502589
+  - file: curid:67461287
+  - file: curid:67385298
+  - file: curid:67385279
+  - file: curid:978078
+  - file: curid:28432085
 - id: monet
   chapter: VIII. The King of the Impressionists
   narration: 'The arts pages of the new year''s issue said goodbye to Claude Monet, who had died at Giverny on the fifth of
@@ -453,6 +545,10 @@ scenes:
     - 0.05
     - 1
     - 0.35
+  - file: curid:145317805
+  - file: curid:75999624
+  - file: curid:45590231
+  - file: curid:80406864
 - id: gaudi
   chapter: IX. The World's Most Fantastic City
   narration: 'The same issues looked at Barcelona, which the Digest called the world''s most fantastic city, because of the
@@ -513,6 +609,8 @@ scenes:
     - 0.6
     - 0.5
     - 0.95
+  - file: curid:12114775
+  - file: curid:946994
 - id: river
   chapter: X. When the Father of Waters Spills Over
   narration: 'The Digest of the twenty fifth of December also explained how Americans fought floods on the Mississippi, the
@@ -548,6 +646,12 @@ scenes:
     - 0.03
     - 1
     - 0.33
+  - file: curid:1506770
+  - file: curid:1506607
+  - file: curid:1506744
+  - file: curid:1506561
+  - file: curid:25717296
+  - file: curid:1506342
 - id: science
   chapter: XI. A Machine That Writes the Story of Your Heart
   narration: 'In science, the Digest reported on the inventions of the Bell Telephone Laboratories. One photograph showed
@@ -639,14 +743,11 @@ scenes:
   - Grand Cafe Boulevard des Capucines
   - Sortie de l'usine Lumiere
   images:
-  - query: Cinematographe Lumiere poster 1895 1896
-    count: 1
-  - query: Lumiere brothers Auguste Louis portrait
-    count: 1
-  - query: Workers leaving the Lumiere factory 1895 frame
-    count: 1
-  - query: Boulevard des Capucines Paris 1890s
-    count: 1
+  - file: curid:3694461
+  - file: curid:152374477
+  - file: curid:157548767
+  - file: curid:45600855
+  - file: curid:17980
 - id: year
   chapter: XIV. The Year That Was
   narration: 'So what kind of year was 1926? In January, in a room in Soho in London, John Logie Baird showed moving pictures
@@ -698,20 +799,6 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Chrysler Imperial 80 advertisement, The Literary Digest, 1 January 1927
     date: '1927-01-01'
-  - file: web:ia:literary-digest_1927-01-08_92_2-64
-    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n64.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n64/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: Campbell's electric fireless cooker range advertisement, The Literary Digest, 8 January 1927
-    date: '1927-01-08'
-  - file: web:ia:literary-digest_1927-01-08_92_2-63
-    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: Advertisements, The Literary Digest, 8 January 1927
-    date: '1927-01-08'
   - file: web:ia:literary-digest_1927-01-01_92_1-0
     image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n0.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n0/mode/1up
@@ -726,6 +813,32 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Cover, The Literary Digest, 15 January 1927
     date: '1927-01-15'
+  - file: web:ia:literary-digest_1927-01-15_92_3-1
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n1.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n1/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Certain-teed advertisement, The Literary Digest, 15 January 1927
+    date: '1927-01-15'
+  - file: web:ia:literary-digest_1927-01-01_92_1-1
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n1.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n1/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Advertisement, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-08_92_2-63m
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Musterole advertisement 'Don't neglect a cold', The Literary Digest, 8 January 1927
+    date: '1927-01-08'
+    crop:
+    - 0.65
+    - 0.66
+    - 0.97
+    - 1.0
 - id: closing
   chapter: Next Time
   narration: 'Next time: the first days of 1927. A telephone call across the Atlantic that anyone could make, if they could
@@ -734,17 +847,10 @@ scenes:
 
     '
   images:
-  - file: web:ia:literary-digest_1927-01-08_92_2-0
-    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n0.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n0/mode/1up
+  - file: web:ia:literary-digest_1927-01-15_92_3-11
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n11.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n11/mode/1up
     rights: Public domain (published 1927, US)
     credit: The Literary Digest, via Internet Archive
-    title: Topics of the Day, The Literary Digest, 8 January 1927
-    date: '1927-01-08'
-  - file: web:ia:literary-digest_1927-01-01_92_1-0
-    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n0.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n0/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: Cover, The Literary Digest, 1 January 1927
-    date: '1927-01-01'
+    title: Good and bad points of 1926, The Literary Digest, 15 January 1927
+    date: '1927-01-15'
