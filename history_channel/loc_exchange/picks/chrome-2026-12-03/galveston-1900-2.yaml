@@ -1,0 +1,184 @@
+# Chrome session 3.12 (2). LoC: every v.jpg loaded in the browser before sending.
+
+- scene: today
+  lccn: "2013646251"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ds/02600/02660v.jpg"
+  rights: "published 1913 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2013646251/"
+  title: "Panoramic view of Galveston's gulf front, taken from Murdoch's Bath House (seawall, colour)"
+  date: "1913"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: today
+  lccn: "2016810317"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a24000/4a24900/4a24976v.jpg"
+  rights: "Detroit Publishing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016810317/"
+  title: "Seawall and beach, Galveston, Texas"
+  date: "ca. 1905-15"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: today
+  lccn: "99471523"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c23000/3c23800/3c23845v.jpg"
+  rights: "published 1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/99471523/"
+  title: "Million dollar Hotel Galvez on Seawall Boulevard, Galveston, Texas"
+  date: "c1911"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: today
+  lccn: "2024693387"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d07000/1d07000/1d07005v.jpg"
+  rights: "published 1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2024693387/"
+  title: "Hotel Galvez & boulevard, Galveston, Texas (real-photo postcard)"
+  date: "1911"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: message
+  lccn: "2016796283"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a30000/4a30000/4a30100/4a30112v.jpg"
+  rights: "Detroit Publishing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016796283/"
+  title: "\"Galveston Flood\" attraction, Coney Island, N.Y. - the disaster turned into a show"
+  date: "ca. 1905"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: message
+  lccn: "2016803877"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a11000/4a11800/4a11806v.jpg"
+  rights: "Detroit Publishing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016803877/"
+  title: "\"Galveston Flood\" attraction, Coney Island, N.Y. (second view)"
+  date: "ca. 1905"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: warnings
+  lccn: "93515580"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pga/03900/03929v.jpg"
+  rights: "1860 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/93515580/"
+  title: "View of Indianola, taken from the bay, Sept. 1860 (lithograph) - the port later wiped out by the 1875/1886 hurricanes"
+  date: "1860"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: warnings
+  lccn: "2016849819"
+  image: "https://tile.loc.gov/storage-services/service/pnp/npcc/26400/26485v.jpg"
+  rights: "National Photo Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016849819/"
+  title: "Weather Bureau, map force charting weather reports"
+  date: "ca. 1924"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: warnings
+  lccn: "2016887874"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/33600/33664v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016887874/"
+  title: "U.S. weather experts to feel pulse of hurricane (kite instrument), Washington D.C."
+  date: "1936 or 1937"
+  note: "v.jpg checked - loads (1024px)"
+
+# --- Souvenir of Greater Galveston (A. A. Finck & Co., 1904) - PD (published 1904). Pages are sideways in the scan - rotate 90 deg. ---
+
+- scene: raising
+  source: ia
+  id: "souvenirofgreate00galv-p8"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$8/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n7"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Perspective view of Galveston after the grade has been raised (painting by J. Brockfield)"
+  date: "1904"
+  note: "the plan: the whole city lifted behind the seawall - rotate 90"
+
+- scene: raising
+  source: ia
+  id: "souvenirofgreate00galv-p16"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$16/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n15"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Back view of seawall, to be filled level with top of wall"
+  date: "1904"
+  note: "the grade raising: fill behind the wall - rotate 90"
+
+- scene: raising
+  source: ia
+  id: "souvenirofgreate00galv-p12"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$12/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n11"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Little concrete mixer laying the foundation for the seawall"
+  date: "1904"
+  note: "seawall construction 1902-04 - rotate 90"
+
+- scene: raising
+  source: ia
+  id: "souvenirofgreate00galv-p10"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$10/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n9"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Laying outer stone for the seawall"
+  date: "1904"
+  note: "seawall construction - rotate 90"
+
+- scene: today
+  source: ia
+  id: "souvenirofgreate00galv-p14"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$14/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n13"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "View of seawall, looking east"
+  date: "1904"
+  note: "the finished seawall - rotate 90"
+
+- scene: today
+  source: ia
+  id: "souvenirofgreate00galv-p6"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$6/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n5"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Sunday crowds on Galveston's famous beach, showing the great seawall"
+  date: "1904"
+  note: "the seawall as promenade - rotate 90"
+
+- scene: island
+  source: ia
+  id: "souvenirofgreate00galv-p20"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$20/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n19"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Wharf scene looking west, showing a tow in the channel (1904)"
+  date: "1904"
+  note: "port - NB 1904, after the storm - rotate 90"
+
+- scene: island
+  source: ia
+  id: "souvenirofgreate00galv-p26"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$26/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n25"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Wharf scene looking east, showing Mosquito Fleet (1904)"
+  date: "1904"
+  note: "port - rotate 90"
+
+- scene: island
+  source: ia
+  id: "souvenirofgreate00galv-p30"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$30/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n29"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Scene on Galveston wharf, showing four large steamers and barge of cotton (1904)"
+  date: "1904"
+  note: "cotton port - rotate 90"
+
+- scene: houston
+  source: ia
+  id: "souvenirofgreate00galv-p24"
+  image: "https://iiif.archive.org/iiif/souvenirofgreate00galv$24/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/souvenirofgreate00galv/page/n23"
+  rights: "Public domain (Souvenir of Greater Galveston, 1904)"
+  title: "Large steamer laying at Southern Pacific docks (1904)"
+  date: "1904"
+  note: "deep-water port Houston later took over - rotate 90"
