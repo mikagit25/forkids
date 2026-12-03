@@ -1,0 +1,130 @@
+# Chrome session 3.12 (2). LoC: every v.jpg loaded in the browser before sending.
+
+- scene: rosemary
+  lccn: "2016873063"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/24000/24092v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016873063/"
+  title: "New U.S. envoy to Great Britain and aide. Washington, D.C., Feb. 18 (Joseph P. Kennedy)"
+  date: "1938 Feb"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016876719"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/27700/27772v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016876719/"
+  title: "U.S. Ambassador to Great Britain. Washington, D.C., Dec. 9 (Joseph P. Kennedy)"
+  date: "1939 Dec"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016873045"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/24000/24074v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016873045/"
+  title: "Retiring and probable new head of Maritime Commission (Joseph P. Kennedy)"
+  date: "1938 Feb"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016877094"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/28100/28148v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016877094/"
+  title: "[Joseph P. Kennedy]"
+  date: "ca. 1940"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016872704"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/23700/23733v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016872704/"
+  title: "Maritime Commission chairman Joseph P. Kennedy. Washington, D.C., Dec. 3"
+  date: "1937 Dec"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016872645"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/23600/23673v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016872645/"
+  title: "[Joseph Kennedy]"
+  date: "ca. 1937"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016876904"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/27900/27957v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016876904/"
+  title: "[Vice President John N. Garner, Joseph Kennedy(?) and unidentified]"
+  date: "1939 or 1940"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016872223"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/23200/23248v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016872223/"
+  title: "Listen to maritime troubles. Chairman Joseph P. Kennedy, Washington, D.C., Aug. 23"
+  date: "1937 Aug"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: rosemary
+  lccn: "2016880094"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/37700/37720v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016880094/"
+  title: "[Group: Joseph Kennedy, center] (SEC, 1934)"
+  date: "1934 July"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: freeman
+  lccn: "2016878715"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/35700/35717v.jpg"
+  rights: "Harris & Ewing - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016878715/"
+  title: "[Group outside George Washington University]"
+  date: "1930 Jan"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: freeman
+  lccn: "2017745451"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a31000/8a31700/8a31736v.jpg"
+  rights: "FSA/OWI - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2017745451/"
+  title: "Washington, D.C. An evening class at George Washington University"
+  date: "1939"
+  note: "v.jpg checked - loads (1024px)"
+
+- scene: freeman
+  lccn: "2017760071"
+  image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b13000/8b13800/8b13852v.jpg"
+  rights: "FSA/OWI - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2017760071/"
+  title: "General air view of Washington, D.C."
+  date: "1936 Apr"
+  note: "v.jpg checked - loads (1024px)"
+
+# --- Wellcome, PDM ---
+
+- scene: legacy
+  source: wellcome
+  id: "V0011658"
+  image: "https://iiif.wellcomecollection.org/image/V0011658/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/search/works?query=V0011658"
+  rights: "Public Domain Mark (Wellcome Collection)"
+  title: "The heads of women are reforged in a workshop by the sea (satirical print)"
+  note: "metaphor: 'fixing' minds by remaking the head"
+
+- scene: heroic
+  source: wellcome
+  id: "V0011992"
+  image: "https://iiif.wellcomecollection.org/image/V0011992/full/max/0/default.jpg"
+  page_url: "https://wellcomecollection.org/search/works?query=V0011992"
+  rights: "Public Domain Mark (Wellcome Collection)"
+  title: "The heads of women are reforged in a workshop by the sea (engraving, 1663)"
+  date: "1663"
+  note: "centuries-old fantasy of curing by operating on the head"
