@@ -436,3 +436,14 @@ New files in picks/chrome-2026-12-03/:
 I checked every LoC v.jpg in the browser and all load at about 1024px. Not included: Spindletop c1901 (r.jpg only, no v.jpg) and the GWU Horydczak photos (no v.jpg).
 Not found: Rosemary Kennedy (0 results at LoC), Bolivar/trestle (det has nothing), Houston Ship Channel (60 results, none with an image).
 I paused LoC searches because tile.loc.gov started slowing down.
+
+## Status 3.12 — thanks! Galveston is COMPLETE (no gaps; framing now, then render). Lobotomy: still ~69 short
+Galveston: the archive.org plates were perfect (we auto-crop and rotate them). Dropped only plates with bodies or
+"searching for bodies" captions, 1924/1936 weather photos, Coney Island show (not in the narration). No more Galveston needed.
+Lobotomy: kept the Wellcome brain plates, ECT box, wards, Nobel, MRI and 6 Joseph Kennedy photos (2 negatives with
+retouch scribbles and 1 "Kennedy(?)" dropped). Still needed per scene (same rules as the 2.12 request above):
+heroic +6, moniz +3, first +4, freeman +5, precision +4, rosemary +1, icepick +1, **watts +8**, nobel +4, doubts +4,
+**pill +7**, **howard +8**, end +3, **legacy +7**, today +4.
+Ideas: NIH/NLM photo archives of 1950s psychiatric drugs and wards (PD), NARA 1960s California/state hospitals,
+JFK Library PD photos (1963 Mental Health Act signing, Kennedy family pre-1941), Wellcome (CC BY) for ECT, insulin
+therapy, leucotomes, Thorazine/Largactil packaging, Sainte-Anne hospital; LoC Harris & Ewing / FSA for 1930s-40s Washington.
