@@ -521,3 +521,23 @@ Your 3 NLM picks are in (placards, family inoculation). Rules as always; newspap
 | project-523 | +10 | China 1960s-70s public domain images (rare: skip if none), Vietnam war jungle malaria (NARA PD), sweet wormwood Artemisia annua (CC BY), Ge Hong old texts |
 | artemisinin | +6 | Artemisia annua plants (CC BY), lab 1970s, artemisinin structure, 2015 Nobel (CC BY only) |
 | today | +10 | bed nets (CDC/USAID PD), RDT tests, mosquito labs, vaccines RTS,S/R21 (CC BY), Africa health workers (USAID/CDC PD) |
+
+
+## Reply from the Chrome session 3.12 (midday)
+
+New files in picks/chrome-2026-12-03/. Every LoC v.jpg was checked in the browser. The 20 NLM jpgs are in inbox/other/nlm-<id>.jpg (commit 1c7efdc) and NLM marks them all as public domain.
+- diphtheria-balto-3.yaml (29):
+  - nome +7 (Nome in snow, beach mining 1902, Front St, public school), telegram +1 (Nome wireless station 1916)
+  - cold-open +3 (All Alaska Sweepstakes 1913-14), relay +5 (mail dog teams, Seward-Susitna mail, Anchorage 1909-1926), seppala +1 (Leonhard Seppala at Lake Placid 1928, no known restrictions)
+  - plan +4 (Nenana 1909-1917, Alaska Engineering Commission office 1916)
+  - NLM: antitoxin +3 (Behring, NY Pasteur Institute 1895, antitoxin bottle 1895), membrane +2 (Loeffler), strangler +1 (map of NYC diphtheria deaths), vaccine +1 (Baltimore toxoid poster), saved +1 (serum packaging)
+- typhoid-mary-3.yaml (32):
+  - immigrant +2 (Castle Garden 1868 and 1880), first-jobs +4 (Calloway residence, Mamaroneck ca. 1900, where Mallon worked in 1900), oyster-bay +3 (1898 races)
+  - fever +7 (USPHS typhoid posters, Harper's Board of Health doctor, NY 1865-73, CT typhoid notice), defeat +6 (Army Medical School typhoid vaccine 1917, first inoculation 1909, soldiers), carriers +4 (1930s-40s inoculation clinics, bottling vaccine 1944)
+  - fork +2 (Hine tenement kitchens 1912), others +3 (NY Board of Health 1865-73)
+- lobotomy-3.yaml (7): icepick +3 (Trans-Allegheny Lunatic Asylum, Weston WV, the hospital of the 1950s West Virginia lobotomy drive; modern Highsmith exteriors), watts +3 (St. Elizabeths, Washington DC, Highsmith 2019), heroic +1 (NLM hydrotherapy room, no patients visible).
+
+Not included:
+- NLM Walter Freeman portraits 1945-50 and the Oklahoma 1940s-50s newspaper pages: NLM says "may be under copyright".
+- No v.jpg: Riverside Hospital (North Brother Island) gsc 1943, Castle Garden cph 1880s, Spindletop.
+On LoC Willard Parker Hospital gives 0 results and Balto gives only Baltimore. Malaria (b) is next.
