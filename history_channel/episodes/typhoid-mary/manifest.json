@@ -1,0 +1,390 @@
+{
+  "scenes": {
+    "cold-open": [
+      {
+        "source": "commons",
+        "id": "commons:97903642",
+        "title": "Typhoid Mary full",
+        "description": "Illustration of Mary Mallon (1870–1938) who was nicknamed “Typhoid Mary”",
+        "date": "20 June 1909date QS:P571,+1909-06-20T00:00:00Z/11",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Typhoid_Mary_full.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Typhoid_Mary_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown artistUnknown artist, According to http://www.pbs.org/wgbh/nova/typhoid/mary.html this illustration appeared on 20 June 1909 in The New York American.",
+        "width": 2731,
+        "height": 4000,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Typhoid_Mary_full.jpg/1920px-Typhoid_Mary_full.jpg"
+        ],
+        "file": "media/commons_97903642_ca2946.jpg",
+        "use": true,
+        "query": "curid:97903642",
+        "ref": "curid:97903642",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "fever": [
+      {
+        "source": "nlm",
+        "id": "web:nlm:101584655X109",
+        "title": "Typhoid Fever (Connecticut health office placard)",
+        "description": "typhoid placard of Mary Mallon's era",
+        "date": "ca. 1905",
+        "page_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584655X109-img",
+        "download_url": "file:///opt/kids_channel/history_channel/loc_exchange/inbox/other/nlm_nlmuid-101584655X109-img.jpg",
+        "license": "The National Library of Medicine believes this item to be in the public domain.",
+        "credit": "nlm",
+        "width": 4000,
+        "height": 2575,
+        "file": "media/web_nlm_101584655X109_76c1c7.jpg",
+        "use": true,
+        "query": "typhoid placard of Mary Mallon's era",
+        "ref": "web:nlm:101584655X109",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "nlm",
+        "id": "web:nlm:101444413",
+        "title": "Typhoid Fever: This Notice is Posted in Compliance with Law",
+        "description": "quarantine notice",
+        "date": "",
+        "page_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444413-img",
+        "download_url": "file:///opt/kids_channel/history_channel/loc_exchange/inbox/other/nlm_nlmuid-101444413-img.jpg",
+        "license": "The National Library of Medicine believes this item to be in the public domain.",
+        "credit": "nlm",
+        "width": 3432,
+        "height": 2200,
+        "file": "media/web_nlm_101444413_570b23.jpg",
+        "use": true,
+        "query": "quarantine notice",
+        "ref": "web:nlm:101444413",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "immigrant": [],
+    "first-jobs": [],
+    "kitchens": [],
+    "oyster-bay": [],
+    "soper": [],
+    "trail": [
+      {
+        "source": "commons",
+        "id": "commons:45391670",
+        "title": "MaryMallon.stoolreport.1907",
+        "description": "Photo of original stool report for Mary Mallon (\"Typhoid Mary\"), dated 1907 for use on Typhoid_fever",
+        "date": "1996-01-15. Visit to home of friend who owns the object",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MaryMallon.stoolreport.1907.png",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/MaryMallon.stoolreport.1907.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Jtamad, Photo taken by me.\n\nPreviously published: Not previously published.",
+        "width": 2029,
+        "height": 1330,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/MaryMallon.stoolreport.1907.png/1920px-MaryMallon.stoolreport.1907.png"
+        ],
+        "file": "media/commons_45391670_a311df.jpg",
+        "use": true,
+        "query": "curid:45391670",
+        "ref": "curid:45391670",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "fork": [],
+    "baker": [
+      {
+        "source": "commons",
+        "id": "commons:56183772",
+        "title": "S Josephine Baker MD",
+        "description": "S. Josephine Baker",
+        "date": "1922",
+        "page_url": "https://commons.wikimedia.org/wiki/File:S_Josephine_Baker_MD.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/S_Josephine_Baker_MD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown photographer, U.S. National Library of Medicine\n\nhttp://resource.nlm.nih.gov/101409664",
+        "width": 2294,
+        "height": 2895,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/S_Josephine_Baker_MD.jpg/1920px-S_Josephine_Baker_MD.jpg"
+        ],
+        "file": "media/commons_56183772_60725c.jpg",
+        "use": true,
+        "query": "curid:56183772",
+        "ref": "curid:56183772",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
+        "id": "commons:82437478",
+        "title": "Sara Josephine Baker NLM 101434283",
+        "description": "Dr. Sara Josephine Baker",
+        "date": "1922",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sara_Josephine_Baker_NLM_101434283.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sara_Josephine_Baker_NLM_101434283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown photographer, U.S. National Library of Medicine\n\nhttp://resource.nlm.nih.gov/101434283",
+        "width": 2342,
+        "height": 2955,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Sara_Josephine_Baker_NLM_101434283.jpg/1920px-Sara_Josephine_Baker_NLM_101434283.jpg"
+        ],
+        "file": "media/commons_82437478_08f277.jpg",
+        "use": true,
+        "query": "curid:82437478",
+        "ref": "curid:82437478",
+        "colorize": true,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "island": [
+      {
+        "source": "commons",
+        "id": "commons:183921376",
+        "title": "Riverside Hospital, North Brother Island",
+        "description": "Riverside Hospital, North Brother Island",
+        "date": "1943-09-27",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Riverside_Hospital,_North_Brother_Island.png",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Riverside_Hospital%2C_North_Brother_Island.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Gottscho-Schleisner, Inc., photographer, Library of Congress",
+        "width": 1397,
+        "height": 972,
+        "download_fallbacks": [],
+        "file": "media/commons_183921376_76a483.jpg",
+        "use": true,
+        "query": "curid:183921376",
+        "ref": "curid:183921376",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
+        "id": "commons:69467752",
+        "title": "PS General Slocum, East River",
+        "description": "PS General Slocum, East River",
+        "date": "between 1891 and 1904date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1891-00-00T00:00:00Z/9,P1326,+1904-00-00T00:00:00Z/9",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PS_General_Slocum,_East_River.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/PS_General_Slocum%2C_East_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown authorUnknown author, prisoners of eternity",
+        "width": 800,
+        "height": 800,
+        "download_fallbacks": [],
+        "file": "media/commons_69467752_a9aeda.jpg",
+        "use": true,
+        "query": "curid:69467752",
+        "ref": "curid:69467752",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
+        "id": "commons:67736542",
+        "title": "All that was left of the boat which carried over 1000 souls to destruction. General view of Slocum after being raised, Slocum Disaster, New York Harbor LCCN2009632223",
+        "description": "Title: All that was left of the boat which carried over 1000 souls to destruction. General view of Slocum after being raised, Slocum Disaster, New York Harbor\nAbstract/medium: 1 photographic print on stereo card : stereograph.",
+        "date": "1904",
+        "page_url": "https://commons.wikimedia.org/wiki/File:All_that_was_left_of_the_boat_which_carried_over_1000_souls_to_destruction._General_view_of_Slocum_after_being_raised,_Slocum_Disaster,_New_York_Harbor_LCCN2009632223.jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/All_that_was_left_of_the_boat_which_carried_over_1000_souls_to_destruction._General_view_of_Slocum_after_being_raised%2C_Slocum_Disaster%2C_New_York_Harbor_LCCN2009632223.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "credit": "H.C. White Co., Library of Congress\n\nCatalog: https://lccn.loc.gov/2009632223\nImage download: https://cdn.loc.gov/service/pnp/cph/3c30000/3c38000/3c38400/3c38406v.jpg\nOriginal url: https://www.loc.gov",
+        "width": 3840,
+        "height": 3099,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/All_that_was_left_of_the_boat_which_carried_over_1000_souls_to_destruction._General_view_of_Slocum_after_being_raised%2C_Slocum_Disaster%2C_New_York_Harbor_LCCN2009632223.jpg/1920px-All_that_was_left_of_the_boat_which_carried_over_1000_souls_to_destruction._General_view_of_Slocum_after_being_raised%2C_Slocum_Disaster%2C_New_York_Harbor_LCCN2009632223.jpg"
+        ],
+        "file": "media/commons_67736542_3af388.jpg",
+        "use": true,
+        "query": "curid:67736542",
+        "ref": "curid:67736542",
+        "colorize": true,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "court": [
+      {
+        "source": "commons",
+        "id": "commons:689799",
+        "title": "Mallon-Mary 01",
+        "description": "Mary Mallon (1869–1938) was nicknamed \"Typhoid Mary\"",
+        "date": "20 June 1909date QS:P571,+1909-06-20T00:00:00Z/11",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mallon-Mary_01.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mallon-Mary_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown artistUnknown artist, According to http://www.newsday.com/community/guide/lihistory/ny-history-702b,0,3017376.photo?coll=ny-lihistory-navigation[dead link] this is an illustration that appeare",
+        "width": 2843,
+        "height": 2248,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mallon-Mary_01.jpg/1920px-Mallon-Mary_01.jpg"
+        ],
+        "file": "media/commons_689799_648406.jpg",
+        "use": true,
+        "query": "curid:689799",
+        "ref": "curid:689799",
+        "colorize": true,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "release": [],
+    "mary-brown": [],
+    "second-exile": [],
+    "others": [],
+    "carriers": [
+      {
+        "source": "commons",
+        "id": "commons:7137472",
+        "title": "Typhoid carrier polluting food - a poster",
+        "description": "Typhoid carrier. Food pollution. \"In this manner the famous 'Typhoid Mary' infected family after family.\"",
+        "date": "",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Typhoid_carrier_polluting_food_-_a_poster.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Typhoid_carrier_polluting_food_-_a_poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY 2.0",
+        "credit": "Otis Historical Archives Nat'l Museum of Health & Medicine, originally posted to Flickr as Reeve 40328",
+        "width": 2081,
+        "height": 2759,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Typhoid_carrier_polluting_food_-_a_poster.jpg/1920px-Typhoid_carrier_polluting_food_-_a_poster.jpg"
+        ],
+        "file": "media/commons_7137472_4e06b9.jpg",
+        "use": true,
+        "query": "curid:7137472",
+        "ref": "curid:7137472",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "death": [],
+    "baker-later": [
+      {
+        "source": "commons",
+        "id": "commons:82437479",
+        "title": "Sara Josephine Baker NLM 101434284",
+        "description": "Portrait of Sara Josephine Baker",
+        "date": "Unknown date",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sara_Josephine_Baker_NLM_101434284.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sara_Josephine_Baker_NLM_101434284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown photographer, U.S. National Library of Medicine\n\nhttp://resource.nlm.nih.gov/101434284",
+        "width": 2281,
+        "height": 3062,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Sara_Josephine_Baker_NLM_101434284.jpg/1920px-Sara_Josephine_Baker_NLM_101434284.jpg"
+        ],
+        "file": "media/commons_82437479_8c1ee8.jpg",
+        "use": true,
+        "query": "curid:82437479",
+        "ref": "curid:82437479",
+        "colorize": true,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "defeat": [
+      {
+        "source": "nlm",
+        "id": "web:nlm:101447746",
+        "title": "Family receives inoculations against typhoid fever",
+        "description": "typhoid vaccination",
+        "date": "1930?",
+        "page_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447746-img",
+        "download_url": "file:///opt/kids_channel/history_channel/loc_exchange/inbox/other/nlm_nlmuid-101447746-img.jpg",
+        "license": "The National Library of Medicine believes this item to be in the public domain.",
+        "credit": "nlm",
+        "width": 2884,
+        "height": 2365,
+        "file": "media/web_nlm_101447746_6ad101.jpg",
+        "use": true,
+        "query": "typhoid vaccination",
+        "ref": "web:nlm:101447746",
+        "colorize": true,
+        "picked": true,
+        "score": 1.0
+      }
+    ],
+    "today": [
+      {
+        "source": "commons",
+        "id": "commons:133189787",
+        "title": "20210519 32 North Brother Island",
+        "description": "Decay",
+        "date": "2021-05-19 13:33:48",
+        "page_url": "https://commons.wikimedia.org/wiki/File:20210519_32_North_Brother_Island.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/20210519_32_North_Brother_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY 2.0",
+        "credit": "davidwilson1949, https://www.flickr.com/photos/32693718@N07/51378477568/",
+        "width": 3648,
+        "height": 2736,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/20210519_32_North_Brother_Island.jpg/1920px-20210519_32_North_Brother_Island.jpg"
+        ],
+        "file": "media/commons_133189787_47af36.jpg",
+        "use": true,
+        "query": "curid:133189787",
+        "ref": "curid:133189787",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
+        "id": "commons:96235362",
+        "title": "North Brother Island pier (H.L.I.T. pic) - Flickr",
+        "description": "Seen on <a href=\"http://ny.curbed.com/archives/2012/08/23/whos_the_mayor_starring_danza_queens_peacock_tweets.php\" rel=\"noreferrer nofollow\">Curbed</a>.",
+        "date": "2012-08-22 18:49",
+        "page_url": "https://commons.wikimedia.org/wiki/File:North_Brother_Island_pier_(H.L.I.T._pic)_-_Flickr.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/North_Brother_Island_pier_%28H.L.I.T._pic%29_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY 2.0",
+        "credit": "H.L.I.T., North Brother Island",
+        "width": 3005,
+        "height": 2000,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/North_Brother_Island_pier_%28H.L.I.T._pic%29_-_Flickr.jpg/1920px-North_Brother_Island_pier_%28H.L.I.T._pic%29_-_Flickr.jpg"
+        ],
+        "file": "media/commons_96235362_269c60.jpg",
+        "use": true,
+        "query": "curid:96235362",
+        "ref": "curid:96235362",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      }
+    ]
+  },
+  "sig": {
+    "cold-open": "5ac4e174cd08",
+    "fever": "f440713306ba",
+    "immigrant": "d75171398898",
+    "first-jobs": "d75171398898",
+    "kitchens": "d75171398898",
+    "oyster-bay": "d75171398898",
+    "soper": "d75171398898",
+    "trail": "25f36dcc23de",
+    "fork": "d75171398898",
+    "baker": "7ef3c0a67243",
+    "island": "ffa004f66af7",
+    "court": "0bcba7f89cff",
+    "release": "d75171398898",
+    "mary-brown": "d75171398898",
+    "second-exile": "d75171398898",
+    "others": "d75171398898",
+    "carriers": "7d8152a90e91",
+    "death": "d75171398898",
+    "baker-later": "d5e49e389895",
+    "defeat": "57ab5ef79e6d",
+    "today": "27272b5bad99"
+  }
+}

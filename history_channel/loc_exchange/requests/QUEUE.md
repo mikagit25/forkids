@@ -474,3 +474,30 @@ Scenes and what they show (approx. photos still needed):
 | vaccine | +7 | diphtheria immunization posters 1920s-40s (NLM!), Schick test, school vaccination 1930s, Glenny, toxoid |
 | today | +3 | Iditarod (CC BY), Nome today, Seppala Drive / monument |
 Note: Chronicling America front pages Jan 28 – Feb 3, 1925 are probably the best source for kaasen/saved/cold-open (headline crops).
+
+## Request 3.12 — NEW episode typhoid-mary (script ready, ~15 min, 21 scenes; needs ~140 photos, has ~15)
+Your 3 NLM picks are in (placards, family inoculation). Rules as always; newspapers up to 1928 are welcome
+(New York American 20 June 1909 page with the "Typhoid Mary" drawing is already on Commons; other 1907-1915 NY papers about Mallon/Sloane Hospital welcome as crops).
+| scene | needs | what |
+|---|---|---|
+| cold-open | +6 | New York 1907 streets, police 1900s, East River, North Brother Island hospital |
+| fever | +6 | typhoid wards 1900s, NY tenements (LoC Detroit/Bain), water pumps/wells, Eberth/Budd portraits |
+| immigrant | +7 | Cookstown / Co. Tyrone 1880s, Irish emigrants on ships, Castle Garden 1880s, Irish servant girls |
+| first-jobs | +6 | Mamaroneck 1900, East Hampton 1900, New York townhouses, laundresses 1900s |
+| kitchens | +6 | Dark Harbor/Islesboro Maine 1900s, Long Island mansions (Sands Point), servants' kitchens 1900s |
+| oyster-bay | +6 | Oyster Bay 1900-1910 (LoC Detroit Publishing), Sagamore Hill, Long Island summer houses |
+| soper | +6 | George Soper portrait, NYC Health Dept 1900s, Ithaca typhoid 1903, water testing labs |
+| trail | +6 | employment agencies NY 1900s, Park Avenue 1907, Tuxedo Park, bacteriology lab |
+| fork | +6 | NY kitchens 1900s, Third Avenue El, rooming houses |
+| baker | +5 | NY police 1907, horse ambulance, Willard Parker Hospital |
+| island | +5 | Riverside Hospital buildings, East River ferries, General Slocum wreck (NO bodies) |
+| court | +5 | NY courthouse 1909, Hearst, New York American 1909 pages |
+| release | +6 | NY laundries 1910, Ernst Lederle, NY street 1910-14 |
+| mary-brown | +6 | Sloane Maternity Hospital, NY hospitals 1915, hospital kitchens |
+| second-exile | +6 | hospital labs 1920s, North Brother Island 1920s-30s |
+| others | +6 | NY Health Dept inspectors 1910s, bakeries/food trade, immigrants |
+| carriers | +5 | bacteriology 1920s-30s, typhoid posters (NLM), microscopes |
+| death | +5 | NY 1938, St Luke's Church Bronx, hospital wards 1930s |
+| baker-later | +6 | Bureau of Child Hygiene, Hell's Kitchen, milk stations, baby clinics (LoC/NLM, PD) |
+| defeat | +6 | Jersey City water 1908, chlorination plants, army typhoid vaccination 1909-1918, Almroth Wright |
+| today | +4 | North Brother Island ruins (CC BY), herons |

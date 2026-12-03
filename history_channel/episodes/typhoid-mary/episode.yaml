@@ -1,0 +1,253 @@
+# Status: script v1 (3.12.2026); facts in factcheck.md (sources: private/tm_*.txt, Wikipedia)
+# Tone: fair to Mary Mallon — she was a working immigrant woman, not a villain; no photos of the sick or the dead.
+title: "Typhoid Mary: The Healthy Cook Who Spread a Deadly Fever"
+subtitle: "Mary Mallon, the first known healthy carrier in America, and the island where New York kept her for twenty six years"
+slug: typhoid-mary
+language: en
+era: [1880, 1940]
+visual_context: "New York 1900s cook kitchen typhoid North Brother Island Riverside Hospital"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1907
+  mood: somber
+thumbnail:
+  scene: island
+  big: "TYPHOID MARY"
+  small: "HEALTHY, AND DEADLY"
+scenes:
+- id: cold-open
+  montage: true
+  speed: 1.0
+  narration: >
+    In March 1907, a doctor and the police came for a cook in New York. They found her hiding in a shed, and she came
+    out fighting. She felt perfectly healthy. Yet wherever she worked,
+    people fell sick with typhoid fever. She would spend twenty six years of her life on a small island in the East
+    River, and her name would become an insult. This is the story of Mary Mallon, the woman the newspapers called
+    Typhoid Mary.
+  candidates: ["New York 1907 street", "Park Avenue 1900s", "North Brother Island", "Mary Mallon"]
+  images:
+    - file: "curid:97903642"
+- id: fever
+  title: The Fever
+  narration: >
+    Typhoid fever is caused by a bacterium that lives in the human gut and spreads through water and food dirtied by
+    human waste. It brings weeks of high fever, and before modern medicine it killed many of those it struck. In 1847,
+    the English doctor William Budd noticed that the victims of an outbreak near Bristol had all drawn water from the
+    same well. In 1880 Karl Eberth described the bacillus. Around 1900, New York City still reported three to
+    four and a half thousand cases of typhoid every year, and many of the sick died.
+  candidates: ["typhoid fever 1900s", "William Budd", "Karl Eberth", "New York tenement 1900", "typhoid ward 1900"]
+  images:
+    - {file: "web:nlm:101584655X109", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X109-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584655X109-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Typhoid Fever (Connecticut health office placard)", date: "ca. 1905", note: "typhoid placard of Mary Mallon's era"}   # LoC via Chrome
+    - {file: "web:nlm:101444413", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444413-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444413-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Typhoid Fever: This Notice is Posted in Compliance with Law", note: "quarantine notice"}   # LoC via Chrome
+- id: immigrant
+  title: A Girl from Tyrone
+  narration: >
+    Mary Mallon was born in 1869 in Cookstown, in County Tyrone, in the north of Ireland. In 1883, when she was about
+    fifteen, she crossed the Atlantic on the steamship Ethiopia and went to live with an aunt in New York. Like many
+    young Irish women, she went into service. She became a cook for wealthy families, and a
+    good one. She earned good wages and a good reputation. Her biographer later noted that for an unmarried Irish
+    immigrant woman, few other careers were open.
+  candidates: ["Cookstown Ireland 1880s", "Irish emigrants ship 1880s", "Castle Garden immigrants", "Irish cook servant 1890s"]
+  images:
+- id: first-jobs
+  title: Bad Luck
+  narration: >
+    The first traces appeared years before anyone was looking. From 1897 to 1900 Mary cooked for a family in
+    Mamaroneck, outside New York. No one in the family fell ill, but in September 1900 a guest came down with typhoid
+    ten days after he arrived. He had just come from East Hampton, where there had been an outbreak, so no one thought
+    twice. The next year Mary worked for another family for eleven months. In December 1901, their laundress went into
+    hospital with typhoid. Each case, on its own, looked like bad luck.
+  candidates: ["Mamaroneck 1900", "East Hampton 1900", "New York townhouse 1900s", "laundress 1900s"]
+  images:
+- id: kitchens
+  title: Summer Houses
+  narration: >
+    The rich families of New York spent their summers by the sea, and their cooks went with them. In 1902 Mary cooked
+    for the lawyer Coleman Drayton in Dark Harbor, Maine. Nine people in the household caught typhoid, four of the
+    family and five of the staff. Only Drayton and the cook stayed well. Mary helped to nurse the sick, and Drayton paid
+    her a bonus of fifty dollars. Two doctors investigated and blamed the footman. In 1904, at a summer house in Sands
+    Point, four servants fell ill. An official from the city blamed the laundress. No one suspected the cook.
+  candidates: ["Maine summer cottage 1900s", "Long Island mansion 1900s", "servants kitchen 1900s", "Sands Point"]
+  images:
+- id: oyster-bay
+  title: Oyster Bay, 1906
+  narration: >
+    In the summer of 1906 the banker Charles Henry Warren rented a large house at Oyster Bay on Long Island, next
+    door to Theodore Roosevelt's home at Sagamore Hill. Mary was hired as the cook on the fourth of August. On
+    the twenty seventh, one of Warren's daughters came down with typhoid, and within days six of the eleven people in
+    the house were sick. All of them recovered. But the owner of the house, George Thompson, feared that no one would
+    ever rent it again. He hired an expert to find out what had happened.
+  candidates: ["Oyster Bay 1900s", "Long Island summer house 1906", "Sagamore Hill", "Oyster Bay harbor"]
+  images:
+- id: soper
+  title: The Epidemic Fighter
+  narration: >
+    George Soper was a sanitary engineer. In 1900 he had been sent to Galveston after the great hurricane, to take charge
+    of the sanitary reconstruction of the ruined city, and in 1904 he had stopped a typhoid epidemic in Ithaca. At Oyster
+    Bay, he tested the water, the milk, the plumbing and the food, and found nothing. Then he looked at the people. The
+    cook had arrived three weeks before the outbreak, and she had left soon after it. One of her specialities was ice
+    cream with fresh peaches, a dish served cold, with nothing to kill the germs on the cook's hands.
+  candidates: ["George Soper", "Galveston 1900 sanitation", "Ithaca typhoid 1903", "sanitary engineer 1900s"]
+  images:
+- id: trail
+  title: The Trail of a Cook
+  narration: >
+    Soper went to the employment agency that had sent her. They described an Irish woman of about forty, tall, heavy,
+    single, who seemed to be in perfect health. He followed her through ten years of jobs. She had worked for eight
+    families, and seven of them had suffered typhoid. Soper had read European research on so called healthy
+    carriers, people who carry the germ without ever feeling ill. No one had found one in America. Meanwhile Mary kept
+    cooking. In early 1907, in a house on Park Avenue, a chambermaid fell ill, and then the daughter of the family died.
+  candidates: ["employment agency servants 1900s", "Park Avenue 1907", "Tuxedo Park 1900s", "bacteriology laboratory 1900s"]
+  images:
+    - file: "curid:45391670"
+- id: fork
+  title: The Carving Fork
+  narration: >
+    In March 1907, Soper found Mary in the kitchen of the house where she was working. He told her that she might be
+    spreading typhoid, and asked for samples of her blood, urine and faeces. She seized a carving fork and came towards
+    him. I passed rapidly down the long narrow hall, Soper wrote, and felt rather lucky to escape. He tried again at
+    her lodgings on Third Avenue, and was driven off with a volley of curses. Mary had never been ill with typhoid. To
+    her, the accusation made no sense at all.
+  candidates: ["New York kitchen 1900s", "Third Avenue elevated 1900s", "New York rooming house 1900s", "cook 1900s"]
+  images:
+- id: baker
+  title: Doctor Baker
+  narration: >
+    The health department sent one of its own doctors, Sara Josephine Baker. She knew typhoid well: it had killed her
+    father and her brother, and afterwards, at sixteen, she had chosen medicine. On the twentieth of March 1907 she came back
+    with policemen. Mary opened the door with a long fork in her hand, then fled out of the back of the house. They found
+    her hiding in a shed. She came out fighting and swearing, Baker wrote, both of which she could do with appalling
+    efficiency and vigour. In the ambulance to the Willard Parker Hospital, Baker had to sit on her to hold her down.
+  candidates: ["Sara Josephine Baker", "New York police 1907", "ambulance horse-drawn New York 1900s", "Willard Parker Hospital"]
+  images:
+    - file: "curid:56183772"
+    - file: "curid:82437478"
+- id: island
+  title: North Brother Island
+  narration: >
+    At the hospital, her samples were tested three times a week, and again and again they were full of typhoid germs.
+    The doctors suggested removing her gall bladder, where the bacteria were thought to live. She refused. The health
+    department sent her to the Riverside Hospital on North Brother Island, a small island in the East River used for
+    people with dangerous infectious diseases. Three years earlier, more than a thousand people had died when the
+    steamship General Slocum burned and ran aground on its shore. Mary lived alone in a small cottage beside the
+    hospital.
+  candidates: ["North Brother Island Riverside Hospital", "East River 1900s", "General Slocum 1904", "quarantine hospital New York"]
+  images:
+    - file: "curid:183921376"
+    - file: "curid:69467752"
+    - file: "curid:67736542"
+- id: court
+  title: The Most Dangerous Woman in America
+  narration: >
+    In 1909, after two years on the island, Mary went to court. A lawyer, probably paid by William Randolph Hearst's
+    newspaper the New York American, demanded her release. The paper called her Typhoid Mary, the most harmless and yet
+    the most dangerous woman in America. The judges ruled against her. They pointed to a Supreme Court decision of
+    1905 which allowed states to force vaccination to protect the public. A city could take away one person's freedom
+    to protect everyone else. Mary went back to the island.
+  candidates: ["New York American 1909", "William Randolph Hearst", "New York courthouse 1900s", "1909 newspaper"]
+  images:
+    - file: "curid:689799"
+- id: release
+  title: A Promise
+  narration: >
+    In 1910, a new health commissioner, Ernst Lederle, let her go. She signed a promise to report to the health
+    department every three months and never to work as a cook again. Lederle found her a job in a laundry. But Mary
+    still did not believe that she was dangerous. Within a few years,
+    the department had lost track of her.
+  candidates: ["New York laundry 1910", "laundress 1910s", "New York street 1910", "Ernst Lederle"]
+  images:
+- id: mary-brown
+  title: Mary Brown
+  narration: >
+    In October 1914, the Sloane Maternity Hospital in Manhattan hired a new cook called Mary Brown. In January and
+    February 1915, twenty five people at the hospital caught typhoid, and two of them died. George Soper was called in.
+    He compared the handwriting of Mary Brown with letters written by Mary Mallon, and they were the same. In March 1915
+    she was found and taken back to North Brother Island. This time, there would be no court case and no release.
+  candidates: ["Sloane Maternity Hospital New York", "hospital kitchen 1915", "New York 1915", "nurses 1915 New York"]
+  images:
+- id: second-exile
+  title: Twenty Three Years
+  narration: >
+    Mary lived on the island for the rest of her life. She baked cakes and made jewellery from beads to sell to the
+    staff and patients. In 1918 she was given a job in the hospital, and by 1925 she was working in its laboratory,
+    washing bottles, recording results and helping with the tests, the same kind of tests that had condemned her. A
+    young doctor, Alexandra Plavska, became her friend. Later, Mary was allowed day trips to the city, and she visited
+    the Plavska family at home. Her colleagues remembered her as a dependable worker who was always on time.
+  candidates: ["hospital laboratory 1920s", "Riverside Hospital North Brother Island 1920s", "laboratory bottles 1920s", "East River ferry 1920s"]
+  images:
+- id: others
+  title: The Others
+  narration: >
+    Mary was not the only healthy carrier. By the time she died, New York had found more than four hundred of them.
+    A carrier named Tony Labella was linked to eighty seven cases and two deaths, then broke the rules and caused
+    thirty five more cases and three more deaths. Officials found him work outside the food trade. None of the others was
+    locked away as long as Mary. Historians point to her gender, her class and her Irish background. As early as 1908
+    a health department scientist had asked, has the city a right to deprive her of her liberty for perhaps her whole
+    life?
+  candidates: ["New York Department of Health 1910s", "immigrants New York 1910s", "public health inspector 1910s", "bakery New York 1910s"]
+  images:
+- id: carriers
+  title: The Hidden Germ
+  narration: >
+    Doctors slowly learned how a healthy carrier works. In some people who catch typhoid, the germ is never cleared. It
+    settles in the gall bladder, and can pass out of the body for years while the carrier feels perfectly well. In 1933
+    the American Medical Association estimated that between two and five of every hundred typhoid patients became
+    carriers. Today, in Los Angeles County, a chronic carrier signs an agreement with the health department and is
+    tested twice a year until treatment has cleared the infection. Mary's case taught medicine that a person who looks
+    healthy can still spread a disease, a lesson the world had to learn again during the Covid pandemic.
+  candidates: ["bacteriology laboratory 1930s", "Salmonella typhi microscope", "public health laboratory", "typhoid bacillus culture"]
+  images:
+    - file: "curid:7137472"
+- id: death
+  title: The End
+  narration: >
+    In December 1932, Mary suffered a stroke that left her paralysed. She spent her last six years in a bed in the
+    island hospital, and the Plavska family came to visit her. She died on the eleventh of November 1938, aged sixty
+    nine. Her funeral was held at Saint Luke's Church, and she was buried in Saint Raymond's Cemetery. Up
+    to fifty seven cases of typhoid, and three deaths, had been connected to her.
+  candidates: ["Saint Raymond's Cemetery Bronx", "New York 1938", "hospital ward 1930s", "church New York 1930s"]
+  images:
+- id: baker-later
+  title: Saving the Babies
+  narration: >
+    Josephine Baker went on to become one of the great figures of American public health. In Hell's Kitchen, then
+    the worst slum in New York, she and her nurses taught mothers how to feed, clothe and clean their babies, and set up
+    a station that gave out clean milk. She made single doses of eye drops that protected newborns from blindness, and
+    the number of babies blinded each year fell from about three hundred to three. In 1917 she pointed out that a baby
+    born in the United States was more likely to die than a soldier fighting in the First World War.
+  candidates: ["Sara Josephine Baker", "Hell's Kitchen 1900s", "milk station New York 1910s", "baby clinic New York 1910s"]
+  images:
+    - file: "curid:82437479"
+- id: defeat
+  title: How Typhoid Was Beaten
+  narration: >
+    In the end, typhoid was beaten less by locking up carriers than by clean water. In 1908, Jersey City became the
+    first American city to disinfect its drinking water with chlorine, and others soon followed. A vaccine, developed
+    by the British doctor Almroth Wright in 1896, protected soldiers, and in 1911 the United States Army made it
+    compulsory. Typhoid, which had often killed more soldiers than the enemy, faded from American cities. Today it can
+    be treated with antibiotics, though it still strikes millions of people in places without clean water.
+  candidates: ["water filtration plant 1910s", "Jersey City water 1908", "typhoid vaccination army 1911", "Almroth Wright"]
+  images:
+    - {file: "web:nlm:101447746", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447746-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447746-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Family receives inoculations against typhoid fever", date: "1930?", note: "typhoid vaccination"}   # LoC via Chrome
+- id: today
+  title: The Island Today
+  narration: >
+    Her nickname outlived her. Already in 1909 newspapers used Typhoid Mary for anyone who spread disease, and during
+    the AIDS crisis and the Covid pandemic her case was argued over again: how far may the public be protected at the
+    cost of one person's freedom? North Brother Island is now abandoned. A dense forest hides the ruins of the old
+    hospital, and the island is a sanctuary for water birds, closed to the public. If you enjoyed this journey into
+    the past, subscribe to Archive Tales. There are many more stories in the archives.
+  candidates: ["North Brother Island abandoned", "North Brother Island ruins", "East River New York islands", "Riverside Hospital ruins"]
+  images:
+    - file: "curid:133189787"
+    - file: "curid:96235362"
+tags: [Typhoid Mary, Mary Mallon, typhoid fever, asymptomatic carrier, North Brother Island, George Soper, Sara Josephine Baker,
+  New York history, public health history, quarantine, history documentary, Archive Tales, epidemics, Irish immigrants]
+references:
+- 'Wikipedia: Mary Mallon; George Soper; S. Josephine Baker; Typhoid fever; North and South Brother Islands (New York City)'
+- 'Judith Walzer Leavitt, Typhoid Mary: Captive to the Public''s Health (1996)'

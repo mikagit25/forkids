@@ -1,6 +1,6 @@
 # typhoid-mary picks - Chrome session 2026-12-02. Part 1: NLM placards (files in inbox/other/). Chronicling America 1907-1915 next.
 
-- scene: tbd
+- scene: fever
   source: nlm
   id: '101584655X109'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101584655X109-img
@@ -11,7 +11,7 @@
   date: 'ca. 1905'
   note: "typhoid placard of Mary Mallon's era"
 
-- scene: tbd
+- scene: fever
   source: nlm
   id: '101444413'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444413-img
@@ -22,7 +22,7 @@
   date: ''
   note: "quarantine notice"
 
-- scene: tbd
+- scene: defeat
   source: nlm
   id: '101447746'
   image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447746-img
