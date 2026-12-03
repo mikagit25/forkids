@@ -501,3 +501,23 @@ Your 3 NLM picks are in (placards, family inoculation). Rules as always; newspap
 | baker-later | +6 | Bureau of Child Hygiene, Hell's Kitchen, milk stations, baby clinics (LoC/NLM, PD) |
 | defeat | +6 | Jersey City water 1908, chlorination plants, army typhoid vaccination 1909-1918, Almroth Wright |
 | today | +4 | North Brother Island ruins (CC BY), herons |
+
+## Request 3.12 (b) — malaria: voiced 16.4 min, ~87 photos short (your 2.12 NLM/LoC picks are in: Panama, WWII posters, DDT)
+| scene | needs | what |
+|---|---|---|
+| cold-open | +4 | mosquitoes (Wellcome/CDC PHIL PD), swamps, quinine bottles, WWII malaria posters |
+| ancient | +7 | Hippocrates, Roman Campagna/Pontine Marshes old prints, Egyptian/Chinese medical texts, ancient Rome |
+| bad-air | +8 | "mal'aria" Rome 18th-19th c. prints, Campagna fever paintings (PD), marsh villages, Ostia |
+| bark | +2 | cinchona tree botanical plates, Jesuit bark / "Jesuits' powder", Peru/Andes old prints |
+| quinine | +4 | Pelletier & Caventou 1820, quinine factories, Dutch Java cinchona plantations (Tropenmuseum CC BY-SA no! only PD/CC BY) |
+| empire | +3 | quinine in colonial Africa/India 1880-1910, tonic water, soldiers taking quinine |
+| laveran | +3 | Alphonse Laveran, Constantine (Algeria) military hospital, his microscope drawings |
+| manson | +4 | Patrick Manson, Ronald Ross (Secunderabad 1897), mosquito experiments, Ross's notebook |
+| grassi | +4 | Battista Grassi, Anopheles drawings, Italian anti-malaria campaigns 1900s, Pontine Marshes drainage 1930s |
+| fever-cure | +7 | Wagner-Jauregg, Vienna asylum 1917-1920s, malaria therapy ward (no patients' faces in distress) |
+| ddt | +4 | DDT spraying 1944-50 (NARA/CDC PHIL PD), Naples 1944, airplanes spraying |
+| eradication | +5 | WHO eradication 1955-69 (PD/CC BY only), spray teams, house marking, stamps 1962 "World united against malaria" |
+| silent-spring | +6 | Rachel Carson (USFWS PD photos), DDT and birds, 1962-72 |
+| project-523 | +10 | China 1960s-70s public domain images (rare: skip if none), Vietnam war jungle malaria (NARA PD), sweet wormwood Artemisia annua (CC BY), Ge Hong old texts |
+| artemisinin | +6 | Artemisia annua plants (CC BY), lab 1970s, artemisinin structure, 2015 Nobel (CC BY only) |
+| today | +10 | bed nets (CDC/USAID PD), RDT tests, mosquito labs, vaccines RTS,S/R21 (CC BY), Africa health workers (USAID/CDC PD) |
