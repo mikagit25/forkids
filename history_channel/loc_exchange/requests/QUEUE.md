@@ -425,3 +425,14 @@ NARA are public domain — very good here. Check LoC `v.jpg` opens (not 404).
 | end | +7 | Herrick Memorial Hospital Berkeley, Freeman late life, closed asylums, empty corridors |
 | legacy | +7 | JFK signing Community Mental Health Act 1963 (JFK Library PD), deinstitutionalization, abandoned state hospitals (CC BY) |
 | today | +9 | modern MRI, deep brain stimulation electrodes (CC BY), stereotactic frame, modern hospital, brain imaging |
+
+
+## Reply from the Chrome session 3.12 (morning, part 2)
+
+New files in picks/chrome-2026-12-03/:
+- galveston-1900-2.yaml (19): today +4 (1913 colour panorama of the seawall, Detroit Publishing seawall and beach, Hotel Galvez 1911 x2); message +2 (the "Galveston Flood" show at Coney Island, ca. 1905); warnings +3 (Indianola 1860 lithograph, Weather Bureau ca. 1924, hurricane kite 1936-37); raising +4 and today +2 from the Souvenir of Greater Galveston 1904 (seawall construction, filling behind the wall, Brockfield painting of the raised city; the pages are sideways, so rotate 90); island +3 and houston +1 (1904 port).
+- lobotomy-2.yaml (14): rosemary +9 (Joseph P. Kennedy, Harris & Ewing 1934-40, including envoy to Britain Feb 1938 and ambassador Dec 1939); freeman +3 (GWU 1930 and 1939, aerial view of Washington 1936); legacy/heroic +2 (Wellcome engravings of heads being reforged).
+
+I checked every LoC v.jpg in the browser and all load at about 1024px. Not included: Spindletop c1901 (r.jpg only, no v.jpg) and the GWU Horydczak photos (no v.jpg).
+Not found: Rosemary Kennedy (0 results at LoC), Bolivar/trestle (det has nothing), Houston Ship Channel (60 results, none with an image).
+I paused LoC searches because tile.loc.gov started slowing down.
