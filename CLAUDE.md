@@ -297,7 +297,9 @@ python3 -m sensory.episode --minutes 2 --queue-dir out/q      # тест, не �
 | `reuse_now` | Переиспользовать с доработкой под v2.1 |
 | `new_v2` | Новый контент, создавать по плану фаз |
 
-### Замороженные типы (НЕ ГЕНЕРИРОВАТЬ):
+### Архив неудачных форматов v1 (НЕ ГЕНЕРИРОВАТЬ и не возвращаться к ним — решение владельца 04.12.2026)
+Старые алгоритмы были хуже; новые форматы делаются заново в `sensory/` (счёт, цвета, поезд, звёзды, грузовики,
+раскраска-игра) и не считаются «размороженными» старыми типами, даже если тема похожа.
 `color_learn`, `number_learn`, `shape_learn`, `shape_learn_v2`, `dance_shape`,
 `dance_pet`, `dance_item`, `dance_fruits_group`, `dance_fruits_2stage`,
 `wiggle_party`, `transform_block`, `sensory_loop`, `ocd_vehicles`,
