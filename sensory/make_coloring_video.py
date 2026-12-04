@@ -152,7 +152,10 @@ def main():
     stem = f"sensory_coloring_{datetime.date.today():%Y%m%d}_{seed}"
     silent = work / "video.mp4"
     print(f"🎬 rendering {P.total:.0f}s with {a.procs} processes …")
-    render_video(seed, P.total, silent, work, a.procs)
+    if silent.exists() and silent.stat().st_size > 1_000_000:
+        print("   reusing rendered video from the work dir")
+    else:
+        render_video(seed, P.total, silent, work, a.procs)
     mixed = work / "mix.wav"
     audio(P, files, seed, mixed, work)
     mp4 = q / f"{stem}.mp4"
@@ -165,7 +168,7 @@ def main():
     pics = ", ".join(nice[n] for n in names[:-1]) + " and " + nice[names[-1]]
     import yaml
     meta = {
-        "title": f"Coloring Game with Happy Bear 🎨 Learn Colors for Toddlers • Apple, Sun, Balloons & Rainbow • {round(P.total / 60)} Minutes",
+        "title": f"Coloring Game with Happy Bear 🎨 Learn Colors for Toddlers • Apple, Balloons & Rainbow • {round(P.total / 60)} Minutes",
         "description": DESC.format(pics=pics),
         "tags": ["coloring for kids", "learn colors", "coloring game", "colors for toddlers", "colours for kids",
                  "toddler learning", "preschool", "learn colours", "rainbow colors", "happy bear kids", "kids coloring",

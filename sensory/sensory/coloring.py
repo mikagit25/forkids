@@ -154,12 +154,12 @@ def grass(ctx):
 
 def balloon(cx, cy):
     def f(ctx):
-        _ellipse(ctx, cx, cy, 105, 130)
-        _poly(ctx, [(cx - 18, cy + 140), (cx, cy + 125), (cx + 18, cy + 140)])
+        _ellipse(ctx, cx, cy, 88, 115)
+        _poly(ctx, [(cx - 16, cy + 125), (cx, cy + 110), (cx + 16, cy + 125)])
     return f
 
 
-BALLOONS = [(260, 300), (440, 240), (620, 300), (800, 250)]
+BALLOONS = [(215, 300), (405, 240), (595, 300), (785, 250)]
 
 
 def bear_head(ctx):
@@ -233,7 +233,7 @@ def _strings(ctx, t, alive):
     ctx.save(); ctx.set_source_rgb(*OUTLINE); ctx.set_line_width(5)
     for i, (cx, cy) in enumerate(BALLOONS):
         sway = 12 * math.sin(t * 2 + i) if alive else 0
-        ctx.move_to(cx, cy + 140); ctx.curve_to(cx - 30 + sway, cy + 260, cx + 30, cy + 330, 520 + (i - 1.5) * 25, 760)
+        ctx.move_to(cx, cy + 125); ctx.curve_to(cx - 30 + sway, cy + 260, cx + 30, cy + 330, 520 + (i - 1.5) * 25, 760)
         ctx.stroke()
     ctx.restore()
 
@@ -546,9 +546,14 @@ class Renderer:
                     ctx.set_source_rgba(1, 1, 1, 0.16)
                     ctx.arc(f.at[0] - 40, f.at[1] - 60, 90, 0, 2 * math.pi); ctx.fill()
             ctx.restore()
-        for r in pic.regions:                                  # crisp outlines on top
-            ctx.save(); r.path(ctx)
-            ctx.set_source_rgb(*OUTLINE); ctx.set_line_width(7); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke()
+        for r in pic.regions:                                  # crisp outer outlines on top (union only, no inner circles)
+            ctx.save()
+            ctx.push_group()
+            r.path(ctx)
+            ctx.set_source_rgb(*OUTLINE); ctx.set_line_width(14); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+            ctx.stroke_preserve()
+            ctx.set_operator(cairo.OPERATOR_CLEAR); ctx.fill()
+            ctx.pop_group_to_source(); ctx.paint()
             ctx.restore()
         if pic.extra:
             pic.extra(ctx, t, alive)
@@ -689,6 +694,8 @@ def sfx(kind: str, sr=44100) -> np.ndarray:
         for i, f in enumerate((523.25, 659.25, 783.99, 1046.5)):
             tt = np.arange(int(sr * (1.4 - i * 0.12))) / sr
             seg = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 3) * 0.25
-            out[int(i * 0.12 * sr):int(i * 0.12 * sr) + len(seg)] += seg.astype(np.float32)
+            a = int(i * 0.12 * sr)
+            n = min(len(seg), len(out) - a)
+            out[a:a + n] += seg[:n].astype(np.float32)
         return out
     raise ValueError(kind)
