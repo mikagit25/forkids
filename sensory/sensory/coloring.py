@@ -21,6 +21,7 @@ W, H, FPS = 1920, 1080, 30
 PAPER = (70, 70, 1340, 940)            # x, y, w, h of the drawing paper
 PIC_SCALE = 1.12                        # picture space 1000x800 -> paper
 OUTLINE = (0.13, 0.11, 0.20)
+FONT_FACE = "Noto Sans Display Condensed Black"   # = assets BebasNeue-Regular.ttf as installed in fontconfig
 
 COLORS = {
     "red": (0.93, 0.20, 0.22), "orange": (1.0, 0.56, 0.10), "yellow": (1.0, 0.84, 0.12),
@@ -456,19 +457,46 @@ class Renderer:
         pi, t_in, t_alive, t_out = self._pic_index(t)
         # paper slides in from the right at t_in, out to the left at t_out (last 0.5 s)
         slide = 0.0
-        if t < t_in + 0.7:
+        if t < t_in:
+            slide = 2000
+        elif t < t_in + 0.7:
             slide = (1 - _ease((t - t_in) / 0.7)) * 1500
         elif t > t_out - 0.5 and pi < len(P.pic_spans) - 1:
             slide = -_ease((t - (t_out - 0.5)) / 0.5) * 1600
         ctx.save(); ctx.translate(slide, 0)
         self._paper(ctx, t, pi, t_alive)
         ctx.restore()
+        if P.pic_spans and t < P.pic_spans[0][0] + 0.7:          # intro title
+            self._title(ctx, t, P.pic_spans[0][0])
         self._palette(ctx, t)
         self._word(ctx, t)
         self._stars(ctx, t)
         self._brush(ctx, t)
         buf = np.ndarray((H, W, 4), np.uint8, surf.get_data())
         return buf[:, :, [2, 1, 0]].copy()
+
+    def _title(self, ctx, t, t_end):
+        a = min(1, t / 0.6) * (1 - _ease((t - (t_end - 0.2)) / 0.8)) if t > t_end - 0.2 else min(1, t / 0.6)
+        ctx.save()
+        ctx.select_font_face(FONT_FACE, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        for k, (txt, size, y) in enumerate((("COLORING TIME!", 210, 470), ("WITH HAPPY BEAR", 110, 610))):
+            ctx.set_font_size(size * (1 + 0.03 * math.sin(t * 4 + k)))
+            e = ctx.text_extents(txt)
+            x = 760 - e.width / 2 - e.x_bearing
+            ctx.move_to(x, y); ctx.text_path(txt)
+            ctx.set_source_rgba(1, 1, 1, a); ctx.set_line_width(26); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke_preserve()
+            g = cairo.LinearGradient(x, 0, x + e.width, 0)
+            for i, c in enumerate(["red", "orange", "yellow", "green", "blue", "purple"]):
+                g.add_color_stop_rgba(i / 5, *COLORS[c], a)
+            ctx.set_source(g); ctx.fill_preserve()
+            ctx.set_source_rgba(*OUTLINE, a); ctx.set_line_width(5); ctx.stroke()
+        ctx.restore()
+        for k in range(6):                          # paint drops bouncing under the title
+            c = PALETTE[k]
+            x = 470 + k * 115
+            y = 760 - 40 * abs(math.sin(t * 3 + k * 0.6))
+            ctx.set_source_rgba(*COLORS[c], a); ctx.arc(x, y, 34, 0, 2 * math.pi); ctx.fill_preserve()
+            ctx.set_source_rgba(*OUTLINE, a); ctx.set_line_width(5); ctx.stroke()
 
     def _background(self, ctx, t):
         g = cairo.LinearGradient(0, 0, 0, H)
@@ -576,7 +604,7 @@ class Renderer:
                 u = (t - a) / (b - a)
                 s = _ease(min(1, u * 5)) * (1 - _ease(max(0, (u - 0.8) / 0.2)))
                 ctx.save()
-                ctx.select_font_face("Bebas Neue", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+                ctx.select_font_face(FONT_FACE, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
                 ctx.set_font_size(150 * (0.6 + 0.4 * s))
                 txt = c.upper()
                 e = ctx.text_extents(txt)
@@ -616,7 +644,7 @@ class Renderer:
                     x += 22 * math.sin(t * 22); y += 10 * math.cos(t * 17)
                 else:
                     y += 10 * math.sin(t * 4)
-        ctx.save(); ctx.translate(x, y); ctx.rotate(-0.65)
+        ctx.save(); ctx.translate(x, y); ctx.scale(1.45, 1.45); ctx.rotate(-0.65)
         ctx.set_source_rgba(0, 0, 0, 0.2); _rrect(ctx, -10, -10, 34, 260, 14); ctx.fill()
         ctx.set_source_rgb(0.85, 0.55, 0.25); _rrect(ctx, -14, 70, 28, 220, 14); ctx.fill_preserve()   # handle
         ctx.set_source_rgb(*OUTLINE); ctx.set_line_width(4); ctx.stroke()

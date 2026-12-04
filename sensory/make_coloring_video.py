@@ -29,12 +29,15 @@ FONT = ROOT / "assets" / "fonts" / "BebasNeue-Regular.ttf"
 GENRE = "march"
 
 
-def setup(seed: int):
+def setup(seed: int, estimate=False):
     rnd = random.Random(seed)
     pics = C.pictures(rnd)
     L = C.lines(pics)
-    files = V.ensure(L, "coloring")
-    dur = {k: V.duration(p) for k, p in files.items()}
+    if estimate:              # preview without TTS: ~2.6 words/s
+        files, dur = {}, {k: 0.4 + len(v.split()) / 2.6 for k, v in L.items()}
+    else:
+        files = V.ensure(L, "coloring")
+        dur = {k: V.duration(p) for k, p in files.items()}
     P = C.build(pics, dur, random.Random(seed + 1))
     return P, files
 
@@ -127,9 +130,10 @@ def main():
     ap.add_argument("--queue-dir", default=str(ROOT / "output" / "pilots"))
     ap.add_argument("--preview", default=None, help="comma separated seconds: render stills only")
     ap.add_argument("--procs", type=int, default=2)
+    ap.add_argument("--no-voice", action="store_true", help="preview only: estimate line lengths, no TTS")
     a = ap.parse_args()
     seed = a.seed if a.seed is not None else int(datetime.datetime.now().timestamp()) % 100000
-    P, files = setup(seed)
+    P, files = setup(seed, estimate=a.no_voice and bool(a.preview))
     print(f"plan: {P.total / 60:.1f} min, pictures {[p.name for p in P.pics]}")
     if a.preview:
         R = C.Renderer(P, str(FONT))
