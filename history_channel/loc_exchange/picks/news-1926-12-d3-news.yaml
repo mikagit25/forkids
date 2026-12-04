@@ -116,3 +116,23 @@
   date: '1926-12-21'
   paper: "The Cordele dispatch (Cordele, Georgia)"
   note: "'Cobb and Speaker mentioned in game probe' - out of reach in latest charges"
+
+# --- added 4.12 (Chrome) ---
+
+- scene: teapot
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121701:0530/full/pct:100/0/default.jpg
+  crop: [0.56, 0.056, 0.98, 0.316]
+  page_url: https://www.loc.gov/resource/sn82014248/1926-12-17/ed-1/?sp=1
+  date: '1926-12-17'
+  paper: "Daily Kennebec journal (Augusta, Me.)"
+  note: "'Adverse comment voiced over jury verdict - Fall and Doheny not guilty of conspiracy to defraud U.S. Govt'"
+
+- scene: christmas
+  kind: newspaper
+  image: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn84022374:00513683418:1926122201:0853/full/pct:100/0/default.jpg
+  crop: [0, 0.577, 0.4, 0.877]
+  page_url: https://www.loc.gov/resource/sn84022374/1926-12-22/ed-1/?sp=1
+  date: '1926-12-22'
+  paper: "Ellsworth American (Ellsworth, Me.)"
+  note: "Local Christmas ads, 22 Dec 1926: 'Merry Christmas' - figs, citron, ribbon candy, pop corn; jewelry"
