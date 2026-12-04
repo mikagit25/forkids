@@ -1,7 +1,7 @@
 # PESHTIGO 1871 - early picks (Chrome session 4.12), before the script. scene: tbd (suggested scene in note).
 # NB: iiif.archive.org returns 500 for these two items today, so image = BookReader page URL (archive.org/download/<id>/page/n<N-1>.jpg; add _w1600 for a size).
 
-- scene: tbd
+- scene: sugar-bush
   source: ia
   id: "sketch-of-the-great-fires-in-wisconsin-p2"
   image: "https://archive.org/download/sketch-of-the-great-fires-in-wisconsin/page/n1.jpg"
@@ -11,7 +11,7 @@
   date: "1871"
   note: "suggested: map / cold-open"
 
-- scene: tbd
+- scene: relief
   source: ia
   id: "greatconflagrati1872shea-p381"
   image: "https://archive.org/download/greatconflagrati1872shea/page/n380.jpg"
@@ -21,7 +21,7 @@
   date: "1872"
   note: "suggested: aftermath / sources"
 
-- scene: tbd
+- scene: chicago
   source: ia
   id: "greatconflagrati1872shea-p225"
   image: "https://archive.org/download/greatconflagrati1872shea/page/n224.jpg"
@@ -31,7 +31,7 @@
   date: "1872"
   note: "suggested: chicago (same night)"
 
-- scene: tbd
+- scene: chicago
   source: ia
   id: "greatconflagrati1872shea-p243"
   image: "https://archive.org/download/greatconflagrati1872shea/page/n242.jpg"
@@ -41,7 +41,7 @@
   date: "1872"
   note: "suggested: chicago (same night)"
 
-- scene: tbd
+- scene: chicago
   source: ia
   id: "greatconflagrati1872shea-p189"
   image: "https://archive.org/download/greatconflagrati1872shea/page/n188.jpg"
@@ -51,7 +51,7 @@
   date: "1872"
   note: "suggested: chicago (aftermath)"
 
-- scene: tbd
+- scene: chicago
   source: ia
   id: "greatconflagrati1872shea-p207"
   image: "https://archive.org/download/greatconflagrati1872shea/page/n206.jpg"
@@ -61,7 +61,7 @@
   date: "1872"
   note: "suggested: chicago (aftermath)"
 
-- scene: tbd
+- scene: chicago
   source: ia
   id: "greatconflagrati1872shea-p9"
   image: "https://archive.org/download/greatconflagrati1872shea/page/n8.jpg"

@@ -1,0 +1,214 @@
+# Status: script written 4.12.2026, fact-check in factcheck.md; images: Chrome picks + requests in QUEUE.md
+
+title: "Peshtigo 1871: The Forgotten Firestorm That Outburned Chicago"
+subtitle: "The deadliest fire in American history happened on the same night as the Great Chicago Fire"
+slug: peshtigo-1871
+language: en
+era: [1860, 1880]        # photos dated far outside this range are skipped (legacy scene names its years)
+visual_context: "Peshtigo fire 1871 Wisconsin"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1871
+  mood: tense
+sources: "Rev. Peter Pernin, The Finger of God Is There (1874; Wisconsin Magazine of History 1918-19); Frank Tilton, Sketch of the Great Fires in Wisconsin (Green Bay, 1871); Report to the Wisconsin Legislature 1873; Wikipedia: Peshtigo fire, Great Chicago Fire"
+
+scenes:
+  - id: cold-open
+    montage: true
+    narration: >
+      On the night of the eighth of October 1871, the city of Chicago caught fire. It burned for two days, and the whole world heard about it.
+      That same night, two hundred and fifty miles to the north, a wall of fire came out of the Wisconsin forest and swept over a lumber town called Peshtigo.
+      In about an hour the town was gone. Across the region, somewhere between twelve hundred and two thousand four hundred people died.
+      It was the deadliest fire in American history, and almost nobody remembers it.
+      This is the story of the Peshtigo firestorm, told largely in the words of a priest who survived it standing in a river.
+    images: []
+
+  - id: forest
+    chapter: "I. A Town Made of Wood"
+    date: "1871"
+    narration: >
+      In 1871, the land west of Green Bay, on Lake Michigan, was one great forest of pine, oak, maple and birch.
+      Here and there, along newly opened roads, settlers had cut clearings for farms and for little towns.
+      Peshtigo stood on a river of the same name, about six miles from the bay. It had some seventeen hundred people, and with the farms around it, perhaps two thousand.
+      Almost all of them depended on one company, owned by William Ogden, who had been the first mayor of Chicago. It ran sawmills and a big woodenware factory that turned out tubs and buckets by the thousand.
+      Everything in Peshtigo was made of wood: the houses, the sidewalks, the bridge over the river, the factory itself, and around the mills lay great piles of sawdust and scrap.
+      The town's Catholic priest was a Frenchman named Peter Pernin. He looked after two parishes, Peshtigo and Marinette on the bay, and that autumn he was building a new church.
+      Two years later he wrote down everything he saw, and his little book is the reason we know what happened.
+    images: []
+  - id: drought
+    chapter: "II. A Dry Year"
+    date: "September 1871"
+    narration: >
+      The year 1871 was unusually dry. In a country where rain usually came at the right time, little fell for months, and the swamps and creeks dried up.
+      Farmers took advantage of it to clear more land, cutting down trees and burning them where they lay. Hundreds of men building a new railroad line did the same.
+      Hunters and travellers lit fires at night to keep the animals away and left them smouldering in the morning.
+      By September, Pernin wrote, the woods were gleaming everywhere with fires lit by man.
+      On the twenty second of September he went hunting near a farm settlement called the Sugar Bush, lost his way, and found himself inside a ring of small flames creeping through the dry leaves. Men from the farm had to beat a path for him with branches.
+      Two days later, on a Sunday morning, the factory whistle sounded the alarm in the middle of church services. The fire had reached the river opposite the factory. Three hundred workers and half the town fought it all day with buckets and wet blankets.
+      The town was saved. Barrels of water were placed all around it, and people went back to work.
+      Some of them quietly buried their valuables in the sand, just in case.
+    images: []
+  - id: sunday
+    chapter: "III. Sunday, the Eighth of October"
+    date: "8 October 1871"
+    narration: >
+      On Saturday the seventh of October, Pernin waited for hours at the wharf for the steamboat to take him to another mission up the coast. It never came in.
+      The smoke over the bay was so thick that the captain did not dare approach the shore. So Pernin rode back to Peshtigo, and that is why he was there the next night.
+      Sunday was strangely still. A heavy, suffocating smoke darkened the sky. Young people strolled in the street, laughing and singing.
+      That afternoon an old Canadian parishioner dug a well beside the new church, so that there would be water if fire came again. Father, he said, not for a large sum of money would I give that well.
+      Around seven in the evening the wind began to rise in short gusts. In a field, Pernin watched old tree stumps burst into flame with no spark near them, as if the wind itself were made of fire.
+      Then, looking west, he saw a vast red glow above the smoke, and heard a distant roaring sound.
+    images: []
+
+  - id: roar
+    chapter: "IV. The Roar"
+    date: "8 October 1871"
+    narration: >
+      At about half past eight Pernin turned his horse loose in the street and began to dig a trench in his sandy garden, to bury his books and the church ornaments.
+      The air was so heavy that he could hardly lift his arms. Between strokes of the pickaxe he heard the roar coming closer. It sounded, he wrote, like many railway cars and locomotives coming into a station, or like thunder that never stopped.
+      His neighbours were having friends to tea, and through the window he could hear the girls laughing at the priest digging in the dark.
+      At about nine the hostess came out and asked him whether there was any danger. I do not know, he said, but if a fire breaks out, go to the river at once.
+      She took her family to the river, and they all lived. Of her eight guests that evening, six died.
+      Pernin went back for the tabernacle from his altar, the box that held the sacrament, and put it in a light wagon. In the house, sparks were flying from room to room with little cracks like gunpowder.
+      He opened the gate. At that moment the wind became a hurricane and carried the gate and the whole fence away.
+    images: []
+
+  - id: firestorm
+    chapter: "V. The Firestorm"
+    date: "8 October 1871"
+    narration: >
+      What hit Peshtigo was not an ordinary forest fire. A cold front was moving in, and its winds drove the scattered fires together into one.
+      Today we call it a firestorm. The fire becomes so hot that it makes its own wind, sucking air in from all sides, and the flames run ahead of themselves through the tops of the trees.
+      Survivors described a tornado of fire. One farmer in the Sugar Bush saw a great black balloon shaped thing whirling over the treetops towards his house. When it reached the house, he said, it seemed to explode, and in an instant every part of the house was burning.
+      In the street, Pernin could barely stand. The air was full of sand, ashes, sparks and smoke. Chimneys fell, trees crashed down, horses screamed.
+      All sounds were there, he wrote, save that of the human voice. People seemed stricken dumb by terror.
+      The wind threw him down again and again. He stumbled over a woman and a little girl lying in the road, already dead. Further on he met his own horse, trembling, which laid its head on his shoulder and would not move.
+    images: []
+
+  - id: bridge
+    chapter: "VI. The Bridge"
+    date: "8 October 1871"
+    narration: >
+      The houses near the river were already burning. Pernin decided to cross to the other side, though the bridge itself was on fire.
+      On the bridge he met a crowd coming the other way. People from the east bank were running west, and people from the west were running east, each sure that the other side was safe. Cattle, wagons, women, children and men pushed against each other in the smoke.
+      In fact both sides were burning. The sawmill and the company store at the end of the bridge were in flames, and their fire met across the road.
+      Pernin went upstream, above the dam, pushed the wagon with the tabernacle as far into the water as it would go, and turned to save his own life.
+      Along the bank, as far as he could see, people stood motionless, staring at the sky. Many told him later that they thought the end of the world had come.
+      Without a word he pushed the people next to him into the river. One of them sprang back out, crying, I am wet. Pernin dragged him in again.
+      Then he heard splashing all along the bank. Everyone had followed.
+    images: []
+
+  - id: river
+    chapter: "VII. Five Hours in the River"
+    date: "8-9 October 1871"
+    narration: >
+      They went into the water at about ten o'clock.
+      Even up to their necks in the river, they were not safe. The flames flew over the water just as they did over the land. The air itself, Pernin wrote, was on fire.
+      People splashed water over their heads all the time and beat the surface with their hands. Quilts and clothes thrown into the river floated past, and Pernin used them to cover the heads of those around him. They dried in the heat and caught fire whenever he stopped wetting them.
+      The river was brighter than by day. Above them, as far as Pernin could see, masses of flame rolled across the sky like storm clouds.
+      More than a dozen cows had come into the river too. Near Pernin a woman was holding on to a log when a cow swimming past overturned it, and she went under. A moment later she came up holding one of the cow's horns, and the animal carried her to the shore.
+      Next to him a lady asked quietly: Father, do you not think this is the end of the world?
+      After the fire came the cold. People who had stood for hours in an October river began to shiver violently, and some who had escaped the flames died of the cold.
+      Pernin came out at about half past three in the morning.
+    images: []
+
+  - id: sugar-bush
+    chapter: "VIII. The Farms"
+    date: "8-9 October 1871"
+    narration: >
+      The village was only part of it. Around Peshtigo lay three farm settlements known as the Upper, Middle and Lower Sugar Bush.
+      Out there, there was no river to run to. Families hid in wells, in cellars, in potato fields and in the middle of ploughed land. Many were caught on the roads as they tried to flee.
+      When stragglers from the Sugar Bush reached the ruins of Peshtigo at daylight, their news was even worse than the town's. In all three settlements, only eight houses were left standing.
+      The fire did not stop at Peshtigo. It burned on the other side of Green Bay as well, through the farms of the Door Peninsula. At a sawmill village called Williamsonville, only nineteen of about seventy six people survived. The village was never rebuilt.
+      In all, the fires that night burned about one point two million acres, an area larger than the state of Rhode Island. Sixteen other communities were destroyed.
+    images:
+      - {file: "web:ia:sketch-of-the-great-fires-in-wisconsin-p2", image: "https://archive.org/download/sketch-of-the-great-fires-in-wisconsin/page/n1.jpg", page_url: "https://archive.org/details/sketch-of-the-great-fires-in-wisconsin/page/n1", rights: "Public domain (published 1871)", title: "Map of the Burnt District of Wisconsin, 1871 - Peshtigo, Sugar Bush, Menekaune, Williamsonville on Green Bay (from Frank Tilton, Sketch of the Great Fires in Wisconsin, 1871; scan of a later reprint, map is the 1871 original)", date: "1871", note: "suggested: map / cold-open"}   # LoC via Chrome
+
+  - id: chicago
+    chapter: "IX. The Other Fire"
+    date: "8-10 October 1871"
+    narration: >
+      At about the same hour, two hundred and fifty miles to the south, a fire broke out in a barn in a Chicago neighbourhood.
+      The city had had barely an inch of rain since July, and two thirds of its buildings were made of wood. Driven by a strong southwest wind, the fire jumped the river and burned through the heart of the city for two days.
+      About three hundred people died, seventeen thousand buildings were destroyed, and a hundred thousand people were left homeless.
+      In Green Bay, people had already spent Sunday night fighting fires around their own town. On Monday the telegraph brought the news: Chicago is burning.
+      The newspapers printed extra editions. Nobody talked about anything else.
+      Twenty miles of the telegraph line to the north had burned in September. The first news from Peshtigo came on Monday evening, when the steamer Union arrived from Menominee, almost a full day after the fire.
+      By then the eyes of the nation were already on Chicago.
+    images:
+      - {file: "loc:2016647670", image: "https://tile.loc.gov/storage-services/service/pnp/ds/14600/14604v.jpg", rights: "No known restrictions on publication", title: "[The Chicago Fire, 1871. Plate no. 7]", date: "c1892.", note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2016647671", image: "https://tile.loc.gov/storage-services/service/pnp/ds/14600/14600v.jpg", rights: "No known restrictions on publication", title: "[The Chicago Fire, 1871. Plate no. 3]", date: "c1892.", note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2016647672", image: "https://tile.loc.gov/storage-services/service/pnp/ds/14600/14601v.jpg", rights: "No known restrictions on publication", title: "[The Chicago Fire, 1871. Plate no. 4]", date: "c1892.", note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:92506070", image: "https://tile.loc.gov/storage-services/service/pnp/pga/06700/06789v.jpg", rights: "published 1871 - public domain", title: "The Great fire at Chicago Oct. 9th 1871. View from the west side", date: "c1871.", note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001704271", image: "https://tile.loc.gov/storage-services/service/pnp/pga/00700/00762v.jpg", rights: "published 1871 - public domain", title: "The great fire at Chicago, Octr. 8th 1871", date: "c1871.", note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:94501373", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c09000/3c09500/3c09591v.jpg", rights: "published before 1929 - public domain", title: "The Great fire at Chicago. Scene in Court-House Square - the public buildings in flames / The great fire at Chicago - scene in Dearborn Street when th", date: "1871.", note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:greatconflagrati1872shea-p225", image: "https://archive.org/download/greatconflagrati1872shea/page/n224.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n224", rights: "Public domain (published 1872)", title: "'The great conflagration, as seen from the prairie' - Chicago, 8-9 Oct 1871 (engraving; printed sideways - rotate 90)", date: "1872", note: "suggested: chicago (same night)", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:greatconflagrati1872shea-p243", image: "https://archive.org/download/greatconflagrati1872shea/page/n242.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n242", rights: "Public domain (published 1872)", title: "'Burning of the Central Grain Elevator at the mouth of the Chicago River' - 9 Oct 1871 (engraving)", date: "1872", note: "suggested: chicago (same night)"}   # LoC via Chrome
+      - {file: "web:ia:greatconflagrati1872shea-p189", image: "https://archive.org/download/greatconflagrati1872shea/page/n188.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n188", rights: "Public domain (published 1872)", title: "Chicago City Hall after the fire, 1871 (engraving)", date: "1872", note: "suggested: chicago (aftermath)", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:greatconflagrati1872shea-p207", image: "https://archive.org/download/greatconflagrati1872shea/page/n206.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n206", rights: "Public domain (published 1872)", title: "View from Harrison Street north on Wabash Avenue after the fire, 1871 (engraving)", date: "1872", note: "suggested: chicago (aftermath)", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:greatconflagrati1872shea-p9", image: "https://archive.org/download/greatconflagrati1872shea/page/n8.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n8", rights: "Public domain (published 1872)", title: "Chicago ruins from the Court House, looking south and south-east, 1871 (engraving)", date: "1872", note: "suggested: chicago (aftermath)", rotate: -90}   # LoC via Chrome
+
+  - id: morning
+    chapter: "X. Morning"
+    date: "9 October 1871"
+    narration: >
+      When day broke on Monday, Pernin was blind. Like many who had not covered their faces in the river, his eyes were so swollen from the heat that he could not open them.
+      Someone led him to a little sandy hollow by the river where the fire had passed overhead. The survivors gathered there like men after a battle.
+      An old woman who had crouched half in and half out of the water lay dying, and asked for the priest. He could hardly speak to comfort her.
+      Breakfast was a few cabbages that young men found in a field. They peeled off the burnt outer leaves and shared out raw slices.
+      At about one o'clock wagons arrived from Marinette with bread and coffee. Pernin asked if Marinette had burned too.
+      Many houses, the driver said, and all the mills down to the bay. The church? Burned. The new presbytery? Burned. The new schoolhouse? Burned also.
+      In one night Pernin had lost both of his churches.
+    images: []
+
+  - id: ruins
+    chapter: "XI. What Was Left"
+    date: "11 October 1871"
+    narration: >
+      On Wednesday, Pernin went back to Peshtigo. Of the town he had seen three days earlier, nothing was left except a few blackened posts, the boilers of two locomotives, the iron of the wagon wheels and the brickwork of the factory.
+      The railroad tracks were twisted into strange shapes. Where great trees had stood there were only holes in the ground, where even the roots had burned away.
+      The dead had already been buried, and Pernin could count them by the rows of fresh graves. More than three hundred and fifty people were buried together in one grave, because there was no one left who could say who they were.
+      A father searching for his children told him: if I could at least find their bones.
+      Then a parishioner ran up to him. Father, he said, come and see what has happened to your tabernacle.
+      The wagon in the river had been blown over. The tabernacle had been lifted by the wind and set down on a floating log. Everything around it was black and charred, and it stood there untouched and white.
+      Pernin called it a miracle. The tabernacle can still be seen in Peshtigo today.
+    images: []
+
+  - id: relief
+    chapter: "XII. Help"
+    date: "October 1871 - March 1872"
+    narration: >
+      Green Bay, Marinette and Oconto formed relief committees within hours. But the disaster was far too large for local help, so they telegraphed the governor of Wisconsin, Lucius Fairchild.
+      His appeal reached a country whose attention, as a Green Bay writer put it, was entirely taken up with Chicago. But it opened people's eyes. Sad as Chicago was, he wrote, northern Wisconsin was worse.
+      Food and clothing began to arrive by the carload, then by the trainload, from every state and even from Europe.
+      Some of the parcels said a great deal. A housewife packing her family's spare clothes had put needles, thread and buttons in the pockets. A grieving mother sent the clothes of her dead child. A grandmother pinned a note to the stockings she had knitted, asking God to bless whoever wore them.
+      By March 1872 about three hundred and fifty thousand dollars had been given.
+      In 1873, a report to the state legislature listed one thousand one hundred and eighty two names of the dead and missing. Many more were never counted. Whole families had disappeared, and with them every record of who they had been.
+    images:
+      - {file: "web:ia:greatconflagrati1872shea-p381", image: "https://archive.org/download/greatconflagrati1872shea/page/n380.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n380", rights: "Public domain (published 1872)", title: "Book page: 'The Northwestern Fires. Wisconsin.' - opening of the chapter on Peshtigo and the Sugar Bush (Sheahan & Upton, The Great Conflagration, 1872)", date: "1872", note: "suggested: aftermath / sources"}   # LoC via Chrome
+
+  - id: legacy
+    chapter: "XIII. Forgotten"
+    date: "1871 - today"
+    narration: >
+      Chicago rebuilt itself in stone and brick, and its fire became a legend, with the story of Mrs O'Leary's cow. Peshtigo was rebuilt slowly, and the great woodenware factory never reopened.
+      Very little changed in the forests. Logging went on faster than ever, and so did the fires. Wisconsin had great fires again in 1880, 1891, 1894, 1908, 1910, 1923 and 1936. In those decades great fires also swept Michigan, Minnesota, Idaho and Montana.
+      Seventy years after Peshtigo, during the Second World War, American and British planners studied what had happened there. They wanted to understand how a fire could create its own wind, so that they could do it to cities.
+      Today Peshtigo has a small museum, where Pernin's tabernacle stands, and a cemetery with the long mass grave of the people no one could name.
+      The deadliest fire in American history did not happen in a great city. It happened in a forest, on a dry Sunday night, in a town made of wood, while the whole country was looking the other way.
+    images:
+      - {file: "loc:2024689859", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d03000/1d03400/1d03496v.jpg", rights: "published 1910 - public domain", title: "Taft Mont. Forest fires, Aug. 1910. Seven buildings saved out of twenty five", date: "1910.", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:90715594", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00900/3c00916v.jpg", rights: "published before 1929 - public domain", title: "Idaho--Walace [i.e. Wallace] destroyed by forest fires, 1915", date: "1915.", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2017668325", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/02300/02340v.jpg", rights: "American National Red Cross - no known restrictions", title: "Bringing in Burned Refugees from Duluth District. American Red Cross Headquarters established at Duluth, Minnesota to fight the disaster wrought by th", date: "November 1918 [date received]", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2016834646", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/08300/08306v.jpg", rights: "National Photo Co. - no known restrictions", title: "Forest fire, 4/25/23", date: "[19]23 April 25.", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
+
+  - id: closing
+    narration: >
+      Father Pernin built a new church in Marinette, dedicated to Our Lady of Lourdes, and the money from his little book went towards paying for it.
+      Thank you for watching Archive Tales.
+    images: []

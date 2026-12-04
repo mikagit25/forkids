@@ -1,6 +1,6 @@
 # PESHTIGO 1871 - early LoC picks (Chrome session 4.12), v.jpg checked. scene: tbd.
 
-- scene: tbd
+- scene: chicago
   lccn: "2016647670"
   image: "https://tile.loc.gov/storage-services/service/pnp/ds/14600/14604v.jpg"
   rights: "No known restrictions on publication"
@@ -9,7 +9,7 @@
   date: "c1892."
   note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"
 
-- scene: tbd
+- scene: chicago
   lccn: "2016647671"
   image: "https://tile.loc.gov/storage-services/service/pnp/ds/14600/14600v.jpg"
   rights: "No known restrictions on publication"
@@ -18,7 +18,7 @@
   date: "c1892."
   note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"
 
-- scene: tbd
+- scene: chicago
   lccn: "2016647672"
   image: "https://tile.loc.gov/storage-services/service/pnp/ds/14600/14601v.jpg"
   rights: "No known restrictions on publication"
@@ -27,7 +27,7 @@
   date: "c1892."
   note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"
 
-- scene: tbd
+- scene: chicago
   lccn: "92506070"
   image: "https://tile.loc.gov/storage-services/service/pnp/pga/06700/06789v.jpg"
   rights: "published 1871 - public domain"
@@ -36,7 +36,7 @@
   date: "c1871."
   note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"
 
-- scene: tbd
+- scene: chicago
   lccn: "2001704271"
   image: "https://tile.loc.gov/storage-services/service/pnp/pga/00700/00762v.jpg"
   rights: "published 1871 - public domain"
@@ -45,7 +45,7 @@
   date: "c1871."
   note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"
 
-- scene: tbd
+- scene: chicago
   lccn: "94501373"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c09000/3c09500/3c09591v.jpg"
   rights: "published before 1929 - public domain"
@@ -54,7 +54,7 @@
   date: "1871."
   note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"
 
-- scene: tbd
+- scene: chicago
   lccn: "94501371"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c09000/3c09500/3c09590v.jpg"
   rights: "published before 1929 - public domain"
@@ -63,7 +63,7 @@
   date: "1871."
   note: "suggested: chicago (same night, 8-9 Oct 1871); v.jpg checked"
 
-- scene: tbd
+- scene: legacy
   lccn: "2024689859"
   image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d03000/1d03400/1d03496v.jpg"
   rights: "published 1910 - public domain"
@@ -72,7 +72,7 @@
   date: "1910."
   note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"
 
-- scene: tbd
+- scene: legacy
   lccn: "90715594"
   image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00900/3c00916v.jpg"
   rights: "published before 1929 - public domain"
@@ -81,7 +81,7 @@
   date: "1915."
   note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"
 
-- scene: tbd
+- scene: legacy
   lccn: "2017668325"
   image: "https://tile.loc.gov/storage-services/service/pnp/anrc/02300/02340v.jpg"
   rights: "American National Red Cross - no known restrictions"
@@ -90,7 +90,7 @@
   date: "November 1918 [date received]"
   note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"
 
-- scene: tbd
+- scene: legacy
   lccn: "2016834646"
   image: "https://tile.loc.gov/storage-services/service/pnp/npcc/08300/08306v.jpg"
   rights: "National Photo Co. - no known restrictions"

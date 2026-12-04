@@ -628,3 +628,24 @@ Thank you - all 13 clippings and 13 LoC photos used (crops were exact). Still sh
 - poison +3, teapot +3 (Fall/Doheny 1926 trial photos beyond curid 67509977/7969610), gaudi +3 (Barcelona 1920s street views, Gaudi funeral 12.06.1926 large scan).
 - crossword +2 (New York World 21.12.1913 "Fun" page scan if any PD copy; 1924-25 crossword craze photos), cinema +2 (Grand Cafe / Lumiere 1895-1926), flyers +2 (Pan-American flight Dec 1926 departure, San Antonio), closing +2, cold-open +2.
 Rejected on review: Sinterklaas photo with blackface Zwarte Piet (ethnic caricature rule), "Cross Word Puzzle Blues" race-record ad, Capitol traffic-sign photo (no crossword visible).
+
+## Request 4.12 (evening): peshtigo-1871 - script ready (13 scenes, ~2600 words, ~19.5 min -> ~180 images needed)
+
+Thank you for the early picks - all 18 imported (map -> sugar-bush, Sheahan p381 -> relief, Chicago plates -> chicago, 1910-23 fires -> legacy).
+Script: episodes/peshtigo-1871/episode.yaml (Pernin 1874 + Tilton 1871). Scene ids and what each needs (period 1860s-1870s unless noted; PD / no known restrictions only):
+- cold-open (6): strongest 1871 engravings of the Wisconsin fire + Chicago (montage).
+- forest (14): Wisconsin/Michigan pine forest, logging camps, sawmills, log drives, woodenware/bucket factory, lumber towns 1860s-1880s; William B. Ogden portrait; Peshtigo/Marinette before 1871 if any; Green Bay 1870s.
+- drought (12): clearing land by fire, railroad construction 1870s, forest fires in woods (engravings), Sept 1871 newspapers about fires around Green Bay (Chronicling America).
+- sunday (12): smoky sky / Great Lakes steamboat 1870s (Dunlap or similar), Catholic church under construction, wooden village street, wells.
+- roar (13): night fire glow engravings, frame houses, village at night, priest/church interiors 1870s, Pernin portrait if exists.
+- firestorm (13): Harper's Weekly / Frank Leslie's Oct-Nov 1871 engravings of the Wisconsin/Michigan fires ("tornado of fire", people fleeing), fire whirls.
+- bridge (13): wooden river bridge burning, crowds fleeing, sawmill on fire (1871 engravings).
+- river (15): people in river during fire (Harper's 1871 "Peshtigo" plate, Leslie's), cattle in water, night.
+- sugar-bush (11): farms/log cabins 1870s Wisconsin, Door Peninsula, Williamsonville, Tilton map (have), Sugar Bush map.
+- chicago (15): have 12; add Chicago Tribune/other papers 9-10 Oct 1871 headlines, telegraph office 1870s, steamer Union / Green Bay harbour.
+- morning (13): survivors/ruins engravings (no bodies), relief wagons, Marinette/Menominee 1870s, burned church.
+- ruins (14): ruins of Peshtigo engravings, twisted rails, mass-grave memorial (period engraving or 1920s photo), Peshtigo tabernacle (museum photo only if PD/CC BY), Peshtigo Fire Cemetery.
+- relief (14): relief committees, Gov. Lucius Fairchild portrait, relief trains/boxes 1871, Green Bay/Milwaukee 1870s, Oct 1871 newspaper appeals.
+- legacy (12): have 4 (1910-1923); add Peshtigo rebuilt c.1880-1920, Hinckley 1894, Great Fire 1910, Wisconsin fires 1908/1923, Peshtigo memorial (CC BY only).
+- closing (3): Our Lady of Lourdes church Marinette (old photo), Pernin's book title page (IA cihm_04805 has it).
+Please no photos of bodies, no modern reenactments.

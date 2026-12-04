@@ -158,7 +158,9 @@ def import_picks(ep_dir: Path, episode: dict):
                                 for k, v in ref.items()) + "}"
         i = next(n for n, l in enumerate(lines) if re.match(rf"\s*- id: {re.escape(sid)}\s*$", l))
         j = next((n for n in range(i + 1, len(lines)) if re.match(r"\s*- id: ", lines[n])), len(lines))
-        img = next((n for n in range(i, j) if re.match(r"\s*images:\s*$", lines[n])), None)
+        img = next((n for n in range(i, j) if re.match(r"\s*images:\s*(\[\])?\s*$", lines[n])), None)
+        if img is not None and "[]" in lines[img]:
+            lines[img] = lines[img].replace("[]", "").rstrip()      # empty flow list -> block list we can append to
         if img is None:
             raise SystemExit(f"scene {sid}: no `images:` block to add to")
         last, base, item_ind = img, len(lines[img]) - len(lines[img].lstrip()), None
