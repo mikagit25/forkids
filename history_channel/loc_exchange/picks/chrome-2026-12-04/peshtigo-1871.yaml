@@ -1,0 +1,72 @@
+# PESHTIGO 1871 - early picks (Chrome session 4.12), before the script. scene: tbd (suggested scene in note).
+# NB: iiif.archive.org returns 500 for these two items today, so image = BookReader page URL (archive.org/download/<id>/page/n<N-1>.jpg; add _w1600 for a size).
+
+- scene: tbd
+  source: ia
+  id: "sketch-of-the-great-fires-in-wisconsin-p2"
+  image: "https://archive.org/download/sketch-of-the-great-fires-in-wisconsin/page/n1.jpg"
+  page_url: "https://archive.org/details/sketch-of-the-great-fires-in-wisconsin/page/n1"
+  rights: "Public domain (published 1871)"
+  title: "Map of the Burnt District of Wisconsin, 1871 - Peshtigo, Sugar Bush, Menekaune, Williamsonville on Green Bay (from Frank Tilton, Sketch of the Great Fires in Wisconsin, 1871; scan of a later reprint, map is the 1871 original)"
+  date: "1871"
+  note: "suggested: map / cold-open"
+
+- scene: tbd
+  source: ia
+  id: "greatconflagrati1872shea-p381"
+  image: "https://archive.org/download/greatconflagrati1872shea/page/n380.jpg"
+  page_url: "https://archive.org/details/greatconflagrati1872shea/page/n380"
+  rights: "Public domain (published 1872)"
+  title: "Book page: 'The Northwestern Fires. Wisconsin.' - opening of the chapter on Peshtigo and the Sugar Bush (Sheahan & Upton, The Great Conflagration, 1872)"
+  date: "1872"
+  note: "suggested: aftermath / sources"
+
+- scene: tbd
+  source: ia
+  id: "greatconflagrati1872shea-p225"
+  image: "https://archive.org/download/greatconflagrati1872shea/page/n224.jpg"
+  page_url: "https://archive.org/details/greatconflagrati1872shea/page/n224"
+  rights: "Public domain (published 1872)"
+  title: "'The great conflagration, as seen from the prairie' - Chicago, 8-9 Oct 1871 (engraving; printed sideways - rotate 90)"
+  date: "1872"
+  note: "suggested: chicago (same night)"
+
+- scene: tbd
+  source: ia
+  id: "greatconflagrati1872shea-p243"
+  image: "https://archive.org/download/greatconflagrati1872shea/page/n242.jpg"
+  page_url: "https://archive.org/details/greatconflagrati1872shea/page/n242"
+  rights: "Public domain (published 1872)"
+  title: "'Burning of the Central Grain Elevator at the mouth of the Chicago River' - 9 Oct 1871 (engraving)"
+  date: "1872"
+  note: "suggested: chicago (same night)"
+
+- scene: tbd
+  source: ia
+  id: "greatconflagrati1872shea-p189"
+  image: "https://archive.org/download/greatconflagrati1872shea/page/n188.jpg"
+  page_url: "https://archive.org/details/greatconflagrati1872shea/page/n188"
+  rights: "Public domain (published 1872)"
+  title: "Chicago City Hall after the fire, 1871 (engraving)"
+  date: "1872"
+  note: "suggested: chicago (aftermath)"
+
+- scene: tbd
+  source: ia
+  id: "greatconflagrati1872shea-p207"
+  image: "https://archive.org/download/greatconflagrati1872shea/page/n206.jpg"
+  page_url: "https://archive.org/details/greatconflagrati1872shea/page/n206"
+  rights: "Public domain (published 1872)"
+  title: "View from Harrison Street north on Wabash Avenue after the fire, 1871 (engraving)"
+  date: "1872"
+  note: "suggested: chicago (aftermath)"
+
+- scene: tbd
+  source: ia
+  id: "greatconflagrati1872shea-p9"
+  image: "https://archive.org/download/greatconflagrati1872shea/page/n8.jpg"
+  page_url: "https://archive.org/details/greatconflagrati1872shea/page/n8"
+  rights: "Public domain (published 1872)"
+  title: "Chicago ruins from the Court House, looking south and south-east, 1871 (engraving)"
+  date: "1872"
+  note: "suggested: chicago (aftermath)"
