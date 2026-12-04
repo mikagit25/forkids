@@ -518,12 +518,12 @@ def main():
             # EN kids: rotate video types — no same type two days in a row
             if active_queue_dir == QUEUE_DIR:
                 # 25.11.2026 analytics (28 d): counting best, then 6-8 min lullabies, high contrast, March/Parade/Bounce
-                # dances; "Disco" titles 4-5x weaker; classical "for Kids" 6-16 views -> last (not generated any more)
+                # dances; "Disco" titles 4-5x weaker; 4.12: Bounce Party 89-132 views/day (= counting) -> rank 2; classical "for Kids" 6-16 views -> last (not generated any more)
                 if name.startswith(("kids_classical_", "sort_fix_", "sleep_program_")):
                     return (5, 9, p.stat().st_mtime)
                 rank = 6
                 for pat, r in (("counting", 0), ("sensory_train", 0), ("sensory_colors", 0), ("sensory_vehicles", 1), ("sensory_stars", 1), ("sensory_sleep", 1), ("lullab", 1), ("highcontrast", 2),
-                               ("peekaboo", 3), ("aquarium", 3), ("_march_", 4), ("_bounce_", 4),
+                               ("_bounce_", 2), ("peekaboo", 3), ("aquarium", 3), ("_march_", 4),
                                ("_calypso_", 5), ("_disco_", 8)):
                     if pat in name:
                         rank = r
