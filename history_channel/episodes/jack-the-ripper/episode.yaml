@@ -44,6 +44,22 @@ scenes:
     - file: "curid:110791195"
     - file: "curid:110732606"
     - {file: "loc:2019639039", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22761v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "A typical poor district of the East End, London", date: "c1926", note: "East End street (1926, published)"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p33", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$33/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n32", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - verified photo (street scene)", date: "1903", note: "plate on leaf $33 or $34 - if this one is blank use the other; verified photo (street scene)"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p87", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$87/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n86", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - verified photo", date: "1903", note: "plate on leaf $87 or $88 - if this one is blank use the other; verified photo"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p103", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$103/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n102", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $103 or $104 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p119", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$119/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n118", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $119 or $120 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p145", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$145/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n144", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $145 or $146 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p150", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$150/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n149", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - caption 'Under the Arches'", date: "1903", note: "plate on leaf $149 or $150 - if this one is blank use the other; caption 'Under the Arches'"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p153", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$153/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n152", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $153 or $154 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p157", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$157/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n156", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $157 or $158 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p161", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$161/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n160", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $161 or $162 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p187", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$187/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n186", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $187 or $188 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p201", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$201/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n200", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - caption 'The municipal dwellings not far from Lemon Street'", date: "1903", note: "plate on leaf $201 or $202 - if this one is blank use the other; caption 'The municipal dwellings not far from Lemon Street'"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p260", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$260/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n259", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - caption 'Devonshire Place, Lisson Grove'", date: "1903", note: "plate on leaf $259 or $260 - if this one is blank use the other; caption 'Devonshire Place, Lisson Grove'"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p273", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$273/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n272", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $273 or $274 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p283", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$283/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n282", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - caption 'View in Wapping'", date: "1903", note: "plate on leaf $283 or $284 - if this one is blank use the other; caption 'View in Wapping'"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p299", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$299/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n298", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $299 or $300 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p331", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$331/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n330", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate", date: "1903", note: "plate on leaf $331 or $332 - if this one is blank use the other; caption on plate"}   # LoC via Chrome
 - id: doss
   title: Fourpence a Night
   narration: >
@@ -62,6 +78,8 @@ scenes:
     - file: "curid:110732755"
     - file: "curid:110759089"
     - file: "curid:110759165"
+    - {file: "web:ia:peopleofabyss00londiala-p266", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$266/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n265", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - caption 'A two-relay system lodging house'", date: "1903", note: "plate on leaf $265 or $266 - if this one is blank use the other; caption 'A two-relay system lodging house'"}   # LoC via Chrome
+    - {file: "web:ia:peopleofabyss00londiala-p294", image: "https://iiif.archive.org/iiif/peopleofabyss00londiala$294/full/full/0/default.jpg", page_url: "https://archive.org/details/peopleofabyss00londiala/page/n293", rights: "Public domain (Jack London, The People of the Abyss, New York 1903)", title: "The People of the Abyss plate - caption 'A small doss-house'", date: "1903", note: "plate on leaf $293 or $294 - if this one is blank use the other; caption 'A small doss-house'"}   # LoC via Chrome
 - id: police
   title: The Police of 1888
   narration: >
@@ -75,6 +93,10 @@ scenes:
   candidates: ["Charles Warren Metropolitan Police commissioner", "Metropolitan Police constable 1880s", "Bloody Sunday Trafalgar Square 1887", "Scotland Yard 1880s"]
   images:
     - file: "curid:110732746"
+    - {file: "web:wellcome:V0025509", image: "https://iiif.wellcomecollection.org/image/V0025509/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/sss9reqj", rights: "Public Domain Mark", title: "A pair of police constables, wearing stovepipe hats, rushing to send a telegra"}   # LoC via Chrome
+    - {file: "web:wellcome:V0019439", image: "https://iiif.wellcomecollection.org/image/V0019439/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/j39t3m7h", rights: "Public Domain Mark", title: "Policemen apprehend a pickpocket taking a license from a publican; representin", date: "24 May 189"}   # LoC via Chrome
+    - {file: "web:ia:sim_punch_1888-09-22_95_2463-p8", image: "https://iiif.archive.org/iiif/sim_punch_1888-09-22_95_2463$8/full/full/0/default.jpg", page_url: "https://archive.org/details/sim_punch_1888-09-22_95_2463/page/n7", rights: "Public domain (Punch, 1888)", title: "Punch cartoon 'Blind-Man's Buff (as played by the Police)' - a blindfolded constable among Whitechapel roughs; 'Turn round three times, and catch whom you may!'", date: "1888-09-22", crop: [0.06, 0.08, 0.84, 0.91]}   # LoC via Chrome
+    - {file: "web:ia:sim_punch_1888-10-13_95_2466-p8", image: "https://iiif.archive.org/iiif/sim_punch_1888-10-13_95_2466$8/full/full/0/default.jpg", page_url: "https://archive.org/details/sim_punch_1888-10-13_95_2466/page/n7", rights: "Public domain (Punch, 1888)", title: "Punch cartoon 'Whitechapel, 1888' - two East End roughs mock the absent police ('It's lucky for us as there's such a bloomin' few on 'em!')", date: "1888-10-13", crop: [0.06, 0.08, 0.84, 0.91]}   # LoC via Chrome
 - id: before
   title: Before the Autumn
   narration: >
@@ -88,6 +110,9 @@ scenes:
   images:
     - file: "curid:110732631"
     - file: "curid:110732559"
+    - {file: "web:wellcome:V0019167", image: "https://iiif.wellcomecollection.org/image/V0019167/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/zhdzysu5", rights: "Public Domain Mark", title: "An opium den in London's East End with a reclining smoker being watched by a g", date: "[1872]"}   # LoC via Chrome
+    - {file: "web:wellcome:V0019172", image: "https://iiif.wellcomecollection.org/image/V0019172/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/mbre27qu", rights: "Public Domain Mark", title: "An opium den in London's East End with men lying on wooden bunks as a smoker e", date: "[1880]"}   # LoC via Chrome
+    - {file: "web:wellcome:V0019253", image: "https://iiif.wellcomecollection.org/image/V0019253/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/spyrcpxx", rights: "Public Domain Mark", title: "An opium den in London's East End with smokers lying on wooden bunks and slouc", date: "[1880]"}   # LoC via Chrome
 - id: polly
   chapter: Chapter 2
   title: Polly
@@ -100,6 +125,7 @@ scenes:
     of the thirty first of August, she was found dead in Buck's Row. She was forty three.
   candidates: ["Buck's Row Whitechapel", "Mary Ann Nichols", "Thrawl Street Spitalfields 1880s", "Whitechapel Road 1880s"]
   images:
+    - {file: "web:wellcome:V0013764", image: "https://iiif.wellcomecollection.org/image/V0013764/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/mu7fu2qy", rights: "Public Domain Mark", title: "The London Hospital, Whitechapel: the facade. Engraving, 1826, after J. Greig,"}   # LoC via Chrome
 - id: annie
   title: Annie
   narration: >
@@ -136,6 +162,10 @@ scenes:
     called rippers.
   candidates: ["Dear Boss letter 1888", "Central News Agency London", "Victorian newspaper office", "Saucy Jacky postcard"]
   images:
+    - {file: "web:wellcome:V0041054", image: "https://iiif.wellcomecollection.org/image/V0041054/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/tgznr3d2", rights: "Public Domain Mark", title: "Groups of people are gathered outside a building reading newspapers and letter"}   # LoC via Chrome
+    - {file: "loc:2003669946", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22773v.jpg", rights: "No known restrictions on publication", title: "Fleet Street, London, England", date: "c1901.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2019639049", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22771v.jpg", rights: "No known restrictions on publication", title: "Fleet Street, London, England", date: "c1896.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "loc:2019639047", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s22000/1s22700/1s22769v.jpg", rights: "No known restrictions on publication", title: "Fleet St., rich in literary associations: e. past St. Bride's to St. Paul's, London", date: "c1913.", note: "v.jpg checked"}   # LoC via Chrome
 - id: double-event
   title: The Double Event
   narration: >
@@ -215,6 +245,7 @@ scenes:
   candidates: ["Melville Macnaghten", "Victorian gentleman silhouette", "Scotland Yard files", "Whitechapel 1890s street"]
   images:
     - file: "curid:79386878"
+    - {file: "web:wellcome:V0013732", image: "https://iiif.wellcomecollection.org/image/V0013732/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/stfg2rvq", rights: "Public Domain Mark", title: "The Hospital of Bethlem [Bedlam], St. George's Fields, Lambeth. Wood engraving", date: "1848"}   # LoC via Chrome
 - id: slums
   chapter: Chapter 5
   title: What Changed
@@ -243,6 +274,8 @@ scenes:
   images:
     - file: "curid:268397"
     - file: "curid:110732735"
+    - {file: "web:wellcome:V0010880", image: "https://iiif.wellcomecollection.org/image/V0010880/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/mtjtuxwm", rights: "Public Domain Mark", title: "A man covering his mouth with a handkerchief, walking through a smoggy London "}   # LoC via Chrome
+    - {file: "web:ia:sim_punch_1888-09-29_95_2464-p8", image: "https://iiif.archive.org/iiif/sim_punch_1888-09-29_95_2464$8/full/full/0/default.jpg", page_url: "https://archive.org/details/sim_punch_1888-09-29_95_2464/page/n7", rights: "Public domain (Punch, 1888)", title: "Punch cartoon 'The Nemesis of Neglect' - a phantom drifting through a Whitechapel slum (no victims shown; dark - server may prefer for legend/press)", date: "1888-09-29", crop: [0.06, 0.08, 0.84, 0.91]}   # LoC via Chrome
 - id: women
   title: The Women
   narration: >
