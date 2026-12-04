@@ -1,0 +1,28 @@
+# Chrome session 4.12 - Punch, or the London Charivari, Sept-Oct 1888 (archive.org sim_punch scans) - public domain (1888). Full-page cartoons, no bodies or attacks.
+
+- scene: police
+  source: ia
+  id: "sim_punch_1888-09-22_95_2463-p8"
+  image: "https://iiif.archive.org/iiif/sim_punch_1888-09-22_95_2463$8/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/sim_punch_1888-09-22_95_2463/page/n7"
+  rights: "Public domain (Punch, 1888)"
+  title: "Punch cartoon 'Blind-Man's Buff (as played by the Police)' - a blindfolded constable among Whitechapel roughs; 'Turn round three times, and catch whom you may!'"
+  date: "1888-09-22"
+
+- scene: legend
+  source: ia
+  id: "sim_punch_1888-09-29_95_2464-p8"
+  image: "https://iiif.archive.org/iiif/sim_punch_1888-09-29_95_2464$8/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/sim_punch_1888-09-29_95_2464/page/n7"
+  rights: "Public domain (Punch, 1888)"
+  title: "Punch cartoon 'The Nemesis of Neglect' - a phantom drifting through a Whitechapel slum (no victims shown; dark - server may prefer for legend/press)"
+  date: "1888-09-29"
+
+- scene: police
+  source: ia
+  id: "sim_punch_1888-10-13_95_2466-p8"
+  image: "https://iiif.archive.org/iiif/sim_punch_1888-10-13_95_2466$8/full/full/0/default.jpg"
+  page_url: "https://archive.org/details/sim_punch_1888-10-13_95_2466/page/n7"
+  rights: "Public domain (Punch, 1888)"
+  title: "Punch cartoon 'Whitechapel, 1888' - two East End roughs mock the absent police ('It's lucky for us as there's such a bloomin' few on 'em!')"
+  date: "1888-10-13"
