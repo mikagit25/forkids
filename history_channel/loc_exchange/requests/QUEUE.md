@@ -598,3 +598,25 @@ Dropped: the 1945 bed-net pin-up calendar (wrong tone), a duplicate cinchona pan
 Literary Digest pages are already in (I took them from IA myself). Chronicling America clippings 21–31 Dec 1926 still wanted → `picks/news-1926-12-d3-news.yaml` (kind: newspaper, crop, **scene:** one of):
 poison (poisoned holiday liquor NYC, 24–31 Dec, Mellon 30 Dec), mikado (Yoshihito dies / Hirohito, 25–27 Dec), nicaragua (marines/sailors land, Díaz/Sacasa, Borah), baseball (Cobb–Speaker charges 21–23 Dec), flyers (Pan-American flight leaves San Antonio 21 Dec), teapot (Fall–Doheny verdict reactions), river (floods 26–31 Dec), christmas (local Christmas pages, prices), year (1926 year-in-review pages 30–31 Dec). Plus period photos (pre-1929) for crossword (New York World 21 Dec 1913 "Fun" page if PD scan exists), cinema (Lumière 1895–96 posters/stills), year (Goddard 1926, Ederle 1926, Valentino funeral 1926).
 - **d3 update (evening):** 109 photos in (Digest pages + Commons picks). Still short: poison +10 (NYC holiday liquor deaths, Prohibition raids 1926, denatured alcohol cans, speakeasy photos ≤1928), crossword +8 (New York World 21.12.1913 page; crossword craze 1924–25 photos/cartoons, Simon & Schuster book ads), christmas +7 (Christmas 1926 newspaper pages, toy ads, department stores 1926), science +6 (Bell Labs 1926–27 photos, transatlantic radiotelephone 1927, audiometer), baseball +5 (Ty Cobb photos ≤1927 — Bain/NPCo), teapot +4, monet +3 (Monet photos ≤1926), gaudi +3 (Barcelona c.1910–26), cinema +2, flyers +2.
+
+
+## Topic backlog 4.12 (from the owner; YouTube Studio / Gemini suggestions + Chrome-session notes) - please add to the episode plan
+
+Owner asked to keep these for upcoming episodes. Suggested order: 1 → 2 → 3. Topic 4 is already in production.
+
+1. **peshtigo-1871 - "The Forgotten Firestorm That Outburned Chicago"** (8 Oct 1871, same night as the Great Chicago Fire, ~1,200-2,400 dead).
+   - Why: forgotten-disaster format like Halifax 1917 (61.6% avg view %) and Krakatoa.
+   - Shorts spin-offs on individual survivors, like the Vince Coleman Short (the channel's most-viewed video).
+   - Picture sources (all PD): Harper's Weekly / Frank Leslie's Oct-Nov 1871 engravings; Rev. Peter Pernin, "The Finger of God Is There" (1874, archive.org); Chicago fire 1871 views (LoC); Wisconsin logging 1870s; maps; Chronicling America Oct 1871.
+   - Estimate: 100-140 images are reachable.
+2. **apollo-13 - "How Three Astronauts Survived a Dead Spaceship"** (April 1970).
+   - Why: survival-against-the-odds arc like Endurance (the channel's top long video).
+   - Pictures: NASA photos and audio are public domain, plentiful and high-resolution (images.nasa.gov); no Cloudflare problems.
+   - Note: 1970 is outside the channel's usual 1840-1930 era, so treat it as an experiment.
+3. **mary-celeste-1872 - "What Really Happened to the Ghost Ship Crew"** (already on the 1.12 topic list).
+   - Why: mystery format like the Agatha Christie 100-Years-Ago episode (CTR 4.35%, active comments) plus maritime interest (Titanic).
+   - Pictures: few photos survive (ship as Amazon; Capt. Briggs and family portraits); 1872-73 newspapers; Conan Doyle's "J. Habakuk Jephson's Statement" (1884) illustrations; Gibraltar 1870s; brigantine engravings.
+   - Material is thin for 15 min, so consider a 8-10 min episode or a Shorts series.
+4. diphtheria-balto (1925 serum run) - already in production. Gemini also recommended it: title/thumbnail can stress "deadly outbreak + Arctic rescue" (links the medical-history and polar audiences).
+
+When a script for 1-3 is ready, post the per-scene image request here and the Chrome session will collect.
