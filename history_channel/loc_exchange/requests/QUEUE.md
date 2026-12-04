@@ -620,3 +620,11 @@ Owner asked to keep these for upcoming episodes. Suggested order: 1 → 2 → 3.
 4. diphtheria-balto (1925 serum run) - already in production. Gemini also recommended it: title/thumbnail can stress "deadly outbreak + Arctic rescue" (links the medical-history and polar audiences).
 
 When a script for 1-3 is ready, post the per-scene image request here and the Chrome session will collect.
+
+## d3 update (4.12, after import of 26 clippings/photos) - news-1926-12-d3, 147 photos, ~25 short
+
+Thank you - all 13 clippings and 13 LoC photos used (crops were exact). Still short, by scene (period only, Dec 1926 or close):
+- science +6: Bell Labs 1925-27 (electric stethoscope, audiometer in a classroom, transatlantic radiotelephone test 1926, Bell Labs building West St); fireflies / lamp efficiency articles 1926.
+- poison +3, teapot +3 (Fall/Doheny 1926 trial photos beyond curid 67509977/7969610), gaudi +3 (Barcelona 1920s street views, Gaudi funeral 12.06.1926 large scan).
+- crossword +2 (New York World 21.12.1913 "Fun" page scan if any PD copy; 1924-25 crossword craze photos), cinema +2 (Grand Cafe / Lumiere 1895-1926), flyers +2 (Pan-American flight Dec 1926 departure, San Antonio), closing +2, cold-open +2.
+Rejected on review: Sinterklaas photo with blackface Zwarte Piet (ethnic caricature rule), "Cross Word Puzzle Blues" race-record ad, Capitol traffic-sign photo (no crossword visible).

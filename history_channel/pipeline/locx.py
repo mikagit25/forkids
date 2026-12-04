@@ -161,12 +161,18 @@ def import_picks(ep_dir: Path, episode: dict):
         img = next((n for n in range(i, j) if re.match(r"\s*images:\s*$", lines[n])), None)
         if img is None:
             raise SystemExit(f"scene {sid}: no `images:` block to add to")
-        last = img
-        for n in range(img + 1, j):
-            if re.match(r"\s*- ", lines[n]) and len(lines[n]) - len(lines[n].lstrip()) > \
-                    len(lines[img]) - len(lines[img].lstrip()):
-                last = n
-        indent = " " * (len(lines[img]) - len(lines[img].lstrip()) + 2)
+        last, base, item_ind = img, len(lines[img]) - len(lines[img].lstrip()), None
+        for n in range(img + 1, j):        # items may sit at the key's indent (yaml.safe_dump style) or deeper
+            ind = len(lines[n]) - len(lines[n].lstrip())
+            if not lines[n].strip():
+                continue
+            if re.match(r"\s*- ", lines[n]) and ind >= base and (item_ind is None or ind == item_ind):
+                item_ind, last = ind, n
+            elif ind <= base:
+                break
+            else:
+                last = n                   # continuation line of a block-style item
+        indent = " " * (item_ind if item_ind is not None else base + 2)
         lines.insert(last + 1, f"{indent}- {flow}   # LoC via Chrome")
     ep_yaml.write_text("\n".join(lines) + "\n")
     seen_f.write_text(json.dumps(sorted(seen | {sig(p) for p in picks}), indent=0))

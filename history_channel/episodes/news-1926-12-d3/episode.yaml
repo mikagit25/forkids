@@ -147,6 +147,7 @@ scenes:
     - 0.28
     - 0.74
     - 0.6
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn84022374:00513683418:1926122201:0853/full/pct:100/0/default.jpg", date: "1926-12-22", paper: "Ellsworth American (Ellsworth, Me.)", page_url: "https://www.loc.gov/resource/sn84022374/1926-12-22/ed-1/?sp=1", crop: [0.0, 0.577, 0.4, 0.877], note: "Local Christmas ads, 22 Dec 1926: 'Merry Christmas' - figs, citron, ribbon candy, pop corn; jewelry"}   # LoC via Chrome
   - file: web:ia:literary-digest_1926-12-25_91_13-8
     image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n8.jpg
     page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n8/mode/1up
@@ -161,6 +162,11 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Christmas-trees, The Literary Digest, 25 December 1926
     date: '1926-12-25'
+  - {file: "curid:54849569"}
+  - {file: "curid:161180960"}
+  - {file: "curid:114106095"}
+  - {file: "curid:96072042"}
+  - {file: "curid:54849616"}
 - id: poison
   chapter: II. Poison Christmas
   narration: 'But for many families, Christmas 1926 ended in tragedy. The sale of alcohol had been banned in the United States
@@ -198,6 +204,13 @@ scenes:
     - 0
     - 1
     - 0.2
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926123101:0680/full/pct:100/0/default.jpg", date: "1926-12-31", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-31/ed-1/?sp=1", crop: [0.68, 0.142, 1.0, 0.382], note: "Mellon moves to change denaturant for industrial alcohol; 'To be nasty but not poisonous'"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123101:1071/full/pct:100/0/default.jpg", date: "1926-12-31", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-31/ed-1/?sp=1", crop: [0.68, 0.083, 1.0, 0.323], note: "Wheeler loudly protests elimination of poisons from industrial alcohol"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123001:1053/full/pct:100/0/default.jpg", date: "1926-12-30", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-30/ed-1/?sp=1", crop: [0.008, 0.097, 0.328, 0.337], note: "Mellon forbids using poisons in alcohol just to enforce dry statutes"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122801:0650/full/pct:100/0/default.jpg", date: "1926-12-28", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-28/ed-1/?sp=1", crop: [0.355, 0.111, 0.695, 0.351], note: "Mellon defends denaturing of alcohol in death of imbibers caused by poisoned liquor"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122801:1017/full/pct:100/0/default.jpg", date: "1926-12-28", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-28/ed-1/?sp=1", crop: [0.439, 0.093, 0.759, 0.373], note: "'23 deaths from poisonous booze - this is New York's holiday toll'"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_ellis_ver01:data:sn82015313:00383348961:1926123001:0430/full/pct:100/0/default.jpg", date: "1926-12-30", paper: "The Indianapolis times (Indianapolis [Ind.])", page_url: "https://www.loc.gov/resource/sn82015313/1926-12-30/ed-1/?sp=1", crop: [0.112, 0.483, 0.432, 0.723], note: "U.S. bans poisoned alcohol"}   # LoC via Chrome
+  - {file: "loc:99405169", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c23000/3c23200/3c23257v.jpg", rights: "published before 1929 - public domain", title: "[New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the height of prohibiti", date: "[1921?]", note: "v.jpg checked"}   # LoC via Chrome
   - file: web:ia:literary-digest_1927-01-08_92_2-64
     image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n64.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n64/mode/1up
@@ -277,6 +290,7 @@ scenes:
     - 0.35
     - 0.72
     - 0.75
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121701:0530/full/pct:100/0/default.jpg", date: "1926-12-17", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-17/ed-1/?sp=1", crop: [0.56, 0.056, 0.98, 0.316], note: "'Adverse comment voiced over jury verdict - Fall and Doheny not guilty of conspiracy to defraud U.S. Govt'"}   # LoC via Chrome
   - file: curid:67509977
   - file: curid:7969610
   - file: curid:66434622
@@ -352,6 +366,8 @@ scenes:
     - 0.25
     - 1
     - 0.62
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122501:0626/full/pct:100/0/default.jpg", date: "1926-12-25", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-25/ed-1/?sp=1", crop: [0.58, 0.092, 0.94, 0.332], note: "'Japanese Emperor dies on Christmas morn; eldest son succeeds to throne'"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122401:0977/full/pct:100/0/default.jpg", date: "1926-12-24", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-24/ed-1/?sp=1", crop: [0.543, 0.246, 0.863, 0.486], note: "'Prince now is ruler' - Crown Prince Hirohito becomes Japan's 124th emperor"}   # LoC via Chrome
   - file: curid:118770209
   - file: curid:46517382
   - file: curid:15405569
@@ -409,6 +425,8 @@ scenes:
     - 0.1
     - 1
     - 0.5
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kiwi_ver03:data:sn86071063:00529041287:1926122701:1033/full/pct:100/0/default.jpg", date: "1926-12-27", paper: "The Union daily times (Union, S.C.)", page_url: "https://www.loc.gov/resource/sn86071063/1926-12-27/ed-1/?sp=1", crop: [0.364, 0.161, 0.684, 0.401], note: "'No trouble over landing in Nicaragua' (next column: 'Poison liquor takes toll of drinkers')"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342109:1926122701:0791/full/pct:100/0/default.jpg", date: "1926-12-27", paper: "The daily Alaska empire (Juneau, Alaska)", page_url: "https://www.loc.gov/resource/sn83045499/1926-12-27/ed-1/?sp=1", crop: [0.189, 0.551, 0.509, 0.791], note: "'Landing of U.S. Marines is resented' (Sacasa envoy Vaca)"}   # LoC via Chrome
   - file: web:ia:literary-digest_1927-01-08_92_2-0
     image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n0.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n0/mode/1up
@@ -471,6 +489,16 @@ scenes:
     - 0.68
     - 0.65
     - 0.86
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_arguingmatch_ver02:data:sn95060744:00383341930:1926122201:0717/full/pct:100/0/default.jpg", date: "1926-12-22", paper: "Winslow daily mail (Winslow, Navajo County, Ariz.)", page_url: "https://www.loc.gov/resource/sn95060744/1926-12-22/ed-1/?sp=1", crop: [0.034, 0.244, 0.354, 0.484], note: "'Speaker named with Ty Cobb in Landis charges' - accused of betting and 'throwing' a game"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659204:1926122101:0170/full/pct:100/0/default.jpg", date: "1926-12-21", paper: "Evening star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1926-12-21/ed-1/?sp=1", crop: [0.101, 0.245, 0.421, 0.485], note: "'Cobb and Speaker linked in plot to \"fix\" game on bet' - said to have conspired with Leonard and Wood in crucial 1919 contest"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:gu:batch_gu_grouch_ver01:data:2022239700:00517010406:1926122101:0191/full/pct:100/0/default.jpg", date: "1926-12-21", paper: "The Cordele dispatch (Cordele, Georgia)", page_url: "https://www.loc.gov/resource/2022239700/1926-12-21/ed-1/?sp=1", crop: [0.11, 0.265, 0.43, 0.505], note: "'Cobb and Speaker mentioned in game probe' - out of reach in latest charges"}   # LoC via Chrome
+  - {file: "loc:2014693540", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/13500/13533v.jpg", rights: "Bain News Service - no known restrictions", title: "[Ty Cobb, Detroit AL (baseball)]", date: "[1913]", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2014704737", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/24500/24555v.jpg", rights: "Bain News Service - no known restrictions", title: "[Ty Cobb, Detroit AL (baseball)]", date: "[1917]", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2016837576", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/11300/11306v.jpg", rights: "National Photo Co. - no known restrictions", title: "Ty Cobb celebration, 5/10/24", date: "[19]24 May 10.", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2016838224", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/11900/11955v.jpg", rights: "National Photo Co. - no known restrictions", title: "Ty Cobb safe at third after making a triple, 8/16/24", date: "[19]24 August 16.", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2016840511", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/14200/14247v.jpg", rights: "National Photo Co. - no known restrictions", title: "Johnson & Cobb, 8/4/25", date: "[19]25 August 4.", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:91784562", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c03000/3c03700/3c03759v.jpg", rights: "published before 1929 - public domain", title: "Three base ball stars here for the World Series. L. to R: George Sisler, Babe Ruth and Ty Cobb", date: "1924 Oct. 4.", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2014689854", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/09800/09869v.jpg", rights: "Bain News Service - no known restrictions", title: "[Ty Cobb & Christy Mathewson, New York, NL during World Series (baseball)]", date: "[1911]", note: "v.jpg checked"}   # LoC via Chrome
   - file: curid:149080337
   - file: curid:67527976
   - file: curid:67528050
@@ -545,6 +573,9 @@ scenes:
     - 0.05
     - 1
     - 0.35
+  - {file: "loc:2016799116", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25900/4a25950v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Water lilies", date: "c1908.", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2016816580", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25900/4a25949v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Waterloo bridge", date: "c[between 1900 and 1912]", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2016817093", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a26000/4a26200/4a26202v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Charing Cross Bridge", date: "c[between 1900 and 1912]", note: "v.jpg checked"}   # LoC via Chrome
   - file: curid:145317805
   - file: curid:75999624
   - file: curid:45590231
@@ -611,6 +642,7 @@ scenes:
     - 0.95
   - file: curid:12114775
   - file: curid:946994
+  - {file: "curid:114328430"}
 - id: river
   chapter: X. When the Father of Waters Spills Over
   narration: 'The Digest of the twenty fifth of December also explained how Americans fought floods on the Mississippi, the
@@ -724,10 +756,12 @@ scenes:
   - crossword craze 1924
   - Arthur Wynne crossword
   images:
-  - query: first crossword puzzle New York World 1913
-    count: 1
-  - query: crossword puzzle craze 1924 1925
-    count: 2
+  - {file: "web:ia:crosswordpuzzleb00unse-0", image: "https://archive.org/download/crosswordpuzzleb00unse/page/n0.jpg", page_url: "https://archive.org/details/crosswordpuzzleb00unse/page/n0/mode/1up", rights: "Public domain (published 1924, US)", credit: "Internet Archive", title: "The Cross Word Puzzle Book, first series, Simon and Schuster, 1924", date: "1924"}
+  - {file: "curid:157144146"}
+  - {file: "curid:76295323"}
+  - {file: "loc:2016894037", image: "https://tile.loc.gov/storage-services/service/pnp/hec/44700/44791v.jpg", rights: "Harris & Ewing - no known restrictions", title: "Old age versus the cross word puzzle. They don't come too hard for Ambrose Hin[...] D.C., who just celebrated his one hundredth [...] \"Bring on the ha", date: "[1925 January or February]", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "loc:2016887601", image: "https://tile.loc.gov/storage-services/service/pnp/hec/32600/32654v.jpg", rights: "Harris & Ewing - no known restrictions", title: "[Harry Kahne, mental marvel and daredevil from Keiths Theatre, amuses the cross word puzzle fans as he works a puzzle backwards, while being hung from", date: "[1925 January 18 (date published)]", note: "v.jpg checked"}   # LoC via Chrome
+  - {file: "curid:114229359"}
 - id: cinema
   chapter: XIII. Ten Films for One Franc
   narration: 'And on the twenty eighth of December 1895, in Paris, in a basement room of the Grand Cafe on the Boulevard des
