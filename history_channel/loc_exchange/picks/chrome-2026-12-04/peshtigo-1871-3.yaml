@@ -1,0 +1,92 @@
+# PESHTIGO 1871 - Harper's Weekly and Frank Leslie's Illustrated Newspaper, Oct-Nov 1871 (archive.org sim_ scans), public domain. scene: tbd.
+# image = BookReader page URL (iiif.archive.org gave 500 for some 1871 items today).
+
+- scene: tbd
+  source: ia
+  id: "sim_harpers-weekly_1871-11-25_15_778-p8"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-11-25_15_778/page/n7.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-25_15_778/page/n7"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly double-page engraving 'Forest Fires in the West - Burning of Peshtigo' (LEFT half): families escape in a boat on the river with cattle, forest in flames"
+  date: "1871-11-25"
+  note: "suggested: peshtigo / river refuge. Double-page spread with p9 - join p8+p9 for the full picture"
+
+- scene: tbd
+  source: ia
+  id: "sim_harpers-weekly_1871-11-25_15_778-p9"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-11-25_15_778/page/n8.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-25_15_778/page/n8"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly 'Forest Fires in the West - Burning of Peshtigo' (RIGHT half): rider and fleeing settlers, houses burning"
+  date: "1871-11-25"
+  note: "suggested: peshtigo / night of 8 Oct. Right half of the p8-p9 spread"
+
+- scene: tbd
+  source: ia
+  id: "sim_harpers-weekly_1871-11-04_15_775-p13"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n12.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-04_15_775/page/n12"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly 'The Great Fire at Peshtigo' - from a sketch by G. J. Tisdale (bottom half of the page; top half has two unrelated portraits)"
+  date: "1871-11-04"
+  note: "suggested: peshtigo. crop bottom half approx. [0, 0.5, 1, 0.97]. Shows people fleeing and falling in the flames - check tone"
+
+- scene: tbd
+  source: ia
+  id: "sim_harpers-weekly_1871-11-04_15_775-p12"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n11.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-04_15_775/page/n11"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly 'The Burning of Chicago - fugitives through the Potter's Field toward Lincoln Park' (printed sideways - rotate 90)"
+  date: "1871-11-04"
+  note: "suggested: chicago (same night)"
+
+- scene: tbd
+  source: ia
+  id: "sim_harpers-weekly_1871-10-28_15_774-p1"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n0.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n0"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly cover, 28 Oct 1871 - crowds fleeing the Chicago fire"
+  date: "1871-10-28"
+  note: "suggested: chicago (same night)"
+
+- scene: tbd
+  source: ia
+  id: "sim_harpers-weekly_1871-10-28_15_774-p8"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n7.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n7"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly double-page 'Chicago in flames' (left half)"
+  date: "1871-10-28"
+  note: "suggested: chicago (same night). join with p9"
+
+- scene: tbd
+  source: ia
+  id: "sim_harpers-weekly_1871-10-28_15_774-p9"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n8.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n8"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly double-page 'Chicago in flames' (right half)"
+  date: "1871-10-28"
+  note: "suggested: chicago (same night). join with p8"
+
+- scene: tbd
+  source: ia
+  id: "sim_leslies-weekly_1871-10-28_33_839-p1"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-10-28_33_839/page/n0.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-10-28_33_839/page/n0"
+  rights: "Public domain (published 1871)"
+  title: "Frank Leslie's Illustrated Newspaper cover, 28 Oct 1871: 'The great fire at Chicago - scene in Wells Street'"
+  date: "1871-10-28"
+  note: "suggested: chicago (same night)"
+
+- scene: tbd
+  source: ia
+  id: "sim_leslies-weekly_1871-10-28_33_839-p12"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-10-28_33_839/page/n11.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-10-28_33_839/page/n11"
+  rights: "Public domain (published 1871)"
+  title: "Frank Leslie's: New York freight depot loading 'Contributions for the Chicago sufferers' (top) and the Chicago River in flames (bottom)"
+  date: "1871-10-28"
+  note: "suggested: relief / aftermath. top half = relief, bottom half = fire"
