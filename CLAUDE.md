@@ -47,7 +47,7 @@ python3 scripts/reauth_youtube.py --channel id # Calm Classics канал
 | Канал | Тип | Слоты | Кол-во |
 |-------|-----|-------|--------|
 | EN (Happy Bear) | длинные | 18:00 UTC Пн, Ср, Пт, Вс (с 22.11.2026; генерация sensory тоже 4/нед, cron `#LIMITED-KIDS-4WK#`) | 4/нед |
-| EN (Happy Bear) | шортсы | ежедневно 10:30 UTC, до 3 шт | 7/нед |
+| EN (Happy Bear) | шортсы | **на паузе с 04.12.2026** (`#PAUSED-KIDS-SHORTS-041226#`: 30 шортсов ≈ 100 просмотров; длинные 50–130/день) | 0 |
 | **Sacred Drift** | длинные | 20:00 UTC Пн (медитация, 1 ч), Ср + Сб (классика: `sd_piano_*`, meta `publish_dow: [2, 5]`) — с 24.11.2026, `#LIMITED-SD-3WK#` | 3/нед |
 | **Sacred Drift** | шортсы | ежедневно 10:00 UTC, по 2 | 14/нед |
 | **Sacred Drift** | **live stream** | 21:00–07:00 UTC, Пн/Ср/Пт/Вс (с 17.11.2026) | 4/нед |
