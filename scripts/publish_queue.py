@@ -149,8 +149,8 @@ def upload_video(mp4_path: Path, metadata: dict, schedule: bool = True,
     tags_str    = ",".join(str(t) for t in tags) if tags else ""
     description = metadata.get("description", "")
 
-    publish_at = None
-    if schedule:
+    publish_at = metadata.get("_publish_at")
+    if schedule and not publish_at:
         upload_day  = metadata.get("upload_day", "")
         upload_time = metadata.get("upload_time", "09:00")
         if upload_day:
@@ -372,6 +372,33 @@ def _fix_ar_symlinks(old_path: Path, new_path: Path):
 SHORT_PREFIXES = ("short_", "ar_short_", "sleep_short_", "funnel_", "visual_short_", "kw_short_")
 
 TYPE_HISTORY_PATH = ROOT / "output" / "type_history_en.json"
+
+# 4.12.2026 schedule-ahead (owner): long videos are uploaded up to 4 weeks early, private + publishAt = their slot
+# (scripts/schedule_ahead.py calls this script with --slot). SLOT_DT makes the queue ordering behave as on that date.
+SCHEDULE_PATH = ROOT / "data" / "schedule_ahead.json"
+SLOT_DT = None
+
+
+def _now() -> datetime:
+    return SLOT_DT or datetime.now(timezone.utc)
+
+
+def _load_schedule() -> dict:
+    import json as _j
+    try:
+        return _j.loads(SCHEDULE_PATH.read_text()) if SCHEDULE_PATH.exists() else {}
+    except Exception:
+        return {}
+
+
+def _slot_taken_now(queue: str) -> str | None:
+    """A pre-uploaded video already owns the slot this cron run is for (within 4 h)."""
+    now = datetime.now(timezone.utc)
+    for iso in _load_schedule().get(queue, {}):
+        t = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+        if abs((t - now).total_seconds()) < 4 * 3600:
+            return iso
+    return None
 TYPE_COOLDOWN_HRS = 23  # don't publish same video_type within this many hours
 
 
@@ -399,7 +426,7 @@ def _on_cooldown(video_type: str, history: dict) -> bool:
         return False  # never published → free to go
     try:
         last = datetime.fromisoformat(last_str.replace("Z", "+00:00"))
-        hours_ago = (datetime.now(timezone.utc) - last).total_seconds() / 3600
+        hours_ago = (_now() - last).total_seconds() / 3600
         return hours_ago < TYPE_COOLDOWN_HRS
     except Exception:
         return False
@@ -496,8 +523,20 @@ def main():
                         help="Upload as public immediately (default: use upload_day/time from meta)")
     parser.add_argument("--queue", choices=["en", "ar", "id", "sd"], default="en",
                         help="Queue: en=Happy Bear Kids, ar=AR Kids, id=Classical Night Relax, sd=Sacred Drift")
+    parser.add_argument("--slot", help="schedule-ahead: upload private with publishAt=SLOT (ISO, UTC) and order the queue as on that date")
     parser.add_argument("--file", help="Publish a specific MP4 file from the queue (by filename, bypasses ordering)")
     args = parser.parse_args()
+
+    global SLOT_DT
+    if args.slot:
+        SLOT_DT = datetime.fromisoformat(args.slot.replace("Z", "+00:00"))
+        args.limit, args.fallback_type = 1, None
+        if args.slot in _load_schedule().get(args.queue, {}):
+            print(f"slot {args.slot} already scheduled"); return
+    elif args.queue in ("en", "sd") and args.type == "long" and not args.dry_run:
+        taken = _slot_taken_now(args.queue)
+        if taken:
+            print(f"slot {taken} already has a pre-uploaded video (schedule_ahead) — nothing to publish now"); return
 
     active_queue_dir = QUEUE_DIRS[args.queue]
     active_queue_dir.mkdir(parents=True, exist_ok=True)
@@ -541,7 +580,7 @@ def main():
             if active_queue_dir == QUEUE_SD_DIR:
                 if name.startswith("sd_comp_"):
                     # Made for today's programme slot (meta publish_dow) → first; then today's theme; then others
-                    dow_now     = datetime.now(timezone.utc).weekday()
+                    dow_now     = _now().weekday()
                     today_theme = SD_DOW_THEME[dow_now]
                     today_cats  = SD_DOW_COMP_CATS.get(today_theme, [])
                     is_today    = any(f"sd_comp_{cat}_" in name for cat in today_cats)
@@ -567,7 +606,7 @@ def main():
                         slot = (yaml.safe_load(meta_p.read_text()) or {}).get("publish_dow") if meta_p.exists() else None
                     except Exception:
                         slot = None
-                    dnow = datetime.now(timezone.utc).weekday()
+                    dnow = _now().weekday()
                     priority = -2 if (dnow in slot if isinstance(slot, list) else slot == dnow) else 9
                 elif "_code_" in name and name.startswith("sd_short_"):
                     # Procedural short (make_sd_video --with-short) — always first in the shorts slot
@@ -659,6 +698,8 @@ def main():
                 failed += 1
                 continue
 
+        if args.slot:
+            metadata = dict(metadata or {}, _publish_at=args.slot)
         success  = upload_video(
             mp4_path, metadata,
             schedule=not args.no_schedule,
@@ -673,7 +714,7 @@ def main():
                     vtype = (metadata or {}).get("video_type", "")
                     if vtype:
                         h = _load_type_history()
-                        h[vtype] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                        h[vtype] = _now().strftime("%Y-%m-%dT%H:%M:%SZ")
                         _save_type_history(h)
                 except Exception:
                     pass
@@ -736,6 +777,19 @@ def main():
                             _delete_youtube_video(old_id, channel=args.queue)
                     except Exception as e:
                         print(f"  ⚠ replace_id cleanup failed: {e}")
+            if args.slot and not args.dry_run:
+                import json as _j
+                try:
+                    um = yaml.safe_load(open(UPLOADED_DIR / f"meta_{mp4_path.stem}.yaml")) or {}
+                except Exception:
+                    um = {}
+                sch = _load_schedule()
+                sch.setdefault(args.queue, {})[args.slot] = {
+                    "file": mp4_path.name, "title": (metadata or {}).get("title", ""), "youtube_id": um.get("youtube_id", ""),
+                    "uploaded": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+                SCHEDULE_PATH.parent.mkdir(parents=True, exist_ok=True)
+                SCHEDULE_PATH.write_text(_j.dumps(sch, indent=1, ensure_ascii=False))
+                print(f"  → scheduled for {args.slot} ({um.get('youtube_id', '?')})")
             uploaded += 1
         else:
             failed += 1
