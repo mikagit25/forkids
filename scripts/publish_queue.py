@@ -280,7 +280,13 @@ def _push_localizations_inline(video_id: str, localizations: dict, channel: str)
         import time as _time
         pushed = 0
         retry_langs = {}
+        def _fit(t: str) -> str:          # YouTube title limit is 100 chars (4.12.2026: es/fr/pt titles ran over)
+            t = (t or "").strip()
+            while len(t) > 100 and " • " in t:
+                t = t[:t.rindex(" • ")].strip()
+            return t if len(t) <= 100 else t[:100].rsplit(" ", 1)[0]
         for lang, data in localizations.items():
+            data = dict(data, title=_fit(data.get("title", "")))
             existing[lang] = data
             try:
                 yt.videos().update(
@@ -289,6 +295,7 @@ def _push_localizations_inline(video_id: str, localizations: dict, channel: str)
                 ).execute()
                 pushed += 1
             except Exception as e:
+                existing.pop(lang, None)        # a rejected language must not poison the next requests
                 if "invalidVideoMetadata" in str(e) or "400" in str(e):
                     retry_langs[lang] = data
                 else:
@@ -305,6 +312,7 @@ def _push_localizations_inline(video_id: str, localizations: dict, channel: str)
                     ).execute()
                     pushed += 1
                 except Exception as e:
+                    existing.pop(lang, None)
                     print(f"  ⚠ Could not push [{lang}] after retry: {e}")
         print(f"  → pushed {pushed}/{len(localizations)} localizations immediately")
     except Exception as e:
