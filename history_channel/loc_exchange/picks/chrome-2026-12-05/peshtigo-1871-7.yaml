@@ -1,0 +1,64 @@
+# PESHTIGO 1871 - batch 7 (loc.gov, 7 photos/postcards; v.jpg checked). Dropped 4 duplicates of batch 5 (Marinette postcards 2025676856/58/59/61).
+
+- scene: legacy
+  lccn: "2025676855"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a15000/1a15000/1a15076v.jpg"
+  rights: "published 1905-1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2025676855/"
+  title: "Lake Side Inn, Marinette, Wis."
+  date: "1905."
+  note: "Marinette 34 years after the fire; also closing; v.jpg checked"
+
+- scene: forest
+  lccn: "2016797786"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04211v.jpg"
+  rights: "Detroit Publishing Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016797786/"
+  title: "Logging on the river, Menominee, Mich."
+  date: "[between 1880 and 1899]"
+  note: "log drive on the Menominee River (Marinette is on the other bank); v.jpg checked"
+
+- scene: forest
+  lccn: "2016797787"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04212v.jpg"
+  rights: "Detroit Publishing Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016797787/"
+  title: "Menominee, Mich., logging on the river"
+  date: "c1898."
+  note: "log jam, men on the logs; v.jpg checked"
+
+- scene: sunday
+  lccn: "2016800037"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a13000/4a13000/4a13053v.jpg"
+  rights: "Detroit Publishing Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016800037/"
+  title: "A Lake steamer at the pier, Petoskey, Mich."
+  date: "c1906."
+  note: "Great Lakes steamer (Lake Michigan) - nearest period match for the Green Bay steamers; v.jpg checked"
+
+- scene: sunday
+  lccn: "2016795467"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17800/4a17886v.jpg"
+  rights: "Detroit Publishing Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016795467/"
+  title: "[Bay View, Mich., the steamer landing]"
+  date: "[between 1890 and 1901]"
+  note: "steamer smoke over the bay; v.jpg checked"
+
+- scene: relief
+  lccn: "2024694073"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d07000/1d07600/1d07690v.jpg"
+  rights: "published 1905-1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2024694073/"
+  title: "Brown County Court House, Green Bay, Wis."
+  date: "1911."
+  note: "Green Bay (relief hub in 1871) - later building; use as place card; v.jpg checked"
+
+- scene: closing
+  lccn: "2024694075"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d07000/1d07600/1d07692v.jpg"
+  rights: "published 1905-1911 - public domain"
+  page_url: "https://www.loc.gov/pictures/item/2024694075/"
+  title: "St. Joseph's Academy - Green Bay, Wis."
+  date: "1911."
+  note: "Catholic Green Bay; optional; v.jpg checked"
