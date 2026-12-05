@@ -4,6 +4,7 @@ title: "Jack the Ripper: The Autumn of Terror in Victorian London"
 subtitle: "Five women, one square mile of poverty, and the newspapers that turned an unknown killer into a legend"
 slug: jack-the-ripper
 language: en
+content_warning: true   # owner 5.12.2026: archive truth incl. images of death; card + description line
 era: [1870, 1910]
 visual_context: "Whitechapel East End London 1880s slum lodging house Victorian police newspaper illustration"
 voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference

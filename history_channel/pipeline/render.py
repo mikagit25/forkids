@@ -33,6 +33,7 @@ GOLD = (201, 164, 92)
 XF = 0.8          # cross-dissolve seconds
 CARD = 3.2        # chapter card seconds
 TITLE = 4.5       # title card seconds (after the cold open)
+WARN = 4.0        # viewer-discretion card before the cold open (episode.yaml `content_warning: true`)
 ENDCARD = 12.0    # end screen seconds (YouTube end-screen elements need 5-20s)
 MAX_SHOT = 13.0   # longest time one photo stays on screen
 
@@ -395,6 +396,10 @@ def build_timeline(episode: dict, manifest: dict, timings: dict):
     shortfalls = build_timeline.shortfalls = []   # (scene, seconds, photos, photos wanted) -> render refuses
     t = 0.0
     used = {sc["id"]: [i for i in manifest["scenes"].get(sc["id"], []) if i["use"]] for sc in episode["scenes"]}
+    if episode.get("content_warning"):     # owner 5.12.2026: archive truth incl. images of death -> warn first
+        shots.append(Shot(0.0, WARN, "card", card={"bg": None, "kicker": "", "title": "Viewer discretion advised",
+                                                   "sub": "This film contains historical images of death and injury."}))
+        t = WARN
     for idx, scene in enumerate(episode["scenes"]):
         sid = scene["id"]
         imgs = used[sid]

@@ -4,6 +4,7 @@ title: "Peshtigo 1871: The Forgotten Firestorm That Outburned Chicago"
 subtitle: "The deadliest fire in American history happened on the same night as the Great Chicago Fire"
 slug: peshtigo-1871
 language: en
+content_warning: true   # owner 5.12.2026: archive truth incl. images of death; card + description line
 era: [1860, 1880]        # photos dated far outside this range are skipped (legacy scene names its years)
 visual_context: "Peshtigo fire 1871 Wisconsin"
 voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
@@ -254,6 +255,7 @@ scenes:
       - {file: "web:ia:historyofgreatmi00brow-n10", image: "https://archive.org/download/historyofgreatmi00brow/page/n10.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n10", rights: "Public domain (published 1894)", title: "Map of the burned district, Minnesota forest fires 1894", date: "1894", note: "map", rotate: -90}   # LoC via Chrome
       - {file: "web:ia:historyofgreatmi00brow-n46", image: "https://archive.org/download/historyofgreatmi00brow/page/n46.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n46", rights: "Public domain (published 1894)", title: "Engraving portrait: Engineer William Best (Hinckley fire train), 1894", date: "1894", note: "the railwaymen who ran trains through the fire; optional"}   # LoC via Chrome
       - {file: "loc:2025676855", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a15000/1a15000/1a15076v.jpg", rights: "published 1905-1911 - public domain", title: "Lake Side Inn, Marinette, Wis.", date: "1905.", note: "Marinette 34 years after the fire; also closing; v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2017668325", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/02300/02340v.jpg", rights: "American National Red Cross - no known restrictions", title: "Bringing in Burned Refugees from Duluth District. American Red Cross Headquarters established at Duluth, Minnesota to fight the disaster wrought by th", date: "November 1918 [date received]", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
 
   - id: closing
     narration: >

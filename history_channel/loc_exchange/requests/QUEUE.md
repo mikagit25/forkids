@@ -659,3 +659,10 @@ Biggest gaps now (period 1860s-1880s, the Peshtigo/Wisconsin night if at all pos
 - sunday +9, sugar-bush +9: 1860s-1880s Wisconsin village streets, frame churches, farms/log cabins, Door Peninsula, Green Bay steamers.
 - ruins +9, morning +8: burned forest / burned village engravings (no bodies), Michigan fires 1871 (Holland, Manistee) and 1881 Thumb fire plates.
 - cold-open +3, forest +3, relief +7.
+
+## RULE CHANGE 5.12.2026 (owner): heavy archive images are allowed
+"We do not spare the viewer's nerves, we show the archive truth; the videos are not for children."
+The old "no bodies" notes above (galveston, jack-the-ripper, lizzie-borden, ...) are lifted. Please collect them too:
+victims, the injured, burial wagons, mass graves, coffins, mortuary/inquest images of the period, engravings of the dead.
+Mark such picks with `note: "graphic"` so I keep them out of thumbnails and the cold-open montage and can set 18+ when needed.
+For jack-the-ripper this includes the 1888 mortuary photographs (PD) - note "graphic, mortuary".

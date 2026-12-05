@@ -123,6 +123,10 @@ def main():
             vid = publish.upload(p, e, client_secret=str(ROOT / "client_secret.json"), publish_at=at)
             want.unlink(missing_ok=True)
             log(f"{p.name} -> https://youtu.be/{vid}  publishAt {(p / 'build' / 'publish_at.txt').read_text().strip()}")
+            if e.get("age_restrict"):       # owner 5.12.2026: explicit archive images -> owner sets 18+ in Studio
+                log(f"!! {p.name}: age_restrict -> set 'Restrict to viewers over 18' in YouTube Studio "
+                    f"(https://studio.youtube.com/video/{vid}/edit) before the Premiere")
+                (p / "build" / "SET_18_PLUS.txt").write_text(f"https://studio.youtube.com/video/{vid}/edit\n")
     # 2. scheduled time passed but still private -> publish
     now = dt.datetime.now(dt.timezone.utc)
     late = []

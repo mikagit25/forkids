@@ -112,6 +112,9 @@ def description(ep_dir: Path, episode: dict) -> Path:
         tail += ["Colorized images are always shown in their original black and white first. Their colours are an "
                  "algorithmic estimate, not historical record."]
     tail += ["Narration uses a synthetic voice. Script researched and fact-checked by our team."]
+    if episode.get("content_warning"):
+        tail += ["⚠ Viewer discretion: this documentary contains historical images of death and injury, "
+                 "shown for their historical record."]
     if episode.get("hashtags"):
         tail += ["", " ".join(episode["hashtags"])]
     src_url = episode.get("sources_url")  # optional: where sources.md is published (e.g. your site)
