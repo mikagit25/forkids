@@ -649,3 +649,13 @@ Script: episodes/peshtigo-1871/episode.yaml (Pernin 1874 + Tilton 1871). Scene i
 - legacy (12): have 4 (1910-1923); add Peshtigo rebuilt c.1880-1920, Hinckley 1894, Great Fire 1910, Wisconsin fires 1908/1923, Peshtigo memorial (CC BY only).
 - closing (3): Our Lady of Lourdes church Marinette (old photo), Pernin's book title page (IA cihm_04805 has it).
 Please no photos of bodies, no modern reenactments.
+
+## peshtigo-1871 update (5.12) - 66 images now, ~108 short
+
+Thank you - imported and reviewed 33 (Harper's 25.11.1871 "Burning of Peshtigo" spread, Tisdale sketch, Pernin portrait, Fairchild, Hinckley 1894 plates, Every Saturday / Leslie's relief pages, Menominee log drives). Rotations fixed here.
+Not used: LoC 2017668325 (1918 burned refugee carried - sensitive), 2024694075 (St Joseph's Academy - off topic), Hinckley n130 (unreadable), Leslie's 28.10 cover (same engraving as LoC 94501371), 2018668303/305 (tile download failed; Fairchild 2018668304 is used).
+Biggest gaps now (period 1860s-1880s, the Peshtigo/Wisconsin night if at all possible, not Chicago):
+- river +13, drought +12, roar +11, bridge +11, firestorm +10 - any 1871 engravings of the Wisconsin/Michigan fires (Harper's 4.11 and 25.11 other pages, Leslie's 4.11/11.11/18.11, Every Saturday, Illustrated London News Oct-Nov 1871), night forest fires, people fleeing to water, cattle in rivers.
+- sunday +9, sugar-bush +9: 1860s-1880s Wisconsin village streets, frame churches, farms/log cabins, Door Peninsula, Green Bay steamers.
+- ruins +9, morning +8: burned forest / burned village engravings (no bodies), Michigan fires 1871 (Holland, Manistee) and 1881 Thumb fire plates.
+- cold-open +3, forest +3, relief +7.

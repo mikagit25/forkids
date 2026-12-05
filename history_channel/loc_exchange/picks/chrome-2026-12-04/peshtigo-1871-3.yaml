@@ -1,7 +1,7 @@
 # PESHTIGO 1871 - Harper's Weekly and Frank Leslie's Illustrated Newspaper, Oct-Nov 1871 (archive.org sim_ scans), public domain. scene: tbd.
 # image = BookReader page URL (iiif.archive.org gave 500 for some 1871 items today).
 
-- scene: tbd
+- scene: river
   source: ia
   id: "sim_harpers-weekly_1871-11-25_15_778-p8"
   image: "https://archive.org/download/sim_harpers-weekly_1871-11-25_15_778/page/n7.jpg"
@@ -11,7 +11,7 @@
   date: "1871-11-25"
   note: "suggested: peshtigo / river refuge. Double-page spread with p9 - join p8+p9 for the full picture"
 
-- scene: tbd
+- scene: firestorm
   source: ia
   id: "sim_harpers-weekly_1871-11-25_15_778-p9"
   image: "https://archive.org/download/sim_harpers-weekly_1871-11-25_15_778/page/n8.jpg"
@@ -21,7 +21,7 @@
   date: "1871-11-25"
   note: "suggested: peshtigo / night of 8 Oct. Right half of the p8-p9 spread"
 
-- scene: tbd
+- scene: bridge
   source: ia
   id: "sim_harpers-weekly_1871-11-04_15_775-p13"
   image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n12.jpg"
@@ -30,8 +30,8 @@
   title: "Harper's Weekly 'The Great Fire at Peshtigo' - from a sketch by G. J. Tisdale (bottom half of the page; top half has two unrelated portraits)"
   date: "1871-11-04"
   note: "suggested: peshtigo. crop bottom half approx. [0, 0.5, 1, 0.97]. Shows people fleeing and falling in the flames - check tone"
-
-- scene: tbd
+  crop: [0, 0.5, 1, 0.97]
+- scene: chicago
   source: ia
   id: "sim_harpers-weekly_1871-11-04_15_775-p12"
   image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n11.jpg"
@@ -40,8 +40,8 @@
   title: "Harper's Weekly 'The Burning of Chicago - fugitives through the Potter's Field toward Lincoln Park' (printed sideways - rotate 90)"
   date: "1871-11-04"
   note: "suggested: chicago (same night)"
-
-- scene: tbd
+  rotate: 90
+- scene: chicago
   source: ia
   id: "sim_harpers-weekly_1871-10-28_15_774-p1"
   image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n0.jpg"
@@ -51,7 +51,7 @@
   date: "1871-10-28"
   note: "suggested: chicago (same night)"
 
-- scene: tbd
+- scene: cold-open
   source: ia
   id: "sim_harpers-weekly_1871-10-28_15_774-p8"
   image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n7.jpg"
@@ -61,7 +61,7 @@
   date: "1871-10-28"
   note: "suggested: chicago (same night). join with p9"
 
-- scene: tbd
+- scene: cold-open
   source: ia
   id: "sim_harpers-weekly_1871-10-28_15_774-p9"
   image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n8.jpg"
@@ -81,7 +81,7 @@
   date: "1871-10-28"
   note: "suggested: chicago (same night)"
 
-- scene: tbd
+- scene: relief
   source: ia
   id: "sim_leslies-weekly_1871-10-28_33_839-p12"
   image: "https://archive.org/download/sim_leslies-weekly_1871-10-28_33_839/page/n11.jpg"
@@ -90,3 +90,4 @@
   title: "Frank Leslie's: New York freight depot loading 'Contributions for the Chicago sufferers' (top) and the Chicago River in flames (bottom)"
   date: "1871-10-28"
   note: "suggested: relief / aftermath. top half = relief, bottom half = fire"
+  crop: [0, 0, 1, 0.5]

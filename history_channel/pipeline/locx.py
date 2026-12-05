@@ -120,6 +120,10 @@ def import_picks(ep_dir: Path, episode: dict):
             for k in ("image", "page_url", "rights", "title", "date", "note"):
                 if p.get(k):
                     ref[k] = str(p[k])
+            if p.get("crop"):
+                ref["crop"] = [float(c) for c in p["crop"]]
+            if p.get("rotate"):
+                ref["rotate"] = int(p["rotate"])
             added.append((p["scene"], ref)); have.add(ref["file"])
             continue
         lccn = str(p.get("lccn", "")).strip()
@@ -153,7 +157,7 @@ def import_picks(ep_dir: Path, episode: dict):
     # append as flow-style lines at the end of each scene's images: keeps the hand-written yaml as it is
     lines = text.splitlines()
     for sid, ref in added:
-        flow = "{" + ", ".join(f'{k}: ' + (json.dumps(v) if isinstance(v, list) else
+        flow = "{" + ", ".join(f'{k}: ' + (json.dumps(v) if isinstance(v, (list, int, float)) else
                                            yaml.safe_dump(v, default_style=chr(34), width=10**6).strip())
                                 for k, v in ref.items()) + "}"
         i = next(n for n, l in enumerate(lines) if re.match(rf"\s*- id: {re.escape(sid)}\s*$", l))
@@ -177,7 +181,7 @@ def import_picks(ep_dir: Path, episode: dict):
         indent = " " * (item_ind if item_ind is not None else base + 2)
         lines.insert(last + 1, f"{indent}- {flow}   # LoC via Chrome")
     ep_yaml.write_text("\n".join(lines) + "\n")
-    seen_f.write_text(json.dumps(sorted(seen | {sig(p) for p in picks}), indent=0))
+    seen_f.write_text(json.dumps(sorted(seen | {sig(p) for p in picks if p.get("scene") in scenes}), indent=0))   # 'tbd' picks stay pending
     yaml.safe_load(ep_yaml.read_text())        # must still parse
     for sid, ref in added:
         print(f"   + [{sid}] {ref.get('file') or ref.get('paper', 'newspaper') + ' ' + ref.get('date', '')}  "

@@ -26,7 +26,10 @@ scenes:
       In about an hour the town was gone. Across the region, somewhere between twelve hundred and two thousand four hundred people died.
       It was the deadliest fire in American history, and almost nobody remembers it.
       This is the story of the Peshtigo firestorm, told largely in the words of a priest who survived it standing in a river.
-    images: []
+    images:
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97-n0", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n0.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n0", rights: "Public domain (published 1871)", title: "Every Saturday cover: 'Scene on the prairie at Chicago on the night of the fire' - crowds of refugees, fire glow", date: "1871-11-04", note: "also cold-open / river (people fleeing at night)"}   # LoC via Chrome
+      - {file: "web:ia:sim_harpers-weekly_1871-10-28_15_774-p8", image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n7.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n7", rights: "Public domain (published 1871)", title: "Harper's Weekly double-page 'Chicago in flames' (left half)", date: "1871-10-28", note: "suggested: chicago (same night). join with p9"}   # LoC via Chrome
+      - {file: "web:ia:sim_harpers-weekly_1871-10-28_15_774-p9", image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n8.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n8", rights: "Public domain (published 1871)", title: "Harper's Weekly double-page 'Chicago in flames' (right half)", date: "1871-10-28", note: "suggested: chicago (same night). join with p8"}   # LoC via Chrome
 
   - id: forest
     chapter: "I. A Town Made of Wood"
@@ -39,7 +42,16 @@ scenes:
       Everything in Peshtigo was made of wood: the houses, the sidewalks, the bridge over the river, the factory itself, and around the mills lay great piles of sawdust and scrap.
       The town's Catholic priest was a Frenchman named Peter Pernin. He looked after two parishes, Peshtigo and Marinette on the bay, and that autumn he was building a new church.
       Two years later he wrote down everything he saw, and his little book is the reason we know what happened.
-    images: []
+    images:
+      - {file: "loc:2003656354", image: "https://tile.loc.gov/storage-services/service/pnp/pga/10400/10402v.jpg", rights: "published 1862 - public domain", title: "Fall near the log house. Camp Anderson", date: "c1862 May 6.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2024694554", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d08000/1d08100/1d08173v.jpg", rights: "published 1905-1909 - public domain", title: "Cooks helpers making camp in a Wisconsin River log drive", date: "1909.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2024694555", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d08000/1d08100/1d08174v.jpg", rights: "published 1905-1909 - public domain", title: "Wangans of a Wisconsin River log drive", date: "1909.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2025676858", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a15000/1a15000/1a15079v.jpg", rights: "published 1905-1909 - public domain", title: "Logs, Menominee River, Marinette, Wis.", date: "1905.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2025676861", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a15000/1a15000/1a15082v.jpg", rights: "published 1905-1909 - public domain", title: "Boom Logs, Menominee River, Marinette, Wis.", date: "1905.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2016653034", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s10000/1s16000/1s16600/1s16676v.jpg", rights: "No known restrictions on publication", title: "Making wrapping-paper out of wood pulp, 250 feet per minute, Marinette, Wis.", date: "c1906 Aug 1.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95-n7", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n7.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n7", rights: "Public domain (published 1871)", title: "Every Saturday double-page engraving: deep forest with fallen trees (LEFT half), 1871", date: "1871-10-21", note: "forest mood; join with n8"}   # LoC via Chrome
+      - {file: "loc:2016797786", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04211v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "Logging on the river, Menominee, Mich.", date: "[between 1880 and 1899]", note: "log drive on the Menominee River (Marinette is on the other bank); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2016797787", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04212v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "Menominee, Mich., logging on the river", date: "c1898.", note: "log jam, men on the logs; v.jpg checked"}   # LoC via Chrome
   - id: drought
     chapter: "II. A Dry Year"
     date: "September 1871"
@@ -52,7 +64,9 @@ scenes:
       Two days later, on a Sunday morning, the factory whistle sounded the alarm in the middle of church services. The fire had reached the river opposite the factory. Three hundred workers and half the town fought it all day with buckets and wet blankets.
       The town was saved. Barrels of water were placed all around it, and people went back to work.
       Some of them quietly buried their valuables in the sand, just in case.
-    images: []
+    images:
+      - {file: "web:ia:cihm_04805-p10", image: "https://archive.org/download/cihm_04805/page/n9.jpg", page_url: "https://archive.org/details/cihm_04805/page/n9", rights: "Public domain (published 1874)", title: "Pernin 1874, Chapter I 'Before the Catastrophe' - his description of the forests and fires around Peshtigo before 8 Oct 1871", date: "1874"}   # LoC via Chrome
+      - {file: "web:ia:sim_leslies-weekly_1871-11-04_33_840-n0", image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n0.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n0", rights: "Public domain (published 1871)", title: "Leslie's front page with editorial 'Forest Fires, and their Lesson' (Michigan and Wisconsin) + Chicago relief engravings", date: "1871-11-04", note: "newspaper page; crop the editorial column top-left for text"}   # LoC via Chrome
   - id: sunday
     chapter: "III. Sunday, the Eighth of October"
     date: "8 October 1871"
@@ -63,7 +77,9 @@ scenes:
       That afternoon an old Canadian parishioner dug a well beside the new church, so that there would be water if fire came again. Father, he said, not for a large sum of money would I give that well.
       Around seven in the evening the wind began to rise in short gusts. In a field, Pernin watched old tree stumps burst into flame with no spark near them, as if the wind itself were made of fire.
       Then, looking west, he saw a vast red glow above the smoke, and heard a distant roaring sound.
-    images: []
+    images:
+      - {file: "loc:2016800037", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a13000/4a13000/4a13053v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "A Lake steamer at the pier, Petoskey, Mich.", date: "c1906.", note: "Great Lakes steamer (Lake Michigan) - nearest period match for the Green Bay steamers; v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2016795467", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17800/4a17886v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "[Bay View, Mich., the steamer landing]", date: "[between 1890 and 1901]", note: "steamer smoke over the bay; v.jpg checked"}   # LoC via Chrome
 
   - id: roar
     chapter: "IV. The Roar"
@@ -76,7 +92,8 @@ scenes:
       She took her family to the river, and they all lived. Of her eight guests that evening, six died.
       Pernin went back for the tabernacle from his altar, the box that held the sacrament, and put it in a light wagon. In the house, sparks were flying from room to room with little cracks like gunpowder.
       He opened the gate. At that moment the wind became a hurricane and carried the gate and the whole fence away.
-    images: []
+    images:
+      - {file: "web:ia:cihm_04805-p1", image: "https://archive.org/download/cihm_04805/page/n0.jpg", page_url: "https://archive.org/details/cihm_04805/page/n0", rights: "Public domain (published 1874)", title: "Portrait of Rev. Peter Pernin, missionary priest of Peshtigo and Marinette - frontispiece of his 'The Finger of God Is There!' (Montreal, 1874)", date: "1874"}   # LoC via Chrome
 
   - id: firestorm
     chapter: "V. The Firestorm"
@@ -88,7 +105,8 @@ scenes:
       In the street, Pernin could barely stand. The air was full of sand, ashes, sparks and smoke. Chimneys fell, trees crashed down, horses screamed.
       All sounds were there, he wrote, save that of the human voice. People seemed stricken dumb by terror.
       The wind threw him down again and again. He stumbled over a woman and a little girl lying in the road, already dead. Further on he met his own horse, trembling, which laid its head on his shoulder and would not move.
-    images: []
+    images:
+      - {file: "web:ia:sim_harpers-weekly_1871-11-25_15_778-p9", image: "https://archive.org/download/sim_harpers-weekly_1871-11-25_15_778/page/n8.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-25_15_778/page/n8", rights: "Public domain (published 1871)", title: "Harper's Weekly 'Forest Fires in the West - Burning of Peshtigo' (RIGHT half): rider and fleeing settlers, houses burning", date: "1871-11-25", note: "suggested: peshtigo / night of 8 Oct. Right half of the p8-p9 spread"}   # LoC via Chrome
 
   - id: bridge
     chapter: "VI. The Bridge"
@@ -101,7 +119,8 @@ scenes:
       Along the bank, as far as he could see, people stood motionless, staring at the sky. Many told him later that they thought the end of the world had come.
       Without a word he pushed the people next to him into the river. One of them sprang back out, crying, I am wet. Pernin dragged him in again.
       Then he heard splashing all along the bank. Everyone had followed.
-    images: []
+    images:
+      - {file: "web:ia:sim_harpers-weekly_1871-11-04_15_775-p13", image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n12.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-04_15_775/page/n12", rights: "Public domain (published 1871)", title: "Harper's Weekly 'The Great Fire at Peshtigo' - from a sketch by G. J. Tisdale (bottom half of the page; top half has two unrelated portraits)", date: "1871-11-04", note: "suggested: peshtigo. crop bottom half approx. [0, 0.5, 1, 0.97]. Shows people fleeing and falling in the flames - check tone", crop: [0.0, 0.5, 1.0, 0.97]}   # LoC via Chrome
 
   - id: river
     chapter: "VII. Five Hours in the River"
@@ -115,7 +134,8 @@ scenes:
       Next to him a lady asked quietly: Father, do you not think this is the end of the world?
       After the fire came the cold. People who had stood for hours in an October river began to shiver violently, and some who had escaped the flames died of the cold.
       Pernin came out at about half past three in the morning.
-    images: []
+    images:
+      - {file: "web:ia:sim_harpers-weekly_1871-11-25_15_778-p8", image: "https://archive.org/download/sim_harpers-weekly_1871-11-25_15_778/page/n7.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-25_15_778/page/n7", rights: "Public domain (published 1871)", title: "Harper's Weekly double-page engraving 'Forest Fires in the West - Burning of Peshtigo' (LEFT half): families escape in a boat on the river with cattle, forest in flames", date: "1871-11-25", note: "suggested: peshtigo / river refuge. Double-page spread with p9 - join p8+p9 for the full picture"}   # LoC via Chrome
 
   - id: sugar-bush
     chapter: "VIII. The Farms"
@@ -128,6 +148,7 @@ scenes:
       In all, the fires that night burned about one point two million acres, an area larger than the state of Rhode Island. Sixteen other communities were destroyed.
     images:
       - {file: "web:ia:sketch-of-the-great-fires-in-wisconsin-p2", image: "https://archive.org/download/sketch-of-the-great-fires-in-wisconsin/page/n1.jpg", page_url: "https://archive.org/details/sketch-of-the-great-fires-in-wisconsin/page/n1", rights: "Public domain (published 1871)", title: "Map of the Burnt District of Wisconsin, 1871 - Peshtigo, Sugar Bush, Menekaune, Williamsonville on Green Bay (from Frank Tilton, Sketch of the Great Fires in Wisconsin, 1871; scan of a later reprint, map is the 1871 original)", date: "1871", note: "suggested: map / cold-open"}   # LoC via Chrome
+      - {file: "loc:95514241", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b11000/3b11000/3b11019v.jpg", rights: "No known restrictions on publication", title: "[Three men standing in front of log cabin at camp for U.S. Geological Survey team, Rocky Mountains]", date: "[ca. 1872]", note: "v.jpg checked"}   # LoC via Chrome
 
   - id: chicago
     chapter: "IX. The Other Fire"
@@ -152,6 +173,10 @@ scenes:
       - {file: "web:ia:greatconflagrati1872shea-p189", image: "https://archive.org/download/greatconflagrati1872shea/page/n188.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n188", rights: "Public domain (published 1872)", title: "Chicago City Hall after the fire, 1871 (engraving)", date: "1872", note: "suggested: chicago (aftermath)", rotate: -90}   # LoC via Chrome
       - {file: "web:ia:greatconflagrati1872shea-p207", image: "https://archive.org/download/greatconflagrati1872shea/page/n206.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n206", rights: "Public domain (published 1872)", title: "View from Harrison Street north on Wabash Avenue after the fire, 1871 (engraving)", date: "1872", note: "suggested: chicago (aftermath)", rotate: -90}   # LoC via Chrome
       - {file: "web:ia:greatconflagrati1872shea-p9", image: "https://archive.org/download/greatconflagrati1872shea/page/n8.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n8", rights: "Public domain (published 1872)", title: "Chicago ruins from the Court House, looking south and south-east, 1871 (engraving)", date: "1872", note: "suggested: chicago (aftermath)", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96-n0", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n0.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n0", rights: "Public domain (published 1871)", title: "Every Saturday cover 'Burned Chicago' - Water-works tower and a burned block", date: "1871-10-28"}   # LoC via Chrome
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95-n24", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n24.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n24", rights: "Public domain (published 1871)", title: "Every Saturday: map of Chicago showing the burned district, Oct 1871", date: "1871-10-21"}   # LoC via Chrome
+      - {file: "web:ia:sim_harpers-weekly_1871-11-04_15_775-p12", image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n11.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-04_15_775/page/n11", rights: "Public domain (published 1871)", title: "Harper's Weekly 'The Burning of Chicago - fugitives through the Potter's Field toward Lincoln Park' (printed sideways - rotate 90)", date: "1871-11-04", note: "suggested: chicago (same night)", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:sim_harpers-weekly_1871-10-28_15_774-p1", image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n0.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n0", rights: "Public domain (published 1871)", title: "Harper's Weekly cover, 28 Oct 1871 - crowds fleeing the Chicago fire", date: "1871-10-28", note: "suggested: chicago (same night)"}   # LoC via Chrome
 
   - id: morning
     chapter: "X. Morning"
@@ -164,7 +189,10 @@ scenes:
       At about one o'clock wagons arrived from Marinette with bread and coffee. Pernin asked if Marinette had burned too.
       Many houses, the driver said, and all the mills down to the bay. The church? Burned. The new presbytery? Burned. The new schoolhouse? Burned also.
       In one night Pernin had lost both of his churches.
-    images: []
+    images:
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97-n23", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n23.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n23", rights: "Public domain (published 1871)", title: "Every Saturday: Chicago harbour ruins + 'The day after the fire' (smoke over ruins)", date: "1871-11-04", note: "two engravings on the page"}   # LoC via Chrome
+      - {file: "web:ia:sim_leslies-weekly_1871-11-04_33_840-n7", image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n7.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n7", rights: "Public domain (published 1871)", title: "Leslie's double-page: homeless citizens in camp on the lake shore after the fire (LEFT half)", date: "1871-11-04", note: "join with n8; survivors, no bodies"}   # LoC via Chrome
+      - {file: "web:ia:sim_leslies-weekly_1871-11-04_33_840-n8", image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n8.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n8", rights: "Public domain (published 1871)", title: "Leslie's double-page: homeless citizens in camp on the lake shore (RIGHT half)", date: "1871-11-04", note: "join with n7"}   # LoC via Chrome
 
   - id: ruins
     chapter: "XI. What Was Left"
@@ -177,7 +205,10 @@ scenes:
       Then a parishioner ran up to him. Father, he said, come and see what has happened to your tabernacle.
       The wagon in the river had been blown over. The tabernacle had been lifted by the wind and set down on a floating log. Everything around it was black and charred, and it stood there untouched and white.
       Pernin called it a miracle. The tabernacle can still be seen in Peshtigo today.
-    images: []
+    images:
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98-n23", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n23.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n23", rights: "Public domain (published 1871)", title: "Every Saturday double-page: burned Chicago panorama (LEFT half), 1871", date: "1871-11-11", note: "join with n24"}   # LoC via Chrome
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98-n24", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n24.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n24", rights: "Public domain (published 1871)", title: "Every Saturday double-page: burned Chicago panorama (RIGHT half), 1871", date: "1871-11-11", note: "join with n23"}   # LoC via Chrome
+      - {file: "web:ia:sim_leslies-weekly_1871-11-11_33_841-n11", image: "https://archive.org/download/sim_leslies-weekly_1871-11-11_33_841/page/n11.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-11_33_841/page/n11", rights: "Public domain (published 1871)", title: "Leslie's: 'Chicago as it is' - panoramic view of the ruins from the Michigan Avenue Hotel", date: "1871-11-11"}   # LoC via Chrome
 
   - id: relief
     chapter: "XII. Help"
@@ -191,6 +222,12 @@ scenes:
       In 1873, a report to the state legislature listed one thousand one hundred and eighty two names of the dead and missing. Many more were never counted. Whole families had disappeared, and with them every record of who they had been.
     images:
       - {file: "web:ia:greatconflagrati1872shea-p381", image: "https://archive.org/download/greatconflagrati1872shea/page/n380.jpg", page_url: "https://archive.org/details/greatconflagrati1872shea/page/n380", rights: "Public domain (published 1872)", title: "Book page: 'The Northwestern Fires. Wisconsin.' - opening of the chapter on Peshtigo and the Sugar Bush (Sheahan & Upton, The Great Conflagration, 1872)", date: "1872", note: "suggested: aftermath / sources"}   # LoC via Chrome
+      - {file: "loc:2018668304", image: "https://tile.loc.gov/storage-services/service/pnp/cwpb/05300/05335v.jpg", rights: "Brady-Handy Civil War collection - no known restrictions", title: "Gen. Lucius Fairchild, Col. 2nd Wisc. Regt.", date: "[between 1860 and 1870]", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96-n23", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n23.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n23", rights: "Public domain (published 1871)", title: "Every Saturday: 'Chicago in New York' - relief goods loaded and relief committee office, Oct 1871", date: "1871-10-28", note: "relief committees, boxes and wagons"}   # LoC via Chrome
+      - {file: "web:ia:sim_leslies-weekly_1871-11-04_33_840-n4", image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n4.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n4", rights: "Public domain (published 1871)", title: "Leslie's: ladies distributing clothing to the sufferers of the fire, 1871", date: "1871-11-04"}   # LoC via Chrome
+      - {file: "web:ia:sim_leslies-weekly_1871-11-04_33_840-n11", image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n11.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n11", rights: "Public domain (published 1871)", title: "Leslie's: night scene in Grace Church - citizens sheltering; day scene - pastor serving rations to the destitute", date: "1871-11-04", note: "also fits roar (church interior 1870s)"}   # LoC via Chrome
+      - {file: "loc:2024694073", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d07000/1d07600/1d07690v.jpg", rights: "published 1905-1911 - public domain", title: "Brown County Court House, Green Bay, Wis.", date: "1911.", note: "Green Bay (relief hub in 1871) - later building; use as place card; v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:sim_leslies-weekly_1871-10-28_33_839-p12", image: "https://archive.org/download/sim_leslies-weekly_1871-10-28_33_839/page/n11.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-10-28_33_839/page/n11", rights: "Public domain (published 1871)", title: "Frank Leslie's: New York freight depot loading 'Contributions for the Chicago sufferers' (top) and the Chicago River in flames (bottom)", date: "1871-10-28", note: "suggested: relief / aftermath. top half = relief, bottom half = fire", crop: [0.0, 0.0, 1.0, 0.5]}   # LoC via Chrome
 
   - id: legacy
     chapter: "XIII. Forgotten"
@@ -204,11 +241,23 @@ scenes:
     images:
       - {file: "loc:2024689859", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d03000/1d03400/1d03496v.jpg", rights: "published 1910 - public domain", title: "Taft Mont. Forest fires, Aug. 1910. Seven buildings saved out of twenty five", date: "1910.", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
       - {file: "loc:90715594", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00900/3c00916v.jpg", rights: "published before 1929 - public domain", title: "Idaho--Walace [i.e. Wallace] destroyed by forest fires, 1915", date: "1915.", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
-      - {file: "loc:2017668325", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/02300/02340v.jpg", rights: "American National Red Cross - no known restrictions", title: "Bringing in Burned Refugees from Duluth District. American Red Cross Headquarters established at Duluth, Minnesota to fight the disaster wrought by th", date: "November 1918 [date received]", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
       - {file: "loc:2016834646", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/08300/08306v.jpg", rights: "National Photo Co. - no known restrictions", title: "Forest fire, 4/25/23", date: "[19]23 April 25.", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2025676859", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a15000/1a15000/1a15080v.jpg", rights: "published 1905-1909 - public domain", title: "Hall Ave., Marinette, Wis.", date: "1905.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2025676856", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a15000/1a15000/1a15077v.jpg", rights: "published 1905-1909 - public domain", title: "The beach, lake side, Marinette, Wis.", date: "1905.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n26", image: "https://archive.org/download/historyofgreatmi00brow/page/n26.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n26", rights: "Public domain (published 1894)", title: "Hinckley, Minnesota, before the fire (photo plate, Brown 1894 'A History of the Great Minnesota Forest Fires')", date: "1894", note: "plate is printed sideways - rotate 90 deg; Hinckley 1894 = 'it happened again'", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n61", image: "https://archive.org/download/historyofgreatmi00brow/page/n61.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n61", rights: "Public domain (published 1894)", title: "'Near view of mud-hole at Skunk Lake' - the pond where train passengers survived the Hinckley fire, 1894 (photo plate)", date: "1894", note: "rotate 90 deg clockwise; people standing at the edge, no bodies", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n126", image: "https://archive.org/download/historyofgreatmi00brow/page/n126.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n126", rights: "Public domain (published 1894)", title: "'The ruins of the Court House', Hinckley 1894 (photo plate)", date: "1894", note: "rotate 90 deg counter-clockwise; flat burned ground, fallen bell", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n86", image: "https://archive.org/download/historyofgreatmi00brow/page/n86.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n86", rights: "Public domain (published 1894)", title: "Engraving 'The marsh where one hundred and twenty-six people died' (landscape only, no figures), 1894", date: "1894", note: "rotate 90 deg; caption is grim - landscape only, use without the caption", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n94", image: "https://archive.org/download/historyofgreatmi00brow/page/n94.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n94", rights: "Public domain (published 1894)", title: "Engraving 'The bridge at Sandstone' (Kettle River), 1894", date: "1894", note: "rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n146", image: "https://archive.org/download/historyofgreatmi00brow/page/n146.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n146", rights: "Public domain (published 1894)", title: "Engraving 'Feeding the survivors at Pine City', 1894", date: "1894", note: "rotate 90 deg; also fits relief", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n288", image: "https://archive.org/download/historyofgreatmi00brow/page/n288.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n288", rights: "Public domain (published 1894)", title: "Engraving 'Hinckley as it now appears' (rebuilt town), 1894", date: "1894", note: "rotate 90 deg; rebuilding", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n10", image: "https://archive.org/download/historyofgreatmi00brow/page/n10.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n10", rights: "Public domain (published 1894)", title: "Map of the burned district, Minnesota forest fires 1894", date: "1894", note: "map", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:historyofgreatmi00brow-n46", image: "https://archive.org/download/historyofgreatmi00brow/page/n46.jpg", page_url: "https://archive.org/details/historyofgreatmi00brow/page/n46", rights: "Public domain (published 1894)", title: "Engraving portrait: Engineer William Best (Hinckley fire train), 1894", date: "1894", note: "the railwaymen who ran trains through the fire; optional"}   # LoC via Chrome
+      - {file: "loc:2025676855", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a15000/1a15000/1a15076v.jpg", rights: "published 1905-1911 - public domain", title: "Lake Side Inn, Marinette, Wis.", date: "1905.", note: "Marinette 34 years after the fire; also closing; v.jpg checked"}   # LoC via Chrome
 
   - id: closing
     narration: >
       Father Pernin built a new church in Marinette, dedicated to Our Lady of Lourdes, and the money from his little book went towards paying for it.
       Thank you for watching Archive Tales.
-    images: []
+    images:
+      - {file: "web:ia:cihm_04805-p2", image: "https://archive.org/download/cihm_04805/page/n1.jpg", page_url: "https://archive.org/details/cihm_04805/page/n1", rights: "Public domain (published 1874)", title: "Title page: 'The Finger of God Is There! or, Thrilling Episode of a Strange Event Related by an Eye-Witness, Rev. P. Pernin' - Montreal, 1874, for the Church of Our Lady of Lourdes in Marinette", date: "1874"}   # LoC via Chrome
