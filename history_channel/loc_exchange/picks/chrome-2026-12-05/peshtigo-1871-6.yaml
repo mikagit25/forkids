@@ -1,0 +1,242 @@
+# PESHTIGO 1871 - batch 6 (archive.org, public domain): Hinckley 1894 book (Brown, St Paul 1894; LoC-scanned, no known restrictions) + Every Saturday & Frank Leslie's Oct-Nov 1871.
+# image = BookReader page URL. Pages marked 'rotate' are printed sideways in the book.
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n26"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n26.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n26"
+  rights: "Public domain (published 1894)"
+  title: "Hinckley, Minnesota, before the fire (photo plate, Brown 1894 'A History of the Great Minnesota Forest Fires')"
+  date: "1894"
+  note: "plate is printed sideways - rotate 90 deg; Hinckley 1894 = 'it happened again'"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n61"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n61.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n61"
+  rights: "Public domain (published 1894)"
+  title: "'Near view of mud-hole at Skunk Lake' - the pond where train passengers survived the Hinckley fire, 1894 (photo plate)"
+  date: "1894"
+  note: "rotate 90 deg clockwise; people standing at the edge, no bodies"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n126"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n126.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n126"
+  rights: "Public domain (published 1894)"
+  title: "'The ruins of the Court House', Hinckley 1894 (photo plate)"
+  date: "1894"
+  note: "rotate 90 deg counter-clockwise; flat burned ground, fallen bell"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n86"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n86.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n86"
+  rights: "Public domain (published 1894)"
+  title: "Engraving 'The marsh where one hundred and twenty-six people died' (landscape only, no figures), 1894"
+  date: "1894"
+  note: "rotate 90 deg; caption is grim - landscape only, use without the caption"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n94"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n94.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n94"
+  rights: "Public domain (published 1894)"
+  title: "Engraving 'The bridge at Sandstone' (Kettle River), 1894"
+  date: "1894"
+  note: "rotate 90 deg"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n130"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n130.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n130"
+  rights: "Public domain (published 1894)"
+  title: "Engraving: bringing the survivors to Pine City by train, 1894"
+  date: "1894"
+  note: "relief train; also fits relief"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n146"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n146.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n146"
+  rights: "Public domain (published 1894)"
+  title: "Engraving 'Feeding the survivors at Pine City', 1894"
+  date: "1894"
+  note: "rotate 90 deg; also fits relief"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n288"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n288.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n288"
+  rights: "Public domain (published 1894)"
+  title: "Engraving 'Hinckley as it now appears' (rebuilt town), 1894"
+  date: "1894"
+  note: "rotate 90 deg; rebuilding"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n10"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n10.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n10"
+  rights: "Public domain (published 1894)"
+  title: "Map of the burned district, Minnesota forest fires 1894"
+  date: "1894"
+  note: "map"
+
+- scene: legacy
+  source: ia
+  id: "historyofgreatmi00brow-n46"
+  image: "https://archive.org/download/historyofgreatmi00brow/page/n46.jpg"
+  page_url: "https://archive.org/details/historyofgreatmi00brow/page/n46"
+  rights: "Public domain (published 1894)"
+  title: "Engraving portrait: Engineer William Best (Hinckley fire train), 1894"
+  date: "1894"
+  note: "the railwaymen who ran trains through the fire; optional"
+
+- scene: firestorm
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97-n0"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n0.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n0"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday cover: 'Scene on the prairie at Chicago on the night of the fire' - crowds of refugees, fire glow"
+  date: "1871-11-04"
+  note: "also cold-open / river (people fleeing at night)"
+
+- scene: morning
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97-n23"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n23.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-04_3_97/page/n23"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday: Chicago harbour ruins + 'The day after the fire' (smoke over ruins)"
+  date: "1871-11-04"
+  note: "two engravings on the page"
+
+- scene: ruins
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98-n23"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n23.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n23"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday double-page: burned Chicago panorama (LEFT half), 1871"
+  date: "1871-11-11"
+  note: "join with n24"
+
+- scene: ruins
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98-n24"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n24.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n24"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday double-page: burned Chicago panorama (RIGHT half), 1871"
+  date: "1871-11-11"
+  note: "join with n23"
+
+- scene: relief
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96-n23"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n23.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n23"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday: 'Chicago in New York' - relief goods loaded and relief committee office, Oct 1871"
+  date: "1871-10-28"
+  note: "relief committees, boxes and wagons"
+
+- scene: chicago
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96-n0"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n0.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-28_3_96/page/n0"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday cover 'Burned Chicago' - Water-works tower and a burned block"
+  date: "1871-10-28"
+  note: ""
+
+- scene: chicago
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95-n24"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n24.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n24"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday: map of Chicago showing the burned district, Oct 1871"
+  date: "1871-10-21"
+  note: ""
+
+- scene: forest
+  source: ia
+  id: "sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95-n7"
+  image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n7.jpg"
+  page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n7"
+  rights: "Public domain (published 1871)"
+  title: "Every Saturday double-page engraving: deep forest with fallen trees (LEFT half), 1871"
+  date: "1871-10-21"
+  note: "forest mood; join with n8"
+
+- scene: relief
+  source: ia
+  id: "sim_leslies-weekly_1871-11-04_33_840-n4"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n4.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n4"
+  rights: "Public domain (published 1871)"
+  title: "Leslie's: ladies distributing clothing to the sufferers of the fire, 1871"
+  date: "1871-11-04"
+  note: ""
+
+- scene: morning
+  source: ia
+  id: "sim_leslies-weekly_1871-11-04_33_840-n7"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n7.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n7"
+  rights: "Public domain (published 1871)"
+  title: "Leslie's double-page: homeless citizens in camp on the lake shore after the fire (LEFT half)"
+  date: "1871-11-04"
+  note: "join with n8; survivors, no bodies"
+
+- scene: morning
+  source: ia
+  id: "sim_leslies-weekly_1871-11-04_33_840-n8"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n8.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n8"
+  rights: "Public domain (published 1871)"
+  title: "Leslie's double-page: homeless citizens in camp on the lake shore (RIGHT half)"
+  date: "1871-11-04"
+  note: "join with n7"
+
+- scene: relief
+  source: ia
+  id: "sim_leslies-weekly_1871-11-04_33_840-n11"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n11.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n11"
+  rights: "Public domain (published 1871)"
+  title: "Leslie's: night scene in Grace Church - citizens sheltering; day scene - pastor serving rations to the destitute"
+  date: "1871-11-04"
+  note: "also fits roar (church interior 1870s)"
+
+- scene: drought
+  source: ia
+  id: "sim_leslies-weekly_1871-11-04_33_840-n0"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n0.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n0"
+  rights: "Public domain (published 1871)"
+  title: "Leslie's front page with editorial 'Forest Fires, and their Lesson' (Michigan and Wisconsin) + Chicago relief engravings"
+  date: "1871-11-04"
+  note: "newspaper page; crop the editorial column top-left for text"
+
+- scene: ruins
+  source: ia
+  id: "sim_leslies-weekly_1871-11-11_33_841-n11"
+  image: "https://archive.org/download/sim_leslies-weekly_1871-11-11_33_841/page/n11.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-11_33_841/page/n11"
+  rights: "Public domain (published 1871)"
+  title: "Leslie's: 'Chicago as it is' - panoramic view of the ruins from the Michigan Avenue Hotel"
+  date: "1871-11-11"
+  note: ""
