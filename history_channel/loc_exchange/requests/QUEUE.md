@@ -705,3 +705,15 @@ Script: episodes/troy-schliemann/episode.yaml (Schliemann's own Troy and its Rem
 - moscow (10): Pushkin Museum building (old photos / CC BY), 1990s newspaper coverage only if PD/CC BY (else skip), maps.
 - legacy (11): Troy site today (CC BY / CC0 photos of Troy VI walls, the trench, UNESCO plaque), Calvert grave if CC BY.
 - closing (3).
+
+## azorian (Declassified #1) - script ready 6.12 (17 scenes, ~2260 words, ~17 min -> ~155 images); 74 images in (CIA doc pages + 28 photos cropped from the engineering history)
+cia.gov is not reachable from the server (302 bot check) - the 3 PDFs you uploaded were OCR'd here; page PNGs + text in research/azorian.
+Please add (PD only: NARA / US Navy / LoC / CIA reading room; mark `note: "graphic"` if needed):
+- more CIA reading-room docs on AZORIAN/MATADOR if released (doc IDs + PDFs into inbox/other) - especially anything with photos of the ship at sea, the HMB-1 barge at Catalina, Clementine.
+- NARA / US Navy photos of the Hughes Glomar Explorer (later USNS, T-AG-193), 1970s-1990s; Sun Shipbuilding Chester PA; Long Beach Pier E 1970s.
+- Soviet Golf-II class submarine photos (US Navy, PD), Petropavlovsk/Kamchatka maps; USS Halibut (SSN-587) photos (US Navy PD).
+- Chazhma / Soviet missile range ships photographed by the US Navy (PD); SB-10 type tug if any.
+- Gerald Ford / Colby / Packard / Helms / Kissinger official portraits (PD); Howard Hughes PD photos; Summa building 7000 Romaine St 1970s.
+- Valparaiso Sept 1973 (PD only), Strait of Magellan 1970s.
+- Robert Gates / Yeltsin 1992 official photos only if PD.
+Scenes most short: k129, onsite, chazhma, tug, burial, glomar, legacy (need 8-10 each).

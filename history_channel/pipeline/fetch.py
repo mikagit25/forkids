@@ -495,7 +495,8 @@ WEB_HOSTS = {"nsarchives": ("archives.novascotia.ca",), "nlm": ("collections.nlm
              "ia": ("archive.org",),            # Internet Archive scans of pre-1929 periodicals (crop: the figure)
              "commons": ("upload.wikimedia.org",),      # a Commons file whose Commons date/title is wrong
              "wellcome": ("iiif.wellcomecollection.org", "wellcomecollection.org"),
-             "rijks": ("iiif.micr.io", "rijksmuseum.nl")}        # Rijksmuseum (Public Domain Mark), picks via Chrome
+             "rijks": ("iiif.micr.io", "rijksmuseum.nl"),        # Rijksmuseum (Public Domain Mark), picks via Chrome
+             "cia": ("cia.gov",)}               # CIA FOIA Reading Room PDFs (US Government work, PD); pages OCR'd by ocr_pdf.sh -> inbox/cia
 
 
 INBOX = Path(__file__).resolve().parent.parent / "loc_exchange" / "inbox"

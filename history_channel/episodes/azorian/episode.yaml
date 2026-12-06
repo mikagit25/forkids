@@ -1,0 +1,856 @@
+title: 'Project AZORIAN: The CIA''s Secret Plan to Steal a Soviet Submarine From the Bottom of the Pacific'
+subtitle: 'Declassified: Howard Hughes, a fake mining ship and a lost Soviet submarine, in the CIA''s own words'
+slug: azorian
+series: declassified
+language: en
+era:
+- 1960
+- 1980
+visual_context: Hughes Glomar Explorer CIA Project Azorian 1974
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1974
+  mood: tense
+references:
+- 'CIA, Project AZORIAN: The Story of the Hughes Glomar Explorer, Studies in Intelligence, fall 1985 — doc 0005301269, released 2010: https://www.cia.gov/readingroom/document/0005301269'
+- 'CIA, Security: Hidden Shield for Project AZORIAN — doc 0005301273, released 2014: https://www.cia.gov/readingroom/document/0005301273'
+- 'CIA, AZORIAN engineering history — doc 0005607353: https://www.cia.gov/readingroom/document/0005607353'
+- 'Public accounts used where the documents are redacted: Wikipedia, Project Azorian; Soviet submarine K-129; Glomar response; GSF Explorer'
+summary: 'Sources: declassified CIA documents (IDs and links below). This video is a historical summary; where the documents are blacked out,
+  we say so, and information from other public accounts is labelled as such.
+
+  '
+scenes:
+- id: cold-open
+  montage: true
+  narration: 'On the eighteenth of July 1974, in the middle of the Pacific Ocean, a Soviet navy ship came out of the fog and sent a radio message
+    to a huge American vessel that was sitting perfectly still above the deepest water. What are you doing here? The American ship answered: we
+    are conducting deep-ocean mining tests. It was a lie. Three miles below them lay a Soviet nuclear missile submarine, and the ship had been
+    built by the CIA to lift it. For thirty five years almost everything about the operation stayed secret. Then the CIA released its own history
+    of it, with the most important parts blacked out. This is Project AZORIAN, told from the declassified documents.
+
+    '
+  images:
+  - file: web:cia:0005301269-p01
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 1 — first page, 'Approved for release 2010'
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005607353-p12b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 12 — Hughes Glomar Explorer ready for launching
+    date: CIA history; released
+    crop:
+    - 0.263
+    - 0.549
+    - 0.743
+    - 0.916
+  - file: web:cia:0005607353-p28a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 28 — the capture vehicle 'Clementine' inside the ship
+    date: CIA history; released
+    crop:
+    - 0.131
+    - 0.487
+    - 0.863
+    - 0.911
+- id: k129
+  chapter: I. The Submarine That Vanished
+  date: March 1968
+  narration: 'The CIA''s history begins with one sentence. In March 1968, a Soviet submarine of the G-two class was lost with all hands, sixteen
+    thousand five hundred feet below the surface of the Pacific Ocean. The submarine carried the number 722. It was diesel powered, and it carried
+    three nuclear ballistic missiles. According to the document, it had sailed from Petropavlovsk on the Kamchatka peninsula to a patrol station
+    north-east of Hawaii, where it would be ready to attack American targets in the event of war. It suffered an accident, cause unknown, and
+    sank about fifteen hundred and sixty miles north-west of Hawaii. Public sources give its name as K-129, and the number of men on board as
+    ninety eight. The Soviet navy searched for two months over a huge area of ocean, and found nothing. The Americans, listening with underwater
+    microphones, had a better idea of where it had gone down, and in the summer of 1968 the US Navy submarine Halibut found and photographed the
+    wreck. That part of the story the CIA history does not tell.
+
+    '
+  quote:
+    text: In March 1968 a Soviet submarine of the G-II class was lost with all hands, 16,500 feet below the surface of the Pacific Ocean.
+    source: CIA, The Story of the Hughes Glomar Explorer, p. 1 — doc 0005301269 (released 2010)
+    match: In March 1968, a Soviet submarine
+  images:
+  - file: web:cia:0005301269-p04
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: 'CIA, The Story of the Hughes Glomar Explorer, p. 4 — project origin: the lost submarine 722'
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p03
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 3 — redacted page
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: idea
+  chapter: II. An Impossible Idea
+  date: 1969 – 1970
+  narration: 'If the wreck could be raised, it might give the United States Soviet nuclear warheads, a missile, code machines and documents. On
+    the first of April 1969, the Deputy Secretary of Defense, David Packard, wrote to the Director of Central Intelligence, Richard Helms, asking
+    what could be done to recover the submarine, and asking the CIA to take the lead. The CIA put the job under John Parangosky, who had worked
+    on the U-2 and A-12 spy planes. His engineers sat each day in a large room they called the think tank. The document notes that no country
+    in the world had ever raised an object of this size and weight from such a depth. They considered gas generated on the sea floor, buoyancy
+    tanks and giant floating winches. In the end they chose what the document calls the brute force method: a huge ship would lower a claw on
+    a string of steel pipe, three miles down, grab the submarine and pull it up. At the start, the program''s own estimate of the chance of success
+    was about ten percent.
+
+    '
+  quote:
+    text: No country in the world had ever succeeded in raising an object of this size and weight from such a depth.
+    source: CIA, The Story of the Hughes Glomar Explorer, p. 5 — doc 0005301269
+    match: no country in the world had ever raised
+  images:
+  - file: web:cia:0005301269-p05
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 5 — the 'think tank' and early concepts
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p06
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 6
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p07
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 7 — redacted page
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p09
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 9
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p11
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 11
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: hughes
+  chapter: III. Howard Hughes Goes Mining
+  date: 1970 – 1972
+  narration: 'A ship that size could not be built in secret. So it was built in the open, with a cover story. The official owner would be the
+    Hughes organisation of the reclusive billionaire Howard Hughes, the operator Global Marine, a company that drilled in deep water. The ship,
+    the world was told, was a prototype for mining manganese nodules from the ocean floor. In April 1971 Global Marine announced that it would
+    build a six-hundred-foot mining ship for the Hughes Tool Company. The keel was laid at Sun Shipbuilding in Chester, Pennsylvania, in November
+    1971. To support the story, the program even built a small mining machine. On the fourth of November 1972 the Hughes Glomar Explorer was launched,
+    with the usual champagne and speeches, and a press release for the newspapers.
+
+    '
+  images:
+  - file: web:cia:0005607353-p09a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: 'CIA, Engineering for AZORIAN, p. 9 — first stage of construction: docking well gates'
+    date: CIA history; released
+    crop:
+    - 0.259
+    - 0.44
+    - 0.736
+    - 0.914
+  - file: web:cia:0005607353-p10a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 10 — wing walls going up
+    date: CIA history; released
+    crop:
+    - 0.194
+    - 0.091
+    - 0.832
+    - 0.495
+  - file: web:cia:0005607353-p10b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 10 — interior construction
+    date: CIA history; released
+    crop:
+    - 0.29
+    - 0.509
+    - 0.726
+    - 0.916
+  - file: web:cia:0005607353-p11a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 11 — the bow in final stages
+    date: CIA history; released
+    crop:
+    - 0.29
+    - 0.082
+    - 0.721
+    - 0.497
+  - file: web:cia:0005607353-p11b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 11 — the stern and twin propellers
+    date: CIA history; released
+    crop:
+    - 0.234
+    - 0.523
+    - 0.775
+    - 0.915
+  - file: web:cia:0005607353-p12a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 12 — final hull work
+    date: CIA history; released
+    crop:
+    - 0.138
+    - 0.15
+    - 0.868
+    - 0.491
+  - file: web:cia:0005607353-p13a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 13 — the hull on the ways
+    date: CIA history; released
+    crop:
+    - 0.092
+    - 0.109
+    - 0.922
+    - 0.915
+  - file: web:cia:0005607353-p14a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 14 — A-frame of the lift system
+    date: CIA history; released
+    crop:
+    - 0.131
+    - 0.467
+    - 0.876
+    - 0.914
+  - file: web:cia:0005301269-p19
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 19 — launch, 4 November 1972
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005607353-p19a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 19 — Figure 16, 'The final product'
+    date: CIA history; released
+    crop:
+    - 0.129
+    - 0.123
+    - 0.907
+    - 0.893
+    rotate: 90
+- id: doubt
+  chapter: IV. Nearly Cancelled
+  date: 1971 – 1972
+  narration: 'Inside the government, the project was almost killed several times. The cost figures in the document are blacked out, but the percentages
+    are not. Within a year of the first estimate, the cost had risen by more than fifty percent. In August 1971 Packard himself opened a meeting
+    by saying he thought it necessary to terminate AZORIAN. In 1972 the Chief of Naval Operations, Admiral Zumwalt, and the Chairman of the Joint
+    Chiefs, Admiral Moorer, argued against it. After four years on the sea floor, they said, the submarine might be worth less, and the Soviets
+    might react with force. Packard''s successor, Kenneth Rush, put the chance of technical success at only twenty to thirty percent. Helms fought
+    for the project. In December 1972 the President decided it should go on.
+
+    '
+  quote:
+    text: Packard opened by stating he considered it necessary to terminate AZORIAN because of the risks involved, escalating costs, and the general
+      budget situation.
+    source: CIA, The Story of the Hughes Glomar Explorer, p. 13 — doc 0005301269
+    match: Packard himself opened a meeting
+  images:
+  - file: web:cia:0005301269-p12
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 12
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p13
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 13 — 'Packard ... considered it necessary to terminate AZORIAN'
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p14
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 14 — redacted page
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p16
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 16
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p17
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 17
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p18
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 18
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: voyage
+  chapter: V. Around South America
+  date: '1973'
+  narration: 'The Glomar Explorer was too wide for the Panama Canal, a hundred and sixteen feet across. So in August 1973 it sailed from Bermuda
+    around South America, through the Strait of Magellan, to its base at Long Beach in California. Most of the crew had no idea what the ship
+    was really for. The government''s man on board used an alias. On the twelfth of September 1973 the ship anchored at Valparaiso in Chile, one
+    day after the military coup against President Allende. Global Marine''s representative and a group of technicians had been woken in their
+    hotel by tanks in the streets. The CIA history calls the presence of a covert American intelligence ship in a Chilean port during the coup
+    a bizarre coincidence, unrelated to the rumours about the CIA and Chile. The voyage took fifty days: twelve thousand seven hundred and forty
+    five nautical miles.
+
+    '
+  images:
+  - file: web:cia:0005301269-p20
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 20 — builder's trials
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p22
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 22 — the transit around South America
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p23
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 23 — Strait of Magellan
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p24
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 24 — Valparaiso, September 1973
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: longbeach
+  chapter: VI. Across the Channel From the Soviets
+  date: 1973 – 1974
+  narration: 'At Long Beach the ship was converted from what the document calls white, an ordinary commercial ship, to black. Twenty four special
+    vans were loaded aboard: for decontaminating radioactive material, for drying and restoring documents, a darkroom, and a room for packing
+    what they hoped to recover. Soviet merchant ships regularly docked at a berth about four hundred yards across the channel. The document notes,
+    with some pride, that there was no sign the Soviets ever guessed the ship''s true mission. Trials went badly. A union picketed the ship. In
+    January 1974 the huge gates under the ship were damaged in heavy seas, and divers had to make repairs. One small leak was never fixed. The
+    ship, the document says, lived with a small puddle. On the first of March the ship even slipped out into international waters, to avoid a
+    special California inventory tax, which might have raised questions about who really owned it.
+
+    '
+  images:
+  - file: web:cia:0005301269-p25
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 25
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p26
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 26 — the mission vans
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p27
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 27
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p28
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 28
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005607353-p15a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 15 — aft heave compensator cylinder
+    date: CIA history; released
+    crop:
+    - 0.314
+    - 0.112
+    - 0.692
+    - 0.335
+  - file: web:cia:0005607353-p15b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 15 — outer gimbal
+    date: CIA history; released
+    crop:
+    - 0.094
+    - 0.373
+    - 0.911
+    - 0.863
+  - file: web:cia:0005607353-p16a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 16 — gimbals being set on the A-frame
+    date: CIA history; released
+    crop:
+    - 0.331
+    - 0.084
+    - 0.679
+    - 0.44
+  - file: web:cia:0005607353-p33a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 33 — pipe being lowered into the test machine
+    date: CIA history; released
+    crop:
+    - 0.101
+    - 0.092
+    - 0.903
+    - 0.916
+  - file: web:cia:0005607353-p34a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 34 — pipe in the test machine
+    date: CIA history; released
+    crop:
+    - 0.106
+    - 0.095
+    - 0.9
+    - 0.916
+  - file: web:cia:0005607353-p37a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 37 — 'super wrench' readied to free a stuck pipe joint
+    date: CIA history; released
+    crop:
+    - 0.123
+    - 0.128
+    - 0.856
+    - 0.489
+  - file: web:cia:0005607353-p38a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 38 — examining pipe threads for damage
+    date: CIA history; released
+    crop:
+    - 0.146
+    - 0.081
+    - 0.88
+    - 0.497
+  - file: web:cia:0005607353-p39a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 39 — pipe joints
+    date: CIA history; released
+    crop:
+    - 0.093
+    - 0.085
+    - 0.891
+    - 0.912
+- id: approval
+  chapter: VII. The President Says Go
+  date: May – June 1974
+  narration: 'In May 1974 the US Intelligence Board reviewed the target once more. Its conclusion is quoted in the document: recovering the nuclear
+    warheads and the SS-N-5 missile system, with related documents, would greatly improve America''s estimates of the Soviet strategic threat.
+    On the seventh of June President Nixon approved the mission, with one condition. Nothing was to be lifted before he came home from a summit
+    visit to the Soviet Union at the beginning of July. On the twentieth of June 1974, the Glomar Explorer sailed for the recovery site with a
+    crew of a hundred and seventy eight, the most the lifeboats could carry.
+
+    '
+  quote:
+    text: Acquisition of the nuclear warheads and the SS-N-5 missile system, together with related documents, would provide a much-improved baseline
+      for estimates of the current and future Soviet strategic threat.
+    source: US Intelligence Board, May 1974, quoted in doc 0005301269, p. 36
+    match: recovering the nuclear warheads
+  images:
+  - file: web:cia:0005301269-p36
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 36 — USIB assessment, May 1974
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005607353-p21a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 21 — barge HMB-1 under construction
+    date: CIA history; released
+    crop:
+    - 0.116
+    - 0.109
+    - 0.862
+    - 0.479
+  - file: web:cia:0005607353-p21b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 21 — HMB-1 afloat
+    date: CIA history; released
+    crop:
+    - 0.115
+    - 0.536
+    - 0.858
+    - 0.912
+  - file: web:cia:0005607353-p22a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 22 — HMB-1 being outfitted
+    date: CIA history; released
+    crop:
+    - 0.188
+    - 0.085
+    - 0.848
+    - 0.471
+  - file: web:cia:0005607353-p22b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 22 — getting ready for a dive at Catalina
+    date: CIA history; released
+    crop:
+    - 0.147
+    - 0.681
+    - 0.892
+    - 0.913
+  - file: web:cia:0005607353-p25b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 25 — strongback being loaded on HMB-1
+    date: CIA history; released
+    crop:
+    - 0.107
+    - 0.511
+    - 0.883
+    - 0.91
+  - file: web:cia:0005607353-p26a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 26 — strongback on HMB-1
+    date: CIA history; released
+    crop:
+    - 0.118
+    - 0.148
+    - 0.894
+    - 0.483
+  - file: web:cia:0005607353-p27a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 27 — one of Clementine's feet
+    date: CIA history; released
+    crop:
+    - 0.127
+    - 0.092
+    - 0.88
+    - 0.438
+  - file: web:cia:0005607353-p29a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 29 — Figure 25, 'Clementine with her bridle being readied for use'
+    date: CIA history; released
+    crop:
+    - 0.092
+    - 0.086
+    - 0.917
+    - 0.925
+    rotate: 90
+- id: onsite
+  chapter: VIII. On Station
+  date: July 1974
+  narration: 'The ship arrived over the wreck on the fourth of July, Independence Day. President Nixon had left Moscow the day before. Then the
+    weather turned. Typhoon Gilda sent long swells through the area, and the crew found cracks in the structures that held the docking legs. Welders
+    worked behind canvas screens for seventy two hours. A British merchant ship, the Bel Hudson, radioed for medical help for a sick seaman. The
+    Glomar''s surgeon went across, brought the man back for X-rays, treated him and returned him safely. When the British ship asked over the
+    open radio what the Glomar was doing, the answer was: testing a prototype deep-ocean mining machine. The document adds: it was hoped the Soviets
+    were monitoring this exchange.
+
+    '
+  images:
+  - file: web:cia:0005301269-p37
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 37 — arrival on station, 4 July 1974
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p38
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 38 — typhoon Gilda; the Bel Hudson
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: chazhma
+  chapter: IX. What Are You Doing Here?
+  date: 18 July 1974
+  narration: 'On the eighteenth of July the Soviet missile range ship Chazhma, four hundred and fifty nine feet long and carrying a helicopter,
+    came out of the fog and closed to within a mile. Soviet sailors photographed the Glomar from the deck. Then the helicopter took off and made
+    pass after pass, photographing the ship from every angle. The Mission Director had crates piled on the helicopter deck so that nothing could
+    land, and sent men to the bow in case anyone tried to come down on a rope. A team was ready to destroy secret material if the ship was boarded.
+    Guns were not issued. In the evening the Chazhma called by radio: we are on our way home and heard your fog horn. What are you doing here?
+    We are conducting ocean mining tests, deep-ocean mining tests. What kind of vessel are you? A deep-ocean mining vessel. How much time will
+    you be here? We expect to finish testing in two to three weeks. The Soviet ship signed off: I wish you all the best. And it sailed away to
+    Petropavlovsk.
+
+    '
+  quote:
+    text: We are on our way home and heard your fog horn. What are you doing here?
+    source: Soviet ship Chazhma to the Glomar Explorer, 18 July 1974 — doc 0005301269, p. 39
+    match: What are you doing here
+  images:
+  - file: web:cia:0005301269-p39
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 39 — the Chazhma
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p40
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 40 — 'What kind of vessel are you?'
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: tug
+  chapter: X. The Audience
+  date: 22 July – 6 August 1974
+  narration: 'Four days later a Soviet ocean-going salvage tug, the SB-10, arrived, and stayed. It ran up and down both sides of the Glomar, sometimes
+    within two hundred feet. Its sailors, in fatigues and swimming trunks, took photographs. At night the Glomar turned a searchlight on it whenever
+    it came too close. Once it circled the ship, taking measurements with a sextant. Meanwhile, three miles below, the claw was being lowered,
+    sixty feet of pipe at a time, through breakdown after breakdown. On the sixth of August the tug came within seventy five yards. Its crew waved,
+    and it sailed away after thirteen days and sixteen hours. The CIA history allows itself a moment of irony. As the tug left, the submarine
+    was coming up beneath the Glomar. Two Soviet navy ships had, in effect, watched the recovery of their own lost submarine.
+
+    '
+  quote:
+    text: Two Soviet Navy ships were on the scene and, in effect, witnessed the recovery operation against their lost submarine.
+    source: doc 0005301269, p. 46
+    match: Two Soviet navy ships had
+  images:
+  - file: web:cia:0005301269-p41
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 41
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p42
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 42 — the SB-10
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p45
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 45
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p46
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 46 — 'in effect, witnessed the recovery'
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: blackout
+  chapter: XI. Blacked Out
+  date: August 1974
+  narration: 'Here the declassified document goes dark. On the first of August, it says, something was lifted from the bottom. What, and how much,
+    is blacked out. Public accounts, from people who worked on the ship and from historians, say the claw failed during the lift, and about two
+    thirds of what had been grabbed broke away and fell back to the sea floor. What reached the ship was the front part of the submarine, about
+    forty feet long. The document does record some things. Evidence of plutonium was found, apparently from nuclear torpedoes whose explosives
+    had detonated without a nuclear explosion. And a jerry can of torpedo fuel floated up into the ship''s well, still full, after three miles
+    down and back at seven thousand pounds per square inch. On the ninth of August the ship radioed its headquarters, in the open, that it had
+    completed Event 36-A. It was the code for: recovery finished.
+
+    '
+  quote:
+    text: Evidence of plutonium was found.
+    source: doc 0005301269, p. 46 — what was recovered remains redacted
+    match: Evidence of plutonium was found
+  images:
+  - file: web:cia:0005301269-p43
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 43 — 'Lift-off' — redacted
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p44
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 44
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p47
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 47 — the recovery phase finished; Event 36-A
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p31
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 31 — redacted page
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p32
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 32 — redacted page
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: burial
+  chapter: XII. Six Sailors
+  date: September 1974
+  narration: 'Inside the recovered section were the remains of six Soviet sailors. This part of the story is not in the released CIA history;
+    it comes from later public accounts and from the Russian side. Because of radioactive contamination, the six men were buried at sea in a steel
+    container in September 1974, with a memorial service and military honours, about ninety nautical miles south-west of Hawaii. The CIA filmed
+    the ceremony. In October 1992, after the end of the Soviet Union, the Director of Central Intelligence Robert Gates went to Moscow and gave
+    President Boris Yeltsin the Soviet naval flag that had covered the coffin, and a videotape of the funeral. Around the same time, Russia posthumously
+    awarded all ninety eight men of K-129 the Medal for Courage.
+
+    '
+  images:
+  - file: web:cia:0005301269-p48
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 48
+    date: Studies in Intelligence, fall 1985; released 2010
+- id: leak
+  chapter: XIII. The Burglary
+  date: June 1974 – March 1975
+  narration: 'The secret did not fall because of the Soviets. It fell because of a burglary. In June 1974 thieves broke into the headquarters
+    of Howard Hughes''s Summa Corporation in Los Angeles. Officials feared that among the stolen papers was a memo to Hughes describing the CIA
+    plan. To protect it, several people in the police investigation had to be told about the project, and the story slowly spread. In February
+    1975 the Los Angeles Times printed a short, inaccurate article. The CIA Director, William Colby, personally asked newspapers and broadcasters
+    to hold the story. In March 1975 the columnist Jack Anderson broke it on national radio and television. The Soviets reacted at once. According
+    to the document, they stationed a ship over the site of their lost submarine.
+
+    '
+  quote:
+    text: In March 1975, columnist Jack Anderson disclosed the existence of the Hughes Glomar Explorer project on national television and radio.
+    source: doc 0005301269, p. 2
+    match: In March 1975 the columnist Jack Anderson
+  images:
+  - file: web:cia:0005301269-p02
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 2 — the press leak and the burglary
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301273-p01
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301273.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301273
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: 'CIA, Security: Hidden Shield for Project AZORIAN, p. 1 — first page'
+    date: CIA history; released 2014
+  - file: web:cia:0005301273-p02
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301273.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301273
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: 'CIA, Security: Hidden Shield for Project AZORIAN, p. 2'
+    date: CIA history; released 2014
+  - file: web:cia:0005301273-p03
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301273.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301273
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: 'CIA, Security: Hidden Shield for Project AZORIAN, p. 3'
+    date: CIA history; released 2014
+- id: glomar
+  chapter: XIV. Neither Confirm Nor Deny
+  date: 1975 – 2010
+  narration: 'A journalist, Harriet Ann Phillippi, asked the CIA under the Freedom of Information Act for its records about the attempts to stop
+    the press. The CIA replied that it could neither confirm nor deny that such records existed. That answer survived the court case that followed,
+    and it became known as the Glomar response. Government agencies still use it today. The CIA''s own history opens with a warning that almost
+    everything about the project must remain secret: its purpose, its success, its cost. It was written for the agency''s internal journal in
+    1985, and released only in 2010, after a request by a researcher at the National Security Archive. The page you are looking at is that release.
+    The black bars are where the answers still are.
+
+    '
+  quote:
+    text: It is still firm U.S. Government policy that nothing further about the project is to be said or acknowledged.
+    source: doc 0005301269, preface
+    match: almost everything about the project must remain secret
+  images:
+  - file: web:cia:0005301269-p01b
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: 'CIA, The Story of the Hughes Glomar Explorer, p. 1 — preface: "nothing further about the project is to be said"'
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301273-p13
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301273.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301273
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: 'CIA, Security: Hidden Shield for Project AZORIAN, p. 13 — last page'
+    date: CIA history; released 2014
+- id: legacy
+  chapter: XV. What Was It Worth?
+  date: 1975 – 2015
+  narration: 'Was it worth it? Public estimates put the cost at about eight hundred million dollars of the time. The CIA''s figures are still
+    blacked out. The document argues that the value went beyond the intelligence: the project advanced deep-ocean engineering in a major way.
+    The Glomar Explorer itself was laid up in reserve, leased in the late 1970s for real deep-sea mining tests, and in the 1990s rebuilt as a
+    deep-water drilling ship. In 2015 it was sold for scrap in China. The submarine''s remaining wreck still lies at the bottom of the Pacific,
+    at a position the United States has never officially published.
+
+    '
+  images:
+  - file: web:cia:0005301269-p49
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 49 — cost-benefit
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p50
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 50 — last page
+    date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:cia:0005301269-p21a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 21 — the Hughes Glomar Explorer (figure 5)
+    date: Studies in Intelligence, fall 1985; released 2010
+    crop:
+    - 0.145
+    - 0.195
+    - 0.761
+    - 0.847
+    rotate: 90
+- id: closing
+  narration: 'A fake mining ship, a billionaire''s name, two Soviet ships watching, and a story that is still partly written in black ink. Thank
+    you for watching Archive Tales.
+
+    '
+  images: []
