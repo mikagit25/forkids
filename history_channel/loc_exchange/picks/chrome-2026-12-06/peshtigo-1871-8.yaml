@@ -1,0 +1,112 @@
+# PESHTIGO 1871 - batch 8 (archive.org, public domain): Illustrated London News Oct-Nov 1871 (Forest Fire in America, Fox River fires), Harper's 2 Dec 1871, and the 1881 Michigan (Thumb / Saginaw Valley) fire engravings from Harper's and Leslie's.
+# image = BookReader page URL. graphic = keep out of thumbnails/cold-open per the 5.12 rule.
+
+- scene: river
+  source: ia
+  id: "sim_illustrated-london-news_1871-10-28_59_1676-n11"
+  image: "https://archive.org/download/sim_illustrated-london-news_1871-10-28_59_1676/page/n11.jpg"
+  page_url: "https://archive.org/details/sim_illustrated-london-news_1871-10-28_59_1676/page/n11"
+  rights: "Public domain (published 1871)"
+  title: "Illustrated London News double-page 'A Forest Fire in America' (LEFT half): settlers escape in a boat with cattle, forest and houses burning"
+  date: "1871-10-28"
+  note: "ILN illustration of the Oct 1871 Michigan/Wisconsin fires; join with n12; also firestorm / cold-open"
+
+- scene: firestorm
+  source: ia
+  id: "sim_illustrated-london-news_1871-10-28_59_1676-n12"
+  image: "https://archive.org/download/sim_illustrated-london-news_1871-10-28_59_1676/page/n12.jpg"
+  page_url: "https://archive.org/details/sim_illustrated-london-news_1871-10-28_59_1676/page/n12"
+  rights: "Public domain (published 1871)"
+  title: "Illustrated London News 'A Forest Fire in America' (RIGHT half): riders and families fleeing a burning village at night"
+  date: "1871-10-28"
+  note: "join with n11"
+
+- scene: cold-open
+  source: ia
+  id: "sim_illustrated-london-news_1871-10-28_59_1676-n15"
+  image: "https://archive.org/download/sim_illustrated-london-news_1871-10-28_59_1676/page/n15.jpg"
+  page_url: "https://archive.org/details/sim_illustrated-london-news_1871-10-28_59_1676/page/n15"
+  rights: "Public domain (published 1871)"
+  title: "Illustrated London News 'The Burning of Chicago' - city in flames seen from the lake, boats in the foreground"
+  date: "1871-10-28"
+  note: "printed sideways - rotate 90 deg; also chicago"
+
+- scene: drought
+  source: ia
+  id: "sim_illustrated-london-news_1871-10-28_59_1676-n13"
+  image: "https://archive.org/download/sim_illustrated-london-news_1871-10-28_59_1676/page/n13.jpg"
+  page_url: "https://archive.org/details/sim_illustrated-london-news_1871-10-28_59_1676/page/n13"
+  rights: "Public domain (published 1871)"
+  title: "Illustrated London News text page 'American Forest Fires' (fires in Michigan, Wisconsin, Minnesota alongside Chicago)"
+  date: "1871-10-28"
+  note: "newspaper page for a text crop"
+
+- scene: drought
+  source: ia
+  id: "sim_illustrated-london-news_1871-11-04_59_1677-n19"
+  image: "https://archive.org/download/sim_illustrated-london-news_1871-11-04_59_1677/page/n19.jpg"
+  page_url: "https://archive.org/details/sim_illustrated-london-news_1871-11-04_59_1677/page/n19"
+  rights: "Public domain (published 1871)"
+  title: "Illustrated London News: forest fires along the Fox River (Green Bay, Wisconsin) - walls of smoke over the forest"
+  date: "1871-11-04"
+  note: "printed sideways - rotate 90 deg; article on n18 describes the Green Bay tornado of fire on 8 Oct"
+
+- scene: ruins
+  source: ia
+  id: "sim_harpers-weekly_1871-12-02_15_779-n12"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-12-02_15_779/page/n12.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-12-02_15_779/page/n12"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly 'The Western Fires': burned forest, smoke, cattle and a settler's cabin"
+  date: "1871-12-02"
+  note: "also drought / morning"
+
+- scene: roar
+  source: ia
+  id: "sim_harpers-weekly_1881-09-17_25_1291-n12"
+  image: "https://archive.org/download/sim_harpers-weekly_1881-09-17_25_1291/page/n12.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1881-09-17_25_1291/page/n12"
+  rights: "Public domain (published 1881)"
+  title: "Harper's Weekly 'Destructive Fires - Panic in a Frontier Village' (night scene, people running)"
+  date: "1881-09-17"
+  note: "Michigan Thumb fire 1881; engraving is the bottom half of the page"
+
+- scene: firestorm
+  source: ia
+  id: "sim_leslies-weekly_1881-09-24_53_1356-n4"
+  image: "https://archive.org/download/sim_leslies-weekly_1881-09-24_53_1356/page/n4.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1881-09-24_53_1356/page/n4"
+  rights: "Public domain (published 1881)"
+  title: "Leslie's 'Michigan - The Destructive Forest Fires in the Saginaw Valley': a family fleeing from the advancing flames (top); a relief party searching for sufferers in the wake of the fire (bottom)"
+  date: "1881-09-24"
+  note: "1881 Thumb fire; bottom picture shows a figure lying on the burned ground - graphic"
+
+- scene: morning
+  source: ia
+  id: "sim_leslies-weekly_1881-10-01_53_1357-n8"
+  image: "https://archive.org/download/sim_leslies-weekly_1881-10-01_53_1357/page/n8.jpg"
+  page_url: "https://archive.org/details/sim_leslies-weekly_1881-10-01_53_1357/page/n8"
+  rights: "Public domain (published 1881)"
+  title: "Leslie's full page 'The Moment of Despair - an incident of the fatal conflagrations in the Saginaw Valley of Michigan'"
+  date: "1881-10-01"
+  note: "family in a burned forest; also ruins"
+
+- scene: relief
+  source: ia
+  id: "sim_harpers-weekly_1881-10-01_25_1293-n15"
+  image: "https://archive.org/download/sim_harpers-weekly_1881-10-01_25_1293/page/n15.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1881-10-01_25_1293/page/n15"
+  rights: "Public domain (published 1881)"
+  title: "Harper's Weekly 'The Forest Fires in Michigan - Relief for the Sufferers' (four vignettes, bottom half of the page)"
+  date: "1881-10-01"
+  note: "top half of the page is another subject - crop"
+
+- scene: relief
+  source: ia
+  id: "sim_harpers-weekly_1871-11-11_15_776-n3"
+  image: "https://archive.org/download/sim_harpers-weekly_1871-11-11_15_776/page/n3.jpg"
+  page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-11_15_776/page/n3"
+  rights: "Public domain (published 1871)"
+  title: "Harper's Weekly: Chicago ruins vignettes + 'General depot of supplies for the sufferers' (bottom)"
+  date: "1871-11-11"
+  note: "relief depot interior, 1871"
