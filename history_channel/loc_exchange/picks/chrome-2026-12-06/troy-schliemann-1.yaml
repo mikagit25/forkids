@@ -41,7 +41,7 @@
   date: "1874"
   note: ""
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n22"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n22.jpg"
@@ -51,7 +51,7 @@
   date: "1874"
   note: "photo plate, rotate 90 deg"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n24"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n24.jpg"
@@ -61,7 +61,7 @@
   date: "1874"
   note: "rotate 90 deg"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n26"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n26.jpg"
@@ -71,7 +71,7 @@
   date: "1874"
   note: "handwritten caption at top"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n138"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n138.jpg"
@@ -81,7 +81,7 @@
   date: "1874"
   note: "rotate as needed"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n140"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n140.jpg"
@@ -91,7 +91,7 @@
   date: "1874"
   note: "rotate as needed"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n154"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n154.jpg"
@@ -101,7 +101,7 @@
   date: "1874"
   note: "rotate 90 deg"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n156"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n156.jpg"
@@ -111,7 +111,7 @@
   date: "1874"
   note: "rotate 90 deg"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n160"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n160.jpg"
@@ -121,7 +121,7 @@
   date: "1874"
   note: "rotate 90 deg"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "antiquitestroyen02schl-n168"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n168.jpg"
@@ -131,7 +131,7 @@
   date: "1874"
   note: "rotate 90 deg"
 
-- scene: excavation
+- scene: doubt
   source: ia
   id: "antiquitestroyen02schl-n170"
   image: "https://archive.org/download/antiquitestroyen02schl/page/n170.jpg"
@@ -141,7 +141,7 @@
   date: "1874"
   note: "rotate 90 deg"
 
-- scene: plain
+- scene: calvert
   source: ia
   id: "troyitsremainsna00schl-n136"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n136.jpg"
@@ -151,7 +151,7 @@
   date: "1875"
   note: "fold-out, two panoramas"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "troyitsremainsna00schl-n209"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n209.jpg"
@@ -161,7 +161,7 @@
   date: "1875"
   note: "printed sideways"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "troyitsremainsna00schl-n331"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n331.jpg"
@@ -171,7 +171,7 @@
   date: "1875"
   note: "printed sideways"
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "troyitsremainsna00schl-n359"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n359.jpg"
@@ -181,7 +181,7 @@
   date: "1875"
   note: "printed sideways"
 
-- scene: excavation
+- scene: doubt
   source: ia
   id: "troyitsremainsna00schl-n364"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n364.jpg"
@@ -191,7 +191,7 @@
   date: "1875"
   note: ""
 
-- scene: excavation
+- scene: trench
   source: ia
   id: "troyitsremainsna00schl-n379"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n379.jpg"
@@ -201,7 +201,7 @@
   date: "1875"
   note: "printed sideways"
 
-- scene: treasure
+- scene: smuggled
   source: ia
   id: "troyitsremainsna00schl-n404"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n404.jpg"
@@ -211,7 +211,7 @@
   date: "1875"
   note: ""
 
-- scene: treasure
+- scene: smuggled
   source: ia
   id: "troyitsremainsna00schl-n410"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n410.jpg"
@@ -221,7 +221,7 @@
   date: "1875"
   note: ""
 
-- scene: treasure
+- scene: smuggled
   source: ia
   id: "troyitsremainsna00schl-n425"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n425.jpg"
@@ -231,7 +231,7 @@
   date: "1875"
   note: "good for the Sophia story (she was photographed wearing it)"
 
-- scene: treasure
+- scene: smuggled
   source: ia
   id: "troyitsremainsna00schl-n432"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n432.jpg"
@@ -241,7 +241,7 @@
   date: "1875"
   note: ""
 
-- scene: plan
+- scene: trench
   source: ia
   id: "troyitsremainsna00schl-n470"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n470.jpg"
@@ -251,7 +251,7 @@
   date: "1875"
   note: "fold-out map"
 
-- scene: myth
+- scene: trench
   source: ia
   id: "troyitsremainsna00schl-n96"
   image: "https://archive.org/download/troyitsremainsna00schl/page/n96.jpg"
@@ -261,7 +261,7 @@
   date: "1875"
   note: ""
 
-- scene: plain
+- scene: calvert
   source: ia
   id: "ilioscitycountry1880schl-n125"
   image: "https://archive.org/download/ilioscitycountry1880schl/page/n125.jpg"
@@ -271,7 +271,7 @@
   date: "1880"
   note: "two views on one plate"
 
-- scene: plan
+- scene: legend
   source: ia
   id: "ilioscitycountry1880schl-n733"
   image: "https://archive.org/download/ilioscitycountry1880schl/page/n733.jpg"
@@ -281,7 +281,7 @@
   date: "1880"
   note: "map"
 
-- scene: excavation
+- scene: doubt
   source: ia
   id: "ilioscitycountry1880schl-n835"
   image: "https://archive.org/download/ilioscitycountry1880schl/page/n835.jpg"
@@ -291,7 +291,7 @@
   date: "1880"
   note: "fold-out section drawing"
 
-- scene: excavation
+- scene: doubt
   source: ia
   id: "ilioscitycountry1880schl-n836"
   image: "https://archive.org/download/ilioscitycountry1880schl/page/n836.jpg"
@@ -301,7 +301,7 @@
   date: "1880"
   note: ""
 
-- scene: plan
+- scene: trench
   source: ia
   id: "ilioscitycountry1880schl-n837"
   image: "https://archive.org/download/ilioscitycountry1880schl/page/n837.jpg"
@@ -311,7 +311,7 @@
   date: "1880"
   note: ""
 
-- scene: plan
+- scene: doubt
   source: ia
   id: "ilioscitycountry1880schl-n839"
   image: "https://archive.org/download/ilioscitycountry1880schl/page/n839.jpg"
@@ -321,7 +321,7 @@
   date: "1880"
   note: ""
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n32"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n32.jpg"
@@ -331,7 +331,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n52"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n52.jpg"
@@ -341,7 +341,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n62"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n62.jpg"
@@ -351,7 +351,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n72"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n72.jpg"
@@ -361,7 +361,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n82"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n82.jpg"
@@ -371,7 +371,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n92"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n92.jpg"
@@ -381,7 +381,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n102"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n102.jpg"
@@ -391,7 +391,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n112"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n112.jpg"
@@ -401,7 +401,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n122"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n122.jpg"
@@ -411,7 +411,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n132"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n132.jpg"
@@ -421,7 +421,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n142"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n142.jpg"
@@ -431,7 +431,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n162"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n162.jpg"
@@ -441,7 +441,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n172"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n172.jpg"
@@ -451,7 +451,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n184"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n184.jpg"
@@ -461,7 +461,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n186"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n186.jpg"
@@ -471,7 +471,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n196"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n196.jpg"
@@ -481,7 +481,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n198"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n198.jpg"
@@ -491,7 +491,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n218"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n218.jpg"
@@ -501,7 +501,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n238"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n238.jpg"
@@ -511,7 +511,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n248"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n248.jpg"
@@ -521,7 +521,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n258"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n258.jpg"
@@ -531,7 +531,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n278"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n278.jpg"
@@ -541,7 +541,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n288"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n288.jpg"
@@ -551,7 +551,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n314"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n314.jpg"
@@ -561,7 +561,7 @@
   date: "1902"
   note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
 
-- scene: excavation
+- scene: doerpfeld
   source: ia
   id: "trojaundilionerg01dorp-n324"
   image: "https://archive.org/download/trojaundilionerg01dorp/page/n324.jpg"

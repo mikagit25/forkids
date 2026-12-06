@@ -1,0 +1,273 @@
+# Status: script written 6.12.2026 (owner topic backlog 6.12), fact-check in factcheck.md; images: Chrome picks troy-schliemann-1 (57) + QUEUE request
+
+title: "Troy: The Man Who Dug Up a Myth — and the Gold That Vanished"
+subtitle: "Heinrich Schliemann, the hill of Hissarlik, 'Priam's Treasure' and where it went"
+slug: troy-schliemann
+language: en
+era: [1860, 1950]
+visual_context: "Schliemann Troy Hissarlik excavation"
+voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.90
+music:
+  generate: true
+  seed: 1873
+  mood: mystery
+sources: "H. Schliemann, Troy and its Remains (1875), Atlas des antiquites troyennes (1874), Ilios (1880); W. Doerpfeld, Troja und Ilion (1902); Wikipedia: Heinrich Schliemann, Priam's Treasure, Frank Calvert, Sophia Schliemann, Wilhelm Doerpfeld, Troy"
+
+scenes:
+  - id: cold-open
+    montage: true
+    narration: >
+      At the end of May 1873, on a dusty hill in what is now north-western Turkey, a German businessman saw something
+      glinting in the earth. He sent his workmen on a break, took out a knife, and began to cut gold out of a wall.
+      He announced to the world that he had found the treasure of King Priam of Troy, the city of Homer's Iliad.
+      He was wrong about almost everything, except one thing: there really had been a city on that hill.
+      This is the story of Heinrich Schliemann, the man who dug up a myth, and of the gold that disappeared at the end of the Second World War.
+    images: []
+
+  - id: legend
+    chapter: "I. A City in a Poem"
+    date: "c. 750 BC – 1860s"
+    narration: >
+      For almost three thousand years, Troy existed in words. The Iliad, the poem attributed to Homer, tells of a ten-year war
+      between the Greeks and the Trojans, of Achilles and Hector, of King Priam and of Helen, whose abduction started it all.
+      The ancient Greeks and Romans believed the war had really happened. Alexander the Great visited the town of Ilion on the Dardanelles
+      in 334 BC and made sacrifices at the tombs of Achilles and Patroclus.
+      But by the nineteenth century, most scholars thought Troy was a legend, a city of poets rather than of stones.
+      Those who still believed argued about where it might be. The favourite candidate was a hilltop called Pinarbasi,
+      at the southern end of the Trojan plain. A few people pointed to another place: a low mound a few miles from the sea,
+      which the Turks called Hissarlik, the place of the fortress.
+    images:
+
+  - id: merchant
+    chapter: "II. The Grocer's Boy"
+    date: "1822 – 1868"
+    narration: >
+      Heinrich Schliemann was born in 1822 in a village in northern Germany, the son of a poor Lutheran pastor.
+      His father told him the stories of the Iliad, and Schliemann later said that at the age of seven he declared he would one day find Troy.
+      His mother died when he was nine. At fourteen he left school and worked for five years in a grocer's shop.
+      In 1841 he signed on as a cabin boy on a ship bound for Venezuela. Twelve days out, it was wrecked in a gale, and the survivors washed up in the Netherlands.
+      In Amsterdam he became a messenger, then a bookkeeper, and he discovered a gift for languages. He claimed he could learn one in six weeks.
+      In the end he spoke more than a dozen.
+      His firm sent him to Saint Petersburg, where he became a rich merchant. In 1851 he went to California in the gold rush and ran a bank
+      in Sacramento, buying and selling gold dust. Later he made another fortune trading in indigo dye.
+      By 1858, at the age of thirty six, he was wealthy enough to retire.
+      One thing must be said early. Schliemann wrote his own life story, and he improved it. He described dining with the American president
+      and witnessing a great fire in San Francisco. Historians have shown that he probably did neither.
+      Remember that, when we come to the gold.
+    images: []
+
+  - id: calvert
+    chapter: "III. The Englishman's Hill"
+    date: "1863 – 1869"
+    narration: >
+      The man who really knew where Troy was had been living next to it for years.
+      Frank Calvert came from an English family of consuls and merchants at the Dardanelles. The family owned farmland in the Troad,
+      including about half of the mound at Hissarlik. Calvert was an amateur archaeologist, and a careful one.
+      In the 1860s he dug trial trenches into the mound and became convinced that the ancient city of Ilion lay there,
+      and that Homer's Troy must lie beneath it.
+      He did not have the money for a great excavation. Schliemann did.
+      In 1868, Schliemann toured Greece and the Troad looking for Troy. He dug at Pinarbasi, found nothing, and was ready to give up.
+      Calvert showed him Hissarlik and suggested he dig there.
+      The next year Schliemann published a book claiming Hissarlik as Troy, and the University of Rostock gave him a doctorate.
+      That same year he divorced his Russian wife in Indiana, and in Athens he married a seventeen year old Greek girl, Sophia Engastromenou.
+      A family friend, an archbishop, had helped him choose her from photographs.
+    images:
+      - {file: "web:ia:ilioscitycountry1880schl-n733", image: "https://archive.org/download/ilioscitycountry1880schl/page/n733.jpg", page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n733", rights: "Public domain (published 1880)", title: "Map of the Troad: Thymbra and Hanai Tepeh (Ilios, 1880)", date: "1880", note: "map"}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n136", image: "https://archive.org/download/troyitsremainsna00schl/page/n136.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n136", rights: "Public domain (published 1875)", title: "Engraving: view of the northern part of the plain of Troy from the hill of Hissarlik (Troy and its Remains, 1875)", date: "1875", note: "fold-out, two panoramas"}   # LoC via Chrome
+      - {file: "web:ia:ilioscitycountry1880schl-n125", image: "https://archive.org/download/ilioscitycountry1880schl/page/n125.jpg", page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n125", rights: "Public domain (published 1880)", title: "Engraving: plain of Troy from Hissarlik + view of the great trench (Ilios, 1880)", date: "1880", note: "two views on one plate"}   # LoC via Chrome
+
+  - id: trench
+    chapter: "IV. The Great Trench"
+    date: "1870 – 1873"
+    narration: >
+      Schliemann began digging at Hissarlik in April 1870, and from 1871 he returned with large teams of hired workmen.
+      The mound was about two hundred metres long and rose more than thirty metres above the plain.
+      Schliemann believed that Homer's Troy, being the oldest and greatest city, must lie at the very bottom.
+      So he cut a huge trench straight through the hill, from north to south, to reach the bottom as fast as possible.
+      On the way down his men removed whatever was in the way: walls, houses, floors, pottery, the remains of later cities, one on top of another.
+      He found that the hill was not one city but many, built on the ruins of each other for thousands of years. Today archaeologists count nine main levels.
+      Near the bottom he found a layer of burnt debris and strong walls, which he called the Burnt City, and he decided that this was Priam's Troy.
+      Much of what lay above it was destroyed before anyone had drawn or described it.
+      Schliemann's Trench can still be seen at Troy today, a scar through the middle of the hill.
+    images:
+      - {file: "web:ia:antiquitestroyen02schl-n22", image: "https://archive.org/download/antiquitestroyen02schl/page/n22.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n22", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: Schliemann's great trench at Hissarlik, 1872-73", date: "1874", note: "photo plate, rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n24", image: "https://archive.org/download/antiquitestroyen02schl/page/n24.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n24", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: view of the excavations on the hill of Hissarlik", date: "1874", note: "rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n26", image: "https://archive.org/download/antiquitestroyen02schl/page/n26.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n26", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: deep cutting / walls in the trench at Hissarlik", date: "1874", note: "handwritten caption at top"}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n138", image: "https://archive.org/download/antiquitestroyen02schl/page/n138.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n138", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: walls uncovered at Hissarlik", date: "1874", note: "rotate as needed", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n140", image: "https://archive.org/download/antiquitestroyen02schl/page/n140.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n140", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: ancient wall and ramp at Hissarlik", date: "1874", note: "rotate as needed", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n154", image: "https://archive.org/download/antiquitestroyen02schl/page/n154.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n154", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: Hissarlik excavation, general view", date: "1874", note: "rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n156", image: "https://archive.org/download/antiquitestroyen02schl/page/n156.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n156", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: Hissarlik excavation, trench wall", date: "1874", note: "rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n160", image: "https://archive.org/download/antiquitestroyen02schl/page/n160.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n160", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: Hissarlik excavation, panorama", date: "1874", note: "rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n168", image: "https://archive.org/download/antiquitestroyen02schl/page/n168.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n168", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: stone walls in the trench", date: "1874", note: "rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n209", image: "https://archive.org/download/troyitsremainsna00schl/page/n209.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n209", rights: "Public domain (published 1875)", title: "Engraving: the great trench through Hissarlik (Troy and its Remains, 1875)", date: "1875", note: "printed sideways", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n331", image: "https://archive.org/download/troyitsremainsna00schl/page/n331.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n331", rights: "Public domain (published 1875)", title: "Engraving: excavations and walls at Hissarlik, 1875", date: "1875", note: "printed sideways", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n359", image: "https://archive.org/download/troyitsremainsna00schl/page/n359.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n359", rights: "Public domain (published 1875)", title: "Engraving: excavation view at Hissarlik (Troy and its Remains, 1875)", date: "1875", note: "printed sideways", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n379", image: "https://archive.org/download/troyitsremainsna00schl/page/n379.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n379", rights: "Public domain (published 1875)", title: "Engraving: excavation view at Hissarlik (Troy and its Remains, 1875)", date: "1875", note: "printed sideways", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n470", image: "https://archive.org/download/troyitsremainsna00schl/page/n470.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n470", rights: "Public domain (published 1875)", title: "Plan of Ilion / Troy with the excavations (Troy and its Remains, 1875)", date: "1875", note: "fold-out map"}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n96", image: "https://archive.org/download/troyitsremainsna00schl/page/n96.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n96", rights: "Public domain (published 1875)", title: "Engraving: marble relief found at Troy (probably the Helios metope, 1872)", date: "1875", rotate: 90}   # LoC via Chrome
+
+  - id: treasure
+    chapter: "V. The Gold in the Wall"
+    date: "May 1873"
+    narration: >
+      Here is how Schliemann told the story. Digging beside what he called the palace of King Priam, he came upon a large copper object,
+      and behind it he thought he saw gold. To keep the treasure from the greed of his workmen, he wrote, he called a rest break at once, although it was not yet time for breakfast.
+      While the men were eating, he cut the treasure out with a large knife, at what he called the most fearful risk of his life, because a great wall above him threatened every moment to fall.
+      And then the famous detail: it would have been impossible, he wrote, without the help of his dear wife, who stood by him and packed the objects in her shawl to carry them away.
+      Sophia was not there. At the time of the discovery she was in Athens with her family, after the death of her father. Schliemann later admitted that he had invented her part.
+      What did he find? A copper shield, a copper cauldron, silver vases, gold cups, an electrum cup, copper daggers and axes,
+      two magnificent gold diadems made of thousands of tiny gold leaves on chains, six gold bracelets,
+      and nearly nine thousand small gold rings, buttons and beads.
+      Many archaeologists now think the treasure was put together from several separate finds made over the season, not one single hoard.
+    images:
+      - {file: "web:ia:antiquitestroyen02schl-n180", image: "https://archive.org/download/antiquitestroyen02schl/page/n180.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n180", rights: "Public domain (published 1874)", title: "Photograph of 'Priam's Treasure' laid out on shelves (Schliemann, Atlas des antiquites troyennes, 1874) - the famous first photo of the treasure", date: "1874", note: "KEY IMAGE for thumbnail / cold-open; albumen photo plate"}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n182", image: "https://archive.org/download/antiquitestroyen02schl/page/n182.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n182", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: silver vessel and gold earrings from the Treasure, with Schliemann's handwritten captions", date: "1874"}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n184", image: "https://archive.org/download/antiquitestroyen02schl/page/n184.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n184", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: gold and electrum cups and vessels of the Treasure", date: "1874"}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n186", image: "https://archive.org/download/antiquitestroyen02schl/page/n186.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n186", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: copper shield ('the shield') that covered the Treasure", date: "1874"}   # LoC via Chrome
+
+  - id: smuggled
+    chapter: "VI. Smuggled"
+    date: "1873 – 1875"
+    narration: >
+      Schliemann's permit from the Ottoman government came on the express condition, as he himself wrote, that half of the finds would go to the Imperial Museum in Constantinople.
+      He did not declare the gold. He smuggled it out of the country to his house in Athens.
+      When the find became public, the Ottoman official who had been assigned to watch the excavation was sent to prison.
+      The Ottoman government sued Schliemann in a Greek court for its share. He was ordered to pay ten thousand francs,
+      and later sent fifty thousand gold francs to the Imperial Museum in Constantinople, in exchange for permission to dig again.
+      In 1874 he published his book Trojan Antiquities, with an atlas of photographs, the first photographs ever taken of the treasure,
+      laid out on shelves like goods in a shop window.
+      And he had Sophia photographed wearing the great diadem and the necklaces. He called them the Jewels of Helen.
+      That picture went around the world.
+    images:
+      - {file: "web:ia:troyitsremainsna00schl-n404", image: "https://archive.org/download/troyitsremainsna00schl/page/n404.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n404", rights: "Public domain (published 1875)", title: "Engraving: the copper shield and a copper cauldron from the Treasure (No. 234-235)", date: "1875"}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n410", image: "https://archive.org/download/troyitsremainsna00schl/page/n410.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n410", rights: "Public domain (published 1875)", title: "Engraving: the two-handled gold cup ('depas') from the Treasure, inside and outside views", date: "1875"}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n425", image: "https://archive.org/download/troyitsremainsna00schl/page/n425.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n425", rights: "Public domain (published 1875)", title: "Engraving: the great gold diadem of the Treasure of Priam, shown worn on a woman's head", date: "1875", note: "good for the Sophia story (she was photographed wearing it)"}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n432", image: "https://archive.org/download/troyitsremainsna00schl/page/n432.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n432", rights: "Public domain (published 1875)", title: "Engraving: gold earrings and ornaments - 'thousands of gold jewels' of the Treasure", date: "1875"}   # LoC via Chrome
+
+  - id: doubt
+    chapter: "VII. A Thousand Years Too Early"
+    date: "1872 – today"
+    narration: >
+      Not everyone was convinced. Even in 1872, Frank Calvert could see from the pottery that the Burnt City was far too old to be the Troy of the Trojan War.
+      He told Schliemann so. Their friendship never recovered, and in his books Calvert's part in the discovery became smaller and smaller.
+      Calvert was right. The layer of the treasure is the one archaeologists now call Troy Two. It was built around 2550 BC and destroyed around 2300 BC.
+      If the Trojan War happened at all, it would have been more than a thousand years later.
+      Priam, if he lived, never saw Priam's Treasure. Whoever owned it had been dead for a thousand years before Homer's heroes were born.
+    images:
+      - {file: "web:ia:antiquitestroyen02schl-n170", image: "https://archive.org/download/antiquitestroyen02schl/page/n170.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n170", rights: "Public domain (published 1874)", title: "Atlas 1874 photo: walls and debris of the burnt city", date: "1874", note: "rotate 90 deg", rotate: -90}   # LoC via Chrome
+      - {file: "web:ia:troyitsremainsna00schl-n364", image: "https://archive.org/download/troyitsremainsna00schl/page/n364.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n364", rights: "Public domain (published 1875)", title: "Engraving: the magazine with its colossal jars (pithoi) found at Troy", date: "1875"}   # LoC via Chrome
+      - {file: "web:ia:ilioscitycountry1880schl-n835", image: "https://archive.org/download/ilioscitycountry1880schl/page/n835.jpg", page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n835", rights: "Public domain (published 1880)", title: "Section of the great trench at Hissarlik, south side (Ilios 1880)", date: "1880", note: "fold-out section drawing"}   # LoC via Chrome
+      - {file: "web:ia:ilioscitycountry1880schl-n836", image: "https://archive.org/download/ilioscitycountry1880schl/page/n836.jpg", page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n836", rights: "Public domain (published 1880)", title: "Sections of the great trench, Hissarlik (Ilios 1880)", date: "1880"}   # LoC via Chrome
+
+  - id: mycenae
+    chapter: "VIII. Masks and Kings"
+    date: "1876 – 1889"
+    narration: >
+      Schliemann went on looking for Homer's heroes. In 1876 he dug at Mycenae in Greece, the city of King Agamemnon,
+      under the eye of a Greek archaeologist sent to watch him. In the royal shaft graves he found skeletons covered in gold,
+      including a gold death mask that he named the Mask of Agamemnon. It, too, turned out to be centuries older than any Trojan War.
+      He came back to Troy in 1878 and 1879 with the German scientist Rudolf Virchow, and in 1880 published another enormous book, Ilios.
+      In 1882 he hired a young German architect, Wilhelm Doerpfeld, who had learned at Olympia to read a site layer by layer.
+      Doerpfeld began, quietly, to correct his employer.
+    images: []
+
+  - id: naples
+    chapter: "IX. Christmas in Naples"
+    date: "1890"
+    narration: >
+      In November 1890 Schliemann had an operation on his ears in the German city of Halle. Against his doctors' advice he left hospital early
+      and travelled on, to Leipzig, Berlin and Paris, planning to be home in Athens for Christmas.
+      In Naples the pain became so bad that he could not take the boat to Greece. He still went to see the ruins of Pompeii.
+      On Christmas Day he collapsed. He died the next day, the twenty sixth of December 1890, in a hotel in Naples. He was sixty eight.
+      He was buried in Athens, in a mausoleum built like a small Greek temple. Around it runs a frieze showing Schliemann himself, excavating.
+    images: []
+
+  - id: doerpfeld
+    chapter: "X. The Walls of the Sixth City"
+    date: "1893 – 1894"
+    narration: >
+      After his death, Sophia paid for the work at Troy to continue, and Wilhelm Doerpfeld took charge.
+      In 1893 and 1894 he dug where Schliemann had not looked: not at the bottom of the hill, but at its edges, in the higher layers.
+      There he found what Schliemann had been looking for all along. Massive walls of cut limestone, built in a sawtooth line and up to five metres thick,
+      with great towers and gates. Among the ruins was pottery imported from Mycenaean Greece.
+      This was Troy Six, a large and wealthy city of the Late Bronze Age, from about 1750 to 1300 BC, exactly the world of Homer's heroes.
+      Its walls had stood at the edge of the mound, and Schliemann's men had cut straight past them.
+      Later excavations added more. In the 1930s an American team under Carl Blegen studied the burnt layer called Troy Seven A, destroyed around 1180 BC.
+      From 1988 a German team under Manfred Korfmann found a large lower town around the citadel, and Hittite records name a city called Wilusa
+      in this region, which many scholars connect with Ilios. Whether there was a war about Helen, nobody can prove.
+      But a great city, rich, walled and destroyed more than once, really stood here.
+    images:
+      - {file: "web:ia:trojaundilionerg01dorp-n32", image: "https://archive.org/download/trojaundilionerg01dorp/page/n32.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n32", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n52", image: "https://archive.org/download/trojaundilionerg01dorp/page/n52.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n52", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n62", image: "https://archive.org/download/trojaundilionerg01dorp/page/n62.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n62", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n72", image: "https://archive.org/download/trojaundilionerg01dorp/page/n72.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n72", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n82", image: "https://archive.org/download/trojaundilionerg01dorp/page/n82.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n82", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n92", image: "https://archive.org/download/trojaundilionerg01dorp/page/n92.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n92", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n102", image: "https://archive.org/download/trojaundilionerg01dorp/page/n102.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n102", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: South-west wall and gate of the second (burnt) city", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n112", image: "https://archive.org/download/trojaundilionerg01dorp/page/n112.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n112", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n122", image: "https://archive.org/download/trojaundilionerg01dorp/page/n122.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n122", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n132", image: "https://archive.org/download/trojaundilionerg01dorp/page/n132.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n132", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n142", image: "https://archive.org/download/trojaundilionerg01dorp/page/n142.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n142", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n162", image: "https://archive.org/download/trojaundilionerg01dorp/page/n162.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n162", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n172", image: "https://archive.org/download/trojaundilionerg01dorp/page/n172.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n172", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n184", image: "https://archive.org/download/trojaundilionerg01dorp/page/n184.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n184", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n186", image: "https://archive.org/download/trojaundilionerg01dorp/page/n186.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n186", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n196", image: "https://archive.org/download/trojaundilionerg01dorp/page/n196.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n196", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: the great north-east tower of the sixth city (Homeric Troy VI) and its walls", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n198", image: "https://archive.org/download/trojaundilionerg01dorp/page/n198.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n198", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: the great tower of the sixth city seen from the north-east", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n218", image: "https://archive.org/download/trojaundilionerg01dorp/page/n218.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n218", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n238", image: "https://archive.org/download/trojaundilionerg01dorp/page/n238.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n238", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n248", image: "https://archive.org/download/trojaundilionerg01dorp/page/n248.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n248", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n258", image: "https://archive.org/download/trojaundilionerg01dorp/page/n258.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n258", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n278", image: "https://archive.org/download/trojaundilionerg01dorp/page/n278.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n278", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n288", image: "https://archive.org/download/trojaundilionerg01dorp/page/n288.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n288", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+
+  - id: berlin
+    chapter: "XI. The Gold Goes to Berlin"
+    date: "1881 – 1945"
+    narration: >
+      Schliemann offered his Trojan collection to Greece, then to France, then to Russia. In 1881 he gave it to the German nation,
+      and it went on display in Berlin. For sixty years Priam's Treasure was one of the most famous objects in the city.
+      In 1939, at the start of the Second World War, the museum packed it into crates. In 1941 the crates were moved into the
+      giant concrete anti-aircraft tower at the Berlin Zoo.
+      In the last days of April 1945, while the battle for Berlin raged around the tower, the museum director Wilhelm Unverzagt stayed with three crates of Trojan gold.
+      On the first of May Soviet troops took the tower. Unverzagt handed the crates over to Soviet officers, hoping to keep them from being looted or broken up.
+      On the twenty sixth of May, the crates were driven away. On the thirtieth of June they were flown to Moscow.
+      And then the treasure disappeared.
+    images: []
+
+  - id: moscow
+    chapter: "XII. Fifty Years of Silence"
+    date: "1945 – 1996"
+    narration: >
+      For almost fifty years, the Soviet Union said it knew nothing. Rumours filled the gap. Some said the gold had been melted down.
+      Others said it was hidden in a vault in Leningrad, or owned by an American millionaire.
+      In 1991 two Russian researchers published documents showing that trophy art from Germany was hidden in Soviet museum stores.
+      In 1994 the Pushkin Museum in Moscow admitted that it had Priam's Treasure, and in 1996 the gold of Troy went on display there for the first time since the war.
+      Germany asked for it back. In 1998 Russia passed a law declaring art taken from Germany at the end of the war to be compensation for
+      the Russian museums and cities destroyed by the Nazis. The treasure is still in Moscow.
+      Part of the collection, which Schliemann had given to the Ottomans in exchange for his permit, is in the Archaeological Museum in Istanbul.
+      And in 1996, the heirs of Frank Calvert asked for a share too, because the gold had been found on land their family owned.
+    images: []
+
+  - id: legacy
+    chapter: "XIII. The Man Who Dug Up a Myth"
+    date: "today"
+    narration: >
+      So what is Schliemann's legacy? He was a liar about his own life, a smuggler, and a careless digger who destroyed part of the very city he was looking for.
+      He took the credit for a discovery that began with Frank Calvert, who died in 1908 without ever being recognised.
+      And yet without Schliemann's money, his stubbornness and his books, the world might have waited decades longer to learn that the city of the Iliad was not only a poem.
+      Today the hill of Hissarlik is a UNESCO World Heritage Site. Visitors walk along the limestone walls of Troy Six,
+      and look down into Schliemann's Trench, the wound he cut through three thousand years of history to reach a treasure that was never Priam's.
+    images:
+      - {file: "web:ia:trojaundilionerg01dorp-n314", image: "https://archive.org/download/trojaundilionerg01dorp/page/n314.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n314", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+      - {file: "web:ia:trojaundilionerg01dorp-n324", image: "https://archive.org/download/trojaundilionerg01dorp/page/n324.jpg", page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n324", rights: "Public domain (published 1902)", title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy", date: "1902", note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy", rotate: 90}   # LoC via Chrome
+
+  - id: closing
+    narration: >
+      Homer's Troy may be a story. But somewhere under all those layers, people really lived, traded, built walls and watched their city burn.
+      Thank you for watching Archive Tales.
+    images: []

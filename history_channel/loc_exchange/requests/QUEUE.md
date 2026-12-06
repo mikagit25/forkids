@@ -688,3 +688,20 @@ Owner's condition: maximum safety for the channel. Proposed series rules (please
 Proposed order: (1) Project AZORIAN 1968-75 - the CIA, Howard Hughes' Glomar Explorer and the secret raising of Soviet submarine K-129; (2) U-2 / Francis Gary Powers 1960; (3) Berlin Tunnel (Operation Gold) 1955-56 and the mole George Blake; (4) Cuban missile crisis through the U-2 photos 1962; (5) Stargate psychic spies 1972-95; (6) CORONA spy satellites (USGS imagery, PD); (7) 'Acoustic Kitty' - Short; (8) MKUltra - later, extra careful.
 AZORIAN material already in the repo: inbox/other/cia-azorian-story-of-hughes-glomar-explorer-0005301269.pdf (CIA Studies in Intelligence history, 50 p., released 2010; p.21 drawing of the ship), cia-azorian-security-hidden-shield-0005301273.pdf (13 p.), cia-azorian-engineering-0005607353.pdf (45 p.) - scanned, no text layer (needs OCR); source pages: https://www.cia.gov/readingroom/document/0005301269 , /0005301273 , /0005607353.
 Please test whether the server can reach cia.gov/readingroom itself; if not, list the doc IDs you want and Chrome will upload them. Chrome can next add: NARA / US Navy photos of the Glomar Explorer and the HMB-1 barge, LoC photos, 1975 newspaper headlines (LA Times broke the story in Feb 1975 - only PD-era clippings via Chronicling America are not available for 1975, so use doc scans instead). Please add the series to the plan and say which episode to script first.
+
+## troy-schliemann - script ready 6.12 (14 scenes, ~2300 words, ~17.5 min -> ~160 images); 57 picks imported, rotations fixed
+Script: episodes/troy-schliemann/episode.yaml (Schliemann's own Troy and its Remains 1875 checked for the treasure passage). Scene ids and needs:
+- cold-open (6): strongest images: treasure photo 1874 (have), Sophia in the jewels photo (PD, 1874), Hissarlik trench, ILN engravings of the find.
+- legend (12): Flaxman's Iliad 1793 plates, CC0 Greek vases with Trojan War scenes (Met/Walters/Cleveland/AIC), Alexander at Troy prints, Pinarbasi / Troad engravings, maps of the Troad 1800s.
+- merchant (14): Schliemann portraits (LoC/Commons PD), Neubukow / Ankershagen 19th c., Amsterdam 1840s, St Petersburg 1850s, Sacramento 1851-52 / gold rush lithographs, his autobiography 1892 title page.
+- calvert (11): Frank Calvert portrait (if PD), Calvert house at Canakkale, Dardanelles 1860s-70s photos/engravings, Sophia Schliemann portraits, Rostock university.
+- trench (+0, have 15), doubt (+6): pottery plates from Ilios / Troy and its Remains, Calvert's letters/articles if scanned.
+- treasure (+8): more Atlas 1874 treasure plates (gold cups, diadems, rings), ILN 1873 reports.
+- smuggled (+6): Constantinople Imperial Museum 1870s-90s (Abdullah Freres / Sebah & Joaillier, LoC PD), Schliemann's Athens house Iliou Melathron, Trojanische Alterthuemer 1874 title page.
+- mycenae (12): Schliemann's Mycenae (1878) plates, Lion Gate photos 1870s-90s, shaft graves, the gold mask (old photos PD), Rudolf Virchow portrait, Ilios 1880 title page.
+- naples (8): Naples / Pompeii 1890s photos (LoC Photochrom), Chronicling America Dec 1890 obituaries "Dr. Schliemann dead", his mausoleum in the First Cemetery of Athens (old photo or CC BY).
+- doerpfeld (+0, have 23; Doerpfeld portrait wanted), Blegen 1930s / Troy VIIa if PD.
+- berlin (12): Berlin Museum fuer Voelkerkunde 1880s-1930s, Berlin Zoo flak tower 1945 (US Army/NARA PD only), Berlin May 1945 ruins (NARA/US Army PD).
+- moscow (10): Pushkin Museum building (old photos / CC BY), 1990s newspaper coverage only if PD/CC BY (else skip), maps.
+- legacy (11): Troy site today (CC BY / CC0 photos of Troy VI walls, the trench, UNESCO plaque), Calvert grave if CC BY.
+- closing (3).
