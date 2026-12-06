@@ -666,3 +666,12 @@ The old "no bodies" notes above (galveston, jack-the-ripper, lizzie-borden, ...)
 victims, the injured, burial wagons, mass graves, coffins, mortuary/inquest images of the period, engravings of the dead.
 Mark such picks with `note: "graphic"` so I keep them out of thumbnails and the cold-open montage and can set 18+ when needed.
 For jack-the-ripper this includes the 1888 mortuary photographs (PD) - note "graphic, mortuary".
+
+
+## Topic backlog 6.12 (owner): TROY - 'The man who dug up a myth' (+ optional sequel 'The treasure that vanished')
+Why now: Christopher Nolan's The Odyssey (Universal, 17 July 2026) shows the fall of Troy; interest continues with streaming/home release. We tell the archive truth, not the myth:
+- Heinrich Schliemann digs the hill of Hissarlik 1871-73 (Frank Calvert found the site first); 31 May 1873 he finds 'Priam's Treasure', smuggles it out of the Ottoman Empire, is sued; Sophia Schliemann photographed wearing the 'Jewels of Helen' (1874 photo).
+- Critics: his great trench destroyed the layers he was looking for; the treasure is ~1000 years older than Homer's war. Doerpfeld (1893-94) finds the walls of Troy VI - the best candidate for Homer's Troy.
+- Sequel/finale: treasure in Berlin; vanished in May 1945; for ~50 years thought lost; Russia admitted in 1993 it is in the Pushkin Museum.
+Picks already collected: picks/chrome-2026-12-06/troy-schliemann-1.yaml (57: Schliemann's 1874 photographic Atlas incl. the first photo of the Treasure, engravings from Troy and its Remains 1875 and Ilios 1880, Doerpfeld 1902 excavation photos).
+Chrome can still add: Illustrated London News / Harper's articles on Schliemann 1873-1890, Chronicling America headlines ('Priam's treasure', his death in Naples Dec 1890), LoC portraits of Schliemann, Dardanelles/Troad photos, Flaxman's Iliad (1793), CC0 Greek vases (Walters, Cleveland, Art Institute of Chicago). When the script is ready, please post scene ids here as usual.
