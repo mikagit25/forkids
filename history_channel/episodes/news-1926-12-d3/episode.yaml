@@ -41,26 +41,24 @@ hashtags:
 - '#100YearsAgo'
 - '#history'
 - '#archives'
-summary: 'What were the newspapers saying between the 21st and the 31st of December 1926? Poisoned Christmas liquor in New
-  York and a government accused of murder, the death of Japan''s Emperor and the start of the Showa era, the Teapot Dome verdict,
-  a country with two presidents, Ty Cobb and Tris Speaker accused, the Pan-American goodwill flight, Monet and Gaudi remembered,
-  a river about to break its levees, the first crossword (1913) and the first paid film show (1895) - with the original magazine
-  pages.
+summary: 'What were the newspapers saying between the 21st and the 31st of December 1926? Poisoned Christmas liquor in New York and a government
+  accused of murder, the death of Japan''s Emperor and the start of the Showa era, the Teapot Dome verdict, a country with two presidents, Ty
+  Cobb and Tris Speaker accused, the Pan-American goodwill flight, Monet and Gaudi remembered, a river about to break its levees, the first crossword
+  (1913) and the first paid film show (1895) - with the original magazine pages.
 
   '
 references:
 - The Literary Digest, 25 December 1926, 1, 8 and 15 January 1927 (Internet Archive)
-- 'Wikipedia: Prohibition in the United States; Teapot Dome scandal; Albert B. Fall; Emperor Taisho; Hirohito; United States
-  occupation of Nicaragua; Ty Cobb; Tris Speaker; Pan American Goodwill Flight; Claude Monet; Antoni Gaudi; Sagrada Familia;
-  Great Mississippi Flood of 1927; Crossword; Arthur Wynne; Auguste and Louis Lumiere; John Logie Baird; Robert H. Goddard;
-  Gertrude Ederle; Rudolph Valentino; Winnie-the-Pooh; Harry Houdini'
+- 'Wikipedia: Prohibition in the United States; Teapot Dome scandal; Albert B. Fall; Emperor Taisho; Hirohito; United States occupation of Nicaragua;
+  Ty Cobb; Tris Speaker; Pan American Goodwill Flight; Claude Monet; Antoni Gaudi; Sagrada Familia; Great Mississippi Flood of 1927; Crossword;
+  Arthur Wynne; Auguste and Louis Lumiere; John Logie Baird; Robert H. Goddard; Gertrude Ederle; Rudolph Valentino; Winnie-the-Pooh; Harry Houdini'
 scenes:
 - id: cold-open
   montage: true
-  narration: 'Christmas 1926. In New York, poisoned liquor kills more than twenty people, and the newspapers accuse the government
-    itself. In Tokyo, an emperor dies on Christmas morning, and his son begins a reign that will last sixty two years. American
-    sailors land in Nicaragua, two of the greatest names in baseball are accused of fixing a game, and a river in the South
-    is rising. This is what the papers told their readers in the last days of 1926, one hundred years ago.
+  narration: 'Christmas 1926. In New York, poisoned liquor kills more than twenty people, and the newspapers accuse the government itself. In
+    Tokyo, an emperor dies on Christmas morning, and his son begins a reign that will last sixty two years. American sailors land in Nicaragua,
+    two of the greatest names in baseball are accused of fixing a game, and a river in the South is rising. This is what the papers told their
+    readers in the last days of 1926, one hundred years ago.
 
     '
   images:
@@ -104,15 +102,14 @@ scenes:
     date: '1927-01-22'
 - id: christmas
   chapter: I. A Christmas Tree for Fifty Cents
-  narration: 'The Literary Digest of the twenty fifth of December 1926 had Christmas on its cover and Christmas trees in its
-    science pages. Foresters were worried about the young trees cut along the roads every December, and some towns had bought
-    a thousand trees at a time to decorate their streets, only to burn them after the holidays. The magazine''s advice was
-    to plant your own. A good spruce or fir cost between a dollar fifty and five dollars in the South and the Middle West,
-    and a scrub pine from fifty cents to a dollar. A grower who planted five thousand trees to an acre could sell them in
-    five to seven years. The same page showed trees being gathered in German forests for export to England, a symbol, the
-    caption said, of peace and good will, eight years after the war. And from Tokyo came a photograph of children singing
-    carols around a Christmas tree in the Ginza church. The cartoonists did their part too, with Santa Claus, empty pocketbooks,
-    and the same present as last year.
+  narration: 'The Literary Digest of the twenty fifth of December 1926 had Christmas on its cover and Christmas trees in its science pages. Foresters
+    were worried about the young trees cut along the roads every December, and some towns had bought a thousand trees at a time to decorate their
+    streets, only to burn them after the holidays. The magazine''s advice was to plant your own. A good spruce or fir cost between a dollar fifty
+    and five dollars in the South and the Middle West, and a scrub pine from fifty cents to a dollar. A grower who planted five thousand trees
+    to an acre could sell them in five to seven years. The same page showed trees being gathered in German forests for export to England, a symbol,
+    the caption said, of peace and good will, eight years after the war. And from Tokyo came a photograph of children singing carols around a
+    Christmas tree in the Ginza church. The cartoonists did their part too, with Santa Claus, empty pocketbooks, and the same present as last
+    year.
 
     '
   images:
@@ -147,7 +144,16 @@ scenes:
     - 0.28
     - 0.74
     - 0.6
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn84022374:00513683418:1926122201:0853/full/pct:100/0/default.jpg", date: "1926-12-22", paper: "Ellsworth American (Ellsworth, Me.)", page_url: "https://www.loc.gov/resource/sn84022374/1926-12-22/ed-1/?sp=1", crop: [0.0, 0.577, 0.4, 0.877], note: "Local Christmas ads, 22 Dec 1926: 'Merry Christmas' - figs, citron, ribbon candy, pop corn; jewelry"}   # LoC via Chrome
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn84022374:00513683418:1926122201:0853/full/pct:100/0/default.jpg
+    date: '1926-12-22'
+    paper: Ellsworth American (Ellsworth, Me.)
+    page_url: https://www.loc.gov/resource/sn84022374/1926-12-22/ed-1/?sp=1
+    crop:
+    - 0.0
+    - 0.577
+    - 0.4
+    - 0.877
+    note: 'Local Christmas ads, 22 Dec 1926: ''Merry Christmas'' - figs, citron, ribbon candy, pop corn; jewelry'
   - file: web:ia:literary-digest_1926-12-25_91_13-8
     image: https://archive.org/download/literary-digest_1926-12-25_91_13/page/n8.jpg
     page_url: https://archive.org/details/literary-digest_1926-12-25_91_13/page/n8/mode/1up
@@ -162,26 +168,24 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Christmas-trees, The Literary Digest, 25 December 1926
     date: '1926-12-25'
-  - {file: "curid:54849569"}
-  - {file: "curid:161180960"}
-  - {file: "curid:114106095"}
-  - {file: "curid:96072042"}
-  - {file: "curid:54849616"}
+  - file: curid:54849569
+  - file: curid:161180960
+  - file: curid:114106095
+  - file: curid:96072042
+  - file: curid:54849616
 - id: poison
   chapter: II. Poison Christmas
-  narration: 'But for many families, Christmas 1926 ended in tragedy. The sale of alcohol had been banned in the United States
-    for almost seven years. Industrial alcohol, made for factories, was still legal, but by law it had to be denatured: mixed
-    with chemicals, among them wood alcohol, to make it undrinkable. Bootleggers stole millions of gallons of it, tried to
-    clean it, and sold it as whisky and gin. Over the Christmas holidays in New York, people began to die. Two days after
-    Christmas, the New York American ran the headline: Poison Christmas liquor kills eleven. By the twenty seventh of December,
-    the known death toll in the city had reached twenty three. The papers were furious, and not only with the bootleggers.
-    The government, they said, knew that its alcohol would be drunk. The Chicago Tribune wrote that no government would put
-    rat poison on a cheese sandwich to catch a mail robber. The New York World called it the most loathsome by-product of
-    Prohibition. The drys answered that the government had warned the public, and that anyone who drank bootleg liquor did
-    so at their own risk. And a new formula that came into force on the first of January actually doubled the wood alcohol,
-    from two to four percent. On the thirtieth of December, the Secretary of the Treasury, Andrew Mellon, said that the government
-    did not want to poison its citizens, and was looking for a denaturant that would taste horrible without being deadly.
-    Prohibition lasted until December 1933.
+  narration: 'But for many families, Christmas 1926 ended in tragedy. The sale of alcohol had been banned in the United States for almost seven
+    years. Industrial alcohol, made for factories, was still legal, but by law it had to be denatured: mixed with chemicals, among them wood alcohol,
+    to make it undrinkable. Bootleggers stole millions of gallons of it, tried to clean it, and sold it as whisky and gin. Over the Christmas
+    holidays in New York, people began to die. Two days after Christmas, the New York American ran the headline: Poison Christmas liquor kills
+    eleven. By the twenty seventh of December, the known death toll in the city had reached twenty three. The papers were furious, and not only
+    with the bootleggers. The government, they said, knew that its alcohol would be drunk. The Chicago Tribune wrote that no government would
+    put rat poison on a cheese sandwich to catch a mail robber. The New York World called it the most loathsome by-product of Prohibition. The
+    drys answered that the government had warned the public, and that anyone who drank bootleg liquor did so at their own risk. And a new formula
+    that came into force on the first of January actually doubled the wood alcohol, from two to four percent. On the thirtieth of December, the
+    Secretary of the Treasury, Andrew Mellon, said that the government did not want to poison its citizens, and was looking for a denaturant that
+    would taste horrible without being deadly. Prohibition lasted until December 1933.
 
     '
   images:
@@ -204,13 +208,73 @@ scenes:
     - 0
     - 1
     - 0.2
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926123101:0680/full/pct:100/0/default.jpg", date: "1926-12-31", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-31/ed-1/?sp=1", crop: [0.68, 0.142, 1.0, 0.382], note: "Mellon moves to change denaturant for industrial alcohol; 'To be nasty but not poisonous'"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123101:1071/full/pct:100/0/default.jpg", date: "1926-12-31", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-31/ed-1/?sp=1", crop: [0.68, 0.083, 1.0, 0.323], note: "Wheeler loudly protests elimination of poisons from industrial alcohol"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123001:1053/full/pct:100/0/default.jpg", date: "1926-12-30", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-30/ed-1/?sp=1", crop: [0.008, 0.097, 0.328, 0.337], note: "Mellon forbids using poisons in alcohol just to enforce dry statutes"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122801:0650/full/pct:100/0/default.jpg", date: "1926-12-28", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-28/ed-1/?sp=1", crop: [0.355, 0.111, 0.695, 0.351], note: "Mellon defends denaturing of alcohol in death of imbibers caused by poisoned liquor"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122801:1017/full/pct:100/0/default.jpg", date: "1926-12-28", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-28/ed-1/?sp=1", crop: [0.439, 0.093, 0.759, 0.373], note: "'23 deaths from poisonous booze - this is New York's holiday toll'"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_ellis_ver01:data:sn82015313:00383348961:1926123001:0430/full/pct:100/0/default.jpg", date: "1926-12-30", paper: "The Indianapolis times (Indianapolis [Ind.])", page_url: "https://www.loc.gov/resource/sn82015313/1926-12-30/ed-1/?sp=1", crop: [0.112, 0.483, 0.432, 0.723], note: "U.S. bans poisoned alcohol"}   # LoC via Chrome
-  - {file: "loc:99405169", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c23000/3c23200/3c23257v.jpg", rights: "published before 1929 - public domain", title: "[New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the height of prohibiti", date: "[1921?]", note: "v.jpg checked"}   # LoC via Chrome
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926123101:0680/full/pct:100/0/default.jpg
+    date: '1926-12-31'
+    paper: Daily Kennebec journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-31/ed-1/?sp=1
+    crop:
+    - 0.68
+    - 0.142
+    - 1.0
+    - 0.382
+    note: Mellon moves to change denaturant for industrial alcohol; 'To be nasty but not poisonous'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123101:1071/full/pct:100/0/default.jpg
+    date: '1926-12-31'
+    paper: New Britain herald (New Britain, Conn.)
+    page_url: https://www.loc.gov/resource/sn82014519/1926-12-31/ed-1/?sp=1
+    crop:
+    - 0.68
+    - 0.083
+    - 1.0
+    - 0.323
+    note: Wheeler loudly protests elimination of poisons from industrial alcohol
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926123001:1053/full/pct:100/0/default.jpg
+    date: '1926-12-30'
+    paper: New Britain herald (New Britain, Conn.)
+    page_url: https://www.loc.gov/resource/sn82014519/1926-12-30/ed-1/?sp=1
+    crop:
+    - 0.008
+    - 0.097
+    - 0.328
+    - 0.337
+    note: Mellon forbids using poisons in alcohol just to enforce dry statutes
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122801:0650/full/pct:100/0/default.jpg
+    date: '1926-12-28'
+    paper: Daily Kennebec journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-28/ed-1/?sp=1
+    crop:
+    - 0.355
+    - 0.111
+    - 0.695
+    - 0.351
+    note: Mellon defends denaturing of alcohol in death of imbibers caused by poisoned liquor
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122801:1017/full/pct:100/0/default.jpg
+    date: '1926-12-28'
+    paper: New Britain herald (New Britain, Conn.)
+    page_url: https://www.loc.gov/resource/sn82014519/1926-12-28/ed-1/?sp=1
+    crop:
+    - 0.439
+    - 0.093
+    - 0.759
+    - 0.373
+    note: '''23 deaths from poisonous booze - this is New York''s holiday toll'''
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_ellis_ver01:data:sn82015313:00383348961:1926123001:0430/full/pct:100/0/default.jpg
+    date: '1926-12-30'
+    paper: The Indianapolis times (Indianapolis [Ind.])
+    page_url: https://www.loc.gov/resource/sn82015313/1926-12-30/ed-1/?sp=1
+    crop:
+    - 0.112
+    - 0.483
+    - 0.432
+    - 0.723
+    note: U.S. bans poisoned alcohol
+  - file: loc:99405169
+    image: https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c23000/3c23200/3c23257v.jpg
+    rights: published before 1929 - public domain
+    title: '[New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the
+      height of prohibiti'
+    date: '[1921?]'
+    note: v.jpg checked
   - file: web:ia:literary-digest_1927-01-08_92_2-64
     image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n64.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n64/mode/1up
@@ -248,15 +312,14 @@ scenes:
     date: '1927-01-15'
 - id: teapot
   chapter: III. Acquitted, But Not Vindicated
-  narration: 'The biggest political story of the month was a verdict. Albert Fall, the former Secretary of the Interior, and
-    Edward Doheny, an oil millionaire, had been tried for conspiracy. In 1922, Fall had leased the navy''s oil reserve at
-    Elk Hills in California to Doheny''s company, without competitive bidding. Not long before, Doheny had sent Fall one hundred
-    thousand dollars in cash, carried by his son in a little black bag. Doheny said it was a loan to an old friend. On the
-    sixteenth of December 1926, a jury in Washington found both men not guilty. The Digest summed up the reaction of the press
-    in four words: acquitted, but not vindicated. A former Secretary of the Navy said the real thing he wanted to say would
-    have to be printed on asbestos. The story was not over. In 1929, Albert Fall was convicted of accepting a bribe, and became
-    the first member of a president''s cabinet to go to prison for crimes committed in office. A year later, Edward Doheny
-    was acquitted of giving the very same bribe.
+  narration: 'The biggest political story of the month was a verdict. Albert Fall, the former Secretary of the Interior, and Edward Doheny, an
+    oil millionaire, had been tried for conspiracy. In 1922, Fall had leased the navy''s oil reserve at Elk Hills in California to Doheny''s company,
+    without competitive bidding. Not long before, Doheny had sent Fall one hundred thousand dollars in cash, carried by his son in a little black
+    bag. Doheny said it was a loan to an old friend. On the sixteenth of December 1926, a jury in Washington found both men not guilty. The Digest
+    summed up the reaction of the press in four words: acquitted, but not vindicated. A former Secretary of the Navy said the real thing he wanted
+    to say would have to be printed on asbestos. The story was not over. In 1929, Albert Fall was convicted of accepting a bribe, and became the
+    first member of a president''s cabinet to go to prison for crimes committed in office. A year later, Edward Doheny was acquitted of giving
+    the very same bribe.
 
     '
   candidates:
@@ -290,24 +353,33 @@ scenes:
     - 0.35
     - 0.72
     - 0.75
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121701:0530/full/pct:100/0/default.jpg", date: "1926-12-17", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-17/ed-1/?sp=1", crop: [0.56, 0.056, 0.98, 0.316], note: "'Adverse comment voiced over jury verdict - Fall and Doheny not guilty of conspiracy to defraud U.S. Govt'"}   # LoC via Chrome
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926121701:0530/full/pct:100/0/default.jpg
+    date: '1926-12-17'
+    paper: Daily Kennebec journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-17/ed-1/?sp=1
+    crop:
+    - 0.56
+    - 0.056
+    - 0.98
+    - 0.316
+    note: '''Adverse comment voiced over jury verdict - Fall and Doheny not guilty of conspiracy to defraud U.S. Govt'''
   - file: curid:67509977
   - file: curid:7969610
   - file: curid:66434622
   - file: curid:130862881
   - file: curid:67668193
   - file: curid:67824382
+  - file: curid:67509953
+  - file: curid:66434608
 - id: mikado
   chapter: IV. The Last of the Old Mikados
-  narration: 'On Christmas Day 1926, early in the morning, the Emperor Yoshihito of Japan died, at forty seven. He had been
-    ill for years, and since 1921 his eldest son, Hirohito, had ruled as regent. The Digest called Yoshihito the last of the
-    Mikados of his kind, and described his son as a man of the modern type, who played tennis and golf and had toured the
-    world. Hirohito became the one hundred and twenty fourth emperor of Japan. His reign was given the name Showa, which means
-    enlightened peace. Readers learned the customs of the court: a year of mourning, the coffin lying in state beside the
-    sword, the mirror and the jewel, the three sacred treasures, and a funeral procession lit by hundreds of torches. Three
-    days after Christmas, the new emperor''s brother, Prince Chichibu, arrived in New York on his way home from England. The
-    Showa era would last sixty two years, until 1989, and it would include the war in the Pacific. No one could see that in
-    December 1926.
+  narration: 'On Christmas Day 1926, early in the morning, the Emperor Yoshihito of Japan died, at forty seven. He had been ill for years, and
+    since 1921 his eldest son, Hirohito, had ruled as regent. The Digest called Yoshihito the last of the Mikados of his kind, and described his
+    son as a man of the modern type, who played tennis and golf and had toured the world. Hirohito became the one hundred and twenty fourth emperor
+    of Japan. His reign was given the name Showa, which means enlightened peace. Readers learned the customs of the court: a year of mourning,
+    the coffin lying in state beside the sword, the mirror and the jewel, the three sacred treasures, and a funeral procession lit by hundreds
+    of torches. Three days after Christmas, the new emperor''s brother, Prince Chichibu, arrived in New York on his way home from England. The
+    Showa era would last sixty two years, until 1989, and it would include the war in the Pacific. No one could see that in December 1926.
 
     '
   candidates:
@@ -366,8 +438,26 @@ scenes:
     - 0.25
     - 1
     - 0.62
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122501:0626/full/pct:100/0/default.jpg", date: "1926-12-25", paper: "Daily Kennebec journal (Augusta, Me.)", page_url: "https://www.loc.gov/resource/sn82014248/1926-12-25/ed-1/?sp=1", crop: [0.58, 0.092, 0.94, 0.332], note: "'Japanese Emperor dies on Christmas morn; eldest son succeeds to throne'"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122401:0977/full/pct:100/0/default.jpg", date: "1926-12-24", paper: "New Britain herald (New Britain, Conn.)", page_url: "https://www.loc.gov/resource/sn82014519/1926-12-24/ed-1/?sp=1", crop: [0.543, 0.246, 0.863, 0.486], note: "'Prince now is ruler' - Crown Prince Hirohito becomes Japan's 124th emperor"}   # LoC via Chrome
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_iceboro_ver01:data:sn82014248:00513683406:1926122501:0626/full/pct:100/0/default.jpg
+    date: '1926-12-25'
+    paper: Daily Kennebec journal (Augusta, Me.)
+    page_url: https://www.loc.gov/resource/sn82014248/1926-12-25/ed-1/?sp=1
+    crop:
+    - 0.58
+    - 0.092
+    - 0.94
+    - 0.332
+    note: '''Japanese Emperor dies on Christmas morn; eldest son succeeds to throne'''
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219731:1926122401:0977/full/pct:100/0/default.jpg
+    date: '1926-12-24'
+    paper: New Britain herald (New Britain, Conn.)
+    page_url: https://www.loc.gov/resource/sn82014519/1926-12-24/ed-1/?sp=1
+    crop:
+    - 0.543
+    - 0.246
+    - 0.863
+    - 0.486
+    note: '''Prince now is ruler'' - Crown Prince Hirohito becomes Japan''s 124th emperor'
   - file: curid:118770209
   - file: curid:46517382
   - file: curid:15405569
@@ -377,15 +467,13 @@ scenes:
   - file: curid:67414307
 - id: nicaragua
   chapter: V. A Country With Two Presidents
-  narration: 'In Central America, Nicaragua had two presidents. Adolfo Diaz, recognized by Washington, governed from Managua.
-    On the Caribbean coast, the Liberal Juan Bautista Sacasa had declared himself president, and Mexico supported him. On
-    the twenty third of December, the State Department announced that American sailors had landed at Rio Grande Bar to protect
-    American lives and property. The next day, someone tried to assassinate President Diaz; the driver of his carriage was
-    mortally wounded. On Christmas Day, the American admiral at Puerto Cabezas declared the town a neutral zone and ordered
-    Sacasa and his troops to disarm or leave. Not everyone in Washington approved. Senator William Borah, the chairman of
-    the Foreign Relations Committee, warned of an attempt to drag the country into a shameless, cowardly little war with Mexico.
-    American marines would stay in Nicaragua until 1933, fighting a rebel general, Augusto Sandino, who refused to lay down
-    his arms.
+  narration: 'In Central America, Nicaragua had two presidents. Adolfo Diaz, recognized by Washington, governed from Managua. On the Caribbean
+    coast, the Liberal Juan Bautista Sacasa had declared himself president, and Mexico supported him. On the twenty third of December, the State
+    Department announced that American sailors had landed at Rio Grande Bar to protect American lives and property. The next day, someone tried
+    to assassinate President Diaz; the driver of his carriage was mortally wounded. On Christmas Day, the American admiral at Puerto Cabezas declared
+    the town a neutral zone and ordered Sacasa and his troops to disarm or leave. Not everyone in Washington approved. Senator William Borah,
+    the chairman of the Foreign Relations Committee, warned of an attempt to drag the country into a shameless, cowardly little war with Mexico.
+    American marines would stay in Nicaragua until 1933, fighting a rebel general, Augusto Sandino, who refused to lay down his arms.
 
     '
   candidates:
@@ -425,8 +513,26 @@ scenes:
     - 0.1
     - 1
     - 0.5
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kiwi_ver03:data:sn86071063:00529041287:1926122701:1033/full/pct:100/0/default.jpg", date: "1926-12-27", paper: "The Union daily times (Union, S.C.)", page_url: "https://www.loc.gov/resource/sn86071063/1926-12-27/ed-1/?sp=1", crop: [0.364, 0.161, 0.684, 0.401], note: "'No trouble over landing in Nicaragua' (next column: 'Poison liquor takes toll of drinkers')"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342109:1926122701:0791/full/pct:100/0/default.jpg", date: "1926-12-27", paper: "The daily Alaska empire (Juneau, Alaska)", page_url: "https://www.loc.gov/resource/sn83045499/1926-12-27/ed-1/?sp=1", crop: [0.189, 0.551, 0.509, 0.791], note: "'Landing of U.S. Marines is resented' (Sacasa envoy Vaca)"}   # LoC via Chrome
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kiwi_ver03:data:sn86071063:00529041287:1926122701:1033/full/pct:100/0/default.jpg
+    date: '1926-12-27'
+    paper: The Union daily times (Union, S.C.)
+    page_url: https://www.loc.gov/resource/sn86071063/1926-12-27/ed-1/?sp=1
+    crop:
+    - 0.364
+    - 0.161
+    - 0.684
+    - 0.401
+    note: '''No trouble over landing in Nicaragua'' (next column: ''Poison liquor takes toll of drinkers'')'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342109:1926122701:0791/full/pct:100/0/default.jpg
+    date: '1926-12-27'
+    paper: The daily Alaska empire (Juneau, Alaska)
+    page_url: https://www.loc.gov/resource/sn83045499/1926-12-27/ed-1/?sp=1
+    crop:
+    - 0.189
+    - 0.551
+    - 0.509
+    - 0.791
+    note: '''Landing of U.S. Marines is resented'' (Sacasa envoy Vaca)'
   - file: web:ia:literary-digest_1927-01-08_92_2-0
     image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n0.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n0/mode/1up
@@ -462,13 +568,12 @@ scenes:
   - file: curid:15984328
 - id: baseball
   chapter: VI. The Georgia Peach Accused
-  narration: 'On the twenty first of December, the baseball commissioner, Judge Kenesaw Mountain Landis, made public a scandal.
-    Ty Cobb and Tris Speaker, two of the greatest players in the history of the game, were accused of fixing a match between
-    Detroit and Cleveland, played on the twenty fifth of September 1919. The charge came from a former pitcher, Dutch Leonard,
-    who produced letters about a bet on the game. Both men had quietly left their clubs a few weeks earlier, and now the reason
-    came out. They denied everything. Leonard refused to come and testify, and in January 1927 Landis cleared them both. Cobb
-    went on to play for the Philadelphia Athletics, and Speaker for Washington. When the Baseball Hall of Fame held its first
-    election in 1936, Ty Cobb received more votes than anyone else, more even than Babe Ruth.
+  narration: 'On the twenty first of December, the baseball commissioner, Judge Kenesaw Mountain Landis, made public a scandal. Ty Cobb and Tris
+    Speaker, two of the greatest players in the history of the game, were accused of fixing a match between Detroit and Cleveland, played on the
+    twenty fifth of September 1919. The charge came from a former pitcher, Dutch Leonard, who produced letters about a bet on the game. Both men
+    had quietly left their clubs a few weeks earlier, and now the reason came out. They denied everything. Leonard refused to come and testify,
+    and in January 1927 Landis cleared them both. Cobb went on to play for the Philadelphia Athletics, and Speaker for Washington. When the Baseball
+    Hall of Fame held its first election in 1936, Ty Cobb received more votes than anyone else, more even than Babe Ruth.
 
     '
   candidates:
@@ -489,29 +594,90 @@ scenes:
     - 0.68
     - 0.65
     - 0.86
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_arguingmatch_ver02:data:sn95060744:00383341930:1926122201:0717/full/pct:100/0/default.jpg", date: "1926-12-22", paper: "Winslow daily mail (Winslow, Navajo County, Ariz.)", page_url: "https://www.loc.gov/resource/sn95060744/1926-12-22/ed-1/?sp=1", crop: [0.034, 0.244, 0.354, 0.484], note: "'Speaker named with Ty Cobb in Landis charges' - accused of betting and 'throwing' a game"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659204:1926122101:0170/full/pct:100/0/default.jpg", date: "1926-12-21", paper: "Evening star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1926-12-21/ed-1/?sp=1", crop: [0.101, 0.245, 0.421, 0.485], note: "'Cobb and Speaker linked in plot to \"fix\" game on bet' - said to have conspired with Leonard and Wood in crucial 1919 contest"}   # LoC via Chrome
-  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:gu:batch_gu_grouch_ver01:data:2022239700:00517010406:1926122101:0191/full/pct:100/0/default.jpg", date: "1926-12-21", paper: "The Cordele dispatch (Cordele, Georgia)", page_url: "https://www.loc.gov/resource/2022239700/1926-12-21/ed-1/?sp=1", crop: [0.11, 0.265, 0.43, 0.505], note: "'Cobb and Speaker mentioned in game probe' - out of reach in latest charges"}   # LoC via Chrome
-  - {file: "loc:2014693540", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/13500/13533v.jpg", rights: "Bain News Service - no known restrictions", title: "[Ty Cobb, Detroit AL (baseball)]", date: "[1913]", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2014704737", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/24500/24555v.jpg", rights: "Bain News Service - no known restrictions", title: "[Ty Cobb, Detroit AL (baseball)]", date: "[1917]", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2016837576", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/11300/11306v.jpg", rights: "National Photo Co. - no known restrictions", title: "Ty Cobb celebration, 5/10/24", date: "[19]24 May 10.", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2016838224", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/11900/11955v.jpg", rights: "National Photo Co. - no known restrictions", title: "Ty Cobb safe at third after making a triple, 8/16/24", date: "[19]24 August 16.", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2016840511", image: "https://tile.loc.gov/storage-services/service/pnp/npcc/14200/14247v.jpg", rights: "National Photo Co. - no known restrictions", title: "Johnson & Cobb, 8/4/25", date: "[19]25 August 4.", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:91784562", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c03000/3c03700/3c03759v.jpg", rights: "published before 1929 - public domain", title: "Three base ball stars here for the World Series. L. to R: George Sisler, Babe Ruth and Ty Cobb", date: "1924 Oct. 4.", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2014689854", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/09800/09869v.jpg", rights: "Bain News Service - no known restrictions", title: "[Ty Cobb & Christy Mathewson, New York, NL during World Series (baseball)]", date: "[1911]", note: "v.jpg checked"}   # LoC via Chrome
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_arguingmatch_ver02:data:sn95060744:00383341930:1926122201:0717/full/pct:100/0/default.jpg
+    date: '1926-12-22'
+    paper: Winslow daily mail (Winslow, Navajo County, Ariz.)
+    page_url: https://www.loc.gov/resource/sn95060744/1926-12-22/ed-1/?sp=1
+    crop:
+    - 0.034
+    - 0.244
+    - 0.354
+    - 0.484
+    note: '''Speaker named with Ty Cobb in Landis charges'' - accused of betting and ''throwing'' a game'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659204:1926122101:0170/full/pct:100/0/default.jpg
+    date: '1926-12-21'
+    paper: Evening star (Washington, D.C.)
+    page_url: https://www.loc.gov/resource/sn83045462/1926-12-21/ed-1/?sp=1
+    crop:
+    - 0.101
+    - 0.245
+    - 0.421
+    - 0.485
+    note: '''Cobb and Speaker linked in plot to "fix" game on bet'' - said to have conspired with Leonard and Wood in crucial 1919 contest'
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:gu:batch_gu_grouch_ver01:data:2022239700:00517010406:1926122101:0191/full/pct:100/0/default.jpg
+    date: '1926-12-21'
+    paper: The Cordele dispatch (Cordele, Georgia)
+    page_url: https://www.loc.gov/resource/2022239700/1926-12-21/ed-1/?sp=1
+    crop:
+    - 0.11
+    - 0.265
+    - 0.43
+    - 0.505
+    note: '''Cobb and Speaker mentioned in game probe'' - out of reach in latest charges'
+  - file: loc:2014693540
+    image: https://tile.loc.gov/storage-services/service/pnp/ggbain/13500/13533v.jpg
+    rights: Bain News Service - no known restrictions
+    title: '[Ty Cobb, Detroit AL (baseball)]'
+    date: '[1913]'
+    note: v.jpg checked
+  - file: loc:2014704737
+    image: https://tile.loc.gov/storage-services/service/pnp/ggbain/24500/24555v.jpg
+    rights: Bain News Service - no known restrictions
+    title: '[Ty Cobb, Detroit AL (baseball)]'
+    date: '[1917]'
+    note: v.jpg checked
+  - file: loc:2016837576
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/11300/11306v.jpg
+    rights: National Photo Co. - no known restrictions
+    title: Ty Cobb celebration, 5/10/24
+    date: '[19]24 May 10.'
+    note: v.jpg checked
+  - file: loc:2016838224
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/11900/11955v.jpg
+    rights: National Photo Co. - no known restrictions
+    title: Ty Cobb safe at third after making a triple, 8/16/24
+    date: '[19]24 August 16.'
+    note: v.jpg checked
+  - file: loc:2016840511
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/14200/14247v.jpg
+    rights: National Photo Co. - no known restrictions
+    title: Johnson & Cobb, 8/4/25
+    date: '[19]25 August 4.'
+    note: v.jpg checked
+  - file: loc:91784562
+    image: https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c03000/3c03700/3c03759v.jpg
+    rights: published before 1929 - public domain
+    title: 'Three base ball stars here for the World Series. L. to R: George Sisler, Babe Ruth and Ty Cobb'
+    date: 1924 Oct. 4.
+    note: v.jpg checked
+  - file: loc:2014689854
+    image: https://tile.loc.gov/storage-services/service/pnp/ggbain/09800/09869v.jpg
+    rights: Bain News Service - no known restrictions
+    title: '[Ty Cobb & Christy Mathewson, New York, NL during World Series (baseball)]'
+    date: '[1911]'
+    note: v.jpg checked
   - file: curid:149080337
   - file: curid:67527976
   - file: curid:67528050
   - file: curid:117240458
 - id: flyers
   chapter: VII. Twenty Thousand Miles
-  narration: 'On the same day, five army planes took off from San Antonio, Texas, on a goodwill flight around the whole of
-    South America, twenty thousand miles. They were amphibians, open cockpit biplanes that could land on water. By the twenty
-    third of December, one of the crews, Captain Ira Eaker and Lieutenant Muir Fairchild, had reached Vera Cruz, and on the
-    twenty seventh the flyers were received by the President of Mexico. The flight took more than four months. Over Buenos
-    Aires, two of the planes collided in the air, and two of the pilots were killed. When the survivors landed in Washington
-    in May 1927, President Coolidge presented them with a new medal, the first Distinguished Flying Crosses ever awarded.
-    Ira Eaker would later command the American Eighth Air Force in the Second World War.
+  narration: 'On the same day, five army planes took off from San Antonio, Texas, on a goodwill flight around the whole of South America, twenty
+    thousand miles. They were amphibians, open cockpit biplanes that could land on water. By the twenty third of December, one of the crews, Captain
+    Ira Eaker and Lieutenant Muir Fairchild, had reached Vera Cruz, and on the twenty seventh the flyers were received by the President of Mexico.
+    The flight took more than four months. Over Buenos Aires, two of the planes collided in the air, and two of the pilots were killed. When the
+    survivors landed in Washington in May 1927, President Coolidge presented them with a new medal, the first Distinguished Flying Crosses ever
+    awarded. Ira Eaker would later command the American Eighth Air Force in the Second World War.
 
     '
   candidates:
@@ -540,13 +706,12 @@ scenes:
   - file: curid:28432085
 - id: monet
   chapter: VIII. The King of the Impressionists
-  narration: 'The arts pages of the new year''s issue said goodbye to Claude Monet, who had died at Giverny on the fifth of
-    December, at the age of eighty six. The Digest pointed out a moral: the painter had led a movement that was once reviled,
-    and he had starved for his ideas, and now he was called old fashioned by the young. Americans, the magazine said proudly,
-    had been among the first to buy the Impressionists. Not everything in the tributes was true. One newspaper told its readers
-    that Monet had been a soldier until he was middle aged. In fact, he had served about a year in Algeria, in his early twenties.
-    His last great work, the huge panels of water lilies he gave to France, was installed in the Orangerie in Paris and opened
-    to the public in May 1927.
+  narration: 'The arts pages of the new year''s issue said goodbye to Claude Monet, who had died at Giverny on the fifth of December, at the age
+    of eighty six. The Digest pointed out a moral: the painter had led a movement that was once reviled, and he had starved for his ideas, and
+    now he was called old fashioned by the young. Americans, the magazine said proudly, had been among the first to buy the Impressionists. Not
+    everything in the tributes was true. One newspaper told its readers that Monet had been a soldier until he was middle aged. In fact, he had
+    served about a year in Algeria, in his early twenties. His last great work, the huge panels of water lilies he gave to France, was installed
+    in the Orangerie in Paris and opened to the public in May 1927.
 
     '
   candidates:
@@ -573,22 +738,36 @@ scenes:
     - 0.05
     - 1
     - 0.35
-  - {file: "loc:2016799116", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25900/4a25950v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Water lilies", date: "c1908.", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2016816580", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25900/4a25949v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Waterloo bridge", date: "c[between 1900 and 1912]", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2016817093", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a26000/4a26200/4a26202v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Charing Cross Bridge", date: "c[between 1900 and 1912]", note: "v.jpg checked"}   # LoC via Chrome
+  - file: loc:2016799116
+    image: https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25900/4a25950v.jpg
+    rights: Detroit Publishing - no known restrictions
+    title: Water lilies
+    date: c1908.
+    note: v.jpg checked
+  - file: loc:2016816580
+    image: https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25900/4a25949v.jpg
+    rights: Detroit Publishing - no known restrictions
+    title: Waterloo bridge
+    date: c[between 1900 and 1912]
+    note: v.jpg checked
+  - file: loc:2016817093
+    image: https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a26000/4a26200/4a26202v.jpg
+    rights: Detroit Publishing - no known restrictions
+    title: Charing Cross Bridge
+    date: c[between 1900 and 1912]
+    note: v.jpg checked
   - file: curid:145317805
   - file: curid:75999624
   - file: curid:45590231
   - file: curid:80406864
 - id: gaudi
   chapter: IX. The World's Most Fantastic City
-  narration: 'The same issues looked at Barcelona, which the Digest called the world''s most fantastic city, because of the
-    work of one architect. The photographs showed a corner apartment house that seemed to move like the sea, turrets like
-    toadstools in the Park Guell, and the unfinished towers of a great church, the Sagrada Familia. Its architect, Antoni
-    Gaudi, had died that summer. On the seventh of June 1926, he was hit by a tram. He was so poorly dressed that at first
-    he was taken for a beggar, and he died three days later. Only one of the church''s towers had been completed. The Sagrada
-    Familia is still being built, and its builders planned to complete its tallest tower in 2026, one hundred years after
-    Gaudi''s death.
+  narration: 'The same issues looked at Barcelona, which the Digest called the world''s most fantastic city, because of the work of one architect.
+    The photographs showed a corner apartment house that seemed to move like the sea, turrets like toadstools in the Park Guell, and the unfinished
+    towers of a great church, the Sagrada Familia. Its architect, Antoni Gaudi, had died that summer. On the seventh of June 1926, he was hit
+    by a tram. He was so poorly dressed that at first he was taken for a beggar, and he died three days later. Only one of the church''s towers
+    had been completed. The Sagrada Familia is still being built, and its builders planned to complete its tallest tower in 2026, one hundred
+    years after Gaudi''s death.
 
     '
   candidates:
@@ -642,15 +821,14 @@ scenes:
     - 0.95
   - file: curid:12114775
   - file: curid:946994
-  - {file: "curid:114328430"}
+  - file: curid:114328430
 - id: river
   chapter: X. When the Father of Waters Spills Over
-  narration: 'The Digest of the twenty fifth of December also explained how Americans fought floods on the Mississippi, the
-    Father of Waters. Engineers raised the levees, the earth walls along its banks, and in high water whole crews worked under
-    army discipline to stop the leaks with sandbags and barges. Two days after Christmas came news of floods in the lowlands
-    of Kentucky, Tennessee, Arkansas, Mississippi and Alabama, with six dead. It was a warning. In the spring of 1927, the
-    river broke through the levees in well over a hundred places. It became the most destructive river flood in American history,
-    and it drove hundreds of thousands of people from their homes.
+  narration: 'The Digest of the twenty fifth of December also explained how Americans fought floods on the Mississippi, the Father of Waters.
+    Engineers raised the levees, the earth walls along its banks, and in high water whole crews worked under army discipline to stop the leaks
+    with sandbags and barges. Two days after Christmas came news of floods in the lowlands of Kentucky, Tennessee, Arkansas, Mississippi and Alabama,
+    with six dead. It was a warning. In the spring of 1927, the river broke through the levees in well over a hundred places. It became the most
+    destructive river flood in American history, and it drove hundreds of thousands of people from their homes.
 
     '
   candidates:
@@ -686,14 +864,13 @@ scenes:
   - file: curid:1506342
 - id: science
   chapter: XI. A Machine That Writes the Story of Your Heart
-  narration: 'In science, the Digest reported on the inventions of the Bell Telephone Laboratories. One photograph showed
-    a Harvard doctor, Richard Cabot, using an electrical stethoscope connected to a recorder, a machine that writes the story
-    of your heart. Another device, the audiometer, could test the hearing of a whole classroom at once: the children listened
-    to a phonograph through telephone receivers and wrote down what they heard. Many children who seemed dull, the engineers
-    said, simply could not hear their teacher. And there was a hint of something bigger. Every weekend for months, the engineers
-    had been holding experimental telephone conversations between New York and London, by radio. Another article compared
-    the efficiency of lamps. Of the energy in the coal burned at a power station, only about half of one percent came out
-    of an electric bulb as light. A firefly, the scientists said, gives out nothing but visible light.
+  narration: 'In science, the Digest reported on the inventions of the Bell Telephone Laboratories. One photograph showed a Harvard doctor, Richard
+    Cabot, using an electrical stethoscope connected to a recorder, a machine that writes the story of your heart. Another device, the audiometer,
+    could test the hearing of a whole classroom at once: the children listened to a phonograph through telephone receivers and wrote down what
+    they heard. Many children who seemed dull, the engineers said, simply could not hear their teacher. And there was a hint of something bigger.
+    Every weekend for months, the engineers had been holding experimental telephone conversations between New York and London, by radio. Another
+    article compared the efficiency of lamps. Of the energy in the coal burned at a power station, only about half of one percent came out of
+    an electric bulb as light. A firefly, the scientists said, gives out nothing but visible light.
 
     '
   images:
@@ -742,13 +919,97 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Science and Invention, The Literary Digest, 1 January 1927
     date: '1927-01-01'
+  - file: web:ia:literary-digest_1927-01-01_92_1-36a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n36.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n36/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Fig. 1, model of Bell's first telephone (Improvements in the telephone), The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.0
+    - 0.18
+    - 0.32
+    - 0.39
+  - file: web:ia:literary-digest_1927-01-01_92_1-36b
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n36.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n36/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Fig. 13, listening for boring worms with the electrical stethoscope, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.32
+    - 0.6
+    - 0.62
+    - 0.94
+  - file: web:ia:literary-digest_1927-01-01_92_1-41a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n41.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n41/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Fig. 15 (A), midget receiver and transmitter, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.36
+    - 0.19
+    - 0.67
+    - 0.45
+  - file: web:ia:literary-digest_1927-01-01_92_1-41b
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n41.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n41/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Fig. 15 (B), a conference over the lunch table using the audiphone, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.36
+    - 0.62
+    - 0.67
+    - 0.9
+  - file: web:ia:literary-digest_1927-01-01_92_1-15a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n15.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n15/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Luminous bacteria in a flask (The smallest lamps in the world), The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.05
+    - 0.2
+    - 0.52
+    - 0.66
+  - file: web:ia:literary-digest_1927-01-01_92_1-16a
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n16.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n16/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Photoblepharon, a luminous fish of the Banda Islands, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.25
+    - 0.12
+    - 0.68
+    - 0.35
+  - file: web:ia:literary-digest_1927-01-01_92_1-16b
+    image: https://archive.org/download/literary-digest_1927-01-01_92_1/page/n16.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-01_92_1/page/n16/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Section of the luminous organ of a fish, The Literary Digest, 1 January 1927
+    date: '1927-01-01'
+    crop:
+    - 0.05
+    - 0.73
+    - 0.95
+    - 0.97
 - id: crossword
   chapter: XII. Fun
-  narration: 'Some December anniversaries were still young in 1926. On the twenty first of December 1913, the New York World
-    printed a new puzzle in its Sunday supplement, Fun. Its author, Arthur Wynne, an editor born in Liverpool, called it a
-    word cross. It was shaped like a diamond, and the first clue was: what bargain hunters enjoy. Within ten years the crossword
-    had become a craze. In 1924 a young publishing house, Simon and Schuster, began with a book of crosswords, and it was
-    a best seller. The New York Times called the fashion a sinful waste of time, and only printed its own crossword in 1942.
+  narration: 'Some December anniversaries were still young in 1926. On the twenty first of December 1913, the New York World printed a new puzzle
+    in its Sunday supplement, Fun. Its author, Arthur Wynne, an editor born in Liverpool, called it a word cross. It was shaped like a diamond,
+    and the first clue was: what bargain hunters enjoy. Within ten years the crossword had become a craze. In 1924 a young publishing house, Simon
+    and Schuster, began with a book of crosswords, and it was a best seller. The New York Times called the fashion a sinful waste of time, and
+    only printed its own crossword in 1942.
 
     '
   candidates:
@@ -756,20 +1017,37 @@ scenes:
   - crossword craze 1924
   - Arthur Wynne crossword
   images:
-  - {file: "web:ia:crosswordpuzzleb00unse-0", image: "https://archive.org/download/crosswordpuzzleb00unse/page/n0.jpg", page_url: "https://archive.org/details/crosswordpuzzleb00unse/page/n0/mode/1up", rights: "Public domain (published 1924, US)", credit: "Internet Archive", title: "The Cross Word Puzzle Book, first series, Simon and Schuster, 1924", date: "1924"}
-  - {file: "curid:157144146"}
-  - {file: "curid:76295323"}
-  - {file: "loc:2016894037", image: "https://tile.loc.gov/storage-services/service/pnp/hec/44700/44791v.jpg", rights: "Harris & Ewing - no known restrictions", title: "Old age versus the cross word puzzle. They don't come too hard for Ambrose Hin[...] D.C., who just celebrated his one hundredth [...] \"Bring on the ha", date: "[1925 January or February]", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "loc:2016887601", image: "https://tile.loc.gov/storage-services/service/pnp/hec/32600/32654v.jpg", rights: "Harris & Ewing - no known restrictions", title: "[Harry Kahne, mental marvel and daredevil from Keiths Theatre, amuses the cross word puzzle fans as he works a puzzle backwards, while being hung from", date: "[1925 January 18 (date published)]", note: "v.jpg checked"}   # LoC via Chrome
-  - {file: "curid:114229359"}
+  - file: web:ia:crosswordpuzzleb00unse-0
+    image: https://archive.org/download/crosswordpuzzleb00unse/page/n0.jpg
+    page_url: https://archive.org/details/crosswordpuzzleb00unse/page/n0/mode/1up
+    rights: Public domain (published 1924, US)
+    credit: Internet Archive
+    title: The Cross Word Puzzle Book, first series, Simon and Schuster, 1924
+    date: '1924'
+  - file: curid:157144146
+  - file: curid:76295323
+  - file: loc:2016894037
+    image: https://tile.loc.gov/storage-services/service/pnp/hec/44700/44791v.jpg
+    rights: Harris & Ewing - no known restrictions
+    title: Old age versus the cross word puzzle. They don't come too hard for Ambrose Hin[...] D.C., who just celebrated his one hundredth [...]
+      "Bring on the ha
+    date: '[1925 January or February]'
+    note: v.jpg checked
+  - file: loc:2016887601
+    image: https://tile.loc.gov/storage-services/service/pnp/hec/32600/32654v.jpg
+    rights: Harris & Ewing - no known restrictions
+    title: '[Harry Kahne, mental marvel and daredevil from Keiths Theatre, amuses the cross word puzzle fans as he works a puzzle backwards, while
+      being hung from'
+    date: '[1925 January 18 (date published)]'
+    note: v.jpg checked
+  - file: curid:114229359
 - id: cinema
   chapter: XIII. Ten Films for One Franc
-  narration: 'And on the twenty eighth of December 1895, in Paris, in a basement room of the Grand Cafe on the Boulevard des
-    Capucines, the brothers Auguste and Louis Lumiere showed moving pictures to a paying audience for the first time. Thirty
-    three people paid one franc each. They saw ten short films, each less than a minute long, beginning with the workers leaving
-    the Lumiere factory in Lyon. There is a famous story that audiences ran from the screen when they saw a train coming towards
-    them. That film was not shown on the first night, and the story is probably a legend. But within a few weeks there were
-    queues in the street.
+  narration: 'And on the twenty eighth of December 1895, in Paris, in a basement room of the Grand Cafe on the Boulevard des Capucines, the brothers
+    Auguste and Louis Lumiere showed moving pictures to a paying audience for the first time. Thirty three people paid one franc each. They saw
+    ten short films, each less than a minute long, beginning with the workers leaving the Lumiere factory in Lyon. There is a famous story that
+    audiences ran from the screen when they saw a train coming towards them. That film was not shown on the first night, and the story is probably
+    a legend. But within a few weeks there were queues in the street.
 
     '
   candidates:
@@ -782,15 +1060,16 @@ scenes:
   - file: curid:157548767
   - file: curid:45600855
   - file: curid:17980
+  - file: curid:154706335
+  - file: curid:147722140
 - id: year
   chapter: XIV. The Year That Was
-  narration: 'So what kind of year was 1926? In January, in a room in Soho in London, John Logie Baird showed moving pictures
-    by television to members of the Royal Institution. In March, in a snowy field in Massachusetts, Robert Goddard launched
-    the first rocket powered by liquid fuel. It flew for two and a half seconds. In August, Gertrude Ederle became the first
-    woman to swim the English Channel, two hours faster than any man before her, and the actor Rudolph Valentino died at thirty
-    one, and crowds filled the streets of New York for his funeral. In October, a bear of very little brain appeared in a
-    book called Winnie the Pooh. And on Halloween, Harry Houdini died in Detroit of a burst appendix, a few days after a student
-    had punched him in the stomach. His story is told in another episode on this channel.
+  narration: 'So what kind of year was 1926? In January, in a room in Soho in London, John Logie Baird showed moving pictures by television to
+    members of the Royal Institution. In March, in a snowy field in Massachusetts, Robert Goddard launched the first rocket powered by liquid
+    fuel. It flew for two and a half seconds. In August, Gertrude Ederle became the first woman to swim the English Channel, two hours faster
+    than any man before her, and the actor Rudolph Valentino died at thirty one, and crowds filled the streets of New York for his funeral. In
+    October, a bear of very little brain appeared in a book called Winnie the Pooh. And on Halloween, Harry Houdini died in Detroit of a burst
+    appendix, a few days after a student had punched him in the stomach. His story is told in another episode on this channel.
 
     '
   candidates:
@@ -812,10 +1091,10 @@ scenes:
     count: 1
 - id: ads
   chapter: XV. What Money Could Buy
-  narration: 'And what were people buying? A New York paper cost three cents. Chevrolet promised quality at low cost. Chrysler
-    explained that the numbers in the names of its cars meant miles per hour: the Imperial Eighty could do eighty. An electric
-    range promised that the same wires that lit your home would do all your cooking. And an ointment for colds advertised
-    itself, very reasonably, with the words: don''t neglect a cold.
+  narration: 'And what were people buying? A New York paper cost three cents. Chevrolet promised quality at low cost. Chrysler explained that
+    the numbers in the names of its cars meant miles per hour: the Imperial Eighty could do eighty. An electric range promised that the same wires
+    that lit your home would do all your cooking. And an ointment for colds advertised itself, very reasonably, with the words: don''t neglect
+    a cold.
 
     '
   images:
@@ -875,9 +1154,8 @@ scenes:
     - 1.0
 - id: closing
   chapter: Next Time
-  narration: 'Next time: the first days of 1927. A telephone call across the Atlantic that anyone could make, if they could
-    pay for it. If you enjoyed this look through the old newspapers, subscribe, and come back in ten days for the next one
-    hundred years ago.
+  narration: 'Next time: the first days of 1927. A telephone call across the Atlantic that anyone could make, if they could pay for it. If you
+    enjoyed this look through the old newspapers, subscribe, and come back in ten days for the next one hundred years ago.
 
     '
   images:
@@ -888,3 +1166,10 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Good and bad points of 1926, The Literary Digest, 15 January 1927
     date: '1927-01-15'
+  - file: web:ia:literary-digest_1927-01-22_92_4-0
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
