@@ -1,0 +1,572 @@
+# TROY / SCHLIEMANN - batch 1 (archive.org, public domain): Schliemann's photographic Atlas des antiquites troyennes (1874), Troy and its Remains (1875), Ilios (1880), Doerpfeld Troja und Ilion (1902, photos of the 1893-94 digs).
+# For the planned episode 'The man who dug up a myth' (see QUEUE Topic backlog 6.12). image = BookReader page URL; scene = suggested topic.
+
+- scene: treasure
+  source: ia
+  id: "antiquitestroyen02schl-n180"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n180.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n180"
+  rights: "Public domain (published 1874)"
+  title: "Photograph of 'Priam's Treasure' laid out on shelves (Schliemann, Atlas des antiquites troyennes, 1874) - the famous first photo of the treasure"
+  date: "1874"
+  note: "KEY IMAGE for thumbnail / cold-open; albumen photo plate"
+
+- scene: treasure
+  source: ia
+  id: "antiquitestroyen02schl-n182"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n182.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n182"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo plate: silver vessel and gold earrings from the Treasure, with Schliemann's handwritten captions"
+  date: "1874"
+  note: ""
+
+- scene: treasure
+  source: ia
+  id: "antiquitestroyen02schl-n184"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n184.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n184"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo plate: gold and electrum cups and vessels of the Treasure"
+  date: "1874"
+  note: ""
+
+- scene: treasure
+  source: ia
+  id: "antiquitestroyen02schl-n186"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n186.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n186"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo plate: copper shield ('the shield') that covered the Treasure"
+  date: "1874"
+  note: ""
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n22"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n22.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n22"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: Schliemann's great trench at Hissarlik, 1872-73"
+  date: "1874"
+  note: "photo plate, rotate 90 deg"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n24"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n24.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n24"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: view of the excavations on the hill of Hissarlik"
+  date: "1874"
+  note: "rotate 90 deg"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n26"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n26.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n26"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: deep cutting / walls in the trench at Hissarlik"
+  date: "1874"
+  note: "handwritten caption at top"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n138"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n138.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n138"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: walls uncovered at Hissarlik"
+  date: "1874"
+  note: "rotate as needed"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n140"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n140.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n140"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: ancient wall and ramp at Hissarlik"
+  date: "1874"
+  note: "rotate as needed"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n154"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n154.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n154"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: Hissarlik excavation, general view"
+  date: "1874"
+  note: "rotate 90 deg"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n156"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n156.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n156"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: Hissarlik excavation, trench wall"
+  date: "1874"
+  note: "rotate 90 deg"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n160"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n160.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n160"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: Hissarlik excavation, panorama"
+  date: "1874"
+  note: "rotate 90 deg"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n168"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n168.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n168"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: stone walls in the trench"
+  date: "1874"
+  note: "rotate 90 deg"
+
+- scene: excavation
+  source: ia
+  id: "antiquitestroyen02schl-n170"
+  image: "https://archive.org/download/antiquitestroyen02schl/page/n170.jpg"
+  page_url: "https://archive.org/details/antiquitestroyen02schl/page/n170"
+  rights: "Public domain (published 1874)"
+  title: "Atlas 1874 photo: walls and debris of the burnt city"
+  date: "1874"
+  note: "rotate 90 deg"
+
+- scene: plain
+  source: ia
+  id: "troyitsremainsna00schl-n136"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n136.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n136"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: view of the northern part of the plain of Troy from the hill of Hissarlik (Troy and its Remains, 1875)"
+  date: "1875"
+  note: "fold-out, two panoramas"
+
+- scene: excavation
+  source: ia
+  id: "troyitsremainsna00schl-n209"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n209.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n209"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: the great trench through Hissarlik (Troy and its Remains, 1875)"
+  date: "1875"
+  note: "printed sideways"
+
+- scene: excavation
+  source: ia
+  id: "troyitsremainsna00schl-n331"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n331.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n331"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: excavations and walls at Hissarlik, 1875"
+  date: "1875"
+  note: "printed sideways"
+
+- scene: excavation
+  source: ia
+  id: "troyitsremainsna00schl-n359"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n359.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n359"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: excavation view at Hissarlik (Troy and its Remains, 1875)"
+  date: "1875"
+  note: "printed sideways"
+
+- scene: excavation
+  source: ia
+  id: "troyitsremainsna00schl-n364"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n364.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n364"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: the magazine with its colossal jars (pithoi) found at Troy"
+  date: "1875"
+  note: ""
+
+- scene: excavation
+  source: ia
+  id: "troyitsremainsna00schl-n379"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n379.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n379"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: excavation view at Hissarlik (Troy and its Remains, 1875)"
+  date: "1875"
+  note: "printed sideways"
+
+- scene: treasure
+  source: ia
+  id: "troyitsremainsna00schl-n404"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n404.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n404"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: the copper shield and a copper cauldron from the Treasure (No. 234-235)"
+  date: "1875"
+  note: ""
+
+- scene: treasure
+  source: ia
+  id: "troyitsremainsna00schl-n410"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n410.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n410"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: the two-handled gold cup ('depas') from the Treasure, inside and outside views"
+  date: "1875"
+  note: ""
+
+- scene: treasure
+  source: ia
+  id: "troyitsremainsna00schl-n425"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n425.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n425"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: the great gold diadem of the Treasure of Priam, shown worn on a woman's head"
+  date: "1875"
+  note: "good for the Sophia story (she was photographed wearing it)"
+
+- scene: treasure
+  source: ia
+  id: "troyitsremainsna00schl-n432"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n432.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n432"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: gold earrings and ornaments - 'thousands of gold jewels' of the Treasure"
+  date: "1875"
+  note: ""
+
+- scene: plan
+  source: ia
+  id: "troyitsremainsna00schl-n470"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n470.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n470"
+  rights: "Public domain (published 1875)"
+  title: "Plan of Ilion / Troy with the excavations (Troy and its Remains, 1875)"
+  date: "1875"
+  note: "fold-out map"
+
+- scene: myth
+  source: ia
+  id: "troyitsremainsna00schl-n96"
+  image: "https://archive.org/download/troyitsremainsna00schl/page/n96.jpg"
+  page_url: "https://archive.org/details/troyitsremainsna00schl/page/n96"
+  rights: "Public domain (published 1875)"
+  title: "Engraving: marble relief found at Troy (probably the Helios metope, 1872)"
+  date: "1875"
+  note: ""
+
+- scene: plain
+  source: ia
+  id: "ilioscitycountry1880schl-n125"
+  image: "https://archive.org/download/ilioscitycountry1880schl/page/n125.jpg"
+  page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n125"
+  rights: "Public domain (published 1880)"
+  title: "Engraving: plain of Troy from Hissarlik + view of the great trench (Ilios, 1880)"
+  date: "1880"
+  note: "two views on one plate"
+
+- scene: plan
+  source: ia
+  id: "ilioscitycountry1880schl-n733"
+  image: "https://archive.org/download/ilioscitycountry1880schl/page/n733.jpg"
+  page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n733"
+  rights: "Public domain (published 1880)"
+  title: "Map of the Troad: Thymbra and Hanai Tepeh (Ilios, 1880)"
+  date: "1880"
+  note: "map"
+
+- scene: excavation
+  source: ia
+  id: "ilioscitycountry1880schl-n835"
+  image: "https://archive.org/download/ilioscitycountry1880schl/page/n835.jpg"
+  page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n835"
+  rights: "Public domain (published 1880)"
+  title: "Section of the great trench at Hissarlik, south side (Ilios 1880)"
+  date: "1880"
+  note: "fold-out section drawing"
+
+- scene: excavation
+  source: ia
+  id: "ilioscitycountry1880schl-n836"
+  image: "https://archive.org/download/ilioscitycountry1880schl/page/n836.jpg"
+  page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n836"
+  rights: "Public domain (published 1880)"
+  title: "Sections of the great trench, Hissarlik (Ilios 1880)"
+  date: "1880"
+  note: ""
+
+- scene: plan
+  source: ia
+  id: "ilioscitycountry1880schl-n837"
+  image: "https://archive.org/download/ilioscitycountry1880schl/page/n837.jpg"
+  page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n837"
+  rights: "Public domain (published 1880)"
+  title: "Plan of the excavations at Hissarlik (Ilios 1880)"
+  date: "1880"
+  note: ""
+
+- scene: plan
+  source: ia
+  id: "ilioscitycountry1880schl-n839"
+  image: "https://archive.org/download/ilioscitycountry1880schl/page/n839.jpg"
+  page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n839"
+  rights: "Public domain (published 1880)"
+  title: "Plan of a burial mound / tumulus excavated in the Troad (Ilios 1880)"
+  date: "1880"
+  note: ""
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n32"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n32.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n32"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n52"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n52.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n52"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n62"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n62.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n62"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n72"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n72.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n72"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n82"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n82.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n82"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n92"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n92.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n92"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n102"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n102.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n102"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: South-west wall and gate of the second (burnt) city"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n112"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n112.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n112"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n122"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n122.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n122"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n132"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n132.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n132"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n142"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n142.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n142"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n162"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n162.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n162"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n172"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n172.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n172"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n184"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n184.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n184"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n186"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n186.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n186"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n196"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n196.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n196"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: the great north-east tower of the sixth city (Homeric Troy VI) and its walls"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n198"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n198.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n198"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: the great tower of the sixth city seen from the north-east"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n218"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n218.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n218"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n238"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n238.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n238"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n248"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n248.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n248"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n258"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n258.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n258"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n278"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n278.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n278"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n288"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n288.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n288"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n314"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n314.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n314"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
+
+- scene: excavation
+  source: ia
+  id: "trojaundilionerg01dorp-n324"
+  image: "https://archive.org/download/trojaundilionerg01dorp/page/n324.jpg"
+  page_url: "https://archive.org/details/trojaundilionerg01dorp/page/n324"
+  rights: "Public domain (published 1902)"
+  title: "Photo plate from Doerpfeld 'Troja und Ilion' (1902), excavations of 1893-94: excavated walls of Troy"
+  date: "1902"
+  note: "photograph; rotate as needed; Troy VI walls = the city most think was Homer's Troy"
