@@ -729,3 +729,12 @@ Exact gaps now (≈1 image per 6.5 s of voice):
 - troy-schliemann (17.3 min, 87 in, ~85 short): merchant +14 (has only 2 portraits!), moscow +13 (has 0), calvert +10, treasure +10, berlin +10, smuggled +6, legacy +6, doubt +5, cold-open +7, closing +2. See the 6.12 list for ideas; Berlin 1945 / flak tower only NARA/US Army PD; Moscow: old photos of the Pushkin Museum building (PD) and maps.
 - azorian (17.5 min, 76 in, ~90 short): k129 +11, chazhma +10, burial +9, idea +7, voyage +7, glomar +7, onsite +6, tug +6, leak +6, cold-open +5, blackout +5, legacy +5, doubt +4.
 - peshtigo-1871 (18.2 min, 82 in, ~94 short): river +12, bridge +11, roar +10, drought +9, sunday +9, sugar-bush +9, firestorm +8, ruins +8, morning +7, relief +5, cold-open +3, forest +2.
+
+## Status 7.12 (late) — second 7.12 batch imported (troy +7, azorian +11)
+Format notes so nothing is lost next time:
+- one file per episode, named `<slug>-N.yaml` (troy-azorian-loc-2.yaml and azorian-commons-navy-1.yaml had to be renamed/split by hand);
+- only scene ids that exist in episode.yaml (`halibut` -> I put those into `k129`);
+- Commons files: `source: commons` + the upload.wikimedia.org link; videos/PDFs are fine if you give a thumbnail link of 960 or 1280 px;
+- local files in inbox: give `source: navy|cia|nara...` + `id:` that is part of the file name (not `source: inbox`); I added the `navy` source (history.navy.mil) for NHHC photos;
+- images under ~700 px on the short side are rejected by fetch (K-129 Commons photo 511 px, Glomar launch 356 px, Suisun USGS 431 px, burial-at-sea video still 500 px, Istanbul museum LoC 640 px). If a bigger copy exists (CIA site, NHHC), please send that one — the burial-at-sea still is wanted, scene `burial` has only 1 image.
+Gaps now: troy ~53 short (merchant +8, moscow +9, smuggled +6, legacy +6, doubt +5, calvert +5, cold-open +7), azorian ~74 short (burial, chazhma, onsite, tug, leak, idea, voyage most), peshtigo unchanged ~94.
