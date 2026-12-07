@@ -496,6 +496,7 @@ WEB_HOSTS = {"nsarchives": ("archives.novascotia.ca",), "nlm": ("collections.nlm
              "commons": ("upload.wikimedia.org",),      # a Commons file whose Commons date/title is wrong
              "wellcome": ("iiif.wellcomecollection.org", "wellcomecollection.org"),
              "rijks": ("iiif.micr.io", "rijksmuseum.nl"),        # Rijksmuseum (Public Domain Mark), picks via Chrome
+             "navy": ("history.navy.mil",),   # NHHC photos (US Navy, PD), dropped into inbox by Chrome
              "cia": ("cia.gov",)}               # CIA FOIA Reading Room PDFs (US Government work, PD); pages OCR'd by ocr_pdf.sh -> inbox/cia
 
 

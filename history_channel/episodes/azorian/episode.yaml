@@ -113,6 +113,19 @@ scenes:
     rights: Public domain (US Navy / Department of Defense photo)
     title: USS Halibut leaving San Francisco, mid-1970s (US Navy photo)
     date: c. 1975
+  - file: web:commons:USS_Halibut_SSGN-587
+    image: https://upload.wikimedia.org/wikipedia/commons/1/1f/USS_Halibut_SSGN-587.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:USS_Halibut_SSGN-587.jpg
+    rights: Public domain - US government
+    title: USS Halibut (SSGN-587) in her original role as a Regulus missile submarine (US Navy photo)
+    note: USS Halibut SSGN-587 (public domain); 2100x1034
+  - file: web:commons:Model_of_the_sunken_and_deteriorated_K-129_submarine_was_cre
+    image: https://upload.wikimedia.org/wikipedia/commons/7/7b/Model_of_the_sunken_and_deteriorated_K-129_submarine_was_created_by_the_CIA_during_the_AZORIAN_mission_that_has_never_been_displayed_before_at_the_CIA_Museum_in_2022.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:Model_of_the_sunken_and_deteriorated_K-129_submarine_was_created_by_the_CIA_during_the_AZORIAN_mission_that_has_never_been_displayed_before_at_the_CIA_Museum_in_2022.jpg
+    rights: Public domain - The Central Intelligence Agency
+    title: CIA model of the K-129 wreck as it lay on the sea floor, made during Project AZORIAN (CIA Museum)
+    date: '2022-09-12 17:45:17'
+    note: CIA Museum model of the sunken K-129; 3598x2400
 - id: idea
   chapter: II. An Impossible Idea
   date: 1969 – 1970
@@ -640,6 +653,18 @@ scenes:
     rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
     title: CIA, The Story of the Hughes Glomar Explorer, p. 38 — typhoon Gilda; the Bel Hudson
     date: Studies in Intelligence, fall 1985; released 2010
+  - file: web:commons:Painting-of-AZORIAN-mission-approved
+    image: https://upload.wikimedia.org/wikipedia/commons/2/28/Painting-of-AZORIAN-mission-approved.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:Painting-of-AZORIAN-mission-approved.jpg
+    rights: Public domain - Central Intelligence Agency
+    title: CIA-commissioned painting of the AZORIAN recovery (CIA photo)
+    date: '2022-07-29'
+    note: CIA-commissioned painting of the AZORIAN recovery operation; 800x709
+    crop:
+    - 0.36
+    - 0.06
+    - 0.97
+    - 0.72
 - id: chazhma
   chapter: IX. What Are You Doing Here?
   date: 18 July 1974
@@ -848,6 +873,24 @@ scenes:
     rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
     title: 'CIA, Security: Hidden Shield for Project AZORIAN, p. 13 — last page'
     date: CIA history; released 2014
+  - file: web:navy:nh-86339
+    image: https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-86000/NH-86339.html
+    page_url: https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-86000/NH-86339.html
+    rights: Public domain (US Navy photo, Naval History and Heritage Command NH 86339)
+    title: USS Glomar Explorer (AG-193) laid up at Suisun Bay, California, 1976-77 (US Navy, NH 86339)
+    date: 1976-1977
+  - file: web:navy:nh-86340
+    image: https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-86000/NH-86340.html
+    page_url: https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-86000/NH-86340.html
+    rights: Public domain (US Navy photo, Naval History and Heritage Command NH 86340)
+    title: USS Glomar Explorer (AG-193) laid up in Suisun Bay, c. 1977 (US Navy, NH 86340)
+    date: c. 1977
+  - file: web:commons:USNS_Glomar_Explorer_-T-AG-193
+    image: https://upload.wikimedia.org/wikipedia/commons/1/1e/USNS_Glomar_Explorer_%28T-AG-193%29.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:USNS_Glomar_Explorer_(T-AG-193).jpg
+    rights: Public domain - U.S. Government
+    title: USNS Glomar Explorer (T-AG-193).jpg
+    note: US Government photo of USNS Glomar Explorer (T-AG-193); 1280x833
 - id: legacy
   chapter: XV. What Was It Worth?
   date: 1975 – 2015
@@ -883,6 +926,40 @@ scenes:
     - 0.761
     - 0.847
     rotate: 90
+  - file: web:commons:Glomar_Patch
+    image: https://upload.wikimedia.org/wikipedia/commons/4/4f/Glomar_Patch.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:Glomar_Patch.jpg
+    rights: Public domain - Central Intelligence Agency
+    title: Glomar Patch.jpg
+    date: '2022-07-29'
+    note: Glomar Explorer mission patch (CIA Museum); 800x533
+  - file: web:commons:Hughes_Glomar_Explorer_coveralls_and_ashtray_are_examples_of
+    image: https://upload.wikimedia.org/wikipedia/commons/2/26/Hughes_Glomar_Explorer_coveralls_and_ashtray_are_examples_of_the_depth_of_cover_that_CIA_and_Hughes_manufactured_for_the_expedition_and_these_artifacts_have_never_been_displayed_before_at_the_CIA_Museum_in_2022.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:Hughes_Glomar_Explorer_coveralls_and_ashtray_are_examples_of_the_depth_of_cover_that_CIA_and_Hughes_manufactured_for_the_expedition_and_these_artifacts_have_never_been_displayed_before_at_the_CIA_Museum_in_2022.jpg
+    rights: Public domain - The Central Intelligence Agency
+    title: Hughes Glomar Explorer coveralls and souvenirs made for the cover story (CIA Museum)
+    date: '2022-09-12 18:11:59'
+    note: Hughes Glomar Explorer coveralls and ashtray (CIA Museum); 2400x3598
+  - file: web:commons:March_19-_1975_-_Ford-_Schlesinger-_Colby-_Buchen-_Marsh-_Ru
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/March_19%2C_1975_-_Ford%2C_Schlesinger%2C_Colby%2C_Buchen%2C_Marsh%2C_Rumsfeld_-_DPLA_-_5b6be27a5b0d4d553b24c36fc5e97f5e.pdf/page1-960px-March_19%2C_1975_-_Ford%2C_Schlesinger%2C_Colby%2C_Buchen%2C_Marsh%2C_Rumsfeld_-_DPLA_-_5b6be27a5b0d4d553b24c36fc5e97f5e.pdf.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:March_19,_1975_-_Ford,_Schlesinger,_Colby,_Buchen,_Marsh,_Rumsfeld_-_DPLA_-_5b6be27a5b0d4d553b24c36fc5e97f5e.pdf
+    rights: Public domain - Federal Government of the United States
+    title: 'Ford Library withdrawal sheet: the record of the 19 March 1975 meeting of President Ford with Schlesinger, Colby, Buchen, Marsh and
+      Rumsfeld, withheld for national security'
+    note: 'PDF document (not a photo): memorandum of the Ford, Schlesinger, Colby, Buchen, Marsh, Rumsfeld meeting 19 March 1975 (Ford Library)
+      - the Azorian press leak / response; 1258x1641'
+  - file: loc:96522670
+    image: https://tile.loc.gov/storage-services/service/pnp/ppmsc/02800/02800v.jpg
+    rights: Photochrom / postcard - no known restrictions
+    title: '[Gerald R. Ford, half-length portrait, facing front, with arms crossed]'
+    date: 1974 Aug. 27.
+    note: Official portrait of President Gerald R. Ford, 1974 (White House) - public domain; v.jpg checked
+  - file: loc:2012646604
+    image: https://tile.loc.gov/storage-services/service/pnp/ds/01500/01510v.jpg
+    rights: US government work - public domain
+    title: '[Secretary of State Henry Kissinger and President Gerald Ford seated at a conference table'
+    date: 1975 June 4.
+    note: Secretary of State Henry Kissinger and President Ford, 4 June 1975; v.jpg checked
 - id: closing
   narration: 'A fake mining ship, a billionaire''s name, two Soviet ships watching, and a story that is still partly written in black ink. Thank
     you for watching Archive Tales.
