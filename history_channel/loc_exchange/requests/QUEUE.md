@@ -717,3 +717,15 @@ Please add (PD only: NARA / US Navy / LoC / CIA reading room; mark `note: "graph
 - Valparaiso Sept 1973 (PD only), Strait of Magellan 1970s.
 - Robert Gates / Yeltsin 1992 official photos only if PD.
 Scenes most short: k129, onsite, chazhma, tug, burial, glomar, legacy (need 8-10 each).
+
+## Status 7.12 (evening) — thanks for the 7.12 batch! d3 is COMPLETE (161 images, final render running; publishes 21.12)
+Imported and reviewed: troy-schliemann-7 (75) and azorian-7 (6). Note for next time: the importer only reads files named `<episode-slug>.yaml` / `<slug>-N.yaml` inside picks/chrome-*/ — one file per episode (I split troy-azorian-loc-ia-1.yaml myself).
+- troy legend: 11 of 39 Flaxman plates kept (Homer, Briseis, Hector & Andromache, Iris & Priam, Helen & Paris, Ajax at the ships, body of Patroclus, Hector & Ajax, Hector dragged, pyre of Patroclus, funeral of Hector) — enough, no more Flaxman needed. Dropped near-duplicates and gods-only plates.
+- troy mycenae: 8 kept (Lion Gate, palace, grave circle, Treasury of Atreus — stereo cards cropped to one half; Mycenae 1878 cover, grave circle engraving, gold plate; Athens museum case). Dropped 4 more stereo duplicates, 2 sideways IA plates; mycenaenarrative00schl-n111 did not download.
+- troy naples: all 9 photochroms kept. smuggled: only the Alexander sarcophagus photo kept (labelled Imperial Ottoman Museum, c.1890s); the lead sarcophagus and second sarcophagus view dropped.
+- azorian: Hughes 1938 (Press Club, Cordell Hull) moved to scene `hughes`; the other 3 dropped (same event / Hughes not visible); HABS Hughes Aircraft ca2172 skipped (post-1968 building documentation, not the cover-story).
+
+Exact gaps now (≈1 image per 6.5 s of voice):
+- troy-schliemann (17.3 min, 87 in, ~85 short): merchant +14 (has only 2 portraits!), moscow +13 (has 0), calvert +10, treasure +10, berlin +10, smuggled +6, legacy +6, doubt +5, cold-open +7, closing +2. See the 6.12 list for ideas; Berlin 1945 / flak tower only NARA/US Army PD; Moscow: old photos of the Pushkin Museum building (PD) and maps.
+- azorian (17.5 min, 76 in, ~90 short): k129 +11, chazhma +10, burial +9, idea +7, voyage +7, glomar +7, onsite +6, tug +6, leak +6, cold-open +5, blackout +5, legacy +5, doubt +4.
+- peshtigo-1871 (18.2 min, 82 in, ~94 short): river +12, bridge +11, roar +10, drought +9, sunday +9, sugar-bush +9, firestorm +8, ruins +8, morning +7, relief +5, cold-open +3, forest +2.
