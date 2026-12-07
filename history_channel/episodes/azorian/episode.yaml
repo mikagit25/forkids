@@ -88,12 +88,31 @@ scenes:
     rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
     title: 'CIA, The Story of the Hughes Glomar Explorer, p. 4 — project origin: the lost submarine 722'
     date: Studies in Intelligence, fall 1985; released 2010
+  - file: curid:3021814
+    rights: Public domain (US Navy / Department of Defense photo)
+    title: A Soviet Golf II-class ballistic missile submarine, the same class as K-129 (US Department of Defense photo, 1985)
+    date: '1985-10-01'
+    match: G-two class
+  - file: curid:49780205
+    rights: Public domain (US Navy / Department of Defense photo)
+    title: Soviet Golf II-class submarine B-183 shadowed by USS Pharris off Copenhagen, 10 June 1978 (US Navy photo)
+    date: '1978-06-10'
+    match: three nuclear ballistic missiles
   - file: web:cia:0005301269-p03
     image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
     page_url: https://www.cia.gov/readingroom/document/0005301269
     rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
     title: CIA, The Story of the Hughes Glomar Explorer, p. 3 — redacted page
     date: Studies in Intelligence, fall 1985; released 2010
+  - file: curid:52768116
+    rights: Public domain (US Navy / Department of Defense photo)
+    title: USS Halibut (SSGN-587) off Diamond Head, Hawaii, late 1965 (US Navy photo)
+    date: '1965'
+    match: Halibut found and photographed
+  - file: curid:52768115
+    rights: Public domain (US Navy / Department of Defense photo)
+    title: USS Halibut leaving San Francisco, mid-1970s (US Navy photo)
+    date: c. 1975
 - id: idea
   chapter: II. An Impossible Idea
   date: 1969 – 1970
@@ -639,6 +658,11 @@ scenes:
     source: Soviet ship Chazhma to the Glomar Explorer, 18 July 1974 — doc 0005301269, p. 39
     match: What are you doing here
   images:
+  - file: curid:17276171
+    rights: Public domain (US Navy / Department of Defense photo)
+    title: The Soviet missile range ship Chazhma, photographed by the US military in 1985
+    date: 1985-05
+    match: missile range ship Chazhma
   - file: web:cia:0005301269-p39
     image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
     page_url: https://www.cia.gov/readingroom/document/0005301269
