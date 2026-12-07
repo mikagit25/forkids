@@ -287,6 +287,12 @@ scenes:
       And then the treasure disappeared.
     images:
       - {file: "web:ia:heinrichschliema00schl_0-n6", image: "https://archive.org/download/heinrichschliema00schl_0/page/n6.jpg", page_url: "https://archive.org/details/heinrichschliema00schl_0/page/n6", rights: "Public domain (published 1902)", title: "Title page 'Heinrich Schliemann's Sammlung trojanischer Altertuemer' (Berlin museum catalogue, H. Schmidt, 1902)", date: "1902", note: "the Berlin collection"}   # LoC via Chrome
+      - {file: "curid:8790147", title: "Royal Museum of Ethnology (Museum für Völkerkunde), Berlin, where Schliemann's collection was shown from 1886; postcard 1908", date: "1908", match: "went on display in Berlin"}
+      - {file: "curid:43460309", title: "Plan of the Museum für Völkerkunde, Berlin (Baedeker's Berlin, 1905)", date: "1905"}
+      - {file: "curid:8790162", title: "Königliches Völker-Museum, Berlin, postcard c. 1900", date: "c. 1900", match: "one of the most famous objects in the city"}
+      - {file: "curid:20248500", title: "The Zoo flak tower (Zoobunker), Berlin, May 1945", date: "1945-05", match: "anti-aircraft tower at the Berlin Zoo"}
+      - {file: "curid:123033693", title: "Bombed-out buildings in Berlin, 1945 (AIP Emilio Segrè Visual Archives, CC0)", date: "1945", match: "battle for Berlin raged"}
+      - {file: "curid:70728118", title: "President Truman's party views the ruins of Berlin, July 1945 (US Navy photo)", date: "1945-07", match: "flown to Moscow"}
 
   - id: moscow
     chapter: "XII. Fifty Years of Silence"
@@ -300,7 +306,11 @@ scenes:
       the Russian museums and cities destroyed by the Nazis. The treasure is still in Moscow.
       Part of the collection, which Schliemann had given to the Ottomans in exchange for his permit, is in the Archaeological Museum in Istanbul.
       And in 1996, the heirs of Frank Calvert asked for a share too, because the gold had been found on land their family owned.
-    images: []
+    images:
+      - {file: "curid:56827272", title: "Floor plan of the Emperor Alexander III Museum of Fine Arts, Moscow (now the Pushkin Museum), 1915", date: "1915", match: "hidden in Soviet museum stores"}
+      - {file: "curid:68391962", title: "Russian postage stamp showing the Pushkin State Museum of Fine Arts, 1995", date: "1995", match: "Pushkin Museum in Moscow admitted"}
+      - {file: "curid:196260167", title: "The Pushkin Museum, Moscow, July 2026", date: "2026-07-22", match: "went on display there"}
+      - {file: "curid:196260170", title: "The Pushkin Museum, Moscow, July 2026", date: "2026-07-22", match: "The treasure is still in Moscow"}
 
   - id: legacy
     chapter: "XIII. The Man Who Dug Up a Myth"
