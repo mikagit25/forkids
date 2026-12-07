@@ -41,6 +41,17 @@ scenes:
       at the southern end of the Trojan plain. A few people pointed to another place: a low mound a few miles from the sea,
       which the Turks called Hissarlik, the place of the fortress.
     images:
+      - {file: "web:ia:compositionsjoh00flaxgoog-n9", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n9.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n9", rights: "Public domain (published 1882)", title: "John Flaxman, 'Homer Invoking the Muse', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n13", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n13.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n13", rights: "Public domain (published 1882)", title: "John Flaxman, 'The Departure of Briseis from the Tent of Achilles', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n35", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n35.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n35", rights: "Public domain (published 1882)", title: "John Flaxman, 'The Meeting of Hector and Andromache', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n83", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n83.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n83", rights: "Public domain (published 1882)", title: "John Flaxman, 'Iris Advises Priam to Obtain the Body of Hector', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n23", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n23.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n23", rights: "Public domain (published 1882)", title: "John Flaxman, 'Venus Presenting Helen to Paris', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n55", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n55.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n55", rights: "Public domain (published 1882)", title: "John Flaxman, 'Ajax Defending the Greek Ships against the Trojans', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n59", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n59.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n59", rights: "Public domain (published 1882)", title: "John Flaxman, 'The Fight for the Body of Patroclus', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n37", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n37.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n37", rights: "Public domain (published 1882)", title: "John Flaxman, 'Hector and Ajax Separated by the Heralds', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n79", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n79.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n79", rights: "Public domain (published 1882)", title: "John Flaxman, 'Hector's Body Dragged at the Car of Achilles', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n77", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n77.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n77", rights: "Public domain (published 1882)", title: "John Flaxman, 'The Funeral Pile of Patroclus', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
+      - {file: "web:ia:compositionsjoh00flaxgoog-n85", image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n85.jpg", page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n85", rights: "Public domain (published 1882)", title: "John Flaxman, 'Funeral of Hector', outline engraving for the Iliad (designs of 1793; London edition 1882)", date: "1882", crop: [0.03, 0.21, 0.97, 0.97]}   # LoC via Chrome
 
   - id: merchant
     chapter: "II. The Grocer's Boy"
@@ -58,7 +69,9 @@ scenes:
       One thing must be said early. Schliemann wrote his own life story, and he improved it. He described dining with the American president
       and witnessing a great fire in San Francisco. Historians have shown that he probably did neither.
       Remember that, when we come to the gold.
-    images: []
+    images:
+      - {file: "loc:96516246", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c16000/3c16700/3c16781v.jpg", rights: "No known restrictions on publication (check item)", title: "[Heinrich Schliemann, half-length portrait, facing front]", date: "[between 1870 and 1890]", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:heinrichschliem00schlgoog-n9", crop: [0.12, 0.12, 0.88, 0.62], image: "https://archive.org/download/heinrichschliem00schlgoog/page/n9.jpg", page_url: "https://archive.org/details/heinrichschliem00schlgoog/page/n9", rights: "Public domain (published 1892)", title: "Portrait of Heinrich Schliemann (frontispiece of his Selbstbiographie, 1892)", date: "1892", note: "best book portrait"}   # LoC via Chrome
 
   - id: calvert
     chapter: "III. The Englishman's Hill"
@@ -143,6 +156,7 @@ scenes:
       And he had Sophia photographed wearing the great diadem and the necklaces. He called them the Jewels of Helen.
       That picture went around the world.
     images:
+      - {file: "loc:2004672857", match: "Imperial Museum in Constantinople", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05000/05057v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "Alexander's Tomb, Const'ple, Constantinople Museum", date: "[between 1880 and 1910]", note: "v.jpg checked"}   # LoC via Chrome
       - {file: "web:ia:troyitsremainsna00schl-n404", image: "https://archive.org/download/troyitsremainsna00schl/page/n404.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n404", rights: "Public domain (published 1875)", title: "Engraving: the copper shield and a copper cauldron from the Treasure (No. 234-235)", date: "1875"}   # LoC via Chrome
       - {file: "web:ia:troyitsremainsna00schl-n410", image: "https://archive.org/download/troyitsremainsna00schl/page/n410.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n410", rights: "Public domain (published 1875)", title: "Engraving: the two-handled gold cup ('depas') from the Treasure, inside and outside views", date: "1875"}   # LoC via Chrome
       - {file: "web:ia:troyitsremainsna00schl-n425", image: "https://archive.org/download/troyitsremainsna00schl/page/n425.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n425", rights: "Public domain (published 1875)", title: "Engraving: the great gold diadem of the Treasure of Priam, shown worn on a woman's head", date: "1875", note: "good for the Sophia story (she was photographed wearing it)"}   # LoC via Chrome
@@ -173,7 +187,15 @@ scenes:
       He came back to Troy in 1878 and 1879 with the German scientist Rudolf Virchow, and in 1880 published another enormous book, Ilios.
       In 1882 he hired a young German architect, Wilhelm Doerpfeld, who had learned at Olympia to read a site layer by layer.
       Doerpfeld began, quietly, to correct his employer.
-    images: []
+    images:
+      - {file: "loc:2020680892", crop: [0.10, 0.09, 0.48, 0.82], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26062v.jpg", rights: "stereograph, published 1901 - no known restrictions", title: "The Famous Gate of the Lions, Mycenae, Greece", date: "1901.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2020680896", crop: [0.10, 0.08, 0.48, 0.83], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26067v.jpg", rights: "stereograph, published between 1860 and 1930 - no known restrictions", title: "Palace Ruins, Mycenae, Greece", date: "[between 1860 and 1930]", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:mycenaenarrative00schl-n0", image: "https://archive.org/download/mycenaenarrative00schl/page/n0.jpg", page_url: "https://archive.org/details/mycenaenarrative00schl/page/n0", rights: "Public domain (published 1878)", title: "Cover of Schliemann's 'Mycenae' (1878) with gold ornaments", date: "1878"}   # LoC via Chrome
+      - {file: "web:ia:mycenaenarrative00schl-n208", crop: [0.02, 0.03, 0.98, 0.88], image: "https://archive.org/download/mycenaenarrative00schl/page/n208.jpg", page_url: "https://archive.org/details/mycenaenarrative00schl/page/n208", rights: "Public domain (published 1878)", title: "Engraving: the grave circle (royal shaft graves) inside the Lion Gate ('Mycenae', 1878)", date: "1878", note: "fold-out"}   # LoC via Chrome
+      - {file: "loc:2003681437", crop: [0.10, 0.08, 0.48, 0.83], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26066v.jpg", rights: "stereograph, published 1906 - no known restrictions", title: "Circular royal tombs of Mycenae, Greece", date: "1906.", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2020680742", crop: [0.10, 0.08, 0.48, 0.83], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s25000/1s25800/1s25874v.jpg", rights: "stereograph, published between 1860 and 1910 - no known restrictions", title: "Golden cups, swords, etc., from Mycenae, Museum, Athens, Greece", date: "[between 1860 and 1910]", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "web:ia:mycenaenarrative00schl-n254", crop: [0.15, 0.1, 0.85, 0.47], image: "https://archive.org/download/mycenaenarrative00schl/page/n254.jpg", page_url: "https://archive.org/details/mycenaenarrative00schl/page/n254", rights: "Public domain (published 1878)", title: "Engraving: gold plates from Sepulchre III ('Mycenae', 1878)", date: "1878"}   # LoC via Chrome
+      - {file: "loc:2020680890", crop: [0.10, 0.09, 0.48, 0.82], image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26060v.jpg", rights: "stereograph, published 1901 - no known restrictions", title: "Entrance to the Tomb of Agamemnon, Mycene, Greece", date: "1901.", note: "v.jpg checked"}   # LoC via Chrome
 
   - id: naples
     chapter: "IX. Christmas in Naples"
@@ -184,7 +206,16 @@ scenes:
       In Naples the pain became so bad that he could not take the boat to Greece. He still went to see the ruins of Pompeii.
       On Christmas Day he collapsed. He died the next day, the twenty sixth of December 1890, in a hotel in Naples. He was sixty eight.
       He was buried in Athens, in a mausoleum built like a small Greek temple. Around it runs a frieze showing Schliemann himself, excavating.
-    images: []
+    images:
+      - {file: "loc:2017660210", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52600/52662v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "Naples, Italy. Piazza of St. Ferdinando Church", date: "[ca. 1890-1906]", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700910", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06570v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[Narrow streets, Naples, Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700913", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06573v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[Piazetta Monteoliveto, Naples, Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700914", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06574v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[Il Posilippo and waterfront, Naples, Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700916", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06576v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[Plaza and church of San Francesco di Paola, Naples, Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700918", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06578v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[Harbor, Naples, Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700919", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06579v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[Column of the Virgin, Piazza Trinit\xE0 Maggiore, Naples, Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700895", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06555v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[From the sea, Milan, (i.e., Naples), Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
+      - {file: "loc:2001700903", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06563v.jpg", rights: "Photochrom (Detroit Publishing) - no known restrictions", title: "[Mount Vesuvius, the crater, Naples, Italy]", date: "[between ca. 1890 and ca. 1900].", note: "v.jpg checked"}   # LoC via Chrome
 
   - id: doerpfeld
     chapter: "X. The Walls of the Sixth City"
@@ -237,7 +268,8 @@ scenes:
       On the first of May Soviet troops took the tower. Unverzagt handed the crates over to Soviet officers, hoping to keep them from being looted or broken up.
       On the twenty sixth of May, the crates were driven away. On the thirtieth of June they were flown to Moscow.
       And then the treasure disappeared.
-    images: []
+    images:
+      - {file: "web:ia:heinrichschliema00schl_0-n6", image: "https://archive.org/download/heinrichschliema00schl_0/page/n6.jpg", page_url: "https://archive.org/details/heinrichschliema00schl_0/page/n6", rights: "Public domain (published 1902)", title: "Title page 'Heinrich Schliemann's Sammlung trojanischer Altertuemer' (Berlin museum catalogue, H. Schmidt, 1902)", date: "1902", note: "the Berlin collection"}   # LoC via Chrome
 
   - id: moscow
     chapter: "XII. Fifty Years of Silence"

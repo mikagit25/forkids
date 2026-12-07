@@ -81,6 +81,19 @@ scenes:
     - 0
     - 1
     - 0.32
+  - file: web:ia:literary-digest_1927-01-08_92_2-1m
+    image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n1.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n1/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Where the United States "intervened": map of Central America, The Literary Digest, 8 January 1927'
+    date: '1927-01-08'
+    crop:
+    - 0.04
+    - 0.21
+    - 0.59
+    - 0.565
+    match: American sailors land in Nicaragua
   - file: web:ia:literary-digest_1927-01-08_92_2-63e
     image: https://archive.org/download/literary-digest_1927-01-08_92_2/page/n63.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-08_92_2/page/n63/mode/1up
@@ -289,6 +302,10 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: What we may learn from Ontario, The Literary Digest, 25 December 1926
     date: '1926-12-25'
+  - file: curid:107069781
+    title: Andrew W. Mellon, Secretary of the Treasury, 17 September 1926 (National Photo Company)
+    date: '1926-09-17'
+    match: Secretary of the Treasury, Andrew Mellon
   - file: web:ia:literary-digest_1927-01-15_92_3-77
     image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n77.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n77/mode/1up
@@ -1079,16 +1096,45 @@ scenes:
   - Valentino funeral crowd 1926
   - Houdini
   images:
-  - query: Robert Goddard liquid fuel rocket 1926
-    count: 1
-  - query: John Logie Baird television 1926
-    count: 1
-  - query: Gertrude Ederle 1926
-    count: 2
-  - query: Rudolph Valentino funeral 1926
-    count: 1
-  - query: Houdini 1926
-    count: 1
+  - file: curid:34775579
+    title: John Logie Baird with his television apparatus and the dummy head "Stooky Bill", November 1926
+    date: 1926-11
+  - file: curid:56731
+    title: Robert H. Goddard with the first liquid-fuelled rocket, March 1926 (NASA)
+    date: 1926-03
+  - file: curid:138972664
+    title: Lillian Cannon of Baltimore wishes Gertrude Ederle well before her Channel attempt, 1926
+    date: '1926'
+  - file: curid:141347825
+    title: 'Kinograms newsreel advertisement: pictures of Gertrude Ederle landing in England after her Channel swim, August 1926'
+    date: '1926-08-20'
+  - file: curid:31683196
+    title: Crowds outside Campbell Funeral Church at the funeral of Rudolph Valentino, New York, August 1926
+    date: 1926-08
+  - file: curid:31682614
+    title: Rudolph Valentino funeral, New York, August 1926
+    date: 1926-08
+  - file: loc:96519253
+    image: https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c12000/3c12300/3c12377v.jpg
+    rights: No known restrictions on publication (LoC); made before 1930
+    title: Houdini and Mrs. Benninghofen, Chicago
+    date: '1926'
+    note: '1926'
+  - file: web:ia:sim_illustrated-london-news_1926-11-06_169_4568-25c
+    image: https://archive.org/download/sim_illustrated-london-news_1926-11-06_169_4568/page/n25.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1926-11-06_169_4568/page/n25/mode/1up
+    rights: Public domain in the US (published 1926)
+    credit: The Illustrated London News, 6 November 1926, via Internet Archive
+    title: '''The Handcuff King dead: the late Harry Houdini'', The Illustrated London News, 6 November 1926'
+    date: '1926-11-06'
+    crop:
+    - 0.36
+    - 0.07
+    - 0.56
+    - 0.29
+  - file: curid:177642634
+    title: Harry Houdini with Senator Arthur Capper, Senate District Committee hearing, 26 February 1926
+    date: '1926-02-26'
 - id: ads
   chapter: XV. What Money Could Buy
   narration: 'And what were people buying? A New York paper cost three cents. Chevrolet promised quality at low cost. Chrysler explained that
@@ -1166,6 +1212,19 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Good and bad points of 1926, The Literary Digest, 15 January 1927
     date: '1927-01-15'
+  - file: web:ia:literary-digest_1927-01-22_92_4-8t
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n8.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n8/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'How a call from New York reaches a London telephone: cartoon by Bert Green, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.7
+    - 0.97
+    - 0.97
+    match: A telephone call across the Atlantic
   - file: web:ia:literary-digest_1927-01-22_92_4-0
     image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n0.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n0/mode/1up

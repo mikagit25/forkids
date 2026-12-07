@@ -165,6 +165,17 @@ scenes:
     - 0.44
     - 0.736
     - 0.914
+  - file: loc:2016873815
+    image: https://tile.loc.gov/storage-services/service/pnp/hec/24800/24844v.jpg
+    rights: Harris & Ewing collection - no known restrictions
+    title: Howard Hughes speaking before the Press Club, Washington, D.C., 21 July 1938 (after his round-the-world flight)
+    date: '[19]38 July 21.'
+    match: reclusive billionaire
+  - file: loc:2016873818
+    image: https://tile.loc.gov/storage-services/service/pnp/hec/24800/24847v.jpg
+    rights: Harris & Ewing collection - no known restrictions
+    title: Secretary of State Cordell Hull greets Howard Hughes, Washington, D.C., 21 July 1938
+    date: '[19]38 July 21.'
   - file: web:cia:0005607353-p10a
     image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
     page_url: https://www.cia.gov/readingroom/document/0005607353
