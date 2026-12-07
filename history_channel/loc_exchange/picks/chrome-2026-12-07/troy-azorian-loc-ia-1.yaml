@@ -1,0 +1,860 @@
+# TROY-SCHLIEMANN batch 2 + AZORIAN (loc.gov, v.jpg checked; archive.org public domain), 7.12.2026
+# episode + scene ids from the 6.12 script requests
+
+- scene: merchant
+  episode: troy-schliemann
+  lccn: "96516246"
+  image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c16000/3c16700/3c16781v.jpg"
+  rights: "No known restrictions on publication (check item)"
+  page_url: "https://www.loc.gov/pictures/item/96516246/"
+  title: "[Heinrich Schliemann, half-length portrait, facing front]"
+  date: "[between 1870 and 1890]"
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2003680472"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26068v.jpg"
+  rights: "stereograph, published 1926 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2003680472/"
+  title: "Treasury of Clytemnestra, Mycenae, Greece"
+  date: "1926."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2003681437"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26066v.jpg"
+  rights: "stereograph, published 1906 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2003681437/"
+  title: "Circular royal tombs of Mycenae, Greece"
+  date: "1906."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2003681467"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26056v.jpg"
+  rights: "stereograph, published 1897 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2003681467/"
+  title: "The place of council, ruins of Homeric Age, Mycenae, Greece"
+  date: "1897."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680889"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26059v.jpg"
+  rights: "stereograph, published 1901 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680889/"
+  title: "The Acropolis of Mycenae from the tomb of Agamemnon, Greece"
+  date: "1901."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680892"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26062v.jpg"
+  rights: "stereograph, published 1901 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680892/"
+  title: "The Famous Gate of the Lions, Mycenae, Greece"
+  date: "1901."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680894"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26064v.jpg"
+  rights: "stereograph, published between 1860 and 1930 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680894/"
+  title: "Famous Lion Gate of Mycenae, Greece"
+  date: "[between 1860 and 1930]"
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680895"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26065v.jpg"
+  rights: "stereograph, published between 1860 and 1930 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680895/"
+  title: "Circular Royal Tomb of Mycenae, Greece"
+  date: "[between 1860 and 1930]"
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680896"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26067v.jpg"
+  rights: "stereograph, published between 1860 and 1930 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680896/"
+  title: "Palace Ruins, Mycenae, Greece"
+  date: "[between 1860 and 1930]"
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680898"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26070v.jpg"
+  rights: "stereograph, published 1903 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680898/"
+  title: "Mycenae, over Gate of the Lions, and Tombs, S. towards Argos, Greece"
+  date: "1903."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680742"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s25000/1s25800/1s25874v.jpg"
+  rights: "stereograph, published between 1860 and 1910 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680742/"
+  title: "Golden cups, swords, etc., from Mycenae, Museum, Athens, Greece"
+  date: "[between 1860 and 1910]"
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680888"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26058v.jpg"
+  rights: "stereograph, published 1897 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680888/"
+  title: "Gate of the Lions, Mycene, Greece. A famous piece of earliest art"
+  date: "1897."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680890"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26060v.jpg"
+  rights: "stereograph, published 1901 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680890/"
+  title: "Entrance to the Tomb of Agamemnon, Mycene, Greece"
+  date: "1901."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680897"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26069v.jpg"
+  rights: "stereograph, published 1907 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680897/"
+  title: "Massive doorway, 'Treasury of Atreus' or 'Tomb of Agamemnon', Mykenae, Greece"
+  date: "1907."
+  note: "v.jpg checked"
+
+- scene: mycenae
+  episode: troy-schliemann
+  lccn: "2020680899"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s20000/1s26000/1s26000/1s26071v.jpg"
+  rights: "stereograph, published 1907 - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2020680899/"
+  title: "Agamemnon's council hall in 'the innermost corner of Argos' - Mykenae, Greece"
+  date: "1907."
+  note: "v.jpg checked"
+
+- scene: smuggled
+  episode: troy-schliemann
+  lccn: "2004672857"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05000/05057v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2004672857/"
+  title: "Alexander's Tomb, Const'ple, Constantinople Museum"
+  date: "[between 1880 and 1910]"
+  note: "v.jpg checked"
+
+- scene: smuggled
+  episode: troy-schliemann
+  lccn: "2004674253"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/04900/04953v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2004674253/"
+  title: "A lead sarcophagus in the Imperial Ottoman Museum, Constantinople"
+  date: "[between 1860 and 1900]"
+  note: "v.jpg checked"
+
+- scene: smuggled
+  episode: troy-schliemann
+  lccn: "2004674254"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/04900/04954v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2004674254/"
+  title: "Sarcophage dit d'Alexandre"
+  date: "[between 1860 and 1900]"
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2017660210"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52600/52662v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2017660210/"
+  title: "Naples, Italy. Piazza of St. Ferdinando Church"
+  date: "[ca. 1890-1906]"
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700910"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06570v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700910/"
+  title: "[Narrow streets, Naples, Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700913"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06573v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700913/"
+  title: "[Piazetta Monteoliveto, Naples, Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700914"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06574v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700914/"
+  title: "[Il Posilippo and waterfront, Naples, Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700916"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06576v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700916/"
+  title: "[Plaza and church of San Francesco di Paola, Naples, Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700918"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06578v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700918/"
+  title: "[Harbor, Naples, Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700919"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06579v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700919/"
+  title: "[Column of the Virgin, Piazza Trinità Maggiore, Naples, Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700895"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06555v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700895/"
+  title: "[From the sea, Milan, (i.e., Naples), Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: naples
+  episode: troy-schliemann
+  lccn: "2001700903"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06563v.jpg"
+  rights: "Photochrom (Detroit Publishing) - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001700903/"
+  title: "[Mount Vesuvius, the crater, Naples, Italy]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "v.jpg checked"
+
+- scene: glomar
+  episode: azorian
+  lccn: "2016873815"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/24800/24844v.jpg"
+  rights: "Harris & Ewing collection - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016873815/"
+  title: "Howard Hughes speaking before the Press Club. Washington, D.C., July 21. Howard Hughes, sp"
+  date: "[19]38 July 21."
+  note: "Howard Hughes in 1938 (round-the-world flight) - for the cover-story scene; v.jpg checked"
+
+- scene: glomar
+  episode: azorian
+  lccn: "2016873820"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/24800/24849v.jpg"
+  rights: "Harris & Ewing collection - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016873820/"
+  title: "Sec. of State greets Hughes on his arrival in Washington. Washington, D.C., July 21. Sec. "
+  date: "[19]38 July 21."
+  note: "Howard Hughes in 1938 (round-the-world flight) - for the cover-story scene; v.jpg checked"
+
+- scene: glomar
+  episode: azorian
+  lccn: "2016873818"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/24800/24847v.jpg"
+  rights: "Harris & Ewing collection - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016873818/"
+  title: "Sec. of State greets Howard Hughes. Washington, D.C., July 21. Secretary of State Cordell "
+  date: "[19]38 July 21."
+  note: "Howard Hughes in 1938 (round-the-world flight) - for the cover-story scene; v.jpg checked"
+
+- scene: glomar
+  episode: azorian
+  lccn: "2016873816"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/24800/24845v.jpg"
+  rights: "Harris & Ewing collection - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016873816/"
+  title: "Chief of Army Air Corps congratulates Howard Hughes. Washington, D.C., July 21. Gen. Oscar"
+  date: "[19]38 July 21."
+  note: "Howard Hughes in 1938 (round-the-world flight) - for the cover-story scene; v.jpg checked"
+
+- scene: glomar
+  episode: azorian
+  lccn: "2016873817"
+  image: "https://tile.loc.gov/storage-services/service/pnp/hec/24800/24846v.jpg"
+  rights: "Harris & Ewing collection - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016873817/"
+  title: "Talking the Italian situation over. Washington, D.C., July 21. Italy's highest ranking cit"
+  date: "[19]38 July 21."
+  note: "Howard Hughes in 1938 (round-the-world flight) - for the cover-story scene; v.jpg checked"
+
+- scene: glomar
+  episode: azorian
+  lccn: "ca2172"
+  image: "https://tile.loc.gov/storage-services/service/pnp/habshaer/ca/ca2100/ca2172/photos/201688pv.jpg"
+  rights: "HABS/HAER - public domain (US government)"
+  page_url: "https://www.loc.gov/pictures/item/ca2172/"
+  title: "Hughes Aircraft Company, 6775 Centinela Avenue, Los Angeles, Los Angeles County, CA"
+  date: "Documentation compiled after 1968"
+  note: "Hughes Aircraft, Culver City - the Hughes empire used as cover; v.jpg checked"
+
+- scene: merchant
+  episode: troy-schliemann
+  source: ia
+  id: "heinrichschliem00schlgoog-n9"
+  image: "https://archive.org/download/heinrichschliem00schlgoog/page/n9.jpg"
+  page_url: "https://archive.org/details/heinrichschliem00schlgoog/page/n9"
+  rights: "Public domain (published 1892)"
+  title: "Portrait of Heinrich Schliemann (frontispiece of his Selbstbiographie, 1892)"
+  date: "1892"
+  note: "best book portrait"
+
+- scene: merchant
+  episode: troy-schliemann
+  source: ia
+  id: "heinrichschliem00schlgoog-n6"
+  image: "https://archive.org/download/heinrichschliem00schlgoog/page/n6.jpg"
+  page_url: "https://archive.org/details/heinrichschliem00schlgoog/page/n6"
+  rights: "Public domain (published 1892)"
+  title: "Title page 'Heinrich Schliemann's Selbstbiographie' (1892)"
+  date: "1892"
+  note: "autobiography title page"
+
+- scene: berlin
+  episode: troy-schliemann
+  source: ia
+  id: "heinrichschliema00schl_0-n6"
+  image: "https://archive.org/download/heinrichschliema00schl_0/page/n6.jpg"
+  page_url: "https://archive.org/details/heinrichschliema00schl_0/page/n6"
+  rights: "Public domain (published 1902)"
+  title: "Title page 'Heinrich Schliemann's Sammlung trojanischer Altertuemer' (Berlin museum catalogue, H. Schmidt, 1902)"
+  date: "1902"
+  note: "the Berlin collection"
+
+- scene: mycenae
+  episode: troy-schliemann
+  source: ia
+  id: "mycenaenarrative00schl-n0"
+  image: "https://archive.org/download/mycenaenarrative00schl/page/n0.jpg"
+  page_url: "https://archive.org/details/mycenaenarrative00schl/page/n0"
+  rights: "Public domain (published 1878)"
+  title: "Cover of Schliemann's 'Mycenae' (1878) with gold ornaments"
+  date: "1878"
+  note: ""
+
+- scene: mycenae
+  episode: troy-schliemann
+  source: ia
+  id: "mycenaenarrative00schl-n5"
+  image: "https://archive.org/download/mycenaenarrative00schl/page/n5.jpg"
+  page_url: "https://archive.org/details/mycenaenarrative00schl/page/n5"
+  rights: "Public domain (published 1878)"
+  title: "Frontispiece of 'Mycenae' (1878): gate / tomb entrance"
+  date: "1878"
+  note: ""
+
+- scene: mycenae
+  episode: troy-schliemann
+  source: ia
+  id: "mycenaenarrative00schl-n75"
+  image: "https://archive.org/download/mycenaenarrative00schl/page/n75.jpg"
+  page_url: "https://archive.org/details/mycenaenarrative00schl/page/n75"
+  rights: "Public domain (published 1878)"
+  title: "Engraving: Cyclopean walls of Mycenae ('Mycenae', 1878)"
+  date: "1878"
+  note: ""
+
+- scene: mycenae
+  episode: troy-schliemann
+  source: ia
+  id: "mycenaenarrative00schl-n111"
+  image: "https://archive.org/download/mycenaenarrative00schl/page/n111.jpg"
+  page_url: "https://archive.org/details/mycenaenarrative00schl/page/n111"
+  rights: "Public domain (published 1878)"
+  title: "Engraving: gate in the walls of Mycenae ('Mycenae', 1878)"
+  date: "1878"
+  note: ""
+
+- scene: mycenae
+  episode: troy-schliemann
+  source: ia
+  id: "mycenaenarrative00schl-n208"
+  image: "https://archive.org/download/mycenaenarrative00schl/page/n208.jpg"
+  page_url: "https://archive.org/details/mycenaenarrative00schl/page/n208"
+  rights: "Public domain (published 1878)"
+  title: "Engraving: the grave circle (royal shaft graves) inside the Lion Gate ('Mycenae', 1878)"
+  date: "1878"
+  note: "fold-out"
+
+- scene: mycenae
+  episode: troy-schliemann
+  source: ia
+  id: "mycenaenarrative00schl-n254"
+  image: "https://archive.org/download/mycenaenarrative00schl/page/n254.jpg"
+  page_url: "https://archive.org/details/mycenaenarrative00schl/page/n254"
+  rights: "Public domain (published 1878)"
+  title: "Engraving: gold plates from Sepulchre III ('Mycenae', 1878)"
+  date: "1878"
+  note: ""
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n9"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n9.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n9"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n11"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n11.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n11"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n13"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n13.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n13"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n15"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n15.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n15"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n17"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n17.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n17"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n19"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n19.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n19"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n21"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n21.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n21"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n23"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n23.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n23"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n25"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n25.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n25"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n27"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n27.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n27"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n29"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n29.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n29"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n31"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n31.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n31"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n33"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n33.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n33"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n35"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n35.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n35"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n37"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n37.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n37"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n39"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n39.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n39"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n41"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n41.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n41"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n43"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n43.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n43"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n45"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n45.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n45"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n47"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n47.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n47"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n49"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n49.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n49"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n51"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n51.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n51"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n53"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n53.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n53"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n55"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n55.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n55"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n57"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n57.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n57"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n59"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n59.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n59"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n61"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n61.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n61"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n63"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n63.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n63"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n65"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n65.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n65"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n67"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n67.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n67"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n69"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n69.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n69"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n71"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n71.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n71"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n73"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n73.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n73"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n75"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n75.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n75"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n77"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n77.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n77"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n79"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n79.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n79"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n81"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n81.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n81"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n83"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n83.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n83"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
+
+- scene: legend
+  episode: troy-schliemann
+  source: ia
+  id: "compositionsjoh00flaxgoog-n85"
+  image: "https://archive.org/download/compositionsjoh00flaxgoog/page/n85.jpg"
+  page_url: "https://archive.org/details/compositionsjoh00flaxgoog/page/n85"
+  rights: "Public domain (published 1882)"
+  title: "John Flaxman, outline engraving illustrating the Iliad (designs of 1793; London edition 1882)"
+  date: "1882"
+  note: "Flaxman Iliad series: choose Trojan War scenes (Achilles, Hector, Priam); caption under each plate"
