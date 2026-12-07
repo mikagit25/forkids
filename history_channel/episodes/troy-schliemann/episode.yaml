@@ -71,7 +71,12 @@ scenes:
       Remember that, when we come to the gold.
     images:
       - {file: "loc:96516246", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c16000/3c16700/3c16781v.jpg", rights: "No known restrictions on publication (check item)", title: "[Heinrich Schliemann, half-length portrait, facing front]", date: "[between 1870 and 1890]", note: "v.jpg checked"}   # LoC via Chrome
-      - {file: "web:ia:heinrichschliem00schlgoog-n9", crop: [0.12, 0.12, 0.88, 0.62], image: "https://archive.org/download/heinrichschliem00schlgoog/page/n9.jpg", page_url: "https://archive.org/details/heinrichschliem00schlgoog/page/n9", rights: "Public domain (published 1892)", title: "Portrait of Heinrich Schliemann (frontispiece of his Selbstbiographie, 1892)", date: "1892", note: "best book portrait"}   # LoC via Chrome
+      - {file: "web:ia:heinrichschliem00schlgoog-n9", crop: [0.12, 0.12, 0.88, 0.62], crop: [0.12, 0.12, 0.88, 0.62], image: "https://archive.org/download/heinrichschliem00schlgoog/page/n9.jpg", page_url: "https://archive.org/details/heinrichschliem00schlgoog/page/n9", rights: "Public domain (published 1892)", title: "Portrait of Heinrich Schliemann (frontispiece of his Selbstbiographie, 1892)", date: "1892", note: "best book portrait"}   # LoC via Chrome
+      - {file: "curid:114242424", title: "Letter from Heinrich Schliemann to his wife, London, May 1877, in English and Greek", date: "1877", match: "gift for languages"}
+      - {file: "curid:5277281", title: "Nevsky Prospect and Gostiny Dvor, Saint Petersburg, 19th-century print", date: "mid-19th century", match: "Saint Petersburg"}
+      - {file: "curid:5554114", title: "Charles Nahl, The Isthmus of Panama on the Chagres River, 1850 (the route of the gold-rush travellers)", date: "1850", match: "went to California"}
+      - {file: "curid:193108003", title: "Sacramento City from the foot of J Street, lithograph 1850", date: "1850", match: "ran a bank in Sacramento"}
+      - {file: "curid:31659249", title: "Sacramento City, from the south, lithograph c. 1850", date: "c. 1850"}
 
   - id: calvert
     chapter: "III. The Englishman's Hill"
@@ -89,9 +94,14 @@ scenes:
       That same year he divorced his Russian wife in Indiana, and in Athens he married a seventeen year old Greek girl, Sophia Engastromenou.
       A family friend, an archbishop, had helped him choose her from photographs.
     images:
+      - {file: "curid:103225171", title: "The Calvert family at the Dardanelles, with Frank Calvert, 1866", date: "1866", match: "Frank Calvert came from"}
       - {file: "web:ia:ilioscitycountry1880schl-n733", image: "https://archive.org/download/ilioscitycountry1880schl/page/n733.jpg", page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n733", rights: "Public domain (published 1880)", title: "Map of the Troad: Thymbra and Hanai Tepeh (Ilios, 1880)", date: "1880", note: "map"}   # LoC via Chrome
+      - {file: "curid:43833253", title: "Map of the Trojan plain (Plain of the Scamander and the Thymbrius), Ilios 1880", date: "1880"}
       - {file: "web:ia:troyitsremainsna00schl-n136", image: "https://archive.org/download/troyitsremainsna00schl/page/n136.jpg", page_url: "https://archive.org/details/troyitsremainsna00schl/page/n136", rights: "Public domain (published 1875)", title: "Engraving: view of the northern part of the plain of Troy from the hill of Hissarlik (Troy and its Remains, 1875)", date: "1875", note: "fold-out, two panoramas"}   # LoC via Chrome
+      - {file: "curid:41855301", title: "Troy (Hissarlik) as it appears after the excavations of 1879, from the bridge over the Scamander (Ilios 1880)", date: "1880", match: "Calvert showed him Hissarlik"}
       - {file: "web:ia:ilioscitycountry1880schl-n125", image: "https://archive.org/download/ilioscitycountry1880schl/page/n125.jpg", page_url: "https://archive.org/details/ilioscitycountry1880schl/page/n125", rights: "Public domain (published 1880)", title: "Engraving: plain of Troy from Hissarlik + view of the great trench (Ilios, 1880)", date: "1880", note: "two views on one plate"}   # LoC via Chrome
+      - {file: "curid:41855198", title: "Troy seen from the Hellenic theatre (Ilios 1880)", date: "1880"}
+      - {file: "curid:175699096", title: "Portrait of Sophia Schliemann, 1878", date: "1878", match: "Sophia Engastromenou"}
 
   - id: trench
     chapter: "IV. The Great Trench"
@@ -138,9 +148,16 @@ scenes:
       Many archaeologists now think the treasure was put together from several separate finds made over the season, not one single hoard.
     images:
       - {file: "web:ia:antiquitestroyen02schl-n180", image: "https://archive.org/download/antiquitestroyen02schl/page/n180.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n180", rights: "Public domain (published 1874)", title: "Photograph of 'Priam's Treasure' laid out on shelves (Schliemann, Atlas des antiquites troyennes, 1874) - the famous first photo of the treasure", date: "1874", note: "KEY IMAGE for thumbnail / cold-open; albumen photo plate"}   # LoC via Chrome
-      - {file: "web:ia:antiquitestroyen02schl-n182", image: "https://archive.org/download/antiquitestroyen02schl/page/n182.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n182", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: silver vessel and gold earrings from the Treasure, with Schliemann's handwritten captions", date: "1874"}   # LoC via Chrome
-      - {file: "web:ia:antiquitestroyen02schl-n184", image: "https://archive.org/download/antiquitestroyen02schl/page/n184.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n184", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: gold and electrum cups and vessels of the Treasure", date: "1874"}   # LoC via Chrome
       - {file: "web:ia:antiquitestroyen02schl-n186", image: "https://archive.org/download/antiquitestroyen02schl/page/n186.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n186", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: copper shield ('the shield') that covered the Treasure", date: "1874"}   # LoC via Chrome
+      - {file: "curid:49220415", title: "Sophia Schliemann wearing the 'Jewels of Helen' from the treasure, c. 1874", date: "c. 1874", match: "his dear wife"}
+      - {file: "web:ia:antiquitestroyen02schl-n192", image: "https://archive.org/download/antiquitestroyen02schl/page/n192.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n192", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate, Treasure of Priam: copper cauldron", date: "1874", match: "a copper cauldron"}
+      - {file: "web:ia:antiquitestroyen02schl-n194", image: "https://archive.org/download/antiquitestroyen02schl/page/n194.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n194", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate, Treasure of Priam: silver blades and silver vases", date: "1874"}
+      - {file: "web:ia:antiquitestroyen02schl-n184", image: "https://archive.org/download/antiquitestroyen02schl/page/n184.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n184", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: gold and electrum cups and vessels of the Treasure", date: "1874"}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n198", image: "https://archive.org/download/antiquitestroyen02schl/page/n198.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n198", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate, Treasure of Priam: the great gold goblet", date: "1874"}
+      - {file: "web:ia:antiquitestroyen02schl-n182", image: "https://archive.org/download/antiquitestroyen02schl/page/n182.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n182", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate: silver vessel and gold earrings from the Treasure, with Schliemann's handwritten captions", date: "1874"}   # LoC via Chrome
+      - {file: "web:ia:antiquitestroyen02schl-n200", image: "https://archive.org/download/antiquitestroyen02schl/page/n200.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n200", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate, Treasure of Priam: gold diadem of tiny gold leaves on chains", date: "1874", match: "two magnificent gold diadems"}
+      - {file: "web:ia:antiquitestroyen02schl-n202", image: "https://archive.org/download/antiquitestroyen02schl/page/n202.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n202", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate, Treasure of Priam: gold chains and ornaments", date: "1874"}
+      - {file: "web:ia:antiquitestroyen02schl-n190", image: "https://archive.org/download/antiquitestroyen02schl/page/n190.jpg", page_url: "https://archive.org/details/antiquitestroyen02schl/page/n190", rights: "Public domain (published 1874)", title: "Atlas 1874 photo plate, Treasure of Priam: small gold rings, buttons and beads", date: "1874", match: "nine thousand small gold rings"}
 
   - id: smuggled
     chapter: "VI. Smuggled"
