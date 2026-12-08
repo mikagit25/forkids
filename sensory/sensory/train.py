@@ -16,6 +16,8 @@ import cairo
 import numpy as np
 
 from .characters import CHARACTERS
+from .characters.letter import LetterFriend
+from .characters.png_character import PngCharacter
 from .easing import dance_pose
 from .render import compose
 from .style import over, to_array
@@ -83,6 +85,12 @@ class Plan:
     pops: dict = field(default_factory=dict)  # (k, i) -> beat when fruit i lands in wagon k
     labels: list[tuple] = field(default_factory=list)  # (start, end, text, rgb)
     total_beats: float = 0.0
+    # generic cargo trains (Alphabet Train ...): number of wagons, what rides in wagon k, the text on its side,
+    # and the voice key said when wagon k passes by. Empty = the Number Train (wagon k carries k fruits).
+    n: int = 10
+    cargo: dict = field(default_factory=dict)        # k -> [character key, ...]
+    wagon_text: dict = field(default_factory=dict)   # k -> "Aa"
+    pass_key: dict = field(default_factory=dict)     # k -> voice key
 
 
 def lines(fruits: list[str]) -> dict[str, str]:
@@ -134,6 +142,11 @@ def build_plan(seed: int, beat_s: float) -> Plan:
             b += k
         b += 3                                  # a little dance
         P.segs.append(("wagon", start + 4, b, {"k": k}))
+    return journey(P, b)
+
+
+def journey(P: Plan, b: float, pass_beats_extra: float = 0) -> Plan:
+    """Departure, ride, pass-by and finale - shared by every cargo train."""
     # 3. departure: zoom out, start rolling
     P.segs.append(("depart", b, b + 8, {}))
     P.whistles.append(b + 0.5)
@@ -146,9 +159,10 @@ def build_plan(seed: int, beat_s: float) -> Plan:
     P.whistles.append(b + 44)
     b += 56
     # 5. pass-by: count the wagons as they roll past
-    P.segs.append(("passby", b, b + 64, {}))
+    pb = PASS_BEATS_PER_WAGON * P.n + 24
+    P.segs.append(("passby", b, b + pb, {}))
     P.cues.append(Cue(b + 1, "wagons"))
-    b += 64
+    b += pb
     # 6. stop, dance, bye
     P.segs.append(("finale", b, b + 34, {}))
     P.cues += [Cue(b + 9, "yay"), Cue(b + 22, "bye")]
@@ -181,7 +195,7 @@ def state(P: Plan, beat: float) -> dict:
     # after loading: wagon 10 on screen until the departure
     v_ride = 1500.0                                       # ground px per second at full speed (train units)
     if name == "depart":
-        cam = wagon_center(10) + (wagon_center(7) - wagon_center(10)) * ease(u)
+        cam = wagon_center(P.n) + (wagon_center(max(1, P.n - 3)) - wagon_center(P.n)) * ease(u)
         zoom = 1.0 + (0.42 - 1.0) * ease(u)
         t = (beat - b0) * bs
         T = (b1 - b0) * bs
@@ -191,7 +205,7 @@ def state(P: Plan, beat: float) -> dict:
     g_dep = 0.5 * v_ride * (dep[2] - dep[1]) * bs
     if name == "ride":
         t = (beat - b0) * bs
-        cam = wagon_center(7) + (-ENG_L / 2 - wagon_center(7)) * ease(u)     # glide along the train to the engine
+        cam = wagon_center(max(1, P.n - 3)) + (-ENG_L / 2 - wagon_center(max(1, P.n - 3))) * ease(u)   # glide to the engine
         return dict(cam=cam, zoom=0.42, ground=g_dep + v_ride * t, speed=v_ride, seg=name)
     if name == "passby":
         zoom = 0.5
@@ -206,7 +220,7 @@ def state(P: Plan, beat: float) -> dict:
     t = min((beat - b0) * bs, T)
     v0 = 700.0
     ground = v0 * t - 0.5 * v0 / T * t * t
-    cam = wagon_center(10) + (-ENG_L / 2 - wagon_center(10)) * ease(u)       # pan past every wagon to the engine
+    cam = wagon_center(P.n) + (-ENG_L / 2 - wagon_center(P.n)) * ease(u)     # pan past every wagon to the engine
     return dict(cam=cam, zoom=0.42, ground=ground, speed=max(0.0, v0 * (1 - t / T)), seg=name)
 
 
@@ -222,10 +236,10 @@ def passby_beat(P: Plan, k: int) -> float:
 
 def finalize(P: Plan):
     """Cues that depend on the motion (count the wagons as their centres pass)."""
-    for k in range(1, 11):
+    for k in range(1, P.n + 1):
         pb = passby_beat(P, k)
-        P.cues.append(Cue(pb, f"n{k}"))
-        P.labels.append((pb - 0.6, pb + 1.6, str(k), WAGON_COLORS[k - 1]))
+        P.cues.append(Cue(pb, P.pass_key.get(k, f"n{k}")))
+        P.labels.append((pb - 0.6, pb + 1.6, P.wagon_text.get(k, str(k)), WAGON_COLORS[(k - 1) % 10]))
     P.cues.sort(key=lambda c: c.beat)
 
 
@@ -353,9 +367,9 @@ def _wheel(ctx, x, y, r, angle, color=(0.12, 0.12, 0.18)):
     ctx.fill()
 
 
-def draw_wagon(ctx, X, s, k, wheel_angle, front: bool, glow: float = 0.0):
+def draw_wagon(ctx, X, s, k, wheel_angle, front: bool, glow: float = 0.0, text: str | None = None):
     """X = screen x of the wagon centre, s = zoom. front=False draws the inside/back, True the front wall."""
-    c = WAGON_COLORS[k - 1]
+    c = WAGON_COLORS[(k - 1) % 10]
     w, h = WW * s, WAGON_H * s
     x0, top = X - w / 2, TRACK_Y - 46 * s - h
     if not front:
@@ -369,14 +383,17 @@ def draw_wagon(ctx, X, s, k, wheel_angle, front: bool, glow: float = 0.0):
     ctx.set_source_rgba(1, 1, 1, 0.35)                       # rim highlight
     _rrect(ctx, x0 + 12 * s, top + 10 * s, w - 24 * s, 14 * s, 7 * s)
     ctx.fill()
-    # the number on a white disc
+    # the number (or the letters) on a white disc / pill
+    txt = text or str(k)
     R = 68 * s
-    ctx.arc(X, top + h * 0.56, R, 0, 2 * math.pi)
+    if len(txt) > 1 and text:
+        _rrect(ctx, X - 110 * s, top + h * 0.56 - R, 220 * s, 2 * R, R)
+    else:
+        ctx.arc(X, top + h * 0.56, R, 0, 2 * math.pi)
     ctx.set_source_rgb(1, 1, 1)
     ctx.fill()
     ctx.select_font_face("DejaVu Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
-    ctx.set_font_size(96 * s if k < 10 else 78 * s)
-    txt = str(k)
+    ctx.set_font_size(96 * s if len(txt) < 2 or text else 78 * s)
     e = ctx.text_extents(txt)
     ctx.move_to(X - e.width / 2 - e.x_bearing, top + h * 0.56 - e.height / 2 - e.y_bearing)
     ctx.set_source_rgb(*[v * 0.8 for v in c])
@@ -472,17 +489,33 @@ def draw_steam(ctx, X0, s, t, speed):
         ctx.fill()
 
 
+def cargo_character(key: str, seed: int = 1):
+    """'letter:A' -> LetterFriend, 'png:<path>' -> sprite, otherwise a sensory character by name."""
+    if key.startswith("letter:"):
+        return LetterFriend(key[7:], seed=seed)
+    if key.startswith("png:"):
+        ch = PngCharacter(seed=seed)
+        ch.png_path = key[4:]
+        return ch
+    return CHARACTERS[key](seed=seed)
+
+
 # ───────────────────────────── frame ────────────────────────────────────────
 class Renderer:
     def __init__(self, P: Plan, bmap: dict, seed: int):
         self.P, self.bmap = P, bmap
         self.sc = Scenery(seed)
-        self.fr = {f: CHARACTERS[f](seed=i + 3) for i, f in enumerate(P.fruits)}
+        self.fr = {f: CHARACTERS[f](seed=i + 3) for i, f in enumerate(P.fruits) if f in CHARACTERS}
+        self.cargo = {k: [cargo_character(c, seed=k * 7 + j) for j, c in enumerate(cs)] for k, cs in P.cargo.items()}
         self.bear = CHARACTERS["bear"](seed=1)
         self.dist = 0.0
 
+    def count(self, k):
+        return len(self.P.cargo[k]) if self.P.cargo else k
+
     def fruit_slots(self, k):
         """Seat positions (train-frame dx from wagon centre, dy, radius) for k fruits: two rows of up to 5."""
+        k = self.count(k)
         r = SEAT_R[k]
         front = k if k <= 3 else (k + 1) // 2           # 1-3 in one row, 4-10 in two rows (bigger row in front)
         back = k - front
@@ -508,7 +541,7 @@ class Renderer:
         ctx = cairo.Context(surf)
         draw_clouds_trees(ctx, self.sc, offset, s)
         draw_track(ctx, offset, s)
-        for k in range(1, 11):
+        for k in range(1, P.n + 1):
             xc = X(wagon_center(k))
             if -WW * s < xc < W + WW * s:
                 draw_wagon(ctx, xc, s, k, wheel_angle, front=False)
@@ -527,16 +560,16 @@ class Renderer:
             draw_steam(fctx, X0, s, t, st["speed"])
         # fruits inside the wagons
         b_i, ph = self._beat(t)
-        for k in range(1, 11):
+        for k in range(1, P.n + 1):
             xc = X(wagon_center(k))
             if not (-WW * s < xc < W + WW * s):
                 continue
-            ch = self.fr[P.fruits[k - 1]]
-            seat_y = TRACK_Y - 46 * s - WAGON_H * s - 0.6 * SEAT_R[k] * s   # ~80% of the front row above the wall
+            seat_y = TRACK_Y - 46 * s - WAGON_H * s - 0.6 * SEAT_R[self.count(k)] * s   # ~80% of the front row above the wall
             recount = next((sg for sg in P.segs if sg[0] == "recount" and sg[3]["k"] == k
                             and sg[1] <= beat < sg[2]), None)
             wagon_items = []
             for i, (dx, dy, r, row) in enumerate(self.fruit_slots(k)):
+                ch = self.cargo[k][i] if P.cargo else self.fr[P.fruits[k - 1]]
                 land = P.pops.get((k, i), -1)
                 if beat < land - 1:
                     continue
@@ -550,7 +583,8 @@ class Renderer:
                     pose["happy"] = True
                 if beat < land:
                     pose = {"sx": 1, "sy": 1, "dy": 0, "dx": 0, "smile": 1.2, "look": (0, 0.6)}
-                wagon_items.append((row, (ch, xc + dx * s, y, r * s, pose)))
+                rr = r * (1.25 if isinstance(ch, PngCharacter) else 1.0)   # sprites have transparent margins
+                wagon_items.append((row, (ch, xc + dx * s, y, rr * s, pose)))
             items.extend(it for _, it in sorted(wagon_items, key=lambda w: -w[0]))   # back row first, front row over it
         # the driver
         if -ENG_L * s - 200 < X0 < W + 400:
@@ -573,14 +607,14 @@ class Renderer:
         # front walls + engine over the fruits' lower halves
         if -200 < X0 < W + ENG_L * s + 200:
             draw_engine(fctx, X0, s, wheel_angle, t)
-        for k in range(1, 11):
+        for k in range(1, P.n + 1):
             xc = X(wagon_center(k))
             if -WW * s < xc < W + WW * s:
                 glow = 0.0
                 for (a, b, txt, _) in P.labels:
-                    if txt == str(k) and a <= beat <= b:
+                    if txt == P.wagon_text.get(k, str(k)) and a <= beat <= b:
                         glow = max(glow, math.sin(math.pi * (beat - a) / (b - a)))
-                draw_wagon(fctx, xc, s, k, wheel_angle, front=True, glow=glow)
+                draw_wagon(fctx, xc, s, k, wheel_angle, front=True, glow=glow, text=P.wagon_text.get(k))
         self._labels(fctx, beat)
         canvas = over(canvas, to_array(front))
         # fade in / out
@@ -599,7 +633,7 @@ class Renderer:
             u = (beat - a) / (b - a)
             alpha = min(1.0, u * 6, (1 - u) * 6)
             pop = 1 + 0.25 * math.exp(-u * 8)
-            size = (260 if txt.isdigit() else 130) * pop
+            size = (260 if txt.isdigit() or len(txt) <= 2 else 130) * pop
             ctx.select_font_face("DejaVu Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
             ctx.set_font_size(size)
             e = ctx.text_extents(txt)

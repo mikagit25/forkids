@@ -1,0 +1,190 @@
+"""Alphabet Train A-Z — letters video for Happy Bear Kids EN (code-drawn, own characters + music + Kokoro voice).
+
+    cd /opt/kids_channel/sensory
+    python3 make_abc_train_video.py --preview 5,40,120,200,260     # stills (seconds) -> output/pilots/train_preview/
+    python3 make_abc_train_video.py --queue-dir ../output/pilots    # full pilot render
+"""
+from __future__ import annotations
+
+import argparse
+import datetime
+import multiprocessing as mp
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "sensory"))
+
+from sensory import music as M                                   # noqa: E402
+from sensory import train as T                                   # noqa: E402
+from sensory import abc_train as A                                # noqa: E402
+from sensory import voice as V                                   # noqa: E402
+
+FONT = ROOT / "assets" / "fonts" / "BebasNeue-Regular.ttf"
+GENRE = "march"
+
+
+def whistle(path: Path, sr=44100):
+    """Two-note steam whistle (code-made)."""
+    t = np.arange(int(sr * 1.3)) / sr
+    env = np.minimum(1, t / 0.08) * np.minimum(1, (1.3 - t) / 0.35)
+    vib = 1 + 0.006 * np.sin(2 * np.pi * 6 * t)
+    sig = sum(np.sin(2 * np.pi * f * vib * t) * a for f, a in ((587, 0.5), (740, 0.4), (880, 0.25)))
+    sig += 0.08 * np.random.default_rng(1).standard_normal(len(t))          # a little steam hiss
+    sig = (sig / np.abs(sig).max() * 0.6 * env).astype(np.float32)
+    import soundfile as sf
+    sf.write(str(path), sig, sr)
+
+
+def setup(seed: int, work: Path):
+    """Music + plan. The plan length is in beats; music is planned long enough, then trimmed."""
+    bpm_guess = 104.0
+    song = M.plan(GENRE, seed, 60.0)
+    beat_s = 60.0 / song.bpm
+    P = A.build_plan(seed, beat_s)
+    T.finalize(P)
+    total = P.total_beats * beat_s
+    wav = work / f"train_{seed}_music.wav"
+    bmap = M.render(M.plan(GENRE, seed, total + 4), wav)
+    P.beat_s = bmap["beat_s"]
+    return P, bmap, wav, P.total_beats * P.beat_s
+
+
+def _render_range(args):
+    seed, bmap, a, b, out = args
+    P = A.build_plan(seed, bmap["beat_s"])
+    T.finalize(P)
+    R = T.Renderer(P, bmap, seed)
+    cmd = ["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{T.W}x{T.H}",
+           "-r", str(T.FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-pix_fmt", "yuv420p", str(out)]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for f in range(a, b):
+        p.stdin.write(R.frame(f / T.FPS).tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise RuntimeError("ffmpeg failed")
+    return out
+
+
+def render_video(seed, bmap, total, out: Path, work: Path, procs=2):
+    n = int(total * T.FPS)
+    cuts = [n * i // procs for i in range(procs + 1)]
+    parts = [work / f"part{i}.mp4" for i in range(procs)]
+    with mp.Pool(procs) as pool:
+        pool.map(_render_range, [(seed, bmap, cuts[i], cuts[i + 1], parts[i]) for i in range(procs)])
+    lst = work / "parts.txt"
+    lst.write_text("".join(f"file '{p}'\n" for p in parts))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
+                    "-c", "copy", str(out)], check=True)
+
+
+def audio(P, music_wav: Path, total: float, out: Path, work: Path):
+    files = V.ensure(A.lines(P.fruits), "abc_train")
+    wh = work / "whistle.wav"
+    whistle(wh)
+    cues = [(files[c.key], c.beat * P.beat_s, c.vol) for c in P.cues]
+    cues += [(wh, b * P.beat_s, 0.9) for b in P.whistles]
+    V.mix(music_wav, cues, total, out, music_vol=0.45)
+
+
+def thumbnail(path: Path, P, seed: int):
+    R = T.Renderer(P, {"beats": [i * P.beat_s for i in range(4000)], "beat_s": P.beat_s}, seed)
+    # a frame from the departure-ish moment with the engine and the first wagons, zoomed in
+    t = next(s for s in P.segs if s[0] == "wagon" and s[3]["k"] == 1)[2] * P.beat_s - 0.5
+    img = Image.fromarray(R.frame(t)).resize((1280, 720), Image.LANCZOS)
+    dr = ImageDraw.Draw(img)
+    font = ImageFont.truetype(str(FONT), 130)
+    text = "ALPHABET TRAIN A-Z"
+    tw = dr.textlength(text, font=font)
+    x, y = (1280 - tw) / 2, 560
+    for dx in range(-6, 7, 3):
+        for dy in range(-6, 7, 3):
+            dr.text((x + dx, y + dy), text, font=font, fill=(40, 20, 80))
+    dr.text((x, y), text, font=font, fill=(255, 230, 60))
+    img.save(path, "PNG", optimize=True)
+
+
+DESC = """🚂 All aboard the Alphabet Train! Happy Bear drives a bright little steam engine, and every wagon carries a big friendly letter and something that starts with it: {seq}. Say every letter out loud as it hops into its wagon, then ride through the green hills and name the letters again as the train rolls by!
+
+What your little one will see and hear:
+• 26 wagons from A to Z — each with the capital and small letter on its side and the letter shown on screen
+• A cheerful letter friend with a face jumps into every wagon, then a picture friend joins it: A is for apple, B is for balloon, C is for cat…
+• A friendly voice says each letter and its word, then repeats it: "A, A, apple!"
+• A train ride through the countryside with a steam whistle and a happy march
+• A pass-by where the wagons roll past one at a time — great for pointing and naming the letters
+
+How to watch together:
+• Say the letter before the voice does
+• Find things at home that start with the same letter
+• Make the "choo choo!" sound when the whistle blows
+
+Why it helps: linking a letter's shape, its name and a familiar word is the first step to reading. Short, repeated, rhythmic phrases make the alphabet easy to remember.
+
+🎵 Original music composed and synthesized by Happy Bear Kids — every note made in code, © 2026.
+🎨 Original characters, train and animation by Happy Bear Kids. Voice: synthetic (Kokoro TTS).
+
+Subscribe for counting, colours, lullabies and dance videos every week! 🐻💛
+
+#alphabettrain #abc #learnabc #phonics #alphabetforkids #trainvideo #toddlerlearning #preschool #happybearkids #kidsmusic #choochoo #educationalvideo"""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seed", type=int, default=None)
+    ap.add_argument("--queue-dir", default=str(ROOT / "output" / "pilots"))
+    ap.add_argument("--preview", default=None, help="comma separated seconds: render stills only")
+    ap.add_argument("--procs", type=int, default=2)
+    a = ap.parse_args()
+    seed = a.seed if a.seed is not None else int(datetime.datetime.now().timestamp()) % 100000
+    q = Path(a.queue_dir)
+    q.mkdir(parents=True, exist_ok=True)
+    work = q / f"_train_work_{seed}"
+    work.mkdir(exist_ok=True)
+
+    P, bmap, music_wav, total = setup(seed, work)
+    print(f"plan: {P.total_beats:.0f} beats, {bmap['bpm']:.0f} BPM, {total / 60:.1f} min; fruits: {P.fruits}")
+    if a.preview:
+        R = T.Renderer(P, bmap, seed)
+        d = ROOT / "output" / "pilots" / "train_preview"
+        d.mkdir(parents=True, exist_ok=True)
+        for sec in a.preview.split(","):
+            Image.fromarray(R.frame(float(sec))).save(d / f"t{float(sec):06.1f}.jpg", quality=85)
+        print(f"stills -> {d}")
+        for s_ in P.segs:
+            if s_[0] in ("intro", "depart", "ride", "passby", "finale"):
+                print(f"   {s_[0]:8} {s_[1] * P.beat_s:6.1f}s – {s_[2] * P.beat_s:6.1f}s")
+        return
+
+    stem = f"sensory_abctrain_{GENRE}_{datetime.date.today():%Y%m%d}_{seed}"
+    silent = work / "video.mp4"
+    print(f"🎬 rendering {total:.0f}s with {a.procs} processes …")
+    render_video(seed, bmap, total, silent, work, a.procs)
+    mixed = work / "mix.wav"
+    audio(P, music_wav, total, mixed, work)
+    mp4 = q / f"{stem}.mp4"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(silent), "-i", str(mixed), "-map", "0:v:0",
+                    "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(mp4)], check=True)
+    thumbnail(q / f"thumb_{stem}.png", P, seed)
+    import yaml
+    seq = ", ".join(f"{L} is for {A.WORDS[L][1]}" if A.sprite(L) else L for L in P.fruits)
+    meta = {
+        "title": f"Alphabet Train A to Z 🚂 Learn the ABC with Happy Bear • Toddler Letters • {round(total / 60)} Minutes",
+        "description": DESC.format(seq=seq),
+        "tags": ["alphabet train", "abc for kids", "learn abc", "a to z", "alphabet for toddlers", "train for kids",
+                 "choo choo train", "toddler learning", "preschool letters", "phonics", "happy bear kids",
+                 "kids train video", "letters for toddlers", "educational video"],
+        "video_type": "sensory_abctrain", "language": "en", "is_short": False, "status": "public",
+        "made_for_kids": True, "ai_generated": True, "music_source": "procedural",
+        "voice": "Kokoro af_heart (synthetic)", "seed": seed, "genre": GENRE, "duration_sec": int(total),
+    }
+    (q / f"meta_{stem}.yaml").write_text(yaml.dump(meta, allow_unicode=True, sort_keys=False))
+    print(f"✅ {mp4}\n   {meta['title']}  ({len(meta['description'].split())} words)")
+
+
+if __name__ == "__main__":
+    main()
