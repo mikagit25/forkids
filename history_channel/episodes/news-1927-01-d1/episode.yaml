@@ -1,0 +1,892 @@
+title: '100 Years Ago: A Call to London, Riots in Hankow and a Robot Woman (Early January 1927)'
+subtitle: What the newspapers said between the 1st and the 10th of January 1927
+slug: news-1927-01-d1
+series: 100-years-ago
+period_start: '1927-01-01'
+language: en
+era:
+- 1895
+- 1930
+visual_context: magazines January 1927
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 19270101
+  mood: light
+thumbnail:
+  scene: phone
+  big: '1927'
+  small: '100 YEARS AGO: HELLO, LONDON'
+tags:
+- 100 years ago
+- '1927'
+- old newspapers
+- transatlantic telephone
+- Hankow
+- China 1927
+- Nicaragua
+- Mexico
+- Laurier Palace fire
+- Swede Risberg
+- Rose Bowl 1927
+- Henry Ford
+- Glozel
+- Metropolis
+- Fritz Lang
+- history
+- Archive Tales
+hashtags:
+- '#100YearsAgo'
+- '#history'
+- '#archives'
+summary: 'What were the newspapers saying between the 1st and the 10th of January 1927? The first telephone service between New York and London,
+  the storming of the British concession at Hankow, Coolidge and Mexico, the Laurier Palace cinema fire in Montreal, a baseball hearing in Chicago,
+  a tie in the Rose Bowl, Henry Ford scrapping 199 ships, the mysterious tablets of Glozel and the premiere of Metropolis - with the original
+  magazine pages.
+
+  '
+references:
+- The Literary Digest, 15, 22 and 29 January and 5 February 1927; The Illustrated London News, 8, 15, 22 and 29 January 1927; Time, 10 and 17
+  January 1927 (Internet Archive)
+- 'Wikipedia: Laurier Palace Theatre fire; 1927 Rose Bowl; Glozel; Metropolis (1927 film); Swede Risberg; Kenesaw Mountain Landis; Cristero War;
+  Dwight Morrow'
+scenes:
+- id: cold-open
+  montage: true
+  narration: 'January 1927. For the first time, anyone in New York with seventy five dollars can pick up a telephone and talk to London. In China,
+    crowds storm the British concession at Hankow, and foreign warships gather on the Yangtze. In Montreal, a Sunday afternoon at the cinema ends
+    in the city''s saddest fire. In a French village, a farmer''s field has produced an alphabet that should not exist. And in Berlin, a film
+    about a city of the future is about to open. This is what the papers told their readers in the first ten days of 1927, one hundred years ago.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-7t
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The opening of the transatlantic telephone service, 7 January 1927, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.05
+    - 0.97
+    - 0.28
+  - file: web:ia:sim_illustrated-london-news_1927-01-08_170_4576-12t
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-08_170_4576/page/n12.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-08_170_4576/page/n12/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Where British sailors held barricades: Hankow, a tense situation, The Illustrated London News, 8 January 1927'
+    date: '1927-01-08'
+    crop:
+    - 0.02
+    - 0.06
+    - 0.98
+    - 0.36
+  - file: web:ia:literary-digest_1927-02-05_92_6-0
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Americans on guard in Shanghai after mobs stormed the British concession in Hankow, The Literary Digest, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.09
+    - 0.97
+    - 0.38
+  - file: web:ia:literary-digest_1927-01-22_92_4-20
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: A tablet from Glozel, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.22
+    - 0.12
+    - 0.78
+    - 0.34
+  - file: web:ia:sim_illustrated-london-news_1927-01-15_170_4577-15
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-15_170_4577/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-15_170_4577/page/n15/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Robot woman and real woman: the film Metropolis, The Illustrated London News, 15 January 1927'
+    date: '1927-01-15'
+- id: phone
+  chapter: I. Hello, London
+  narration: 'The Literary Digest of the twenty second of January 1927 put it on its first pages. On the seventh of January, Walter Gifford, the
+    president of the American Telephone and Telegraph Company, sat at a desk in New York and spoke, in an ordinary tone of voice, to Sir Evelyn
+    Murray, the Secretary of the British Post Office, at his desk in London. The photograph shows Gifford with the transmitter and the company''s
+    directors around him, listening in. His words became the caption: no one can foresee the ultimate significance of this latest achievement.
+    It was not a cable. The voice went by wire to Rocky Point on Long Island, and from there it was broadcast across the ocean on a wave five
+    thousand meters long. London answered by wire to Rugby, then by radio to Houlton, in Maine. Twenty three giant vacuum tubes, each nearly two
+    feet long, amplified the voice until it went out with seventy horsepower, the speaking power, one writer calculated, of about two billion
+    people. A call of three minutes cost seventy five dollars. The line was open five hours a day, and there was no privacy: anyone with the right
+    receiver could listen. On the first day thirty one calls went through, two of them by Mayor Walker of New York, in spite of long periods of
+    static. In London, the Sunday Times wrote that if the wireless telephone had existed in the days of Lord North, the Stamp Act would never
+    have been levied. And the Detroit Free Press wondered how many wars might have been avoided if nations could simply have talked things over
+    by radiophone.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-7p
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '"No one can foresee the ultimate significance of this latest achievement": W. S. Gifford in New York, The Literary Digest, 22 January
+      1927'
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.05
+    - 0.97
+    - 0.28
+  - file: web:ia:literary-digest_1927-01-22_92_4-7h
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: How the transatlantic phone works, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.27
+    - 0.97
+    - 0.62
+  - file: web:ia:sim_illustrated-london-news_1927-01-08_170_4576-14
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-08_170_4576/page/n14.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-08_170_4576/page/n14/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Hello, New York! A "miracle" for the telephone subscriber, The Illustrated London News, 8 January 1927
+    date: '1927-01-08'
+  - file: web:ia:sim_illustrated-london-news_1927-01-08_170_4576-14m
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-08_170_4576/page/n14.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-08_170_4576/page/n14/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: How the London telephone subscriber will "get" New York, The Illustrated London News, 8 January 1927
+    date: '1927-01-08'
+    crop:
+    - 0.02
+    - 0.25
+    - 0.98
+    - 0.75
+  - file: web:ia:literary-digest_1927-01-22_92_4-7d
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'From your phone in New York to Rocky Point: cartoon by Bert Green, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.02
+    - 0.62
+    - 0.98
+    - 0.97
+  - file: web:ia:literary-digest_1927-02-05_92_6-13
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n13.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n13/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '"Oh! Do let me hear what it sounds like": cartoon, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.02
+    - 0.05
+    - 0.5
+    - 0.45
+  - file: web:ia:literary-digest_1927-02-05_92_6-13c
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n13.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n13/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'The clink from far, far away: London listening in on the US Treasury returns (Daily Mail cartoon), The Literary Digest, 5 February
+      1927'
+    date: '1927-02-05'
+    crop:
+    - 0.02
+    - 0.45
+    - 0.5
+    - 0.75
+  - file: curid:62714863
+    title: Walter S. Gifford, 1917-1918 (Harris & Ewing, Library of Congress)
+  - file: web:ia:literary-digest_1927-01-29_92_5-58
+    image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n58.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n58/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '"The homes with telephones": advertisement, The Literary Digest, 29 January 1927'
+    date: '1927-01-29'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.98
+- id: hankow
+  chapter: II. The Danger-Spot of the World
+  narration: 'The Literary Digest called China the danger-spot of the world. The Nationalist armies from Canton, under General Chiang Kai-shek,
+    had swept north to the Yangtze and taken the city of Wuchang, their new capital. Across the river lay Hankow, with a foreign colony of more
+    than a thousand people, three hundred of them Americans, among a million and a half Chinese. On the third of January a crowd attacked the
+    British concession, the foreign-run quarter on the river front. A small guard of British sailors and marines held the barricades, and, the
+    Digest noted, obeyed their orders not to shoot. On the fourth the British withdrew their men and handed the policing of the concession to
+    the Chinese authorities. English women began to leave. Foreigners in the interior were told to come down to the ports. By the eighth, five
+    American destroyers and three British cruisers had taken up positions in the lower Yangtze, and Shanghai, the Paris of the East, declared
+    a state of emergency. Its foreign reservists were told, the Digest reported, to shoot to kill and to keep shooting. Britain sent warships
+    and some twenty thousand soldiers. The Boston Globe counted sixty two million men of military age in China and wrote that the country had
+    made up its mind to fling off foreign dictation. In February, Britain signed an agreement handing the Hankow concession back to China.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-15_92_3-5
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n5.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n5/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Why China is "the danger-spot of the world", The Literary Digest, 15 January 1927
+    date: '1927-01-15'
+    crop:
+    - 0.03
+    - 0.04
+    - 0.97
+    - 0.5
+  - file: curid:168947555
+    title: A patrol of Nationalist soldiers newly arrived in Hankow, 1927 (North-China Daily News, "China in Chaos")
+  - file: web:ia:sim_illustrated-london-news_1927-01-08_170_4576-12m
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-08_170_4576/page/n12.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-08_170_4576/page/n12/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: British sailors at the barricades in Hankow, The Illustrated London News, 8 January 1927
+    date: '1927-01-08'
+    crop:
+    - 0.02
+    - 0.36
+    - 0.98
+    - 0.66
+  - file: web:ia:sim_illustrated-london-news_1927-01-08_170_4576-12b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-08_170_4576/page/n12.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-08_170_4576/page/n12/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Hankow: the concession and its defenders, The Illustrated London News, 8 January 1927'
+    date: '1927-01-08'
+    crop:
+    - 0.02
+    - 0.62
+    - 0.98
+    - 0.97
+  - file: curid:168951870
+    title: A mob looting a foreign store at Hankow, 1927 (North-China Daily News, "China in Chaos")
+  - file: curid:168951875
+    title: The Hankow customs house, stormed by the mob, 1927 (North-China Daily News, "China in Chaos")
+  - file: web:ia:literary-digest_1927-02-05_92_6-2
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Ruins in the British concession at Hankow after the Chinese riots, The Literary Digest, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.62
+    - 0.97
+    - 0.97
+  - file: web:ia:literary-digest_1927-01-22_92_4-14
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n14.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n14/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '"Awakening China": cartoon, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.38
+    - 0.03
+    - 0.97
+    - 0.38
+  - file: web:ia:literary-digest_1927-01-22_92_4-13
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n13.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n13/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The Cantonese course of triumph, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.6
+  - file: web:ia:literary-digest_1927-02-05_92_6-1
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n1.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n1/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Native and foreign sections of Shanghai: map, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.03
+    - 0.6
+    - 0.55
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-17
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n17.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n17/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'The troubled East: the Bund at Shanghai, The Illustrated London News, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.02
+    - 0.04
+    - 0.98
+    - 0.4
+  - file: web:ia:literary-digest_1927-02-05_92_6-0s
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Americans on guard in Shanghai, The Literary Digest, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.09
+    - 0.97
+    - 0.38
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-11
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n11.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n11/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'To protect British lives and property in China''s chief port: the Shanghai Defence Force, The Illustrated London News, 29 January
+      1927'
+    date: '1927-01-29'
+    crop:
+    - 0.02
+    - 0.03
+    - 0.98
+    - 0.5
+- id: mexico
+  chapter: III. Behind Nicaragua, Mexico
+  narration: 'The American sailors who had landed in Nicaragua at Christmas were only the beginning. On the fifth of January Washington allowed
+    arms to be shipped to President Diaz and blockaded the rebels under Sacasa. On the sixth, six more warships were ordered to Nicaraguan waters.
+    And on the tenth, in a special message to Congress, President Coolidge said the government had proof that Mexico had helped to send munitions
+    to Sacasa''s revolutionaries. Behind Nicaragua is Mexico, wrote one Washington correspondent. On the fourth of January President Calles of
+    Mexico had ordered his new petroleum and alien land laws enforced, laws that threatened the titles of American oil companies. On the eighth
+    he said Mexico would be willing to take the dispute to the tribunal at The Hague. The Digest printed a photograph of Coolidge and Calles walking
+    arm in arm at the White House in 1924, and the question American businessmen were asking: are we drifting into war with Mexico? A congressman
+    from Alabama, George Huddleston, said he was not willing that a single American boy should lose his life so that the oil interests might pay
+    dividends. Inside Mexico, the government was also at war with the Church. On the tenth, the Bishop of Tabasco and forty other Catholic officials
+    were arrested for holding secret services, and the next day revolts were reported in five Mexican states. There was no war with the United
+    States. In the autumn Coolidge sent a new ambassador, Dwight Morrow, and the oil dispute was settled by compromise.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-2
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Dark possibilities in the Nicaraguan snarl, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.25
+  - file: web:ia:literary-digest_1927-01-22_92_4-2p
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Once they walked arm in arm: Coolidge and Calles at the White House, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.3
+    - 0.25
+    - 0.7
+    - 0.78
+  - file: web:ia:literary-digest_1927-01-22_92_4-4
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'How our "devil dogs" march through: US Marines on a train in Nicaragua, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.45
+    - 0.97
+    - 0.97
+  - file: curid:67378332
+    title: President Coolidge, Chief Justice Taft and General Calles at the White House, 31 October 1924 (National Photo Company, LoC)
+  - file: web:ia:literary-digest_1927-01-22_92_4-5
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n5.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n5/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The President's naval victory in Congress, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.5
+  - file: web:ia:literary-digest_1927-02-05_92_6-3
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n3.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n3/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The demand for arbitration with Mexico, The Literary Digest, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.45
+  - file: web:ia:literary-digest_1927-02-05_92_6-4
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '"Is there anything in Mexico worth this?": cartoon, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.45
+    - 0.55
+    - 0.97
+  - file: web:ia:literary-digest_1927-01-29_92_5-2
+    image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Our "imperialism" in Latin America under fire, The Literary Digest, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.6
+  - file: web:ia:literary-digest_1927-01-29_92_5-4
+    image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Dynamic news from the banana republics: cartoons, The Literary Digest, 29 January 1927'
+    date: '1927-01-29'
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.97
+  - file: web:ia:literary-digest_1927-01-22_92_4-57
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n57.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n57/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events: the President''s message on Mexico and Nicaragua, 10 January, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.5
+    - 0.03
+    - 0.97
+    - 0.97
+- id: montreal
+  chapter: IV. The Saddest Fire
+  narration: 'In the Digest''s weekly chronicle of events, the news from Montreal took four lines. On Sunday the ninth of January, the Laurier
+    Palace, a cinema in the east end of the city, was showing a comedy at an afternoon matinee. Most of the audience were children, about two
+    hundred and fifty of them, many with no adult. Smoke began to fill the hall, and someone shouted fire. On one staircase, ushers who did not
+    yet understand the danger sent the children back toward their seats, and the doors at the bottom opened inward. In the crush, no one could
+    open them. The projectionist, Emile Massicotte, pulled about thirty children into his booth and passed them out of a window onto the marquee,
+    where firemen brought them down by ladder. An usher, Paul Champagne, led others down the second stairway. Seventy eight children died, most
+    of them from the smoke, some crushed on the stairs. Only two were killed by the fire itself. Two days later more than fifty thousand people
+    watched the funeral procession. Quebec answered with a law that banned children under sixteen from the cinema. It stayed in force until 1961.
+    And the building rules were changed: the doors of public buildings had to open outward.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-57m
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n57.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n57/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events, 9 January: the fire in the Laurier Palace Theater, Montreal, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.5
+    - 0.03
+    - 0.97
+    - 0.5
+  - file: curid:146571038
+    title: Funeral procession for the children killed in the Montreal cinema fire, January 1927 (Spaarnestad)
+- id: baseball
+  chapter: V. A Hearing in Chicago
+  narration: 'In Chicago, wrote Time, half the people in the city seemed to be jammed on the sidewalk outside the People''s Gas Building. Upstairs,
+    in the office of the baseball commissioner, Charles Swede Risberg, one of the eight White Sox players banned for life after the World Series
+    of 1919, told how Detroit had thrown a series of games to the White Sox in 1917. He spoke for an hour and five minutes, in front of the twenty
+    nine famous players he accused. Then they spent four hours denying everything. Yes, they said, the White Sox had paid some money to Detroit,
+    but only as a reward for beating Boston. Eddie Collins called the story a lie. Judge Landis listened in a wing collar, chewing a cigar, and
+    in the back of the room sat Will Rogers. On the twelfth of January Landis cleared them all. Two weeks later he cleared Ty Cobb and Tris Speaker
+    as well, the two great names accused in our last episode. Both played again that spring.
+
+    '
+  images:
+  - file: web:ia:sim_time_1927-01-17_9_3-27
+    image: https://archive.org/download/sim_time_1927-01-17_9_3/page/n27.jpg
+    page_url: https://archive.org/details/sim_time_1927-01-17_9_3/page/n27/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Time, via Internet Archive
+    title: Sport, Time, 17 January 1927, Time, 17 January 1927
+    date: '1927-01-17'
+    crop:
+    - 0.02
+    - 0.02
+    - 0.98
+    - 0.98
+  - file: curid:111401997
+    title: 'The 1917 Chicago White Sox: Eddie Collins and Swede Risberg in the back row'
+  - file: curid:80867475
+    title: The "Black Sox" with their lawyers at their trial, 1921; Risberg third from left
+  - file: curid:67786288
+    title: Judge Kenesaw M. Landis, Commissioner of Baseball, 1924 (National Photo Company, LoC)
+  - file: web:ia:literary-digest_1927-01-22_92_4-57b
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n57.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n57/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events, 5 January: the White Sox and Detroit players before Commissioner Landis, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.5
+    - 0.45
+    - 0.97
+    - 0.97
+- id: rosebowl
+  chapter: VI. Seven All in Pasadena
+  narration: 'On New Year''s Day in Pasadena, Alabama played Stanford in the Rose Bowl in front of fifty seven thousand people, a record. Stanford
+    scored first and led seven to nothing for most of the afternoon. In the last minutes Stanford had to punt. Time described what happened next:
+    Wilton of Stanford punted. Winslett of Alabama leaped in the air. With a dull boom the ball bounced back to Stanford''s fourteen yard line.
+    Alabama, outplayed all afternoon, scored a touchdown, kicked the extra point, and the game ended seven all. It was the last Rose Bowl ever
+    to end in a tie.
+
+    '
+  images:
+  - file: web:ia:sim_time_1927-01-10_9_2-25
+    image: https://archive.org/download/sim_time_1927-01-10_9_2/page/n25.jpg
+    page_url: https://archive.org/details/sim_time_1927-01-10_9_2/page/n25/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Time, via Internet Archive
+    title: 'Sport: the Rose Bowl, Time, 10 January 1927, Time, 10 January 1927'
+    date: '1927-01-10'
+    crop:
+    - 0.02
+    - 0.02
+    - 0.98
+    - 0.98
+  - file: curid:182584098
+    title: Pop Warner's Stanford team against Southern California, October 1925
+- id: ford
+  chapter: VII. Ships Into Flivvers
+  narration: 'The Digest''s science pages had a story about Henry Ford. In August 1925 the Ford Motor Company had bought one hundred and ninety
+    nine steel ships from the government''s surplus fleet, most of them built in the war, for one million six hundred and ninety seven thousand
+    dollars, about eight and a half thousand dollars a ship. Then Ford spent about two million dollars more building a plant to take them apart.
+    The ships were towed from the coast, up the Saint Lawrence and through the Great Lakes, to the Fordson works at Detroit. The first one, the
+    Lake Fondulac, was an experiment that lasted six months. By May 1926 the dismantling line was ready. It worked like a car factory in reverse:
+    ten ships in line, each at a different stage. The wood was pulled out, the nails removed, and the planks cut into packing cases. Engines and
+    boilers were stored for future use. The steel went into Ford cars. Most of these ships, the writer said, had been part of the bridge to France,
+    and they were not being wrecked but going back into civil life.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-18
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n18.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n18/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'The first ship on the way to the Ford scrap-heap: the Lake Fondulac towed up the Great Lakes, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.02
+    - 0.04
+    - 0.98
+    - 0.28
+  - file: web:ia:literary-digest_1927-01-22_92_4-18h
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n18.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n18/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Turning war-ships into flivvers, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.02
+    - 0.27
+    - 0.98
+    - 0.6
+  - file: web:ia:literary-digest_1927-01-22_92_4-19
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n19/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Surplus ships waiting to be scrapped at the Ford plant, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.02
+    - 0.03
+    - 0.98
+    - 0.3
+  - file: web:ia:literary-digest_1927-01-22_92_4-19b
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n19.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n19/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Marine engines and boilers stored for future use, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.15
+    - 0.55
+    - 0.85
+    - 0.9
+- id: glozel
+  chapter: VIII. An Alphabet in a Cow Field
+  narration: 'In March 1924, near the hamlet of Glozel in central France, a seventeen year old farmer''s son, Emile Fradin, was ploughing with
+    a cow when its foot sank into a hole. Underneath was a chamber with walls of clay brick. A doctor from nearby Vichy, Antonin Morlet, paid
+    the family two hundred francs to dig, and the finds poured out: clay tablets covered in letters, carved bones, a pebble with a reindeer on
+    it. In January 1927 the Digest reported the quarrel they had started. Professor Michael Rostovtzeff told the Yale Classical Club that if the
+    finds were genuine, they would prove that culture in the West was some twenty thousand years older than in the East. Their supporters claimed
+    the tablets held the first alphabet ever devised. Rostovtzeff added that many leading scholars suspected forgery, or a site that had been
+    salted. In Paris the historian Camille Jullian read one tablet as Latin. The Digest printed the tablets and asked the obvious questions. Was
+    the find authentic? How old was it? In November 1927 an international commission dug at Glozel for three days and declared almost everything
+    a fake. A study for the French Ministry of Culture in 1995 dated most of the objects to the Middle Ages, with many later forgeries among them.
+    Emile Fradin never admitted anything. He died in 2010, at the age of one hundred and three.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-20h
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: France's prehistoric inscriptions, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.2
+  - file: web:ia:literary-digest_1927-01-22_92_4-20t
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: An inscribed tablet from Glozel, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.22
+    - 0.12
+    - 0.78
+    - 0.34
+  - file: web:ia:literary-digest_1927-01-22_92_4-20d
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: A pictured deer found at Glozel, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.3
+    - 0.84
+    - 0.72
+    - 0.99
+  - file: curid:112257966
+    title: Dr Antonin Morlet examining a find at Glozel, November 1927 (Agence Meurisse)
+  - file: curid:22121989
+    title: Excavation at Glozel, November 1927 (Agence Meurisse)
+  - file: curid:22122296
+    title: The international commission at Glozel, November 1927 (Agence Meurisse)
+- id: metropolis
+  chapter: IX. A City of a Hundred Years Hence
+  narration: 'On the tenth of January 1927, a film opened at the Ufa-Palast am Zoo in Berlin. The Illustrated London News gave it two pages, a
+    few days later, and expected it in London in February. Metropolis, it explained, is the story of a city of a hundred years hence. The rich
+    live in luxury. The workers, who are fodder for the metal monsters in the machine rooms, live underground in darkness. An engineer, Rotwang,
+    builds for the master of the city a mechanical woman with the brain and powers of a human being. The magazine showed how it was done: the
+    model city, the great machines, and the actress Brigitte Helm in the robot''s costume. The director was Fritz Lang. Filming had taken seventeen
+    months and cost more than five million marks. The critics admired the pictures and laughed at the story. H. G. Wells called it silly. The
+    film was cut soon after the premiere, and for eighty years a quarter of it was thought to be lost, until a damaged copy was found in Buenos
+    Aires in 2008. A city of a hundred years hence. That is, more or less, now.
+
+    '
+  images:
+  - file: curid:77921035
+    title: Poster for Metropolis by Boris Bilinsky, 1927
+  - file: web:ia:sim_illustrated-london-news_1927-01-15_170_4577-15t
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-15_170_4577/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-15_170_4577/page/n15/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Robot woman and real woman: scenes from Metropolis, The Illustrated London News, 15 January 1927'
+    date: '1927-01-15'
+    crop:
+    - 0.02
+    - 0.04
+    - 0.98
+    - 0.5
+  - file: web:ia:sim_illustrated-london-news_1927-01-15_170_4577-15b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-15_170_4577/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-15_170_4577/page/n15/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Scenes from Metropolis, The Illustrated London News, 15 January 1927
+    date: '1927-01-15'
+    crop:
+    - 0.02
+    - 0.48
+    - 0.98
+    - 0.97
+  - file: web:ia:sim_illustrated-london-news_1927-01-15_170_4577-16t
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-15_170_4577/page/n16.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-15_170_4577/page/n16/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'How the new robot picture was made: filming Metropolis, The Illustrated London News, 15 January 1927'
+    date: '1927-01-15'
+    crop:
+    - 0.02
+    - 0.03
+    - 0.98
+    - 0.52
+  - file: web:ia:sim_illustrated-london-news_1927-01-15_170_4577-16b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-15_170_4577/page/n16.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-15_170_4577/page/n16/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Filming Metropolis at the Ufa studios, The Illustrated London News, 15 January 1927
+    date: '1927-01-15'
+    crop:
+    - 0.02
+    - 0.5
+    - 0.98
+    - 0.97
+  - file: curid:143488535
+    title: Brigitte Helm as Maria on the set of Metropolis, 1926 (Horst von Harbou)
+  - file: curid:143566395
+    title: Brigitte Helm in the robot costume, with Fritz Lang and the composer Gottfried Huppertz, 1926 (Horst von Harbou)
+  - file: curid:146285809
+    title: Set photograph from Metropolis, 1926 (Horst von Harbou)
+  - file: curid:168897865
+    title: Page from a 1927 British programme for Metropolis
+- id: science
+  chapter: X. Helium and Pictures by Radio
+  narration: 'Two smaller items from the science pages. At the Bureau of Mines in Pittsburgh, the Navy and the Public Health Service were testing
+    helium as a breathing gas for divers. Coming up too fast from deep water causes the bends, and the hope was that helium would let divers work
+    longer and deeper. In the lobby of the station hung the bell of the submarine S-51, brought up from a hundred and thirty five feet. And on
+    the tenth of January, in New York, the engineer Ernst Alexanderson showed the Institute of Radio Engineers moving pictures sent by radio.
+    A year after John Logie Baird''s demonstration in London, television was on its way.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-52
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n52.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n52/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Curing the bends with helium, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.6
+  - file: web:ia:literary-digest_1927-01-22_92_4-57r
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n57.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n57/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: 'Current Events, 10 January: motion pictures by radio shown by Dr. E. F. W. Alexanderson, The Literary Digest, 22 January 1927'
+    date: '1927-01-22'
+    crop:
+    - 0.5
+    - 0.45
+    - 0.97
+    - 0.97
+  - file: curid:146526749
+    title: An apparatus of Dr. Ernst Alexanderson for sending pictures by radio, New York, 1927 (Spaarnestad)
+  - file: curid:143932729
+    title: Ernst Alexanderson with his television receiver, January 1928
+- id: ads
+  chapter: XI. What Money Could Buy
+  narration: 'And in the advertisements: a fountain pen guaranteed for a lifetime cost eight dollars seventy five, or one dollar for the Ingersoll
+    Dollar Pen. A cone loud speaker in a mahogany cabinet cost thirty dollars. The Pennsylvania Railroad promised to get its trains through swiftly,
+    safely and on time, and a tire maker announced America''s first scientifically correct balloon tire.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-1
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n1.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n1/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Sheaffer Lifetime pen advertisement, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+  - file: web:ia:literary-digest_1927-01-29_92_5-57
+    image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n57.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n57/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Ingersoll Dollar Pen advertisement, The Literary Digest, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.03
+    - 0.03
+    - 0.4
+    - 0.97
+  - file: web:ia:literary-digest_1927-01-22_92_4-36
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n36.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n36/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Pennsylvania Railroad advertisement, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+  - file: web:ia:literary-digest_1927-01-22_92_4-47
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n47.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n47/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Miller balloon tire advertisement, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+  - file: web:ia:literary-digest_1927-01-22_92_4-32
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n32.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n32/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: RCA Radiotron advertisement, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+- id: closing
+  chapter: Next Time
+  narration: 'Next time: the eleventh to the twentieth of January 1927. The end of the Monkey Trial, more trouble on the Yangtze, and the cartoonists''
+    view of the world. If you enjoyed this look through the old magazines, subscribe, and come back in ten days for the next one hundred years
+    ago.
+
+    '
+  images:
+  - file: web:ia:literary-digest_1927-01-22_92_4-0
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 22 January 1927
+    date: '1927-01-22'
+  - file: web:ia:literary-digest_1927-01-29_92_5-0
+    image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 29 January 1927
+    date: '1927-01-29'

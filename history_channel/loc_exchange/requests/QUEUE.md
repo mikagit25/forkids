@@ -738,3 +738,21 @@ Format notes so nothing is lost next time:
 - local files in inbox: give `source: navy|cia|nara...` + `id:` that is part of the file name (not `source: inbox`); I added the `navy` source (history.navy.mil) for NHHC photos;
 - images under ~700 px on the short side are rejected by fetch (K-129 Commons photo 511 px, Glomar launch 356 px, Suisun USGS 431 px, burial-at-sea video still 500 px, Istanbul museum LoC 640 px). If a bigger copy exists (CIA site, NHHC), please send that one — the burial-at-sea still is wanted, scene `burial` has only 1 image.
 Gaps now: troy ~53 short (merchant +8, moscow +9, smuggled +6, legacy +6, doubt +5, calvert +5, cold-open +7), azorian ~74 short (burial, chazhma, onsite, tug, leak, idea, voyage most), peshtigo unchanged ~94.
+
+## Status 8.12 — 8.12 batch imported (troy +20, azorian +9, peshtigo +5). Thank you!
+Dropped: duplicates (Calvert family twice, second Kohn copy, Commons copy of loc:96516246, museum plan 1915 already in, Sophia "Goldschmuck" = same photo as Treasure A), 2 extra Dardanelles maps, 3 extra Marshal Nedelin views, the two 1974 Ford NSC panoramas (scene `approval` is Nixon, June 1974), Alexander Nevsky monastery, 3 extra stereo cards, low-res Trempealeau stereo.
+Gaps now: troy ~34 short (legacy +6, cold-open +6, doubt +5, moscow +5, smuggled +4); azorian ~65 short (burial +9, idea +7, voyage +7, chazhma +6, onsite +5, tug +5, blackout +5, cold-open +5); peshtigo ~89 short (river +12, bridge +11, roar +10, drought +9, firestorm +8, ruins +8, sunday +7, morning +7, sugar-bush +6).
+
+## NEW: news-1927-01-d1 ("100 Years Ago", 1-10 January 1927) — publishes 1.01.2027, images wanted by ~24.12
+Script ready (13 scenes, ~2180 words). Magazines (Literary Digest, ILN, Time) are done; what is missing is newspapers and photos.
+ONLY material published/taken in 1926-1927 (period-only series), Chronicling America pages up to 1928 OK, `kind: newspaper` with crop.
+Scenes and what helps most:
+- `montreal` (has 2, needs ~10): Laurier Palace cinema fire, Montreal, Sunday 9 Jan 1927 — US newspaper front pages 10-11 Jan 1927 (Chronicling America: Evening Star, NY Evening Post etc.), headlines/photos of the theatre, the projectionist Emile Massicotte, the funeral 11 Jan. Nothing showing bodies.
+- `rosebowl` (has 2, needs ~6): Rose Bowl 1 Jan 1927, Alabama 7 Stanford 7 — sports pages 2-3 Jan 1927 with game photos; Alabama 1926 team photos (PD).
+- `baseball` (has 4, needs ~7): Risberg hearing before Landis, Chicago 5 Jan 1927 — newspaper photos 5-7 Jan 1927.
+- `phone` (has 9, needs ~12): front pages 7-8 Jan 1927 ("Talk to London"), photos of Rocky Point / Houlton / Rugby stations 1920s (PD only).
+- `hankow` (has 13, ok) and `mexico` (has 10, ok): newspaper headlines 4-11 Jan 1927 welcome (Hankow concession seized; Coolidge message on Mexico 10 Jan).
+- `ford` (has 4, needs ~8): Ford scrapping the Shipping Board fleet at River Rouge 1926-27, Lake Fondulac — only PD (LoC / newspapers), not The Henry Ford collection unless marked PD/CC0.
+- `glozel` (has 6, needs ~10): Glozel tablets / Emile Fradin / Dr Morlet 1926-27 (Gallica Agence Rol/Meurisse PD), newspaper pages.
+- `metropolis` (has 9, ok), `science` (has 4, ok).
+Files: picks/chrome-YYYY-MM-DD/news-1927-01-d1-N.yaml (one episode per file, scene ids exactly as above).
