@@ -1,0 +1,109 @@
+# TROY-SCHLIEMANN batch 10 - loc.gov 8.12.2026 (moscow: museums of Moscow c1900; merchant: St Petersburg / Nevsky Prospect, where Schliemann traded indigo 1846-1860s).
+
+- scene: moscow
+  lccn: "2001697460"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03800/03852v.jpg"
+  rights: "Photochrom / postcard - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2001697460/"
+  title: "[Rumjanzoff, (i.e., Rumiantsev), Museum, Moscow, Russia]"
+  date: "[between ca. 1890 and ca. 1900]."
+  note: "Rumyantsev Museum (Pashkov House), Moscow, photochrom c1890-1900 - Moscow museum culture before the Pushkin Museum; v.jpg 1024x762"
+
+- scene: moscow
+  lccn: "2021641184"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36200/1s36282v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641184/"
+  title: "The great Roumiantzof museum, Moscow, Russia"
+  date: "[1901]"
+  note: "The great Rumyantsev museum, Moscow, 1901; v.jpg 1024x532 (stereo card - crop one half)"
+
+- scene: moscow
+  lccn: "2021641185"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36200/1s36283v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641185/"
+  title: "Roumiantzof museum, Moscow, Russia"
+  date: "[1903]"
+  note: "Rumyantsev museum, Moscow, 1903; v.jpg 1024x532 (stereo card - crop one half)"
+
+- scene: moscow
+  lccn: "2004673106"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36200/1s36280v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2004673106/"
+  title: "The Rumiants of museum, Moscow, Russia"
+  date: "c1898."
+  note: "Rumyantsev museum, Moscow, c1898; v.jpg 1024x532 (stereo card - crop one half)"
+
+- scene: moscow
+  lccn: "2021641721"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36300/1s36395v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641721/"
+  title: "In the gallery royal museum of the Kremlin, Moscow, Russia"
+  date: "[1903]"
+  note: "Gallery of the royal museum (Armoury) of the Kremlin, Moscow, 1903; v.jpg 1024x532 (stereo card - crop one half)"
+
+- scene: moscow
+  lccn: "2021641550"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36300/1s36306v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641550/"
+  title: "The historical museum and the tesurrection gate, Moscow, Russia"
+  date: "[1902]"
+  note: "State Historical Museum and Resurrection Gate, Moscow, 1902; v.jpg 1024x532 (stereo card - crop one half)"
+
+- scene: moscow
+  lccn: "2021641574"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36300/1s36333v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641574/"
+  title: "The historical museum, and resurrection gate of the Kitai Gorod, Moscow, Russia"
+  date: "[1898]"
+  note: "Historical Museum and Resurrection gate of the Kitai Gorod, 1898; v.jpg 1024x532 (stereo card - crop one half)"
+
+- scene: merchant
+  lccn: "2021641335"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36000/1s36020v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641335/"
+  title: "Nevsky Prospect, St. Petersburg"
+  date: "1900"
+  note: "Nevsky Prospect, St. Petersburg, 1900; v.jpg 1024x535 (stereo card - crop one half)"
+
+- scene: merchant
+  lccn: "2021641365"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36000/1s36050v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641365/"
+  title: "The Royal Palace from Nevsky Prospect, St. Petersburg, Russia"
+  date: "1902"
+  note: "The Royal Palace from Nevsky Prospect, St. Petersburg, 1902; v.jpg 1024x533 (stereo card - crop one half)"
+
+- scene: merchant
+  lccn: "2021641358"
+  image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s30000/1s36000/1s36000/1s36043v.jpg"
+  rights: "stereograph - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2021641358/"
+  title: "Nevsky Prospect, the principal street of St. Petersburg, Russia, (looking east)"
+  date: "1897"
+  note: "Nevsky Prospect, the principal street of St. Petersburg, 1897; v.jpg 1024x531 (stereo card - crop one half)"
+
+- scene: merchant
+  lccn: "2025715191"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b10000/1b12000/1b12300/1b12391v.jpg"
+  rights: "No known restrictions on publication (check item)"
+  page_url: "https://www.loc.gov/pictures/item/2025715191/"
+  title: "St. Petersbourg. Perspective de Nevsky"
+  date: "[between 1890 and 1910]"
+  note: "St. Petersburg, perspective of Nevsky Prospect (postcard); v.jpg 1024x671"
+
+- scene: merchant
+  lccn: "2025715210"
+  image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b10000/1b12000/1b12400/1b12410v.jpg"
+  rights: "No known restrictions on publication (check item)"
+  page_url: "https://www.loc.gov/pictures/item/2025715210/"
+  title: "St.-Petersbourg. Couvent d'Alexandre Nevsky"
+  date: "[between 1901 and 1915]"
+  note: "St. Petersburg, Alexander Nevsky monastery (postcard); v.jpg 1024x683"
