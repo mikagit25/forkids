@@ -427,6 +427,39 @@ def _save_type_history(history: dict):
     TYPE_HISTORY_PATH.write_text(_j.dumps(history, indent=2))
 
 
+# 8.12.2026 owner: alternate THEMES between slots (not a week of peek-a-boo / colours in a row).
+EN_THEMES = (("colors", ("sensory_coloring", "sensory_sorting", "sensory_colors", "color_")),
+             ("letters", ("abctrain", "alphabet", "abc_")),
+             ("counting", ("counting", "sensory_train", "carousel", "number")),
+             ("sleep", ("sensory_sleep", "lullab", "sleep")),
+             ("peekaboo", ("peekaboo",)), ("aquarium", ("aquarium",)), ("vehicles", ("vehicles",)),
+             ("stars", ("sensory_stars",)), ("highcontrast", ("highcontrast",)),
+             ("dance", ("_bounce_", "_march_", "_calypso_", "_disco_", "dance")))
+
+
+def en_theme(name: str) -> str:
+    for theme, pats in EN_THEMES:
+        if any(x in name for x in pats):
+            return theme
+    return "other"
+
+
+def _neighbour_themes(queue: str) -> tuple[set, set]:
+    """Themes of the slots right next to this one (previous, next) and two back, from schedule_ahead.json."""
+    sched = _load_schedule().get(queue, {})
+    now = _now()
+    items = []
+    for iso, v in sched.items():
+        try:
+            items.append((datetime.fromisoformat(iso.replace("Z", "+00:00")), en_theme(v.get("file", ""))))
+        except Exception:
+            pass
+    before = [th for dt, th in sorted(items) if dt < now - timedelta(hours=1)][-2:]
+    after = [th for dt, th in sorted(items) if dt > now + timedelta(hours=1)][:1]
+    near = set(before[-1:]) | set(after)
+    return near, set(before) - near
+
+
 def _on_cooldown(video_type: str, history: dict) -> bool:
     """Return True if this type was published recently and should be deprioritised."""
     last_str = history.get(video_type)
@@ -559,6 +592,7 @@ def main():
         all_queue = [specific]
     else:
         type_history = _load_type_history() if args.queue == "en" else {}
+        near_th, far_th = _neighbour_themes(args.queue) if args.queue == "en" else (set(), set())
 
         def _sort_key(p: Path):
             name = p.name
@@ -585,7 +619,9 @@ def main():
                 except Exception:
                     pass
                 # on cooldown → priority 3 (goes to end); free → priority 1
-                return (3 if _on_cooldown(vtype, type_history) else 1, rank, p.stat().st_mtime)
+                th = en_theme(name)
+                pri = 3 if _on_cooldown(vtype, type_history) or th in near_th else (2 if th in far_th else 1)
+                return (pri, rank, p.stat().st_mtime)
             if active_queue_dir == QUEUE_SD_DIR:
                 if name.startswith("sd_comp_"):
                     # Made for today's programme slot (meta publish_dow) → first; then today's theme; then others
