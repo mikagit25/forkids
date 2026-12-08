@@ -1,0 +1,64 @@
+# PESHTIGO-1871 batch 10 - loc.gov 8.12.2026: Wisconsin villages, lakes and settler cabins (sugar-bush / sunday).
+
+- scene: sunday
+  lccn: "2006677578"
+  image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/09900/09965v.jpg"
+  rights: "Photochrom / postcard - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2006677578/"
+  title: "[Trempealeau, Wisconsin]"
+  date: "[between 1874 and 1880]"
+  note: "Trempealeau, Wisconsin - Mississippi river town, 19th c. stereo view; v.jpg 1024x521"
+
+- scene: sunday
+  lccn: "2016797804"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04232v.jpg"
+  rights: "Detroit Publishing Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016797804/"
+  title: "[Green Lake, Wis., from Pleasant Point]"
+  date: "c1898."
+  note: "Green Lake, Wisconsin, from Pleasant Point, c1890s; v.jpg 1024x800"
+
+- scene: sunday
+  lccn: "2016797810"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04240v.jpg"
+  rights: "Detroit Publishing Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016797810/"
+  title: "[Gr]een Lake, Wis."
+  date: "[between 1880 and 1899]"
+  note: "Green Lake, Wisconsin, c1890s; v.jpg 1024x798"
+
+- scene: sunday
+  lccn: "2016797812"
+  image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04242v.jpg"
+  rights: "Detroit Publishing Co. - no known restrictions"
+  page_url: "https://www.loc.gov/pictures/item/2016797812/"
+  title: "[Green Lake, Wis., old mill at railway station]"
+  date: "[between 1880 and 1899]"
+  note: "Green Lake, Wisconsin - old mill at the railway station, c1890s; v.jpg 1024x800"
+
+- scene: sugar-bush
+  lccn: "2016631212"
+  image: "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:40300:40394/full/pct:50/0/default.jpg"
+  rights: "Carol M. Highsmith Archive - public domain (gift to LoC)"
+  page_url: "https://www.loc.gov/pictures/item/2016631212/"
+  title: "Immigrant's cabin at the Swiss Historical Village & Museum in New Glarus, Wisconsin, a tow"
+  date: "2016-08-29."
+  note: "Immigrant log cabin (preserved, Swiss Historical Village, New Glarus WI; Highsmith 2016) - 1850s-70s Wisconsin settler house; IIIF 50% = 4213 px wide"
+
+- scene: sugar-bush
+  lccn: "2016631223"
+  image: "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:40400:40405/full/pct:50/0/default.jpg"
+  rights: "Carol M. Highsmith Archive - public domain (gift to LoC)"
+  page_url: "https://www.loc.gov/pictures/item/2016631223/"
+  title: "Settler's cabin at the Swiss Historical Village & Museum in New Glarus, Wisconsin, a town"
+  date: "2016-08-29."
+  note: "Settler log cabin (preserved, New Glarus WI; Highsmith 2016); IIIF 50% = 4213 px wide"
+
+- scene: sugar-bush
+  lccn: "2016631231"
+  image: "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:40400:40413/full/pct:50/0/default.jpg"
+  rights: "Carol M. Highsmith Archive - public domain (gift to LoC)"
+  page_url: "https://www.loc.gov/pictures/item/2016631231/"
+  title: "Old tools hang on a settler's cabin wall at the Swiss Historical Village & Museum in New G"
+  date: "2016-08-29."
+  note: "Old tools on a settler cabin wall (New Glarus WI; Highsmith 2016); IIIF 50% = 4213 px wide"
