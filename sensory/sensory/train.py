@@ -24,6 +24,11 @@ W, H, FPS = 1920, 1080, 30
 TRACK_Y = 880                      # rail top on screen (constant for every zoom)
 ENG_L, WW, GAP = 780, 860, 48      # engine length, wagon length, coupling gap (train units = px at zoom 1)
 WAGON_H = 190                      # wagon body height
+# owner 8.12: one friend is the biggest, ten the smallest - all must fit in the wagon and be well visible
+SEAT_R = [0, 180, 150, 118, 100, 90, 82, 74, 68, 63, 58]
+# the driver: bigger, seen down to the waist through a tall cab window
+CAB_TOP, DRIVER_R, DRIVER_Y, DRIVER_DX = 420, 250, 155, 0.30
+CAB_WIN = lambda xl, base, s: (xl + 25 * s, base - 395 * s, 250 * s, 215 * s)
 
 FRUITS = {   # character -> (singular, plural)
     "berry": ("strawberry", "strawberries"), "blueberry": ("blueberry", "blueberries"),
@@ -419,16 +424,16 @@ def draw_engine(ctx, X0, s, wheel_angle, t):
     ctx.fill()
     # cab with an open window (Happy Bear, drawn before this layer, shows through it)
     ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
-    _rrect(ctx, xl, base - 330 * s, 300 * s, 290 * s, 24 * s)
-    _rrect(ctx, xl + 60 * s, base - 300 * s, 180 * s, 120 * s, 22 * s)
-    g = cairo.LinearGradient(0, base - 330 * s, 0, base - 40 * s)
+    _rrect(ctx, xl, base - CAB_TOP * s, 300 * s, (CAB_TOP - 40) * s, 24 * s)
+    _rrect(ctx, *CAB_WIN(xl, base, s), 22 * s)
+    g = cairo.LinearGradient(0, base - CAB_TOP * s, 0, base - 40 * s)
     g.add_color_stop_rgb(0, *[min(1, c * 1.18 + 0.06) for c in d["cab"]])
     g.add_color_stop_rgb(1, *[c * 0.72 for c in d["cab"]])
     ctx.set_source(g)
     ctx.fill()
     ctx.set_fill_rule(cairo.FILL_RULE_WINDING)
     ctx.set_source_rgb(*d["dark"])                           # roof
-    _rrect(ctx, xl - 20 * s, base - 362 * s, 340 * s, 44 * s, 18 * s)
+    _rrect(ctx, xl - 20 * s, base - (CAB_TOP + 32) * s, 340 * s, 44 * s, 18 * s)
     ctx.fill()
     # cow-catcher
     ctx.set_source_rgb(*d["trim"])
@@ -478,17 +483,15 @@ class Renderer:
 
     def fruit_slots(self, k):
         """Seat positions (train-frame dx from wagon centre, dy, radius) for k fruits: two rows of up to 5."""
-        n_back = max(0, k - 5)
-        front = k - n_back
+        r = SEAT_R[k]
+        front = k if k <= 3 else (k + 1) // 2           # 1-3 in one row, 4-10 in two rows (bigger row in front)
+        back = k - front
         out = []
-        r = 66 if k <= 5 else 58
-        for row, n, dy in ((0, front, 0), (1, n_back, -95)):
-            if n == 0:
-                continue
-            span = WW * 0.80
+        step = 2.1 * r                                  # neighbours almost touch: fewer friends -> bigger friends
+        for row, n, dy in ((0, front, 0.0), (1, back, -0.95 * r)):
             for i in range(n):
-                dx = -span / 2 + span * (i + 0.5) / n
-                out.append((dx + (30 if row else 0), dy, r, row))
+                dx = (i - (n - 1) / 2) * step + (step / 2 if row and n == front else 0)   # back row sits in the gaps
+                out.append((dx, dy, r, row))
         return out
 
     def frame(self, t: float) -> np.ndarray:
@@ -512,7 +515,7 @@ class Renderer:
         X0b = X(0)
         xl = X0b - ENG_L * s                                 # cab interior behind the driver
         ctx.set_source_rgb(0.98, 0.90, 0.72)
-        _rrect(ctx, xl + 60 * s, TRACK_Y - 46 * s - 300 * s, 180 * s, 120 * s, 22 * s)
+        _rrect(ctx, *CAB_WIN(xl, TRACK_Y - 46 * s, s), 22 * s)
         ctx.fill()
         canvas = over(canvas, to_array(surf))
 
@@ -529,9 +532,10 @@ class Renderer:
             if not (-WW * s < xc < W + WW * s):
                 continue
             ch = self.fr[P.fruits[k - 1]]
-            seat_y = TRACK_Y - 46 * s - WAGON_H * s - 22 * s
+            seat_y = TRACK_Y - 46 * s - WAGON_H * s - 0.6 * SEAT_R[k] * s   # ~80% of the front row above the wall
             recount = next((sg for sg in P.segs if sg[0] == "recount" and sg[3]["k"] == k
                             and sg[1] <= beat < sg[2]), None)
+            wagon_items = []
             for i, (dx, dy, r, row) in enumerate(self.fruit_slots(k)):
                 land = P.pops.get((k, i), -1)
                 if beat < land - 1:
@@ -546,14 +550,24 @@ class Renderer:
                     pose["happy"] = True
                 if beat < land:
                     pose = {"sx": 1, "sy": 1, "dy": 0, "dx": 0, "smile": 1.2, "look": (0, 0.6)}
-                items.append((ch, xc + dx * s, y, r * s, pose))
+                wagon_items.append((row, (ch, xc + dx * s, y, r * s, pose)))
+            items.extend(it for _, it in sorted(wagon_items, key=lambda w: -w[0]))   # back row first, front row over it
         # the driver
         if -ENG_L * s - 200 < X0 < W + 400:
-            dpos = (X(0) - ENG_L * s + 150 * s, TRACK_Y - 46 * s - 250 * s)
+            xl0 = X(0) - ENG_L * s
+            wx, wy, ww, wh = CAB_WIN(xl0, TRACK_Y - 46 * s, s)
+            # the sprite's head is left of its centre: shift right so the face sits in the window, show it down to the chest
+            dpos = (wx + ww / 2 + DRIVER_DX * DRIVER_R * s, TRACK_Y - 46 * s - DRIVER_Y * s)
             pose = dance_pose(b_i, ph, "sway", 0.4)
             pose["dx"] *= s
             pose["dy"] *= s
-            items.insert(0, (self.bear, dpos[0], dpos[1] + 30 * s, 105 * s, pose))
+            drv = compose([(self.bear, dpos[0], dpos[1], DRIVER_R * s, pose)], W, H, t, rgba=True)
+            mask = np.zeros((H, W, 1), np.float32)                 # only what the cab window shows
+            y0, y1 = max(0, int(wy)), min(H, int(wy + wh))
+            x0_, x1_ = max(0, int(wx)), min(W, int(wx + ww))
+            if y1 > y0 and x1_ > x0_:
+                mask[y0:y1, x0_:x1_] = 1.0
+                canvas = over(canvas, drv * mask)
         if items:
             canvas = over(canvas, compose(items, W, H, t, rgba=True))
         # front walls + engine over the fruits' lower halves
