@@ -96,10 +96,10 @@ scenes:
     title: Americans on guard in Shanghai after mobs stormed the British concession in Hankow, The Literary Digest, 5 February 1927
     date: '1927-02-05'
     crop:
-    - 0.03
-    - 0.09
-    - 0.97
-    - 0.38
+    - 0.01
+    - 0.22
+    - 0.93
+    - 0.49
   - file: web:ia:literary-digest_1927-01-22_92_4-20
     image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
@@ -348,18 +348,6 @@ scenes:
     - 0.04
     - 0.98
     - 0.4
-  - file: web:ia:literary-digest_1927-02-05_92_6-0s
-    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n0.jpg
-    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n0/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: Americans on guard in Shanghai, The Literary Digest, 5 February 1927
-    date: '1927-02-05'
-    crop:
-    - 0.03
-    - 0.09
-    - 0.97
-    - 0.38
   - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-11
     image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n11.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n11/mode/1up
@@ -389,18 +377,6 @@ scenes:
 
     '
   images:
-  - file: web:ia:literary-digest_1927-01-22_92_4-2
-    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n2.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n2/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: Dark possibilities in the Nicaraguan snarl, The Literary Digest, 22 January 1927
-    date: '1927-01-22'
-    crop:
-    - 0.03
-    - 0.02
-    - 0.97
-    - 0.25
   - file: web:ia:literary-digest_1927-01-22_92_4-2p
     image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n2.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n2/mode/1up
@@ -409,10 +385,10 @@ scenes:
     title: 'Once they walked arm in arm: Coolidge and Calles at the White House, The Literary Digest, 22 January 1927'
     date: '1927-01-22'
     crop:
-    - 0.3
-    - 0.25
+    - 0.26
+    - 0.33
     - 0.7
-    - 0.78
+    - 0.87
   - file: web:ia:literary-digest_1927-01-22_92_4-4
     image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n4.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n4/mode/1up
@@ -471,10 +447,10 @@ scenes:
     title: Our "imperialism" in Latin America under fire, The Literary Digest, 29 January 1927
     date: '1927-01-29'
     crop:
-    - 0.03
     - 0.02
-    - 0.97
-    - 0.6
+    - 0.2
+    - 0.98
+    - 0.72
   - file: web:ia:literary-digest_1927-01-29_92_5-4
     image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n4.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n4/mode/1up
@@ -492,13 +468,13 @@ scenes:
     page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n57/mode/1up
     rights: Public domain (published 1927, US)
     credit: The Literary Digest, via Internet Archive
-    title: 'Current Events: the President''s message on Mexico and Nicaragua, 10 January, The Literary Digest, 22 January 1927'
+    title: 'Current Events, 8 January: President Calles offers arbitration; warships on the Yangtze, The Literary Digest, 22 January 1927'
     date: '1927-01-22'
     crop:
-    - 0.5
-    - 0.03
-    - 0.97
-    - 0.97
+    - 0.6
+    - 0.2
+    - 0.98
+    - 0.36
 - id: montreal
   chapter: IV. The Saddest Fire
   narration: 'In the Digest''s weekly chronicle of events, the news from Montreal took four lines. On Sunday the ninth of January, the Laurier
@@ -521,10 +497,10 @@ scenes:
     title: 'Current Events, 9 January: the fire in the Laurier Palace Theater, Montreal, The Literary Digest, 22 January 1927'
     date: '1927-01-22'
     crop:
-    - 0.5
-    - 0.03
-    - 0.97
-    - 0.5
+    - 0.6
+    - 0.36
+    - 0.98
+    - 0.52
   - file: curid:146571038
     title: Funeral procession for the children killed in the Montreal cinema fire, January 1927 (Spaarnestad)
 - id: baseball
@@ -565,10 +541,10 @@ scenes:
     title: 'Current Events, 5 January: the White Sox and Detroit players before Commissioner Landis, The Literary Digest, 22 January 1927'
     date: '1927-01-22'
     crop:
-    - 0.5
-    - 0.45
-    - 0.97
-    - 0.97
+    - 0.6
+    - 0.68
+    - 0.98
+    - 0.86
 - id: rosebowl
   chapter: VI. Seven All in Pasadena
   narration: 'On New Year''s Day in Pasadena, Alabama played Stanford in the Rose Bowl in front of fifty seven thousand people, a record. Stanford
@@ -587,10 +563,10 @@ scenes:
     title: 'Sport: the Rose Bowl, Time, 10 January 1927, Time, 10 January 1927'
     date: '1927-01-10'
     crop:
-    - 0.02
-    - 0.02
-    - 0.98
-    - 0.98
+    - 0.62
+    - 0.03
+    - 0.985
+    - 0.99
   - file: curid:182584098
     title: Pop Warner's Stanford team against Southern California, October 1925
 - id: ford
@@ -669,18 +645,6 @@ scenes:
 
     '
   images:
-  - file: web:ia:literary-digest_1927-01-22_92_4-20h
-    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: France's prehistoric inscriptions, The Literary Digest, 22 January 1927
-    date: '1927-01-22'
-    crop:
-    - 0.03
-    - 0.02
-    - 0.97
-    - 0.2
   - file: web:ia:literary-digest_1927-01-22_92_4-20t
     image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
@@ -693,18 +657,6 @@ scenes:
     - 0.12
     - 0.78
     - 0.34
-  - file: web:ia:literary-digest_1927-01-22_92_4-20d
-    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n20.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n20/mode/1up
-    rights: Public domain (published 1927, US)
-    credit: The Literary Digest, via Internet Archive
-    title: A pictured deer found at Glozel, The Literary Digest, 22 January 1927
-    date: '1927-01-22'
-    crop:
-    - 0.3
-    - 0.84
-    - 0.72
-    - 0.99
   - file: curid:112257966
     title: Dr Antonin Morlet examining a find at Glozel, November 1927 (Agence Meurisse)
   - file: curid:22121989
@@ -792,30 +744,30 @@ scenes:
 
     '
   images:
-  - file: web:ia:literary-digest_1927-01-22_92_4-52
-    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n52.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n52/mode/1up
+  - file: web:ia:literary-digest_1927-01-22_92_4-51
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n51.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n51/mode/1up
     rights: Public domain (published 1927, US)
     credit: The Literary Digest, via Internet Archive
     title: Curing the bends with helium, The Literary Digest, 22 January 1927
     date: '1927-01-22'
     crop:
-    - 0.03
-    - 0.02
-    - 0.97
-    - 0.6
-  - file: web:ia:literary-digest_1927-01-22_92_4-57r
-    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n57.jpg
-    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n57/mode/1up
+    - 0.33
+    - 0.5
+    - 0.68
+    - 0.99
+  - file: web:ia:literary-digest_1927-01-22_92_4-58r
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n58.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n58/mode/1up
     rights: Public domain (published 1927, US)
     credit: The Literary Digest, via Internet Archive
     title: 'Current Events, 10 January: motion pictures by radio shown by Dr. E. F. W. Alexanderson, The Literary Digest, 22 January 1927'
     date: '1927-01-22'
     crop:
-    - 0.5
-    - 0.45
-    - 0.97
-    - 0.97
+    - 0.0
+    - 0.33
+    - 0.34
+    - 0.62
   - file: curid:146526749
     title: An apparatus of Dr. Ernst Alexanderson for sending pictures by radio, New York, 1927 (Spaarnestad)
   - file: curid:143932729
@@ -843,10 +795,10 @@ scenes:
     title: Ingersoll Dollar Pen advertisement, The Literary Digest, 29 January 1927
     date: '1927-01-29'
     crop:
-    - 0.03
-    - 0.03
-    - 0.4
-    - 0.97
+    - 0.0
+    - 0.0
+    - 0.3
+    - 1.0
   - file: web:ia:literary-digest_1927-01-22_92_4-36
     image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n36.jpg
     page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n36/mode/1up
