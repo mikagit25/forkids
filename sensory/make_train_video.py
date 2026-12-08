@@ -74,8 +74,16 @@ def render_video(seed, bmap, total, out: Path, work: Path, procs=2):
     n = int(total * T.FPS)
     cuts = [n * i // procs for i in range(procs + 1)]
     parts = [work / f"part{i}.mp4" for i in range(procs)]
-    with mp.Pool(procs) as pool:
-        pool.map(_render_range, [(seed, bmap, cuts[i], cuts[i + 1], parts[i]) for i in range(procs)])
+    def done(p, nframes):                       # a part finished in an earlier run (same seed) is reused
+        if not p.exists():
+            return False
+        r = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
+                            "stream=nb_read_packets", "-of", "csv=p=0", str(p)], capture_output=True, text=True)
+        return r.stdout.strip().isdigit() and int(r.stdout.strip()) == nframes
+    todo = [(seed, bmap, cuts[i], cuts[i + 1], parts[i]) for i in range(procs) if not done(parts[i], cuts[i + 1] - cuts[i])]
+    if todo:
+        with mp.Pool(len(todo)) as pool:
+            pool.map(_render_range, todo)
     lst = work / "parts.txt"
     lst.write_text("".join(f"file '{p}'\n" for p in parts))
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
@@ -140,7 +148,7 @@ def main():
     ap.add_argument("--procs", type=int, default=2)
     a = ap.parse_args()
     seed = a.seed if a.seed is not None else int(datetime.datetime.now().timestamp()) % 100000
-    q = Path(a.queue_dir)
+    q = Path(a.queue_dir).resolve()          # absolute: the ffmpeg concat list resolves paths from its own folder
     q.mkdir(parents=True, exist_ok=True)
     work = q / f"_train_work_{seed}"
     work.mkdir(exist_ok=True)
