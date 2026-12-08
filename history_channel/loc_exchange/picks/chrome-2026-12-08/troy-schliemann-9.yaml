@@ -1,181 +1,115 @@
-# TROY-SCHLIEMANN batch 9 - Wikimedia Commons, PUBLIC DOMAIN / CC0 only, all >= 700 px short side (checked 8.12.2026).
-
-- scene: moscow
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Alexander_III_museum_floor_plan_%281915%29.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Alexander_III_museum_floor_plan_(1915).jpg"
-  rights: "Public domain - E. Zvyagintsev et al."
-  title: "Alexander III museum floor plan (1915)"
-  date: "1915"
-  note: "Floor plan of the Alexander III Museum of Fine Arts (today the Pushkin Museum), 1915; 1536x1164"
-
 - scene: calvert
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Family_portrait_with_Frank_Calvert.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Family_portrait_with_Frank_Calvert.jpg"
-  rights: "Public domain - Unknown authorUnknown author"
-  title: "Family portrait with Frank Calvert"
-  date: "1866"
-  note: "Family portrait with Frank Calvert, 1866 - the man who first identified Hisarlik; 1854x1219"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/9/90/Family_portrait_with_Frank_Calvert.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Family_portrait_with_Frank_Calvert.jpg
+  rights: Public domain - Unknown authorUnknown author
+  title: Family portrait with Frank Calvert
+  date: '1866'
+  note: Family portrait with Frank Calvert, 1866 - the man who first identified Hisarlik; 1854x1219
 - scene: calvert
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Portrait_of_Sophia.png"
-  page_url: "https://commons.wikimedia.org/wiki/File:Portrait_of_Sophia.png"
-  rights: "Public domain - Théodore Ralli"
-  title: "Portrait of Sophia"
-  date: "1878"
-  note: "Portrait of Sophia Schliemann, 1878; 1449x1706"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/1/15/Portrait_of_Sophia.png
+  page_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Sophia.png
+  rights: Public domain - Théodore Ralli
+  title: Portrait of Sophia
+  date: '1878'
+  note: Portrait of Sophia Schliemann, 1878; 1449x1706
+  match: Sophia Engastromenou
 - scene: calvert
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Carte_de_l%27Hellespont_ou_Canal_des_Dardanelles_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1822.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Carte_de_l'Hellespont_ou_Canal_des_Dardanelles_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1822.jpg"
-  rights: "Public domain - Marie-Gabriel-Florent-Auguste Comte de C"
-  title: "Carte de l'Hellespont ou Canal des Dardanelles - Choiseul-gouffier Gabriel Florent Auguste De - 1822"
-  date: "1822"
-  note: "Map of the Hellespont / Dardanelles, 1822; 1792x1422"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/2/24/Carte_de_l%27Hellespont_ou_Canal_des_Dardanelles_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1822.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Carte_de_l'Hellespont_ou_Canal_des_Dardanelles_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1822.jpg
+  rights: Public domain - Marie-Gabriel-Florent-Auguste Comte de C
+  title: Carte de l'Hellespont ou Canal des Dardanelles - Choiseul-gouffier Gabriel Florent Auguste De - 1822
+  date: '1822'
+  note: Map of the Hellespont / Dardanelles, 1822; 1792x1422
 - scene: calvert
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/8/86/A_view_of_the_Dardanelles%29.jpeg"
-  page_url: "https://commons.wikimedia.org/wiki/File:A_view_of_the_Dardanelles).jpeg"
-  rights: "Public domain - Carlo Bossoli"
-  title: "A view of the Dardanelles)"
-  date: ""
-  note: "Map of the Dardanelles, 1818; 2048x1308"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/c/cf/1843_map_of_the_Dardanelles.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:1843_map_of_the_Dardanelles.jpg
+  rights: Public domain - &lt;contributor xml:lang='pl'&gt;Meyer,
+  title: 1843 map of the Dardanelles
+  date: '1843'
+  note: Map of the Dardanelles, 1843; 1888x2462
 - scene: calvert
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/1843_map_of_the_Dardanelles.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:1843_map_of_the_Dardanelles.jpg"
-  rights: "Public domain - &lt;contributor xml:lang='pl'&gt;Meyer,"
-  title: "1843 map of the Dardanelles"
-  date: "1843"
-  note: "Map of the Dardanelles, 1843; 1888x2462"
-
-- scene: calvert
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Strait_of_the_Dardanelles.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Strait_of_the_Dardanelles.jpg"
-  rights: "Public domain - John Luffman"
-  title: "Strait of the Dardanelles"
-  date: "1800"
-  note: "Admiralty chart: entrance of the Dardanelles; 3012x3854"
-
-- scene: calvert
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Admiralty_Chart_No_1608_File-J._%26_C._Walker%2C_Asia_Minor._Entrance_of_the_Dardanelles%2C_with_the_Plain_of_Troy_and_Tenedos_%28FL37663356_3371095%29%2C_Published_1844.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_1608_File-J._&_C._Walker,_Asia_Minor._Entrance_of_the_Dardanelles,_with_the_Plain_of_Troy_and_Tenedos_(FL37663356_3371095),_Published_1844.jpg"
-  rights: "Public domain - J. &amp; C. Walker"
-  title: "Admiralty Chart No 1608 File-J. & C. Walker, Asia Minor. Entrance of the Dardanelles, with the Plain of Troy and Tenedos (FL37663356 3371095), Published 1844"
-  date: ""
-  note: "View of the Dardanelles (Bossoli); 12287x16348"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/6/68/Strait_of_the_Dardanelles.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Strait_of_the_Dardanelles.jpg
+  rights: Public domain - John Luffman
+  title: Strait of the Dardanelles
+  date: '1800'
+  note: 'Admiralty chart: entrance of the Dardanelles; 3012x3854'
 - scene: smuggled
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/1878_Sketch_Map_From_the_Dardanelles_To_the_Bosphorus.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:1878_Sketch_Map_From_the_Dardanelles_To_the_Bosphorus.jpg"
-  rights: "Public domain - Illustrated London News"
-  title: "1878 Sketch Map From the Dardanelles To the Bosphorus"
-  date: "1878-03-09"
-  note: "1878 sketch map from the Dardanelles to the Bosphorus (Illustrated London News); 4114x3094"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/f/fd/1878_Sketch_Map_From_the_Dardanelles_To_the_Bosphorus.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:1878_Sketch_Map_From_the_Dardanelles_To_the_Bosphorus.jpg
+  rights: Public domain - Illustrated London News
+  title: 1878 Sketch Map From the Dardanelles To the Bosphorus
+  date: '1878-03-09'
+  note: 1878 sketch map from the Dardanelles to the Bosphorus (Illustrated London News); 4114x3094
 - scene: cold-open
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Sophia_Schliemann_wearing_Treasure_A%2C_Troy.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Sophia_Schliemann_wearing_Treasure_A,_Troy.jpg"
-  rights: "Public domain - Elizabeth Simpson"
-  title: "Sophia Schliemann wearing Treasure A, Troy"
-  date: "circa 1873date QS:P,"
-  note: "Sophia Schliemann wearing the jewels of Treasure A, Troy (the famous 1874 photograph); 1120x1656"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/5/59/Sophia_Schliemann_wearing_Treasure_A%2C_Troy.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Sophia_Schliemann_wearing_Treasure_A,_Troy.jpg
+  rights: Public domain - Elizabeth Simpson
+  title: Sophia Schliemann wearing Treasure A, Troy
+  date: circa 1873date QS:P,
+  note: Sophia Schliemann wearing the jewels of Treasure A, Troy (the famous 1874 photograph); 1120x1656
 - scene: treasure
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Sophia_Schliemann_wearing_gold_jewelry.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Sophia_Schliemann_wearing_gold_jewelry.jpg"
-  rights: "Public domain - Unknown authorUnknown author"
-  title: "Sophia Schliemann wearing gold jewelry"
-  date: "circa 1873date QS:P,"
-  note: "Sophia Schliemann wearing the gold jewelry, c1873-74; 1093x1273"
-
-- scene: treasure
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sophia_Schliemann_Goldschmuck_Troja.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Sophia_Schliemann_Goldschmuck_Troja.jpg"
-  rights: "Public domain - Unknown authorUnknown author"
-  title: "Sophia Schliemann Goldschmuck Troja"
-  date: "Unknown date"
-  note: "Sophia Schliemann with the gold from Troy (Goldschmuck); 710x1023"
-
-- scene: merchant
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Heinrich_Schliemann_Kohn_BNF_Gallica.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_Kohn_BNF_Gallica.jpg"
-  rights: "Public domain - S.Kohn, Hofphotograph, Karlsbad. Upload,"
-  title: "Heinrich Schliemann Kohn BNF Gallica"
-  date: "1883. 2013-05-07 for"
-  note: "Heinrich Schliemann, photo by S. Kohn 1883 (BnF Gallica); 1996x2755"
-
-- scene: merchant
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Schliemann_Hodges.png"
-  page_url: "https://commons.wikimedia.org/wiki/File:Schliemann_Hodges.png"
-  rights: "Public domain - Sydney Hodges"
-  title: "Schliemann Hodges"
-  date: "1877"
-  note: "Heinrich Schliemann, portrait by Sydney Hodges 1877; 980x1252"
-
-- scene: merchant
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Heinrich_Schliemann_1879.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_1879.jpg"
-  rights: "Public domain - Unknown authorUnknown author"
-  title: "Heinrich Schliemann 1879"
-  date: "published 1879"
-  note: "Heinrich Schliemann, 1879; 862x1051"
-
-- scene: merchant
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Heinrich_Schliemann%2C_half-length_portrait%2C_facing_front_LCCN96516246.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann,_half-length_portrait,_facing_front_LCCN96516246.jpg"
-  rights: "Public domain - Miscellaneous Items in High Demand, PPOC"
-  title: "Heinrich Schliemann, half-length portrait, facing front LCCN96516246"
-  date: "1870"
-  note: "Heinrich Schliemann, half-length portrait c1870 (LoC, larger Commons copy); 3226x4096"
-
-- scene: merchant
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Family_portrait_with_Frank_Calvert.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Family_portrait_with_Frank_Calvert.jpg"
-  rights: "Public domain - Unknown authorUnknown author"
-  title: "Family portrait with Frank Calvert"
-  date: "1866"
-  note: "Portrait of Dr. Heinrich Schliemann c1871 (Rijksmuseum, CC0); 1854x1219"
-
-- scene: merchant
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Portret_van_Heinrich_Schliemann%2C_RP-F-2001-7-236-28.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Portret_van_Heinrich_Schliemann,_RP-F-2001-7-236-28.jpg"
-  rights: "CC0 - Rijksmuseum"
-  title: "Portret van Heinrich Schliemann, RP-F-2001-7-236-28"
-  date: "ca. 1872 - in of voo"
-  note: "Portrait of Heinrich Schliemann c1872 (Rijksmuseum, CC0); 7290x4652"
-
-- scene: merchant
-  source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Heinrich_Schliemann_-_S._Kohn_-_btv1b84506935_%281_of_2%29.jpg"
-  page_url: "https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_-_S._Kohn_-_btv1b84506935_(1_of_2).jpg"
-  rights: "Public domain - Kohn, S. (18..-19..? ; photographe). Fo"
-  title: "Heinrich Schliemann - S. Kohn - btv1b84506935 (1 of 2)"
-  date: "1883date QS:P571,+18"
-  note: "Heinrich Schliemann, S. Kohn 1883 (Gallica, 1 of 2); 2521x3692"
-
+  image: https://upload.wikimedia.org/wikipedia/commons/9/9a/Sophia_Schliemann_wearing_gold_jewelry.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Sophia_Schliemann_wearing_gold_jewelry.jpg
+  rights: Public domain - Unknown authorUnknown author
+  title: Sophia Schliemann wearing gold jewelry
+  date: circa 1873date QS:P,
+  note: Sophia Schliemann wearing the gold jewelry, c1873-74; 1093x1273
+  match: his dear wife
 - scene: smuggled
   source: commons
-  image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Athina_-_Iliou_Melathron.JPG"
-  page_url: "https://commons.wikimedia.org/wiki/File:Athina_-_Iliou_Melathron.JPG"
-  rights: "Public domain - Meissner &amp; Kargadouri"
-  title: "Athina - Iliou Melathron"
-  date: "1896"
-  note: "Iliou Melathron - Schliemann house in Athens, 1896; 1130x872"
+  image: https://upload.wikimedia.org/wikipedia/commons/8/8c/Sophia_Schliemann_Goldschmuck_Troja.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Sophia_Schliemann_Goldschmuck_Troja.jpg
+  rights: Public domain - Unknown authorUnknown author
+  title: Sophia Schliemann Goldschmuck Troja
+  date: Unknown date
+  note: Sophia Schliemann with the gold from Troy (Goldschmuck); 710x1023
+  match: had Sophia photographed
+- scene: merchant
+  source: commons
+  image: https://upload.wikimedia.org/wikipedia/commons/d/da/Schliemann_Hodges.png
+  page_url: https://commons.wikimedia.org/wiki/File:Schliemann_Hodges.png
+  rights: Public domain - Sydney Hodges
+  title: Schliemann Hodges
+  date: '1877'
+  note: Heinrich Schliemann, portrait by Sydney Hodges 1877; 980x1252
+- scene: merchant
+  source: commons
+  image: https://upload.wikimedia.org/wikipedia/commons/1/11/Heinrich_Schliemann_1879.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_1879.jpg
+  rights: Public domain - Unknown authorUnknown author
+  title: Heinrich Schliemann 1879
+  date: published 1879
+  note: Heinrich Schliemann, 1879; 862x1051
+- scene: merchant
+  source: commons
+  image: https://upload.wikimedia.org/wikipedia/commons/e/eb/Portret_van_Heinrich_Schliemann%2C_RP-F-2001-7-236-28.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Portret_van_Heinrich_Schliemann,_RP-F-2001-7-236-28.jpg
+  rights: CC0 - Rijksmuseum
+  title: Portret van Heinrich Schliemann, RP-F-2001-7-236-28
+  date: ca. 1872 - in of voo
+  note: Portrait of Heinrich Schliemann c1872 (Rijksmuseum, CC0); 7290x4652
+- scene: merchant
+  source: commons
+  image: https://upload.wikimedia.org/wikipedia/commons/a/af/Heinrich_Schliemann_-_S._Kohn_-_btv1b84506935_%281_of_2%29.jpg
+  page_url: https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_-_S._Kohn_-_btv1b84506935_(1_of_2).jpg
+  rights: Public domain - Kohn, S. (18..-19..? ; photographe). Fo
+  title: Heinrich Schliemann - S. Kohn - btv1b84506935 (1 of 2)
+  date: 1883date QS:P571,+18
+  note: Heinrich Schliemann, S. Kohn 1883 (Gallica, 1 of 2); 2521x3692
+- scene: naples
+  source: commons
+  image: https://upload.wikimedia.org/wikipedia/commons/a/af/Athina_-_Iliou_Melathron.JPG
+  page_url: https://commons.wikimedia.org/wiki/File:Athina_-_Iliou_Melathron.JPG
+  rights: Public domain - Meissner &amp; Kargadouri
+  title: Athina - Iliou Melathron
+  date: '1896'
+  note: Iliou Melathron - Schliemann house in Athens, 1896; 1130x872
