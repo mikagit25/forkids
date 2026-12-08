@@ -604,7 +604,7 @@ def main():
                 if name.startswith(("kids_classical_", "sort_fix_", "sleep_program_")):
                     return (5, 9, p.stat().st_mtime)
                 rank = 6
-                for pat, r in (("sensory_coloring", 0), ("sensory_sorting", 0), ("counting", 0), ("sensory_train", 0), ("sensory_colors", 0), ("sensory_vehicles", 1), ("sensory_stars", 1), ("sensory_sleep", 1), ("lullab", 1), ("highcontrast", 2),
+                for pat, r in (("sensory_coloring", 0), ("sensory_sorting", 0), ("counting", 0), ("sensory_train", 0), ("sensory_carousel", 0), ("sensory_abctrain", 0), ("sensory_colors", 0), ("sensory_vehicles", 1), ("sensory_stars", 1), ("sensory_sleep", 1), ("lullab", 1), ("highcontrast", 2),
                                ("_bounce_", 2), ("peekaboo", 3), ("aquarium", 3), ("_march_", 4),
                                ("_calypso_", 5), ("_disco_", 8)):
                     if pat in name:
