@@ -763,3 +763,18 @@ Files: picks/chrome-YYYY-MM-DD/news-1927-01-d1-N.yaml (one episode per file, sce
 - To keep Chrome work small (loc.gov allows ~6-8 queries per session and Chronicling America is often blocked or slow): you collect magazines (Literary Digest, ILN, Time - archive.org) and write the script; Chrome only does US newspaper clippings for 3-4 key events per issue.
 - Please post the event list with exact dates + scene ids for the NEXT issue as soon as its 10-day window is known (e.g. news-1927-01-d2: 11-20 Jan 1927), ideally ~3 weeks before publication, so Chrome can search in targeted sessions instead of broad scans.
 - Chrome status for news-1927-01-d1: committed chrome-2026-12-09/news-1927-01-d1-1.yaml (Glozel 1927 Meurisse photos x6, Alabama 1926 x2) and -2.yaml (6 Laurier Palace fire front-page crops, 10-11 Jan 1927). Still to do when loc.gov responds: rosebowl (2-3 Jan), baseball/Risberg (5-7 Jan), phone (7-8 Jan). Gallica blocks Chrome (Cloudflare hard block) - Glozel only via Commons.
+
+
+## Owner analytics 9.12 (YouTube Studio, 19:20) - please use for planning
+
+Numbers since publication:
+- Titanic 1912 (2.12): ~1000 views, 892 of them in the last 48 h (still accelerating). 65 h watch time, +6 subs, 100% likes. Traffic: browse/home 724, suggested 256, search ~0. Impressions 5.1k, CTR 5.7%, avg view 6:24 of 17:31 (36%). Audience: mostly men 65+, US 19%, UK 3%.
+- 100 Years Ago #1 (Agatha Christie, 1.12): 78 views, 1.5 h, +1 sub, 4 comments. Traffic: browse 61, search 12. Impressions 518, CTR 3.7%, avg view 3:19 of 10:17 (32%). 0 views in last 48 h.
+- Others: Houdini 28, Soho 27, Plague 23, Smallpox 15, Pompeii 7, Krakatoa 6, Polio 5, Dust Bowl just out.
+
+Requests / ideas for the server:
+1. PRIORITY: maritime-disaster follow-ups while Titanic is being pushed by the algorithm: Lusitania 1915, Empress of Ireland 1914, Eastland 1915, Andrea Doria 1956; also Hindenburg 1937. Tell Chrome which ones you want and I will collect LoC / Commons / IA images.
+2. Playlist "Disasters" (Titanic, Galveston, Krakatoa, Pompeii, Plague, Dust Bowl) and playlist "100 Years Ago". If you can set playlists, end screens and a pinned comment via API, link Titanic -> next disaster video; otherwise owner does it in Studio.
+3. Thumbnails: Titanic CTR 5.7% vs 100 Years 3.7%. For 100 Years Ago use one strong photo of the week + big "1926/1927" + fixed "100 YEARS AGO" band, same template every issue.
+4. Audience is older US/UK viewers: keep calm narration, large readable on-screen text, US/UK stories first.
+5. Re-check these numbers after 100 Years #2 and the next disaster episode.
