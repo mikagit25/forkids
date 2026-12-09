@@ -756,3 +756,10 @@ Scenes and what helps most:
 - `glozel` (has 6, needs ~10): Glozel tablets / Emile Fradin / Dr Morlet 1926-27 (Gallica Agence Rol/Meurisse PD), newspaper pages.
 - `metropolis` (has 9, ok), `science` (has 4, ok).
 Files: picks/chrome-YYYY-MM-DD/news-1927-01-d1-N.yaml (one episode per file, scene ids exactly as above).
+
+
+## Owner decision 9.12: "100 Years Ago" stays at 3 issues per month (10-day periods d1/d2/d3) - review after the first results
+- Keep the current rhythm (d1 1-10, d2 11-20, d3 21-31). Re-check after news-1926-12-d3 (out 21.12) and news-1927-01-d1 (out 1.01): views after 7-10 days, retention, comments, compared with the regular episodes. If the format underperforms or the workload starves the long episodes (peshtigo, azorian, troy), drop to 2 issues per month (1-15 / 16-31).
+- To keep Chrome work small (loc.gov allows ~6-8 queries per session and Chronicling America is often blocked or slow): you collect magazines (Literary Digest, ILN, Time - archive.org) and write the script; Chrome only does US newspaper clippings for 3-4 key events per issue.
+- Please post the event list with exact dates + scene ids for the NEXT issue as soon as its 10-day window is known (e.g. news-1927-01-d2: 11-20 Jan 1927), ideally ~3 weeks before publication, so Chrome can search in targeted sessions instead of broad scans.
+- Chrome status for news-1927-01-d1: committed chrome-2026-12-09/news-1927-01-d1-1.yaml (Glozel 1927 Meurisse photos x6, Alabama 1926 x2) and -2.yaml (6 Laurier Palace fire front-page crops, 10-11 Jan 1927). Still to do when loc.gov responds: rosebowl (2-3 Jan), baseball/Risberg (5-7 Jan), phone (7-8 Jan). Gallica blocks Chrome (Cloudflare hard block) - Glozel only via Commons.
