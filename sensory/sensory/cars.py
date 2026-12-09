@@ -43,14 +43,15 @@ def lines(fruits: list[str]) -> dict[str, str]:
     return d
 
 
-def build_plan(seed: int, beat_s: float) -> Plan:
+def build_plan(seed: int, beat_s: float, label: str = "CAR", kinds_list=None) -> Plan:
     rnd = random.Random(seed)
     fruits = rnd.sample(sorted(FRUITS), 10)
     P = Plan(fruits, beat_s)
-    kinds = [KINDS[(i + rnd.randrange(4)) % 4] for i in range(10)]
+    KL = kinds_list or KINDS
+    kinds = [KL[(i + rnd.randrange(len(KL))) % len(KL)] for i in range(10)]
     for i in range(1, 10):                     # never the same kind twice in a row
         if kinds[i] == kinds[i - 1]:
-            kinds[i] = KINDS[(KINDS.index(kinds[i]) + 1) % 4]
+            kinds[i] = KL[(KL.index(kinds[i]) + 1) % len(KL)]
     P.kinds = kinds
     b = 0.0
     P.segs.append(("intro", b, b + 14, {}))
@@ -63,7 +64,7 @@ def build_plan(seed: int, beat_s: float) -> Plan:
         b += 4
         P.whistles.append(b - 0.5)                       # beep as it stops
         P.cues.append(Cue(b + 0.5, f"car{k}"))
-        P.labels.append((b, b + 2.5, f"CAR {k}", WAGON_COLORS[k - 1]))
+        P.labels.append((b, b + 2.5, f"{label} {k}", WAGON_COLORS[k - 1]))
         b += 2.5
         for i in range(k):
             P.pops[(k, i)] = b + 1
@@ -415,6 +416,10 @@ def draw_puffs(ctx, X, s, t, speed):
 
 # ───────────────────────────── frame ────────────────────────────────────────
 class Renderer:
+    BASE = ROAD_Y                                       # screen y of the vehicle baseline (every zoom)
+    BEAR_INTRO = (W / 2, 845, 330)                      # on the pavement, waving hello
+    BEAR_FINAL = (W - 290, 820, 300)                    # in front of the stopped convoy
+
     def __init__(self, P: Plan, bmap: dict, seed: int):
         self.P, self.bmap = P, bmap
         self.sc = Scenery(seed)
@@ -446,8 +451,7 @@ class Renderer:
         canvas = self.sc.frame(cam, s)
         surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
         ctx = cairo.Context(surf)
-        draw_clouds_trees(ctx, self.sc, cam, s)
-        draw_road(ctx, cam, s)
+        self.backdrop(ctx, cam, s, t)
         cars = []
         for k in range(1, P.n + 1):
             wx = car_x(P, k, beat)
@@ -457,14 +461,15 @@ class Renderer:
             if -CL * s < xc < W + CL * s:
                 prev = car_x(P, k, beat - 0.1)
                 speed = 0.0 if prev is None else abs(wx - prev) / (0.1 * P.beat_s)
-                cars.append((k, xc, wx, speed))
-                draw_bed_back(ctx, xc, s, k)
+                yo = self.yoff(k, t, speed) * s
+                cars.append((k, xc, wx, speed, yo))
+                ctx.save(); ctx.translate(0, yo); self.draw_back(ctx, xc, s, k); ctx.restore()
         canvas = over(canvas, to_array(surf))
 
         b_i, ph = self._beat(t)
         items = []
-        for k, xc, wx, _ in cars:
-            seat_y = ROAD_Y - WALL * s - 0.6 * SEAT_R[k] * s
+        for k, xc, wx, _, yo in cars:
+            seat_y = self.BASE + yo - WALL * s - 0.6 * SEAT_R[k] * s
             bed_c = xc + (BED_X0 + BED_X1) / 2 * s
             recount = _seg(P, beat, ("recount",))
             recount = recount if recount and recount[3]["k"] == k else None
@@ -497,20 +502,18 @@ class Renderer:
             canvas = over(canvas, compose(items, W, H, t, rgba=True))
         front = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
         fctx = cairo.Context(front)
-        for k, xc, wx, speed in cars:
+        for k, xc, wx, speed, yo in cars:
             glow = 0.0
             for (a, b, txt, _) in P.labels:
-                if txt in (str(k), f"CAR {k}") and a <= beat <= b:
+                if (txt == str(k) or txt.endswith(f" {k}")) and a <= beat <= b:
                     glow = max(glow, math.sin(math.pi * (beat - a) / (b - a)))
-            draw_puffs(fctx, xc, s, t, speed)
-            draw_car(fctx, xc, s, k, P.kinds[k - 1], wx / 70.0, glow)
+            fctx.save(); fctx.translate(0, yo)
+            self.draw_vehicle(fctx, xc, s, k, P.kinds[k - 1], wx, glow, speed, t)
+            fctx.restore()
         canvas = over(canvas, to_array(front))
         if bear_u is not None and bear_u > 0:
             pose = dance_pose(b_i, ph, "sway" if beat < intro[2] else "bounce", 0.6)
-            if beat < intro[2]:
-                bx, by, br = W / 2, 845, 330                          # on the pavement, waving hello
-            else:
-                bx, by, br = W - 290, 820, 300                        # in front of the stopped convoy
+            bx, by, br = self.BEAR_INTRO if beat < intro[2] else self.BEAR_FINAL
             by += (1 - bounce_in(bear_u)) * 800
             canvas = over(canvas, compose([(self.bear, bx, by, br, pose)], W, H, t, rgba=True))
         lab = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
@@ -519,6 +522,21 @@ class Renderer:
         fade = min(1.0, t / 0.8, (P.total_beats * P.beat_s - t) / 1.2)
         rgb = np.clip(canvas[..., :3] * max(0.0, fade), 0, 1)
         return (rgb * 255).astype(np.uint8)
+
+    # hooks (the Number Planes override them)
+    def backdrop(self, ctx, cam, s, t):
+        draw_clouds_trees(ctx, self.sc, cam, s)
+        draw_road(ctx, cam, s)
+
+    def yoff(self, k, t, speed):
+        return 0.0
+
+    def draw_back(self, ctx, xc, s, k):
+        draw_bed_back(ctx, xc, s, k)
+
+    def draw_vehicle(self, ctx, xc, s, k, kind, wx, glow, speed, t):
+        draw_puffs(ctx, xc, s, t, speed)
+        draw_car(ctx, xc, s, k, kind, wx / 70.0, glow)
 
     def _labels(self, ctx, beat):
         for a, b, txt, c in self.P.labels:
