@@ -231,6 +231,108 @@ scenes:
     - 0.02
     - 0.97
     - 0.98
+  - file: web:ia:sim_record-at-t-bell-laboratories_1927-02_3_6-22
+    image: https://archive.org/download/sim_record-at-t-bell-laboratories_1927-02_3_6/page/n22.jpg
+    page_url: https://archive.org/details/sim_record-at-t-bell-laboratories_1927-02_3_6/page/n22/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Bell Laboratories Record, via Internet Archive
+    title: "The inauguration of the New York-London telephone service, 7 January 1927: President Gifford at the transmitter, Bell Laboratories Record, February 1927"
+    date: '1927-02'
+    crop: [0.11, 0.475, 0.85, 0.875]
+    match: "The photograph shows Gifford"
+  - file: web:ia:sim_popular-mechanics_1927-03_47_3-4a
+    image: https://archive.org/download/sim_popular-mechanics_1927-03_47_3/page/n4.jpg
+    page_url: https://archive.org/details/sim_popular-mechanics_1927-03_47_3/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Popular Mechanics, via Internet Archive
+    title: "\"Hello London!\" Phone spans Atlantic, Popular Mechanics, March 1927"
+    date: '1927-03'
+    crop: [0.05, 0.195, 0.97, 0.29]
+  - file: web:ia:sim_radio-television-news_1927-03_8_9-9
+    image: https://archive.org/download/sim_radio-television-news_1927-03_8_9/page/n9.jpg
+    page_url: https://archive.org/details/sim_radio-television-news_1927-03_8_9/page/n9/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Radio News, via Internet Archive
+    title: "Trans-Atlantic radio telephone circuits: the two-way path New York - Rocky Point - Houlton - Rugby - London, Radio News, March 1927"
+    date: '1927-03'
+    crop: [0.1, 0.1, 0.92, 0.43]
+    match: "went by wire to Rocky Point"
+  - file: web:ia:sim_popular-mechanics_1927-03_47_3-4b
+    image: https://archive.org/download/sim_popular-mechanics_1927-03_47_3/page/n4.jpg
+    page_url: https://archive.org/details/sim_popular-mechanics_1927-03_47_3/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Popular Mechanics, via Internet Archive
+    title: "Where American words take the air: the outdoor tuning inductance at the Rocky Point station, Long Island, Popular Mechanics, March 1927"
+    date: '1927-03'
+    crop: [0.25, 0.5, 0.75, 0.925]
+  - file: web:ia:sim_radio-television-news_1927-03_8_9-10a
+    image: https://archive.org/download/sim_radio-television-news_1927-03_8_9/page/n10.jpg
+    page_url: https://archive.org/details/sim_radio-television-news_1927-03_8_9/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Radio News, via Internet Archive
+    title: "Part of the antenna system at Rugby, England, Radio News, March 1927"
+    date: '1927-03'
+    crop: [0.41, 0.22, 0.6, 0.46]
+    match: "London answered by wire to Rugby"
+  - file: web:ia:sim_scientific-american_1927-04_136_4-20a
+    image: https://archive.org/download/sim_scientific-american_1927-04_136_4/page/n20.jpg
+    page_url: https://archive.org/details/sim_scientific-american_1927-04_136_4/page/n20/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Scientific American, via Internet Archive
+    title: "At the English end: the masts of the Rugby transmitting station, Scientific American, April 1927"
+    date: '1927-04'
+    crop: [0.6, 0.06, 0.9, 0.31]
+  - file: web:ia:sim_radio-television-news_1927-03_8_9-9b
+    image: https://archive.org/download/sim_radio-television-news_1927-03_8_9/page/n9.jpg
+    page_url: https://archive.org/details/sim_radio-television-news_1927-03_8_9/page/n9/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Radio News, via Internet Archive
+    title: "The receiving station at Houlton, Maine, the Rocky Point antenna and the giant vacuum tubes, Radio News, March 1927"
+    date: '1927-03'
+    crop: [0.1, 0.695, 0.92, 0.925]
+    match: "in Maine"
+  - file: web:ia:sim_radio-television-news_1927-03_8_9-10b
+    image: https://archive.org/download/sim_radio-television-news_1927-03_8_9/page/n10.jpg
+    page_url: https://archive.org/details/sim_radio-television-news_1927-03_8_9/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Radio News, via Internet Archive
+    title: "The main power panel at Rocky Point: fifty signal lights for the operator, Radio News, March 1927"
+    date: '1927-03'
+    crop: [0.63, 0.08, 0.92, 0.33]
+    match: "Twenty three giant vacuum tubes"
+  - file: web:ia:sim_scientific-american_1927-04_136_4-19
+    image: https://archive.org/download/sim_scientific-american_1927-04_136_4/page/n19.jpg
+    page_url: https://archive.org/details/sim_scientific-american_1927-04_136_4/page/n19/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Scientific American, via Internet Archive
+    title: "\"Hello, London - New York Calling\": the Rugby transmitter, Scientific American, April 1927"
+    date: '1927-04'
+    crop: [0.08, 0.06, 0.98, 0.41]
+  - file: web:ia:sim_radio-television-news_1927-03_8_9-10c
+    image: https://archive.org/download/sim_radio-television-news_1927-03_8_9/page/n10.jpg
+    page_url: https://archive.org/details/sim_radio-television-news_1927-03_8_9/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Radio News, via Internet Archive
+    title: "The final stage of the high-power amplifier at Rugby, Radio News, March 1927"
+    date: '1927-03'
+    crop: [0.07, 0.08, 0.4, 0.42]
+  - file: web:ia:sim_popular-science_1927-04_110_4-32
+    image: https://archive.org/download/sim_popular-science_1927-04_110_4/page/n32.jpg
+    page_url: https://archive.org/details/sim_popular-science_1927-04_110_4/page/n32/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Popular Science Monthly, via Internet Archive
+    title: "From war drums and beacon fires to the voice across the ocean, Popular Science Monthly, April 1927"
+    date: '1927-04'
+    crop: [0.08, 0.08, 0.98, 0.62]
+    match: "how many wars might have been avoided"
+  - file: web:ia:sim_scientific-american_1927-04_136_4-20b
+    image: https://archive.org/download/sim_scientific-american_1927-04_136_4/page/n20.jpg
+    page_url: https://archive.org/details/sim_scientific-american_1927-04_136_4/page/n20/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Scientific American, via Internet Archive
+    title: "The control panel at Rugby, Scientific American, April 1927"
+    date: '1927-04'
+    crop: [0.6, 0.72, 0.9, 0.93]
 - id: hankow
   chapter: II. The Danger-Spot of the World
   narration: 'The Literary Digest called China the danger-spot of the world. The Nationalist armies from Canton, under General Chiang Kai-shek,
@@ -361,6 +463,33 @@ scenes:
     - 0.03
     - 0.98
     - 0.5
+  - file: web:ia:literary-digest_1927-01-15_92_3-6a
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n6.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n6/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "\"The season of generosity\": cartoon from the Detroit News, The Literary Digest, 15 January 1927"
+    date: '1927-01-15'
+    crop: [0.6, 0.03, 0.98, 0.4]
+  - file: web:ia:literary-digest_1927-01-15_92_3-6b
+    image: https://archive.org/download/literary-digest_1927-01-15_92_3/page/n6.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-15_92_3/page/n6/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "\"The Chinese football season is on\": cartoon from the Des Moines Register, The Literary Digest, 15 January 1927"
+    date: '1927-01-15'
+    crop: [0.01, 0.37, 0.5, 0.99]
+    match: "had made up its mind to fling off foreign dictation"
+  - file: curid:154550966
+    title: "Hankow from above, 1927 (Agence Rol / BnF)"
+    match: "Across the river lay Hankow"
+  - file: curid:162679426
+    title: "Crowds in the streets of Hankow, 1927 (BnF)"
+    match: "On the third of January a crowd attacked"
+  - file: curid:162407703
+    title: "Nationalist pickets marching in Hankow, 1927: a Soviet propaganda photograph (BnF)"
+  - file: curid:161932803
+    title: "The Soviet adviser Mikhail Borodin addressing a crowd in Hankow, 1927 (BnF)"
 - id: mexico
   chapter: III. Behind Nicaragua, Mexico
   narration: 'The American sailors who had landed in Nicaragua at Christmas were only the beginning. On the fifth of January Washington allowed
@@ -475,6 +604,29 @@ scenes:
     - 0.2
     - 0.98
     - 0.36
+  - file: curid:110031192
+    title: "A US Marine patrol in Nicaragua, about 1927"
+    match: "The American sailors who had landed in Nicaragua"
+  - file: curid:162228139
+    title: "Adolfo Diaz, President of Nicaragua (Agence Pacific, 1928)"
+    match: "arms to be shipped to President Diaz"
+  - file: curid:161211404
+    title: "Dwight Morrow, the new ambassador to Mexico, 1927 (Agence Pacific)"
+    match: "Dwight Morrow"
+  - file: curid:161860518
+    title: "Dwight W. Morrow, 1927 (Agence Pacific)"
+  - file: web:ia:literary-digest_1927-01-22_92_4-4c
+    image: https://archive.org/download/literary-digest_1927-01-22_92_4/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-22_92_4/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: "Juan B. Sacasa, head of the Liberal government in Nicaragua, recognized by Calles, The Literary Digest, 22 January 1927"
+    date: '1927-01-22'
+    crop: [0.68, 0.07, 0.97, 0.38]
+    match: "blockaded the rebels under Sacasa"
+  - file: curid:66602886
+    title: "Representative George Huddleston of Alabama (National Photo Company, early 1920s)"
+    match: "George Huddleston"
 - id: montreal
   chapter: IV. The Saddest Fire
   narration: 'In the Digest''s weekly chronicle of events, the news from Montreal took four lines. On Sunday the ninth of January, the Laurier
@@ -509,6 +661,8 @@ scenes:
   - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_pakula_ver02:data:sn84026749:00222254383:1927011101:0165/full/pct:100/0/default.jpg", date: "1927-01-11", paper: "The Washington times (Washing", page_url: "http://www.loc.gov/resource/sn84026749/1927-01-11/ed-1/", crop: [0.03, 0.094, 0.392, 0.545], note: "Washington Times 11 Jan 1927: Death toll rises in Montreal disaster - photo of firemen at the Laurier Palace"}   # LoC via Chrome
   - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_denobulan_ver01:data:sn85042243:00199918655:1927011101:0063/full/pct:100/0/default.jpg", date: "1927-01-11", paper: "The Bismarck tribune (Bismarc", page_url: "http://www.loc.gov/resource/sn85042243/1927-01-11/ed-1/", crop: [0.498, 0.262, 0.611, 0.50], note: "Bismarck Tribune 11 Jan 1927: law forbids attendance of children under 16 + photo of the theatre"}   # LoC via Chrome
   - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219743:1927011001:0125/full/pct:100/0/default.jpg", date: "1927-01-10", paper: "New Britain herald (New Brita", page_url: "http://www.loc.gov/resource/sn82014519/1927-01-10/ed-1/", crop: [0.0, 0.094, 0.38, 0.364], note: "New Britain Herald 10 Jan 1927: 77 CHILDREN PERISH WHEN MONTREAL THEATER CROWD STAMPEDES DURING BLAZE"}   # LoC via Chrome
+  - file: curid:146571050
+    title: "Mass funeral for the children of the Laurier Palace fire, Montreal, January 1927 (Spaarnestad)"
 - id: baseball
   chapter: V. A Hearing in Chicago
   narration: 'In Chicago, wrote Time, half the people in the city seemed to be jammed on the sidewalk outside the People''s Gas Building. Upstairs,
@@ -551,6 +705,26 @@ scenes:
     - 0.68
     - 0.98
     - 0.86
+  - file: curid:67459061
+    title: "Swede Risberg of the Chicago White Sox, 1917 (Bain News Service)"
+    match: "Charles Swede Risberg"
+  - file: curid:67585717
+    title: "Eddie Collins and manager Kid Gleason of the White Sox, 1921 (National Photo Company)"
+    match: "the White Sox had paid some money"
+  - file: curid:67585722
+    title: "Eddie Collins of the Chicago White Sox, 1922 (National Photo Company)"
+    match: "Eddie Collins called the story a lie"
+  - file: curid:67764636
+    title: "Judge Kenesaw M. Landis, Commissioner of Baseball, 1922 (Bain News Service)"
+    match: "Judge Landis listened"
+  - file: curid:6423837
+    title: "Will Rogers, in the early 1920s"
+    match: "Will Rogers"
+  - file: curid:149080337
+    title: "Ty Cobb and Tris Speaker at an opening game in Cleveland, 1924"
+    match: "he cleared Ty Cobb and Tris Speaker"
+  - file: curid:67527976
+    title: "Tris Speaker in 1927, his first season with Washington (National Photo Company)"
 - id: rosebowl
   chapter: VI. Seven All in Pasadena
   narration: 'On New Year''s Day in Pasadena, Alabama played Stanford in the Rose Bowl in front of fifty seven thousand people, a record. Stanford
@@ -638,6 +812,20 @@ scenes:
     - 0.55
     - 0.85
     - 0.9
+  - file: web:ia:sim_motor-age_1927-01-06_51_1-41
+    image: https://archive.org/download/sim_motor-age_1927-01-06_51_1/page/n41.jpg
+    page_url: https://archive.org/details/sim_motor-age_1927-01-06_51_1/page/n41/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Motor Age, via Internet Archive
+    title: "The Ford Tudor sedan for 1927, Motor Age, 6 January 1927"
+    date: '1927-01-06'
+    crop: [0.45, 0.68, 0.95, 0.83]
+    match: "The steel went into Ford cars"
+  - file: curid:139506
+    title: "The Ford River Rouge plant from the air, about 1927"
+    match: "to the Fordson works at Detroit"
+  - file: curid:127257184
+    title: "Criss-crossed conveyors at the River Rouge plant, 1927 (Charles Sheeler for the Ford Motor Company)"
 - id: glozel
   chapter: VIII. An Alphabet in a Cow Field
   narration: 'In March 1924, near the hamlet of Glozel in central France, a seventeen year old farmer''s son, Emile Fradin, was ploughing with
@@ -674,6 +862,18 @@ scenes:
   - {file: "web:commons:commons-wikimedia-org-wiki-File-Fouille-Glozel-2-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Fouille-Glozel-2.jpg", page_url: "https://commons.wikimedia.org/wiki/File:Fouille-Glozel-2.jpg", rights: "Public domain - Agence de presse Meurisse", title: "Excavating the field at Glozel, November 1927 (Agence Meurisse)", date: "circa 9 November 192", note: "Excavation at Glozel, 2 (Agence Meurisse, Nov 1927); 6561x4668"}   # LoC via Chrome
   - {file: "web:commons:kimedia-org-wiki-File-Glozel-commission_internationale-2-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Glozel-commission_internationale-2.jpg", page_url: "https://commons.wikimedia.org/wiki/File:Glozel-commission_internationale-2.jpg", rights: "Public domain - Agence de presse Meurisse", title: "The international commission of archaeologists at Glozel, November 1927 (Agence Meurisse)", date: "circa 9 November 192", note: "International commission at Glozel, 2 (Meurisse, Nov 1927); 7000x5215"}   # LoC via Chrome
   - {file: "web:commons:amal-Nandrin-_de_Belgique-_au_mus-C3-A9e_de_Glozel_-1927-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hamal-Nandrin%2C_de_Belgique%2C_au_mus%C3%A9e_de_Glozel_%281927%29.jpg", page_url: "https://commons.wikimedia.org/wiki/File:Hamal-Nandrin,_de_Belgique,_au_mus%C3%A9e_de_Glozel_(1927).jpg", rights: "Public domain - Agence de presse Meurisse", title: "The Belgian archaeologist Hamal-Nandrin in the little Glozel museum, 1927 (Agence Meurisse)", date: "circa 9 November 192", note: "Belgian archaeologist Hamal-Nandrin in the Glozel museum, 1927 (Meurisse); 4198x6070"}   # LoC via Chrome
+  - file: curid:14728531
+    title: "Young Emile Fradin in his little museum at Glozel, 1927 (Agence Meurisse)"
+  - file: curid:22122457
+    title: "Shelves of finds in the Glozel museum, 1927 (Agence Meurisse)"
+  - file: curid:146556414
+    title: "A cabinet full of the Glozel finds: urns, tablets and inscribed stones, 1927 (Spaarnestad)"
+  - file: curid:146556416
+    title: "Dr Morlet of Vichy examining an inscribed stone from Glozel, 1927 (Spaarnestad)"
+  - file: curid:22098160
+    title: "Inscribed tablets from Glozel, drawn for Salomon Reinach's book on Glozel (1928)"
+  - file: curid:22098578
+    title: "More of the Glozel inscriptions, from Salomon Reinach's book (1928)"
 - id: metropolis
   chapter: IX. A City of a Hundred Years Hence
   narration: 'On the tenth of January 1927, a film opened at the Ufa-Palast am Zoo in Berlin. The Illustrated London News gave it two pages, a
@@ -783,6 +983,24 @@ scenes:
     title: An apparatus of Dr. Ernst Alexanderson for sending pictures by radio, New York, 1927 (Spaarnestad)
   - file: curid:143932729
     title: Ernst Alexanderson with his television receiver, January 1928
+  - file: web:ia:sim_popular-mechanics_1927-03_47_3-10
+    image: https://archive.org/download/sim_popular-mechanics_1927-03_47_3/page/n10.jpg
+    page_url: https://archive.org/details/sim_popular-mechanics_1927-03_47_3/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Popular Mechanics, via Internet Archive
+    title: "\"Hope of seeing by radio brought nearer fact\": Dr. Alexanderson's projector, Popular Mechanics, March 1927"
+    date: '1927-03'
+    crop: [0.03, 0.05, 0.98, 0.6]
+    match: "showed the Institute of Radio Engineers"
+  - file: web:ia:sim_popular-science_1927-03_110_3-38
+    image: https://archive.org/download/sim_popular-science_1927-03_110_3/page/n38.jpg
+    page_url: https://archive.org/details/sim_popular-science_1927-03_110_3/page/n38/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: Popular Science Monthly, via Internet Archive
+    title: "\"We'll soon see by radio, too!\", Popular Science Monthly, March 1927"
+    date: '1927-03'
+    crop: [0.03, 0.04, 0.97, 0.5]
+    match: "television was on its way"
 - id: ads
   chapter: XI. What Money Could Buy
   narration: 'And in the advertisements: a fountain pen guaranteed for a lifetime cost eight dollars seventy five, or one dollar for the Ingersoll

@@ -81,6 +81,18 @@ def weekly_due(eps, ep=None):
     return True
 
 
+def series_publish_at(ep):
+    """period_start 100 years on, 15:00 UTC (owner 24.11); None if that moment is less than 30 min away."""
+    ps = ep.get("period_start")
+    if not ps:
+        return None
+    d = dt.date.fromisoformat(str(ps))
+    at = dt.datetime(d.year + 100, d.month, d.day, 15, 0, tzinfo=dt.timezone.utc)
+    if at < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30):
+        return None
+    return at.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def main():
     import fcntl
     global _lock                     # one run at a time: a 2 GB upload can outlast the 30-min cron interval
@@ -93,19 +105,21 @@ def main():
     research.load_env()
     eps = sorted(p for p in (ROOT / "episodes").iterdir() if (p / "episode.yaml").exists())
     allep = [(p, load(p)) for p in eps]
-    # 1b. "100 Years Ago" (10-day periods): public at once
+    # 1b. "100 Years Ago": owner 9.12.2026 - upload as soon as it is finished (like every episode), PRIVATE with
+    #     publishAt = the period's start day 100 years on, 15:00 UTC; so it is visible in Studio with its date.
     wk = [(p, e) for p, e in allep if e.get("series") == WEEKLY]
-    wready = [(p, e) for p, e in wk if ready(p, e)]
-    wready = sorted(wready, key=lambda t: (str(t[1].get("period_start", "")), t[0].name))
-    if wready and weekly_due([p for p, _ in wk], wready[0][1]):
+    wready = sorted([(p, e) for p, e in wk if ready(p, e)], key=lambda t: (str(t[1].get("period_start", "")), t[0].name))
+    if wready:
         p, e = wready[0]
+        at = series_publish_at(e)
         if DRY:
-            log(f"would upload PUBLIC weekly episode {p.name}")
+            log(f"would upload series episode {p.name} -> publishAt {at or 'public now'}")
         else:
-            log(f"uploading weekly episode {p.name} (public)")
-            vid = publish.upload(p, e, client_secret=str(ROOT / "client_secret.json"), public=True)
+            log(f"uploading series episode {p.name} -> publishAt {at or 'public now'}")
+            vid = publish.upload(p, e, client_secret=str(ROOT / "client_secret.json"),
+                                 publish_at=at, public=at is None)
             (p / "build" / "uploaded_at.txt").write_text(dt.datetime.now(dt.timezone.utc).isoformat() + "\n")
-            log(f"{p.name} -> https://youtu.be/{vid} (public)")
+            log(f"{p.name} -> https://youtu.be/{vid}  publishAt {at or 'public now'}")
         return                                   # one upload per run
     # 1. upload finished long episodes (oldest render first)
     todo = sorted([(p, e) for p, e in allep if e.get("series") != WEEKLY and ready(p, e)],

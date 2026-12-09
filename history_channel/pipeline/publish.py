@@ -181,6 +181,9 @@ def next_slot(root: Path, gap_days: int = 2, hour: int = 18):
     now = dt.datetime.now(dt.timezone.utc)
     when = (now + dt.timedelta(days=2)).replace(hour=hour, minute=0, second=0, microsecond=0)
     for f in (root / "episodes").glob("*/build/publish_at.txt"):
+        y = f.parent.parent / "episode.yaml"     # "100 Years Ago" has its own dates (period start), not a long slot
+        if y.exists() and "series: 100-years-ago" in y.read_text():
+            continue
         last = dt.datetime.fromisoformat(f.read_text().strip().replace("Z", "+00:00"))
         when = max(when, last + dt.timedelta(days=gap_days))
     when = when.replace(hour=hour, minute=0, second=0)
