@@ -247,7 +247,7 @@ scenes:
     credit: Popular Mechanics, via Internet Archive
     title: "\"Hello London!\" Phone spans Atlantic, Popular Mechanics, March 1927"
     date: '1927-03'
-    crop: [0.05, 0.195, 0.97, 0.29]
+    crop: [0.05, 0.06, 0.97, 0.255]
   - file: web:ia:sim_radio-television-news_1927-03_8_9-9
     image: https://archive.org/download/sim_radio-television-news_1927-03_8_9/page/n9.jpg
     page_url: https://archive.org/details/sim_radio-television-news_1927-03_8_9/page/n9/mode/1up
@@ -281,7 +281,7 @@ scenes:
     credit: Scientific American, via Internet Archive
     title: "At the English end: the masts of the Rugby transmitting station, Scientific American, April 1927"
     date: '1927-04'
-    crop: [0.6, 0.06, 0.9, 0.31]
+    crop: [0.63, 0.06, 0.9, 0.31]
   - file: web:ia:sim_radio-television-news_1927-03_8_9-9b
     image: https://archive.org/download/sim_radio-television-news_1927-03_8_9/page/n9.jpg
     page_url: https://archive.org/details/sim_radio-television-news_1927-03_8_9/page/n9/mode/1up
@@ -332,7 +332,7 @@ scenes:
     credit: Scientific American, via Internet Archive
     title: "The control panel at Rugby, Scientific American, April 1927"
     date: '1927-04'
-    crop: [0.6, 0.72, 0.9, 0.93]
+    crop: [0.6, 0.737, 0.9, 0.93]
 - id: hankow
   chapter: II. The Danger-Spot of the World
   narration: 'The Literary Digest called China the danger-spot of the world. The Nationalist armies from Canton, under General Chiang Kai-shek,
@@ -478,7 +478,7 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: "\"The Chinese football season is on\": cartoon from the Des Moines Register, The Literary Digest, 15 January 1927"
     date: '1927-01-15'
-    crop: [0.01, 0.37, 0.5, 0.99]
+    crop: [0.02, 0.53, 0.5, 0.99]
     match: "had made up its mind to fling off foreign dictation"
   - file: curid:154550966
     title: "Hankow from above, 1927 (Agence Rol / BnF)"
@@ -819,7 +819,7 @@ scenes:
     credit: Motor Age, via Internet Archive
     title: "The Ford Tudor sedan for 1927, Motor Age, 6 January 1927"
     date: '1927-01-06'
-    crop: [0.45, 0.68, 0.95, 0.83]
+    crop: [0.45, 0.56, 0.95, 0.71]
     match: "The steel went into Ford cars"
   - file: curid:139506
     title: "The Ford River Rouge plant from the air, about 1927"
@@ -862,18 +862,14 @@ scenes:
   - {file: "web:commons:commons-wikimedia-org-wiki-File-Fouille-Glozel-2-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Fouille-Glozel-2.jpg", page_url: "https://commons.wikimedia.org/wiki/File:Fouille-Glozel-2.jpg", rights: "Public domain - Agence de presse Meurisse", title: "Excavating the field at Glozel, November 1927 (Agence Meurisse)", date: "circa 9 November 192", note: "Excavation at Glozel, 2 (Agence Meurisse, Nov 1927); 6561x4668"}   # LoC via Chrome
   - {file: "web:commons:kimedia-org-wiki-File-Glozel-commission_internationale-2-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Glozel-commission_internationale-2.jpg", page_url: "https://commons.wikimedia.org/wiki/File:Glozel-commission_internationale-2.jpg", rights: "Public domain - Agence de presse Meurisse", title: "The international commission of archaeologists at Glozel, November 1927 (Agence Meurisse)", date: "circa 9 November 192", note: "International commission at Glozel, 2 (Meurisse, Nov 1927); 7000x5215"}   # LoC via Chrome
   - {file: "web:commons:amal-Nandrin-_de_Belgique-_au_mus-C3-A9e_de_Glozel_-1927-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hamal-Nandrin%2C_de_Belgique%2C_au_mus%C3%A9e_de_Glozel_%281927%29.jpg", page_url: "https://commons.wikimedia.org/wiki/File:Hamal-Nandrin,_de_Belgique,_au_mus%C3%A9e_de_Glozel_(1927).jpg", rights: "Public domain - Agence de presse Meurisse", title: "The Belgian archaeologist Hamal-Nandrin in the little Glozel museum, 1927 (Agence Meurisse)", date: "circa 9 November 192", note: "Belgian archaeologist Hamal-Nandrin in the Glozel museum, 1927 (Meurisse); 4198x6070"}   # LoC via Chrome
-  - file: curid:14728531
-    title: "Young Emile Fradin in his little museum at Glozel, 1927 (Agence Meurisse)"
-  - file: curid:22122457
-    title: "Shelves of finds in the Glozel museum, 1927 (Agence Meurisse)"
   - file: curid:146556414
     title: "A cabinet full of the Glozel finds: urns, tablets and inscribed stones, 1927 (Spaarnestad)"
   - file: curid:146556416
     title: "Dr Morlet of Vichy examining an inscribed stone from Glozel, 1927 (Spaarnestad)"
-  - file: curid:22098160
-    title: "Inscribed tablets from Glozel, drawn for Salomon Reinach's book on Glozel (1928)"
-  - file: curid:22098578
-    title: "More of the Glozel inscriptions, from Salomon Reinach's book (1928)"
+  - file: curid:52079475
+    title: "Finds from Glozel, plate II of Salomon Reinach's book on Glozel (1928)"
+  - file: curid:52079479
+    title: "Finds from Glozel, plate IV of Salomon Reinach's book on Glozel (1928)"
 - id: metropolis
   chapter: IX. A City of a Hundred Years Hence
   narration: 'On the tenth of January 1927, a film opened at the Ufa-Palast am Zoo in Berlin. The Illustrated London News gave it two pages, a
