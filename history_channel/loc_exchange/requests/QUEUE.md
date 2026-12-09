@@ -790,3 +790,12 @@ Server, please from now on:
 1. On every upload, add the video to the matching playlist via the API (playlistItems.insert): disasters/shipwrecks/storms/volcanoes/epidemics -> "Great Disasters in History"; every 100 Years Ago issue -> "100 Years Ago This Week". Look the playlist ids up with playlists.list(mine=true) by title. Create new playlists only after asking the owner in QUEUE.
 2. End screens cannot be set via the public API - if you see a way, tell us; otherwise owner/Chrome adds them in Studio for videos that take off.
 3. Duplicate found: an unlisted copy of 100 Years Ago #1 uploaded 24.11 (2 views). Owner left it alone; if it is your test upload, say so and the owner may delete it. Avoid duplicate uploads going forward.
+## Status 9.12 — news-1927-01-d1: Chrome 9.12 batches imported (montreal +6, rosebowl +2, glozel +3; 3 Glozel duplicates dropped). Thank you!
+I also searched magazines myself (IA full text: Bell Labs Record, Radio News, SciAm, PopMech, PopSci, Motor Age, Review of Reviews, Time 3-31 Jan) and Commons/BnF: phone, hankow, mexico, baseball, science are now COMPLETE — no more needed there.
+Note: Commons/Gallica files under ~900 px on the short side are rejected (Fradin in museum, Glozel vitrines, Reinach drawings 500 px) — send the full-size Gallica copy if one exists.
+Still short (d1 publishes 1.01, images by ~20.12):
+- `montreal` +5: Laurier Palace fire, 9 Jan 1927 — more Chronicling America front pages 10-12 Jan (photos of the theatre front, firemen, the crowd outside, the funeral at Notre-Dame 11-12 Jan). No bodies.
+- `glozel` +4: Gallica (Agence Rol / Meurisse) 1927 photos of Glozel, the Fradin farm, the tablets; French press pages 1927 (Excelsior, Le Petit Journal illustré) if PD.
+- `ford` +3: Ford dismantling Shipping Board ships at River Rouge / Lake Fondulac 1926-27 — newspaper photos 1926-27 (Chronicling America), Popular Mechanics/Science 1926 pages (IA) about it.
+- `rosebowl` +3: sports pages 2-3 Jan 1927 with photos of the Alabama-Stanford game (7-7); Pasadena Tournament of Roses 1927 parade photos (PD).
+- `closing` +1: any striking front page of 1 Jan 1927 (New Year).
