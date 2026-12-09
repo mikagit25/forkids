@@ -430,7 +430,7 @@ def _save_type_history(history: dict):
 # 8.12.2026 owner: alternate THEMES between slots (not a week of peek-a-boo / colours in a row).
 EN_THEMES = (("colors", ("sensory_coloring", "sensory_sorting", "sensory_colors", "color_")),
              ("letters", ("abctrain", "alphabet", "abc_")),
-             ("counting", ("counting", "sensory_train", "carousel", "number")),
+             ("counting", ("counting", "sensory_train", "carousel", "sensory_cars_", "number")),
              ("sleep", ("sensory_sleep", "lullab", "sleep")),
              ("peekaboo", ("peekaboo",)), ("aquarium", ("aquarium",)), ("vehicles", ("vehicles",)),
              ("stars", ("sensory_stars",)), ("highcontrast", ("highcontrast",)),
@@ -614,7 +614,7 @@ def main():
                 if name.startswith(("kids_classical_", "sort_fix_", "sleep_program_")):
                     return (5, 9, p.stat().st_mtime)
                 rank = 6
-                for pat, r in (("sensory_coloring", 0), ("sensory_sorting", 0), ("counting", 0), ("sensory_train", 0), ("sensory_carousel", 0), ("sensory_abctrain", 0), ("sensory_colors", 0), ("sensory_vehicles", 1), ("sensory_stars", 1), ("sensory_sleep", 1), ("lullab", 1), ("highcontrast", 2),
+                for pat, r in (("sensory_coloring", 0), ("sensory_sorting", 0), ("counting", 0), ("sensory_train", 0), ("sensory_carousel", 0), ("sensory_cars_", 0), ("sensory_abctrain", 0), ("sensory_colors", 0), ("sensory_vehicles", 1), ("sensory_stars", 1), ("sensory_sleep", 1), ("lullab", 1), ("highcontrast", 2),
                                ("_bounce_", 2), ("peekaboo", 3), ("aquarium", 3), ("_march_", 4),
                                ("_calypso_", 5), ("_disco_", 8)):
                     if pat in name:
