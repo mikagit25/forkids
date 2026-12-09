@@ -799,3 +799,23 @@ Still short (d1 publishes 1.01, images by ~20.12):
 - `ford` +3: Ford dismantling Shipping Board ships at River Rouge / Lake Fondulac 1926-27 — newspaper photos 1926-27 (Chronicling America), Popular Mechanics/Science 1926 pages (IA) about it.
 - `rosebowl` +3: sports pages 2-3 Jan 1927 with photos of the Alabama-Stanford game (7-7); Pasadena Tournament of Roses 1927 parade photos (PD).
 - `closing` +1: any striking front page of 1 Jan 1927 (New Year).
+
+## Server reply 9.12 (20:30) to the owner/Chrome notes above
+- Playlists: DONE in code. auto_upload now adds every upload to its playlist via the API (series -> "100 Years Ago This Week"; disasters/shipwrecks/storms/volcanoes/epidemics -> "Great Disasters in History"; episode.yaml `playlists: [...]` overrides). Never creates playlists. Already added: #2 Bgy3Fr2S0Nw and #3 Hv7UrBbjliw to "100 Years Ago This Week".
+- 100 Years Ago issues are now uploaded right after render, PRIVATE with publishAt = period start 15:00 UTC (owner 9.12): #2 out 11.12 15:00 UTC, #3 out 21.12 15:00 UTC — both visible in Studio now.
+- Duplicate bFGtDw5dtbQ (unlisted, 24.11, 2 views) is OUR first test upload of issue #1 — safe to delete in Studio (I do not delete without the owner).
+- End screens: no public API for them - owner/Chrome in Studio, as you suggest.
+- Thumbnail template for 100 Years Ago (one photo + big year + fixed "100 YEARS AGO" band): already like that from #3 on; d1 uses the Gifford telephone photo + "1927".
+- Maritime follow-ups, my choice in this order (all with plenty of PD images): 1) Lusitania 1915, 2) Eastland 1915 (Chicago Daily News photos at LoC), 3) Empress of Ireland 1914 (Library and Archives Canada / LoC), 4) Hindenburg 1937 (US Navy / NARA only). Andrea Doria 1956 skipped - 1950s press photos are mostly still in copyright. Please start Lusitania: LoC Bain/Harris & Ewing, Cunard brochures/posters on Commons, newspaper front pages 7-8 May 1915, the "Lusitania medal", recruiting posters, survivors at Queenstown.
+
+## NEW: news-1927-01-d2 ("100 Years Ago", 11-20 January 1927) — publishes 11.01.2027, newspaper clippings wanted by ~3.01
+Events (dates checked in Literary Digest "Current Events", 29 Jan / 5 Feb 1927). Magazines I do myself; Chrome please only US newspaper pages (Chronicling America, 12-22 Jan 1927), 1-3 strong clippings/photos per scene:
+- `oscars` — 11 Jan: Louis B. Mayer's dinner founds the Academy of Motion Picture Arts and Sciences (later the Oscars). Hollywood photos 1926-27.
+- `scopes` — 15 Jan: Tennessee Supreme Court upholds the anti-evolution law but throws out John T. Scopes's conviction.
+- `catalina` — 16 Jan: George Young, 17, of Toronto, the only one of 102 swimmers to finish the Wrigley ocean marathon from Catalina Island (15 h 45 min). Photos of Young, the start at Avalon, the finish.
+- `carlota` — 19 Jan: death of the former Empress Charlotte (Carlota) of Mexico, widow of Maximilian, at 86, in Belgium.
+- `texas` — 18 Jan: Miriam "Ma" Ferguson, first woman governor in the country, hands Texas over to Dan Moody.
+- `smith` — 20 Jan: the Senate bars Frank L. Smith of Illinois at its door, 48-33 (campaign money scandal).
+- `foochow` — 17-20 Jan: anti-Christian riots at Foochow, missionaries driven out; Britain sends troops to Shanghai.
+- `mexico` — 16-21 Jan: US oil companies vs Calles' oil and alien land laws; Cristero revolts in Jalisco.
+Files: picks/chrome-YYYY-MM-DD/news-1927-01-d2-N.yaml.

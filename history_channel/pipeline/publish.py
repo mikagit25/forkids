@@ -295,3 +295,43 @@ def localize(ep_dir: Path, episode: dict, client_secret: str = "client_secret.js
                             "defaultLanguage": snip.get("defaultLanguage", "en"), "tags": snip.get("tags", [])}}
         yt.videos().update(part="localizations,snippet", body=body).execute()   # one language per call (fewer 400s)
         print(f"   localized: {lang} — {L['title'][:70]}")
+
+
+# Chrome/owner 9.12.2026: every upload goes into its playlist (looked up by title; never create one without asking)
+PLAYLIST_SERIES = "100 Years Ago This Week"
+PLAYLIST_DISASTERS = "Great Disasters in History"
+DISASTER_WORDS = ("disaster", "shipwreck", "sinking", "titanic", "lusitania", "fire", "flood", "hurricane", "storm",
+                  "earthquake", "volcano", "eruption", "krakatoa", "pompeii", "plague", "epidemic", "pandemic",
+                  "dust bowl", "explosion", "tsunami", "famine", "molasses")
+
+
+def playlists_for(episode: dict) -> list[str]:
+    """episode.yaml `playlists: [...]` wins; else the series, else disasters by keywords in title/tags/slug."""
+    if "playlists" in episode:
+        return list(episode["playlists"] or [])
+    if episode.get("series") == "100-years-ago":
+        return [PLAYLIST_SERIES]
+    text = " ".join([str(episode.get("title", "")), str(episode.get("slug", "")),
+                     " ".join(map(str, episode.get("tags", []) or []))]).lower()
+    return [PLAYLIST_DISASTERS] if any(w in text for w in DISASTER_WORDS) else []
+
+
+def add_to_playlists(yt, episode: dict, vid: str) -> list[str]:
+    want = playlists_for(episode)
+    if not want:
+        return []
+    mine = {p["snippet"]["title"]: p["id"] for p in
+            yt.playlists().list(part="snippet", mine=True, maxResults=50).execute().get("items", [])}
+    done = []
+    for title in want:
+        pid = mine.get(title)
+        if not pid:
+            print(f"   !! playlist '{title}' not found on the channel - not created (ask the owner)")
+            continue
+        have = [i["contentDetails"]["videoId"] for i in
+                yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50).execute().get("items", [])]
+        if vid not in have:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        done.append(title)
+    return done

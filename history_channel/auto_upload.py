@@ -81,6 +81,15 @@ def weekly_due(eps, ep=None):
     return True
 
 
+def playlist(p, e, vid):
+    try:
+        got = publish.add_to_playlists(publish.youtube_client(e, str(ROOT / "client_secret.json")), e, vid)
+        if got:
+            log(f"{p.name}: added to playlist(s) {', '.join(got)}")
+    except Exception as ex:                      # a playlist failure must never undo or repeat an upload
+        log(f"!! {p.name}: playlist add failed: {ex}")
+
+
 def series_publish_at(ep):
     """period_start 100 years on, 15:00 UTC (owner 24.11); None if that moment is less than 30 min away."""
     ps = ep.get("period_start")
@@ -120,6 +129,7 @@ def main():
                                  publish_at=at, public=at is None)
             (p / "build" / "uploaded_at.txt").write_text(dt.datetime.now(dt.timezone.utc).isoformat() + "\n")
             log(f"{p.name} -> https://youtu.be/{vid}  publishAt {at or 'public now'}")
+            playlist(p, e, vid)
         return                                   # one upload per run
     # 1. upload finished long episodes (oldest render first)
     todo = sorted([(p, e) for p, e in allep if e.get("series") != WEEKLY and ready(p, e)],
@@ -137,6 +147,7 @@ def main():
             vid = publish.upload(p, e, client_secret=str(ROOT / "client_secret.json"), publish_at=at)
             want.unlink(missing_ok=True)
             log(f"{p.name} -> https://youtu.be/{vid}  publishAt {(p / 'build' / 'publish_at.txt').read_text().strip()}")
+            playlist(p, e, vid)
             if e.get("age_restrict"):       # owner 5.12.2026: explicit archive images -> owner sets 18+ in Studio
                 log(f"!! {p.name}: age_restrict -> set 'Restrict to viewers over 18' in YouTube Studio "
                     f"(https://studio.youtube.com/video/{vid}/edit) before the Premiere")
