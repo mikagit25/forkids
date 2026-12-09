@@ -1,0 +1,73 @@
+# NEWS-1927-01-d1 batch 1 - Wikimedia Commons, public domain, >= 700 px (9.12.2026). Glozel photos are Agence Meurisse press photos of 1927 (from Gallica, PD); note they date from Nov 1927 - later than the episode window but still 1927.
+
+- scene: glozel
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Fouille-Glozel-1.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:Fouille-Glozel-1.jpg"
+  rights: "Public domain - Agence de presse Meurisse"
+  title: "Fouille-Glozel-1"
+  date: "circa 9 November 192"
+  note: "Excavation at Glozel (Agence Meurisse, Nov 1927); 6106x4568"
+
+- scene: glozel
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Fouille-Glozel-2.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:Fouille-Glozel-2.jpg"
+  rights: "Public domain - Agence de presse Meurisse"
+  title: "Fouille-Glozel-2"
+  date: "circa 9 November 192"
+  note: "Excavation at Glozel, 2 (Agence Meurisse, Nov 1927); 6561x4668"
+
+- scene: glozel
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Glozel-commission_internationale.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:Glozel-commission_internationale.jpg"
+  rights: "Public domain - Agence de presse Meurisse"
+  title: "Glozel-commission internationale"
+  date: "Taken in November 19"
+  note: "International commission of archaeologists at Glozel (Meurisse, Nov 1927); 5574x3629"
+
+- scene: glozel
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Glozel-commission_internationale-2.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:Glozel-commission_internationale-2.jpg"
+  rights: "Public domain - Agence de presse Meurisse"
+  title: "Glozel-commission internationale-2"
+  date: "circa 9 November 192"
+  note: "International commission at Glozel, 2 (Meurisse, Nov 1927); 7000x5215"
+
+- scene: glozel
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hamal-Nandrin%2C_de_Belgique%2C_au_mus%C3%A9e_de_Glozel_%281927%29.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:Hamal-Nandrin,_de_Belgique,_au_mus%C3%A9e_de_Glozel_(1927).jpg"
+  rights: "Public domain - Agence de presse Meurisse"
+  title: "Hamal-Nandrin, de Belgique, au musée de Glozel (1927)"
+  date: "circa 9 November 192"
+  note: "Belgian archaeologist Hamal-Nandrin in the Glozel museum, 1927 (Meurisse); 4198x6070"
+
+- scene: glozel
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Le_docteur_Morlet_examinant_une_pi%C3%A8ce_rare_%28%C3%A0_Glozel%29.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:Le_docteur_Morlet_examinant_une_pi%C3%A8ce_rare_(%C3%A0_Glozel).jpg"
+  rights: "Public domain - Agence de presse Meurisse"
+  title: "Le docteur Morlet examinant une pièce rare (à Glozel)"
+  date: "circa 9 November 192"
+  note: "Dr Morlet examining a rare piece at Glozel (Meurisse, 1927); 2562x2878"
+
+- scene: rosebowl
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/0/03/1926_Alabama_Crimson_Tide_vs_Georgia_Tech_Golden_Tornado.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:1926_Alabama_Crimson_Tide_vs_Georgia_Tech_Golden_Tornado.jpg"
+  rights: "Public domain - Unknown authorUnknown author"
+  title: "1926 Alabama Crimson Tide vs Georgia Tech Golden Tornado"
+  date: "1926-10-22"
+  note: "Alabama Crimson Tide vs Georgia Tech, 22 Oct 1926 - the 1926 Alabama team that went to the Rose Bowl; 1275x778"
+
+- scene: rosebowl
+  source: commons
+  image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/1926_Alabama_vs_Georgia_Tech.jpg"
+  page_url: "https://commons.wikimedia.org/wiki/File:1926_Alabama_vs_Georgia_Tech.jpg"
+  rights: "Public domain - Unknown authorUnknown author"
+  title: "1926 Alabama vs Georgia Tech"
+  date: "1926-10-22"
+  note: "Alabama vs Georgia Tech, 22 Oct 1926; 1299x765"
