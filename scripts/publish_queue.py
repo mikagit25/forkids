@@ -594,6 +594,16 @@ def main():
         type_history = _load_type_history() if args.queue == "en" else {}
         near_th, far_th = _neighbour_themes(args.queue) if args.queue == "en" else (set(), set())
 
+        _draws: dict = {}
+
+        def _theme_draw(th: str, rank: int) -> float:
+            """Random position of a theme for this slot (seeded by the slot date: dry-run == real run);
+            a theme's best video rank nudges it forward (0.25 per rank step) so analytics still count."""
+            if th not in _draws:
+                import random as _rnd
+                _draws[th] = _rnd.Random(f"{_now().date()}-{th}").random()
+            return _draws[th] + 0.25 * rank
+
         def _sort_key(p: Path):
             name = p.name
             # EN kids: rotate video types — no same type two days in a row
@@ -621,7 +631,10 @@ def main():
                 # on cooldown → priority 3 (goes to end); free → priority 1
                 th = en_theme(name)
                 pri = 3 if _on_cooldown(vtype, type_history) or th in near_th else (2 if th in far_th else 1)
-                return (pri, rank, p.stat().st_mtime)
+                if rank >= 5:
+                    return (pri, rank, 0, p.stat().st_mtime)
+                # 9.12 owner: themes in random order (not a fixed cycle); random per slot date, better themes a bit likelier
+                return (pri, _theme_draw(th, rank), rank, p.stat().st_mtime)
             if active_queue_dir == QUEUE_SD_DIR:
                 if name.startswith("sd_comp_"):
                     # Made for today's programme slot (meta publish_dow) → first; then today's theme; then others
