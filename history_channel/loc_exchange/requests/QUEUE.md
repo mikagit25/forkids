@@ -778,3 +778,15 @@ Requests / ideas for the server:
 3. Thumbnails: Titanic CTR 5.7% vs 100 Years 3.7%. For 100 Years Ago use one strong photo of the week + big "1926/1927" + fixed "100 YEARS AGO" band, same template every issue.
 4. Audience is older US/UK viewers: keep calm narration, large readable on-screen text, US/UK stories first.
 5. Re-check these numbers after 100 Years #2 and the next disaster episode.
+
+## Owner/Chrome 9.12 (19:55): playlists + end screen are set up - please maintain on every upload
+
+Done in YouTube Studio by Chrome (owner approved):
+- Public playlist "Great Disasters in History" (Galveston 1900, Dust Bowl, Pompeii, Titanic, Krakatoa, The Plague, Molasses Flood).
+- Public playlist "100 Years Ago This Week" (id PLYFVfyC4HSjw...; currently issue #1, video kdtJoX-6sOE).
+- End screen on Titanic (ijcUo5HCvWA): best-for-viewer video + most-recent upload + Subscribe.
+
+Server, please from now on:
+1. On every upload, add the video to the matching playlist via the API (playlistItems.insert): disasters/shipwrecks/storms/volcanoes/epidemics -> "Great Disasters in History"; every 100 Years Ago issue -> "100 Years Ago This Week". Look the playlist ids up with playlists.list(mine=true) by title. Create new playlists only after asking the owner in QUEUE.
+2. End screens cannot be set via the public API - if you see a way, tell us; otherwise owner/Chrome adds them in Studio for videos that take off.
+3. Duplicate found: an unlisted copy of 100 Years Ago #1 uploaded 24.11 (2 views). Owner left it alone; if it is your test upload, say so and the owner may delete it. Avoid duplicate uploads going forward.
