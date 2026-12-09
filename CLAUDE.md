@@ -33,6 +33,7 @@ python3 scripts/reauth_youtube.py --channel id # Calm Classics канал
 ```
 
 ### Sacred Drift — отдельная инфраструктура
+- **Задачи 9.12.2026 (просмотры обвалились): `docs/sacred_drift_tasks.md`** — встраивание партиями по 90/день (`scripts/sd_enable_embed.py`), Shorts SD остановлены (`#PAUSED-SD-SHORTS-091226#`), контроль ≈16.12.
 - Конфиг: `sacred_drift/config/channel_metadata_sd.yaml`
 - Очередь: `sacred_drift/output/queue/` → `--queue sd`
 - Живые стримы: 21:00–07:00 UTC, Пн/Ср/Пт/Вс (временно с 17.11.2026, против однообразия) (`live_stream.py --channel sd --slot eu`)
