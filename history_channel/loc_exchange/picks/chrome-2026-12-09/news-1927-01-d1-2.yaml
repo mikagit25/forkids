@@ -1,0 +1,55 @@
+# NEWS-1927-01-d1 batch 2 - Chronicling America front pages 10-11 Jan 1927 (Laurier Palace fire, Montreal). Headlines/text and building/firemen photos only, no bodies. crop = [x0,y0,x1,y1] fractions of the page.
+
+- scene: montreal
+  kind: newspaper
+  image: "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_kiwi_ver03:data:sn86071063:00529041287:1927011001:1073/full/pct:100/0/default.jpg"
+  crop: [0.013, 0.145, 0.373, 0.405]
+  page_url: "http://www.loc.gov/resource/sn86071063/1927-01-10/ed-1/"
+  date: "1927-01-10"
+  paper: "The Union daily times (Union,"
+  note: "Union Daily Times 10 Jan 1927: FIRE IN THEATER AT MONTREAL TOLL OF AT LEAST 60 LIVES"
+
+- scene: montreal
+  kind: newspaper
+  image: "https://tile.loc.gov/image-services/iiif/service:ndnp:gu:batch_gu_grouch_ver01:data:2022239700:00517010406:1927011001:0301/full/pct:100/0/default.jpg"
+  crop: [0.415, 0.115, 0.835, 0.355]
+  page_url: "http://www.loc.gov/resource/2022239700/1927-01-10/ed-1/"
+  date: "1927-01-10"
+  paper: "The Cordele dispatch (Cordele"
+  note: "Cordele Dispatch 10 Jan 1927: Montreal movie fire headline (top banner)"
+
+- scene: montreal
+  kind: newspaper
+  image: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011001:0300/full/pct:100/0/default.jpg"
+  crop: [0.6, 0.155, 1, 0.455]
+  page_url: "http://www.loc.gov/resource/sn87055779/1927-01-10/ed-1/"
+  date: "1927-01-10"
+  paper: "South Bend news-times (South "
+  note: "South Bend News-Times 10 Jan 1927: YOUTHFUL MOVIE FANS CRUSHED IN STRUGGLE TO REACH STAIRWAYS"
+
+- scene: montreal
+  kind: newspaper
+  image: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_pakula_ver02:data:sn84026749:00222254383:1927011101:0165/full/pct:100/0/default.jpg"
+  crop: [0, 0.028, 0.5, 0.308]
+  page_url: "http://www.loc.gov/resource/sn84026749/1927-01-11/ed-1/"
+  date: "1927-01-11"
+  paper: "The Washington times (Washing"
+  note: "Washington Times 11 Jan 1927: Death toll rises in Montreal disaster - photo of firemen at the Laurier Palace"
+
+- scene: montreal
+  kind: newspaper
+  image: "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_denobulan_ver01:data:sn85042243:00199918655:1927011101:0063/full/pct:100/0/default.jpg"
+  crop: [0.406, 0.262, 0.806, 0.542]
+  page_url: "http://www.loc.gov/resource/sn85042243/1927-01-11/ed-1/"
+  date: "1927-01-11"
+  paper: "The Bismarck tribune (Bismarc"
+  note: "Bismarck Tribune 11 Jan 1927: law forbids attendance of children under 16 + photo of the theatre"
+
+- scene: montreal
+  kind: newspaper
+  image: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219743:1927011001:0125/full/pct:100/0/default.jpg"
+  crop: [0, 0.094, 0.38, 0.364]
+  page_url: "http://www.loc.gov/resource/sn82014519/1927-01-10/ed-1/"
+  date: "1927-01-10"
+  paper: "New Britain herald (New Brita"
+  note: "New Britain Herald 10 Jan 1927: 77 CHILDREN PERISH WHEN MONTREAL THEATER CROWD STAMPEDES DURING BLAZE"
