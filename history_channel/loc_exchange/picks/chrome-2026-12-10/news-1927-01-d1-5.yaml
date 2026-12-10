@@ -1,0 +1,43 @@
+# Chrome 10.12 - news-1927-01-d1, Evening Star (Washington, D.C.) front pages 10 and 11 Jan 1927, LoC/NDNP public domain
+# crop = [x0,y0,x1,y1] full-res pixels (scan size in note header). Found by browsing issues.
+items:
+  - scene: montreal
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-10"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-10/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011001:0483/full/pct:100/0/default.jpg
+    scan_size: 6989x9036
+    crop: [5976, 813, 6850, 4247]
+    note: "Front page column 77 CHILDREN DEAD, TOLL OF FIRE AND PANIC IN MONTREAL PICTURE THEATER - Screams end happy laughter; parents jam morgue (Laurier Palace fire, 9 Jan 1927). pct 85.5,9,12.5,38"
+  - scene: mexico
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-10"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-10/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011001:0483/full/pct:100/0/default.jpg
+    scan_size: 6989x9036
+    crop: [140, 813, 1887, 3524]
+    note: "Front page COOLIDGE GIVES PROOF OF MEXICAN PLOTTING IN NICARAGUA REVOLT - message to Congress, arms shipments from Mexican ports. pct 2,9,25,30"
+  - scene: mexico
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-11"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-11/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011101:0519/full/pct:100/0/default.jpg
+    scan_size: 7019x9025
+    crop: [105, 812, 947, 4242]
+    note: "Front page column 21 DEAD IN MEXICO AS CATHOLICS GIVE BATTLE TO POLICE - fighting in Cocula, mayor among killed, priests arrested, bishop ordered deported (Cristero conflict). pct 1.5,9,12,38"
+  - scene: hankow
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-11"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-11/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011101:0519/full/pct:100/0/default.jpg
+    scan_size: 7019x9025
+    crop: [877, 812, 2351, 3520]
+    note: "Front page BANDITS, ENRAGED, SLAY 1,000 IN CHINESE VILLAGE + sub-item MAY HOLD CONCESSION: Cantonese indicate intention toward British property in Hankow. pct 12.5,9,21,30"
