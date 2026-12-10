@@ -297,9 +297,9 @@ scenes:
       - {file: "curid:34255725"}
 
 thumbnail:
-  scene: sanatorium
-  big: "WHITE PLAGUE"
-  small: "STILL THE DEADLIEST INFECTION"
+  scene: "sanatorium"
+  big: "TUBERCULOSIS"
+  small: "THE WHITE PLAGUE ·\nSTILL THE DEADLIEST INFECTION"
 tags: ["tuberculosis", "consumption", "history of medicine", "Robert Koch", "sanatorium", "antibiotics", "documentary"]
 references:
   - "Wikipedia, History of tuberculosis: https://en.wikipedia.org/wiki/History_of_tuberculosis"

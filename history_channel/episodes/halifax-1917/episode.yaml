@@ -287,9 +287,9 @@ scenes:
       - {file: "loc:2014710031", image: "https://tile.loc.gov/storage-services/service/pnp/ggbain/29800/29873v.jpg", rights: "No known restrictions on publication.", title: "Prince [of] Wales in N.Y.", date: "1919", note: "Prince of Wales on his 1919 North American tour (visited Halifax in August 1919)"}   # LoC via Chrome
 
 thumbnail:
-  scene: blast
-  big: "9:04"
-  small: "THE CITY THAT VANISHED IN ONE SECOND"
+  scene: "blast"
+  big: "HALIFAX 1917"
+  small: "THE BIGGEST BLAST BEFORE\nTHE ATOMIC BOMB"
 tags: ["Halifax Explosion", "1917", "Canada history", "disaster documentary", "Mont-Blanc", "Vince Coleman", "World War I"]
 references:
   - "Wikipedia, Halifax Explosion: https://en.wikipedia.org/wiki/Halifax_Explosion"

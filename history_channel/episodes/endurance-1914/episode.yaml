@@ -340,10 +340,10 @@ scenes:
       - {file: "curid:85391575"}
 
 thumbnail:
-  scene: crushed
-  image: "commons:62214227"   # Hurley: the Endurance heeled over by the ice
-  big: "28 MEN"
-  small: "NO SHIP. NO RADIO. NO HOPE."
+  scene: "crushed"
+  image: "commons:62214227"
+  big: "ENDURANCE"
+  small: "1914 · 28 MEN, NO SHIP,\nNO RADIO, NO HOPE"
 tags: ["Shackleton", "Endurance", "Antarctica", "survival story", "Frank Hurley", "exploration history", "documentary"]
 references:
   - "Wikipedia, Imperial Trans-Antarctic Expedition: https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"

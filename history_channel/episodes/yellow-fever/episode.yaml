@@ -287,9 +287,9 @@ scenes:
       - {file: "curid:54440248", match: "In 2017, an outbreak in Brazil"}   # Aedes aegypti, CDC 9258
 
 thumbnail:
-  scene: gorgas
-  big: "YELLOW JACK"
-  small: "THE MOSQUITO THAT STOPPED EMPIRES"
+  scene: "gorgas"
+  big: "YELLOW FEVER"
+  small: "THE MOSQUITO THAT\nSTOPPED EMPIRES"
 tags: ["yellow fever", "Panama Canal", "Walter Reed", "mosquito", "history of medicine", "Philadelphia 1793", "Haiti", "documentary"]
 references:
   - "Gavi VaccinesWork, Yellow fever and the Panama Canal: https://www.gavi.org/vaccineswork/long-view-yellow-fever-and-panama-canal"

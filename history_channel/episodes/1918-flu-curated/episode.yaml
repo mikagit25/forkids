@@ -338,9 +338,9 @@ scenes:
       - {file: "curid:30885698"}
 
 thumbnail:
-  scene: philadelphia          # take the hero image from this scene (or set image: "commons:12345")
-  big: "1918"
-  small: "THE PARADE THAT KILLED A CITY"
+  scene: "philadelphia"
+  big: "SPANISH FLU"
+  small: "1918 · THE PARADE\nTHAT KILLED A CITY"
 tags: ["1918 flu", "Spanish flu", "pandemic history", "history of medicine", "Philadelphia 1918", "Samoa 1918", "documentary"]
 references:
   - "CDC, History of 1918 Flu Pandemic: https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-commemoration/1918-pandemic-history.htm"

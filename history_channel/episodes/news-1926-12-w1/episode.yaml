@@ -1,6 +1,6 @@
 # Status: "100 Years Ago" #1 (Dec 1-7 1926; series is per 10-day period from #2), uploaded PRIVATE for owner review (build/no_auto_upload)
 
-title: "100 Years Ago This Week: Agatha Christie Vanishes, a Tax on Bachelors (December 1926)"
+title: "Agatha Christie Vanishes Without a Trace | 100 Years Ago, December 1926"
 subtitle: "What the newspapers said in the first week of December 1926"
 slug: news-1926-12-w1
 series: 100-years-ago
@@ -190,9 +190,10 @@ scenes:
       - {file: "web:ia:literary-digest_1926-12-04_91_10-34", image: "https://archive.org/download/literary-digest_1926-12-04_91_10/page/n34.jpg", page_url: "https://archive.org/details/literary-digest_1926-12-04_91_10/page/n34/mode/1up", rights: "Public domain (published 1926, US)", credit: "The Literary Digest, via Internet Archive", title: "Oldsmobile advertisement, The Literary Digest, 4 December 1926", date: "1926-12-04"}
 
 thumbnail:
-  scene: christie
-  big: "1926"
-  small: "100 YEARS AGO THIS WEEK"
+  scene: "christie"
+  big: "VANISHED"
+  small: "AGATHA CHRISTIE · DEC 1926\n100 YEARS AGO"
+  image: "news:cb260c51a6"
 tags: ["100 years ago", "1926", "old newspapers", "Agatha Christie", "Hall-Mills", "Mussolini", "Calvin Coolidge", "Battleship Potemkin", "history", "Archive Tales"]
 hashtags: ["#100YearsAgo", "#history", "#archives"]
 summary: >
