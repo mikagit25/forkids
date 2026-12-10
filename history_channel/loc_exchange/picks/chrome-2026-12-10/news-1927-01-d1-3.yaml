@@ -1,0 +1,66 @@
+# Chrome 10.12 - news-1927-01-d1, Chronicling America (South Bend News-Times, Indiana; LoC/NDNP, public domain)
+# Found by browsing issues page by page (not search). Full scans ~6100x8000 px; crop = [x0,y0,x1,y1] in full-res pixels.
+items:
+  - scene: rosebowl
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-04"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-04/ed-1/?sp=15
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010401:0146/full/pct:100/0/default.jpg
+    crop: [925, 2244, 3268, 7933]
+    note: "NEA telephoto column ALABAMA-STANFORD GAME: three wire photos of the Rose Bowl, Pasadena, 60,000 crowd; game ended 7-7. pct 15,28,38,71"
+  - scene: baseball
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-04"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-04/ed-1/?sp=15
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010401:0146/full/pct:100/0/default.jpg
+    crop: [925, 561, 4501, 2324]
+    note: "Photo collage THEY FIGURE IN BASEBALL S LATEST SCANDAL CHARGES: Risberg, Gandil, Collins, Schalk, Jennings, Rowland and others. pct 15,7,58,22"
+  - scene: baseball
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-02"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-02/ed-1/?sp=11
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010201:0098/full/pct:100/0/default.jpg
+    crop: [0, 636, 3670, 3019]
+    note: "Headline SWEDE RISBERG BARES NEW SCANDAL CHARGES BEFORE JUDGE LANDIS + Risberg portrait (More Scandal). pct 0,8,60,30"
+  - scene: rosebowl
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-02"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-02/ed-1/?sp=10
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010201:0097/full/pct:100/0/default.jpg
+    crop: [0, 636, 6092, 3021]
+    note: "Banner ALABAMA AND STANFORD BATTLE TO 7-7 TIE IN TITLE GAME + Lonely Substitute Saves Alabama + cartoon Upsets Were Upsets in Sport World in 1926. pct 0,8,100,30"
+  - scene: phone
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-08"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-08/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010801:0228/full/pct:100/0/default.jpg
+    crop: [4514, 1285, 5282, 4017]
+    note: "Front page column 35 TRANS-OCEANIC TELEPHONE CALLS COMPLETED FRIDAY - opening day of New York-London commercial telephone service, 7 Jan 1927. pct 73.5,16,12.5,34"
+  - scene: baseball
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-08"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-08/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010801:0228/full/pct:100/0/default.jpg
+    crop: [1689, 1285, 2457, 4017]
+    note: "Front page column LANDIS CLOSES BASEBALL QUIZ; PONDERS RULING - decision on Risberg charges next Wednesday. pct 27.5,16,12.5,34"
+  - scene: phone
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-08"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-08/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010801:0228/full/pct:100/0/default.jpg
+    crop: [0, 0, 6141, 2410]
+    note: "Front page top 8 Jan 1927 (overview): HOUSE REFUSES TO APPROVE WARSHIPS; Borah at odds with Coolidge over Nicaragua (could also serve scene mexico); Landis; trans-oceanic phone. pct 0,0,100,30"
