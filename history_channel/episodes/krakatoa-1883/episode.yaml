@@ -309,9 +309,9 @@ scenes:
       - {file: "curid:104782646"}   # Anak Krakatau nature reserve from space, 2020 (CC BY 2.0)
 
 thumbnail:
-  scene: explosions
-  big: "1883"
-  small: "THE LOUDEST SOUND IN HISTORY"
+  scene: "explosions"
+  big: "KRAKATOA"
+  small: "1883 · THE LOUDEST SOUND IN HISTORY"
 tags: ["Krakatoa", "Krakatau", "1883", "volcano", "volcanic eruption", "tsunami", "loudest sound", "The Scream", "history documentary", "natural disasters"]
 references:
   - "Wikipedia, 1883 eruption of Krakatoa: https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"

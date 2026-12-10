@@ -342,9 +342,10 @@ scenes:
       - {file: "curid:68417085"}   # Lazaretto, Philadelphia quarantine station, 1856 (LoC, PD)
       - {file: "curid:11159591"}   # the Graben, Vienna, with the plague column, c. 1895 (CC BY 2.0)
 thumbnail:
-  scene: arrival
-  big: "1347"
-  small: "HALF OF EUROPE DIED"
+  scene: "arrival"
+  big: "BLACK DEATH"
+  small: "1347 · HALF OF EUROPE DIED"
+  image: "commons:74450965"
 tags: ["Black Death", "plague", "bubonic plague", "medieval history", "pandemic history", "history of medicine", "quarantine", "documentary"]
 references:
   - "Wikipedia, Black Death: https://en.wikipedia.org/wiki/Black_Death"

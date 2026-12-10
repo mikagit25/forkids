@@ -288,9 +288,10 @@ scenes:
       - {file: "curid:36208738"}   # three glass ampoules of cholera vaccine, Paris 1924 (Wellcome, CC BY 4.0)
 
 thumbnail:
-  scene: map
-  big: "1854"
-  small: "THE PUMP THAT KILLED SOHO"
+  scene: "map"
+  big: "CHOLERA"
+  small: "LONDON 1854 · THE PUMP THAT KILLED SOHO"
+  image: "commons:35864577"
 tags: ["John Snow", "cholera", "1854", "Broad Street pump", "Great Stink", "Bazalgette", "history of medicine", "epidemiology", "London history"]
 references:
   - "Wikipedia, 1854 Broad Street cholera outbreak: https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"

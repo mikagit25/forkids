@@ -259,9 +259,9 @@ scenes:
       - {file: "curid:198179370"}   # Old North Church today (CC BY 4.0)
 
 thumbnail:
-  scene: wave
-  big: "1919"
-  small: "A WAVE OF MOLASSES HIT BOSTON"
+  scene: "wave"
+  big: "MOLASSES FLOOD"
+  small: "BOSTON 1919 · A WAVE OF MOLASSES"
 tags: ["Great Molasses Flood", "Boston", "1919", "weird history", "disaster", "North End", "documentary"]
 references:
   - "Wikipedia, Great Molasses Flood: https://en.wikipedia.org/wiki/Great_Molasses_Flood"
