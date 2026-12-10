@@ -975,3 +975,7 @@ scenes:
 
     '
   images: []
+thumbnail:
+  scene: glomar
+  big: "PROJECT AZORIAN"
+  small: "1974 · THE CIA'S SECRET SUBMARINE HEIST"

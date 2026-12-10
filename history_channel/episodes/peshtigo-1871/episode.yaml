@@ -283,3 +283,7 @@ scenes:
       Thank you for watching Archive Tales.
     images:
       - {file: "web:ia:cihm_04805-p2", image: "https://archive.org/download/cihm_04805/page/n1.jpg", page_url: "https://archive.org/details/cihm_04805/page/n1", rights: "Public domain (published 1874)", title: "Title page: 'The Finger of God Is There! or, Thrilling Episode of a Strange Event Related by an Eye-Witness, Rev. P. Pernin' - Montreal, 1874, for the Church of Our Lady of Lourdes in Marinette", date: "1874"}   # LoC via Chrome
+thumbnail:
+  scene: bridge
+  big: "PESHTIGO"
+  small: "1871 · THE FIRE THAT OUTBURNED CHICAGO"

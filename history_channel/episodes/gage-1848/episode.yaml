@@ -165,8 +165,8 @@ scenes:
 
 thumbnail:
   scene: skull
-  big: "1848"
-  small: "AN IRON BAR THROUGH HIS BRAIN"
+  big: "PHINEAS GAGE"
+  small: "1848 · AN IRON BAR THROUGH HIS BRAIN"
 tags: ["Phineas Gage", "brain injury", "neuroscience history", "psychology", "history of medicine", "frontal lobe", "documentary"]
 references:
   - "Wikipedia, Phineas Gage: https://en.wikipedia.org/wiki/Phineas_Gage"

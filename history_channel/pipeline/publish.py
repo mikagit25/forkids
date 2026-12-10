@@ -34,7 +34,10 @@ def thumbnail(ep_dir: Path, episode: dict) -> Path:
         grad.putpixel((x, 0), int(235 * max(0, 1 - x / (W * 0.72)) ** 1.3))
     im.paste(Image.new("RGB", (W, H), (8, 8, 10)), (0, 0), grad.resize((W, H)))
     d = ImageDraw.Draw(im)
-    big, small = cfg.get("big", "1918"), cfg.get("small", "THE FORGOTTEN PANDEMIC")
+    # RULES.md «Превью»: крупно — узнаваемое название, год — в мелкой строке. Без блока thumbnail: берём заголовок
+    head, _, tail = episode["title"].partition(":")
+    big = cfg.get("big") or head.upper().strip()
+    small = cfg.get("small") or tail.upper().strip() or head.upper()
     size_b = 250
     fb = font("Oswald.ttf", size_b, 700)
     while size_b > 120 and d.textlength(big, font=fb) > W - 58 - 40:   # long titles must fit the frame

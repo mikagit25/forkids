@@ -17,8 +17,8 @@ music:
   mood: tense
 thumbnail:
   scene: kaasen
-  big: "NOME 1925"
-  small: "THE RACE AGAINST DEATH"
+  big: "BALTO"
+  small: "NOME 1925 · THE RACE AGAINST DEATH"
 scenes:
 - id: cold-open
   montage: true
