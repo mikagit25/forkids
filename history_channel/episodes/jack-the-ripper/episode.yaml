@@ -1,6 +1,7 @@
 # Status: script v1 (1.12.2026); facts in factcheck.md; images: Illustrated Police News / Punch / Booth map / LoC / Commons (PD) + Chrome
 # Tone: no wound descriptions, no mortuary photos, no "solving" the case; the five women are the centre of the story.
 title: "Jack the Ripper: The Autumn of Terror in Victorian London"
+intro_chapter: "Five Murders in Ten Weeks"
 subtitle: "Five women, one square mile of poverty, and the newspapers that turned an unknown killer into a legend"
 slug: jack-the-ripper
 language: en
@@ -27,7 +28,7 @@ scenes:
   candidates: ["Whitechapel 1888 street night illustration", "Illustrated Police News 1888 Whitechapel", "Victorian London fog street", "Dear Boss letter"]
   images:
 - id: east-end
-  chapter: Chapter 1
+  chapter: "I. The East End in 1888"
   title: The Other London
   narration: >
     In 1888, London was the largest and richest city in the world, the capital of an empire. But a short walk east of
@@ -115,7 +116,7 @@ scenes:
     - {file: "web:wellcome:V0019172", image: "https://iiif.wellcomecollection.org/image/V0019172/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/mbre27qu", rights: "Public Domain Mark", title: "An opium den in London's East End with men lying on wooden bunks as a smoker e", date: "[1880]"}   # LoC via Chrome
     - {file: "web:wellcome:V0019253", image: "https://iiif.wellcomecollection.org/image/V0019253/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/spyrcpxx", rights: "Public Domain Mark", title: "An opium den in London's East End with smokers lying on wooden bunks and slouc", date: "[1880]"}   # LoC via Chrome
 - id: polly
-  chapter: Chapter 2
+  chapter: "II. Polly Nichols, Annie Chapman and 'Leather Apron'"
   title: Polly
   narration: >
     Mary Ann Nichols, known as Polly, was born in London in 1845, the daughter of a locksmith. At eighteen she married a
@@ -150,7 +151,7 @@ scenes:
   images:
     - file: "curid:8468653"
 - id: dear-boss
-  chapter: Chapter 3
+  chapter: "III. 'Dear Boss', the Double Event and 'From Hell'"
   title: Dear Boss
   narration: >
     On the twenty seventh of September, the Central News Agency in London received a letter written in red ink. It
@@ -201,7 +202,7 @@ scenes:
   candidates: ["From Hell letter 1888", "George Lusk", "London Hospital Whitechapel 1880s", "Whitechapel Vigilance Committee"]
   images:
 - id: mary-jane
-  chapter: Chapter 4
+  chapter: "IV. Mary Jane Kelly, the Manhunt and the Suspects"
   title: Mary Jane
   narration: >
     Mary Jane Kelly was the youngest, about twenty five. She told friends she had been born in Ireland, around 1863, and
@@ -248,7 +249,7 @@ scenes:
     - file: "curid:79386878"
     - {file: "web:wellcome:V0013732", image: "https://iiif.wellcomecollection.org/image/V0013732/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/stfg2rvq", rights: "Public Domain Mark", title: "The Hospital of Bethlem [Bedlam], St. George's Fields, Lambeth. Wood engraving", date: "1848"}   # LoC via Chrome
 - id: slums
-  chapter: Chapter 5
+  chapter: "V. The Slums, the Legend and the Five Women"
   title: What Changed
   narration: >
     The murders did something that years of reports had not. They made respectable London look at the East End. The

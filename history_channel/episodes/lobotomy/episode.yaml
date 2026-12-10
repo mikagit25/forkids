@@ -1,6 +1,7 @@
 # Status: script v1 (1.12.2026); facts in factcheck.md; images: NLM via Chrome (picks/lobotomy.yaml, inbox/other) + Commons/LoC (PD only)
 # Tone: respectful to patients, no graphic detail, no photos of the operation (none PD anyway).
 title: "The Lobotomy: The Operation That Won a Nobel Prize"
+intro_chapter: "A Nobel Prize for Brain Surgery"
 subtitle: "How doctors desperate to empty the asylums cut into the brain, and why the world turned against them"
 slug: lobotomy
 language: en
@@ -30,7 +31,7 @@ scenes:
     - {file: "curid:69104381"}
     - {file: "curid:147810674"}
 - id: asylums
-  chapter: Chapter 1
+  chapter: "I. Overcrowded Asylums and 'Heroic' Cures"
   title: The Age of the Asylum
   narration: >
     To understand the lobotomy, we have to start with the asylums. For centuries, people with serious mental illness
@@ -92,7 +93,7 @@ scenes:
     - file: "curid:98220337"
     - {file: "web:wellcome:L0070534", image: "https://iiif.wellcomecollection.org/image/L0070534/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/n76whrxq", rights: "CC BY 4.0 (Wellcome Collection)", title: "Electroconvulsive therapy machine", note: "ECT apparatus"}   # LoC via Chrome
 - id: frontal
-  chapter: Chapter 2
+  chapter: "II. Egas Moniz and the First Leucotomy"
   title: The Silent Lobes
   narration: >
     At the front of the brain lie the frontal lobes. For a long time, scientists called them the silent lobes, because
@@ -148,7 +149,7 @@ scenes:
     - file: "curid:74075204"
     - file: "curid:140150868"
 - id: freeman
-  chapter: Chapter 3
+  chapter: "III. Walter Freeman and Rosemary Kennedy"
   title: Walter Freeman
   narration: >
     In America, one man read Moniz's report with great excitement. Walter Freeman was a neurologist in Washington, the
@@ -206,7 +207,7 @@ scenes:
     # dropped 3.12 (retouch scribbles on negative): - {file: "loc:2016872223", image: "https://tile.loc.gov/storage-services/service/pnp/hec/23200/23248v.jpg", rights: "Harris & Ewing - no known restrictions", title: "Listen to maritime troubles. Chairman Joseph P. Kennedy, Washington, D.C., Aug. 23", date: "1937 Aug", note: "v.jpg checked - loads (1024px)"}   # LoC via Chrome
     - {file: "loc:2016880094", image: "https://tile.loc.gov/storage-services/service/pnp/hec/37700/37720v.jpg", rights: "Harris & Ewing - no known restrictions", title: "[Group: Joseph Kennedy, center] (SEC, 1934)", date: "1934 July", note: "v.jpg checked - loads (1024px)"}   # LoC via Chrome
 - id: icepick
-  chapter: Chapter 4
+  chapter: "IV. The Icepick Lobotomy"
   title: The Ice Pick
   narration: >
     Freeman wanted to go further. Most patients lived in state hospitals that had no operating rooms, no surgeons and
@@ -266,7 +267,7 @@ scenes:
     - {file: "web:nlm:101435558", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101435558-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101435558-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "Excited Ward, Infirmary, and Observation Ward, Boston Insane Hospital", date: "1903-01-31", note: "the 'excited ward'"}   # LoC via Chrome
     - {file: "loc:2016652053", image: "https://tile.loc.gov/storage-services/service/pnp/ppss/00800/00885v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "St. Elizabeths Hospital: Male Receiving Building", date: "ca. 1934", note: "1930s expansion"}   # LoC via Chrome
 - id: nobel
-  chapter: Chapter 5
+  chapter: "V. The Nobel Prize, the Pill and the Fall of the Lobotomy"
   title: The Prize
   narration: >
     In 1949, the Nobel Committee awarded the Prize in Physiology or Medicine to Egas Moniz, for the discovery of the

@@ -1,6 +1,7 @@
 # Status: script v1 (1.12.2026); facts in factcheck.md; images: LoC via Chrome (picks/donner-party.yaml) + Commons (PD only)
 # Tone: the cannibalism is told plainly but briefly, no graphic detail; the victims (incl. Luis and Salvador) are named.
 title: "The Donner Party: Trapped in the Snow of the Sierra Nevada"
+intro_chapter: "Rescue at the Frozen Lake"
 subtitle: "In 1846 a wagon train took a shortcut to California. Only 48 of its 87 people came out of the mountains alive"
 slug: donner-party
 language: en
@@ -26,7 +27,7 @@ scenes:
   candidates: ["Donner Lake snow Sierra Nevada 19th century", "Sierra Nevada winter snow 1860s", "Donner Pass stereograph"]
   images:
 - id: west
-  chapter: Chapter 1
+  chapter: "I. Westward, and the Hastings Shortcut"
   title: The Road to California
   narration: >
     In the 1840s, thousands of American families decided to start a new life in the far west. Oregon and California
@@ -85,7 +86,7 @@ scenes:
   candidates: ["Jim Bridger portrait", "Fort Bridger trading post", "mountain man 1840s", "Wyoming South Pass emigrants"]
   images:
 - id: wasatch
-  chapter: Chapter 2
+  chapter: "II. The Wasatch Mountains and the Salt Desert"
   title: The Shortcut
   narration: >
     The shortcut was a disaster from the start. Hastings had gone ahead with another wagon train and was not waiting
@@ -129,7 +130,7 @@ scenes:
     # dropped 2.12 (1940s museum sign / railroad in Nevada, not 1846): - {file: "loc:2005683034", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00619v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Lower crossing of the Humboldt River, 254 miles from Sacramento", date: "1865-1870", note: "the Humboldt"}   # LoC via Chrome
     # dropped 2.12 (1940s museum sign / railroad in Nevada, not 1846): - {file: "loc:2005683009", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00616v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Water train opposite Humboldt Lake", date: "1865-1870", note: "Humboldt Sink area"}   # LoC via Chrome
 - id: sierra
-  chapter: Chapter 3
+  chapter: "III. Trapped by Snow at Donner Lake"
   title: The Last Mountains
   narration: >
     The party was falling apart. An old man named Hardkoop, put out of a wagon, was left behind and never seen again.
@@ -176,7 +177,7 @@ scenes:
     # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002723144", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28100/3a28191v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "The old dug-out at the foot of Donner Lake", date: "1866", note: "early structure at the lake"}   # LoC via Chrome
     - {file: "curid:49332679"}
 - id: forlorn-hope
-  chapter: Chapter 4
+  chapter: "IV. The Forlorn Hope and the Unthinkable"
   title: The Forlorn Hope
   narration: >
     In December, Franklin Graves made fourteen pairs of snowshoes from oxbows and hide. On the sixteenth of December,
@@ -214,7 +215,7 @@ scenes:
     - {file: "curid:9818204"}
     - {file: "curid:73463172"}
 - id: first-relief
-  chapter: Chapter 5
+  chapter: "V. The Rescues and the Survivors"
   title: The First Relief
   narration: >
     On the eighteenth of February 1847, the first rescue party reached the lake, and Mrs. Murphy asked them if they

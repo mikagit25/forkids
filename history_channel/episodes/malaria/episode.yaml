@@ -1,5 +1,6 @@
 # Status: script v1 (1.12.2026); facts in factcheck.md; images: Wellcome via Chrome (picks/malaria.yaml, 58) + Commons/NARA/LoC
 title: "Malaria: The Oldest Killer and the Tiny Mosquito Behind It"
+intro_chapter: "The Oldest Killer"
 subtitle: "From Roman fever and the Jesuits' bark to Ronald Ross, the Panama Canal, DDT and a Nobel Prize for a Chinese herbal remedy"
 slug: malaria
 language: en
@@ -32,7 +33,7 @@ scenes:
     - {file: "web:nlm:101405741", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101405741-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101405741-img", rights: "NLM believes this item to be in the public domain", title: "[Mosquito in biting position]"}   # LoC via Chrome
     - {file: "web:nlm:101442629", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442629-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442629-img", rights: "NLM believes this item to be in the public domain", title: "Inspecting adult mosquitos for fly and mosquito control, Camp Blanding, Fla"}   # LoC via Chrome
 - id: ancient
-  chapter: Chapter 1
+  chapter: "I. Roman Fever and 'Bad Air'"
   title: The Fever That Came and Went
   narration: >
     Malaria is older than humanity. Its parasites have been found in mosquitoes trapped in amber thirty million years
@@ -67,7 +68,7 @@ scenes:
     - {file: "web:wellcome:V0042437", image: "https://iiif.wellcomecollection.org/image/V0042437/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/utdewynm", rights: "Public Domain Mark", title: "Roman ruins in a landscape being admired by two young women and a man holding a book."}   # LoC via Chrome
     - {file: "web:wellcome:V0041027", image: "https://iiif.wellcomecollection.org/image/V0041027/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/xgkx8pjx", rights: "Public Domain Mark", title: "Two men securing a large block of stone on a cart drawn by four buffalo. Etching by A", date: "1800-1899"}   # LoC via Chrome
 - id: bark
-  chapter: Chapter 2
+  chapter: "II. Cinchona Bark and Quinine"
   title: The Fever Tree
   narration: >
     The first real medicine came from the other side of the world. In the Andes of Peru and Ecuador, the Quechua people
@@ -132,7 +133,7 @@ scenes:
     - {file: "web:wellcome:L0041239", image: "https://iiif.wellcomecollection.org/image/L0041239/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/a248hsmb", rights: "CC BY 4.0 (credit: Wellcome Collection)", title: "Tabloid First Aid Box: Burroughs Wellcome and Company product"}   # LoC via Chrome
     - {file: "web:nlm:101444382", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444382-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444382-img", rights: "NLM believes this item to be in the public domain", title: "Soldat ! Prends Chaque Jour Ta Quinine: Le Permissionnaire"}   # LoC via Chrome
 - id: laveran
-  chapter: Chapter 3
+  chapter: "III. The Parasite and the Mosquito: Laveran, Ross and Grassi"
   title: The Parasite in the Blood
   narration: >
     The first breakthrough came in 1880, in a military hospital in Constantine, in French Algeria. An army doctor,
@@ -219,7 +220,7 @@ scenes:
     - {file: "web:wellcome:V0030243", image: "https://iiif.wellcomecollection.org/image/V0030243/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/hgc8zxjd", rights: "Public Domain Mark", title: "The anti-malaria school, Nettuno, Italy: tools used in malaria control. Photograph, 1", date: "1918-1937"}   # LoC via Chrome
     - {file: "web:wellcome:V0030244ER", image: "https://iiif.wellcomecollection.org/image/V0030244ER/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/bdzznqcb", rights: "Public Domain Mark", title: "The anti-malaria school, Nettuno, Italy: oil cans used in malaria control work. Photo", date: "1918-1937"}   # LoC via Chrome
 - id: panama
-  chapter: Chapter 4
+  chapter: "IV. Panama, DDT and the Eradication Dream"
   title: The Canal
   narration: >
     Now the enemy was known, and it could be fought. The greatest test came at the Panama Canal. The French had tried
@@ -335,7 +336,7 @@ scenes:
     - {file: "web:nlm:101447081", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447081-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447081-img", rights: "NLM believes this item to be in the public domain", title: "Broken pesticide containers and bottles"}   # LoC via Chrome
     - {file: "web:nlm:101447082", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447082-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447082-img", rights: "NLM believes this item to be in the public domain", title: "Sacks and drums of pesticides are neatly stored in a warehouse"}   # LoC via Chrome
 - id: project-523
-  chapter: Chapter 5
+  chapter: "V. Project 523 and Artemisinin"
   title: Project 523
   narration: >
     The answer to drug resistance came from an unexpected place. On the twenty third of May 1967, during the Vietnam
