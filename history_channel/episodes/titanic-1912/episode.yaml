@@ -555,8 +555,10 @@ scenes:
   - file: curid:43631168
 thumbnail:
   scene: departure
-  big: '1912'
-  small: THE NIGHT TITANIC SANK
+  image: "commons:145940632"
+  big: "TITANIC"
+  small: "1912 · THE NIGHT
+THE UNSINKABLE SANK"
 tags:
 - Titanic
 - RMS Titanic
