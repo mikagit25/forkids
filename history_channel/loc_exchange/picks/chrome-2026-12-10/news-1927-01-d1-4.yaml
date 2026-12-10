@@ -1,0 +1,39 @@
+# Chrome 10.12 - news-1927-01-d1, Evening Star (Washington, D.C.) 5 Jan 1927 front page, LoC/NDNP public domain
+# Full scan 6984x9033 px; crop = [x0,y0,x1,y1] full-res pixels. Found by browsing the issue.
+items:
+  - scene: hankow
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-05"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-05/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010501:0208/full/pct:100/0/default.jpg
+    crop: [105, 813, 978, 4065]
+    note: "Front page column WILD CHINESE MOB OVERRUNS BRITISH COLONY IN HANKOW; AMERICANS IN PERIL - Frantic appeals for aid, barricades stormed as marines withdraw. pct 1.5,9,12.5,36"
+  - scene: mexico
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-05"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-05/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010501:0208/full/pct:100/0/default.jpg
+    crop: [2619, 813, 3492, 4065]
+    note: "Front page column WAVE OF BANDITRY KEEPS TROOPS OF MEXICO ON JUMP - incipient revolts put down; Church leaders deny Catholics take part (Cristero tensions). pct 37.5,9,12.5,36"
+  - scene: mexico
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-05"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-05/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010501:0208/full/pct:100/0/default.jpg
+    crop: [978, 813, 2654, 3523]
+    note: "Front page AMERICAN MARINES ORDERED TO GUARD ENVOYS IN NICARAGUA - Senate committee to question Kellogg; Borah statement mentions Mexico oil laws. Use for mexico/Latin America scene if relevant. pct 14,9,24,30"
+  - scene: hankow
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-05"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-05/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010501:0208/full/pct:100/0/default.jpg
+    crop: [0, 0, 6984, 2710]
+    note: "Front page top overview, Evening Star 5 Jan 1927: Hankow mob, Nicaragua marines, Mexico banditry, Coolidge vs new cruisers + cartoon. pct 0,0,100,30"
