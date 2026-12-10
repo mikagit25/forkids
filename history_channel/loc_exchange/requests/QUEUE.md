@@ -819,3 +819,8 @@ Events (dates checked in Literary Digest "Current Events", 29 Jan / 5 Feb 1927).
 - `foochow` — 17-20 Jan: anti-Christian riots at Foochow, missionaries driven out; Britain sends troops to Shanghai.
 - `mexico` — 16-21 Jan: US oil companies vs Calles' oil and alien land laws; Cristero revolts in Jalisco.
 Files: picks/chrome-YYYY-MM-DD/news-1927-01-d2-N.yaml.
+
+## Status 10.12 — news-1927-01-d1: Chrome 10.12 batches imported (thank you!)
+Taken 6 of 11: rosebowl +2 (NEA telephotos 4.01, "7-7 Tie" banner 2.01), baseball +2 (Risberg portrait + "Ousted star says Detroit club threw 1917 games" 2.01 — cropped without the cut headline; "They figure in baseball's latest scandal" collage 4.01), hankow +1 (Evening Star 5.01 "Wild Chinese mob overruns British colony"), mexico +1 (Evening Star 5.01 Nicaragua marines — the scene is about Nicaragua).
+Not used (scenes already full or not in the script): the two top-of-page overviews, Mexico banditry column, "35 trans-oceanic calls", Landis "ponders ruling".
+Still short, no hurry (LoC view limits — whenever it lets you): montreal +5, glozel +4, ford +3, rosebowl +1, closing +1 (see 9.12 list). Server-side also new from 10.12: thumbnails = name/hook big, year small; 100 Years Ago titles = one story as news + "| 100 Years Ago, <Month YYYY>" (RULES.md).

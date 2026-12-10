@@ -491,6 +491,7 @@ scenes:
     title: "Nationalist pickets marching in Hankow, 1927: a Soviet propaganda photograph (BnF)"
   - file: curid:161932803
     title: "The Soviet adviser Mikhail Borodin addressing a crowd in Hankow, 1927 (BnF)"
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010501:0208/full/pct:100/0/default.jpg", date: "1927-01-05", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-05/ed-1/?sp=1", crop: [0.015, 0.09, 0.14, 0.45], match: "On the third of January a crowd attacked", note: "Front page column WILD CHINESE MOB OVERRUNS BRITISH COLONY IN HANKOW; AMERICANS IN PERIL - Frantic appeals for aid, barricades stormed as marines with"}   # LoC via Chrome 10.12
 - id: mexico
   chapter: III. Behind Nicaragua, Mexico
   narration: 'The American sailors who had landed in Nicaragua at Christmas were only the beginning. On the fifth of January Washington allowed
@@ -628,6 +629,7 @@ scenes:
   - file: curid:66602886
     title: "Representative George Huddleston of Alabama (National Photo Company, early 1920s)"
     match: "George Huddleston"
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010501:0208/full/pct:100/0/default.jpg", date: "1927-01-05", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-05/ed-1/?sp=1", crop: [0.14, 0.09, 0.38, 0.39], match: "On the fifth of January Washington", note: "Front page AMERICAN MARINES ORDERED TO GUARD ENVOYS IN NICARAGUA - Senate committee to question Kellogg; Borah statement mentions Mexico oil laws. Use"}   # LoC via Chrome 10.12
 - id: montreal
   chapter: IV. The Saddest Fire
   narration: 'In the Digest''s weekly chronicle of events, the news from Montreal took four lines. On Sunday the ninth of January, the Laurier
@@ -726,6 +728,8 @@ scenes:
     match: "he cleared Ty Cobb and Tris Speaker"
   - file: curid:67527976
     title: "Tris Speaker in 1927, his first season with Washington (National Photo Company)"
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010201:0098/full/pct:100/0/default.jpg", date: "1927-01-02", paper: "South Bend News-Times (South Bend, Ind.)", page_url: "https://www.loc.gov/resource/sn87055779/1927-01-02/ed-1/?sp=11", crop: [0.14, 0.142, 0.4, 0.38], match: "Charles Swede Risberg", note: "Headline SWEDE RISBERG BARES NEW SCANDAL CHARGES BEFORE JUDGE LANDIS + Risberg portrait (More Scandal)."}   # LoC via Chrome 10.12
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010401:0146/full/pct:100/0/default.jpg", date: "1927-01-04", paper: "South Bend News-Times (South Bend, Ind.)", page_url: "https://www.loc.gov/resource/sn87055779/1927-01-04/ed-1/?sp=15", crop: [0.15, 0.07, 0.73, 0.29], match: "the twenty nine famous players", note: "Photo collage THEY FIGURE IN BASEBALL S LATEST SCANDAL CHARGES: Risberg, Gandil, Collins, Schalk, Jennings, Rowland and others."}   # LoC via Chrome 10.12
 - id: rosebowl
   chapter: VI. Seven All in Pasadena
   narration: 'On New Year''s Day in Pasadena, Alabama played Stanford in the Rose Bowl in front of fifty seven thousand people, a record. Stanford
@@ -752,6 +756,8 @@ scenes:
     title: Pop Warner's Stanford team against Southern California, October 1925
   - {file: "web:commons:1926_Alabama_Crimson_Tide_vs_Georgia_Tech_Golden_Tornado-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/0/03/1926_Alabama_Crimson_Tide_vs_Georgia_Tech_Golden_Tornado.jpg", page_url: "https://commons.wikimedia.org/wiki/File:1926_Alabama_Crimson_Tide_vs_Georgia_Tech_Golden_Tornado.jpg", rights: "Public domain - Unknown authorUnknown author", title: "Alabama against Georgia Tech, 22 October 1926: the team on its way to the Rose Bowl", date: "1926-10-22", note: "Alabama Crimson Tide vs Georgia Tech, 22 Oct 1926 - the 1926 Alabama team that went to the Rose Bowl; 1275x778"}   # LoC via Chrome
   - {file: "web:commons:ons-wikimedia-org-wiki-File-1926_Alabama_vs_Georgia_Tech-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/1926_Alabama_vs_Georgia_Tech.jpg", page_url: "https://commons.wikimedia.org/wiki/File:1926_Alabama_vs_Georgia_Tech.jpg", rights: "Public domain - Unknown authorUnknown author", title: "Alabama against Georgia Tech, 22 October 1926", date: "1926-10-22", note: "Alabama vs Georgia Tech, 22 Oct 1926; 1299x765"}   # LoC via Chrome
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010401:0146/full/pct:100/0/default.jpg", date: "1927-01-04", paper: "South Bend News-Times (South Bend, Ind.)", page_url: "https://www.loc.gov/resource/sn87055779/1927-01-04/ed-1/?sp=15", crop: [0.15, 0.28, 0.53, 0.99], match: "fifty seven thousand people", note: "NEA telephoto column ALABAMA-STANFORD GAME: three wire photos of the Rose Bowl, Pasadena, 60,000 crowd; game ended 7-7."}   # LoC via Chrome 10.12
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927010201:0097/full/pct:100/0/default.jpg", date: "1927-01-02", paper: "South Bend News-Times (South Bend, Ind.)", page_url: "https://www.loc.gov/resource/sn87055779/1927-01-02/ed-1/?sp=10", crop: [0.0, 0.08, 1.0, 0.38], match: "the game ended seven all", note: "Banner ALABAMA AND STANFORD BATTLE TO 7-7 TIE IN TITLE GAME + Lonely Substitute Saves Alabama + cartoon Upsets Were Upsets in Sport World in 1926."}   # LoC via Chrome 10.12
 - id: ford
   chapter: VII. Ships Into Flivvers
   narration: 'The Digest''s science pages had a story about Henry Ford. In August 1925 the Ford Motor Company had bought one hundred and ninety
