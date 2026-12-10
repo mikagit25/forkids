@@ -43,11 +43,11 @@ def thumbnail(ep_dir: Path, episode: dict) -> Path:
     while size_b > 120 and d.textlength(big, font=fb) > W - 58 - 40:   # long titles must fit the frame
         size_b -= 10
         fb = font("Oswald.ttf", size_b, 700)
-    d.text((58, 40), big, font=fb, fill=GOLD)
+    d.text((58, 40), big, font=fb, fill=GOLD, stroke_width=4, stroke_fill=(10, 10, 12))   # readable on light photos
     fs = font("Oswald.ttf", 78, 600)
     y = 330
     for ln in small.split("\n") if "\n" in small else _wrap2(small):
-        d.text((62, y), ln, font=fs, fill=(250, 248, 242))
+        d.text((62, y), ln, font=fs, fill=(250, 248, 242), stroke_width=3, stroke_fill=(10, 10, 12))
         y += 92
     d.rectangle([62, y + 18, 230, y + 26], fill=(190, 40, 35))
     out = ep_dir / "build" / "thumbnail.jpg"
