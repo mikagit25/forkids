@@ -413,7 +413,7 @@ def build_timeline(episode: dict, manifest: dict, timings: dict):
                                                          "sub": scene.get("date")}, seed=_seed(sid)))
             t += CARD
         elif idx == 0:
-            chapters.append((0.0, "Intro"))
+            chapters.append((0.0, episode.get("intro_chapter", "Intro")))   # RULES.md: chapters named by content
         dur = timings[sid]["duration"]
         audio_marks.append((t, sid))
 

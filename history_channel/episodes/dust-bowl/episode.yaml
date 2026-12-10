@@ -1,5 +1,6 @@
 # Status: script v1 (1.12.2026); facts in factcheck.md; images: FSA/OWI (LoC, PD) via candidates + Chrome picks (picks/dust-bowl.yaml)
 title: "The Dust Bowl: When the Sky Turned Black Over America"
+intro_chapter: "The Black Wall of Dust"
 subtitle: "How the plow, a war and a drought turned the Great Plains into a desert, and the photographs that showed it to the world"
 slug: dust-bowl
 language: en
@@ -33,7 +34,7 @@ scenes:
     - {file: "loc:2017783392", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21900/8b21967v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm approaching Lubbock, Texas, 1939 (Russell Lee)"}   # LoC via Chrome
     - {file: "loc:2017768829", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b31000/8b31200/8b31262v.jpg", rights: "No known restrictions on publication (LoC)", note: "dust storm, Elkhart, Kansas, 21 May 1937"}   # LoC via Chrome
 - id: grass
-  chapter: Chapter 1
+  chapter: "I. Plowing Up the Great Plains"
   title: The Great American Desert
   narration: >
     The story begins with grass. West of the hundredth meridian, on the High Plains of America, less than twenty inches
@@ -130,7 +131,7 @@ scenes:
     - {file: "loc:2017779746", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b19000/8b19500/8b19551v.jpg", rights: "No known restrictions on publication (LoC)", note: "farmers' cars line the highway near a farm auction, Nebraska (Rothstein 1940)"}   # LoC via Chrome
     - {file: "loc:2017732493", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18700/8a18739v.jpg", rights: "No known restrictions on publication (LoC)", note: "waiting for the farm auction to begin (Ben Shahn 1938)"}   # LoC via Chrome
 - id: blizzards
-  chapter: Chapter 2
+  chapter: "II. Black Blizzards and Dust Pneumonia"
   title: Black Blizzards
   narration: >
     The first great dust storm of the decade was recorded in September 1930. It was not like a sandstorm in a desert. The
@@ -194,7 +195,7 @@ scenes:
     - {file: "loc:2017780754", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38030v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen window stuffed with towels and clothing, dust storm area, North Dakota (Lee 1937)"}   # LoC via Chrome
     - {file: "loc:2017780755", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b38000/8b38000/8b38031v.jpg", rights: "No known restrictions on publication (LoC)", note: "kitchen with window sealed with towels (Lee 1937)"}   # LoC via Chrome
 - id: black-sunday
-  chapter: Chapter 3
+  chapter: "III. Black Sunday and the Name 'Dust Bowl'"
   title: Black Sunday
   narration: >
     Then came the fourteenth of April, 1935. The morning was clear and warm, and after weeks of dust, people went out
@@ -234,7 +235,7 @@ scenes:
     - {file: "loc:2017760332", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c29000/3c29000/3c29097v.jpg", rights: "No known restrictions on publication (LoC)", note: "stock watering hole covered by shifting topsoil (Rothstein 1936)"}   # LoC via Chrome
     - {file: "loc:2017770562", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32300/8b32342v.jpg", rights: "No known restrictions on publication (LoC)", note: "mailbox in the Dust Bowl, north of Dalhart, Texas (Lange 1938)"}   # LoC via Chrome
 - id: exodus
-  chapter: Chapter 4
+  chapter: "IV. The Okie Exodus and Dorothea Lange"
   title: The Road West
   narration: >
     For many families, it was the end. They could not grow crops, so they could not pay their mortgages, and the banks
@@ -371,7 +372,7 @@ scenes:
     - file: "curid:2246882"
     - file: "curid:145600722"
 - id: bennett
-  chapter: Chapter 5
+  chapter: "V. Saving the Soil: Shelterbelts, Steinbeck and Today"
   title: Saving the Soil
   narration: >
     The man who fought back hardest was a soil scientist from North Carolina, Hugh Hammond Bennett. For years he had

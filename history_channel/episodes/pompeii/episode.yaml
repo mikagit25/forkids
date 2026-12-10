@@ -1,5 +1,6 @@
 # Status: script v1 (30.11.2026); facts in factcheck.md; images: Chrome picks (Rijksmuseum, 19th-c. photos) + Commons
 title: "Pompeii: The City That Vesuvius Buried, and the Men Who Dug It Up"
+intro_chapter: "Vesuvius Erupts, AD 79"
 subtitle: "From a busy Roman town in 79 AD to Pliny's letters, the plaster casts of Fiorelli and the volcano that is still awake"
 slug: pompeii
 language: en
@@ -36,7 +37,7 @@ scenes:
     - file: "curid:118035221"
     - file: "curid:9400174"
 - id: town
-  chapter: Chapter 1
+  chapter: "I. Daily Life in Roman Pompeii"
   title: A Roman Town by the Sea
   narration: >
     Pompeii was not a great city. It was a prosperous country town on the coast of Campania, south of Naples, with
@@ -103,7 +104,7 @@ scenes:
     - file: "curid:60879484"
     - file: "curid:61143032"
 - id: eruption
-  chapter: Chapter 2
+  chapter: "II. The Eruption: Pliny, the Surge and the Victims"
   title: The Pine Tree Cloud
   narration: >
     Around one o'clock in the afternoon, Vesuvius exploded. A column of hot gas, ash and pumice was blasted more than
@@ -206,7 +207,7 @@ scenes:
     - {file: "web:rijks:200625187", image: "https://iiif.micr.io/hDnmE/full/max/0/default.jpg", page_url: "https://id.rijksmuseum.nl/200625187", rights: "Public Domain Mark (public domain), Rijksmuseum", title: "Sculptuur van een gesluierde vrouw, afkomstig van Herculaneum", date: "1896", note: "sculpture from Herculaneum"}   # LoC via Chrome
     - file: "europeana:90402/RP_F_F01087_AH"
 - id: forgotten
-  chapter: Chapter 3
+  chapter: "III. Forgotten and Rediscovered: The Excavations"
   title: A City Forgotten
   narration: >
     The survivors never returned. The emperor Titus sent officials to help the region, but the towns were simply gone,
@@ -291,7 +292,7 @@ scenes:
     - file: "curid:80953211"
     - file: "curid:131579215"
 - id: volcano
-  chapter: Chapter 4
+  chapter: "IV. Vesuvius and Pompeii Today"
   title: The Volcano Is Still Awake
   narration: >
     Vesuvius never went back to sleep. In 1841, the first volcano observatory in the world was built on its slopes. It

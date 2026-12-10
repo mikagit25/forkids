@@ -1,6 +1,7 @@
 # Status: script v1 (1.12.2026); facts in factcheck.md; images: LoC stereographs/photos 1900 (Chrome picks, No known restrictions) + Commons PD
 # Tone: respectful; no close-ups of the dead; burial barge / pyres only as distant views, checked by eye.
 title: "The Galveston Hurricane of 1900: The Deadliest Disaster in American History"
+intro_chapter: "The Deadliest Natural Disaster in US History"
 subtitle: "A rich island city, a storm nobody named, and the wall Galveston built so it would never happen again"
 slug: galveston-1900
 language: en
@@ -39,7 +40,7 @@ scenes:
     - {file: "web:ia:greatgalvestondi00lestrich-p203", crop: [0.354, 0.094, 0.907, 0.87], rotate: 90, image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$203/full/full/0/default.jpg", page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n202", rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)", title: "View of Pier 23, showing vessel overturned by the gale", date: "1900", note: "ships"}   # LoC via Chrome
     # dropped 3.12 (unclear shapes on road, possibly bodies): - {file: "web:ia:greatgalvestondi00lestrich-p282", crop: [0.333, 0.092, 0.863, 0.915], rotate: 90, image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$282/full/full/0/default.jpg", page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n281", rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)", title: "Tremont Street, looking north from Avenue O 1/2", date: "1900", note: "ruined street"}   # LoC via Chrome
 - id: island
-  chapter: Chapter 1
+  chapter: "I. A Boomtown on a Sandbar and Ignored Warnings"
   title: The Wall Street of the Southwest
   narration: >
     Galveston stands on a long, low island off the coast of Texas, little more than a giant sandbar. In 1900, its
@@ -127,7 +128,7 @@ scenes:
     - {file: "web:ia:recuerdodelahaba00broo-p23", crop: [0.146, 0.304, 0.953, 0.896], image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$23/full/full/0/default.jpg", page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n22", rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)", title: "Parque Central - Hotel Inglaterra and Tacon Theatre, Havana", date: "1900", note: "Havana c.1900"}   # LoC via Chrome
     - {file: "web:ia:recuerdodelahaba00broo-p25", crop: [0.132, 0.359, 0.964, 0.892], image: "https://iiif.archive.org/iiif/recuerdodelahaba00broo$25/full/full/0/default.jpg", page_url: "https://archive.org/details/recuerdodelahaba00broo/page/n24", rights: "Public domain (Recuerdo de la Habana / Souvenir of Havana, photogravures, 1900)", title: "The Prado, Havana", date: "1900", note: "Havana c.1900"}   # LoC via Chrome
 - id: morning
-  chapter: Chapter 2
+  chapter: "II. The Storm Night: Cline's House and the Orphanage"
   title: Saturday Morning
   narration: >
     On the morning of Saturday the eighth of September, the sky over Galveston was only partly cloudy. But long, heavy
@@ -221,7 +222,7 @@ scenes:
     - {file: "web:ia:greatgalvestondi00lestrich-p205", crop: [0.255, 0.099, 0.885, 0.923], rotate: 90, image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$205/full/full/0/default.jpg", page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n204", rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)", title: "Destruction of Galveston Orphans' Home", date: "1900", note: "NB: Galveston Orphans' Home (not St. Mary's Orphan Asylum)"}   # LoC via Chrome
     - {file: "web:ia:greatgalvestondi00lestrich-p108", crop: [0.299, 0.076, 0.891, 0.958], rotate: 90, image: "https://iiif.archive.org/iiif/greatgalvestondi00lestrich$108/full/full/0/default.jpg", page_url: "https://archive.org/details/greatgalvestondi00lestrich/page/n107", rights: "Public domain (P. Lester, The Great Galveston Disaster, 1900)", title: "General view along the Galveston beach after the flood", date: "1900", note: "the beach west of town where St. Mary's stood (generic beach - check)"}   # LoC via Chrome
 - id: sunday
-  chapter: Chapter 3
+  chapter: "III. The Morning After: A City Destroyed"
   title: Sunday Morning
   narration: >
     On Sunday morning the water went down, and the survivors walked out into a city that was no longer there. A wall of
@@ -316,7 +317,7 @@ scenes:
     - {file: "loc:2022652655", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s45000/1s45700/1s45773v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "First company of soldiers leaving Galveston after the cyclone", date: "1900", note: "militia"}   # LoC via Chrome
     - {file: "web:ia:galvestoninninet00ousl-p263", crop: [0.087, 0.021, 0.782, 0.883], image: "https://iiif.archive.org/iiif/galvestoninninet00ousl$263/full/full/0/default.jpg", page_url: "https://archive.org/details/galvestoninninet00ousl/page/n262", rights: "Public domain (C. Ousley, Galveston in Nineteen Hundred, Chicago 1900)", title: "Members of the Central Relief Committee", date: "1900", note: "relief committee"}   # LoC via Chrome
 - id: seawall
-  chapter: Chapter 4
+  chapter: "IV. The Seawall and Raising the City"
   title: The Wall
   narration: >
     Galveston decided not to leave, but to fight the sea. Three engineers, Alfred Noble, Henry Martyn Robert and

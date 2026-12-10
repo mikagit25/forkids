@@ -1,4 +1,5 @@
 title: 'Houdini: The Man No Prison Could Hold'
+intro_chapter: "Escape from a Crate in the East River"
 subtitle: From a rabbi's son in Wisconsin to the most famous escape artist in the world, and his war on fake mediums
 slug: houdini
 language: en
@@ -47,7 +48,7 @@ scenes:
   - file: curid:62190513
   - file: curid:43221919
 - id: immigrant
-  chapter: Chapter 1
+  chapter: "I. Erik Weisz: From Budapest to Houdini"
   title: The Rabbi's Son
   narration: 'He was born Erik Weisz, in Budapest, on the twenty fourth of March 1874, into a Jewish family. His father, Mayer Samuel Weisz, was a rabbi. To escape discrimination, the family left Hungary. They arrived in the United States on the third
     of July 1878 and changed their name to Weiss. Erik became Ehrich. His father became the rabbi of a small Reform congregation in Appleton, Wisconsin. But he lost the job in 1882, and the family moved to Milwaukee, where they fell into deep poverty.
@@ -112,7 +113,7 @@ scenes:
   - file: curid:66179485
   - file: curid:131485904
 - id: handcuff-king
-  chapter: Chapter 2
+  chapter: "II. The Handcuff King and the Daily Mirror Cuffs"
   title: The Handcuff King
   narration: 'In 1899, Houdini met the theatre manager Martin Beck in Saint Paul, Minnesota. Beck told him to forget the card tricks and to concentrate on escapes, and he booked him on the Orpheum vaudeville circuit. Within months, Houdini was playing
     the best theatres in America. In 1900, Beck sent him to Europe. In London, Houdini went to Scotland Yard and escaped from police handcuffs in front of the detectives. The Alhambra Theatre booked him for six months. In Germany, the police suspected
@@ -187,7 +188,7 @@ scenes:
   - file: curid:44970009
   - file: curid:522491
 - id: water
-  chapter: Chapter 3
+  chapter: "III. The Milk Can, the Straitjacket and Street Stunts"
   title: Failure Means a Drowning Death
   narration: 'By 1908, every music hall had its own handcuff king, and Houdini needed something new. That year, he introduced the Milk Can Escape. He was handcuffed and locked inside an oversized milk can filled with water. The posters said: Failure means
     a drowning death. He invited the audience to hold their breath along with him. The same year, in Boston, a crowd watched him jump from the Harvard Bridge into the river below. Imitators copied the milk can almost at once. Houdini went to court to protect
@@ -262,7 +263,7 @@ scenes:
   - file: curid:66803114
   - file: curid:66803121
 - id: flight
-  chapter: Chapter 4
+  chapter: "IV. Houdini the Aviator and Showman"
   title: The Flying Magician
   narration: 'Houdini was always looking for the next impossible thing. In 1909, he fell in love with flying. He bought a French Voisin biplane for five thousand dollars and hired a full time mechanic. After crashing once, he made his first successful
     flight in Hamburg, on the twenty sixth of November 1909. The next year, he took the aeroplane with him on a tour of Australia. On the eighteenth of March 1910, at a paddock at Diggers Rest near Melbourne, he made three flights, one of them more than
@@ -353,7 +354,7 @@ scenes:
   - file: curid:46431042
   - file: curid:9450247
 - id: mother
-  chapter: Chapter 5
+  chapter: "V. Fighting Fake Mediums: Margery and Conan Doyle"
   title: Do Spirits Return?
   narration: 'After the First World War, millions of families in Europe and America had lost someone. Many of them turned to spiritualism. In darkened rooms, mediums promised to bring back the voices of the dead, and they were paid for it. Houdini had
     trained all his life in the art of deception. When he sat in the séance rooms, what he saw were tricks, and he knew the tricks better than anyone. What made him angry was that they were played on people in grief. In the 1920s, he made it his mission
@@ -530,7 +531,7 @@ scenes:
     date: '1924'
     match: One of Houdini's friends
 - id: coffin
-  chapter: Chapter 6
+  chapter: "VI. The Buried Coffin and Houdini's Death"
   title: Ninety Minutes Under Water
   narration: 'In 1926, an Egyptian performer called Rahman Bey claimed that supernatural powers let him stay in a sealed coffin for an hour. Houdini answered without any supernatural powers. On the fifth of August 1926, he was sealed in a coffin and lowered
     into the swimming pool of the Hotel Shelton in New York. He stayed there for an hour and a half. He was fifty two years old. Years earlier, near Santa Ana in California, he had tried being buried alive in a pit of earth six feet deep, with no coffin
@@ -607,7 +608,7 @@ scenes:
   - file: curid:12503991
   - file: curid:66803084
 - id: legacy
-  chapter: Epilogue
+  chapter: "The Secret Code and Houdini's Legacy"
   narration: 'Houdini was buried in the Machpelah Cemetery in Queens, New York, under the crest of the Society of American Magicians, of which he had been president. Before he died, he and Bess had agreed on a secret code. If there was any way to speak
     from the other side, he would send her the words Rosabelle, believe. Rosabelle was the song she had been singing when they first met. For ten years, every Halloween, Bess held a séance. No message ever came. In 1936, after the last séance on the roof
     of a hotel in Hollywood, she blew out the candle she had kept burning beside his photograph. Houdini left much of his great collection of books on magic and spiritualism to the Library of Congress. Many of the pictures in this film come from there.

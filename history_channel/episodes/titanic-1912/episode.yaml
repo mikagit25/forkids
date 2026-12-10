@@ -1,4 +1,5 @@
 title: 'Titanic 1912: The Night the Unsinkable Ship Went Down'
+intro_chapter: "Iceberg, Right Ahead"
 subtitle: From the shipyard in Belfast to the cold dawn of 15 April 1912, told with the photographs of the time
 slug: titanic
 language: en
@@ -35,7 +36,7 @@ scenes:
   - file: curid:59846083
   - file: curid:114942781
 - id: shipyard
-  chapter: Chapter 1
+  chapter: "I. Built in Belfast: The Largest Ship Afloat"
   title: Hull Number 401
   narration: 'The Titanic was born in Belfast, in the shipyard of Harland and Wolff. In 1907, the White Star Line decided to build three giant ships to win the Atlantic trade from its great rival, Cunard.
     The first, the Olympic, was simply called Number 400, the shipyard''s four hundredth hull. The second, Number 401, became the Titanic. The design was overseen by Lord Pirrie, the chairman of the yard,
@@ -111,7 +112,7 @@ scenes:
   - file: curid:9462679
   - file: curid:43631504
 - id: departure
-  chapter: Chapter 2
+  chapter: "II. Maiden Voyage with Too Few Lifeboats"
   title: The Maiden Voyage
   narration: 'The maiden voyage began on Wednesday the tenth of April 1912, at Southampton. Special trains brought passengers from London. As the Titanic left her berth, the suction from her huge propellers
     pulled a smaller liner, the New York, away from her moorings. Only a quick order from Captain Smith and a tugboat avoided a collision. It was a bad omen, people said afterwards. That evening, the Titanic
@@ -158,7 +159,7 @@ scenes:
   - file: curid:43631152
   - file: curid:43631097
 - id: warnings
-  chapter: Chapter 3
+  chapter: "III. Ice Warnings and the Collision"
   title: Ice Warnings
   narration: 'The first days of the voyage passed quietly. The weather was calm and clear, and the ship was making good speed. On Sunday the fourteenth, the Titanic''s wireless room received warning after
     warning from other ships. The wireless was not run by the White Star Line, but by the Marconi Company. Its two young operators, Jack Phillips and Harold Bride, were paid mainly to send private telegrams
@@ -234,7 +235,7 @@ scenes:
   - file: curid:146519792
   - file: curid:192307931
 - id: boats
-  chapter: Chapter 4
+  chapter: "IV. Women and Children First: Lifeboats and SOS"
   title: Women and Children
   narration: 'Shortly after midnight, Captain Smith ordered the lifeboats uncovered and the passengers woken. Then came the order: put the women and children in and lower away. At first, few people wanted
     to leave a huge, warm, brightly lit ship for a small open boat on a black sea. At a quarter to one, the first boat, number seven, was lowered with only twenty eight people on board. It could hold sixty
@@ -300,7 +301,7 @@ scenes:
   - file: curid:103920437
   - file: curid:79374437
 - id: sinking
-  chapter: Chapter 5
+  chapter: "V. The Sinking and the Carpathia Rescue"
   title: Two Twenty
   narration: 'By two o''clock in the morning, all the regular lifeboats had gone. The bow was under water. Some fifteen hundred people were still on board. On deck, the ship''s band, led by the violinist
     Wallace Hartley from Colne in Lancashire, kept playing to keep people calm. Legend says the last piece was the hymn Nearer, My God, to Thee. Some survivors remembered only cheerful tunes. None of the
@@ -372,7 +373,7 @@ scenes:
   - file: curid:41967969
   - file: curid:41967895
 - id: news
-  chapter: Chapter 6
+  chapter: "VI. The News Breaks: Survivors and the Titanic Orphans"
   title: Waiting for News
   narration: 'On land, nobody knew what had really happened. The first reports were confused. Some newspapers even reported that the ship and everyone on board were safe. In New York, crowds gathered outside
     the White Star Line office on lower Broadway, waiting for lists of names. The Carpathia sailed through fog and thunderstorms for three days. On board, the injured Harold Bride, with frostbitten feet,
@@ -462,7 +463,7 @@ scenes:
   - file: curid:76842989
   - file: curid:59846385
 - id: inquiry
-  chapter: Chapter 7
+  chapter: "VII. The Inquiries and the Recovery of the Dead"
   title: Questions
   narration: 'The day after the Carpathia arrived, the United States Senate began an inquiry, led by Senator William Alden Smith. The first hearings were held in the Waldorf Astoria hotel in New York. More
     than eighty witnesses were questioned: survivors, officers, wireless operators, captains of other ships. Fleet, the lookout, told the senators that with binoculars they would have seen the iceberg in
@@ -529,7 +530,7 @@ scenes:
   - file: curid:119146532
   - file: curid:60127409
 - id: closing
-  chapter: Epilogue
+  chapter: "How the Titanic Changed the Rules of the Sea"
   narration: 'The Titanic changed the rules of the sea. In 1914, the first International Convention for the Safety of Life at Sea required lifeboats for everyone on board and a wireless watch around the
     clock. The same year, the International Ice Patrol began to watch the North Atlantic for icebergs. It still does today. In 1985, a French and American expedition led by Jean-Louis Michel and Robert
     Ballard found the wreck, three thousand eight hundred metres down, in two main pieces six hundred metres apart. It is now protected as an underwater cultural heritage site. In New York, a memorial tablet
