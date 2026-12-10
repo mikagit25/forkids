@@ -1,4 +1,4 @@
-title: '100 Years Ago: A Call to London, Riots in Hankow and a Robot Woman (Early January 1927)'
+title: "The First Phone Call From New York to London | 100 Years Ago, January 1927"
 subtitle: What the newspapers said between the 1st and the 10th of January 1927
 slug: news-1927-01-d1
 series: 100-years-ago
@@ -18,9 +18,10 @@ music:
   seed: 19270101
   mood: light
 thumbnail:
-  scene: phone
-  big: '1927'
-  small: '100 YEARS AGO: HELLO, LONDON'
+  scene: "phone"
+  image: "web:ia:sim_record-at-t-bell-laboratories_1927-02_3_6-22"
+  big: "HELLO, LONDON"
+  small: "FIRST CALL ACROSS THE OCEAN\n100 YEARS AGO · JAN 1927"
 tags:
 - 100 years ago
 - '1927'
