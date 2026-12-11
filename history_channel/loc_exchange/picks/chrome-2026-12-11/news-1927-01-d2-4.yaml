@@ -1,0 +1,43 @@
+# Chrome 11.12 - news-1927-01-d2: South Bend News-Times Friday 21 Jan 1927 front page, LoC/NDNP public domain
+# crop_pct = x,y,w,h in % (IIIF pct region) - AUTHORITATIVE; crop px assume ~6120x7954 - please recompute from info.json.
+items:
+  - scene: smith
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-21"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    crop_pct: [0,8.5,100,9]
+    crop: [0, 676, 6120, 1392]
+    note: "Front page banner SOLONS DECLINE TO GIVE SMITH SEAT (21 Jan 1927) with tops of the columns below."
+  - scene: smith
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-21"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    crop_pct: [85,15,12.5,30]
+    crop: [5202, 1193, 5967, 3579]
+    note: "Front page column ILLINOIS MAN FINDS DOOR OF SENATE CLOSED - Reed resolution barring appointee adopted by vote of 48 to 33 (Alfred P. Reck, Washington 20 Jan): Frank L. Smith, Insull $125,000 gift."
+  - scene: mexico
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-21"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    crop_pct: [38.5,15.5,35,28]
+    crop: [2356, 1233, 4498, 3460]
+    note: "Front page cartoon WHY NOT? by Morris: Uncle Sam (USA) and Mexico walk together toward signpost To The Hague, carrying a can labelled MEXICAN OIL AND LAND LAWS - the arbitration idea, Jan 1927."
+  - scene: mexico
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-21"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    crop_pct: [3.5,15.5,12,30]
+    crop: [214, 1233, 949, 3619]
+    note: "Front page column NEW ROW OVER MEXICAN LAND LAW IS FEARED - companion statute to protested oil regulation goes into effect (Raymond Clapper, Washington 20 Jan)."
