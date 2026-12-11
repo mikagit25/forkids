@@ -1,0 +1,759 @@
+title: The Government Ran Its Own Speakeasy — Prohibition's Secret Bar | 100 Years Ago, January 1927
+subtitle: What the newspapers said between the 21st and the 31st of January 1927
+slug: news-1927-01-d3
+series: 100-years-ago
+period_start: '1927-01-21'
+language: en
+era:
+- 1895
+- 1930
+visual_context: magazines January 1927
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 19270121
+  mood: light
+intro_chapter: The Last Days of January 1927
+thumbnail:
+  scene: undercover
+  image: web:ia:literary-digest_1927-02-12_92_7-7c
+  big: UNCLE SAM'S SPEAKEASY
+  small: 'PROHIBITION · JAN 1927
+
+    100 YEARS AGO'
+tags:
+- 100 years ago
+- '1927'
+- old newspapers
+- Prohibition
+- undercover agents
+- speakeasy
+- Andrew Mellon
+- Shanghai Defence Force
+- Coldstream Guards
+- Austen Chamberlain
+- Chiang Kai-shek
+- Baylor Immortal Ten
+- Round Rock
+- Sunshine Special
+- 1927 gale Glasgow
+- Inter-Allied Military Control Commission
+- French franc 1927
+- Raymond Poincare
+- Ban Johnson
+- Ty Cobb
+- Tris Speaker
+- Boulder Dam
+- Hoover Dam
+- Swing-Johnson bill
+- history
+- Archive Tales
+hashtags:
+- '#100YearsAgo'
+- '#history'
+- '#archives'
+summary: 'What were the newspapers saying between the 21st and the 31st of January 1927? Prohibition agents caught running their own club for smugglers,
+  the Coldstream Guards marching off to Shanghai, the Baylor basketball bus hit by the Sunshine Special at Round Rock, a 102-mile-an-hour gale in Glasgow,
+  the end of Allied arms control in Germany and the saving of the franc, the fall of Ban Johnson, and the fight over the Boulder Dam - with the original
+  magazine pages.
+
+  '
+references:
+- The Literary Digest, 5, 12 and 19 February 1927; Time, 31 January and 7 February 1927; The Illustrated London News, 5 February 1927 (Internet Archive)
+- 'Wikipedia: Baylor Bears men''s basketball; Sunshine Special; Immortal Ten Bridge; Ban Johnson; Ty Cobb; Hoover Dam; Inter-Allied Military Control Commission'
+scenes:
+- id: cold-open
+  montage: true
+  narration: January 1927. In Washington, the Treasury admits that the men hired to enforce Prohibition have been running a club of their own in New York,
+    to make friends with smugglers. In London, wives and sweethearts carry the soldiers' rifles across Westminster Bridge, as the Guards march off to China.
+    In Texas, a fast train called the Sunshine Special meets a bus full of college basketball players. A gale of a hundred miles an hour tears the chimneys
+    off Glasgow. And the last Allied officers who had been counting Germany's guns since the war pack up and leave. This is what the papers told their readers
+    between the twenty first and the thirty first of January 1927, one hundred years ago.
+  images:
+  - file: web:ia:literary-digest_1927-02-12_92_7-7c
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Something new in barkeepers'': cartoon by Pease in the Newark News, The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop: &id001
+    - 0.055
+    - 0.215
+    - 0.495
+    - 0.52
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-0
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The 2nd Battalion Coldstream Guards leaving London for Shanghai, crossing Westminster Bridge, cover of The Illustrated London News, 5 February
+      1927
+    date: '1927-02-05'
+    crop: &id002
+    - 0.135
+    - 0.23
+    - 0.905
+    - 0.875
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4t
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: A Glasgow tram blown over by the gale at the Moss Park terminus, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop: &id004
+    - 0.35
+    - 0.325
+    - 0.645
+    - 0.465
+  - file: web:ia:literary-digest_1927-02-12_92_7-6c
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n6.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n6/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Another long step toward world peace'': cartoon by Knott in the Dallas News, The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop: &id005
+    - 0.29
+    - 0.24
+    - 0.73
+    - 0.615
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-2e
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Nurses of Queen Alexandra's Imperial Military Nursing Service embarking in the Assaye at Southampton, The Illustrated London News, 5 February
+      1927
+    date: '1927-02-05'
+    crop: &id003
+    - 0.065
+    - 0.6
+    - 0.41
+    - 0.85
+  - file: web:ia:literary-digest_1927-02-12_92_7-5p
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n5.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n5/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Boulder Canyon on the Colorado River, 'where the Boulder Dam is to be built', The Literary Digest, 12 February 1927 (photo Reclamation Service)
+    date: '1927-02-12'
+    crop: &id006
+    - 0.28
+    - 0.165
+    - 0.74
+    - 0.625
+- id: undercover
+  chapter: I. Uncle Sam, Bartender
+  narration: 'At the end of January, the Treasury had to answer a question from the Senate: what exactly were its undercover Prohibition agents doing? The
+    report came from General Lincoln Andrews, the assistant secretary in charge of Prohibition, and David Blair, the Commissioner of Internal Revenue, and
+    it read, the papers felt, like a confession. Government agents had run liquor between Canada and New York, buying and selling beer, whisky and wine,
+    to get evidence against the men at the top. In Norfolk, Virginia, other agents had operated a pool room and a still. A man known as Lone Wolf Asher
+    had posed as a liquor dealer in Peoria, Illinois. And in New York City, federal officers had run a bridge whist club, in the words of the report, to
+    establish intimate relations with smugglers. In other words, said the New York World, these government agents broke the law right and left, by rum running,
+    by rum selling, by liquor distilling. They played the part of spies and agents provocateurs. Would the Department of Justice commit theft, arson and
+    murder, asked the Newark News, in order to convict other criminals? The Charleston Mail pointed out that the Eighteenth Amendment forbids the manufacture,
+    sale and transportation of liquor, and that the agents had done all three. In the Newark News, the cartoonist Pease drew something new in barkeepers.
+    On the twenty seventh of January, the Secretary of the Treasury, Andrew Mellon, announced that there would be no more authorised law breaking by enforcement
+    agents, and said the whist club had been run without the knowledge of his senior officials. Andrews and Blair did not give in. Undercover men, they
+    wrote to the Senate on the twenty ninth, were as necessary as spies in war. Members of Congress let it be known that the money for them would not be
+    granted that session. The first necessity of the government, wrote the Washington Post, is to keep its own hands clean.'
+  images:
+  - file: web:ia:literary-digest_1927-02-12_92_7-7h
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Under-cover methods under fire'', The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop:
+    - 0.5
+    - 0.05
+    - 0.96
+    - 0.075
+    match: what exactly were its undercover Prohibition agents doing
+  - file: web:ia:literary-digest_1927-02-12_92_7-7q
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The four cases in the Treasury report on under-cover agents, The Literary Digest, 12 February 1927
+    date: '1927-02-12'
+    crop:
+    - 0.5
+    - 0.547
+    - 0.96
+    - 0.676
+    match: Government agents had run liquor between Canada
+  - file: web:ia:literary-digest_1927-02-12_92_7-7c
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Something new in barkeepers'': cartoon by Pease in the Newark News, The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop: *id001
+    match: federal officers had run a bridge whist club
+  - file: web:ia:literary-digest_1927-02-12_92_7-7m
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Secretary Mellon's announcement, The Literary Digest, 12 February 1927
+    date: '1927-02-12'
+    crop:
+    - 0.5
+    - 0.815
+    - 0.96
+    - 0.935
+    match: Andrew Mellon, announced
+  - file: web:ia:literary-digest_1927-02-12_92_7-8c
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n8.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n8/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Identifying the man higher up'': cartoon by Harding in the Brooklyn Eagle, The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop:
+    - 0.515
+    - 0.195
+    - 0.95
+    - 0.535
+    match: were as necessary as spies in war
+- id: shanghai
+  chapter: II. The Guards Go to China
+  narration: On the twenty ninth of January, the Second Battalion of the Coldstream Guards marched out of Wellington Barracks in London. They were, the
+    Illustrated London News wrote, the first Guards battalion in history ever ordered to the Far East, bound for Shanghai as part of the Shanghai Defence
+    Force. A great crowd went with them. The men were marching easy, and wives and sweethearts stepped into the ranks and walked beside them, carrying their
+    kit bags and their rifles, past the Houses of Parliament and over Westminster Bridge, while the band of the Scots Guards played Tipperary. At Waterloo
+    station, Colonel John Campbell, known as the Tally Ho V C, saw them off on the train for Southampton and the liner Kinfauns Castle. The day before,
+    the Green Howards had sailed in the Assaye, with fifteen army nursing sisters. From the Royal Albert Docks in London went Scottish riflemen behind their
+    pipers, howitzers, and the armoured cars of the Royal Tank Corps. At Shanghai, the first reinforcements were already ashore. On the twenty seventh,
+    Punjabi soldiers of the Indian Army began to land from Hong Kong, and were quartered in the grandstand of the racecourse. British refugees from Hankow
+    were landing too. The Chinese protested. The Nationalist general Chiang Kai-shek proposed that the British keep their troops off the shore, that the
+    northern armies leave the city, and that his own forces help the foreigners run it in peace. In Peking, the northern government's Foreign Minister,
+    Wellington Koo, called the landings contrary to the spirit of the League of Nations. And at the same time London changed its tone. On the twenty ninth
+    the Foreign Secretary, Sir Austen Chamberlain, offered to give up the British concessions in China, to give up the right of British subjects to be tried
+    only in British courts, and to let them pay Chinese taxes. In Washington, Secretary Kellogg said the United States wished to deal with China in the
+    most liberal spirit. The Westminster Gazette noted, a little sadly, that Britain had lost its old Far Eastern ally, Japan, and gained in return only
+    the passive benevolence of the United States.
+  images:
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-0
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The 2nd Battalion Coldstream Guards leaving London for Shanghai, crossing Westminster Bridge, cover of The Illustrated London News, 5 February
+      1927
+    date: '1927-02-05'
+    crop: *id002
+    match: marched out of Wellington Barracks
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-0t
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Caption: the first Guards in history ordered to the Far East, The Illustrated London News, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.135
+    - 0.875
+    - 0.905
+    - 0.945
+    match: carrying their kit bags and their rifles
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-25
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n25.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n25/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Colonel J. V. Campbell, V.C., at Waterloo Station for the departure of the Coldstreamers for China, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.635
+    - 0.425
+    - 0.885
+    - 0.67
+    match: At Waterloo station
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-2f
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The 2nd Battalion Coldstream Guards embarking with their colours in the Kinfauns Castle at Southampton, The Illustrated London News, 5 February
+      1927
+    date: '1927-02-05'
+    crop:
+    - 0.415
+    - 0.6
+    - 0.865
+    - 0.85
+    match: the liner Kinfauns Castle
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-2b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The 1st Green Howards crowding the decks of the liner Assaye as she leaves Southampton, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.505
+    - 0.125
+    - 0.85
+    - 0.36
+    match: the Green Howards had sailed
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-2e
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Nurses of Queen Alexandra's Imperial Military Nursing Service embarking in the Assaye at Southampton, The Illustrated London News, 5 February
+      1927
+    date: '1927-02-05'
+    crop: *id003
+    match: fifteen army nursing sisters
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-2a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The 1st Cameronians, headed by their pipers, marching to the Royal Albert Docks to embark for Shanghai, The Illustrated London News, 5 February
+      1927
+    date: '1927-02-05'
+    crop:
+    - 0.065
+    - 0.125
+    - 0.485
+    - 0.36
+    match: Scottish riflemen behind their pipers
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-2d
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Howitzers of the Shanghai Defence Force at the Royal Albert Docks, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.465
+    - 0.36
+    - 0.86
+    - 0.6
+    match: howitzers
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-2c
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Armoured cars at the Royal Albert Docks about to be embarked in the Karmala, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.07
+    - 0.36
+    - 0.45
+    - 0.6
+    match: the armoured cars of the Royal Tank Corps
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-23a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n23.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n23/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The racecourse at Shanghai, where the 650 Punjabis who arrived from Hong Kong are quartered in the grandstand, The Illustrated London News, 5
+      February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.085
+    - 0.605
+    - 0.625
+    - 0.86
+    match: quartered in the grandstand
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-23b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n23.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n23/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: British refugees from Hankow and Kiukiang landing at Shanghai, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.615
+    - 0.6
+    - 0.92
+    - 0.86
+    match: British refugees from Hankow
+  - file: web:ia:literary-digest_1927-02-12_92_7-14m
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n14.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n14/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''A bird''s-eye view of awakened China'', map in The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop:
+    - 0.05
+    - 0.375
+    - 0.49
+    - 0.865
+    match: The Chinese protested
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-12a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n12.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n12/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Marines and bluejackets behind barbed wire in the British concession at Hankow, January 1927, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.06
+    - 0.15
+    - 0.77
+    - 0.5
+    match: And at the same time London changed its tone
+- id: baylor
+  chapter: III. The Sunshine Special
+  narration: On Saturday the twenty second of January, a bus was carrying the basketball team of Baylor University, in Waco, Texas, to a game against the
+    University of Texas in Austin. It was a grey, drizzly day. On the south side of the little town of Round Rock, the road crossed the tracks of the International
+    Great Northern railroad. No one on the bus heard the whistle or the bell. Coming down the line at nearly sixty miles an hour was the Sunshine Special,
+    a fast passenger train. The driver, a nineteen year old student, saw it at the last moment and swerved, and the engine tore away the roof and the right
+    side of the bus. Ten of the twenty two people on board were killed, all of them Baylor students, and many of the others were injured. The Literary Digest
+    gave the news a single line among the events of the week. Baylor cancelled the rest of its season. Out of the grief came changes. Buses were later required
+    to come to a full stop at railroad crossings and open their doors to listen for a train. Round Rock got the first railroad overpass in Texas, finished
+    in 1935 and called the Immortal Ten Bridge. And every year since 1927, at Baylor, new students hear the names of the ten read aloud, the story of the
+    Immortal Ten.
+  images:
+  - file: web:ia:literary-digest_1927-02-05_92_6-60b
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n60.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n60/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Ten students of Baylor University are killed'': Current Events, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.05
+    - 0.426
+    - 0.372
+    - 0.51
+    match: The Literary Digest gave the news a single line
+- id: gale
+  chapter: IV. A Hundred and Two Miles an Hour
+  narration: 'On Friday the twenty eighth of January, a gale swept over the British Isles, one of the worst, the Illustrated London News said, that the
+    country had known for many years. It went on through the weekend. The wind averaged about sixty miles an hour, but at Renfrew, near Glasgow, the instruments
+    recorded a hundred and two, a record for an inland station. Chimney stacks came down through roofs all over the country. In Dundee, four tons of brickwork
+    from the chimney of the South Dudhope works fell through a roof, killing a girl and injuring many others. In Londonderry, a chimney crashed through
+    the roof of a professor''s house at Magee College, and no one was hurt. In Glasgow, a tram was blown right over at the Moss Park terminus. Luckily it
+    was empty. But Glasgow suffered most: nine dead and more than a hundred injured. The worst was a four storey tenement at 26 Marlow Street, Kinning Park,
+    where a chimney stack fell from the roof to the basement and buried the people inside; five were killed and ten hurt. In Wilson Street another chimney
+    crashed through a building full of business offices, and one man was killed. In a single day the St Andrew''s Ambulance Association in Glasgow answered
+    ninety two calls for help. In the village of Elburton, near Plymouth, houses lost their roofs, and in one bedroom a huge mass of brickwork landed on
+    the end of a bed. Mrs Full, who was in it, escaped. The Literary Digest, counting from across the Atlantic, put the toll at twenty dead and three hundred
+    injured.'
+  images:
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4h
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''A 102-mile-an-hour wind: gale havoc in the British Isles'', The Illustrated London News, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.12
+    - 0.075
+    - 0.87
+    - 0.105
+    match: a gale swept over the British Isles
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The broken chimney of the South Dudhope Works, Dundee, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.1
+    - 0.115
+    - 0.51
+    - 0.335
+    match: In Dundee
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Professor Semple's house at Magee College, Londonderry, with a hole in the roof, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.515
+    - 0.115
+    - 0.895
+    - 0.335
+    match: In Londonderry
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4t
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: A Glasgow tram blown over by the gale at the Moss Park terminus, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop: *id004
+    match: a tram was blown right over
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4d
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Debris at 26 Marlow Street, Glasgow, where five people were killed, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.66
+    - 0.33
+    - 0.895
+    - 0.6
+    match: The worst was a four storey tenement
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4c
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The wrecked roof of a building in Wilson Street, Glasgow, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.1
+    - 0.33
+    - 0.335
+    - 0.6
+    match: In Wilson Street
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4g
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The roof of 15-17 Wilson Street, Glasgow, showing the gap through which the chimney fell, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.515
+    - 0.635
+    - 0.895
+    - 0.85
+    match: one man was killed
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4f
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Damaged houses in the village of Elburton, near Plymouth, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.1
+    - 0.635
+    - 0.5
+    - 0.85
+    match: In the village of Elburton
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4e
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Mrs. Full's bedroom in Elburton Lodge, with a mass of brickwork fallen on the end of the bed, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.35
+    - 0.465
+    - 0.645
+    - 0.637
+    match: a huge mass of brickwork landed
+- id: europe
+  chapter: V. The Watch on Germany Ends
+  narration: 'On the thirty first of January, the papers reported, the Inter-Allied Commission of Military Control left Berlin, unwept, unhonoured and unsung.
+    For seven years, as the Boston Herald described it, a body of a hundred and fifty officers from the armies of Germany''s former enemies had travelled
+    from place to place, examining her forces, her munitions works and her fortresses, to make sure she kept the disarmament terms of the Treaty of Versailles.
+    They had made thirty three thousand inspection trips, and ordered the destruction of fifty four thousand guns, a hundred thousand machine guns, fourteen
+    thousand aeroplanes and five hundred and eighty eight million rounds of small arms ammunition. From now on the League of Nations would keep watch instead,
+    and Germany would not be troubled unless a member of the League complained. The Brooklyn Eagle called it another step toward peace, and the cartoonist
+    Knott drew Allied Military Control as a soldier striding away across the Rhine. Not everyone was so sure. Germany today is an armed state, a Berlin
+    correspondent of the New York Sun wrote, possessing the means to acquire within a brief period practically everything for making war except battleships.
+    The New York Times listed what was still in dispute: a security police a hundred and fifty thousand strong, military training under the guise of athletics,
+    hidden stores of arms, and German factories in Russia said to be making poison gas. In Paris, meanwhile, the news was about money. The franc had collapsed
+    the summer before. On the twenty fifth of January the French government announced that it would hold it where it now stood, about twenty five to the
+    dollar and a hundred and twenty three to the pound. Premier Raymond Poincare sent eight million two hundred thousand dollars in gold to New York, to
+    the account of the Bank of France, and said the government would buy and sell francs at that rate until further notice.'
+  images:
+  - file: web:ia:literary-digest_1927-02-12_92_7-6h
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n6.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n6/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''The watch on Germany ends'', The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop:
+    - 0.52
+    - 0.055
+    - 0.93
+    - 0.075
+    match: the Inter-Allied Commission of Military Control left Berlin
+  - file: web:ia:literary-digest_1927-02-12_92_7-6n
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n6.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n6/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: What the Allied Control Commission destroyed, The Literary Digest, 12 February 1927
+    date: '1927-02-12'
+    crop:
+    - 0.5
+    - 0.607
+    - 0.96
+    - 0.78
+    match: They had made thirty three thousand inspection trips
+  - file: web:ia:literary-digest_1927-02-12_92_7-6c
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n6.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n6/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Another long step toward world peace'': cartoon by Knott in the Dallas News, The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop: *id005
+    match: the cartoonist Knott drew
+  - file: web:ia:literary-digest_1927-02-05_92_6-59f
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n59.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n59/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''The French Government announces the de facto stabilization of the franc'': Current Events, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.34
+    - 0.697
+    - 0.655
+    - 0.764
+    match: In Paris, meanwhile
+- id: baseball
+  chapter: VI. The Man Who Built a League
+  narration: The baseball scandal of the winter ended, as Time put it, with a head bigger than Ty Cobb's or Tris Speaker's being chopped off. Byron Bancroft
+    Johnson, Ban Johnson to everyone, had founded the American League in 1900 and run it ever since. He had never accepted the authority of Judge Kenesaw
+    Mountain Landis, the commissioner brought in after the Black Sox scandal of 1919, and had challenged him twice before. This time he accused Landis of
+    wilfully and improperly making public the evidence against Cobb and Speaker, which the American League had handled quietly, by letting the two men go
+    at the end of the season. On the twenty third of January the eight American League club owners met in Chicago, at Landis's request, and relieved Johnson
+    of his duties. They also disowned every criticism of Landis in the press that had come from Johnson. His health, Time reported, was pitiable. Four days
+    later, on the twenty seventh, Landis cleared Cobb and Speaker of fixing a game in 1919. As the head of a great business enterprise, wrote the New York
+    Herald Tribune, Judge Landis took the only step that could save professional baseball from financial disaster. Then the clubs began to bid. Speaker
+    signed with the Washington Senators. Cobb went to Connie Mack's Philadelphia Athletics. Ban Johnson was sent on leave, and at the end of the season
+    he resigned.
+  candidates:
+  - Ban Johnson baseball
+  - Kenesaw Mountain Landis 1920s
+  - Ty Cobb Detroit Tigers 1920s
+  images:
+  - file: web:ia:literary-digest_1927-02-05_92_6-60j
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n60.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n60/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Ban Johnson, President of the American Baseball League, is removed from control'': Current Events, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.05
+    - 0.58
+    - 0.372
+    - 0.66
+    match: On the twenty third of January the eight American League club owners
+  - file: curid:66990715
+    title: Ban Johnson, president of the American League, 1921 (National Photo Company, Library of Congress)
+    match: Ban Johnson to everyone
+  - file: curid:68129650
+    title: Byron Bancroft Johnson at his desk, c. 1910 (Library of Congress)
+    match: run it ever since
+  - file: curid:15405677
+    title: Judge Kenesaw Mountain Landis (Bain News Service, Library of Congress)
+    match: Judge Kenesaw Mountain Landis
+  - file: curid:67266307
+    title: American League club presidents with Ban Johnson, 1914 (Bain News Service, Library of Congress)
+    match: the eight American League club owners met
+  - file: web:ia:literary-digest_1927-02-12_92_7-69
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n69.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n69/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''When Ty Cobb and Tris Speaker march back to the diamond'', The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop:
+    - 0.65
+    - 0.02
+    - 0.98
+    - 0.2
+    match: As the head of a great business enterprise
+- id: boulder
+  chapter: VII. The Biggest Dam in the World
+  narration: 'In Washington, the argument of the winter was about a river. The Swing-Johnson bill, sponsored by members from California, proposed to dam
+    the Colorado River at Boulder Canyon, on the line between Arizona and Nevada, below the Grand Canyon. The dam would be five hundred and fifty feet high,
+    the highest in the world, with a lake big enough to cover twenty six million acres a foot deep, and a power plant three times as big as the government''s
+    works at Muscle Shoals. A new All American canal would water the Imperial Valley. The Buffalo Courier Express put the whole cost at a hundred and twenty
+    five million dollars. Herbert Hoover, the Secretary of Commerce, insisted it was needed: to stop the floods in southern California and Arizona, to give
+    water to Los Angeles, and to settle the water rights on the Mexican border. We want the Boulder Dam built, said the San Francisco Chronicle. But seven
+    states shared the river, and Arizona and Utah suspected California of taking the lion''s share. The bankers objected that it would put the government
+    into the electric power business, and the New York Sun pointed out that the canyon was three hundred miles from the nearest market for its power. Surely,
+    the Buffalo paper concluded, Congress has too many pressing matters on its mind for so mammoth a proposition. It took two more years. Congress authorised
+    the dam in December 1928. It was built between 1931 and 1936, a little downstream in Black Canyon, and given the name of the Secretary of Commerce who
+    had pushed for it: Hoover Dam.'
+  images:
+  - file: web:ia:literary-digest_1927-02-12_92_7-5h
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n5.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n5/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''The Boulder Dam fight'', The Literary Digest, 12 February 1927'
+    date: '1927-02-12'
+    crop:
+    - 0.1
+    - 0.045
+    - 0.5
+    - 0.068
+    match: the argument of the winter was about a river
+  - file: web:ia:literary-digest_1927-02-12_92_7-5p
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n5.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n5/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Boulder Canyon on the Colorado River, 'where the Boulder Dam is to be built', The Literary Digest, 12 February 1927 (photo Reclamation Service)
+    date: '1927-02-12'
+    crop: *id006
+    match: to dam the Colorado River at Boulder Canyon
+  - file: web:ia:literary-digest_1927-02-12_92_7-5t
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n5.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n5/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: The Swing-Johnson bill, The Literary Digest, 12 February 1927
+    date: '1927-02-12'
+    crop:
+    - 0.5
+    - 0.696
+    - 0.96
+    - 0.785
+    match: A new All American canal
+- id: closing
+  narration: 'Next time: the first ten days of February 1927. The Shanghai Defence Force at sea, Ty Cobb in a new uniform, and more from the old papers.
+    If you enjoyed this look through the magazines of a hundred years ago, subscribe, and come back in ten days for the next one.'
+  images:
+  - file: web:ia:literary-digest_1927-02-12_92_7-0
+    image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 12 February 1927
+    date: '1927-02-12'
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 1.0
+  - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-0c
+    image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Cover, The Illustrated London News, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 1.0

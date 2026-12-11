@@ -856,3 +856,11 @@ news-1927-01-d2 (11-20 Jan): 5 files d2-1..d2-5, 14 crops from South Bend News-T
 - oscars: no newspaper coverage found (private Mayer dinner 11 Jan); please use magazines / Hollywood PD photos.
 
 lusitania-1915-1: 40 Commons PD/CC0 with provisional scene ids - please map to your episode.yaml when created.
+## Статус 11.12 — news-1927-01-d3 (21–31 Jan 1927, выход 21.01.2027): сценарий написан, 49 фото
+9 сцен, ~16.7 мин. Есть: ILN 5.02 (Coldstream Guards, Shanghai Defence Force, шторм в Глазго), LD 5.02/12.02 (карикатуры, хроника), Commons (Ban Johnson, Landis).
+Picks → `picks/chrome-YYYY-MM-DD/news-1927-01-d3-N.yaml`, scene: один из ниже. По приоритету:
+- `baylor` **+5** — сейчас только 1 строка хроники. Газеты 23–25.01.1927: крушение автобуса Baylor и поезда Sunshine Special в Round Rock (заголовки, фото места/автобуса/поезда — без тел погибших), фото команды Baylor 1926–27 если есть в газете.
+- `undercover` +3 — заметки 27–29.01.1927: Mellon запрещает агентам нарушать закон, Bridge Whist Club, «under-cover» агенты; фото Mellon / Gen. Lincoln C. Andrews ≤1927.
+- `europe` +3 — франк стабилизирован 25.01 (Poincaré, заметка/фото); Allied military control ends in Germany 31.01.
+- `boulder` +2 — Swing-Johnson / Boulder Dam bill, январь 1927 (заметка, карикатура, фото каньона ≤1927).
+- `baseball` +2 — Ban Johnson ousted 23–24.01; Cobb & Speaker cleared 27–28.01 (заголовки, фото).
