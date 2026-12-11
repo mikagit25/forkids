@@ -1,0 +1,12 @@
+# Chrome 11.12 - news-1927-01-d1 montreal: NEA telephoto of the Laurier Palace fire, South Bend News-Times 12 Jan 1927 p.4 (LoC/NDNP, public domain)
+items:
+  - scene: montreal
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-12"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-12/ed-1/?sp=4
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011201:0337/full/pct:100/0/default.jpg
+    scan_size: 6150x7987
+    crop: [990, 300, 3110, 2360]
+    note: "Photo WHERE 77 CHILDREN MET DEATH IN FIRE PANIC - NEA telephoto taken a few minutes after the blaze was discovered: the Laurier Palace theatre, Montreal, smoke pouring out, firemen at work in front. Caption: a panic brought on by a child s frightened cry. No bodies. pct approx 16,4,34.5,25.8"
