@@ -1,0 +1,23 @@
+# Chrome 11.12 - news-1927-01-d2: South Bend News-Times Sunday 16 Jan 1927 front page (lower half), LoC/NDNP public domain
+# crop_pct = x,y,w,h in % of the page (IIIF pct region) - AUTHORITATIVE. crop px computed for an assumed ~6120x7954 scan (info.json did not load - LoC overloaded), please recompute from crop_pct.
+items:
+  - scene: scopes
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-16"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-16/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011601:0442/full/pct:100/0/default.jpg
+    crop_pct: [38,58.5,12.5,17]
+    crop: [2326, 4653, 3091, 6005]
+    note: "Front page BAN ON EVOLUTION UPHELD BY COURT - Tennessee jurists decide Scopes was illegally convicted, however (United News, Nashville 15 Jan): anti-evolution law constitutional, Scopes conviction set aside, Darrow and Malone blocked from US Supreme Court."
+  - scene: texas
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-16"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-16/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011601:0442/full/pct:100/0/default.jpg
+    crop_pct: [62,42,12,31]
+    crop: [3794, 3341, 4528, 5807]
+    note: "Front page MA PUTS DOWN PARDON PEN AS TERM NEARS END (United News, Austin 15 Jan): Miriam Ferguson, woman governor of Texas, 3,262 pardons in two years; successor Dan Moody takes over 18 Jan."
