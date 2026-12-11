@@ -1,0 +1,33 @@
+# Chrome 11.12 - news-1927-01-d2: South Bend News-Times Thursday 20 Jan 1927 front page, LoC/NDNP public domain
+# crop_pct = x,y,w,h in % (IIIF pct region) - AUTHORITATIVE; crop px assume ~6120x7954 (info.json not reachable, LoC overloaded) - please recompute.
+items:
+  - scene: carlota
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-20"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-20/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
+    crop_pct: [27,69.8,12,17.2]
+    crop: [1652, 5552, 2387, 6920]
+    note: "Front page FORMER EMPRESS OF MEXICO DIES - Carlotta bows to death after 60 years of peering into mists (Luigi Rizzardi, United Press, Brussels 19 Jan): died at Chateau de Bouchout, widow of Maximilian."
+  - scene: smith
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-20"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-20/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
+    crop_pct: [3.5,15,12.5,30]
+    crop: [214, 1193, 979, 3579]
+    note: "Front page SOLONS ADJOURN WITHOUT VOTING ON SMITH ENTRY - debate over Illinois senator-designate Frank L. Smith continued (Alfred P. Reck, Washington 19 Jan); vote to bar him came next day."
+  - scene: mexico
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-20"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-20/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
+    crop_pct: [39,50.5,23,18]
+    crop: [2387, 4017, 3794, 5448]
+    note: "Front page SENATE COMMITTEE EXPECTED TO ASK SECRETARY OF STATE KELLOGG TODAY TO ARBITRATE DISPUTE WITH MEXICO (Raymond Clapper, Washington 19 Jan) - Robinson resolution on the oil controversy. Right part of crop is an unrelated story; trim to x 39-52.5 if needed."
