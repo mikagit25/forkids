@@ -669,6 +669,7 @@ scenes:
   - file: curid:146571050
     title: "Mass funeral for the children of the Laurier Palace fire, Montreal, January 1927 (Spaarnestad)"
   - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011001:0483/full/pct:100/0/default.jpg", date: "1927-01-10", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-10/ed-1/?sp=1", crop: [0.855, 0.09, 0.98, 0.47], match: "Seventy eight children died", note: "Front page column 77 CHILDREN DEAD, TOLL OF FIRE AND PANIC IN MONTREAL PICTURE THEATER"}   # LoC via Chrome 11.12
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011201:0337/full/pct:100/0/default.jpg", date: "1927-01-12", paper: "South Bend News-Times (South Bend, Ind.)", page_url: "https://www.loc.gov/resource/sn87055779/1927-01-12/ed-1/?sp=4", crop: [0.161, 0.038, 0.506, 0.295], match: "was showing a comedy at an afternoon matinee", note: "NEA telephoto WHERE 77 CHILDREN MET DEATH IN FIRE PANIC - Laurier Palace theatre, Montreal, smoke, firemen in front"}   # LoC via Chrome 11.12
 - id: baseball
   chapter: V. A Hearing in Chicago
   narration: 'In Chicago, wrote Time, half the people in the city seemed to be jammed on the sidewalk outside the People''s Gas Building. Upstairs,
