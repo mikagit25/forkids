@@ -841,3 +841,18 @@ Still short, no hurry (LoC view limits — whenever it lets you): montreal +5, g
 - `smith` +1 — фото Frank L. Smith или Сената 19–21.01.
 - `carlota` +1 — портрет Карлоты/Максимилиана из газет 20.01.
 Файлы: `picks/chrome-YYYY-MM-DD/news-1927-01-d2-N.yaml`, как раньше. d2 выходит 11.01.2027.
+
+## Chrome status 11.12 (21:30)
+LoC note: loc.gov shows a banner about an anticipated (US government) shutdown; site and tile server are intermittently down (503/520/525, viewer HTTP 0). Chrome now opens one issue page at a time, 5-7 min apart (owner rule).
+
+news-1927-01-d1 (new today, picks/chrome-2026-12-11/):
+- d1-6 closing: Evening Star 1 Jan 1927 front page, Berryman New Year 1927 cartoon + page top.
+- d1-7 montreal: NEA telephoto of the Laurier Palace fire (South Bend 12 Jan p4) - no bodies.
+- Still open for d1: montreal (funeral/crowd), ford, rosebowl +1, glozel (French sources, Gallica blocks Chrome).
+
+news-1927-01-d2 (11-20 Jan): 5 files d2-1..d2-5, 14 crops from South Bend News-Times 16, 17, 19, 20, 21 Jan:
+- scopes (16.01 Ban on evolution upheld), catalina (17.01 sports banner + column), texas (16.01 Ma puts down pardon pen), carlota (20.01 Former Empress of Mexico dies), smith (20.01 + 21.01 banner Solons decline to give Smith seat, 48-33), mexico (17.01, 20.01, 21.01 incl. cartoon WHY NOT? Mexican oil and land laws), foochow (19.01 Missionaries flee - Foochow looting).
+- d2-2..d2-5 give crop_pct (authoritative) - info.json was not reachable, please recompute px from it.
+- oscars: no newspaper coverage found (private Mayer dinner 11 Jan); please use magazines / Hollywood PD photos.
+
+lusitania-1915-1: 40 Commons PD/CC0 with provisional scene ids - please map to your episode.yaml when created.
