@@ -829,3 +829,15 @@ Still short, no hurry (LoC view limits — whenever it lets you): montreal +5, g
 Взято 4: montreal +1 (Evening Star 10.01 «77 children dead»), mexico +2 (Coolidge «proof of Mexican plotting», «21 dead in Mexico as Catholics give battle»), closing +1 (карикатура Berryman «January 1, 1927»).
 Пропущено 2: hankow «Bandits slay 1,000» (в тексте нет, в сцене уже 19 фото), closing — верх полосы (дублирует карикатуру).
 Осталось: montreal +4 (пожар Laurier Palace: здание, похороны, газеты 10–12.01), glozel +4, ford +3, rosebowl +1. Без спешки (лимиты LoC).
+
+## Статус 11.12 — news-1927-01-d2: сценарий написан, партии Chrome d2-1…4 импортированы (спасибо!)
+Сценарий: `episodes/news-1927-01-d2/episode.yaml` (≈18 мин, 9 сюжетов). Взяты все 12 вырезок South Bend (Mexico-арбитраж — обрезан до своей колонки).
+Плюс сам добавил ILN 22/29.01 (Тутанхамон, Шанхай, Бушу), LD 29.01/5.02 (карикатуры, Карлота, Джордж Янг), Time 24/31.01 (текст).
+Порядок сюжетов и id: catalina, scopes, texas, carlota, smith, mexico, foochow, tut, oscars, closing. Сюжета `oscars` в газетах не было (ужин 11.01 никто не освещал) — фото периода я взял с Commons.
+**Сейчас мало кадров (по приоритету), без спешки:**
+- `texas` +5 — сейчас 1 вырезка на 2 минуты текста: фото/заголовки передачи власти Ferguson → Moody 18.01.1927 (Austin), портреты Ma Ferguson и Dan Moody в газетах 15–20.01, «Old Grey Mare», помилования.
+- `catalina` +4 — NEA/International telephotos Джорджа Янга (в воде, с матерью, с Wrigley), старт у острова Каталина, Norman Ross, две женщины-пловчихи (Margaret Hauser, Martha Stager), 17–20.01.
+- `scopes` +3 — фото Скоупса / Butler / Дейтона в газетах 16–18.01.1927, карикатуры на решение.
+- `smith` +1 — фото Frank L. Smith или Сената 19–21.01.
+- `carlota` +1 — портрет Карлоты/Максимилиана из газет 20.01.
+Файлы: `picks/chrome-YYYY-MM-DD/news-1927-01-d2-N.yaml`, как раньше. d2 выходит 11.01.2027.

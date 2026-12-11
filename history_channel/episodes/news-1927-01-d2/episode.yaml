@@ -1,0 +1,785 @@
+title: Only 1 of 102 Swimmers Finished — a 17-Year-Old With 60 Cents | 100 Years Ago, January 1927
+subtitle: What the newspapers said between the 11th and the 20th of January 1927
+slug: news-1927-01-d2
+series: 100-years-ago
+period_start: '1927-01-11'
+language: en
+era:
+- 1895
+- 1930
+visual_context: magazines January 1927
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 19270111
+  mood: light
+intro_chapter: Ten Days in January 1927
+thumbnail:
+  scene: catalina
+  image: web:ia:literary-digest_1927-02-05_92_6-39y
+  big: ONLY ONE FINISHED
+  small: 'CATALINA SWIM · JAN 1927
+
+    100 YEARS AGO'
+tags:
+- 100 years ago
+- '1927'
+- old newspapers
+- George Young
+- Catalina Channel swim
+- Wrigley Ocean Marathon
+- Scopes trial
+- Butler Act
+- Ma Ferguson
+- Dan Moody
+- Empress Carlota
+- Maximilian
+- Frank L. Smith
+- Samuel Insull
+- Mexico oil dispute
+- Foochow
+- Shanghai Defence Force
+- Tutankhamun
+- Anubis
+- Academy of Motion Picture Arts and Sciences
+- history
+- Archive Tales
+hashtags:
+- '#100YearsAgo'
+- '#history'
+- '#archives'
+summary: 'What were the newspapers saying between the 11th and the 20th of January 1927? A seventeen-year-old from Toronto who was the only swimmer to cross
+  the Catalina Channel, the end of the Scopes "Monkey Trial", Ma Ferguson leaving the Texas governor''s office, the death of the Empress Carlota sixty years
+  after Mexico, the Senate shutting its door on Frank L. Smith, the arbitration fight with Mexico, mobs in Foochow and troops for Shanghai, Anubis in Tutankhamun''s
+  tomb - and the Hollywood dinner that started the Oscars - with the original magazine and newspaper pages.
+
+  '
+references:
+- The Literary Digest, 29 January, 5 and 12 February 1927; Time, 24 and 31 January 1927; The Illustrated London News, 22 and 29 January 1927 (Internet Archive);
+  South Bend News-Times, 16-21 January 1927 (Library of Congress, Chronicling America)
+- 'Wikipedia: Scopes Trial; Butler Act; Wrigley Ocean Marathon; George Young (swimmer); Miriam A. Ferguson; Dan Moody; Carlota of Mexico; Frank L. Smith;
+  Academy of Motion Picture Arts and Sciences'
+scenes:
+- id: cold-open
+  montage: true
+  narration: 'January 1927. Off the coast of California, about a hundred swimmers go into the cold Pacific to race across a channel no one has ever swum,
+    and only one of them reaches the other side: a seventeen year old boy who arrived with sixty cents in his pocket. In Tennessee, the state''s highest
+    court rules on the Monkey Trial, and somehow both sides lose. In Belgium, an empress dies sixty years after her empire. And in Washington, the Senate
+    shuts its door in the face of a man with a hundred and twenty five thousand dollars of campaign money. This is what the papers told their readers between
+    the eleventh and the twentieth of January 1927, one hundred years ago.'
+  images:
+  - file: web:ia:literary-digest_1927-02-05_92_6-39y
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n39.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n39/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: George Young of Toronto, winner of the Catalina Channel swim, The Literary Digest, 5 February 1927
+    date: '1927-02-05'
+    crop: &id001
+    - 0.62
+    - 0.18
+    - 0.99
+    - 0.8
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-0
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Statuette of Isis from the Store Chamber of Tutankhamun's tomb, cover of The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop: &id006
+    - 0.08
+    - 0.2
+    - 0.85
+    - 0.88
+  - file: web:ia:literary-digest_1927-02-05_92_6-7c
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Hit again'': cartoon by Parrish in the Nashville Banner, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop: &id002
+    - 0.305
+    - 0.225
+    - 0.72
+    - 0.62
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-1a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n1.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n1/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Chateau of Bouchout near Brussels, where the Empress Charlotte died, The Illustrated London News, 29 January 1927
+    date: '1927-01-29'
+    crop: &id003
+    - 0.31
+    - 0.35
+    - 0.7
+    - 0.537
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-17
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n17.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n17/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Bund at Shanghai, with the foreign settlements put in a state of defence, The Illustrated London News, 22 January 1927
+    date: '1927-01-22'
+    crop: &id005
+    - 0.11
+    - 0.13
+    - 0.975
+    - 0.375
+  - file: web:ia:literary-digest_1927-02-05_92_6-10
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n10.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''If sauce for the goose were sauce for the gander'': cartoon by Plaschke in the Louisville Times, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop: &id004
+    - 0.33
+    - 0.22
+    - 0.7
+    - 0.63
+- id: catalina
+  chapter: I. The Boy Who Swam the Catalina Channel
+  narration: 'On the fifteenth of January, at Santa Catalina Island, about a hundred swimmers, men and women, many of them covered in grease against the
+    cold, walked into the Pacific. Ahead of them lay the San Pedro Channel, twenty two miles to the California mainland, a course the papers called harder
+    than the English Channel. No one had ever swum it. The chewing gum millionaire William Wrigley Junior, who was advertising his real estate on the island,
+    had put up twenty five thousand dollars for the first to finish. Night fell. Out on the water, Time reported, a trainer would light a red flare on the
+    bow of his tug whenever his swimmer gave up. One by one the flares went up. At six minutes past three in the morning, by the light of bonfires on the
+    shore at Point Vicente, a seventeen year old from Toronto named George Young stood up on the rocks. He had been in the water for fifteen hours and forty
+    five minutes, and had probably covered thirty miles. He was the only one to finish. Then the reporters found the story behind him. His father was dead.
+    His mother, who had worked as a cook in tourist camps, had just come out of hospital, and she had given him her last savings, a hundred and thirty five
+    dollars, with the words: whatever you start, finish. He had come to California on a wheezy old motorcycle because he could not afford the train fare,
+    and, the Digest said, he had sixty cents left when he swam. Part of the prize, he said, would bring his mother to California for her health. Two women
+    who were still swimming when Young came ashore were given two thousand five hundred dollars each. In Canada, they called him the Catalina Kid.'
+  images:
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011701:0484/full/pct:100/0/default.jpg
+    date: '1927-01-17'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-17/ed-1/?sp=7
+    crop:
+    - 0.0
+    - 0.085
+    - 1.0
+    - 0.225
+    match: twenty five thousand dollars for the first to finish
+    note: Sports page banner GEORGE YOUNG WINS $25,000 PRIZE IN CATALINA CHANNEL RACE
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011701:0484/full/pct:100/0/default.jpg
+    date: '1927-01-17'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-17/ed-1/?sp=7
+    crop:
+    - 0.035
+    - 0.125
+    - 0.16
+    - 0.4
+    match: He was the only one to finish
+    note: Column YOUTHFUL CANADIAN IS ONLY ONE OF 103 ENTRANTS TO FINISH
+  - file: web:ia:literary-digest_1927-02-05_92_6-39h
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n39.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n39/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''The boy who won the Catalina Island marathon'', The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.36
+    - 0.016
+    - 0.99
+    - 0.041
+    match: Then the reporters found the story
+  - file: web:ia:literary-digest_1927-02-05_92_6-39y
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n39.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n39/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: George Young of Toronto, winner of the Catalina Channel swim, The Literary Digest, 5 February 1927
+    date: '1927-02-05'
+    crop: *id001
+    match: His father was dead
+- id: scopes
+  chapter: II. The Monkey Trial Ends
+  narration: 'On the fifteenth of January, Chief Justice Grafton Green of the Tennessee Supreme Court read the decision in the case that had made the little
+    town of Dayton famous eighteen months before. In the summer of 1925, John Scopes, a young high school teacher, had been convicted of teaching that man
+    descended from a lower order of animals, and fined one hundred dollars. William Jennings Bryan had argued for the prosecution, and Clarence Darrow for
+    the defence. Now, by three votes to one, the court upheld the law. In the same decision, all four judges threw out the verdict against Scopes, on a
+    technicality: the fine should have been set by the jury, not by the judge. And the court advised the state''s attorney general to drop the case altogether.
+    Nothing is to be gained, the judges wrote, by prolonging the life of this bizarre case. With no conviction, there was nothing left to appeal, and the
+    road to the Supreme Court of the United States was closed. A victory for both sides, with everybody dissatisfied, was how the Literary Digest summed
+    up the press. The Nashville Tennessean called it the most baffling legal wet blanket that could have been contrived. The author of the law, John Butler,
+    was in the courtroom, and the Tennessean reported that he paused to wipe away a tear. If biology teachers found the law too much of a hindrance, the
+    court added, the subject could simply be left out of the curriculum. The Butler Act stayed on the books for forty more years. Tennessee repealed it
+    in 1967.'
+  images:
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011601:0442/full/pct:100/0/default.jpg
+    date: '1927-01-16'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-16/ed-1/?sp=1
+    crop:
+    - 0.382
+    - 0.582
+    - 0.508
+    - 0.752
+    match: the court upheld the law
+    note: Front page BAN ON EVOLUTION UPHELD BY COURT - Tennessee jurists decide Scopes was illegally convicted
+  - file: web:ia:literary-digest_1927-02-05_92_6-7h
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''The end of the Scopes case'', The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.52
+    - 0.2
+    match: A victory for both sides
+  - file: web:ia:literary-digest_1927-02-05_92_6-7c
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n7.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n7/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Hit again'': cartoon by Parrish in the Nashville Banner, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop: *id002
+    match: the most baffling legal wet blanket
+- id: texas
+  chapter: III. Ma Ferguson Steps Down
+  narration: 'On the eighteenth of January, Texas changed governors. Miriam Ferguson, Ma to her voters, had taken office two years before, the second woman
+    ever to govern an American state, sworn in about two weeks after Nellie Tayloe Ross of Wyoming. Everyone knew who really ran things: her husband Jim,
+    a former governor who had been impeached and barred from office in 1917. Her campaign had promised two governors for the price of one. Time magazine
+    described the farewell. The new governor walked beside the outgoing one, who did not take his arm. When the band played The Old Grey Mare, she ain''t
+    what she used to be, some of the crowd tittered, because Mrs Ferguson was wearing an old grey coat. My record speaks for itself, she said, and the crowd
+    laughed. If I am condemned and criticized, I shall not murmur, because I remember that Sam Houston, the father of Texas, paid the same penalty. Then
+    she presented her successor, Dan Moody, the attorney general, thirty three years old, the youngest governor in the history of the state. Frankly, she
+    said, he was not my choice. The quarrel between them was about the highways, and about pardons. In two years Ma Ferguson had granted clemency to more
+    than three thousand prisoners, and she was still signing them in her last week. Moody did not even go to the governor''s mansion, where by Texas tradition
+    a hot meal was waiting for him. I was long enough in the army, he said, to learn not to sign for anything I wasn''t sure I had.'
+  images:
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011601:0442/full/pct:100/0/default.jpg
+    date: '1927-01-16'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-16/ed-1/?sp=1
+    crop:
+    - 0.623
+    - 0.418
+    - 0.744
+    - 0.727
+    match: more than three thousand prisoners
+    note: Front page MA PUTS DOWN PARDON PEN AS TERM NEARS END
+- id: carlota
+  chapter: IV. The Mad Empress
+  narration: 'On the nineteenth of January, at the Chateau of Bouchout outside Brussels, the former Empress Charlotte of Mexico died, in her eighty seventh
+    year. American papers called her Carlotta. She was the daughter of King Leopold the First of Belgium. At seventeen she married the Archduke Maximilian
+    of Austria, the brother of the Emperor Franz Joseph, and in 1864 Napoleon the Third of France put the young couple on a throne in Mexico, held up, as
+    the New York Herald Tribune wrote, by French bayonets. The United States protested, and when its Civil War was over, General Sheridan went to the border
+    with fifty thousand men. Napoleon began to pull his soldiers out. Charlotte sailed to Europe to beg for help. At Saint Cloud, Napoleon refused her,
+    and she fainted at his feet. In Rome she went to the Pope, and there her mind gave way. In June 1867 Maximilian was shot by a Republican firing squad
+    at Queretaro. For the next sixty years she lived behind the walls of Bouchout, and, the Digest wrote, the name of Maximilian never passed her lips,
+    nor might the word death be spoken in her presence. The Illustrated London News printed her twice: as she was a year before her husband''s execution,
+    and as she was in 1926, an old woman driving in the park. The Herald Tribune could not resist a moral. It was a dramatic accident, the paper wrote,
+    that brought her long tragedy to an end in the middle of yet another storm over American policy in Latin America. There is still a Mexico, still a Monroe
+    Doctrine, still bondholders, and armies, and revolutions, and a troubled State Department.'
+  images:
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
+    date: '1927-01-20'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-20/ed-1/?sp=1
+    crop:
+    - 0.27
+    - 0.696
+    - 0.39
+    - 0.867
+    match: the former Empress Charlotte of Mexico died
+    note: Front page FORMER EMPRESS OF MEXICO DIES - Carlotta bows to death after 60 years
+  - file: web:ia:literary-digest_1927-02-05_92_6-35h
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n35.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n35/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Mexico''s mad Empress ends her shadowy reign'', The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.04
+    - 0.025
+    - 0.97
+    - 0.062
+    match: American papers called her Carlotta
+  - file: web:ia:literary-digest_1927-02-05_92_6-35a
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n35.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n35/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Every inch an empress'': Charlotte, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.04
+    - 0.2
+    - 0.33
+    - 0.62
+    match: She was the daughter of King Leopold
+  - file: web:ia:literary-digest_1927-02-05_92_6-35b
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n35.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n35/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''An imperial victim'': Maximilian, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.67
+    - 0.2
+    - 0.95
+    - 0.63
+    match: the Archduke Maximilian of Austria
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-1b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n1.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n1/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Empress Charlotte at 26, in 1866, The Illustrated London News, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.31
+    - 0.59
+    - 0.5
+    - 0.75
+    match: as she was a year before
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-1c
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n1.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n1/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Empress Charlotte in 1926, driving in the park at Bouchout, The Illustrated London News, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.51
+    - 0.59
+    - 0.7
+    - 0.75
+    match: an old woman driving in the park
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-1a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n1.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n1/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Chateau of Bouchout near Brussels, where the Empress Charlotte died, The Illustrated London News, 29 January 1927
+    date: '1927-01-29'
+    crop: *id003
+    match: lived behind the walls of Bouchout
+- id: smith
+  chapter: V. The Senator at the Door
+  narration: On the nineteenth of January, the Senate galleries were full long before eleven in the morning. People sat on the floor in the aisles. Frank
+    L. Smith of Illinois had come to take his seat. Smith had won the Republican primary in 1926 while he was chairman of the Illinois Commerce Commission,
+    which regulated the public utilities. A Senate committee under James Reed of Missouri had found that his campaign took a hundred and twenty five thousand
+    dollars from Samuel Insull, the utilities king of Chicago, whose companies Smith was supposed to be regulating. Smith won the election anyway, and when
+    the sitting senator died in December, the governor of Illinois appointed him to fill the seat early. His friends said the Senate had no right to turn
+    away a man a state had chosen. Senator Bingham of Connecticut said the Senate had no divine right to keep itself holy and unspotted from the world.
+    Reed answered that if the Senate did not guard its own portals, no power outside it would protect its integrity. The debate lasted eleven hours, over
+    two days. On the twentieth, by forty eight votes to thirty three, the Senate refused to swear him in and sent his credentials to a committee. Illinois
+    man finds door of Senate closed, said the headline in South Bend. A year later the Senate declared that Smith was not entitled to the seat. He never
+    sat in it.
+  images:
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
+    date: '1927-01-20'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-20/ed-1/?sp=1
+    crop:
+    - 0.035
+    - 0.15
+    - 0.16
+    - 0.449
+    match: Frank L. Smith of Illinois had come
+    note: Front page SOLONS ADJOURN WITHOUT VOTING ON SMITH ENTRY
+  - file: web:ia:literary-digest_1927-02-05_92_6-6
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n6.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n6/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Here comes Jim Reed again!'': slush funds cartoon by Fitzpatrick in the St. Louis Post-Dispatch, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.5
+    - 0.04
+    - 0.96
+    - 0.4
+    match: A Senate committee under James Reed
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    date: '1927-01-21'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    crop:
+    - 0.0
+    - 0.085
+    - 1.0
+    - 0.174
+    match: by forty eight votes to thirty three
+    note: Front page banner SOLONS DECLINE TO GIVE SMITH SEAT
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    date: '1927-01-21'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    crop:
+    - 0.85
+    - 0.149
+    - 0.975
+    - 0.448
+    match: Illinois man finds door of Senate closed
+    note: Front page column ILLINOIS MAN FINDS DOOR OF SENATE CLOSED
+  - file: web:ia:literary-digest_1927-02-05_92_6-10
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n10.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n10/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''If sauce for the goose were sauce for the gander'': cartoon by Plaschke in the Louisville Times, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop: *id004
+    match: A year later the Senate declared
+- id: mexico
+  chapter: VI. Arbitrate With Mexico?
+  narration: 'All through these ten days the quarrel with Mexico went on. On the twelfth of January, Secretary of State Kellogg told the Senate Foreign
+    Relations Committee that Bolshevik leaders were using Mexico and Latin America as bases for activity against the United States. Senator La Follette
+    called it a fishy piece of propaganda, and Moscow denied it. Newspapers from Buenos Aires to Santiago answered with cartoons of their own. In one, from
+    Chile, Uncle Sam offers his services to Latin America. What do you mean by services? Well, if you must know, it means making money at your expense.
+    On the sixteenth, four American oil companies asked the Mexican courts for an injunction against the new oil law. On the eighteenth, Senator Robinson
+    of Arkansas proposed that the whole dispute be sent to arbitration, and Kellogg let it be known that he approved. On the nineteenth, President Calles
+    answered that Mexico would not arbitrate its own laws, only the way they were applied. A cartoon on the front page in South Bend showed Uncle Sam and
+    Mexico walking arm in arm toward a signpost marked To The Hague. Others were darker: a field of crosses, and the question, is there anything in Mexico
+    worth this? On the twenty first the period of grace for foreigners under the alien land law ran out. Inside Mexico the government was still at war with
+    the Church, and more than a hundred rebels were reported killed in the state of Jalisco. A few days later, the Senate passed the Robinson resolution
+    without a single vote against it.'
+  images:
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011701:0478/full/pct:100/0/default.jpg
+    date: '1927-01-17'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-17/ed-1/?sp=1
+    crop:
+    - 0.85
+    - 0.145
+    - 0.975
+    - 0.465
+    match: On the twelfth of January, Secretary of State Kellogg
+    note: Front page column U.S. RELUCTANT TO ARBITRATE IN OIL DISPUTE
+  - file: web:ia:literary-digest_1927-01-29_92_5-13
+    image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n13.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n13/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Latin-American bitterness'': cartoon from Corre Vuela, Santiago, Chile, The Literary Digest, 29 January 1927'
+    date: '1927-01-29'
+    crop:
+    - 0.06
+    - 0.2
+    - 0.61
+    - 0.555
+    match: Uncle Sam offers his services
+  - file: web:ia:literary-digest_1927-02-05_92_6-3
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n3.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n3/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''The demand for arbitration with Mexico'', with a scene in a Mexican war hospital, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.04
+    - 0.97
+    - 0.36
+    match: proposed that the whole dispute be sent to arbitration
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
+    date: '1927-01-20'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-20/ed-1/?sp=1
+    crop:
+    - 0.39
+    - 0.504
+    - 0.505
+    - 0.683
+    match: Kellogg let it be known
+    note: Front page SENATE COMMITTEE EXPECTED TO ASK KELLOGG TO ARBITRATE DISPUTE WITH MEXICO
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    date: '1927-01-21'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    crop:
+    - 0.385
+    - 0.155
+    - 0.735
+    - 0.434
+    match: walking arm in arm toward a signpost
+    note: 'Front page cartoon WHY NOT? by Morris: Uncle Sam and Mexico walk toward a signpost To The Hague'
+  - file: web:ia:literary-digest_1927-02-05_92_6-4a
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Is there anything in Mexico worth this?'': cartoon by Talburt in the Washington News, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.53
+    - 0.03
+    - 0.96
+    - 0.38
+    match: a field of crosses
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012101:0554/full/pct:100/0/default.jpg
+    date: '1927-01-21'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-21/ed-1/?sp=1
+    crop:
+    - 0.035
+    - 0.155
+    - 0.155
+    - 0.454
+    match: the alien land law ran out
+    note: Front page column NEW ROW OVER MEXICAN LAND LAW IS FEARED
+  - file: web:ia:literary-digest_1927-02-05_92_6-4b
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n4.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n4/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''Strip poker'': cartoon by Fox in the Rochester Democrat and Chronicle, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.04
+    - 0.57
+    - 0.47
+    - 0.95
+    match: passed the Robinson resolution
+- id: foochow
+  chapter: VII. Mobs in Foochow
+  narration: 'In China, the trouble spread down the coast. On the twelfth, the American authorities ordered missionaries to leave parts of Fukien province.
+    On the seventeenth, anti-Christian mobs filled the streets of its capital, Foochow, beat foreign missionaries, and sacked churches and missions. Nationalist
+    soldiers looted the mission quarter, Time reported, and the Spanish bishop fled by sea to Hong Kong. The old rumour went round the crowds: that the
+    foreigners killed Chinese babies. An American destroyer, the Pillsbury, took some sixty American refugees off to Manila. By the twentieth, Spanish priests
+    and nuns had been driven out, and a hundred and twenty women had left for safer places. Up the Yangtze at Hankow, the British concession stormed at
+    the start of the month was now in Chinese hands, and its trade had stopped. In Shanghai, the foreign settlements were put in a state of defence, with
+    barbed wire barricades and steel gates. On the seventeenth, the Admiralty in London ordered the First Cruiser Squadron to be ready to sail for China.
+    Before the month was out, Royal Marines under orders for China were drilling in a new type of gas mask, and volunteers of the Coldstream Guards were
+    marching into Wellington Barracks, as part of what the War Office called the Shanghai Defence Force.'
+  images:
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-0
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'The Chinese civil war: a gunner ready to load a Stokes trench mortar, cover of The Illustrated London News, 29 January 1927'
+    date: '1927-01-29'
+    crop:
+    - 0.05
+    - 0.2
+    - 0.95
+    - 0.87
+  - file: web:ia:literary-digest_1927-02-05_92_6-2b
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: '''What we get for our trouble'': cartoon by Evans in the Columbus Dispatch, The Literary Digest, 5 February 1927'
+    date: '1927-02-05'
+    crop:
+    - 0.03
+    - 0.04
+    - 0.58
+    - 0.44
+    match: the foreigners killed Chinese babies
+  - file: web:ia:literary-digest_1927-02-05_92_6-2a
+    image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n2.jpg
+    page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n2/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Ruins in the British concession at Hankow after the Chinese riots, The Literary Digest, 5 February 1927
+    date: '1927-02-05'
+    crop:
+    - 0.29
+    - 0.62
+    - 0.95
+    - 0.955
+    match: Up the Yangtze at Hankow
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-17
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n17.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n17/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Bund at Shanghai, with the foreign settlements put in a state of defence, The Illustrated London News, 22 January 1927
+    date: '1927-01-22'
+    crop: *id005
+    match: In Shanghai, the foreign settlements
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-12a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n12.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n12/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Marines under orders for China doing respirator drill at Eastney, The Illustrated London News, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.05
+    - 0.645
+    - 0.43
+    - 0.84
+    match: drilling in a new type of gas mask
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-12b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n12.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n12/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Coldstream Guards volunteers for the Shanghai Defence Force reach Wellington Barracks, The Illustrated London News, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.44
+    - 0.645
+    - 0.885
+    - 0.84
+    match: Coldstream Guards were marching
+- id: tut
+  chapter: VIII. Anubis on Guard
+  narration: Not all the news was grim. In Egypt, Howard Carter had spent the season in the last room of Tutankhamun's tomb, the small chamber beyond the
+    burial room, which the Illustrated London News called the Store Chamber, or the inmost recess. On the twenty second of January the paper gave six pages
+    to the photographs of Harry Burton of the Metropolitan Museum. At the entrance, on a gilded shrine with carrying poles, lay a black jackal, the god
+    Anubis, draped in a fringed shawl, found, the paper wrote, after an undisturbed vigil of three thousand years, still on guard. Behind him stood a golden
+    shrine of indescribable beauty, holding the jars with the king's organs, guarded on its four sides by small gilded goddesses with outstretched arms.
+    The cover showed one of them, Isis. In black chests stood gilded statuettes of the young king, and there were model ships for his voyage after death,
+    his ostrich feather fan, and his crooks and flails. The objects looked perfect at first, the paper said, but the wood had cracked and shrunk, the threads
+    of the necklaces had perished, and the chemicals used to save them filled the little room with fumes. The tomb was open to visitors from the first of
+    January until the fifteenth of March, when the work would begin again. Today that room is called the Treasury.
+  images:
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-2
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n2/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Anubis guarding the inmost recess of Tutankhamun's tomb, The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop:
+    - 0.04
+    - 0.1
+    - 0.96
+    - 0.92
+    match: a black jackal, the god Anubis
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-3
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n3.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n3/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: The gilded canopic shrine guarded by four goddesses, The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop:
+    - 0.1
+    - 0.11
+    - 0.9
+    - 0.86
+    match: Behind him stood a golden shrine
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-0
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Statuette of Isis from the Store Chamber of Tutankhamun's tomb, cover of The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop: *id006
+    match: The cover showed one of them
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-1
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n1.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n1/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Gilded statuettes of Tutankhamun from the black chests, The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop:
+    - 0.1
+    - 0.24
+    - 0.95
+    - 0.78
+    match: gilded statuettes of the young king
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-4
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n4/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: A model ship from the Store Chamber, The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop:
+    - 0.08
+    - 0.11
+    - 0.92
+    - 0.85
+    match: model ships for his voyage
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-5a
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n5.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n5/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Tutankhamun's ostrich-feather fan, The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop:
+    - 0.11
+    - 0.12
+    - 0.8
+    - 0.48
+    match: ostrich feather fan
+  - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-5b
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n5.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-22_170_4578/page/n5/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Tutankhamun's crooks and flails, The Illustrated London News, 22 January 1927 (photo Harry Burton)
+    date: '1927-01-22'
+    crop:
+    - 0.23
+    - 0.49
+    - 0.92
+    - 0.84
+    match: crooks and flails
+- id: oscars
+  chapter: IX. A Dinner in Hollywood
+  narration: 'And one piece of news that no paper carried. On the evening of the eleventh of January, at the Ambassador Hotel in Los Angeles, Louis B. Mayer,
+    the head of Metro-Goldwyn-Mayer, gave a dinner for thirty six people from the film business: producers, directors, actors, writers and technicians.
+    He proposed an organisation that would speak for the whole industry, settle its labour disputes, and look after its reputation. They called it the International
+    Academy of Motion Picture Arts and Sciences. It was incorporated in May. Two years later, in May 1929, it handed out its first awards of merit, at a
+    dinner at the Hollywood Roosevelt Hotel. The ceremony took about fifteen minutes. The little gold statuettes would later be nicknamed Oscar.'
+  candidates:
+  - Ambassador Hotel Los Angeles 1920s
+  - Louis B. Mayer 1920s
+  - Hollywood 1927
+  images:
+  - file: curid:151343303
+    title: 'Hollywood in 1927: the Baine Studio Apartments'
+    match: from the film business
+  - file: curid:45920388
+    title: The dining room of the Ambassador Hotel, Los Angeles, 1921
+    match: at the Ambassador Hotel
+  - file: curid:46086378
+    title: The lobby of the Ambassador Hotel, Los Angeles, postcard, 1920s
+    match: He proposed an organisation
+- id: closing
+  narration: 'Next time: the twenty first to the thirty first of January 1927. British soldiers sail for Shanghai, France saves the franc, and the Senate
+    votes on Mexico. If you enjoyed this look through the old papers, subscribe, and come back in ten days for the next one hundred years ago.'
+  images:
+  - file: web:ia:literary-digest_1927-01-29_92_5-0
+    image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n0.jpg
+    page_url: https://archive.org/details/literary-digest_1927-01-29_92_5/page/n0/mode/1up
+    rights: Public domain (published 1927, US)
+    credit: The Literary Digest, via Internet Archive
+    title: Cover, The Literary Digest, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 1.0
+  - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-0c
+    image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-29_170_4579/page/n0/mode/1up
+    rights: Public domain in the US (published 1927)
+    credit: The Illustrated London News, via Internet Archive
+    title: Cover, The Illustrated London News, 29 January 1927
+    date: '1927-01-29'
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 1.0
