@@ -1,0 +1,286 @@
+# Chrome 11.12 - LUSITANIA 1915 (server choice #1 of maritime follow-ups). Wikimedia Commons, PD/CC0 only, short side >= 900 px.
+# Episode not yet created: scene names are PROVISIONAL (ship, warning, sinking, queenstown, victims, medal, posters, lifeboats) - please remap to your episode.yaml ids.
+items:
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/b/b2/Lusitania_arriving_in_New_York_2.jpg
+    title: "Lusitania arriving in New York 2.jpg"
+    size: 4915x1744
+    license: "Public domain"
+    date: "circa 1907"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/3/36/Lusitania_launch.jpg
+    title: "Lusitania launch.jpg"
+    size: 1963x1583
+    license: "Public domain"
+    date: "Taken on 7 June 1906"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d9/RMS_Lusitania_coming_into_port%2C_possibly_in_New_York%2C_1907-13-crop.jpg
+    title: "RMS Lusitania coming into port, possibly in New York, 1907-13-crop.jpg"
+    size: 4291x2757
+    license: "Public domain"
+    date: "between 1907 and 191"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Lusitania_unloading_mail_Bain.jpg
+    title: "Lusitania unloading mail Bain.jpg"
+    size: 5101x3668
+    license: "Public domain"
+    date: "between 1906 and 191"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/2/20/RMS_Lusitania%2C_New_York_City%2C_September_1907%2C_stern-side_view%2C_during_maiden_voyage%2C_with_a_large_crowd_of_men%2C_in_foreground%2C_standing_on_top_of_barrels_LCCN2002721375.jpg
+    title: "RMS Lusitania, New York City, September 1907, stern-side view, during maiden voyage, with a large crowd of men, in foreground, standing on top of barrels LCCN2002721375.jpg"
+    size: 5665x3298
+    license: "Public domain"
+    date: "1907"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/9/99/RMS_Lusitania_docks_in_New_York%2C_September_13%2C_1907_%2829694830764%29.jpg
+    title: "RMS Lusitania docks in New York, September 13, 1907 (29694830764).jpg"
+    size: 2500x1756
+    license: "Public domain"
+    date: "2016-10-14 09:07"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/4/49/RMS_Lusitania_portside_bow_%2830289969756%29.jpg
+    title: "RMS Lusitania portside bow (30289969756).jpg"
+    size: 1488x2153
+    license: "Public domain"
+    date: "2016-10-14 09:07"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Lusitania%27s_bow_before_launch.jpg
+    title: "Lusitania's bow before launch.jpg"
+    size: 2048x1720
+    license: "Public domain"
+    date: "1906-06"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/5/56/RMS_Lusitania_Wireless_Room.jpg
+    title: "RMS Lusitania Wireless Room.jpg"
+    size: 1700x1248
+    license: "Public domain"
+    date: "Between 1907 and cir"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Dining_Saloon_of_the_RMS_Lusitania_%28top_level%29.jpg
+    title: "Dining Saloon of the RMS Lusitania (top level).jpg"
+    size: 1920x1440
+    license: "Public domain"
+    date: "circa 1907"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/0/03/RMS_Lusitania_deck_plans.jpg
+    title: "RMS Lusitania deck plans.jpg"
+    size: 2450x2914
+    license: "Public domain"
+    date: "circa 1904"
+  - scene: ship
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/9/99/RMS_Lusitania_-_DPLA_-_5fa2e437daae883de07a20bf0c555efa.jpg
+    title: "RMS Lusitania - DPLA - 5fa2e437daae883de07a20bf0c555efa.jpg"
+    size: 4708x2860
+    license: "Public domain"
+    date: "1913"
+  - scene: warning
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/f/fa/Last_photo_of_Lusitania_May_1_1915.jpg
+    title: "Last photo of Lusitania May 1 1915.jpg"
+    size: 2000x1272
+    license: "Public domain"
+    date: "1915-05-01"
+  - scene: warning
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a6/Editorial_cartoon_by_T_E._Powers_pertaining_to_incident_with_RMS_Lusitania_prior_to_its_sinking%2C_1915.jpg
+    title: "Editorial cartoon by T E. Powers pertaining to incident with RMS Lusitania prior to its sinking, 1915.jpg"
+    size: 1072x1360
+    license: "Public domain"
+    date: "February 10, 1915"
+  - scene: warning
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9b/19150508_Lusitania_Sunk_By_a_Submarine_-_The_New_York_Times.png
+    title: "19150508 Lusitania Sunk By a Submarine - The New York Times.png"
+    size: 2291x1500
+    license: "Public domain"
+    date: "1915-05-08"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Torpedoed_Lusitania.jpg
+    title: "Torpedoed Lusitania.jpg"
+    size: 5293x3274
+    license: "Public domain"
+    date: "1915-05-07"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Sinking_of_the_Lusitania_London_Illus_News.jpg
+    title: "Sinking of the Lusitania London Illus News.jpg"
+    size: 4198x2551
+    license: "Public domain"
+    date: "15 May 1915"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/0/06/Lusitania_Lifeboats_London_Illus_News.jpg
+    title: "Lusitania Lifeboats London Illus News.jpg"
+    size: 4210x2581
+    license: "Public domain"
+    date: "15 May 1915"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/d/df/R.M.S._Lusitania%2C_hit_by_torpedos_off_Kinsale_Head%2C_Ireland_LCCN2006677520.jpg
+    title: "R.M.S. Lusitania, hit by torpedos off Kinsale Head, Ireland LCCN2006677520.jpg"
+    size: 5910x4696
+    license: "Public domain"
+    date: "1915"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Torpillage_du_Lusitania_vu_par_l%27hebdomadaire_Le_Miroir.jpg
+    title: "Torpillage du Lusitania vu par l'hebdomadaire Le Miroir.jpg"
+    size: 1870x2559
+    license: "Public domain"
+    date: "1915-05-23"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Eerste_Wereldoorlog%2C_De_Lusitania_is_geraakt_door_een_aanval_van_de_Duitse_Marine_in_de%2C_SFA002027776.jpg
+    title: "Eerste Wereldoorlog, De Lusitania is geraakt door een aanval van de Duitse Marine in de, SFA002027776.jpg"
+    size: 4259x2451
+    license: "Public domain"
+    date: "1915"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Lusitania_Sinking%2C_the_Greatest_of_Ocean_Tragedies.jpg
+    title: "Lusitania Sinking, the Greatest of Ocean Tragedies.jpg"
+    size: 3438x5025
+    license: "Public domain"
+    date: "1919-01-01"
+  - scene: sinking
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Out_of_the_Depths_-_RMS_Lusitania_by_Oscar_Cesare_c1916.jpg
+    title: "Out of the Depths - RMS Lusitania by Oscar Cesare c1916.jpg"
+    size: 1982x2517
+    license: "Public domain"
+    date: "circa 1916"
+  - scene: queenstown
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/3/31/Geredde_officieren_van_de_RMS_Lusitania_SFA022806963.jpg
+    title: "Geredde officieren van de RMS Lusitania SFA022806963.jpg"
+    size: 3545x2679
+    license: "Public domain"
+    date: "1915"
+  - scene: queenstown
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Survivants_et_victimes_du_Lusitania_%C3%A0_Quennstown_1915.jpg
+    title: "Survivants et victimes du Lusitania à Quennstown 1915.jpg"
+    size: 2727x1797
+    license: "Public domain"
+    date: "1915-05-23"
+  - scene: queenstown
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/7/79/The_Rileys_-_Survivors_of_the_sinking_of_the_Lusitania%2C_Cobh_%28formerly_Queenstown%29%2C_Co._Cork_-_Flickr_-_National_Library_of_Ireland_on_The_Commons.jpg
+    title: "The Rileys - Survivors of the sinking of the Lusitania, Cobh (formerly Queenstown), Co. Cork - Flickr - National Library of Ireland on The Commons.jpg"
+    size: 2000x1400
+    license: "No restrictions"
+    date: "Taken on 8 May 1915,"
+  - scene: queenstown
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Dr._Carl_Elmer_Foss%2C_survivor_of_the_LUSITANIA_sinking._Bain_Coll.%2C_1915_LCCN2014699106.jpg
+    title: "Dr. Carl Elmer Foss, survivor of the LUSITANIA sinking. Bain Coll., 1915 LCCN2014699106.jpg"
+    size: 5760x4223
+    license: "Public domain"
+    date: "1915"
+  - scene: queenstown
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e2/B._and_Wm._Gardner%2C_brothers_rescued_from_LUSITANIA%2C_May_24%2C_1915%2C_Bain_Coll.%2C_1915_LCCN2014699105.tif
+    title: "B. and Wm. Gardner, brothers rescued from LUSITANIA, May 24, 1915, Bain Coll., 1915 LCCN2014699105.tif"
+    size: 4216x5816
+    license: "Public domain"
+    date: "1915"
+  - scene: queenstown
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Massagraf_voor_slachtoffers_van_de_Lusitania_die_op_7_mei_1915_voor_de_Ierse_kust_door_een_Duitse%2C_SFA022806959.jpg
+    title: "Massagraf voor slachtoffers van de Lusitania die op 7 mei 1915 voor de Ierse kust door een Duitse, SFA022806959.jpg"
+    size: 3540x2587
+    license: "Public domain"
+    date: "1915"
+  - scene: victims
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/7/73/Taking_body_of_%22Lusitania%22_victim_from_%22New_York%22_LCCN97510258.jpg
+    title: "Taking body of 'Lusitania' victim from 'New York' LCCN97510258.jpg"
+    size: 4096x3286
+    license: "Public domain"
+    date: "1915"
+    note: "graphic"
+  - scene: victims
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/5/58/U-Boat_Victims_-_Lusitania_%28165-WW-537F-1%29_-_DPLA_-_82a53490f825f59924cad27642a7f24c.jpg
+    title: "U-Boat Victims - Lusitania (165-WW-537F-1) - DPLA - 82a53490f825f59924cad27642a7f24c.jpg"
+    size: 9181x6302
+    license: "Public domain"
+    date: "1917-01-01/1918-12-3"
+    note: "graphic"
+  - scene: victims
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/2/25/U-Boat_Victims_-_Lusitania_%28165-WW-537F-10%29_-_DPLA_-_362ce56e01707db06d5f27538d5ddc7b.jpg
+    title: "U-Boat Victims - Lusitania (165-WW-537F-10) - DPLA - 362ce56e01707db06d5f27538d5ddc7b.jpg"
+    size: 9181x6302
+    license: "Public domain"
+    date: "1917-01-01/1918-12-3"
+    note: "graphic"
+  - scene: medal
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Goetz_medal_commemorating_the_German_sinking_of_the_Lusitania_%2830689585541%29.jpg
+    title: "Goetz medal commemorating the German sinking of the Lusitania (30689585541).jpg"
+    size: 1620x2526
+    license: "Public domain"
+    date: "2016-11-04 09:39"
+  - scene: posters
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Remember_the_%22Lusitania.%22_It_is_your_duty_to_take_up_the_sword_of_justice_to_avenge_this_devil%27s_work._Enlist_to-day_LCCN2003663081.jpg
+    title: "Remember the 'Lusitania.' It is your duty to take up the sword of justice to avenge this devil's work. Enlist to-day LCCN2003663081.jpg"
+    size: 4143x5141
+    license: "Public domain"
+    date: "1915"
+  - scene: posters
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/1/18/Irishmen_-_avenge_the_Lusitania._Join_an_Irish_regiment_to-day_LCCN2003668198.jpg
+    title: "Irishmen - avenge the Lusitania. Join an Irish regiment to-day LCCN2003668198.jpg"
+    size: 4027x5000
+    license: "Public domain"
+    date: "1915"
+  - scene: posters
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/1/10/Remember_the_Lusitania_..._Enlist_to-day_LCCN2003668491.jpg
+    title: "Remember the Lusitania ... Enlist to-day LCCN2003668491.jpg"
+    size: 4027x5000
+    license: "Public domain"
+    date: "1915"
+  - scene: posters
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/5/52/Remember_the_Lusitania%2C_976499-001.jpg
+    title: "Remember the Lusitania, 976499-001.jpg"
+    size: 3702x5562
+    license: "Public domain"
+    date: "between 1915 and 191"
+  - scene: posters
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Remember_the_Lusitania%2C_976498-001.jpg
+    title: "Remember the Lusitania, 976498-001.jpg"
+    size: 4000x6000
+    license: "Public domain"
+    date: "between 1915 and 191"
+  - scene: posters
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Irishmen%2C_Avenge_the_Lusitania%2C_1915.jpg
+    title: "Irishmen, Avenge the Lusitania, 1915.jpg"
+    size: 2645x4032
+    license: "CC0"
+    date: "2015-10-13 08:26:39"
+  - scene: lifeboats
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Sketch_Showing_Lifeboats_Stowed_and_Secured_on_Board_the_SS_-RMS-_Lusitania_-_NARA_-_17369675.jpg
+    title: "Sketch Showing Lifeboats Stowed and Secured on Board the SS -RMS- Lusitania - NARA - 17369675.jpg"
+    size: 7504x9106
+    license: "Public domain"
+    date: "6 December 1917date"
