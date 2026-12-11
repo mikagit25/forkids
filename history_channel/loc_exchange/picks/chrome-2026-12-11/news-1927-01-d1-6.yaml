@@ -1,0 +1,23 @@
+# Chrome 11.12 - news-1927-01-d1 closing: Evening Star (Washington, D.C.) 1 Jan 1927 front page, LoC/NDNP public domain
+# Scan 7025x9052 px; crop = [x0,y0,x1,y1] full-res pixels.
+items:
+  - scene: closing
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-01"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-01/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010101:0002/full/pct:100/0/default.jpg
+    scan_size: 7025x9052
+    crop: [2705, 860, 5094, 3168]
+    note: "Front page cartoon by Berryman, JANUARY 1, 1927: baby 1927 with a broom - WATCH ME CLEAN UP ALL THE LEFT-OVERS - sweeping Prohibition enforcement, Tax problem, Farm unrelief, Muscle Shoals, Primary funds; Old Year (Father Time) in the cloud. pct 38.5,9.5,34,25.5"
+  - scene: closing
+    kind: newspaper
+    source: loc
+    paper: Evening Star (Washington, D.C.)
+    date: "1927-01-01"
+    page_url: https://www.loc.gov/resource/sn83045462/1927-01-01/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010101:0002/full/pct:100/0/default.jpg
+    scan_size: 7025x9052
+    crop: [0, 0, 7025, 3259]
+    note: "Front page top, Evening Star Saturday 1 Jan 1927: New Year cartoon + WHITE HOUSE TAPS SPEED OLD YEAR, PRESIDENT GREETS GREAT AND LOWLY AT OPEN RECEPTION, $1,000,000 quakes in Imperial Valley, Calles oil land. pct 0,0,100,36"
