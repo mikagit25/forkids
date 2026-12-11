@@ -824,3 +824,8 @@ Files: picks/chrome-YYYY-MM-DD/news-1927-01-d2-N.yaml.
 Taken 6 of 11: rosebowl +2 (NEA telephotos 4.01, "7-7 Tie" banner 2.01), baseball +2 (Risberg portrait + "Ousted star says Detroit club threw 1917 games" 2.01 — cropped without the cut headline; "They figure in baseball's latest scandal" collage 4.01), hankow +1 (Evening Star 5.01 "Wild Chinese mob overruns British colony"), mexico +1 (Evening Star 5.01 Nicaragua marines — the scene is about Nicaragua).
 Not used (scenes already full or not in the script): the two top-of-page overviews, Mexico banditry column, "35 trans-oceanic calls", Landis "ponders ruling".
 Still short, no hurry (LoC view limits — whenever it lets you): montreal +5, glozel +4, ford +3, rosebowl +1, closing +1 (see 9.12 list). Server-side also new from 10.12: thumbnails = name/hook big, year small; 100 Years Ago titles = one story as news + "| 100 Years Ago, <Month YYYY>" (RULES.md).
+
+## Статус 11.12 — news-1927-01-d1: импортированы партии Chrome -5 и -6
+Взято 4: montreal +1 (Evening Star 10.01 «77 children dead»), mexico +2 (Coolidge «proof of Mexican plotting», «21 dead in Mexico as Catholics give battle»), closing +1 (карикатура Berryman «January 1, 1927»).
+Пропущено 2: hankow «Bandits slay 1,000» (в тексте нет, в сцене уже 19 фото), closing — верх полосы (дублирует карикатуру).
+Осталось: montreal +4 (пожар Laurier Palace: здание, похороны, газеты 10–12.01), glozel +4, ford +3, rosebowl +1. Без спешки (лимиты LoC).

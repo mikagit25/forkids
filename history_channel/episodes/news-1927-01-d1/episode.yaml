@@ -630,6 +630,8 @@ scenes:
     title: "Representative George Huddleston of Alabama (National Photo Company, early 1920s)"
     match: "George Huddleston"
   - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010501:0208/full/pct:100/0/default.jpg", date: "1927-01-05", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-05/ed-1/?sp=1", crop: [0.14, 0.09, 0.38, 0.39], match: "On the fifth of January Washington", note: "Front page AMERICAN MARINES ORDERED TO GUARD ENVOYS IN NICARAGUA - Senate committee to question Kellogg; Borah statement mentions Mexico oil laws. Use"}   # LoC via Chrome 10.12
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011001:0483/full/pct:100/0/default.jpg", date: "1927-01-10", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-10/ed-1/?sp=1", crop: [0.02, 0.09, 0.27, 0.39], match: "in a special message to Congress", note: "Front page COOLIDGE GIVES PROOF OF MEXICAN PLOTTING IN NICARAGUA REVOLT"}   # LoC via Chrome 11.12
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011101:0519/full/pct:100/0/default.jpg", date: "1927-01-11", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-11/ed-1/?sp=1", crop: [0.015, 0.09, 0.135, 0.47], match: "revolts were reported in five Mexican states", note: "Front page column 21 DEAD IN MEXICO AS CATHOLICS GIVE BATTLE TO POLICE (Cristero conflict)"}   # LoC via Chrome 11.12
 - id: montreal
   chapter: IV. The Saddest Fire
   narration: 'In the Digest''s weekly chronicle of events, the news from Montreal took four lines. On Sunday the ninth of January, the Laurier
@@ -666,6 +668,7 @@ scenes:
   - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_genesis_ver01:data:sn82014519:00414219743:1927011001:0125/full/pct:100/0/default.jpg", date: "1927-01-10", paper: "New Britain herald (New Brita", page_url: "http://www.loc.gov/resource/sn82014519/1927-01-10/ed-1/", crop: [0.0, 0.094, 0.38, 0.364], note: "New Britain Herald 10 Jan 1927: 77 CHILDREN PERISH WHEN MONTREAL THEATER CROWD STAMPEDES DURING BLAZE"}   # LoC via Chrome
   - file: curid:146571050
     title: "Mass funeral for the children of the Laurier Palace fire, Montreal, January 1927 (Spaarnestad)"
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927011001:0483/full/pct:100/0/default.jpg", date: "1927-01-10", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-10/ed-1/?sp=1", crop: [0.855, 0.09, 0.98, 0.47], match: "Seventy eight children died", note: "Front page column 77 CHILDREN DEAD, TOLL OF FIRE AND PANIC IN MONTREAL PICTURE THEATER"}   # LoC via Chrome 11.12
 - id: baseball
   chapter: V. A Hearing in Chicago
   narration: 'In Chicago, wrote Time, half the people in the city seemed to be jammed on the sidewalk outside the People''s Gas Building. Upstairs,
@@ -1074,3 +1077,4 @@ scenes:
     credit: The Literary Digest, via Internet Archive
     title: Cover, The Literary Digest, 29 January 1927
     date: '1927-01-29'
+  - {newspaper: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659216:1927010101:0002/full/pct:100/0/default.jpg", date: "1927-01-01", paper: "Evening Star (Washington, D.C.)", page_url: "https://www.loc.gov/resource/sn83045462/1927-01-01/ed-1/?sp=1", crop: [0.385, 0.101, 0.725, 0.35], match: "Next time", note: "Front page cartoon by Berryman, JANUARY 1, 1927: baby 1927 with a broom - WATCH ME CLEAN UP ALL THE LEFT-OVERS"}   # LoC via Chrome 11.12
