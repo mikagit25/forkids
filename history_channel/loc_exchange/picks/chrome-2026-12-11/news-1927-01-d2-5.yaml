@@ -1,0 +1,13 @@
+# Chrome 11.12 - news-1927-01-d2 foochow: South Bend News-Times Wednesday 19 Jan 1927 front page, LoC/NDNP public domain
+# crop_pct = x,y,w,h in % (IIIF pct region) - AUTHORITATIVE; crop px assume ~6120x7954 - please recompute.
+items:
+  - scene: foochow
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-19"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-19/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011901:0506/full/pct:100/0/default.jpg
+    crop_pct: [27,15.5,12,50]
+    crop: [1652, 1233, 2387, 5210]
+    note: "Front page column AMERICANS ARE READY TO LEAVE CHINESE CITIES (Eugene Chen, Hankow concessions, 100 warships in Chinese waters) with the boxed item MISSIONARIES FLEE (Washington 18 Jan): consul confirms looting at Foochow - systematic rioting all day Sunday, almost all foreign mission property within the walled city looted, American Methodist hospital among places looted."
