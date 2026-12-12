@@ -318,10 +318,6 @@ scenes:
     match: The world went wild
   - file: curid:154553757
     match: A song called Lucky Lindy
-  - file: curid:161206415
-    match: A song called Lucky Lindy
-  - file: curid:154756611
-    match: A song called Lucky Lindy
   - file: curid:161061037
     match: In Paris the President of France
   - file: curid:162728494
@@ -342,13 +338,9 @@ scenes:
     match: In New York, four million people
   - file: curid:131584545
     match: In January 1928
-  - file: curid:154602707
+  - file: curid:161206415
     match: at twenty five, the youngest
-  - file: curid:160419848
-    match: at twenty five, the youngest
-  - file: curid:161193209
-    match: the youngest ever until 2019.
-  - file: curid:161334974
+  - file: curid:154756611
     match: the youngest ever until 2019.
 - id: others
   chapter: X. The Others
