@@ -1,0 +1,390 @@
+title: 'USS Indianapolis: The Ship That Carried the Atomic Bomb and the Four Days That Followed'
+intro_chapter: The Philippine Sea, July 1945
+subtitle: She delivered the parts of the Hiroshima bomb, then vanished. Nine hundred men in the water, and nobody knew they were there
+slug: uss-indianapolis-1945
+language: en
+era:
+- 1930
+- 1946
+visual_context: USS Indianapolis CA-35 heavy cruiser 1945 Pacific Navy
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1945
+  mood: somber
+thumbnail:
+  scene: secret
+  big: USS INDIANAPOLIS
+  small: '1945'
+tags:
+- USS Indianapolis
+- Indianapolis 1945
+- USS Indianapolis sinking
+- Captain McVay
+- I-58
+- Hashimoto
+- Little Boy
+- atomic bomb
+- Tinian
+- World War 2
+- WW2 Pacific
+- shipwreck
+- naval history
+- Adrian Marks
+- Hunter Scott
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: USS Indianapolis (CA-35); Charles B. McVay III; Japanese submarine I-58 (1943); Mochitsura Hashimoto'
+- US Navy, Naval History and Heritage Command photographs (public domain)
+scenes:
+- id: cold-open
+  narration: 'In July 1945 the cruiser Indianapolis raced across the Pacific with a secret cargo: the heart of the first atomic bomb. Four days after she delivered
+    it, two torpedoes tore her open, and she sank in twelve minutes. About nine hundred men went into the sea. For four days, nobody came. Only three hundred and
+    sixteen of them lived.'
+  speed: 1.0
+  candidates:
+  - USS Indianapolis CA-35
+  - USS Indianapolis 1945
+  images:
+  - file: web:navy:navy-19-n-86911-indianapolis-final-overhaul-mare-island-10-july-1945
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis off Mare Island after her final overhaul, 10 July 1945
+  - file: web:navy:navy-nh-73655-indianapolis-preparing-to-leave-tinian-after-deliveri
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis preparing to leave Tinian after delivering atomic bomb components, c. 26 July 1945
+    match: the heart of the first atomic bomb
+  - file: web:navy:navy-nh-67829-indianapolis-sunk-into-the-philippine-sea-30-july-194
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis (CA-35), 1932-1945, sunk in the Philippine Sea, 30 July 1945
+    match: she sank in twelve minutes
+- id: ship
+  chapter: I. The President's Ship
+  narration: The Indianapolis was a heavy cruiser, built at Camden, New Jersey, and commissioned in November 1932. She was long and fast, with nine eight inch guns
+    in three turrets and two tall, raked funnels, and she was fitted out as a flagship, with room for an admiral and his staff. In peacetime she became the favourite
+    ship of President Franklin Roosevelt. She carried him in 1933, again for a naval review in 1934, and in 1936 on a goodwill cruise to South America, to Rio de
+    Janeiro, Buenos Aires and Montevideo. Sailors lined her decks as the President came aboard. When the Japanese attacked Pearl Harbor on the seventh of December
+    1941, the Indianapolis was away from the harbour, carrying out a practice bombardment at Johnston Atoll, and she joined the search for the Japanese carriers.
+  candidates:
+  - USS Indianapolis 1930s
+  - Franklin Roosevelt USS Indianapolis
+  - heavy cruiser 1932
+  images:
+  - file: web:navy:navy-nh-706-indianapolis-steaming-at-high-speed-while-running-tri
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis at high speed on her trials, 1932
+    match: The Indianapolis was a heavy cruiser
+  - file: web:navy:navy-nh-903-indianapolis-from-a-painting-no-8-by-lieutenant-arthu
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: '''Thirty Knots'', USS Indianapolis, painting by Lieutenant Arthur Beaumont'
+    match: with nine eight inch guns
+  - file: web:navy:navy-nh-678-indianapolis-under-the-skyline-uss-indianapolis-ca-35
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis under the New York skyline, with President Roosevelt aboard, 1934
+    match: the favourite ship of President Franklin Roosevelt
+  - file: web:navy:navy-nh-680-indianapolis-with-president-franklin-d-roosevelt-aboa
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis with President Roosevelt aboard, naval review, 1934
+    match: again for a naval review in 1934
+  - file: web:navy:navy-nh-70929-indianapolis-president-franklin-d-roosevelt-near-the-
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: President Roosevelt near No. 2 turret, South American cruise, 1936
+    match: on a goodwill cruise to South America
+  - file: web:navy:navy-nh-68047-indianapolis-nh-68047-south-american-cruise-franklin-
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: Sailors line the deck as President Roosevelt comes aboard, South American cruise, 1936
+    match: Sailors lined her decks
+- id: war
+  chapter: II. Flagship of the Fifth Fleet
+  narration: 'Through the war in the Pacific she fought almost everywhere: off New Guinea, in the cold and fog of the Aleutian Islands off Alaska, and across the
+    central Pacific. In 1943 and 1944 she was the flagship of Admiral Raymond Spruance, commander of the Fifth Fleet, and the admirals planned their battles in her
+    cabins. Admiral Nimitz came aboard; so did Admiral King, the commander in chief of the whole fleet. She shelled the beaches of Saipan under fire from Japanese
+    shore batteries, and fought through the Battle of the Philippine Sea. In February 1945 she was with the carriers that struck Tokyo, and then off Iwo Jima. On
+    the thirty first of March, off Okinawa, a Japanese fighter dived out of the morning twilight towards her bridge. The pilot released his bomb from about twenty
+    five feet and crashed into the sea. The bomb went down through the decks and out through the bottom of the ship before it exploded. Nine men were killed. The
+    damaged cruiser steamed home, all the way across the Pacific, to Mare Island in California for repairs.'
+  candidates:
+  - Raymond Spruance Indianapolis
+  - Battle of Saipan 1944 cruiser
+  - Okinawa 1945 kamikaze
+  - Mare Island Navy Yard 1945
+  images:
+  - file: web:navy:navy-nh-94640-indianapolis-at-cold-bay-alaska-october-1942-collecti
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis at Cold Bay, Alaska, October 1942
+    match: in the cold and fog of the Aleutian Islands
+  - file: web:navy:navy-nh-94639-indianapolis-photo-nh-94639-mail-buoy-watch-aboard-us
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: '''Mail buoy watch'' aboard USS Indianapolis in the Bering Sea'
+    match: and across the central Pacific
+  - file: web:navy:navy-19-n-47563-indianapolis-steaming-down-the-channel-off-the-mare-i
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis off Mare Island Navy Yard, 2 May 1943
+    match: In 1943 and 1944 she was the flagship
+  - file: web:navy:navy-nh-53233-indianapolis-commander-fifth-fleet-with-his-staff-on-
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: Admiral Raymond Spruance with his staff on board USS Indianapolis, c. 1944
+    match: the admirals planned their battles in her cabins
+  - file: web:navy:navy-80-g-317645-indianapolis-and-fleet-admiral-nimitz-cincpac-aboard-
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: Admiral Spruance and Fleet Admiral Nimitz aboard USS Indianapolis at Guam
+    match: Admiral Nimitz came aboard
+  - file: web:navy:navy-nh-62778-indianapolis-admiral-ernest-j-king-commander-in-chief
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: Admiral Ernest J. King with Admirals Nimitz and Spruance aboard USS Indianapolis
+    match: so did Admiral King
+  - file: web:navy:navy-nh-53232-indianapolis-under-fire-by-japanese-shore-batteries-d
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis under fire from Japanese shore batteries off Saipan, June 1944
+    match: She shelled the beaches of Saipan
+  - file: web:navy:navy-nh-53231-indianapolis-in-a-pacific-harbor-circa-may-october-19
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis in a Pacific harbor, May-October 1944
+    match: the Battle of the Philippine Sea
+  - file: web:navy:navy-nh-49705-indianapolis-photographed-on-board-uss-indianapolis-c
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: Admirals Spruance, Mitscher, Nimitz and Lee on board USS Indianapolis
+    match: In February 1945 she was with the carriers
+  - file: web:navy:navy-19-n-76906-indianapolis-off-the-mare-island-navy-yard-9-dec-1944
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis off Mare Island Navy Yard, 9 December 1944
+    match: to Mare Island in California for repairs
+- id: secret
+  chapter: III. The Secret Cargo
+  narration: She was still in the yard in July 1945 when she was given a top secret mission. A crate and a heavy canister were brought on board. The crate held the
+    parts of an atomic bomb, the one that would be called Little Boy. The canister, lined with lead and chained to the floor of the captain's cabin, held its enriched
+    uranium. Two officers from the Manhattan Project came along, travelling incognito. The captain was Charles McVay, who had commanded the ship since November 1944.
+    The Indianapolis left San Francisco on the sixteenth of July, a few hours after the first atomic bomb had been tested in the New Mexico desert. She reached Pearl
+    Harbor in seventy four and a half hours, a speed record, and raced on alone across the Pacific.
+  candidates:
+  - Little Boy atomic bomb
+  - Manhattan Project 1945
+  - Charles B. McVay III
+  - Trinity test 1945
+  - Hunters Point San Francisco 1945
+  images:
+  - file: web:navy:navy-19-n-47565-indianapolis-off-the-mare-island-navy-yard-2-may-1943
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis off Mare Island Navy Yard, 1943
+    match: She was still in the yard in July 1945
+  - file: web:navy:navy-19-n-86914-indianapolis-astern-mare-island-10-july-1945
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis from astern, off Mare Island, 10 July 1945
+    match: The Indianapolis left San Francisco
+  - file: web:navy:navy-nh-83607-indianapolis-off-san-francisco-california-1-may-1944-
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis off San Francisco, 1 May 1944
+    match: raced on alone across the Pacific
+- id: tinian
+  chapter: IV. Tinian
+  narration: 'On the twenty sixth of July she anchored off Tinian, in the Mariana Islands, and the cargo was lifted ashore. Ten days later, on the morning of the
+    sixth of August, the bomb built from it was dropped on Hiroshima. Among the messages the ground crews wrote on it was this one: greetings to the Emperor from
+    the men of the Indianapolis. But by then the Indianapolis was gone. From Tinian she sailed to Guam, where some of her crew went ashore at the end of their tours,
+    and on the twenty eighth of July she set out alone for Leyte, in the Philippines. Nobody told Captain McVay that Japanese submarines were active on his route.
+    She had no escort, and no equipment to listen for submarines. The weather was hazy, and the captain allowed the ship to stop zigzagging after dark.'
+  candidates:
+  - Tinian 1945
+  - Tinian North Field 1945
+  - Little Boy bomb Tinian
+  - Guam 1945 harbor
+  images:
+  - file: web:navy:navy-nh-93826-indianapolis-in-center-distance-at-tinian-circa-26-ju
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis (centre distance) at Tinian, c. 26 July 1945
+    match: she anchored off Tinian
+  - file: web:navy:navy-80-g-336932-indianapolis-crew-in-well-deck-1945
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: Crew of USS Indianapolis in the well deck, 1945
+    match: some of her crew went ashore
+- id: torpedo
+  chapter: V. Twelve Minutes
+  narration: Just after midnight on the thirtieth of July, the Japanese submarine I-58, commanded by Mochitsura Hashimoto, sighted a large ship. He thought she was
+    a battleship. He fired a spread of six torpedoes. Two of them struck the Indianapolis on her starboard side, one at the bow and one amidships. The explosions
+    tore off the bow and set fires below. The power failed. The ship began to list and to settle by the head. Men climbed up from below decks in the dark, through
+    smoke and burning oil. There were not enough life jackets for everyone, and few of the rafts could be launched. Twelve minutes after the first torpedo, she rolled
+    over, her stern rose into the air, and she went down. About three hundred of the one thousand one hundred and ninety five men on board went down with her. The
+    rest, about nine hundred, were in the water, many of them burned or injured, spread across miles of sea.
+  candidates:
+  - Japanese submarine I-58
+  - Mochitsura Hashimoto
+  - Type 95 torpedo
+  - Philippine Sea 1945
+  images: []
+- id: water
+  chapter: VI. Four Days in the Sea
+  narration: The survivors gathered in groups, some around the few rafts, most simply in their life jackets, holding on to each other. In the day the sun burned them.
+    At night they shivered with cold. Fuel oil coated their skin and their eyes. There was almost no fresh water. Some found floating crates of crackers and tinned
+    meat. As the days passed, men who drank sea water became delirious. Some swam away from the groups to ships and islands that were not there. Sharks gathered around
+    the groups, and attacked men at the edges, especially at night. How many were killed by sharks will never be known; the estimates range from a few dozen to a
+    hundred and fifty. Many more died of their wounds, of exposure and of thirst. Officers and men kept others awake and afloat, and some gave up their places on
+    the rafts.
+  candidates:
+  - Pacific Ocean 1945 life raft
+  - kapok life jacket WWII
+  - oceanic whitetip shark
+  images: []
+- id: nobody
+  chapter: VII. Nobody Came
+  narration: 'Why did nobody come? Several things went wrong at once. The Navy assumed that big ships arrived on time unless someone reported otherwise. When the
+    Indianapolis did not arrive at Leyte on the thirty first of July, she was simply taken off the plotting board on Guam, and marked as arrived at Leyte. The officer
+    at Leyte who noticed she had not come made no report. Distress messages were probably sent before she sank. Records released many years later show that three
+    stations received them, and none acted: one commander was drunk, another had ordered his men not to disturb him, and a third thought it was a Japanese trick.
+    Afterwards the Navy created a new system for reporting the movements of ships, so that it could never happen again.'
+  candidates:
+  - Leyte Gulf 1945 harbor
+  - US Navy radio room WWII
+  - Guam headquarters 1945
+  images: []
+- id: rescue
+  chapter: VIII. Found by Chance
+  narration: At twenty five past eleven on the morning of the second of August, a Navy bomber on a routine patrol, piloted by Lieutenant Wilbur Gwinn, spotted men
+    in the water. He dropped a raft and a radio, and called for help. A Catalina flying boat came, flown by Lieutenant Adrian Marks. Marks broke standing orders against
+    landing on the open ocean. He took a vote of his crew, and landed his plane on the open sea in twelve foot swells. He took fifty six men aboard, inside and lashed
+    to the wings, so many that the plane could never fly again. After dark the destroyer escort Cecil J. Doyle arrived and turned her searchlight to the sky, so that
+    the men in the water knew help had come. Six more ships joined her. Of about nine hundred men who had gone into the sea, three hundred and sixteen were alive.
+    Two of the rescued men died later in August.
+  candidates:
+  - PBY Catalina 1945
+  - PV-1 Ventura
+  - USS Cecil J. Doyle
+  - Peleliu 1945 hospital
+  - USS Indianapolis survivors 1945
+  images:
+  - file: web:navy:navy-80-g-490322-indianapolis-survivors-en-route-to-hospital-aug-1945
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis survivors on the way to hospital, Peleliu, August 1945
+    match: three hundred and sixteen were alive
+- id: blame
+  chapter: IX. The Captain
+  narration: 'In November 1945, Captain McVay was court martialled, for failing to zigzag. He was the only captain of the hundreds of American ships lost in combat
+    in the Second World War to be court martialled for it. The Navy even called Commander Hashimoto, the man who had sunk the ship, to testify. Hashimoto said that
+    zigzagging would have made no difference. McVay was convicted. Admiral Nimitz remitted the sentence and returned him to duty, and he retired in 1949 as a rear
+    admiral. But some families blamed him for the deaths of their sons, and some of them wrote to him. One letter began: Merry Christmas. In 1968, McVay took his
+    own life.'
+  candidates:
+  - court martial 1945 Navy
+  - Charles McVay court martial
+  - Washington Navy Yard 1945
+  images: []
+- id: cleared
+  chapter: X. A School Project
+  narration: The survivors never blamed their captain. Half a century later, in 1996, a sixth grade schoolboy, Hunter Scott, chose the Indianapolis for a history
+    project. He interviewed survivors and collected documents, and his project drew national attention. The case reached the Senate. Survivors testified in 1999,
+    and so, in writing, did Mochitsura Hashimoto, the man who had sunk their ship. In October 2000, Congress declared that Captain McVay's record should state that
+    he was exonerated for the loss of the Indianapolis, and in 2001 the Navy entered it into his service record. Hunter Scott later joined the Navy himself and became
+    a naval aviator.
+  candidates:
+  - Hunter Scott Indianapolis
+  - Senate Armed Services Committee 1999
+  images: []
+- id: hashimoto
+  chapter: XI. The Man Who Sank Her
+  narration: 'And what of the man who sank her? Mochitsura Hashimoto was born in Kyoto in 1909, the son of a Shinto priest. He had been aboard a Japanese submarine
+    at the attack on Pearl Harbor, and in 1944 he was given the new submarine I-58, which also carried kaiten, manned suicide torpedoes. He did not use them against
+    the Indianapolis. At the trial in Washington, the American writer Dan Kurzman later wrote, he was treated more like an honored guest than an enemy officer. In
+    1954 he published a book about the Japanese submarine war, with an introduction by the American submarine captain Edward Beach. After the war he commanded merchant
+    ships, and later, like his father, a Shinto priest at a shrine in Kyoto. In December 1990 he came to Pearl Harbor and met some of the survivors. Through a translator
+    he said: I came here to pray with you for your shipmates whose deaths I caused. One of the survivors, Giles McCoy, answered: I forgive you. In 1999 Hashimoto
+    wrote to the Senate, as he had said at the trial, that zigzagging would have made no difference. He died on the twenty fifth of October 2000, five days before
+    Congress cleared Captain McVay''s name.'
+  candidates:
+  - Mochitsura Hashimoto
+  - Japanese submarine I-58
+  - Kyoto shrine
+  - Pearl Harbor memorial
+  images: []
+- id: wreck
+  chapter: XII. Found at Last
+  narration: 'For seventy two years nobody knew exactly where the Indianapolis lay. Then naval records were discovered: a landing ship had passed her eleven hours
+    before the torpedoes struck, which put her farther west than anyone had thought. On the nineteenth of August 2017, the research ship Petrel, funded by Paul Allen,
+    found the wreck, eighteen thousand feet down, in the Philippine Sea. Her bow, which broke off before she sank, lies a mile and a half from the rest of the ship.
+    Since 1960 the survivors had held reunions in the city of Indianapolis. In 2015, fourteen of them came to the seventieth. By 2022 only one was still alive. On
+    a memorial beside the canal in Indianapolis, the names of all the crew are carved in granite, and those who were lost are marked.'
+  candidates:
+  - USS Indianapolis wreck 2017
+  - USS Indianapolis National Memorial
+  - research vessel Petrel
+  images: []
+- id: closing
+  narration: If you want more true stories from the archives, subscribe to Archive Tales.
+  candidates: []
+  images: []
