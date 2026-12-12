@@ -156,6 +156,9 @@ scenes:
   - Okinawa 1945 kamikaze
   - Mare Island Navy Yard 1945
   images:
+  - file: curid:70704100
+    match: Through the war in the Pacific
+    title: Crew of USS Indianapolis under the 8-inch guns, July 1944 (80-G-287122)
   - file: web:navy:navy-nh-94640-indianapolis-at-cold-bay-alaska-october-1942-collecti
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -205,6 +208,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis under fire from Japanese shore batteries off Saipan, June 1944
     match: She shelled the beaches of Saipan
+  - file: curid:99328738
+    match: under fire from Japanese shore batteries
   - file: curid:32236606
     match: fought through the Battle
   - file: web:navy:navy-nh-53231-indianapolis-in-a-pacific-harbor-circa-may-october-19
@@ -223,6 +228,9 @@ scenes:
     match: In February 1945 she was with the carriers
   - file: curid:32236639
     match: then off Iwo Jima
+  - file: curid:100552216
+    match: On the thirty first of March, off Okinawa
+    title: Anti-aircraft fire against kamikazes off Okinawa, May 1945 (USS New Mexico)
   - file: curid:32236621
     match: a Japanese fighter dived out of the morning twilight
   - file: web:navy:navy-19-n-76906-indianapolis-off-the-mare-island-navy-yard-9-dec-1944
