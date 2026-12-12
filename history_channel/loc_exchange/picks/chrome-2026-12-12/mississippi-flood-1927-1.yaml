@@ -1,0 +1,458 @@
+# Chrome 12.12 evening - GREAT MISSISSIPPI FLOOD 1927 centenary. Wikimedia Commons, PD only. Refugee camp photos: keep respectful (segregated camps at Greenville are a sensitive part of the story).
+items:
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi flood Mounds-Cairo IL highway.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_flood_Mounds-Cairo_IL_highway.jpg
+    size: 1820x1188
+    license: "Public domain"
+    date: "1927-03-25"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Mounds Illinois.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Mounds_Illinois.jpg
+    size: 1820x1188
+    license: "Public domain"
+    date: "Taken on 2"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Levee Breach.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Levee_Breach.jpg
+    size: 1568x1184
+    license: "Public domain"
+    date: "1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Oswego Kansas.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Oswego_Kansas.jpg
+    size: 1820x1188
+    license: "Public domain"
+    date: "1927-04-23"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Junior Louisiana.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Junior_Louisiana.jpg
+    size: 1832x1184
+    license: "Public domain"
+    date: "1927-04-23"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Cape Girardeau.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Cape_Girardeau.jpg
+    size: 1832x1184
+    license: "Public domain"
+    date: "1927-04-20"
+  - scene: refugees
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Vicksburg Refugees.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Vicksburg_Refugees.jpg
+    size: 1636x1196
+    license: "Public domain"
+    date: "1927-05-03"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Greenville Mississippi.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Greenville_Mississippi.jpg
+    size: 1621x1193
+    license: "Public domain"
+    date: "1927-04-27"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Arkansas City.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Arkansas_City.jpg
+    size: 1615x1184
+    license: "Public domain"
+    date: "1927-04-27"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Blowing Levee.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Blowing_Levee.jpg
+    size: 1821x1190
+    license: "Public domain"
+    date: "1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood New Iberia.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_New_Iberia.jpg
+    size: 1817x1161
+    license: "Public domain"
+    date: "1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 Mississippi Flood Fort Smith.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_Mississippi_Flood_Fort_Smith.jpg
+    size: 1814x1188
+    license: "Public domain"
+    date: "1927-04-16"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:1927 LA Flood Map.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1927_LA_Flood_Map.jpg
+    size: 2292x5214
+    license: "Public domain"
+    date: "1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285949.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285949.jpg
+    size: 3000x2370
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285956.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285956.jpg
+    size: 3000x2381
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285958.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285958.jpg
+    size: 3000x2377
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285959.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285959.jpg
+    size: 3000x2419
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285960.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285960.jpg
+    size: 3000x2397
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285961.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285961.jpg
+    size: 3000x2418
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285962.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285962.jpg
+    size: 3000x2419
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285963.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285963.jpg
+    size: 3000x2406
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285964.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285964.jpg
+    size: 3000x2415
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285966.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285966.jpg
+    size: 3000x2420
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285967.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285967.jpg
+    size: 3000x2411
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285968.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285968.jpg
+    size: 3000x2428
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285969.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285969.jpg
+    size: 3000x2413
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285971.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285971.jpg
+    size: 3000x2416
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285972.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285972.jpg
+    size: 3000x2427
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285973.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285973.jpg
+    size: 3000x2424
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285974.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285974.jpg
+    size: 3000x2404
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285975.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285975.jpg
+    size: 3000x2419
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Men stand at end of highway washout by the flood - NARA - 285954.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Men_stand_at_end_of_highway_washout_by_the_flood_-_NARA_-_285954.jpg
+    size: 3000x2362
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial view of a farmstead surrounded by flood water - NARA - 285955.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_farmstead_surrounded_by_flood_water_-_NARA_-_285955.jpg
+    size: 3000x2370
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Jefferson Highway in Melville Louisiana during the flood of 1927.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Jefferson_Highway_in_Melville_Louisiana_during_the_flood_of_1927.jpg
+    size: 1017x767
+    license: "Public domain"
+    date: "1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Flooded street with hotel in Melville Louisiana in 1927.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Flooded_street_with_hotel_in_Melville_Louisiana_in_1927.jpg
+    size: 1018x762
+    license: "Public domain"
+    date: "1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Mississippi flood, 4-29-27 LCCN2016843131.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mississippi_flood,_4-29-27_LCCN2016843131.jpg
+    size: 5614x4412
+    license: "Public domain"
+    date: "1927-04-29"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Mississippi flood, 4-29-27 LCCN2016843132.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mississippi_flood,_4-29-27_LCCN2016843132.jpg
+    size: 5614x4359
+    license: "Public domain"
+    date: "1927-04-29"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Mississippi flood, 4-29-27 LCCN2016843133.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mississippi_flood,_4-29-27_LCCN2016843133.jpg
+    size: 5661x4406
+    license: "Public domain"
+    date: "1927-04-29"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Floods - Mississippi River Flood - NARA - 68157507.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Floods_-_Mississippi_River_Flood_-_NARA_-_68157507.jpg
+    size: 6843x5461
+    license: "Public domain"
+    date: "April 1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Floods - Mississippi River Flood, Norco Refinery at Sellers (Norco), Louisiana - NARA - 68157618.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Floods_-_Mississippi_River_Flood,_Norco_Refinery_at_Sellers_(Norco),_Louisiana_-_NARA_-_68157618.jpg
+    size: 6843x5347
+    license: "Public domain"
+    date: "April 1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Floods - Mississippi River Flood - NARA - 68157509.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Floods_-_Mississippi_River_Flood_-_NARA_-_68157509.jpg
+    size: 6843x5402
+    license: "Public domain"
+    date: "April 1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285975 - restored.png"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285975_-_restored.png
+    size: 2907x2297
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Swayze-Lake-waters-during-the-1927-flood.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Swayze-Lake-waters-during-the-1927-flood.jpg
+    size: 1247x755
+    license: "Public domain"
+    date: "1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Mississippi floodways and spillways map by Charles H. Owens, 1928.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mississippi_floodways_and_spillways_map_by_Charles_H._Owens,_1928.jpg
+    size: 3790x7469
+    license: "Public domain"
+    date: "January 15"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Floods - Mississippi River Flood, Norco Refinery at Sellers (Norco), LA - NARA - 68157616.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Floods_-_Mississippi_River_Flood,_Norco_Refinery_at_Sellers_(Norco),_LA_-_NARA_-_68157616.jpg
+    size: 6920x5436
+    license: "Public domain"
+    date: "April 1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:26-12-079-flood.jpg"
+    url: https://commons.wikimedia.org/wiki/File:26-12-079-flood.jpg
+    size: 3072x2050
+    license: "CC0"
+    date: "2026-09-25"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Floods - Mississippi River Flood - NARA - 68157477.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Floods_-_Mississippi_River_Flood_-_NARA_-_68157477.jpg
+    size: 6843x5358
+    license: "Public domain"
+    date: "April 1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Satellite Imagery of Near-Record Flooding Along Mississippi and Ohio Rivers (NESDIS 2011-04-29).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Satellite_Imagery_of_Near-Record_Flooding_Along_Mississippi_and_Ohio_Rivers_(NESDIS_2011-04-29).jpg
+    size: 1920x1080
+    license: "Public domain"
+    date: "29 April 2"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Floods - Mississippi River Flood - NARA - 68158348.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Floods_-_Mississippi_River_Flood_-_NARA_-_68158348.jpg
+    size: 6851x5398
+    license: "Public domain"
+    date: "April 1927"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Poultry and livestock sit on levee out of floodwaters - NARA - 285965.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Poultry_and_livestock_sit_on_levee_out_of_floodwaters_-_NARA_-_285965.jpg
+    size: 3000x2401
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial view of flooded farm land - NARA - 285950.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_view_of_flooded_farm_land_-_NARA_-_285950.jpg
+    size: 3000x2356
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Bridges across flooded river - NARA - 285951.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Bridges_across_flooded_river_-_NARA_-_285951.jpg
+    size: 3000x2363
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Flooded farmland - NARA - 285952.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Flooded_farmland_-_NARA_-_285952.jpg
+    size: 3000x2360
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Closeup aerial view of bridge and flooded houses - NARA - 285953.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Closeup_aerial_view_of_bridge_and_flooded_houses_-_NARA_-_285953.jpg
+    size: 3000x2370
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial view of train stranded on flooded tracks - NARA - 285957.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_view_of_train_stranded_on_flooded_tracks_-_NARA_-_285957.jpg
+    size: 3000x2360
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:La vallée du Mississippi inondée (Pacific) - btv1b531798481.jpg"
+    url: https://commons.wikimedia.org/wiki/File:La_vall%C3%A9e_du_Mississippi_inond%C3%A9e_(Pacific)_-_btv1b531798481.jpg
+    size: 8708x6236
+    license: "Public domain"
+    date: "1927date Q"
+  - scene: flood
+    kind: photo
+    source: commons
+    title: "File:Aerial photograph of flood, unidentified stretch of lower Mississippi River. - NARA - 285961 (cropped).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_flood,_unidentified_stretch_of_lower_Mississippi_River._-_NARA_-_285961_(cropped).jpg
+    size: 2930x2328
+    license: "Public domain"
+    date: "1927date Q"
