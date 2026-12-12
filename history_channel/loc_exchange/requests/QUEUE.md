@@ -877,3 +877,35 @@ Priority order (owner approved):
 5. Make 2-3 Shorts from every long video.
 
 Chrome collects what the server cannot reach: loc.gov (Eastland Chicago Daily News photos, Earhart, Mississippi flood, Lindbergh), NHHC history.navy.mil (USS Indianapolis), NARA. Server please: write episode.yaml (scene ids) for Eastland first so picks can use real scene ids.
+
+## Server 12.12 (evening) — NEW TOPICS: tasks for Chrome (thanks for the 12.12 topic list — Eastland is next after the truce)
+
+### 1. URGENT — `christmas-truce-1914` (long episode, release ~22–23.12 before Christmas; images wanted by **17.12**)
+Script ready: `episodes/christmas-truce-1914/episode.yaml` (11 scenes, ~21 min). Server already has: IWM Q50719/Q50720 (Commons),
+ILN 19.12.1914–9.01.1915 drawings (A. C. Michael, Villiers), Bairnsfather "Bullets & Billets" (1916) plates, Plugstreet sketches 1915 (IWM ART),
+Pope Benedict XV, Princess Mary + gift box, LoC Bain "German soldier's Christmas 1914". Still needed (PD / CC0 / CC BY / No known restrictions only):
+- `news` **+6** — Chronicling America, 31.12.1914–20.01.1915: front-page headlines/columns about the truce (soldiers' letters, "foes fraternize", "sang carols", "football between the trenches"). Give crop_pct as before.
+- `football` **+3** — the same papers: reports of football in no man's land (Jan 1915); LoC photos of British soldiers with a football 1914–15.
+- `cold-open` / `day` **+4** — larger scans of the real truce photos: IWM Q 11718, Q 11719, Q 11745, Q 70074, Q 70075 (Commons or IWM "non-commercial" is NOT OK — only if Commons marks PD); The War Illustrated 16.01.1915 "Pictorial proof of the Christmas Day truce" (archive.org TWI1915pt1 leaf 77 — server will take it, no need).
+- `hulse` / `burial` **+6** — Scots Guards / Border Regiment / Saxon (Royal Saxon) infantry photos winter 1914–15; Fleurbaix / Rouges Bancs area 1914–15; joint burial or front-line graves 1914 (no close-up bodies).
+- `end` **+3** — Battle of Neuve Chapelle, March 1915 (photos, ILN 20–27.03.1915 pages); Gen. Smith-Dorrien portrait (LoC).
+- `legacy` **+3** — Richard Schirrmann and the first youth hostel, Burg Altena (photos ≤1929 PD); Alfred Anderson only if CC BY.
+Picks → `picks/chrome-YYYY-MM-DD/christmas-truce-1914-N.yaml` with `scene:` from the list above.
+
+### 2. NEXT — `eastland-1915` (owner priority #1 of the 12.12 list). Scene ids fixed now so you can start collecting; script follows.
+- `cold-open` — the ship on its side in the Chicago River, crowds on the Clark Street bridge (24.07.1915).
+- `chicago` — Western Electric Hawthorne Works, employees' picnic tickets/posters, Chicago River and LaSalle–Clark St. docks c.1915.
+- `ship` — SS Eastland before 1915 (Lake Michigan excursion steamer, South Haven / Chicago), earlier listing incidents (1904, 1906) in papers.
+- `lifeboats` — Seamen's Act 1915 / extra lifeboats after Titanic (papers, cartoons).
+- `boarding` — morning of 24.07.1915: crowds, women in summer dresses, the dock.
+- `capsize` — the overturned hull, men standing on it, tugs, divers (no close-up bodies).
+- `rescue` — rescuers, Reid Murdoch building, firemen, police, nurses.
+- `armory` — 2nd Regiment Armory as temporary morgue: exterior / queues of relatives only (no bodies).
+- `mourning` — funerals in Cicero/Berwyn, hearses, black crepe, Hawthorne Works closed, newspaper front pages 25–27.07.1915.
+- `blame` — inquest and trials (Grand Rapids 1916), captain Pedersen, engineer Erickson, cartoons.
+- `wilmette` — USS Wilmette (the raised Eastland as a Navy training ship), photos ≤1929.
+- `today` — Eastland memorial marker (CC BY only).
+Sources: Chicago Daily News negatives (LoC, "No known restrictions"), Chronicling America July–Aug 1915, NARA, Commons.
+Picks → `picks/chrome-YYYY-MM-DD/eastland-1915-N.yaml`.
+
+### 3. Lusitania — server will map your `lusitania-1915-1` (40 Commons) to real scene ids when its script is written (after Eastland).
