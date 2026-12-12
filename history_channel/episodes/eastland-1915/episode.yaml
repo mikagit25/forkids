@@ -1,0 +1,223 @@
+title: 'The Eastland Disaster: The Ship That Capsized at the Dock (Chicago, 1915)'
+intro_chapter: Chicago, 24 July 1915
+subtitle: '844 people died less than twenty feet from the riverbank: the forgotten disaster three years after the Titanic'
+slug: eastland-1915
+language: en
+era:
+- 1900
+- 1925
+visual_context: Chicago River 1915 steamer Eastland capsized crowds Clark Street bridge
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1915
+  mood: somber
+thumbnail:
+  scene: capsize
+  big: EASTLAND
+  small: '1915'
+tags:
+- Eastland disaster
+- SS Eastland
+- Eastland 1915
+- Chicago River
+- shipwreck
+- Great Lakes shipwreck
+- Western Electric
+- Hawthorne Works
+- Titanic
+- maritime disaster
+- Chicago history
+- '1915'
+- Seamen's Act
+- USS Wilmette
+- George Halas
+- Clarence Darrow
+- history documentary
+- Archive Tales
+references:
+- Investigation of Accident to the Steamer Eastland, Chicago, July 24 to August 5, 1915 (US Department of Commerce, GPO 1916), incl. report of chief engineer Joseph
+  Erickson, 25 July 1915
+- Ernest P. Bicknell, 'The Eastland Disaster', The American Red Cross Magazine, Sept. 1915, pp. 305-309
+- Transcript of testimony before the Coroner's jury, July 24-27, 1915 (Cook County)
+- 'Wikipedia: SS Eastland; Hawthorne Works; Seamen''s Act'
+scenes:
+- id: cold-open
+  narration: Saturday morning, the twenty fourth of July, 1915. A steamer full of factory workers in their best summer clothes is tied up in the middle of Chicago,
+    a few feet from the dock, in calm water. At twenty eight minutes past seven, she rolls over onto her side. More than eight hundred people die, about twenty feet
+    from the dock. Three years after the Titanic, the deadliest shipwreck on the Great Lakes happened without ever leaving port.
+  speed: 1.0
+  candidates:
+  - Eastland disaster 1915
+  - Eastland capsized Chicago River
+  images: []
+- id: chicago
+  chapter: I. Picnic Day
+  narration: 'In 1915 the Western Electric Company was one of the biggest employers in Chicago. Its huge Hawthorne Works, on the edge of the city in Cicero, made
+    telephone equipment. Many of its workers were immigrants, or the children of immigrants: Czechs, Poles, Germans, Swedes, Norwegians, Irish, Italians, Hungarians.
+    Every summer the employees'' club, the Hawthorne Club, held a picnic across Lake Michigan at Michigan City, Indiana, about forty miles away by water. Members
+    brought their families and friends, and many brought their children. For the 1915 picnic, the club chartered several lake steamers. The first of them to load
+    would be the Eastland, tied up on the south bank of the Chicago River, between Clark and LaSalle Streets, right in the heart of the city. It was a cool, damp
+    morning, and the people came early, to be sure of a place on the first boat.'
+  candidates:
+  - Hawthorne Works Western Electric
+  - Western Electric Cicero 1915
+  - Chicago River 1915
+  - Clark Street bridge Chicago 1910s
+  - Michigan City Indiana 1910s
+  - Chicago 1915 street
+  images: []
+- id: ship
+  chapter: II. The Speed Queen
+  narration: 'The Eastland had been built in 1903 at Port Huron, Michigan, for the Michigan Steamship Company, and she was named in a public contest: Eastland, for
+    the lands east of Chicago. She was meant to be fast, and in her first season she was not fast enough, and she drew too much water for the river at South Haven.
+    So she was rebuilt: the machinery was moved and her hull was made to sit higher in the water. That made her faster, but it also made her more top heavy. In July
+    1904, leaving South Haven with about three thousand passengers, she listed so badly that the crew had to use fire hoses to keep order. Her passenger limit was
+    cut, cabins were removed, and more lifeboats were added. In 1906 she listed again. In 1912, loading passengers at Cleveland, she heeled over to about twenty five
+    degrees. She changed owners several times. In 1914 she came back to Lake Michigan, for the St. Joseph and Chicago Steamship Company, under Captain Harry Pedersen.
+    That year the owners took up the old wooden floor of a dining room and poured concrete in its place, about two inches thick. With more concrete near the aft gangway,
+    it added some fifteen to twenty tons of weight, high up in the ship.'
+  candidates:
+  - SS Eastland
+  - steamer Eastland
+  - Eastland steamer postcard
+  - Eastland South Haven
+  - Port Huron 1903 shipyard
+  - Lake Michigan excursion steamer 1910
+  images: []
+- id: lifeboats
+  chapter: III. The Lessons of the Titanic
+  narration: 'The Titanic had gone down in 1912 with lifeboats for barely half of the people on board. In March 1915 Congress passed the Seamen''s Act, championed
+    by Senator Robert La Follette. Among many other things, it meant that ships like the Eastland had to carry a complete set of lifeboats. Some lake shipowners warned
+    that their tall, narrow steamers could not carry so much extra weight on their top decks. The law was passed anyway. The owners of the Eastland had a choice:
+    carry fewer passengers, or add more boats and rafts and keep a high licence. They added the boats. In July 1915 the Eastland was licensed to carry about two thousand
+    five hundred people, and she now carried the extra boats on her upper deck. Nobody had ever carried out a proper stability test on her. Her builder later admitted
+    as much in court.'
+  candidates:
+  - Seamen's Act 1915
+  - Robert La Follette 1915
+  - lifeboats Titanic 1912
+  - Titanic lifeboat 1912 photograph
+  images: []
+- id: boarding
+  chapter: IV. Twenty Five Hundred Aboard
+  narration: Passengers began going aboard at about half past six. The ship's chief engineer, Joseph Erickson, kept a careful record of the minutes that followed.
+    His ballast tanks, he wrote, had been pumped out before any passengers came on board, as they were every morning in that port. As the crowd came up the gangway,
+    the ship leaned a little toward the dock. Water was let into a tank on the other side, and she came back upright. At six fifty three she began to lean the other
+    way, away from the dock, toward the river. Water went into the tanks on the dock side, and she straightened again. The passengers were coming on board fast. By
+    ten past seven the ship had reached her limit, about two thousand five hundred people, and government inspectors ordered the gangway closed. On board, people
+    were singing. On the cool, damp morning many people went down to the cabins to keep warm. Others crowded the upper decks, and, the engineer believed, most of
+    them went to the river side. The Eastland began to lean toward the river again, and stayed there.
+  candidates:
+  - Eastland passengers July 24 1915
+  - Chicago River dock 1915 crowd
+  - Western Electric picnic 1915
+  - women summer dresses 1915 Chicago
+  images: []
+- id: capsize
+  chapter: V. Twenty Eight Minutes Past Seven
+  narration: At sixteen minutes past seven the engineers opened the valves to fill the tanks on the dock side, to pull her back upright. She did not come back. At
+    seven twenty three, Erickson wrote, she listed to port quite heavy. He sent his assistant forward to tell the passengers to move to the dock side. At seven twenty
+    seven she went over to about twenty five or thirty degrees, and water began to pour in through the open lower portholes and gangways. She hung there for a minute,
+    perhaps two. Then, Erickson wrote, she started over, slow at first, and kept on going over faster, till she rested on the bottom. The river there was only about
+    twenty feet deep. The Eastland lay on her side in the middle of the river, with half her hull above the water. A young man who later became a writer, Jack Woodford,
+    was watching from across the river. He wrote that the steamer, as large as an ocean liner, slowly turned over on its side as though it were a whale going to take
+    a nap. In perfectly calm water, in good weather, tied to the dock, with no explosion and no fire. The people on the upper decks were thrown into the river. The
+    people in the cabins below were trapped, under the water, inside the ship.
+  candidates:
+  - Eastland capsized 1915
+  - Eastland on its side Chicago River
+  - Eastland disaster crowd bridge
+  - overturned steamer Eastland hull
+  images: []
+- id: rescue
+  chapter: VI. On the Hull
+  narration: Help came at once. The crew of a nearby steamer, the Kenosha, pulled alongside the overturned hull so that people could climb across onto her deck. Small
+    boats and tugs hurried in. The government lifesaving crew was there within a few minutes, and many men on the dock jumped into the river to help. Firemen climbed
+    onto the side of the hull, which now lay above the water like a steel floor, and began cutting holes through it to reach the people trapped inside. Some people
+    escaped through the portholes. A deckhand from another steamer, the Petoskey, Peter Boyle, drowned while saving passengers. A Western Electric nurse, Helen Repa,
+    took charge of much of the rescue on the dock. The big wholesale house of Reid, Murdoch and Company, right on the river, opened its doors, and a large room inside
+    became a receiving place for both the living and the dead. Stores sent truckloads of blankets and cots. Doctors and nurses came by the score. But most of the
+    people who had gone below decks to keep warm never came out.
+  candidates:
+  - Eastland rescue 1915
+  - firemen Eastland hull
+  - Reid Murdoch building Chicago
+  - Chicago police 1915
+  - Eastland divers 1915
+  images: []
+- id: armory
+  chapter: VII. The Armory
+  narration: 'By the afternoon, the dead were carried to the Second Regiment Armory on the Near West Side. On the floor of its great hall they were laid out in rows,
+    and relatives were let in to look for their own. Red Cross nurses kept a station there day and night. Among the Czech community of Cicero, the loss was crushing:
+    about two hundred and twenty of the dead were Czech. A young football player named George Halas, later the founder of the Chicago Bears, was supposed to be on
+    the boat. He was late, and missed it. For a while, his name appeared on the newspapers'' lists of the dead. Altogether, more than eight hundred and forty passengers
+    and crew died on the Eastland, more than on any other ship in the history of the Great Lakes. A three year old girl, Marion Eichholz, survived. She lived until
+    2014, the last survivor of the Eastland.'
+  candidates:
+  - Second Regiment Armory Chicago
+  - Eastland armory 1915 relatives
+  - Chicago 1915 crowd waiting
+  - George Halas 1915
+  images: []
+- id: mourning
+  chapter: VIII. A City in Mourning
+  narration: In the days that followed, hundreds of funerals were held in Chicago and Cicero. The Western Electric Company gave a hundred thousand dollars for the
+    families of its employees, and a public appeal raised more than three hundred and fifty thousand in two weeks. The new Chicago chapter of the American Red Cross
+    took charge of the relief, visiting every family that had lost someone. Its national director, Ernest Bicknell, wrote that the steamer had been the center of
+    a gay throng of merrymakers, the envy of the people on shore, who were attracted by their singing and merry shouts. Within minutes it had become, in his words,
+    an incredible tragedy in the heart of Chicago. The poet Carl Sandburg, then a reporter, wrote in fury about the safety rules nobody had enforced, and about the
+    workers who had felt they had to go.
+  candidates:
+  - Eastland funeral 1915
+  - hearses Chicago 1915
+  - Bohemian National Cemetery Chicago
+  - Cicero Illinois 1915
+  - American Red Cross 1915 Chicago
+  images: []
+- id: blame
+  chapter: IX. Who Was to Blame?
+  narration: 'On the day of the disaster the captain, the chief engineer and both mates were arrested. Federal and county investigations began at once, and the Department
+    of Commerce held its own board of inquiry. A Cook County grand jury blamed conditions of instability: the overloading, the handling of the water ballast, and
+    the way the ship was built. It indicted the president and three officers of the steamship company for manslaughter, and Captain Pedersen and Engineer Erickson
+    for criminal carelessness. But a federal court refused to send the men to Illinois for trial. At the hearings, the defence was led by Clarence Darrow. The ship''s
+    builder testified that he had designed her to carry fruit and five hundred passengers, not two thousand five hundred, and that no stability test had ever been
+    made. The court found barely a scintilla of proof. The Eastland, he said, had carried thousands of people safely for years. No one was ever convicted. Lawsuits
+    over the owners'' liability went on into the 1930s.'
+  candidates:
+  - Clarence Darrow 1916
+  - William Redfield Secretary of Commerce
+  - Eastland inquiry 1915
+  - Grand Rapids federal court 1916
+  images: []
+- id: wilmette
+  chapter: X. The Ship That Came Back
+  narration: 'On the fourteenth of August, after weeks of work, the Eastland was pumped out and pulled upright. She was sold at auction to the Illinois Naval Reserve,
+    rebuilt as a gunboat, and in 1918 commissioned into the United States Navy under a new name: USS Wilmette. For a quarter of a century she trained naval reservists
+    on the Great Lakes. In 1921 her guns sank a surrendered German submarine, UC-97, in Lake Michigan. In 1943 she carried President Franklin Roosevelt on a fishing
+    holiday. She was sold for scrap in 1946.'
+  candidates:
+  - USS Wilmette
+  - Eastland raised August 1915
+  - UC-97 submarine Chicago 1919
+  - naval reserve Great Lakes 1920s
+  images: []
+- id: today
+  chapter: XI. Remembering
+  narration: For decades the Eastland was almost forgotten outside Chicago. The Titanic had its legends and its films. The Eastland had a few lines in the history
+    books. In 1989 a historical marker was put up on the riverbank, where the ship had turned over. On the hundredth anniversary, in 2015, a memorial in the shape
+    of a ship's wheel was dedicated at the Bohemian National Cemetery, and that same year, the first known film of the rescue was discovered. The river still runs
+    between Clark and LaSalle Streets, past the place where the Eastland turned over.
+  candidates:
+  - Eastland disaster marker Chicago
+  - Chicago River Clark Street today
+  - Eastland memorial Bohemian National Cemetery
+  images: []
+- id: closing
+  narration: If you want more stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic next.
+  candidates: []
+  images: []
