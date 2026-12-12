@@ -1,0 +1,32 @@
+# Chrome 12.12 evening - baseball (Ban Johnson ousted 23-24 Jan 1927). Houston Post-Dispatch Monday 24 Jan 1927 p1, Portal to Texas History (Texas State Library), public domain. Native scan 1500x1997.
+items:
+  - scene: baseball
+    kind: newspaper
+    source: texashistory
+    id: metapth1912518-m1-1
+    file: inbox/other/texas-houston-post-dispatch-1927-01-24-p1-club-owners-remove-johnson-banner.jpg
+    size: 1500x760
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-01-24"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912518/m1/1/
+    note: "Top of front page: masthead + banner CLUB OWNERS REMOVE JOHNSON (second deck is unrelated: Judge Kittrell dies)."
+  - scene: baseball
+    kind: newspaper_photo
+    source: texashistory
+    id: metapth1912518-m1-1
+    file: inbox/other/texas-houston-post-dispatch-1927-01-24-p1-ban-johnson-repudiated-portrait-and-ouster-column.jpg
+    size: 700x840
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-01-24"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912518/m1/1/
+    note: "Portrait of Ban Johnson in box headed REPUDIATED + column SHOWDOWN SET MONDAY CALLED OFF - Poor Health Plea Is Used as Basis for Ouster of Stormy Petrel of Baseball (Chicago AP; mentions Cobb-Speaker case). Left part of crop is an unrelated robbery story - crop further in video if needed."
+  - scene: baseball
+    kind: newspaper
+    source: texashistory
+    id: metapth1912518-m1-1
+    file: inbox/other/texas-houston-post-dispatch-1927-01-24-p1-front-page.jpg
+    size: 1500x1997
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-01-24"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912518/m1/1/
+    note: "Full front page 24 Jan 1927."
