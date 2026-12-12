@@ -27,5 +27,5 @@
 | 21 | Swing-Johnson bill: плотина 550 футов в Boulder Canyon, выше всех в мире; 26 млн акров на фут; в 3 раза мощнее Muscle Shoals; All-American canal; $125 млн (Buffalo Courier-Express); Гувер; SF Chronicle «We want the Boulder Dam built»; Юта и Аризона против; банкиры; NY Sun «300 miles» | ✅ | LD 12.02 «The Boulder Dam fight» |
 | 22 | Закон подписан 21.12.1928; строительство 1931–1936 в Black Canyon; имя Hoover Dam | ✅ | Wikipedia: Hoover Dam |
 
-Права на изображения: Literary Digest и ILN 1927 — PD в США (опубликованы в 1927). Commons: curid 66990715, 68129650, 15405677, 67266307 — Library of Congress (National Photo Co. / Bain), Public domain.
+Права на изображения: Literary Digest и ILN 1927 — PD в США (опубликованы в 1927). Газеты 1927: South Bend News-Times (LoC/NDNP), Houston Post-Dispatch и Cleburne Morning Review (The Portal to Texas History, UNT / Texas State Library) — PD. Commons: curid 66990715, 68129650, 15405677, 67266307 — Library of Congress (National Photo Co. / Bain), Public domain.
 Не использовано: дело Браунинга (Time 7.02) — сексуальное содержание с участием несовершеннолетней, не для канала.

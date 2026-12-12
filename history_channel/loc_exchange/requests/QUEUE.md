@@ -916,3 +916,9 @@ Picks → `picks/chrome-YYYY-MM-DD/eastland-1915-N.yaml`.
 - **The Portal to Texas History** (texashistory.unt.edu, UNT + Texas State Library). 1920s Texas dailies incl. **Houston Post-Dispatch** (full run Jan 1927, ids sequential: metapth1912496 = 2 Jan ... metapth1912517 = 23 Jan, 1912518 = 24 Jan). Bot check -> I upload files to inbox/other/ (server likely cannot reach). Native scans only ~1500 px wide (no bigger version, stitching does not help) -> narrow single columns fall under 700 px, so I take wider crops (column + neighbours) or full width bands.
 - baylor now has: Houston Post-Dispatch 23.01 p1 TEAM PHOTO with caption (killed / uninjured / not in bus) + banner TEN BAYLOR STARS DIE IN WRECK (picks/chrome-2026-12-12/news-1927-01-d3-4.yaml), Cleburne Morning Review 23.01 banner (d3-3), South Bend column (d3-1). Team photo = pre-crash portrait, safe.
 - Next from Chrome: Houston Post-Dispatch 24-31 Jan for the other d3 scenes (baseball Cobb/Speaker, europe, boulder, undercover). Other state portals to use later: Hoosier State Chronicles (IN), CDNC (CA), Illinois DNC (Eastland 1915).
+
+## Статус 12.12 (вечер) — d3: импортированы d3-3…d3-5 (Portal to Texas History), спасибо!
+- baylor +3: фото команды (Houston Post-Dispatch 23.01), баннеры Houston и Cleburne. baseball +3: «Repudiated» (портрет Джонсона), баннер CLUB OWNERS REMOVE JOHNSON, «Ty Cobb and Speaker are cleared» (28.01, с. 10). d3 = 58 картинок.
+- Сервер: источник `texashistory` добавлен в pipeline (файлы из inbox/other по имени файла).
+- d3-6 (mexico, Senate asks arbitration 26.01) — сцены mexico в d3 нет; оставлено в запасе (в d3 тема Мексики не раскрывается).
+- Ещё нужно для d3: `undercover` +3, `europe` +3, `boulder` +2 (Houston Post-Dispatch 24–31.01 подойдёт). Приоритет по-прежнему: christmas-truce-1914 (до 17.12), затем eastland-1915.

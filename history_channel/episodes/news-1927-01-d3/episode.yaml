@@ -432,6 +432,40 @@ scenes:
     - 0.545
     match: On Saturday the twenty second of January
     note: Front page column TEN STUDENTS DIE AS TRAIN SMASHES BUS (INS, Taylor, Tex., 22 Jan)
+  - file: web:texashistory:texas-houston-post-dispatch-1927-01-23-p1-baylor-team-photo-victims-of-crash
+    image: https://texashistory.unt.edu/ark:/67531/metapth1912517/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912517/m1/1/
+    rights: Public domain (published 1927)
+    credit: Houston Post-Dispatch, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: The Baylor basketball team, 'Victims of crash and those who missed fatal trip', Houston Post-Dispatch, 23 January 1927
+    date: '1927-01-23'
+    match: a bus was carrying the basketball team
+  - file: web:texashistory:texas-cleburne-morning-review-1927-01-23-p1-ten-baylor-boys-die-banner
+    image: https://texashistory.unt.edu/ark:/67531/metapth1666800/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1666800/m1/1/
+    rights: Public domain (published 1927)
+    credit: Cleburne Morning Review, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Ten Baylor boys die in railway crossing accident'', Cleburne Morning Review, 23 January 1927'
+    date: '1927-01-23'
+    match: No one on the bus heard the whistle
+    crop:
+    - 0.0
+    - 0.07
+    - 1.0
+    - 0.27
+  - file: web:texashistory:texas-houston-post-dispatch-1927-01-23-p1-ten-baylor-stars-die-in-wreck-banner-and-photo
+    image: https://texashistory.unt.edu/ark:/67531/metapth1912517/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912517/m1/1/
+    rights: Public domain (published 1927)
+    credit: Houston Post-Dispatch, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Ten Baylor stars die in wreck'', front page, Houston Post-Dispatch, 23 January 1927'
+    date: '1927-01-23'
+    match: Ten of the twenty two people on board
+    crop:
+    - 0.08
+    - 0.03
+    - 1.0
+    - 0.13
   - file: web:ia:literary-digest_1927-02-05_92_6-60b
     image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n60.jpg
     page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n60/mode/1up
@@ -678,6 +712,45 @@ scenes:
   - file: curid:67266307
     title: American League club presidents with Ban Johnson, 1914 (Bain News Service, Library of Congress)
     match: the eight American League club owners met
+  - file: web:texashistory:texas-houston-post-dispatch-1927-01-24-p1-ban-johnson-repudiated-portrait-and-ouster-column
+    image: https://texashistory.unt.edu/ark:/67531/metapth1912518/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912518/m1/1/
+    rights: Public domain (published 1927)
+    credit: Houston Post-Dispatch, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Repudiated'': Ban Johnson, Houston Post-Dispatch, 24 January 1927'
+    date: '1927-01-24'
+    match: This time he accused Landis
+    crop:
+    - 0.42
+    - 0.0
+    - 0.66
+    - 0.48
+  - file: web:texashistory:texas-houston-post-dispatch-1927-01-24-p1-club-owners-remove-johnson-banner
+    image: https://texashistory.unt.edu/ark:/67531/metapth1912518/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912518/m1/1/
+    rights: Public domain (published 1927)
+    credit: Houston Post-Dispatch, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Club owners remove Johnson'', front page, Houston Post-Dispatch, 24 January 1927'
+    date: '1927-01-24'
+    match: They also disowned every criticism
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 0.55
+  - file: web:texashistory:texas-houston-post-dispatch-1927-01-28-p10-ty-cobb-and-speaker-are-cleared
+    image: https://texashistory.unt.edu/ark:/67531/metapth1912522/m1/10/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912522/m1/10/
+    rights: Public domain (published 1927)
+    credit: Houston Post-Dispatch, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Ty Cobb and Speaker are cleared'', Houston Post-Dispatch, 28 January 1927, page 10'
+    date: '1927-01-28'
+    match: Landis cleared Cobb and Speaker
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 0.42
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012401:0646/full/pct:100/0/default.jpg
     date: '1927-01-24'
     paper: South Bend News-Times (South Bend, Ind.)
