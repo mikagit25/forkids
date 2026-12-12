@@ -1,0 +1,338 @@
+title: 'Lindbergh 1927: The Lone Flight from New York to Paris'
+intro_chapter: Paris, 21 May 1927
+subtitle: 'No radio, no parachute, no front window: thirty three and a half hours alone over the Atlantic, and the crowd of 150,000 waiting at Le Bourget'
+slug: lindbergh-1927
+language: en
+era:
+- 1919
+- 1930
+visual_context: Charles Lindbergh 1927 Spirit of St. Louis Roosevelt Field Le Bourget
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1927520
+  mood: hopeful
+thumbnail:
+  scene: paris
+  big: LINDBERGH
+  small: '1927'
+tags:
+- Charles Lindbergh
+- Lindbergh
+- Spirit of St. Louis
+- Lindbergh 1927
+- transatlantic flight
+- Orteig Prize
+- Le Bourget
+- Roosevelt Field
+- aviation history
+- '1927'
+- 100 years ago
+- Lucky Lindy
+- Nungesser and Coli
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: Charles Lindbergh; Spirit of St. Louis; Orteig Prize; Transatlantic flight of Alcock and Brown'
+scenes:
+- id: cold-open
+  narration: At ten past ten on a Saturday night in May 1927, a small silver plane appeared over Paris. A hundred and fifty thousand people were waiting for it in
+    the dark. Its pilot was twenty five years old. He had been awake for almost sixty hours, and he had flown alone, without a radio, across three thousand six hundred
+    miles of ocean. His name was Charles Lindbergh, and when he climbed out, the crowd carried him away on their shoulders.
+  speed: 1.0
+  candidates:
+  - Charles Lindbergh 1927
+  - Spirit of St. Louis Le Bourget
+  images:
+  - file: curid:161151213
+    match: a small silver plane appeared over Paris
+  - file: curid:162061899
+    match: A hundred and fifty thousand people
+  - file: curid:161151039
+    match: His name was Charles Lindbergh
+- id: prize
+  chapter: I. Twenty Five Thousand Dollars
+  narration: In May 1919, a French born hotel owner in New York, Raymond Orteig, offered a prize of twenty five thousand dollars to the first aviator who could fly
+    non stop between New York and Paris. A few weeks later, two British airmen, John Alcock and Arthur Brown, flew across the Atlantic from Newfoundland to Ireland,
+    and landed in a bog near Clifden. But New York to Paris was almost twice as far. For five years nobody even tried. In 1925 Orteig offered the prize again, and
+    this time the planes were ready. In September 1926, the French war hero Rene Fonck tried first, in a huge three engined Sikorsky. Overloaded with fuel, it crashed
+    on take off at Roosevelt Field on Long Island and burst into flames. Two of his crew were killed.
+  candidates:
+  - Raymond Orteig
+  - Alcock and Brown 1919
+  - Rene Fonck Sikorsky S-35
+  - Roosevelt Field 1926
+  images:
+  - file: curid:161481445
+    match: Raymond Orteig, offered a prize
+  - file: curid:157018365
+    match: the French war hero Rene Fonck tried first
+- id: rivals
+  chapter: II. The Race of 1927
+  narration: By the spring of 1927, the race was on. The polar explorer Richard Byrd had a big Fokker trimotor called America. Clarence Chamberlin and Bert Acosta
+    had a Bellanca called Columbia. In France, two famous war pilots, Charles Nungesser and Francois Coli, were preparing to fly the other way, from Paris to New
+    York. Then the accidents began. In April, Byrd's America crashed on a test flight and his pilot was injured. Two Navy airmen, Noel Davis and Stanton Wooster,
+    were killed testing their plane in Virginia. On the eighth of May, Nungesser and Coli took off from Paris in their white biplane, L'Oiseau Blanc. They were last
+    seen off the coast of Ireland. No trace of them was ever found.
+  candidates:
+  - Richard Byrd America Fokker 1927
+  - Clarence Chamberlin Columbia 1927
+  - Nungesser Coli Oiseau Blanc
+  - Noel Davis American Legion
+  images:
+  - file: curid:146403380
+    match: By the spring of 1927, the race was on
+- id: airmail
+  chapter: III. The Airmail Pilot
+  narration: And then there was a young airmail pilot from the Middle West whom almost nobody had heard of. Charles Lindbergh had grown up in Little Falls, Minnesota,
+    the son of a congressman. He left college to learn to fly, and spent his early twenties as a barnstormer, wing walking and parachuting at county fairs, under
+    the name Daredevil Lindbergh. He trained with the Army and graduated first in his class. Then he flew the mail between St. Louis and Chicago, in old war surplus
+    biplanes, at night and in bad weather. Twice he had to bail out by parachute. Lindbergh decided he would try for the Orteig prize, alone, in a plane with a single
+    engine. One engine meant less weight and more fuel. Flying alone meant no arguments. What kind of man would live where there is no danger, he said. I don't believe
+    in taking foolish chances. But nothing can be accomplished by not taking a chance at all.
+  candidates:
+  - Charles Lindbergh air mail pilot
+  - Lindbergh barnstorming 1923
+  - Curtiss JN-4 Jenny
+  - Robertson Aircraft St. Louis air mail
+  - Little Falls Minnesota Lindbergh
+  images:
+  - file: curid:7298455
+    match: And then there was a young airmail pilot
+  - file: curid:43192678
+    match: He left college to learn to fly
+  - file: curid:131585869
+    match: He trained with the Army
+  - file: curid:119469033
+    match: Then he flew the mail
+  - file: curid:146373471
+    match: Lindbergh decided he would try
+  - file: curid:146373492
+    match: What kind of man would live
+- id: plane
+  chapter: IV. Built in Sixty Days
+  narration: Businessmen in St. Louis backed him, with a bank loan of fifteen thousand dollars. Lindbergh added two thousand of his own savings. The big aircraft
+    companies would not sell him a plane unless they could choose the pilot. A small company in San Diego, Ryan Airlines, said it could build one in sixty days, for
+    ten thousand five hundred and eighty dollars. Its engineer, Donald Hall, designed it with Lindbergh, day by day. They named it the Spirit of St. Louis. It had
+    one Wright Whirlwind engine of two hundred and twenty three horsepower, built in New Jersey by a twenty four year old mechanic, Tom Rutledge, who was disappointed
+    to be assigned to an unknown flyer, and wings longer than usual to lift four hundred and fifty gallons of fuel. The main fuel tank sat in front of the pilot,
+    so there was no front window. To see ahead, Lindbergh had to look out of the side windows, or use a small periscope. He refused a radio and a parachute, to save
+    weight. He even trimmed the edges of his maps. On the tenth of May he flew from San Diego to St. Louis, and then on to New York, setting a new record for crossing
+    North America.
+  candidates:
+  - Spirit of St. Louis San Diego 1927
+  - Ryan Airlines factory 1927
+  - Donald Hall Ryan NYP
+  - Wright Whirlwind J-5
+  - Spirit of St. Louis cockpit
+  images:
+  - file: curid:154341087
+    match: A small company in San Diego
+  - file: curid:119469026
+    match: Its engineer, Donald Hall
+  - file: curid:119469023
+    match: They named it the Spirit of St. Louis
+  - file: curid:67805397
+    match: wings longer than usual
+  - file: curid:161317009
+    match: The main fuel tank sat in front of the pilot
+  - file: curid:161655918
+    match: or use a small periscope
+  - file: curid:66956236
+    match: He even trimmed the edges of his maps
+  - file: curid:67755069
+    match: On the tenth of May
+- id: takeoff
+  chapter: V. Roosevelt Field
+  narration: Then he waited for the weather. On the night of the nineteenth of May, with the weather over the Atlantic beginning to clear, he hardly slept. It rained
+    in the early morning of Friday the twentieth, as the Spirit of St. Louis was wheeled out onto the muddy runway at Roosevelt Field. With its full load it weighed
+    two and a half tons, a thousand pounds more than it had ever lifted. Men pushed at the wing struts to help it move. At seven fifty two it rolled down the field,
+    slowly gathering speed through the mud. It cleared the telephone wires at the end of the field by about twenty feet. A crowd of perhaps a thousand people watched
+    it go.
+  candidates:
+  - Lindbergh takeoff Roosevelt Field
+  - Roosevelt Field May 1927
+  - Spirit of St. Louis Curtiss Field
+  - Lindbergh May 20 1927
+  images:
+  - file: curid:146403328
+    match: Then he waited for the weather
+  - file: curid:146402975
+    match: was wheeled out onto the muddy runway
+  - file: curid:146644352
+    match: With its full load
+  - file: curid:146403383
+    match: Men pushed at the wing struts
+  - file: curid:25262069
+    match: At seven fifty two
+  - file: curid:146373522
+    match: It cleared the telephone wires
+- id: ocean
+  chapter: VI. Night over the Atlantic
+  narration: He flew up the coast of New England, over Nova Scotia and Newfoundland. At a quarter past seven that evening the people of St. John's saw him pass low
+    over the hills and head out to sea. Then came the night. Fog covered the ocean, and he climbed to ten thousand feet to stay above it. He flew into a towering
+    storm cloud, put his hand out of the window and felt the sting of ice. Ice was forming on the wings, and he turned back into clear air and found a way around.
+    By midnight he was halfway to Paris. The worst enemy was sleep. He had been awake for more than a day before he took off. His eyes kept closing. He came down
+    to ten feet above the waves to keep his mind clear. Before dawn on the second day, he began to hallucinate, and kept falling asleep for seconds at a time. The
+    plane itself, which was deliberately unstable, kept twisting and dipping, and every time it did, it woke him.
+  candidates:
+  - Newfoundland 1927 St. Johns
+  - Atlantic Ocean clouds aerial 1920s
+  - Spirit of St. Louis in flight
+  - fog over ocean
+  images:
+  - file: curid:161934847
+    match: He flew up the coast of New England
+  - file: curid:162728488
+    match: Then came the night
+  - file: curid:161151221
+    match: Ice was forming on the wings
+  - file: curid:161935223
+    match: The worst enemy was sleep
+  - file: curid:162050522
+    match: Before dawn on the second day
+- id: ireland
+  chapter: VII. Fishing Boats
+  narration: 'After about twenty seven hours, he saw porpoises in the water, and then a few small fishing boats. He circled low over them, but nobody came out on
+    deck. He saw only a face, watching from a porthole. Soon he saw a coast: Dingle Bay, in the south west of Ireland. He checked his chart. He was less than three
+    miles off course, and two and a half hours ahead of schedule. Suddenly wide awake, he flew on across the south of England, over the Channel, and reached the coast
+    of France at Cherbourg as the sun went down.'
+  candidates:
+  - Dingle Bay Ireland 1920s
+  - Irish coast fishing boats 1920s
+  - Cherbourg 1927
+  - English Channel 1927
+  images:
+  - file: curid:154614031
+    match: After about twenty seven hours
+  - file: curid:161851113
+    match: Soon he saw a coast
+  - file: curid:161194786
+    match: Suddenly wide awake
+- id: paris
+  chapter: VIII. Le Bourget
+  narration: He saw the lights of Paris and circled the Eiffel Tower. The airfield of Le Bourget was not on his map. He only knew that it was about seven miles north
+    east of the city. Ahead he saw a great area of lights, and thought it might be a factory. It was the headlights of the cars of tens of thousands of people, caught
+    in the biggest traffic jam in the history of Paris. At twenty two minutes past ten, French time, on Saturday the twenty first of May, the Spirit of St. Louis
+    landed. Lindbergh had been in the air for thirty three and a half hours. A crowd of about a hundred and fifty thousand broke through the barriers, pulled him
+    out of the cockpit, and carried him above their heads for nearly half an hour. Souvenir hunters began cutting pieces of fabric from his plane, until soldiers
+    with fixed bayonets surrounded it. French airmen rescued him and hid him in a dark room, where the American ambassador, Myron Herrick, found him. That night,
+    at the ambassador's residence, he slept for the first time in about sixty hours.
+  candidates:
+  - Lindbergh Le Bourget May 1927
+  - Le Bourget crowd 1927
+  - Myron Herrick Lindbergh
+  - Spirit of St. Louis Le Bourget hangar
+  - Paris 1927 Eiffel Tower
+  images:
+  - file: curid:160642322
+    match: He saw the lights of Paris
+  - file: curid:154699711
+    match: Ahead he saw a great area of lights
+  - file: curid:160338446
+    match: the biggest traffic jam
+  - file: curid:162089815
+    match: the Spirit of St. Louis landed
+  - file: curid:161238701
+    match: A crowd of about a hundred and fifty thousand
+  - file: curid:161227911
+    match: Souvenir hunters began cutting
+  - file: curid:161934837
+    match: until soldiers with fixed bayonets
+  - file: curid:154688435
+    match: French airmen rescued him
+  - file: curid:161250268
+    match: That night, at the ambassador's residence
+- id: fame
+  chapter: IX. Lucky Lindy
+  narration: 'The world went wild. The New York Times ran a headline across its whole front page: Lindbergh Does It. A song called Lucky Lindy was written and played
+    in Manhattan clubs that same night. In Paris the President of France pinned the Legion of Honour on his lapel. In Brussels the King of the Belgians received him.
+    In London a hundred thousand people stormed Croydon airfield, and his first words were: save my plane! King George the Fifth gave him the Air Force Cross. He
+    came home on a Navy cruiser, the Memphis. In Washington, President Coolidge gave him the first Distinguished Flying Cross. In New York, four million people watched
+    him ride up Broadway in a storm of ticker tape. In January 1928 he was the first Man of the Year on the cover of Time magazine, at twenty five, the youngest ever
+    until 2019.'
+  candidates:
+  - Lindbergh ticker tape parade New York 1927
+  - Lindbergh Washington June 1927 Coolidge
+  - Lindbergh Croydon 1927
+  - Lindbergh Brussels 1927
+  - Lucky Lindy sheet music
+  images:
+  - file: curid:9608572
+    match: The world went wild
+  - file: curid:161061037
+    match: In Paris the President of France
+  - file: curid:162728494
+    match: pinned the Legion of Honour
+  - file: curid:162096300
+    match: In Brussels the King
+  - file: curid:28237853
+    match: In London a hundred thousand people
+  - file: curid:146377400
+    match: save my plane
+  - file: curid:146403327
+    match: He came home on a Navy cruiser
+  - file: curid:146403350
+    match: In Washington, President Coolidge
+  - file: curid:67804736
+    match: the first Distinguished Flying Cross
+  - file: curid:155809147
+    match: In New York, four million people
+  - file: curid:131584545
+    match: In January 1928
+- id: others
+  chapter: X. The Others
+  narration: For the other teams, the prize was gone, but the race went on. Two weeks later, on the fourth of June, Clarence Chamberlin took off in the Columbia with
+    its owner, Charles Levine, as his passenger. They meant to fly to Berlin. After forty two hours they ran out of fuel and came down in a field at Eisleben in Germany,
+    sixty miles short. At the end of June, Richard Byrd and his crew set out for Paris in the America. After forty hours, much of it in fog, they could not find Le
+    Bourget, turned back to the coast, and landed in the sea at Ver sur Mer in Normandy. That spring and summer, about forty pilots tried long flights over the ocean.
+    Twenty one of them died. In August, seven people were lost in an air race from California to Hawaii. None of the others became famous the way Lindbergh did.
+  candidates:
+  - Clarence Chamberlin Columbia Germany 1927
+  - Byrd America Ver-sur-Mer 1927
+  - Dole Air Race 1927
+  images:
+  - file: curid:161952560
+    match: For the other teams, the prize was gone
+- id: boom
+  chapter: XI. The Lindbergh Boom
+  narration: That summer Lindbergh flew the Spirit of St. Louis to every one of the forty eight states, eighty two cities in three months, and spoke to millions of
+    people about the future of flying. His book, We, sold more than six hundred and fifty thousand copies in its first year. Within months, the number of letters
+    sent by air mail rose by half, applications for pilots' licences tripled, and investors who had ignored aviation began to pour money into new airlines. One woman
+    pilot later said that before Lindbergh, people thought flyers came from outer space. After him, everyone wanted to fly. In April 1928 he flew the Spirit of St.
+    Louis one last time, to Washington, and gave it to the Smithsonian Institution. It still hangs there today.
+  candidates:
+  - Lindbergh Guggenheim tour 1927
+  - Lindbergh We book 1927
+  - air mail 1928
+  - Spirit of St. Louis Smithsonian
+  images:
+  - file: curid:5133657
+    match: That summer Lindbergh flew
+  - file: curid:47212931
+    match: His book, We
+  - file: curid:86219798
+    match: One woman pilot later said
+  - file: curid:16360379
+    match: In April 1928
+- id: epilogue
+  chapter: XII. After the Flight
+  narration: His later life was far from simple. In 1932 his baby son was kidnapped and murdered, in a case that became known as the crime of the century. Before
+    the Second World War he became the best known voice of the movement to keep America out of the war, and his speeches, some of them openly antisemitic, damaged
+    his reputation for ever. But on those two days in May 1927, a young man alone in a small plane crossed an ocean, and the age of flying across it began.
+  candidates:
+  - Charles Lindbergh 1930s
+  - Lindbergh 1927 portrait
+  images:
+  - file: curid:112209186
+    match: His later life was far from simple
+  - file: curid:162616846
+    match: But on those two days in May 1927
+- id: closing
+  narration: If you enjoyed this flight through the archives, subscribe to Archive Tales.
+  candidates: []
+  images: []
