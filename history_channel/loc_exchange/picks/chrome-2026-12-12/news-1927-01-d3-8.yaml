@@ -1,0 +1,66 @@
+# Chrome 12.12 evening - news-1927-01-d3 europe (franc stabilised under Poincare, Jan 1927). Wikimedia Commons, Gallica press-agency photos (Agence Rol / Meurisse), Public domain. Commons is reachable by the server. Nothing usable found on Commons for the end of Allied military control in Germany (31 Jan) - Bundesarchiv images are CC BY-SA, excluded.
+items:
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:1-1-27, jour de l'an à l'Elysée, MM. Doumergue et Poincaré - btv1b53170534k.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1-1-27,_jour_de_l%27an_%C3%A0_l%27Elys%C3%A9e,_MM._Doumergue_et_Poincar%C3%A9_-_btv1b53170534k.jpg
+    size: 8589x6239
+    license: "Public domain"
+    note: "New Year reception at the Elysee 1 Jan 1927: President Doumergue and Prime Minister Poincare (Agence Rol) - weeks before the franc stabilisation"
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:Réception à l'Elysée le 1er Janvier 1927 - M. Poincaré et M. Doumergue - btv1b9026507b.jpg"
+    url: https://commons.wikimedia.org/wiki/File:R%C3%A9ception_%C3%A0_l%27Elys%C3%A9e_le_1er_Janvier_1927_-_M._Poincar%C3%A9_et_M._Doumergue_-_btv1b9026507b.jpg
+    size: 7000x5198
+    license: "Public domain"
+    note: "New Year reception 1 Jan 1927, Poincare and Doumergue (Agence Meurisse)"
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:7-2-27, Conseil d'Etat, M. Poincaré et son chef de cabinet (Henri) Grignon - btv1b53172959v.jpg"
+    url: https://commons.wikimedia.org/wiki/File:7-2-27,_Conseil_d%27Etat,_M._Poincar%C3%A9_et_son_chef_de_cabinet_(Henri)_Grignon_-_btv1b53172959v.jpg
+    size: 8505x6137
+    license: "Public domain"
+    note: "7 Feb 1927, Conseil d Etat: Poincare with his chef de cabinet Grignon (Agence Rol) - closest date to the scene"
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:Conseil national économique - Poincaré et son secrétaire - btv1b9055342m.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Conseil_national_%C3%A9conomique_-_Poincar%C3%A9_et_son_secr%C3%A9taire_-_btv1b9055342m.jpg
+    size: 7000x5257
+    license: "Public domain"
+    note: "Poincare at the Conseil national economique, 1927 (Meurisse)"
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:Ministère Poincaré, juillet 1926, MM. Doumergue au centre, Herriot et Painlevé derrière lui et Briand et Poincaré à sa d. - btv1b53166918t.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_Poincar%C3%A9,_juillet_1926,_MM._Doumergue_au_centre,_Herriot_et_Painlev%C3%A9_derri%C3%A8re_lui_et_Briand_et_Poincar%C3%A9_%C3%A0_sa_d._-_btv1b53166918t.jpg
+    size: 8495x6137
+    license: "Public domain"
+    note: "The Poincare National Union cabinet, July 1926 - the government that rescued the franc (Rol); Herriot, Painleve visible"
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:Le nouveau ministère Poincaré - btv1b9025713f.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Le_nouveau_minist%C3%A8re_Poincar%C3%A9_-_btv1b9025713f.jpg
+    size: 7000x5116
+    license: "Public domain"
+    note: "Le nouveau ministere Poincare, July 1926 (Meurisse)"
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:Elysée - Conseil des Ministres - sortie de M. Poincaré - btv1b90257084.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Elys%C3%A9e_-_Conseil_des_Ministres_-_sortie_de_M._Poincar%C3%A9_-_btv1b90257084.jpg
+    size: 5050x7000
+    license: "Public domain"
+    note: "Poincare leaving a Council of Ministers at the Elysee, 1926 (Meurisse) - portrait format"
+  - scene: europe
+    kind: photo
+    source: commons
+    title: "File:12-11-26, rentrée des Chambres, discours de Poincaré - btv1b531697450.jpg"
+    url: https://commons.wikimedia.org/wiki/File:12-11-26,_rentr%C3%A9e_des_Chambres,_discours_de_Poincar%C3%A9_-_btv1b531697450.jpg
+    size: 5939x4403
+    license: "Public domain"
+    note: "12 Nov 1926, Poincare speech at the reopening of the Chambres (Rol) - chamber interior"
