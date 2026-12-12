@@ -1,0 +1,488 @@
+# Chrome 12.12 evening - EASTLAND 1915 (maritime series #1). Wikimedia Commons (server can reach it). PD unless noted; modern photos CC BY 2.0 (attribution needed). Provisional scenes: ship, capsized, rescue (graphic), newspapers (full Chicago Tribune pages 25-28 Jul 1915, ~6300x8000 - crop headlines/photos; avoid crops showing bodies), aftermath (Tribune cartoons/diagram/evidence letter/mourners), today (memorials). Excluded: Reid Murdoch building/Chicago views, .webm films (server may want the 2 PD films: Eastland Disaster in Chicago, footage of rescue works 24 Jul 1915 / salvage 14 Aug 1915 - 1280x720).
+items:
+  - scene: ship
+    kind: photo
+    source: commons
+    title: "File:Photograph of The Eastland (upright) at port. - NARA - 281840.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_The_Eastland_(upright)_at_port._-_NARA_-_281840.jpg
+    size: 2396x3000
+    license: "Public domain"
+    date: "circa 1915"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Photograph of The Eastland (upside down) on Chicago River, Chicago. - NARA - 281841.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_The_Eastland_(upside_down)_on_Chicago_River,_Chicago._-_NARA_-_281841.jpg
+    size: 3000x2402
+    license: "Public domain"
+    date: "circa 24 J"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Eastland Postcard - Police recover bodies from between decks.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_Postcard_-_Police_recover_bodies_from_between_decks.png
+    size: 3244x1982
+    license: "Public domain"
+    date: "2013-02-14"
+    note: "graphic"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Eastland Postcard - Recovering bodies from the hull of the ill-fated Eastland.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_Postcard_-_Recovering_bodies_from_the_hull_of_the_ill-fated_Eastland.png
+    size: 3220x2033
+    license: "Public domain"
+    date: "2013-02-14"
+    note: "graphic"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland Postcard - View of Eastland taken from south side of river shortly after accident.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_Postcard_-_View_of_Eastland_taken_from_south_side_of_river_shortly_after_accident.png
+    size: 3164x1983
+    license: "Public domain"
+    date: "2013-02-14"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland Postcard - View of Eastland taken from Fire Tug in river.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_Postcard_-_View_of_Eastland_taken_from_Fire_Tug_in_river.png
+    size: 3163x2005
+    license: "Public domain"
+    date: "2013-02-14"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:SS Eastland victim on a stretcher.jpg"
+    url: https://commons.wikimedia.org/wiki/File:SS_Eastland_victim_on_a_stretcher.jpg
+    size: 1024x744
+    license: "Public domain"
+    date: "2013-12-07"
+    note: "graphic"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:SS Eastland overturned.jpg"
+    url: https://commons.wikimedia.org/wiki/File:SS_Eastland_overturned.jpg
+    size: 1024x742
+    license: "Public domain"
+    date: "2013-12-07"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:SS Eastland victim reviving.jpg"
+    url: https://commons.wikimedia.org/wiki/File:SS_Eastland_victim_reviving.jpg
+    size: 746x1024
+    license: "Public domain"
+    date: "2013-12-07"
+    note: "graphic"
+  - scene: ship
+    kind: photo
+    source: commons
+    title: "File:S.S. Eastland c.1911.jpg"
+    url: https://commons.wikimedia.org/wiki/File:S.S._Eastland_c.1911.jpg
+    size: 6987x4469
+    license: "Public domain"
+    date: "1911"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Capsizing of the SS Eastland, as witnessed by Satterfield.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Capsizing_of_the_SS_Eastland,_as_witnessed_by_Satterfield.jpg
+    size: 3640x1800
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: today
+    kind: photo
+    source: commons
+    title: "File:Coast Guard participates in SS Eastland memorial in Chicago 130724-G-ZZ999-001.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Coast_Guard_participates_in_SS_Eastland_memorial_in_Chicago_130724-G-ZZ999-001.jpg
+    size: 3888x2592
+    license: "Public domain"
+    date: "Taken on 2"
+  - scene: today
+    kind: photo
+    source: commons
+    title: "File:Coast Guard participates in SS Eastland memorial in Chicago 130724-G-ZZ999-002.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Coast_Guard_participates_in_SS_Eastland_memorial_in_Chicago_130724-G-ZZ999-002.jpg
+    size: 3888x2592
+    license: "Public domain"
+    date: "Taken on 2"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Reviving EASTLAND victim LCCN2014699554.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Reviving_EASTLAND_victim_LCCN2014699554.jpg
+    size: 4153x5697
+    license: "Public domain"
+    date: "1910"
+    note: "graphic"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:EASTLAND victim on stretcher LCCN2014699555.jpg"
+    url: https://commons.wikimedia.org/wiki/File:EASTLAND_victim_on_stretcher_LCCN2014699555.jpg
+    size: 5704x4147
+    license: "Public domain"
+    date: "1910"
+    note: "graphic"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:EASTLAND disaster; excurion boat overturned in Chicago River with passengers standing on upturned port side; many small boats assisting in rescue operations while crowds watch from shore closeby. LCCN2017658559.jpg"
+    url: https://commons.wikimedia.org/wiki/File:EASTLAND_disaster;_excurion_boat_overturned_in_Chicago_River_with_passengers_standing_on_upturned_port_side;_many_small_boats_assisting_in_rescue_operations_while_crowds_watch_from_shore_closeby._LCCN2017658559.jpg
+    size: 1536x1116
+    license: "Public domain"
+    date: "1915"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland 1 other side.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_1_other_side.png
+    size: 2117x1324
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland 3.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_3.png
+    size: 2117x1324
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland 5.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_5.png
+    size: 2112x1348
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland 4 other side.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_4_other_side.png
+    size: 2159x1365
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland 5 other side.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_5_other_side.png
+    size: 2112x1348
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: today
+    kind: photo
+    source: commons
+    title: "File:Eastland disaster (20211636441).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_disaster_(20211636441).jpg
+    size: 4608x3456
+    license: "CC BY 2.0"
+    date: "2015-07-31"
+  - scene: aftermath
+    kind: photo
+    source: commons
+    title: "File:Advertisement run in Chicago Tribune on July 28, 1915 (days after Eastland Disaster) by Chicago, Duluth & Georgian Bay Transit Co. touting stability and balance of their boats.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Advertisement_run_in_Chicago_Tribune_on_July_28,_1915_(days_after_Eastland_Disaster)_by_Chicago,_Duluth_%26_Georgian_Bay_Transit_Co._touting_stability_and_balance_of_their_boats.jpg
+    size: 2318x2706
+    license: "Public domain"
+    date: "1915-07-28"
+  - scene: aftermath
+    kind: photo
+    source: commons
+    title: "File:Russian Dancer at Tribune Eastland Benefit on Friday (from Chicago Tribune July 28, 1915) about Anna Pavlova.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Russian_Dancer_at_%22Tribune%22_Eastland_Benefit_on_Friday_(from_Chicago_Tribune_July_28,_1915)_about_Anna_Pavlova.jpg
+    size: 1538x3484
+    license: "Public domain"
+    date: "1915-07-28"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland disaster photograph from the Chicago Tribune (1).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_disaster_photograph_from_the_Chicago_Tribune_(1).jpg
+    size: 2835x3300
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland disaster through the eyes of Frank King.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_disaster_through_the_eyes_of_Frank_King.jpg
+    size: 3824x2337
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:How Eastland Violated U.S. Rule diagram in Chicago Tribune Jul 25 1915 page 11.jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22How_Eastland_Violated_U.S._Rule%22_diagram_in_Chicago_Tribune_Jul_25_1915_page_11.jpg
+    size: 1578x2558
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: aftermath
+    kind: photo
+    source: commons
+    title: "File:Here Is The Evidence! (Chicago Tribune Jul 26, 1915 reprint of a 1913 letter by engineer to government inspectors regarding The Eastland).jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22Here_Is_The_Evidence!%22_(Chicago_Tribune_Jul_26,_1915_reprint_of_a_1913_letter_by_engineer_to_government_inspectors_regarding_The_Eastland).jpg
+    size: 1585x1977
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: aftermath
+    kind: photo
+    source: commons
+    title: "File:Chicago Tribune photographs of Eastland disaster mourners.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_photographs_of_Eastland_disaster_mourners.jpg
+    size: 6056x2538
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Amazing Photograph of Eastland Disaster (Chicago Tribune Jul 25 1915 page 3).jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22Amazing_Photograph_of_Eastland_Disaster%22_(Chicago_Tribune_Jul_25_1915_page_3).jpg
+    size: 6115x4300
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: today
+    kind: photo
+    source: commons
+    title: "File:Eastland disaster (7101354649).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_disaster_(7101354649).jpg
+    size: 2592x1944
+    license: "CC BY 2.0"
+    date: "2012-04-21"
+  - scene: today
+    kind: photo
+    source: commons
+    title: "File:Eastland disaster (7847883096).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_disaster_(7847883096).jpg
+    size: 4608x3456
+    license: "CC BY 2.0"
+    date: "2012-08-23"
+  - scene: today
+    kind: photo
+    source: commons
+    title: "File:Site of Eastland disaster (6827921148).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Site_of_Eastland_disaster_(6827921148).jpg
+    size: 2592x1944
+    license: "CC BY 2.0"
+    date: "2012-03-10"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Helen Repa Eastland Disaster photo.png"
+    url: https://commons.wikimedia.org/wiki/File:Helen_Repa_Eastland_Disaster_photo.png
+    size: 1786x920
+    license: "Public domain"
+    date: "4 August 1"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland 4.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_4.png
+    size: 2159x1365
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: capsized
+    kind: photo
+    source: commons
+    title: "File:Eastland 2.png"
+    url: https://commons.wikimedia.org/wiki/File:Eastland_2.png
+    size: 2117x1324
+    license: "Public domain"
+    date: "1915-07-24"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 28 1915.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_28_1915.jpg
+    size: 6305x8073
+    license: "Public domain"
+    date: "1915-07-28"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 1.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_1.jpg
+    size: 6412x8071
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_2.jpg
+    size: 6348x8048
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 3.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_3.jpg
+    size: 6339x8106
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 4.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_4.jpg
+    size: 6369x8048
+    license: "Public domain"
+    date: "1915-07-15"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 5.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_5.jpg
+    size: 6406x8004
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 6.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_6.jpg
+    size: 6364x8156
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 7.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_7.jpg
+    size: 6394x8076
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 8.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_8.jpg
+    size: 6359x8070
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 9.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_9.jpg
+    size: 6298x8073
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 11.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_11.jpg
+    size: 6328x7984
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 12.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_12.jpg
+    size: 6358x8086
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 25 1915 page 13.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_13.jpg
+    size: 6338x8037
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Safety Last Chicago Tribune Jul 25 1915 page 13.jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22Safety_Last%22_Chicago_Tribune_Jul_25_1915_page_13.jpg
+    size: 2283x2555
+    license: "Public domain"
+    date: "1915-07-25"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 26 1915 page 1.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_1.jpg
+    size: 6394x8071
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 26 1915 page 2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_2.jpg
+    size: 6306x8079
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 26 1915 page 3.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_3.jpg
+    size: 6323x8127
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 26 1915 page 4.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_4.jpg
+    size: 6328x8145
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Mon Jul 26 1915 page 5.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Mon_Jul_26_1915_page_5.jpg
+    size: 6324x8150
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 26 1915 page 6.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_6.jpg
+    size: 6356x8133
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 26 1915 page 7.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_7.jpg
+    size: 6302x8136
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: newspapers
+    kind: newspaper
+    source: commons
+    title: "File:Chicago Tribune Jul 26 1915 page 8.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_8.jpg
+    size: 6329x8059
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: aftermath
+    kind: photo
+    source: commons
+    title: "File:Times Haven't Changed Much (cartoon originated in the Philadelphia Evening Ledger, July 1915).jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22Times_Haven%27t_Changed_Much%22_(cartoon_originated_in_the_Philadelphia_Evening_Ledger,_July_1915).jpg
+    size: 1484x1334
+    license: "Public domain"
+    date: "1915-07-26"
+  - scene: today
+    kind: photo
+    source: commons
+    title: "File:Chicago 20040701 24 Eastland Commorative Sign, Wacker Dr. @ Clark St. (8186080641).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago_20040701_24_Eastland_Commorative_Sign,_Wacker_Dr._@_Clark_St._(8186080641).jpg
+    size: 1920x2560
+    license: "CC BY 2.0"
+    date: "2004-07-01"
