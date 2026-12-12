@@ -115,8 +115,11 @@ scenes:
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
     rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
     credit: U.S. Navy / Naval History and Heritage Command
-    title: USS Indianapolis with President Roosevelt aboard, naval review, 1934
+    title: USS Indianapolis with President Roosevelt aboard (left foreground), with USS Pennsylvania
+    match: She carried him in 1933
+  - file: curid:3874481
     match: again for a naval review in 1934
+    title: President Roosevelt and guests under the big guns, naval review, 31 May 1934
   - file: web:navy:navy-nh-70929-indianapolis-president-franklin-d-roosevelt-near-the-
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -126,13 +129,16 @@ scenes:
     match: on a goodwill cruise to South America
   - file: curid:17095876
     match: to Rio de Janeiro, Buenos Aires and Montevideo
+  - file: curid:17095888
+    match: Sailors lined her decks
+    title: President Roosevelt aboard USS Indianapolis at Trinidad, 11 December 1936 (NARA)
   - file: web:navy:navy-nh-68047-indianapolis-nh-68047-south-american-cruise-franklin-
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
     rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
     credit: U.S. Navy / Naval History and Heritage Command
     title: Sailors line the deck as President Roosevelt comes aboard, South American cruise, 1936
-    match: Sailors lined her decks
+    match: as the President came aboard
   - file: curid:15824221
     match: When the Japanese attacked Pearl Harbor
 - id: war
