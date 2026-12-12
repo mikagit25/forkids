@@ -51,12 +51,14 @@ scenes:
   - USS Indianapolis CA-35
   - USS Indianapolis 1945
   images:
+  - file: curid:19918841
   - file: web:navy:navy-19-n-86911-indianapolis-final-overhaul-mare-island-10-july-1945
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
     rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis off Mare Island after her final overhaul, 10 July 1945
+    match: raced across the Pacific with a secret cargo
   - file: web:navy:navy-nh-73655-indianapolis-preparing-to-leave-tinian-after-deliveri
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -90,6 +92,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis at high speed on her trials, 1932
     match: The Indianapolis was a heavy cruiser
+  - file: curid:695024
+    match: commissioned in November 1932
   - file: web:navy:navy-nh-903-indianapolis-from-a-painting-no-8-by-lieutenant-arthu
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -97,6 +101,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: '''Thirty Knots'', USS Indianapolis, painting by Lieutenant Arthur Beaumont'
     match: with nine eight inch guns
+  - file: curid:15937498
+    match: two tall, raked funnels
   - file: web:navy:navy-nh-678-indianapolis-under-the-skyline-uss-indianapolis-ca-35
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -118,6 +124,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: President Roosevelt near No. 2 turret, South American cruise, 1936
     match: on a goodwill cruise to South America
+  - file: curid:17095876
+    match: to Rio de Janeiro, Buenos Aires and Montevideo
   - file: web:navy:navy-nh-68047-indianapolis-nh-68047-south-american-cruise-franklin-
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -125,6 +133,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: Sailors line the deck as President Roosevelt comes aboard, South American cruise, 1936
     match: Sailors lined her decks
+  - file: curid:15824221
+    match: When the Japanese attacked Pearl Harbor
 - id: war
   chapter: II. Flagship of the Fifth Fleet
   narration: 'Through the war in the Pacific she fought almost everywhere: off New Guinea, in the cold and fog of the Aleutian Islands off Alaska, and across the
@@ -189,6 +199,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis under fire from Japanese shore batteries off Saipan, June 1944
     match: She shelled the beaches of Saipan
+  - file: curid:32236606
+    match: fought through the Battle
   - file: web:navy:navy-nh-53231-indianapolis-in-a-pacific-harbor-circa-may-october-19
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -203,6 +215,10 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: Admirals Spruance, Mitscher, Nimitz and Lee on board USS Indianapolis
     match: In February 1945 she was with the carriers
+  - file: curid:32236639
+    match: then off Iwo Jima
+  - file: curid:32236621
+    match: a Japanese fighter dived out of the morning twilight
   - file: web:navy:navy-19-n-76906-indianapolis-off-the-mare-island-navy-yard-9-dec-1944
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -326,6 +342,8 @@ scenes:
   - Peleliu 1945 hospital
   - USS Indianapolis survivors 1945
   images:
+  - file: curid:96623091
+    match: Of about nine hundred men
   - file: web:navy:navy-80-g-490322-indianapolis-survivors-en-route-to-hospital-aug-1945
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -333,6 +351,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis survivors on the way to hospital, Peleliu, August 1945
     match: three hundred and sixteen were alive
+  - file: curid:96924750
+    match: Two of the rescued men died later in August
 - id: blame
   chapter: IX. The Captain
   narration: 'In November 1945, Captain McVay was court martialled, for failing to zigzag. He was the only captain of the hundreds of American ships lost in combat
