@@ -1,0 +1,24 @@
+# Chrome 12.12 - news-1927-01-d3 baseball: South Bend News-Times Monday 24 Jan 1927 front page, LoC/NDNP public domain. Scan 6120x7983.
+items:
+  - scene: baseball
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-24"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-24/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012401:0646/full/pct:100/0/default.jpg
+    scan_size: 6120x7983
+    crop_pct: [0,7.5,100,9]
+    crop: [0, 599, 6120, 1317]
+    note: "Front page banner LEAGUE HEADS REPUDIATE BAN JOHNSON (Monday 24 Jan 1927) with the column heads below."
+  - scene: baseball
+    kind: newspaper
+    source: loc
+    paper: South Bend News-Times (South Bend, Ind.)
+    date: "1927-01-24"
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-24/ed-1/?sp=1
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012401:0646/full/pct:100/0/default.jpg
+    scan_size: 6120x7983
+    crop_pct: [85.5,14.5,12,34]
+    crop: [5233, 1158, 5967, 3872]
+    note: "Front page column SICK LEAVE IS PRESCRIBED FOR BOSS OF CIRCUIT - the American League club owners put Ban Johnson on leave (column text not checked in detail)."
