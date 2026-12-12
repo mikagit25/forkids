@@ -71,6 +71,19 @@ scenes:
     - 0.85
   - file: curid:182676439
     match: climbed out, unarmed
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-22a
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n22.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n22/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: The interior of an officer's dug-out at the front (drawing), The Illustrated London News, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.02
+    - 0.17
+    - 0.38
+    - 0.37
+    match: A voice called out in English
   - file: curid:39780945
     match: buried their dead
 - id: war
@@ -318,7 +331,116 @@ scenes:
   - British German soldiers fraternising 1914
   - no man's land 1914
   - frozen trench winter 1914
-  images: []
+  images:
+  - file: web:ia:bulletsandbillet00bairuoft-222
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n222.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n222/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''Taken at St. Yvon, Xmas Day, 1914'': Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.05
+    - 0.04
+    - 0.95
+    - 0.95
+    match: Christmas morning was perfect
+  - file: curid:39780824
+    match: the ground hard and white
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-21b
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n21.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n21/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: Trench life in the snow, drawing, The Illustrated London News, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.15
+    - 0.44
+    - 0.56
+    - 0.79
+    match: the kind that artists paint on Christmas cards
+  - file: web:ia:bulletsandbillet00bairuoft-169
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n169.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n169/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''The sentry'', drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: He found himself wishing
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-22c
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n22.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n22/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: British soldiers in a trench, winter 1914, The Illustrated London News, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.05
+    - 0.44
+    - 0.42
+    - 0.79
+    match: heads began to bob up
+  - file: web:ia:TWI1915pt1-77
+    image: https://archive.org/download/TWI1915pt1/page/n77.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n77/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: '''Pictorial proof of the Christmas Day truce, showing Briton and German, friends'', The War Illustrated, 16 January 1915'
+    date: '1915-01-16'
+    crop:
+    - 0.15
+    - 0.405
+    - 0.6
+    - 0.62
+    match: There was not an atom of hate
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-18
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n18.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n18/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Peace and goodwill: officers and men from the German and British trenches meet, and a German officer photographs a group of foes and friends (drawing
+      by A. C. Michael), The Illustrated London News, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.0
+    - 0.15
+    - 0.9
+    - 0.86
+    match: the interval between the rounds
+  - file: web:ia:bulletsandbillet00bairuoft-150
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n150.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n150/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''A memory of Christmas, 1914: Look at this bloke''s buttons, ''Arry'', drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.95
+    match: the buttons on a German lieutenant's coat
+  - file: curid:39781093
+    match: Then one of the Germans ran back
+  - file: web:ia:bulletsandbillet00bairuoft-133
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n133.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n133/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''Shut that blinkin'' door'', drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: one of his machine gunners
 - id: hulse
   chapter: V. Auld Lang Syne in No Man's Land
   narration: 'Further south, Captain Sir Edward Hulse of the Scots Guards, twenty five years old, wrote to his mother three days later. Words fail me completely,
@@ -341,7 +463,125 @@ scenes:
   - German soldiers 1914 Saxon
   - Flanders winter 1914
   - Auld Lang Syne
-  images: []
+  images:
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-22b
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n22.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n22/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: Trench life in the firing lines, drawing, The Illustrated London News, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.42
+    - 0.17
+    - 0.86
+    - 0.39
+    match: Further south, Captain Sir Edward Hulse
+  - file: web:ia:letterswrittenfr00hulsrich-9
+    image: https://archive.org/download/letterswrittenfr00hulsrich/page/n9.jpg
+    page_url: https://archive.org/details/letterswrittenfr00hulsrich/page/n9/mode/1up
+    rights: Public domain (published 1916)
+    credit: Sir Edward Hulse, Letters Written from the English Front in France (1916), via Internet Archive
+    title: Captain Sir Edward Hulse, Scots Guards, frontispiece of his Letters (1916)
+    date: '1916'
+    crop:
+    - 0.18
+    - 0.14
+    - 0.82
+    - 0.8
+    match: Words fail me completely
+  - file: curid:39781202
+    match: At half past eight on Christmas morning
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-21a
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n21.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n21/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: A home in a German trench, from a German sketch, The Illustrated London News, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.15
+    - 0.17
+    - 0.59
+    - 0.39
+    match: Their spokesman said
+  - file: curid:181493561
+    match: a three and a half horsepower motorbike
+  - file: curid:39780870
+    match: When Hulse came back
+  - file: web:ia:TWI1915pt1-40b
+    image: https://archive.org/download/TWI1915pt1/page/n40.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n40/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: Slav and Teuton fraternise in Galicia, The War Illustrated, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.38
+    - 0.37
+    - 0.92
+    - 0.565
+    match: Between the lines stood a crowd
+  - file: web:ia:TWI1915pt1-40c
+    image: https://archive.org/download/TWI1915pt1/page/n40.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n40/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: 'Slav and Teuton fraternise in Galicia: Austrian and Russian soldiers, The War Illustrated, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.08
+    - 0.66
+    - 0.93
+    - 0.9
+    match: Every sort of souvenir was exchanged
+  - file: curid:37600928
+    match: ended up with Auld Lang Syne
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-15
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n15/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''La belle alliance'' in the trenches: a Christmas toast to King George, The Illustrated London News, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.16
+    - 0.12
+    - 1.0
+    - 0.85
+    match: It was absolutely astounding
+  - file: curid:53213427
+    match: the silence seemed extraordinary
+  - file: curid:53211097
+    match: Birds appeared from everywhere
+  - file: curid:53213448
+    match: Then a hare started up
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-16
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n16.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n16/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: A Christmas toast in the trenches (right half of the drawing), The Illustrated London News, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.0
+    - 0.12
+    - 0.8
+    - 0.85
+    match: Then everyone went back for Christmas dinner
+  - file: web:ia:sim_illustrated-london-news_1914-12-19_145_3948-3
+    image: https://archive.org/download/sim_illustrated-london-news_1914-12-19_145_3948/page/n3.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1914-12-19_145_3948/page/n3/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Decorated by their sovereign at the front: King George V''s visit to the army, December 1914, The Illustrated London News, 19 December 1914'
+    date: '1914-12-19'
+    crop:
+    - 0.12
+    - 0.15
+    - 1.0
+    - 0.85
+    match: a Christmas card from the King and Queen
 - id: burial
   chapter: VI. Les Braves
   narration: 'Not every meeting that day was cheerful. To Hulse''s left, the lines were only eighty five to a hundred yards apart, over ground where his battalion
@@ -360,7 +600,123 @@ scenes:
   - war graves 1914 Flanders
   - British soldiers graves 1914
   - Kings Shropshire Light Infantry 1914
-  images: []
+  images:
+  - file: web:ia:TWI1915pt1-47a
+    image: https://archive.org/download/TWI1915pt1/page/n47.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n47/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: Snapshots from within the enemy's firing-line, The War Illustrated, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.15
+    - 0.13
+    - 0.55
+    - 0.34
+    match: Not every meeting that day was cheerful
+  - file: web:ia:sim_illustrated-london-news_1915-01-02_146_3950-6
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-02_146_3950/page/n6.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-02_146_3950/page/n6/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: Dawn after a night attack on German trenches (drawing by Frederic Villiers, 1914), The Illustrated London News, 2 January 1915
+    date: '1915-01-02'
+    crop:
+    - 0.0
+    - 0.15
+    - 0.9
+    - 0.84
+    match: where his battalion had attacked a week earlier
+  - file: curid:53213577
+    match: The dead of that attack
+  - file: curid:53213474
+    match: Twenty nine men were buried there
+  - file: curid:53210972
+    match: Loder collected their pay books
+  - file: curid:67279245
+    match: Les braves, c'est bien dommage
+  - file: curid:39562907
+    match: the truce was used the same way
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-21d
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n21.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n21/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''Peace on earth, goodwill to men'': midnight mass in a French trench on Christmas Eve, The Illustrated London News, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.59
+    - 0.44
+    - 0.98
+    - 0.79
+    match: held burial services together
+  - file: web:ia:bulletsandbillet00bairuoft-114
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n114.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n114/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''Chuck us the biscuits, Bill. The fire wants mendin'''', drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: Captain Robert Miles
+  - file: web:ia:bulletsandbillet00bairuoft-186
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n186.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n186/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: A Messines memory, drawing by Bruce Bairnsfather, Bullets & Billets (1916)
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: a bitter cold night with white frost
+  - file: web:ia:sim_illustrated-london-news_1915-01-02_146_3950-12
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-02_146_3950/page/n12.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-02_146_3950/page/n12/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Hot food for the wounded: a motor field-kitchen in the snow (drawing), The Illustrated London News, 2 January 1915'
+    date: '1915-01-02'
+    crop:
+    - 0.1
+    - 0.12
+    - 0.95
+    - 0.86
+    match: swapped cigarettes and lies
+  - file: web:ia:sim_illustrated-london-news_1914-12-26_145_3949-21
+    image: https://archive.org/download/sim_illustrated-london-news_1914-12-26_145_3949/page/n21.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1914-12-26_145_3949/page/n21/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: Driving the Germans eastward from Ypres in rain and mist (drawing), The Illustrated London News, 26 December 1914
+    date: '1914-12-26'
+    crop:
+    - 0.12
+    - 0.14
+    - 1.0
+    - 0.84
+    match: the firing going on as cheerfully as ever
+  - file: curid:155509136
+    match: distinctly bored with the war
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-22d
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n22.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n22/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: Trench life in the firing lines, winter 1914, The Illustrated London News, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.45
+    - 0.44
+    - 0.84
+    - 0.79
+    match: Captain Miles was killed
 - id: football
   chapter: VII. The Football Match
   narration: The most famous story of the truce is the football match. It appeared early. On the first of January 1915, The Times printed a letter from a doctor with
@@ -376,7 +732,45 @@ scenes:
   - soldiers playing football World War I
   - Argyll and Sutherland Highlanders 1914
   - Saxon infantry 1914
-  images: []
+  images:
+  - file: curid:134323062
+    match: The most famous story of the truce
+  - file: curid:4527445
+    match: Kurt Zehmisch
+  - file: curid:113828182
+    match: Saxon regiment
+  - file: web:ia:TWI1915pt1-102a
+    image: https://archive.org/download/TWI1915pt1/page/n102.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n102/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: Musical interludes amid the clash of arms, The War Illustrated, 23 January 1915
+    date: '1915-01-23'
+    crop:
+    - 0.1
+    - 0.13
+    - 0.92
+    - 0.3
+    match: a lively game ensued
+  - file: curid:32001908
+    match: Argyll and Sutherland Highlanders
+  - file: curid:32078383
+    match: Historians have argued about it
+  - file: curid:53213024
+    match: shell torn ground
+  - file: web:ia:TWI1915pt1-70c
+    image: https://archive.org/download/TWI1915pt1/page/n70.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n70/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: A Scottish regiment on the march in Flanders, The War Illustrated, 16 January 1915
+    date: '1915-01-16'
+    crop:
+    - 0.1
+    - 0.62
+    - 0.92
+    - 0.84
+    match: kick abouts with whatever could be kicked
 - id: news
   chapter: VIII. The Papers Find Out
   narration: 'At home, the letters began to arrive. Henry Williamson, a nineteen year old private in the London Rifle Brigade, wrote to his mother on Boxing Day.
@@ -395,7 +789,109 @@ scenes:
   - London Rifle Brigade 1914
   - letters from the front 1914
   - London 1915 newspaper seller
-  images: []
+  images:
+  - file: curid:51291031
+    match: At home, the letters began to arrive
+  - file: curid:158354406
+    match: Henry Williamson
+  - file: curid:65722932
+    match: In my mouth is a pipe
+  - file: web:ia:TWI1915pt1-47b
+    image: https://archive.org/download/TWI1915pt1/page/n47.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n47/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: 'Snapshots from within the enemy''s firing-line: German soldiers, The War Illustrated, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.56
+    - 0.13
+    - 0.92
+    - 0.34
+    match: From a German soldier
+  - file: web:ia:TWI1915pt1-58
+    image: https://archive.org/download/TWI1915pt1/page/n58.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n58/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: 'Cover: ''A quiet day in the trenches'', The War Illustrated, 16 January 1915'
+    date: '1915-01-16'
+    crop:
+    - 0.1
+    - 0.16
+    - 0.92
+    - 0.95
+    match: Marvellous, isn't it
+  - file: web:ia:TWI1915pt1-40a
+    image: https://archive.org/download/TWI1915pt1/page/n40.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n40/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: '''Slav and Teuton fight and fraternise in Galicia'', The War Illustrated, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.05
+    - 0.03
+    - 0.95
+    - 0.35
+    match: For a week the newspapers printed nothing
+  - file: web:ia:TWI1915pt1-77p
+    image: https://archive.org/download/TWI1915pt1/page/n77.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n77/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: '''The War by Land'', with the photograph of the Christmas Day truce, The War Illustrated, 16 January 1915'
+    date: '1915-01-16'
+    crop:
+    - 0.02
+    - 0.02
+    - 0.98
+    - 0.66
+    match: page after page of soldiers' letters
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-17
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n17.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n17/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'British and German soldiers arm-in-arm and exchanging headgear: a Christmas truce between opposing trenches (drawing by A. C. Michael), The Illustrated
+      London News, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.14
+    - 0.15
+    - 1.0
+    - 0.86
+    match: this full page drawing
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-17h
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n17.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n17/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Headline: ''British and German soldiers arm-in-arm and exchanging headgear'', The Illustrated London News, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.1
+    - 0.08
+    - 1.0
+    - 0.14
+    match: A Christmas truce between opposing trenches
+  - file: web:ia:TWI1915pt1-47c
+    image: https://archive.org/download/TWI1915pt1/page/n47.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n47/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: German soldiers in a dug-out, The War Illustrated, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.15
+    - 0.34
+    - 0.4
+    - 0.66
+    match: The Mirror regretted
+  - file: curid:195703364
+    match: In France the papers were made
+  - file: curid:127926532
+    match: a German army order
 - id: end
   chapter: IX. Back to Business
   narration: In most places the truce ended on Christmas night. In some it went on through Boxing Day, and here and there until the New Year. On Boxing Day, Captain
@@ -413,7 +909,99 @@ scenes:
   - barbed wire 1915 trench
   - Western Front 1915 trench
   - Christmas 1915 trenches
-  images: []
+  images:
+  - file: web:ia:TWI1915pt1-70a
+    image: https://archive.org/download/TWI1915pt1/page/n70.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n70/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: British-Belgian activities in France and Flanders, The War Illustrated, 16 January 1915
+    date: '1915-01-16'
+    crop:
+    - 0.1
+    - 0.135
+    - 0.92
+    - 0.32
+    match: In most places the truce ended
+  - file: web:ia:TWI1915pt1-47d
+    image: https://archive.org/download/TWI1915pt1/page/n47.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n47/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: German soldiers in their trench, The War Illustrated, 9 January 1915
+    date: '1915-01-09'
+    crop:
+    - 0.42
+    - 0.37
+    - 0.92
+    - 0.66
+    match: the Germans simply ignored every warning
+  - file: web:ia:bulletsandbillet00bairuoft-241
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n241.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n241/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''Off "in" again'', drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: We can't shoot them in cold blood
+  - file: web:ia:TWI1915pt1-70b
+    image: https://archive.org/download/TWI1915pt1/page/n70.jpg
+    page_url: https://archive.org/details/TWI1915pt1/page/n70/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated, via Internet Archive
+    title: Cavalry at a British bivouac in Flanders, The War Illustrated, 16 January 1915
+    date: '1915-01-16'
+    crop:
+    - 0.1
+    - 0.37
+    - 0.92
+    - 0.56
+    match: Hulse's Scots told their Germans
+  - file: web:ia:sim_illustrated-london-news_1914-12-19_145_3948-0
+    image: https://archive.org/download/sim_illustrated-london-news_1914-12-19_145_3948/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1914-12-19_145_3948/page/n0/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Cover: hand grenades made from jam-tins in the British trenches, The Illustrated London News, 19 December 1914'
+    date: '1914-12-19'
+    crop:
+    - 0.1
+    - 0.2
+    - 0.9
+    - 0.85
+    match: repairing their barbed wire
+  - file: curid:67281182
+    match: The generals were not amused
+  - file: curid:98899902
+    match: Before the next Christmas
+  - file: curid:39780885
+    match: A few short truces happened all the same
+  - file: curid:30677594
+    match: By then, many of the men
+  - file: curid:113831077
+    match: the Battle of Neuve Chapelle
+  - file: curid:136534776
+    match: after going out into the open
+  - file: curid:32084791
+    match: He was twenty five
+  - file: web:ia:letterswrittenfr00hulsrich-10
+    image: https://archive.org/download/letterswrittenfr00hulsrich/page/n10.jpg
+    page_url: https://archive.org/details/letterswrittenfr00hulsrich/page/n10/mode/1up
+    rights: Public domain (published 1916)
+    credit: Sir Edward Hulse, Letters Written from the English Front in France (1916), via Internet Archive
+    title: 'Title page: Letters Written from the English Front in France, by Captain Sir Edward Hulse (privately printed, 1916)'
+    date: '1916'
+    crop:
+    - 0.05
+    - 0.05
+    - 0.95
+    - 0.62
+    match: His letters were privately printed
 - id: legacy
   chapter: X. The Last Witness
   narration: The truce of 1914 was never repeated on the same scale. But it was not forgotten. A German soldier, Richard Schirrmann, took part in a Christmas truce
@@ -430,7 +1018,68 @@ scenes:
   - Fragments from France
   - Black Watch 1914
   - Christmas truce memorial
-  images: []
+  images:
+  - file: web:ia:sim_illustrated-london-news_1914-12-26_145_3949-24x
+    image: https://archive.org/download/sim_illustrated-london-news_1914-12-26_145_3949/page/n24.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1914-12-26_145_3949/page/n24/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Detail: a British officer and a French chasseur at a piano near Ypres, The Illustrated London News, 26 December 1914'
+    date: '1914-12-26'
+    crop:
+    - 0.12
+    - 0.3
+    - 0.88
+    - 0.82
+    match: never repeated on the same scale
+  - file: curid:19609369
+    match: Richard Schirrmann
+  - file: curid:6570739
+    match: places to meet and get to know each other
+  - file: curid:105141680
+    match: German Youth Hostel Association
+  - file: curid:53212726
+    match: Henry Williamson became a writer
+  - file: web:ia:bulletsandbillet00bairuoft-8
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n8.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n8/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: Cover of Bullets & Billets by Bruce Bairnsfather (1916)
+    date: '1916'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.98
+    match: Bruce Bairnsfather's cartoons
+  - file: web:ia:bulletsandbillet00bairuoft-205
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n205.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n205/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''Old soldiers never die'', Old Bill, drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.95
+    match: a grumbling old soldier called Old Bill
+  - file: curid:119887092
+    match: one of the best known artists of the war
+  - file: curid:74461003
+    match: Alfred Anderson of the Black Watch
+  - file: curid:74439169
+    match: His battalion spent Christmas Day
+  - file: curid:74402869
+    match: what he remembered was the silence
+  - file: curid:52791006
+    match: We shouted Merry Christmas
+  - file: curid:170439279
+    match: The silence ended early in the afternoon
+  - file: curid:473845
+    match: It was a short peace
 - id: closing
   narration: 'If you enjoyed this story from the archives, subscribe to Archive Tales. And from all of us: a peaceful Christmas.'
   candidates: []
