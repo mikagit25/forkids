@@ -1,0 +1,437 @@
+title: 'The Christmas Truce of 1914: When Enemies Shook Hands in No Man''s Land'
+intro_chapter: Christmas 1914 on the Western Front
+subtitle: 'Carols across the trenches, buttons, hares and a football: the soldiers'' own letters about the strangest day of the First World War'
+slug: christmas-truce-1914
+language: en
+era:
+- 1912
+- 1920
+visual_context: Western Front 1914 trenches Flanders British German soldiers Christmas truce
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1914
+  mood: somber
+thumbnail:
+  scene: news
+  big: CHRISTMAS TRUCE
+  small: '1914'
+tags:
+- Christmas truce
+- Christmas truce 1914
+- World War 1
+- WW1
+- First World War
+- Western Front
+- no man's land
+- Bruce Bairnsfather
+- Edward Hulse
+- Henry Williamson
+- Princess Mary gift box
+- Christmas 1914
+- trench warfare
+- football in no man's land
+- Silent Night
+- Pope Benedict XV
+- Alfred Anderson
+- history documentary
+- Archive Tales
+references:
+- 'Bruce Bairnsfather, Bullets & Billets (1916), ch. VIII (Internet Archive: bulletsandbillet00bairuoft)'
+- 'Sir Edward Hulse, Letters Written from the English Front in France (privately printed 1916), letter of 28 Dec 1914 (Internet Archive: letterswrittenfr00hulsrich)'
+- The Illustrated London News, 9 January 1915 (A. C. Michael drawing)
+- 'Wikipedia: Christmas truce; Princess Mary''s Christmas gift; Open Christmas Letter; Pope Benedict XV; Alfred Anderson (veteran); Henry Williamson; Bruce Bairnsfather;
+  Sir Edward Hulse, 7th Baronet'
+scenes:
+- id: cold-open
+  narration: 'Christmas Eve, 1914. Along the frozen trenches of Flanders, British soldiers heard singing from the German lines, and saw candles burning on the parapets.
+    A voice called out in English: come over here. The next morning, men who had spent months trying to kill each other climbed out, unarmed, into no man''s land.
+    They shook hands, swapped cigarettes and buttons, sang together, and buried their dead.'
+  speed: 1.0
+  candidates:
+  - Christmas truce 1914
+  - British and German soldiers 1914 no man's land
+  images:
+  - file: web:ia:sim_illustrated-london-news_1915-01-09_146_3951-0c
+    image: https://archive.org/download/sim_illustrated-london-news_1915-01-09_146_3951/page/n0.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-01-09_146_3951/page/n0/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'The light of peace in the trenches on Christmas Eve: a German soldier approaches the British lines with a small Christmas tree (drawing by Frederic Villiers),
+      The Illustrated London News, 9 January 1915'
+    date: '1915-01-09'
+    crop:
+    - 0.07
+    - 0.22
+    - 0.87
+    - 0.85
+  - file: curid:182676439
+    match: climbed out, unarmed
+  - file: curid:39780945
+    match: buried their dead
+- id: war
+  chapter: I. Over by Christmas
+  narration: 'When the war began in August 1914, many people in Britain and in Germany expected it to be over by Christmas. It was not. The German armies swept through
+    Belgium into France, and were stopped outside Paris, at the Battle of the Marne, in early September. They fell back to the river Aisne and dug in. Then each side
+    tried to get around the other''s northern flank, in what became known as the Race to the Sea, until there was no more room to go around. In October and November
+    the British fought a desperate battle around the Belgian town of Ypres, and held it, at a terrible cost. By the end of November, two lines of trenches ran without
+    a break from the North Sea coast of Belgium to the Swiss frontier. In Flanders the ground was low and wet. The trenches filled with water, and the men stood in
+    mud and freezing rain. Between the lines lay a strip of ground that belonged to nobody, and that nobody could cross by daylight and live: no man''s land. In places
+    it was hundreds of yards wide. In others the enemy was so close that you could hear him talking. And the men did talk. In the quiet sectors, a habit grew up that
+    historians later called live and let live. Rations were carried up after dark, and both sides let each other eat in peace. Many German soldiers had lived and
+    worked in England before the war, especially in London, and spoke good English. They shouted across to ask for the football results. In one French sector, a German
+    surgeon recorded a short truce every evening, to carry in the dead, during which French and German soldiers swapped newspapers.'
+  candidates:
+  - Western Front 1914 trench
+  - British soldiers trench 1914 Flanders
+  - Battle of the Marne 1914
+  - First Battle of Ypres 1914
+  - Ypres 1914
+  - flooded trench 1914
+  - German soldiers trench 1914
+  images:
+  - file: curid:67279934
+    match: stopped outside Paris
+  - file: curid:82516654
+    match: at the Battle of the Marne
+  - file: curid:188676
+    match: Race to the Sea
+  - file: curid:181461663
+    match: around the Belgian town of Ypres
+  - file: curid:39780627
+    match: two lines of trenches ran
+  - file: curid:30860107
+    match: In Flanders the ground
+  - file: curid:53212840
+    match: The trenches filled with water
+  - file: curid:53210250
+    match: the men stood in mud
+  - file: web:ia:sim_illustrated-london-news_1914-12-26_145_3949-17
+    image: https://archive.org/download/sim_illustrated-london-news_1914-12-26_145_3949/page/n17.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1914-12-26_145_3949/page/n17/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'An Anglo-German ''Bisley'' at the front: British soldiers in their trench and Germans in theirs try their skill as snipers during a lull (drawing by A.
+      C. Michael), The Illustrated London News, 26 December 1914'
+    date: '1914-12-26'
+    crop:
+    - 0.12
+    - 0.14
+    - 1.0
+    - 0.84
+    match: In the quiet sectors
+  - file: web:ia:sim_illustrated-london-news_1914-12-26_145_3949-18
+    image: https://archive.org/download/sim_illustrated-london-news_1914-12-26_145_3949/page/n18.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1914-12-26_145_3949/page/n18/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'A friendly match between the rival trenches: a German sets up a tin on a branch in the snow for the British to shoot at (drawing by A. C. Michael), The
+      Illustrated London News, 26 December 1914'
+    date: '1914-12-26'
+    crop:
+    - 0.0
+    - 0.14
+    - 0.88
+    - 0.84
+    match: let each other eat in peace
+  - file: curid:53561114
+    match: Rations were carried up
+  - file: curid:53215257
+    match: spoke good English
+  - file: web:ia:sim_illustrated-london-news_1914-12-26_145_3949-24
+    image: https://archive.org/download/sim_illustrated-london-news_1914-12-26_145_3949/page/n24.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1914-12-26_145_3949/page/n24/mode/1up
+    rights: Public domain (published 1914-1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'The unfinished symphony: a British officer and a French Alpine chasseur play a piano in a war-wrecked room near Ypres, The Illustrated London News, 26
+      December 1914'
+    date: '1914-12-26'
+    crop:
+    - 0.12
+    - 0.14
+    - 0.88
+    - 0.82
+    match: In one French sector
+- id: peace
+  chapter: II. The Night the Angels Sang
+  narration: In Rome, the new Pope, Benedict the Fifteenth, elected only that September, asked the warring governments for a truce. On the seventh of December he
+    begged that the guns might fall silent, at least upon the night the angels sang. None of the governments agreed. In Britain, a hundred and one women campaigners
+    for the vote signed an open Christmas letter to the women of Germany and Austria, calling for peace. The armies made Christmas plans of their own. The King's
+    seventeen year old daughter, Princess Mary, had launched an appeal in October to send a Christmas gift to every man in the forces, and the public gave more than
+    a hundred and fifty thousand pounds. The gift was a small brass box, with her portrait on the lid and the words Christmas 1914. Inside were twenty cigarettes,
+    an ounce of pipe tobacco, and a pipe, with a Christmas card and a photograph of the Princess. Plum puddings came up the line, and parcels from home piled up in
+    the dugouts. On the German side, small Christmas trees were carried up to the trenches. And as Christmas came closer, the weather changed. Days of rain turned
+    to a hard, clear frost. The mud froze. For once, the men could walk on firm ground.
+  candidates:
+  - Pope Benedict XV
+  - Princess Mary gift box 1914
+  - Princess Mary 1914
+  - Christmas 1914 soldiers parcels
+  - German soldiers Christmas tree 1914
+  - Weihnachten 1914 Front
+  - soldiers Christmas 1914
+  images:
+  - file: curid:67279681
+    match: In Rome, the new Pope
+  - file: curid:115633288
+    match: at least upon the night the angels sang
+  - file: curid:135141487
+    match: None of the governments agreed
+  - file: curid:67441645
+    match: Princess Mary, had launched
+  - file: curid:67389626
+    match: the public gave
+  - file: curid:113826253
+    match: a small brass box
+  - file: curid:65660784
+    match: Inside were twenty cigarettes
+  - file: curid:65660778
+    match: a Christmas card and a photograph
+  - file: curid:146442344
+    match: Plum puddings came up the line
+  - file: curid:67292592
+    match: small Christmas trees
+  - file: curid:67292572
+    match: carried up to the trenches
+  - file: curid:67358365
+    match: the weather changed
+- id: eve
+  chapter: III. Come Over Here!
+  narration: 'Lieutenant Bruce Bairnsfather of the Royal Warwickshire Regiment was twenty seven, and he had already begun drawing comic sketches of trench life on
+    the walls of a ruined farmhouse. His battalion went back into the line near the hamlet of Saint Yvon, by Ploegsteert Wood, on the twenty third of December. He
+    was not looking forward to it. Christmas in a trench, he thought, was obviously knocked on the head. On Christmas Eve he went to dinner in a dugout a quarter
+    of a mile along the line, with a bottle of red wine and a medley of tinned things from home. At about ten at night he walked back, and found his men standing
+    about in high spirits. You can hear them quite plain, sir, one of them said. The Germans were singing, and playing on a band of some sort. Bairnsfather went along
+    to the point nearest the German trench and listened. An improvised German band was playing Deutschland über alles, and the British answered with mouth organs
+    and ragtime songs. Then a voice called out of the darkness, in English, with a strong German accent: Come over here! A ripple of laughter ran along the British
+    trench. A sergeant shouted the same thing back. You come half way, I come half way, said the voice. After a good deal of suspicious shouting, the sergeant went
+    out along a hedge into the dark. The men listened in breathless silence. When he came back he had some German cigars and cigarettes, which he had swapped for
+    a couple of tins of Maconochie''s stew and a tin of Capstan tobacco. Up and down the line that night, the same kind of thing was happening. In many places the
+    Germans set candles along the tops of their trenches and on little Christmas trees, and sang carols, and the British sang carols back.'
+  candidates:
+  - Bruce Bairnsfather
+  - Ploegsteert Wood 1914
+  - Plugstreet Wood
+  - Royal Warwickshire Regiment 1914
+  - British trench night 1914
+  images:
+  - file: curid:21939536
+    match: Lieutenant Bruce Bairnsfather
+  - file: web:ia:bulletsandbillet00bairuoft-25
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n25.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n25/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''The birth of Fragments'': scribbles on the farmhouse walls, drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.06
+    - 0.04
+    - 0.95
+    - 0.93
+    match: comic sketches of trench life
+  - file: curid:65609799
+    match: Royal Warwickshire Regiment
+  - file: curid:30959920
+    match: the hamlet of Saint Yvon
+  - file: web:ia:bulletsandbillet00bairuoft-61
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n61.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n61/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''Plugstreet Wood'': an impression of the Bois de Ploegsteert, drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: by Ploegsteert Wood
+  - file: web:ia:bulletsandbillet00bairuoft-78
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n78.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n78/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''A hopeless dawn'': rain, mud, and a flooded dug-out, drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.93
+    match: He was not looking forward
+  - file: curid:30946217
+    match: went to dinner in a dugout
+  - file: curid:30861543
+    match: a medley of tinned things
+  - file: web:ia:bulletsandbillet00bairuoft-42
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n42.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n42/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''That astronomical annoyance, the star shell'', drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: At about ten at night
+  - file: curid:30963245
+    match: the point nearest the German trench
+  - file: curid:30951430
+    match: a voice called out of the darkness
+  - file: curid:30958971
+    match: the sergeant went out along a hedge
+  - file: web:ia:bulletsandbillet00bairuoft-275
+    image: https://archive.org/download/bulletsandbillet00bairuoft/page/n275.jpg
+    page_url: https://archive.org/details/bulletsandbillet00bairuoft/page/n275/mode/1up
+    rights: Public domain in the US (published 1916)
+    credit: Bruce Bairnsfather, Bullets & Billets (1916), via Internet Archive
+    title: '''The tin-opener'', drawing by Bruce Bairnsfather, Bullets & Billets (1916)'
+    date: '1916'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.97
+    - 0.93
+    match: a couple of tins of Maconochie
+- id: day
+  chapter: IV. A Christmas Card Morning
+  narration: 'Christmas morning was perfect, Bairnsfather wrote. A cloudless blue sky, the ground hard and white, a thin mist lying low towards the wood. It was the
+    ideal Christmas Day of fiction, the kind that artists paint on Christmas cards. He found himself wishing for a telegraph boy to come running across the frozen
+    mud with a telegram: War off, return home. Signed, George, King. Instead, heads began to bob up above the German parapet. Then a whole German soldier climbed
+    out and stood looking about. The British could not resist it. Soon half a dozen men from each side were walking towards each other across no man''s land. Bairnsfather
+    climbed out too, in a muddy khaki suit, a sheepskin coat and a Balaclava helmet. There was not an atom of hate on either side that day, he wrote, and yet nobody
+    on his side thought the war was over. It was like the interval between the rounds of a friendly boxing match. A German asked him if he was an officer. He nodded,
+    because he spoke no German. He had taken a fancy to the buttons on a German lieutenant''s coat, so the two men agreed on a swap. Bairnsfather cut off two of the
+    German''s buttons with his wire clippers, and gave him two of his own. Then one of the Germans ran back to his trench and came out with a large camera, and Bairnsfather
+    posed in a mixed group of British and German soldiers. He never got a copy. The last thing he saw, as the meeting broke up, was one of his machine gunners, an
+    amateur hairdresser in civilian life, cutting the long hair of a German soldier, who knelt patiently on the frozen ground while the clippers crept up the back
+    of his neck.'
+  candidates:
+  - Christmas truce 1914 photograph
+  - British German soldiers fraternising 1914
+  - no man's land 1914
+  - frozen trench winter 1914
+  images: []
+- id: hulse
+  chapter: V. Auld Lang Syne in No Man's Land
+  narration: 'Further south, Captain Sir Edward Hulse of the Scots Guards, twenty five years old, wrote to his mother three days later. Words fail me completely,
+    he began, but here goes. At half past eight on Christmas morning he saw four Germans leave their trench and walk towards his lines, unarmed. Here the trenches
+    were three hundred and fifty to four hundred yards apart. He went out to meet them. Their spokesman said he had come over to wish the British a happy Christmas,
+    and trusted them to keep the truce. He came, he said, from Suffolk, where he had left his best girl and a three and a half horsepower motorbike. He could not
+    get a letter to the girl, so Hulse made him write a postcard in English, and sent it off for him that night. When Hulse came back from reporting to headquarters
+    at ten o''clock, his trench was empty. Strains of Tipperary floated down the breeze, then a tremendous burst of Deutschland über alles. Between the lines stood
+    a crowd of about a hundred and fifty British and German soldiers, and six or seven more crowds like it, all the way down the line. Every sort of souvenir was
+    exchanged, Hulse wrote, addresses given and received, photos of families shown. They sang everything from Good King Wenceslas to the ordinary soldiers'' songs,
+    and ended up with Auld Lang Syne, which we all, English, Scots, Irish, Prussians, Württembergers, joined in. It was absolutely astounding, and if I had seen it
+    on a cinematograph film I should have sworn that it was faked. After weeks of gunfire, the silence seemed extraordinary. Birds appeared from everywhere, and later
+    that day Hulse fed about fifty sparrows outside his dugout. Then a hare started up between the lines, and British and Germans together gave chase across the frozen
+    ploughed field, slipping and falling, until a German and a Scot fell on it together. More hares were caught. The Germans kept one, and the Scots kept the other.
+    Then everyone went back for Christmas dinner: plum pudding, a Christmas card from the King and Queen, and Princess Mary''s gift of a pipe and tobacco. Altogether,
+    historians estimate, something like a hundred thousand men took part in the truce along the British part of the front.'
+  candidates:
+  - Scots Guards 1914
+  - British soldiers Christmas 1914 trench
+  - German soldiers 1914 Saxon
+  - Flanders winter 1914
+  - Auld Lang Syne
+  images: []
+- id: burial
+  chapter: VI. Les Braves
+  narration: 'Not every meeting that day was cheerful. To Hulse''s left, the lines were only eighty five to a hundred yards apart, over ground where his battalion
+    had attacked a week earlier. The dead of that attack were still lying between the trenches. The battalion''s adjutant, Giles Loder, went out and found a German
+    officer, who agreed to bring the British dead to the half way line. Twenty nine men were buried there, exactly half way between the two armies. Loder collected
+    their pay books and identity discs, so that their families, who had been told only that they were missing, would know. The German officer spoke only French. He
+    kept pointing to the dead and saying: Les braves, c''est bien dommage. The brave ones. It is a great pity. Up and down the front, the truce was used the same
+    way, to bring in the dead, and in places the two sides held burial services together. Elsewhere it was simpler. Captain Robert Miles of the King''s Shropshire
+    Light Infantry wrote on Christmas Day that the truce in his sector was unarranged and quite unauthorized, but perfectly understood and scrupulously observed.
+    It had started on Christmas Eve, a bitter cold night with white frost, when the Germans began shouting, Merry Christmas, Englishmen. The men met in the middle
+    and swapped cigarettes and lies in the utmost good fellowship. On his right and left, he could hear the firing going on as cheerfully as ever. The Germans, he
+    thought, were distinctly bored with the war. One of them wanted to know what on earth the British were doing here, fighting them. Captain Miles was killed five
+    days later, on the thirtieth of December. His letter was printed in the Daily Mail in January.'
+  candidates:
+  - military burial 1914 Western Front
+  - war graves 1914 Flanders
+  - British soldiers graves 1914
+  - Kings Shropshire Light Infantry 1914
+  images: []
+- id: football
+  chapter: VII. The Football Match
+  narration: The most famous story of the truce is the football match. It appeared early. On the first of January 1915, The Times printed a letter from a doctor with
+    the Rifle Brigade, describing a football match played between them and us in front of the trench. A German lieutenant, Kurt Zehmisch of the hundred and thirty
+    fourth Saxon regiment, wrote that the English brought a football out of their trenches, and pretty soon a lively game ensued. How marvellously wonderful, yet
+    how strange it was. Other letters said the Argyll and Sutherland Highlanders had beaten the Germans four goals to one, or that the ball was an empty bully beef
+    tin. Historians have argued about it ever since. The frozen, shell torn ground was hardly a football pitch, and many reports were second hand. The likeliest answer
+    is that there were no real matches, with teams and referees, but kick abouts with whatever could be kicked, in a number of places along the line, mostly among
+    men of the same army, and in a few places between British and Germans. Colonel Jack Seely wrote in his diary that he had been invited to a football match between
+    the Saxons and the English on New Year's Day. It never took place.
+  candidates:
+  - football 1914 soldiers
+  - soldiers playing football World War I
+  - Argyll and Sutherland Highlanders 1914
+  - Saxon infantry 1914
+  images: []
+- id: news
+  chapter: VIII. The Papers Find Out
+  narration: 'At home, the letters began to arrive. Henry Williamson, a nineteen year old private in the London Rifle Brigade, wrote to his mother on Boxing Day.
+    In my mouth is a pipe presented by the Princess Mary. In the pipe is German tobacco. From a German soldier. Yes, a live German soldier, from his own trench. Yesterday
+    the British and Germans met and shook hands in the ground between the trenches, and exchanged souvenirs. Marvellous, isn''t it? For a week the newspapers printed
+    nothing. The story broke on the last day of the year, in The New York Times, in the neutral United States. Then the British papers followed, with page after page
+    of soldiers'' letters to their families, and called it one of the greatest surprises of a surprising war. On the eighth of January the Daily Mirror and the Daily
+    Sketch put photographs on their front pages of British and German soldiers standing together between the lines. The next day, The Illustrated London News printed
+    this full page drawing by the artist A. C. Michael: British and German soldiers, arm in arm, exchanging caps. A Christmas truce between opposing trenches, said
+    the caption. The Times praised the lack of malice on both sides. The Mirror regretted that the absurdity and the tragedy would begin again. In France the papers
+    were made to print a government notice that fraternising with the enemy was treason. And on the twenty ninth of December a German army order had warned that every
+    approach to the enemy would be punished as treason.'
+  candidates:
+  - Daily Mirror January 1915
+  - newspaper 1915 war
+  - London Rifle Brigade 1914
+  - letters from the front 1914
+  - London 1915 newspaper seller
+  images: []
+- id: end
+  chapter: IX. Back to Business
+  narration: In most places the truce ended on Christmas night. In some it went on through Boxing Day, and here and there until the New Year. On Boxing Day, Captain
+    Miles wrote that the Germans simply ignored every warning to get down off their parapet. We can't shoot them in cold blood, he wrote. I cannot see how we can
+    get them to return to business. Hulse's Scots told their Germans at half past four on Christmas afternoon that the truce was over, but the Germans said they would
+    not fire unless the British did. Both sides spent the quiet night repairing their barbed wire. The generals were not amused. General Sir Horace Smith Dorrien,
+    commanding the British Second Corps, issued orders forbidding any friendly communication with the enemy. Before the next Christmas, orders went out that there
+    must be no repeat. At Christmas 1915 the guns were told to keep firing all day, and units were urged to raid the enemy trenches. A few short truces happened all
+    the same, and one company commander of the Scots Guards, Sir Iain Colquhoun, was court martialled for agreeing to a brief truce to bury the dead. By then, many
+    of the men who had shaken hands in no man's land were dead. Edward Hulse was killed at the Battle of Neuve Chapelle on the twelfth of March 1915, after going
+    out into the open to help his wounded commanding officer. He was twenty five. His letters were privately printed the next year.
+  candidates:
+  - Battle of Neuve Chapelle 1915
+  - Horace Smith-Dorrien
+  - barbed wire 1915 trench
+  - Western Front 1915 trench
+  - Christmas 1915 trenches
+  images: []
+- id: legacy
+  chapter: X. The Last Witness
+  narration: The truce of 1914 was never repeated on the same scale. But it was not forgotten. A German soldier, Richard Schirrmann, took part in a Christmas truce
+    with French troops in the mountains of the Vosges in 1915. He wondered afterwards whether the young people of all countries could be given places to meet and
+    get to know each other, and in 1919 he founded the German Youth Hostel Association. Henry Williamson became a writer, and won a literary prize in 1928 for Tarka
+    the Otter. Bruce Bairnsfather's cartoons of a grumbling old soldier called Old Bill made him one of the best known artists of the war. The last known man who
+    was there that Christmas, Alfred Anderson of the Black Watch, died in Scotland in 2005, at the age of one hundred and nine. His battalion spent Christmas Day
+    in a farmhouse behind the line, and what he remembered was the silence. We shouted Merry Christmas, he said, even though nobody felt merry. The silence ended
+    early in the afternoon, and the killing started again. It was a short peace in a terrible war.
+  candidates:
+  - Richard Schirrmann
+  - youth hostel Altena
+  - Bairnsfather Old Bill cartoon
+  - Fragments from France
+  - Black Watch 1914
+  - Christmas truce memorial
+  images: []
+- id: closing
+  narration: 'If you enjoyed this story from the archives, subscribe to Archive Tales. And from all of us: a peaceful Christmas.'
+  candidates: []
+  images: []
