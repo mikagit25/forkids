@@ -1,0 +1,74 @@
+# Chrome 12.12 evening - news-1927-01-d3 boulder (Swing-Johnson bill) + undercover (Treasury undercover speakeasy / Mellon, Gen. Lincoln C. Andrews). Wikimedia Commons, Library of Congress photos (Harris & Ewing / National Photo Co.), Public domain. No pre-1928 Black Canyon photo found on Commons.
+items:
+  - scene: boulder
+    kind: photo
+    source: commons
+    title: "File:Phil D. Swing of Cal. LOC npcc.04344.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Phil_D._Swing_of_Cal._LOC_npcc.04344.jpg
+    size: 4409x5440
+    license: "Public domain"
+    note: "Rep. Phil D. Swing of California (1921, National Photo Co.) - co-author of the Swing-Johnson Boulder Canyon bill"
+  - scene: boulder
+    kind: photo
+    source: commons
+    title: "File:Senator Hiram Johnson LCCN2016819854.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Senator_Hiram_Johnson_LCCN2016819854.jpg
+    size: 4170x5181
+    license: "Public domain"
+    note: "Senator Hiram Johnson of California (Harris & Ewing, undated c.1920s) - co-author of the Swing-Johnson bill"
+  - scene: boulder
+    kind: photo
+    source: commons
+    title: "File:JOHNSON, HIRAM W. SENATOR LCCN2016858257.jpg"
+    url: https://commons.wikimedia.org/wiki/File:JOHNSON,_HIRAM_W._SENATOR_LCCN2016858257.jpg
+    size: 8148x10127
+    license: "Public domain"
+    note: "Senator Hiram W. Johnson, studio portrait (Harris & Ewing)"
+  - scene: undercover
+    kind: photo
+    source: commons
+    title: "File:A.W. Mellon, Ogden Mills, 2-4-27 LCCN2016842825.jpg"
+    url: https://commons.wikimedia.org/wiki/File:A.W._Mellon,_Ogden_Mills,_2-4-27_LCCN2016842825.jpg
+    size: 4579x5621
+    license: "Public domain"
+    note: "Treasury Secretary Andrew W. Mellon with Under Secretary Ogden Mills, 4 Feb 1927 - Treasury ran the Prohibition Unit"
+  - scene: undercover
+    kind: photo
+    source: commons
+    title: "File:Andrew W. Mellon. Washington, D.C. LCCN2016888346.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Andrew_W._Mellon._Washington,_D.C._LCCN2016888346.jpg
+    size: 7752x10008
+    license: "Public domain"
+    note: "Andrew W. Mellon, portrait, Washington 1927"
+  - scene: undercover
+    kind: photo
+    source: commons
+    title: "File:Mellon placing wreath on statue of Alexander Hamilton, 1-11-27 LCCN2016842834.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mellon_placing_wreath_on_statue_of_Alexander_Hamilton,_1-11-27_LCCN2016842834.jpg
+    size: 4592x5660
+    license: "Public domain"
+    note: "Mellon at the Hamilton statue outside the Treasury, 11 Jan 1927"
+  - scene: undercover
+    kind: photo
+    source: commons
+    title: "File:Andrews and Haynes.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Andrews_and_Haynes.jpg
+    size: 820x1024
+    license: "Public domain"
+    note: "Commons caption: Asst. Secretary of the Treasury and prohibition czar Lincoln C. Andrews and Commissioner of Prohibition Roy A. Haynes outside the House of Representatives"
+  - scene: undercover
+    kind: photo
+    source: commons
+    title: "File:Prohibition chiefs testify before Ways and Means Committee of the House LCCN97503745.tif"
+    url: https://commons.wikimedia.org/wiki/File:Prohibition_chiefs_testify_before_Ways_and_Means_Committee_of_the_House_LCCN97503745.tif
+    size: 3280x4096
+    license: "Public domain"
+    note: "Prohibition chiefs testify before the House Ways and Means Committee, 1925 (caption does not name the individuals)"
+  - scene: undercover
+    kind: photo
+    source: commons
+    title: "File:A Pair of bootlegs found in the office of Lincoln C. Andrews? LCCN89710490.tif"
+    url: https://commons.wikimedia.org/wiki/File:A_Pair_of_%22bootlegs%22_found_in_the_office_of_Lincoln_C._Andrews%3F_LCCN89710490.tif
+    size: 1182x1536
+    license: "Public domain"
+    note: "Light-hearted 1920s press photo: a pair of bootlegs found in the office of Lincoln C. Andrews"
