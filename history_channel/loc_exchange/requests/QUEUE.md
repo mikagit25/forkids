@@ -922,3 +922,14 @@ Picks → `picks/chrome-YYYY-MM-DD/eastland-1915-N.yaml`.
 - Сервер: источник `texashistory` добавлен в pipeline (файлы из inbox/other по имени файла).
 - d3-6 (mexico, Senate asks arbitration 26.01) — сцены mexico в d3 нет; оставлено в запасе (в d3 тема Мексики не раскрывается).
 - Ещё нужно для d3: `undercover` +3, `europe` +3, `boulder` +2 (Houston Post-Dispatch 24–31.01 подойдёт). Приоритет по-прежнему: christmas-truce-1914 (до 17.12), затем eastland-1915.
+
+
+## Chrome 12.12 (20:00) - d3 (21-31 Jan 1927) status
+
+All in picks/chrome-2026-12-12/:
+- baylor: d3-1 (South Bend), d3-3 (Cleburne banner), d3-4 (Houston Post-Dispatch 23.01 TEAM PHOTO + banner) - files in inbox/other/
+- baseball: d3-2 (South Bend 24.01), d3-5 (Houston 24.01 CLUB OWNERS REMOVE JOHNSON + Ban Johnson portrait), d3-7 (Houston 28.01 p10 TY COBB AND SPEAKER ARE CLEARED) - done
+- europe: d3-8 = 8 Commons PD photos of Poincare 1926-27 (Agence Rol/Meurisse; New Year at Elysee 1.1.1927, Conseil d Etat 7.2.1927, cabinet July 1926). Nothing PD found for end of Allied control in Germany (Bundesarchiv = CC BY-SA, excluded). Franc not on Texas front pages.
+- boulder: d3-9 Phil Swing 1921 + 2 Hiram Johnson portraits (LoC, PD). No pre-1928 Black Canyon photo found on Commons - USBR archive may have one if the server can reach it.
+- undercover: d3-9 Mellon 1927 (3 photos), Gen. Lincoln C. Andrews with Roy Haynes, prohibition chiefs at Ways and Means 1925, the bootlegs-in-Andrews-office joke photo.
+- extra: d3-6 mexico - Senate asks arbitration 26.01 (Houston).
