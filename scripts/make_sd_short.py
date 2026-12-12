@@ -139,8 +139,9 @@ def hook_overlay(text: str, path: Path, w=1080, h=1920):
     from PIL import Image, ImageDraw, ImageFilter
     import thumb_text as tt
     font, _ = tt._load_fonts(main_size=118, sub_size=40)
+    from text_safe import drawable              # 12.12.2026: no emoji boxes
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    lines = text.split("\n")
+    lines = [drawable(ln, font.path) if getattr(font, "path", None) else ln for ln in text.split("\n")]
     y = int(h * 0.12)
     shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ds = ImageDraw.Draw(shadow)
     d = ImageDraw.Draw(img)

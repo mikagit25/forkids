@@ -67,6 +67,12 @@ def add_thumb_text(img, text: str, duration_hours: Optional[int] = None,
                    channel_tag: str = "Calm Classics"):
     """Overlay beautiful text on a PIL Image. Returns new image."""
     from PIL import Image as _PIL, ImageDraw, ImageFont
+    import sys as _sys, os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from text_safe import drawable              # 12.12.2026: no emoji boxes on thumbnails
+    _fm, _fs = _load_fonts()
+    text = drawable(text, *[f.path for f in (_fm, _fs) if getattr(f, "path", None)])
+    channel_tag = drawable(channel_tag, *[f.path for f in (_fm, _fs) if getattr(f, "path", None)])
     import numpy as np
 
     W, H = img.size

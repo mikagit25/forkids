@@ -457,11 +457,14 @@ def _make_sd_thumbnail(base_img: Path, title: str, mood: str,
 
     # Title (strip leading emoji for cleaner render, keep text)
     clean_title = title.replace(SD_LIVE_PREFIX, "").replace(SD_CHAN_SUFFIX, "").strip()
+    from text_safe import drawable              # 12.12.2026: emoji at the end of titles rendered as boxes
+    clean_title = drawable(clean_title, FONT_BOLD, FONT_MEDIUM)
     # Split if too long
     if draw.textlength(clean_title, font=font_title) > W - 80:
         parts = clean_title.split(" — ", 1)
         shadow(parts[0], font_title, W // 2, H - 200, fill=(255, 220, 100))
-        if len(parts) > 1:
+        two_lines = len(parts) > 1
+        if two_lines:
             shadow(parts[1], font_sub, W // 2, H - 128, fill=(200, 180, 255))
     else:
         shadow(clean_title, font_title, W // 2, H - 170, fill=(255, 220, 100))
@@ -470,7 +473,9 @@ def _make_sd_thumbnail(base_img: Path, title: str, mood: str,
     mood_sub = {"sleep": "✦ Deep Sleep Meditation ✦",
                 "healing": "✦ Healing Frequencies & Sacred Sound ✦",
                 "nature": "✦ Nature & Earth Meditation ✦"}.get(mood, "✦ Sacred Sound Meditation ✦")
-    shadow(mood_sub, font_sub, W // 2, H - 90, fill=(180, 160, 220))
+    mood_sub = drawable(mood_sub, FONT_MEDIUM)  # ✦ is not in Montserrat
+    if not locals().get("two_lines"):
+        shadow(mood_sub, font_sub, W // 2, H - 90, fill=(180, 160, 220))
 
     # Channel branding bottom
     draw.text((W // 2, H - 22), "Sacred Drift", font=font_channel,
@@ -482,6 +487,13 @@ def _make_sd_thumbnail(base_img: Path, title: str, mood: str,
 
 def _sd_find_thumbnail(primary: Path, queue_dir: Path, mood: str) -> Path | None:
     """Find thumbnail for Sacred Drift stream — prefer queue-side thumb, fall back to theme frame."""
+    # 0. 12.12.2026: clean theme frames first — queue thumbnails already have their own text ("SACRED FIRE"),
+    #    and our overlay on top of them gave double text.
+    import random as _r
+    for theme in _r.sample(SD_THUMB_THEMES.get(mood, ["zen_garden"]), len(SD_THUMB_THEMES.get(mood, ["zen_garden"]))):
+        frames = sorted((ROOT / "assets" / "visual_themes" / theme).glob("frame_*.png"))
+        if frames:
+            return _r.choice(frames)
     # 1. Exact video-specific thumb in queue
     stem_prefix = primary.stem.rsplit("_", 1)[0]  # strip date suffix
     for thumb in sorted(queue_dir.glob(f"thumb_{stem_prefix}*.png")):
