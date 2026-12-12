@@ -421,6 +421,17 @@ scenes:
     in 1935 and called the Immortal Ten Bridge. And every year since 1927, at Baylor, new students hear the names of the ten read aloud, the story of the
     Immortal Ten.
   images:
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012301:0610/full/pct:100/0/default.jpg
+    date: '1927-01-23'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-23/ed-1/?sp=1
+    crop:
+    - 0.62
+    - 0.145
+    - 0.74
+    - 0.545
+    match: On Saturday the twenty second of January
+    note: Front page column TEN STUDENTS DIE AS TRAIN SMASHES BUS (INS, Taylor, Tex., 22 Jan)
   - file: web:ia:literary-digest_1927-02-05_92_6-60b
     image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n60.jpg
     page_url: https://archive.org/details/literary-digest_1927-02-05_92_6/page/n60/mode/1up
@@ -667,6 +678,28 @@ scenes:
   - file: curid:67266307
     title: American League club presidents with Ban Johnson, 1914 (Bain News Service, Library of Congress)
     match: the eight American League club owners met
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012401:0646/full/pct:100/0/default.jpg
+    date: '1927-01-24'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-24/ed-1/?sp=1
+    crop:
+    - 0.0
+    - 0.075
+    - 1.0
+    - 0.165
+    match: relieved Johnson of his duties
+    note: Front page banner LEAGUE HEADS REPUDIATE BAN JOHNSON
+  - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012401:0646/full/pct:100/0/default.jpg
+    date: '1927-01-24'
+    paper: South Bend News-Times (South Bend, Ind.)
+    page_url: https://www.loc.gov/resource/sn87055779/1927-01-24/ed-1/?sp=1
+    crop:
+    - 0.855
+    - 0.145
+    - 0.975
+    - 0.485
+    match: Ban Johnson was sent on leave
+    note: Front page column SICK LEAVE IS PRESCRIBED FOR BOSS OF CIRCUIT
   - file: web:ia:literary-digest_1927-02-12_92_7-69
     image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n69.jpg
     page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n69/mode/1up

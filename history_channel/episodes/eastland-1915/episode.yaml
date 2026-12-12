@@ -54,7 +54,27 @@ scenes:
   candidates:
   - Eastland disaster 1915
   - Eastland capsized Chicago River
-  images: []
+  images:
+  - file: curid:17403152
+    match: Saturday morning
+  - file: curid:131541043
+    match: she rolls over
+    crop:
+    - 0.0
+    - 0.06
+    - 1.0
+    - 0.56
+    title: '''Amazing photograph of Eastland disaster'', Chicago Sunday Tribune, 25 July 1915, page 3'
+  - file: curid:32796910
+    match: More than eight hundred people die
+  - file: curid:131540980
+    match: Three years after the Titanic
+    crop:
+    - 0.0
+    - 0.05
+    - 1.0
+    - 0.24
+    title: Front page, Chicago Sunday Tribune, 25 July 1915
 - id: chicago
   chapter: I. Picnic Day
   narration: 'In 1915 the Western Electric Company was one of the biggest employers in Chicago. Its huge Hawthorne Works, on the edge of the city in Cicero, made
@@ -70,7 +90,15 @@ scenes:
   - Clark Street bridge Chicago 1910s
   - Michigan City Indiana 1910s
   - Chicago 1915 street
-  images: []
+  images:
+  - file: web:ia:1909-steamer-eastland-and-chicago-river-postcard
+    image: https://archive.org/download/1909-steamer-eastland-and-chicago-river-postcard/1909 Steamer Eastland and Chicago River Postcard.jpg
+    page_url: https://archive.org/details/1909-steamer-eastland-and-chicago-river-postcard
+    rights: Public domain (published before 1929)
+    credit: Postcard, via Internet Archive
+    title: Steamer Eastland and the Chicago River, postcard, 1909
+    date: '1909'
+    match: tied up on the south bank
 - id: ship
   chapter: II. The Speed Queen
   narration: 'The Eastland had been built in 1903 at Port Huron, Michigan, for the Michigan Steamship Company, and she was named in a public contest: Eastland, for
@@ -88,7 +116,37 @@ scenes:
   - Eastland South Haven
   - Port Huron 1903 shipyard
   - Lake Michigan excursion steamer 1910
-  images: []
+  images:
+  - file: web:ia:1909-steamer-eastland-postcard
+    image: https://archive.org/download/1909-steamer-eastland-postcard/1909 Steamer Eastland Postcard.jpg
+    page_url: https://archive.org/details/1909-steamer-eastland-postcard
+    rights: Public domain (published before 1929)
+    credit: Postcard, via Internet Archive
+    title: Steamer Eastland, postcard, 1909
+    date: '1909'
+    match: The Eastland had been built in 1903
+  - file: curid:17403147
+    match: named in a public contest
+  - file: web:ia:1909-steamer-eastland-postcard-2
+    image: https://archive.org/download/1909-steamer-eastland-postcard-2/1909 Steamer Eastland Postcard 2.jpg
+    page_url: https://archive.org/details/1909-steamer-eastland-postcard-2
+    rights: Public domain (published before 1929)
+    credit: Postcard, via Internet Archive
+    title: Steamer Eastland, postcard, 1909
+    date: '1909'
+    match: She was meant to be fast
+  - file: curid:131546993
+    match: So she was rebuilt
+  - file: web:ia:1910-steamer-eastland-cleveland-ohio-postcard
+    image: https://archive.org/download/1910-steamer-eastland-cleveland-ohio-postcard/1910 Steamer Eastland, Cleveland Ohio Postcard.jpg
+    page_url: https://archive.org/details/1910-steamer-eastland-cleveland-ohio-postcard
+    rights: Public domain (published before 1929)
+    credit: Postcard, via Internet Archive
+    title: Steamer Eastland at Cleveland, Ohio, postcard, 1910
+    date: '1910'
+    match: In 1912, loading passengers at Cleveland
+  - file: curid:131540212
+    match: about two inches thick
 - id: lifeboats
   chapter: III. The Lessons of the Titanic
   narration: 'The Titanic had gone down in 1912 with lifeboats for barely half of the people on board. In March 1915 Congress passed the Seamen''s Act, championed
@@ -102,7 +160,13 @@ scenes:
   - Robert La Follette 1915
   - lifeboats Titanic 1912
   - Titanic lifeboat 1912 photograph
-  images: []
+  images:
+  - file: curid:131576161
+    match: Some lake shipowners warned
+  - file: curid:131547135
+    match: They added the boats
+  - file: curid:131576629
+    match: Nobody had ever carried out a proper stability test
 - id: boarding
   chapter: IV. Twenty Five Hundred Aboard
   narration: Passengers began going aboard at about half past six. The ship's chief engineer, Joseph Erickson, kept a careful record of the minutes that followed.
@@ -133,7 +197,17 @@ scenes:
   - Eastland on its side Chicago River
   - Eastland disaster crowd bridge
   - overturned steamer Eastland hull
-  images: []
+  images:
+  - file: curid:67864479
+    match: she started over, slow at first
+  - file: curid:131542780
+    match: rested on the bottom
+  - file: curid:24644094
+    match: with half her hull above the water
+  - file: curid:33473103
+    match: slowly turned over on its side
+  - file: curid:24644096
+    match: The people on the upper decks
 - id: rescue
   chapter: VI. On the Hull
   narration: Help came at once. The crew of a nearby steamer, the Kenosha, pulled alongside the overturned hull so that people could climb across onto her deck. Small
@@ -149,7 +223,11 @@ scenes:
   - Reid Murdoch building Chicago
   - Chicago police 1915
   - Eastland divers 1915
-  images: []
+  images:
+  - file: curid:131545910
+    match: Firemen climbed onto the side of the hull
+  - file: curid:67864511
+    match: Some people escaped through the portholes
 - id: armory
   chapter: VII. The Armory
   narration: 'By the afternoon, the dead were carried to the Second Regiment Armory on the Near West Side. On the floor of its great hall they were laid out in rows,
@@ -178,7 +256,11 @@ scenes:
   - Bohemian National Cemetery Chicago
   - Cicero Illinois 1915
   - American Red Cross 1915 Chicago
-  images: []
+  images:
+  - file: curid:131576245
+    match: hundreds of funerals were held
+  - file: curid:131540602
+    match: a public appeal raised
 - id: blame
   chapter: IX. Who Was to Blame?
   narration: 'On the day of the disaster the captain, the chief engineer and both mates were arrested. Federal and county investigations began at once, and the Department
@@ -193,7 +275,23 @@ scenes:
   - William Redfield Secretary of Commerce
   - Eastland inquiry 1915
   - Grand Rapids federal court 1916
-  images: []
+  images:
+  - file: curid:131576053
+    match: were arrested
+    crop:
+    - 0.0
+    - 0.05
+    - 1.0
+    - 0.2
+    title: '''Blame U.S. officials'', front page, Chicago Daily Tribune, 26 July 1915'
+  - file: curid:131540042
+    match: It indicted
+    crop:
+    - 0.0
+    - 0.07
+    - 1.0
+    - 0.17
+    title: '''Ready to indict six men'', front page, Chicago Daily Tribune, 28 July 1915'
 - id: wilmette
   chapter: X. The Ship That Came Back
   narration: 'On the fourteenth of August, after weeks of work, the Eastland was pumped out and pulled upright. She was sold at auction to the Illinois Naval Reserve,
