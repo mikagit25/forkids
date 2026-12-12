@@ -946,3 +946,8 @@ picks/chrome-2026-12-12/:
 - mississippi-flood-1927-1.yaml - 57 PD items.
 All PD/CC0 only (CC BY modern photos only in eastland today-scene, attribution needed). Scene tags are provisional.
 Next from Chrome: newspapers for Lusitania 7-8 May 1915, Sultana May 1865, Eastland front pages from other states (state portals).
+
+## Статус 12.12 (поздно) — импорт Chrome d3-7/8/9 и eastland-1915-1 (спасибо!)
+- d3: 68 картинок. Убраны: «Prohibition chiefs testify» (тот же снимок, что Andrews & Haynes) и «bootlegs» (фото девушки — по правилам канала не берём пин-ап-снимки).
+- eastland-1915: 47 картинок (полосы Tribune нарезаны: «Bird's-eye view of charnel ship», «Bodies awaiting identification at Second Regiment Armory», «Names of the missing», «Partial list of the rescued», «Marine disasters of history»; S.S. Eastland c.1911, Helen Repa, Darrow 1915, USS Wilmette 1926). Файлы «Eastland 1…5.png» на Commons пустые (белые) — не берём. Видео (webm) pipeline не использует — не нужно.
+- eastland, чего не хватает (нужно ~130): `boarding` **+10** (утро 24.07: толпа на причале, люди на палубах, Clark St. bridge — LoC Chicago Daily News DN-00649xx и соседние номера), `rescue` +8 (спасатели, пожарные на корпусе, лодки — без тел крупным планом), `armory` +6 (снаружи, очереди родственников, Red Cross nurses), `mourning` +6 (похороны в Cicero, катафалки, Hawthorne Works), `lifeboats` +5 (Seamen's Act / La Follette / Furuseth 1915, шлюпки на лайнерах), `wilmette` +4 (USS Wilmette 1918–1930s, NHHC/LoC), `blame` +4 (суд, Pedersen, Erickson, Redfield в Чикаго 1915), `chicago` +4 (Hawthorne Works ≤1915, пикник Hawthorne Club).

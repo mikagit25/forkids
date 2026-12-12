@@ -91,6 +91,18 @@ scenes:
   - Michigan City Indiana 1910s
   - Chicago 1915 street
   images:
+  - file: curid:37704076
+    match: one of the biggest employers in Chicago
+  - file: curid:149751634
+    match: Its huge Hawthorne Works
+  - file: curid:149751695
+    match: Many of its workers were immigrants
+  - file: curid:7289111
+    match: Every summer the employees' club
+  - file: curid:39686483
+    match: across Lake Michigan at Michigan City
+  - file: curid:149751678
+    match: Members brought their families
   - file: web:ia:1909-steamer-eastland-and-chicago-river-postcard
     image: https://archive.org/download/1909-steamer-eastland-and-chicago-river-postcard/1909 Steamer Eastland and Chicago River Postcard.jpg
     page_url: https://archive.org/details/1909-steamer-eastland-and-chicago-river-postcard
@@ -99,6 +111,8 @@ scenes:
     title: Steamer Eastland and the Chicago River, postcard, 1909
     date: '1909'
     match: tied up on the south bank
+  - file: curid:11163496
+    match: right in the heart of the city
 - id: ship
   chapter: II. The Speed Queen
   narration: 'The Eastland had been built in 1903 at Port Huron, Michigan, for the Michigan Steamship Company, and she was named in a public contest: Eastland, for
@@ -145,6 +159,8 @@ scenes:
     title: Steamer Eastland at Cleveland, Ohio, postcard, 1910
     date: '1910'
     match: In 1912, loading passengers at Cleveland
+  - file: curid:30753079
+    match: She changed owners several times
   - file: curid:131540212
     match: about two inches thick
 - id: lifeboats
@@ -202,6 +218,14 @@ scenes:
     match: she started over, slow at first
   - file: curid:131542780
     match: rested on the bottom
+  - file: curid:131542752
+    match: The river there was only about twenty feet deep
+    crop:
+    - 0.03
+    - 0.06
+    - 0.6
+    - 0.55
+    title: '''Bird''s-eye view of charnel ship'', Chicago Sunday Tribune, 25 July 1915, page 7'
   - file: curid:24644094
     match: with half her hull above the water
   - file: curid:33473103
@@ -228,6 +252,16 @@ scenes:
     match: Firemen climbed onto the side of the hull
   - file: curid:67864511
     match: Some people escaped through the portholes
+  - file: curid:158833222
+    match: A Western Electric nurse, Helen Repa
+  - file: curid:131542717
+    match: But most of the people who had gone below
+    crop:
+    - 0.0
+    - 0.03
+    - 1.0
+    - 0.16
+    title: '''Partial list of the rescued'', Chicago Sunday Tribune, 25 July 1915, page 6'
 - id: armory
   chapter: VII. The Armory
   narration: 'By the afternoon, the dead were carried to the Second Regiment Armory on the Near West Side. On the floor of its great hall they were laid out in rows,
@@ -241,7 +275,23 @@ scenes:
   - Eastland armory 1915 relatives
   - Chicago 1915 crowd waiting
   - George Halas 1915
-  images: []
+  images:
+  - file: curid:131541106
+    match: the dead were carried to the Second Regiment Armory
+    crop:
+    - 0.0
+    - 0.03
+    - 1.0
+    - 0.13
+    title: '''Bodies awaiting identification at Second Regiment Armory'', Chicago Sunday Tribune, 25 July 1915, page 4'
+  - file: curid:131541062
+    match: relatives were let in to look for their own
+    crop:
+    - 0.0
+    - 0.03
+    - 0.75
+    - 0.5
+    title: '''Names of the missing in the Eastland passenger list'', Chicago Sunday Tribune, 25 July 1915, page 3'
 - id: mourning
   chapter: VIII. A City in Mourning
   narration: In the days that followed, hundreds of funerals were held in Chicago and Cicero. The Western Electric Company gave a hundred thousand dollars for the
@@ -257,10 +307,26 @@ scenes:
   - Cicero Illinois 1915
   - American Red Cross 1915 Chicago
   images:
+  - file: curid:131541016
+    match: In the days that followed
+    crop:
+    - 0.0
+    - 0.03
+    - 1.0
+    - 0.52
+    title: '''Some of the dead and missing in tragedy'', Chicago Sunday Tribune, 25 July 1915, page 2'
   - file: curid:131576245
     match: hundreds of funerals were held
-  - file: curid:131540602
+  - file: curid:131545943
     match: a public appeal raised
+    crop:
+    - 0.12
+    - 0.8
+    - 0.37
+    - 1.0
+    title: Benefit for the Eastland victims, advertisement, Chicago Sunday Tribune, 25 July 1915, page 9
+  - file: curid:131540602
+    match: who were attracted by their singing
 - id: blame
   chapter: IX. Who Was to Blame?
   narration: 'On the day of the disaster the captain, the chief engineer and both mates were arrested. Federal and county investigations began at once, and the Department
@@ -284,6 +350,9 @@ scenes:
     - 1.0
     - 0.2
     title: '''Blame U.S. officials'', front page, Chicago Daily Tribune, 26 July 1915'
+  - file: curid:146640595
+    match: the Department of Commerce held its own board of inquiry
+    title: President Wilson with his cabinet, including Commerce Secretary William Redfield, 1916 (Library of Congress)
   - file: curid:131540042
     match: It indicted
     crop:
@@ -292,6 +361,8 @@ scenes:
     - 1.0
     - 0.17
     title: '''Ready to indict six men'', front page, Chicago Daily Tribune, 28 July 1915'
+  - file: curid:67191676
+    match: the defence was led by Clarence Darrow
 - id: wilmette
   chapter: X. The Ship That Came Back
   narration: 'On the fourteenth of August, after weeks of work, the Eastland was pumped out and pulled upright. She was sold at auction to the Illinois Naval Reserve,
@@ -303,7 +374,12 @@ scenes:
   - Eastland raised August 1915
   - UC-97 submarine Chicago 1919
   - naval reserve Great Lakes 1920s
-  images: []
+  images:
+  - file: curid:140058352
+    match: rebuilt as a gunboat
+  - file: curid:140056994
+    match: For a quarter of a century
+    title: Chicago Sunday Tribune, 28 October 1926, page 44 (the Wilmette and the naval reserve)
 - id: today
   chapter: XI. Remembering
   narration: For decades the Eastland was almost forgotten outside Chicago. The Titanic had its legends and its films. The Eastland had a few lines in the history
@@ -314,7 +390,19 @@ scenes:
   - Eastland disaster marker Chicago
   - Chicago River Clark Street today
   - Eastland memorial Bohemian National Cemetery
-  images: []
+  images:
+  - file: curid:131547063
+    match: The Titanic had its legends
+    crop:
+    - 0.17
+    - 0.06
+    - 0.6
+    - 0.2
+    title: '''Marine disasters of history and toll of human lives'', Chicago Sunday Tribune, 25 July 1915, page 12'
+  - file: curid:102533488
+    match: In 1989 a historical marker
+  - file: curid:38885997
+    match: The river still runs between Clark and LaSalle
 - id: closing
   narration: If you want more stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic next.
   candidates: []
