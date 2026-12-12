@@ -1,0 +1,12 @@
+# Chrome 12.12 evening - OPTIONAL extra scene for d3 (21-31 Jan): mexico. US Senate passed the Robinson resolution 25 Jan 1927 (unanimous vote per headline) urging arbitration of the dispute with Mexico. Houston Post-Dispatch Wed 26 Jan 1927 p1 (Portal to Texas History, public domain). Full page could not be uploaded (GitHub error) - only the crop.
+items:
+  - scene: mexico
+    kind: newspaper
+    source: texashistory
+    id: metapth1912520-m1-1
+    file: inbox/other/texas-houston-post-dispatch-1927-01-26-p1-senate-asks-arbitration-with-mexico.jpg
+    size: 700x820
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-01-26"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912520/m1/1/
+    note: "Headline SENATE ASKS ARBITRATION WITH MEXICO - Resolution by Robinson to Advise Against Coolidge Policy in Mexico Wins Unanimous Vote (Washington, 25 Jan, AP). Crop also shows an unrelated Fort Worth minister portrait (top left) and Port Growth column - zoom into the lower left in video."
