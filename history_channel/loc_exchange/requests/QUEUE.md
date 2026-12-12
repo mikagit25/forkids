@@ -864,3 +864,16 @@ Picks → `picks/chrome-YYYY-MM-DD/news-1927-01-d3-N.yaml`, scene: один из
 - `europe` +3 — франк стабилизирован 25.01 (Poincaré, заметка/фото); Allied military control ends in Germany 31.01.
 - `boulder` +2 — Swing-Johnson / Boulder Dam bill, январь 1927 (заметка, карикатура, фото каньона ≤1927).
 - `baseball` +2 — Ban Johnson ousted 23–24.01; Cobb & Speaker cleared 27–28.01 (заголовки, фото).
+
+## Owner decision 12.12 - NEW TOPICS (from YouTube Studio Research tab + our analytics)
+Our data (28 d): Titanic 1.2k views still drives the channel; 90% traffic from browse/suggested, search ~4%. Shorts work (Halifax telegraph 312, Blossom cow 258). So: topics next to what Titanic viewers already watch.
+Niche outliers seen in Studio Research (Dec 2026): Eastland 1915 (1.9M, 14x), Sultana 1865 (977k), USS Indianapolis 1945 (2.4M), Britannic (482k, 16x), Amelia Earhart (two news outliers - search for her plane), Mt St Helens 1980 (>100x), pioneer winter on the prairie (293k), Black Death (29x).
+
+Priority order (owner approved):
+1. Maritime series after Lusitania: Eastland 1915 -> Sultana 1865 -> USS Indianapolis 1945 -> Britannic 1916.
+2. Amelia Earhart (90th anniversary July 2027).
+3. 100th anniversaries 2027 (series + standalone): Lindbergh Atlantic flight (May 1927), Great Mississippi Flood (Apr-May 1927), Sacco & Vanzetti (Aug 1927), Mount Rushmore start, The Jazz Singer. Bath School disaster (May 1927) only with great care.
+4. Also 2027: Hindenburg 90 (May), Golden Gate Bridge 90 (May), Apollo 1 fire 60 (27 Jan, NASA PD).
+5. Make 2-3 Shorts from every long video.
+
+Chrome collects what the server cannot reach: loc.gov (Eastland Chicago Daily News photos, Earhart, Mississippi flood, Lindbergh), NHHC history.navy.mil (USS Indianapolis), NARA. Server please: write episode.yaml (scene ids) for Eastland first so picks can use real scene ids.
