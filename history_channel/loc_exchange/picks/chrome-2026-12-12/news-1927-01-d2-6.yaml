@@ -1,0 +1,136 @@
+# Chrome 12.12 - news-1927-01-d2 photos requested by server (scopes +3, smith +1, carlota +1). Wikimedia Commons, PD / no known restrictions, short side >= 900 px.
+# scopes: 1925 trial photos (Bain/LoC, Smithsonian Archives) - the 1927 ruling has no photos of its own; smith: Frank L. Smith at the White House 1926 (LoC National Photo Co.); carlota: 1860s portraits + Charlotte at Bouchout c.1914 (where she died 19 Jan 1927).
+items:
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/6/65/John_t_scopes.jpg
+    title: "John t scopes.jpg"
+    size: 1596x2076
+    license: "Public domain"
+    date: "1925-06"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/6/6e/John-neal-and-john-scopes-bain-1925.jpg
+    title: "John-neal-and-john-scopes-bain-1925.jpg"
+    size: 2652x3211
+    license: "Public domain"
+    date: "1925"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/3/3a/John_T._Scopes_LCCN2014718362.jpg
+    title: "John T. Scopes LCCN2014718362.jpg"
+    size: 3272x4754
+    license: "Public domain"
+    date: "1925"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/2/23/Dr._John_R._Neal%2C_John_T._Scopes_LCCN2014718360.jpg
+    title: "Dr. John R. Neal, John T. Scopes LCCN2014718360.jpg"
+    size: 3235x4779
+    license: "Public domain"
+    date: "1900"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/5/59/Tennessee_v._John_T._Scopes_Trial-_John_Thomas_Scopes_%28l%29_and_George_Washington_Rappleyea_%28r%29_%282898291163%29.jpg
+    title: "Tennessee v. John T. Scopes Trial- John Thomas Scopes (l) and George Washington Rappleyea (r) (2898291163).jpg"
+    size: 2402x2956
+    license: "No restrictions"
+    date: "2008-09-23 16:41"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/2/21/Tennessee_v._John_T._Scopes_Trial-_Outdoor_proceedings_on_July_20%2C_1925%2C_showing_William_Jennings_Bryan_and_Clarence_Darrow._%284_of_4_photos%29_%282899125158%29.jpg
+    title: "Tennessee v. John T. Scopes Trial- Outdoor proceedings on July 20, 1925, showing William Jennings Bryan and Clarence Darrow. (4 of 4 photos) (2899125158).jpg"
+    size: 2970x2402
+    license: "No restrictions"
+    date: "2008-09-23 16:52"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/1/13/Clarence_S._Darrow_interrogating_William_Jennings_Bryan%2C_Scopes_trial%2C_Dayton%2C_Tennessee%2C_July_20%2C_1925._%284324506037%29.jpg
+    title: "Clarence S. Darrow interrogating William Jennings Bryan, Scopes trial, Dayton, Tennessee, July 20, 1925. (4324506037).jpg"
+    size: 4964x3482
+    license: "No restrictions"
+    date: "2010-01-13 16:56"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/5/56/William_Jennings_Bryan_in_the_courtroom_at_the_Scopes_trial%2C_Dayton%2C_Tennessee%2C_July_1925._%284324503617%29.jpg
+    title: "William Jennings Bryan in the courtroom at the Scopes trial, Dayton, Tennessee, July 1925. (4324503617).jpg"
+    size: 3924x5712
+    license: "No restrictions"
+    date: "2010-01-13 17:21"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/7/71/Arthur_Garfield_Hays_reading_the_scientists%E2%80%99_testimony_into_the_record%2C_Scopes_trial%2C_Dayton%2C_Tennessee%2C_July_20%2C_1925..jpg
+    title: "Arthur Garfield Hays reading the scientists’ testimony into the record, Scopes trial, Dayton, Tennessee, July 20, 1925..jpg"
+    size: 4985x3457
+    license: "No restrictions"
+    date: "1925"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/6/67/Tennessee_v._John_T._Scopes_Trial-_Rhea_County_%28Tennessee%29_Courthouse_%282898294869%29.jpg
+    title: "Tennessee v. John T. Scopes Trial- Rhea County (Tennessee) Courthouse (2898294869).jpg"
+    size: 2359x2970
+    license: "No restrictions"
+    date: "2008-09-23 16:41"
+  - scene: scopes
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a1/Tennessee_v._John_T._Scopes_Trial-_F.E._Robinson%27s_Drugstore%2C_Main_Street%2C_Dayton%2C_Tennessee._%282898262713%29.jpg
+    title: "Tennessee v. John T. Scopes Trial- F.E. Robinson's Drugstore, Main Street, Dayton, Tennessee. (2898262713).jpg"
+    size: 2388x2956
+    license: "No restrictions"
+    date: "2008-09-23 16:39"
+  - scene: smith
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/4/44/Allen_F._Moore_%28right%29_Republican_National_Committee_from_Illinois_with_former_Representative_Frank_L._Smith_who_defeated_Senator_McKinley_in_the_recent_primaries_in_Illinois_were_White_LCCN2016888002.jpg
+    title: "Allen F. Moore (right) Republican National Committee from Illinois with former Representative Frank L. Smith who defeated Senator McKinley in the recent primaries in Illinois were White LCCN2016888002.jpg"
+    size: 7752x10008
+    license: "Public domain"
+    date: "1926"
+  - scene: carlota
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/1/13/Carlota_LCCN2004671924.jpg
+    title: "Carlota LCCN2004671924.jpg"
+    size: 1205x1536
+    license: "Public domain"
+    date: "1864"
+  - scene: carlota
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/7/76/Empress_Carlota_of_Mexico%2C_full-length_portrait%2C_standing%2C_in_formal_gown%2C_facing_left_LCCN2005681361.jpg
+    title: "Empress Carlota of Mexico, full-length portrait, standing, in formal gown, facing left LCCN2005681361.jpg"
+    size: 1237x1536
+    license: "Public domain"
+    date: "1864"
+  - scene: carlota
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/5/53/Emperor_Maximilian_I_and_Empress_Carlota_of_Mexico.jpg
+    title: "Emperor Maximilian I and Empress Carlota of Mexico.jpg"
+    size: 1177x1845
+    license: "Public domain"
+    date: "1860s"
+  - scene: carlota
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/2/24/La_princesse_Charlotte_de_Belgique%2C_imp%C3%A9ratrice_du_Mexique_%C3%A0_Bouchout_vers_1914.jpg
+    title: "La princesse Charlotte de Belgique, impératrice du Mexique à Bouchout vers 1914.jpg"
+    size: 3120x4160
+    license: "Public domain"
+    date: "2019-12-28 15:35:12"
+  - scene: carlota
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d3/Charlotte_Imp%C3%A9ratrice_du_Mexique.jpg
+    title: "Charlotte Impératrice du Mexique.jpg"
+    size: 2910x4936
+    license: "Public domain"
+    date: "19th century"
+  - scene: carlota
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Charlotte_of_Belgium%2C_Empress_of_Mexico.jpg
+    title: "Charlotte of Belgium, Empress of Mexico.jpg"
+    size: 2068x2784
+    license: "Public domain"
+    date: "19th century"
+  - scene: carlota
+    source: commons
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Bouchout_Castle_Armes_1843.jpg
+    title: "Bouchout Castle Armes 1843.jpg"
+    size: 2516x2968
+    license: "Public domain"
+    date: "1843-01"
