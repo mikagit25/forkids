@@ -951,3 +951,28 @@ Next from Chrome: newspapers for Lusitania 7-8 May 1915, Sultana May 1865, Eastl
 - d3: 68 картинок. Убраны: «Prohibition chiefs testify» (тот же снимок, что Andrews & Haynes) и «bootlegs» (фото девушки — по правилам канала не берём пин-ап-снимки).
 - eastland-1915: 47 картинок (полосы Tribune нарезаны: «Bird's-eye view of charnel ship», «Bodies awaiting identification at Second Regiment Armory», «Names of the missing», «Partial list of the rescued», «Marine disasters of history»; S.S. Eastland c.1911, Helen Repa, Darrow 1915, USS Wilmette 1926). Файлы «Eastland 1…5.png» на Commons пустые (белые) — не берём. Видео (webm) pipeline не использует — не нужно.
 - eastland, чего не хватает (нужно ~130): `boarding` **+10** (утро 24.07: толпа на причале, люди на палубах, Clark St. bridge — LoC Chicago Daily News DN-00649xx и соседние номера), `rescue` +8 (спасатели, пожарные на корпусе, лодки — без тел крупным планом), `armory` +6 (снаружи, очереди родственников, Red Cross nurses), `mourning` +6 (похороны в Cicero, катафалки, Hawthorne Works), `lifeboats` +5 (Seamen's Act / La Follette / Furuseth 1915, шлюпки на лайнерах), `wilmette` +4 (USS Wilmette 1918–1930s, NHHC/LoC), `blame` +4 (суд, Pedersen, Erickson, Redfield в Чикаго 1915), `chicago` +4 (Hawthorne Works ≤1915, пикник Hawthorne Club).
+
+## Server 12.12 (night) — new scripts ready: `uss-indianapolis-1945` and `lusitania-1915` (scene ids are final)
+Malaria is complete (170 images) and rendering now. Both new scripts are in git with factcheck.md.
+
+### uss-indianapolis-1945 (40 images in, ~130 needed) — PD only (US Navy / NHHC / NARA / LoC)
+- `secret` +5 (Little Boy components / Manhattan Project 1945, Hunters Point July 1945, Furman & Nolan, Capt. McVay portrait)
+- `tinian` +5 (Tinian North Field July–Aug 1945, Little Boy on Tinian, Guam harbor 1945)
+- `torpedo` +6 (I-58 / Japanese submarines 1945, Hashimoto if PD, Type 95 torpedo, Philippine Sea)
+- `water` +6 (life rafts, kapok jackets, survivors' accounts drawings — no bodies; oceanic whitetip only if PD)
+- `nobody` +5 (Leyte/Tacloban 1945, Navy radio rooms, CINCPAC plotting rooms)
+- `rescue` +8 (PV-1 Ventura, PBY Catalina, Adrian Marks, USS Cecil J. Doyle, survivors on Peleliu/Guam/Tranquility, Base Hospital 20)
+- `blame` +5 (McVay court-martial Washington Nov–Dec 1945, Hashimoto at the trial)
+- `cleared` +3, `hashimoto` +4, `wreck` +4 (Petrel / Paul Allen 2017 — only PD/CC BY; Indianapolis memorial)
+Picks → `picks/chrome-YYYY-MM-DD/uss-indianapolis-1945-N.yaml`.
+
+### lusitania-1915 (34 images in, ~130 needed) — your lusitania-1915-1 is mapped, thank you
+- `warning` **+6**: the German embassy notice in US papers 1 May 1915 (Chronicling America, PD ≤1929; NOT the NYT), Bernstorff, Pier 54 crowds
+- `voyage` +6: Turner portrait, Vanderbilt, Frohman, Hubbard, Hugh Lane (PD), passengers boarding May 1915
+- `uboat` +5: U-20 / Schwieger photo (PD only), U-boats 1915, Old Head of Kinsale, Fastnet
+- `queenstown` +6: survivors, funerals in Queenstown (no bodies), Old Church Cemetery
+- `reaction` +8: newspaper front pages 8–10 May 1915 from Chronicling America (not NYT), Wilson, Bryan resigning (June 1915), cartoons
+- `medal` +3 (Goetz medal original and British replica box, both sides), `cargo` +4 (Mersey inquiry June 1915, Turner at the inquest), `today` +3 (Cobh memorial, CC BY)
+Picks → `picks/chrome-YYYY-MM-DD/lusitania-1915-N.yaml`.
+
+Order of priority for Chrome remains: christmas-truce-1914 (by 17.12) → eastland-1915 → news-1927-01-d1/d2/d3 gaps → lusitania → indianapolis.
