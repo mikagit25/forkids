@@ -1,0 +1,128 @@
+# Chrome 12.12 - USS INDIANAPOLIS (CA-35) 1932-1945. 25 US Navy photos from NHHC (history.navy.mil, server cannot reach it), uploaded to inbox/other/. US Government work = public domain.
+# Episode not created yet: scene names PROVISIONAL (ship, peacetime, war, flagship, tinian, final_voyage, rescue) - remap to episode.yaml. All ~1280 px wide.
+items:
+  - scene: ship
+    source: navy
+    id: nh-706
+    file: inbox/other/navy-nh-706-indianapolis-steaming-at-high-speed-while-running-tri.jpg
+    note: " NH 706 USS Indianapolis (CA-35) Steaming at high speed while running trials at the time of her completion, 1932. U.S. Naval History and Heritage Command Photograph. – last posted date: Dec 11, 2014 "
+  - scene: peacetime
+    source: navy
+    id: nh-678
+    file: inbox/other/navy-nh-678-indianapolis-under-the-skyline-uss-indianapolis-ca-35.jpg
+    note: " NH 678 USS INDIANAPOLIS (CA-35) Under the skyline, USS INDIANAPOLIS (CA-35) with President Franklin D. Roosevelt aboard enters the New York harbor during fleet review, 31 May 1934. – last posted date: Jul 06, 2015 "
+  - scene: peacetime
+    source: navy
+    id: nh-680
+    file: inbox/other/navy-nh-680-indianapolis-with-president-franklin-d-roosevelt-aboa.jpg
+    note: " NH 680 USS INDIANAPOLIS (CA-35) With president Franklin D. Roosevelt aboard (ship left foreground) and USS PENNSYLVANIA (BB-38) flagship of Admiral D.F. Sellers (right, foreground) during fleet review at New York, 31 May 1934. – last poste"
+  - scene: war
+    source: navy
+    id: 19-n-47563
+    file: inbox/other/navy-19-n-47563-indianapolis-steaming-down-the-channel-off-the-mare-i.jpg
+    note: " 19-N-47563 USS INDIANAPOLIS (CA-35) Steaming down the channel, off the Mare Island Navy Yard, 2 May 1943. – last posted date: Mar 29, 2016 "
+  - scene: war
+    source: navy
+    id: 19-n-47565
+    file: inbox/other/navy-19-n-47565-indianapolis-off-the-mare-island-navy-yard-2-may-1943.jpg
+    note: " 19-N-47565 USS INDIANAPOLIS (CA-35) Off the Mare Island Navy Yard, 2 May 1943. Note: difference in reflections of glossy boottoping paint and matte hull paint; starboard whaleboat swung out and manned. – last posted date: Mar 29, 2016 "
+  - scene: war
+    source: navy
+    id: nh-83607
+    file: inbox/other/navy-nh-83607-indianapolis-off-san-francisco-california-1-may-1944-.jpg
+    note: " NH 83607 USS Indianapolis (CA-35) Off San Francisco, California, 1 May 1944, after overhaul and repainting with pattern camouflage. U.S. Naval History and Heritage Command Photograph. – last posted date: Mar 03, 2015 "
+  - scene: war
+    source: navy
+    id: 19-n-76906
+    file: inbox/other/navy-19-n-76906-indianapolis-off-the-mare-island-navy-yard-9-dec-1944.jpg
+    note: " 19-N-76906 USS INDIANAPOLIS (CA-35) Off the Mare Island Navy Yard, 9 Dec. 1944. – last posted date: Mar 28, 2016 "
+  - scene: war
+    source: navy
+    id: nh-53232
+    file: inbox/other/navy-nh-53232-indianapolis-under-fire-by-japanese-shore-batteries-d.jpg
+    note: " NH 53232 USS Indianapolis (CA-35) Under fire by Japanese shore batteries, during the invasion of Saipan, June 1944. U.S. Naval History and Heritage Command Photograph. – last posted date: Feb 23, 2015 "
+  - scene: war
+    source: navy
+    id: nh-53231
+    file: inbox/other/navy-nh-53231-indianapolis-in-a-pacific-harbor-circa-may-october-19.jpg
+    note: " NH 53231 USS Indianapolis (CA-35) In a Pacific harbor, circa May-October 1944. U.S. Naval History and Heritage Command Photograph. – last posted date: Feb 23, 2015 "
+  - scene: tinian
+    source: navy
+    id: nh-73655
+    file: inbox/other/navy-nh-73655-indianapolis-preparing-to-leave-tinian-after-deliveri.jpg
+    note: " NH 73655 USS Indianapolis (CA-35) Preparing to leave Tinian after delivering atomic bomb components, circa 26 July 1945. She was sunk on 30 July, while en route to the Philippines. Donation of Major Harley G. Toomey, Jr., USAF(Retired), 19"
+  - scene: tinian
+    source: navy
+    id: nh-93826
+    file: inbox/other/navy-nh-93826-indianapolis-in-center-distance-at-tinian-circa-26-ju.jpg
+    note: " NH 93826 USS INDIANAPOLIS (CA-35) In center distance, at Tinian, circa 26 July 1945, at the time she delivered atomic bomb materials. Photographed by the donor. View looking south from the south end of Tinian, with Aguijan Island in the ba"
+  - scene: flagship
+    source: navy
+    id: nh-62778
+    file: inbox/other/navy-nh-62778-indianapolis-admiral-ernest-j-king-commander-in-chief.jpg
+    note: " NH 62778 USS Indianapolis (CA-35) Admiral Ernest J. King, Commander-in-Chief, U.S. Fleet, (center), with Admiral Chester W. Nimitz, Commander-in-Chief, Pacific Fleet and Pacific Ocean Areas (left) and Admiral Raymond A. Spruance, Commander"
+  - scene: flagship
+    source: navy
+    id: 80-g-317645
+    file: inbox/other/navy-80-g-317645-indianapolis-and-fleet-admiral-nimitz-cincpac-aboard-.jpg
+    note: " 80-G-317645 Admiral Raymond Spruance Com5Flt and Fleet Admiral Nimitz CINCPAC aboard USS INDIANAPOLIS (CA-35) at Guam in February 1945. – last posted date: Mar 03, 2016 "
+  - scene: flagship
+    source: navy
+    id: nh-53233
+    file: inbox/other/navy-nh-53233-indianapolis-commander-fifth-fleet-with-his-staff-on-.jpg
+    note: " NH 53233 Admiral Raymond A. Spruance, USN Commander, Fifth Fleet With his staff, on board USS Indianapolis (CA-35), circa 1944-1945. U.S. Naval History and Heritage Command Photograph. – last posted date: Feb 23, 2015 "
+  - scene: flagship
+    source: navy
+    id: nh-49705
+    file: inbox/other/navy-nh-49705-indianapolis-photographed-on-board-uss-indianapolis-c.jpg
+    note: " NH 49705 Admiral Raymond A. Spruance, Vice Admiral Marc A. Mitscher, Fleet Admiral Chester W. Nimitz and Vice Admiral Willis A. Lee, Jr. (listed from left to right) Photographed on board USS Indianapolis (CA-35) in February 1945. The origi"
+  - scene: war
+    source: navy
+    id: nh-94639
+    file: inbox/other/navy-nh-94639-indianapolis-photo-nh-94639-mail-buoy-watch-aboard-us.jpg
+    note: " NH 94639 &quot;Mail Buoy Watch&quot; Photo #: NH 94639 Mail Buoy Watch Aboard USS Indianapolis (CA-35) in the Bering Sea, 10 March 1943. This photo represents a learning experience sometimes visited upon green recruits by older and wiser c"
+  - scene: ship
+    source: navy
+    id: nh-67829
+    file: inbox/other/navy-nh-67829-indianapolis-sunk-into-the-philippine-sea-30-july-194.jpg
+    note: " NH 67829 USS INDIANAPOLIS (CA-35) 1932-1945 Sunk into the Philippine Sea, 30 July 1945, stricken from the Navy list 1 September 1945. – last posted date: Jun 18, 2015 "
+  - scene: ship
+    source: navy
+    id: nh-903
+    file: inbox/other/navy-nh-903-indianapolis-from-a-painting-no-8-by-lieutenant-arthu.jpg
+    note: " NH 903 'Thirty Knots,' USS INDIANAPOLIS (CA-35, 1932-1945) From a painting, no. 8, by Lieutenant Arthur Beaumont, USNRF, 1933. – last posted date: Jul 06, 2015 "
+  - scene: ship
+    source: navy
+    id: nh-94640
+    file: inbox/other/navy-nh-94640-indianapolis-at-cold-bay-alaska-october-1942-collecti.jpg
+    note: " NH 94640 USS Indianapolis (CA-35) At Cold Bay, Alaska, October 1942. Collection of Vice Admiral Robert C. Giffen, USN. U.S. Naval History and Heritage Command Photograph. – last posted date: Mar 04, 2015 "
+  - scene: peacetime
+    source: navy
+    id: nh-70929
+    file: inbox/other/navy-nh-70929-indianapolis-president-franklin-d-roosevelt-near-the-.jpg
+    note: " NH 70929 South American Cruise: FDR President Franklin D. Roosevelt near the #2 turret of USS Indianapolis (CA-35) while on his 'Good Neighbor' cruise to South America, November 1936. – last posted date: Aug 11, 2015 "
+  - scene: peacetime
+    source: navy
+    id: nh-68047
+    file: inbox/other/navy-nh-68047-indianapolis-nh-68047-south-american-cruise-franklin-.jpg
+    note: " NH 68047 South American Cruise: Franklin D. Roosevelt Sailors line the deck as President Franklin D. Roosevelt, comes aboard USS INDIANAPOLIS (CA-35). USS INDIANAPOLIS (CA-35), carries the president on his 'Good Neighbor' cruise to South A"
+  - scene: final_voyage
+    source: navy
+    id: 19-n-86911
+    file: inbox/other/navy-19-n-86911-indianapolis-final-overhaul-mare-island-10-july-1945.jpg
+    note: "Off Mare Island Navy Yard, 10 July 1945, after final overhaul (Bureau of Ships, NARA)"
+  - scene: final_voyage
+    source: navy
+    id: 80-g-336932
+    file: inbox/other/navy-80-g-336932-indianapolis-crew-in-well-deck-1945.jpg
+    note: "Crew pose in the well deck during WWII, received 24 Aug 1945 (NARA)"
+  - scene: final_voyage
+    source: navy
+    id: 19-n-86914
+    file: inbox/other/navy-19-n-86914-indianapolis-astern-mare-island-10-july-1945.jpg
+    note: "View from astern off Mare Island, 10 July 1945 (NARA)"
+  - scene: rescue
+    source: navy
+    id: 80-g-490322
+    file: inbox/other/navy-80-g-490322-indianapolis-survivors-en-route-to-hospital-aug-1945.jpg
+    note: "Survivors en route to hospital, Base Hospital No. 20 Peleliu, released 14 Aug 1945 (NARA)"
