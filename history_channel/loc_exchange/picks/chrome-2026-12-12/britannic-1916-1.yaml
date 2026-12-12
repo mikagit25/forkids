@@ -1,0 +1,234 @@
+# Chrome 12.12 evening - HMHS BRITANNIC 1916 (maritime series #4). Wikimedia Commons, PD (Harland & Wolff / press / Gallica). Scenes: construction (Belfast 1913-14, Arrol gantry, launch 26 Feb 1914), design (artist conceptions of interiors never completed), hospital_ship (1915-16 Moudros, Naples, Southampton, decks, lifeboats), sinking (21 Nov 1916 Kea channel - map, survivors photo, French press picture).
+items:
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic turbines being assembled.JPG"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic_turbines_being_assembled.JPG
+    size: 2449x1848
+    license: "Public domain"
+    date: "1915"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic.jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic.jpg
+    size: 5026x2892
+    license: "Public domain"
+    date: "between De"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Britannic Funnel in transport.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic_Funnel_in_transport.jpg
+    size: 5800x4000
+    license: "Public domain"
+    date: "1914"
+  - scene: sinking
+    kind: photo
+    source: commons
+    title: "File:Canal de Kea Britannic.png"
+    url: https://commons.wikimedia.org/wiki/File:Canal_de_Kea_Britannic.png
+    size: 1581x1153
+    license: "Public domain"
+    date: "2015-07-31"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Britannic in Arrol Gantry during Construction.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic_in_Arrol_Gantry_during_Construction.jpg
+    size: 1857x1406
+    license: "Public domain"
+    date: "1913-10-21"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic at Moudros.jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic_at_Moudros.jpg
+    size: 2200x1578
+    license: "Public domain"
+    date: "circa 1916"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Britannic Fitting Out.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic_Fitting_Out.jpg
+    size: 6000x4505
+    license: "Public domain"
+    date: "1914-03"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Rms britannic during construction in belfast.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Rms_britannic_during_construction_in_belfast.jpg
+    size: 4598x6000
+    license: "Public domain"
+    date: "1914-01-16"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Launch of rms britannic, 1914.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Launch_of_rms_britannic,_1914.jpg
+    size: 802x1210
+    license: "Public domain"
+    date: "1914-02-26"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic Sailing.jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic_Sailing.jpg
+    size: 744x801
+    license: "Public domain"
+    date: "1916-10"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:Britannic in Naples for Coaling.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic_in_Naples_for_Coaling.jpg
+    size: 2400x1650
+    license: "Public domain"
+    date: "between 19"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:Hmhs britannic departing from naples.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hmhs_britannic_departing_from_naples.jpg
+    size: 2925x4032
+    license: "Public domain"
+    date: "1916-02-04"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:Hmhs britannic at southampton.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hmhs_britannic_at_southampton.jpg
+    size: 960x727
+    license: "Public domain"
+    date: "circa 1916"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:Hmhs britannic departing from moudros to great britain (2).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hmhs_britannic_departing_from_moudros_to_great_britain_(2).jpg
+    size: 4221x2138
+    license: "Public domain"
+    date: "1916-10"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic arriving in Naples.jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic_arriving_in_Naples.jpg
+    size: 2434x1551
+    license: "Public domain"
+    date: "1916"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:Lifeboats of HMHS Britannic.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lifeboats_of_HMHS_Britannic.jpg
+    size: 1600x2462
+    license: "Public domain"
+    date: "between 19"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic Maiden Voyage in Moudros.jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic_Maiden_Voyage_in_Moudros.jpg
+    size: 1380x764
+    license: "Public domain"
+    date: "1915-12"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Britannic's 1st Class Dining Room Structure Under Construction.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic%27s_1st_Class_Dining_Room_Structure_Under_Construction.jpg
+    size: 1920x1272
+    license: "Public domain"
+    date: "1913-10-21"
+  - scene: design
+    kind: photo
+    source: commons
+    title: "File:RMS Britannic 1914 Model.jpg"
+    url: https://commons.wikimedia.org/wiki/File:RMS_Britannic_1914_Model.jpg
+    size: 4019x2997
+    license: "Public domain"
+    date: "circa 1914"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Arrol Gantry and HMHS Britannic in February 1914.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Arrol_Gantry_and_HMHS_Britannic_in_February_1914.jpg
+    size: 3759x2833
+    license: "Public domain"
+    date: "1914-02"
+  - scene: construction
+    kind: photo
+    source: commons
+    title: "File:Britannic & Olympic Sisters Together in Belfast Shipyard.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic_%26_Olympic_Sisters_Together_in_Belfast_Shipyard.jpg
+    size: 1420x1188
+    license: "Public domain"
+    date: "circa 1915"
+  - scene: design
+    kind: photo
+    source: commons
+    title: "File:Britannic's Grand Staircase Drawing Conception.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic%27s_Grand_Staircase_Drawing_Conception.jpg
+    size: 1286x1512
+    license: "Public domain"
+    date: "circa 1914"
+  - scene: design
+    kind: photo
+    source: commons
+    title: "File:Britannic's 1st Class Restaurant Conception.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic%27s_1st_Class_Restaurant_Conception.jpg
+    size: 1522x1014
+    license: "Public domain"
+    date: "circa 1914"
+  - scene: design
+    kind: photo
+    source: commons
+    title: "File:Artist Conception of Britannic's 1st Class General Room.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Artist_Conception_of_Britannic%27s_1st_Class_General_Room.jpg
+    size: 1732x762
+    license: "Public domain"
+    date: "circa 1914"
+  - scene: design
+    kind: photo
+    source: commons
+    title: "File:Britannic's 1st Class Swimming Pool Conception.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic%27s_1st_Class_Swimming_Pool_Conception.jpg
+    size: 1508x1028
+    license: "Public domain"
+    date: "circa 1914"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic's GSC Unique Real Picture.jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic%27s_GSC_Unique_Real_Picture.jpg
+    size: 1500x792
+    license: "Public domain"
+    date: "between 19"
+  - scene: hospital_ship
+    kind: photo
+    source: commons
+    title: "File:HMHS Britannic Boat Deck.jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMHS_Britannic_Boat_Deck.jpg
+    size: 4096x2095
+    license: "Public domain"
+    date: "between 19"
+  - scene: sinking
+    kind: photo
+    source: commons
+    title: "File:Navire-hôpital britannique coulé en Méditerranée (le Britannic) - btv1b69527698.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Navire-h%C3%B4pital_britannique_coul%C3%A9_en_M%C3%A9diterran%C3%A9e_(le_%22Britannic%22)_-_btv1b69527698.jpg
+    size: 4072x2968
+    license: "Public domain"
+    date: "between De"
+  - scene: sinking
+    kind: photo
+    source: commons
+    title: "File:Britannic's survivors.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic%27s_survivors.jpg
+    size: 5494x3826
+    license: "Public domain"
+    date: "1916-11-21"
