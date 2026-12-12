@@ -1,0 +1,914 @@
+# Chrome 12.12 evening - AMELIA EARHART (90th anniversary of the 1937 disappearance). Wikimedia Commons, PD only (mostly LoC/NARA/press). Provisional scenes by title keywords - verify.
+items:
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart.jpg
+    size: 1126x1509
+    license: "Public domain"
+    date: "circa 1928"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart - GPN-2002-000211.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_-_GPN-2002-000211.jpg
+    size: 2991x2367
+    license: "Public domain"
+    date: ""
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart LOC hec.40747.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_LOC_hec.40747.jpg
+    size: 4703x3773
+    license: "Public domain"
+    date: "1936date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart and group.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_and_group.jpg
+    size: 926x763
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart, center. White House.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart,_center._White_House.jpg
+    size: 937x762
+    license: "Public domain"
+    date: "[1932 or 1"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart, left standing.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart,_left_standing.jpg
+    size: 954x759
+    license: "Public domain"
+    date: "[1935]"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart, left.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart,_left.jpg
+    size: 956x771
+    license: "Public domain"
+    date: ""
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Royal S. Copeland and Amelia Earhart.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Royal_S._Copeland_and_Amelia_Earhart.jpg
+    size: 5109x3958
+    license: "Public domain"
+    date: "1936date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart center2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_center2.jpg
+    size: 929x770
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small.jpg
+    size: 1395x1038
+    license: "Public domain"
+    date: "1937-03"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Face detail, Earhart (cropped).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Face_detail,_Earhart_(cropped).jpg
+    size: 766x956
+    license: "Public domain"
+    date: "circa 1928"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart Visits the NACA (And Gets Her Coat Caught in a Wind Tunnel!) (amelia-earhart-visits-naca-gets-her-coat-caught-wind-tunnel-2).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_Visits_the_NACA_(And_Gets_Her_Coat_Caught_in_a_Wind_Tunnel!)_(amelia-earhart-visits-naca-gets-her-coat-caught-wind-tunnel-2).jpg
+    size: 1041x859
+    license: "Public domain"
+    date: "Taken on 5"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart from page 35 of 20 Hours 40 Min.png"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_from_page_35_of_20_Hours_40_Min.png
+    size: 812x1035
+    license: "Public domain"
+    date: "1928-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart in her first training plane, 1920.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_in_her_first_training_plane,_1920.jpg
+    size: 773x1227
+    license: "Public domain"
+    date: "1920-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart on horseback from 20 Hrs 40 Min.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_on_horseback_from_20_Hrs_40_Min.jpg
+    size: 1638x1265
+    license: "Public domain"
+    date: "1928-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:The Fun of It-fp103-Amelia Earhart in Lockheed-Vega.jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_Fun_of_It-fp103-Amelia_Earhart_in_Lockheed-Vega.jpg
+    size: 2253x2976
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: friendship_1928
+    kind: photo
+    source: commons
+    title: "File:Two poses of Amelia Earhart, 1928 by Times Wide World.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Two_poses_of_Amelia_Earhart,_1928_by_Times_Wide_World.jpg
+    size: 1361x1958
+    license: "Public domain"
+    date: "06-04-1928"
+  - scene: friendship_1928
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart explaining airplane's mechanism, 1928 in Framingham, Massachusetts.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_explaining_airplane%27s_mechanism,_1928_in_Framingham,_Massachusetts.jpg
+    size: 2152x1329
+    license: "Public domain"
+    date: "06-05-1928"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart Schule Wiesbaden 2024-10-05 01.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_Schule_Wiesbaden_2024-10-05_01.jpg
+    size: 8368x5584
+    license: "CC0"
+    date: "2024-10-05"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Study of Amelia Earhart (Felten), Hays, Kansas.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Study_of_Amelia_Earhart_(Felten),_Hays,_Kansas.jpg
+    size: 1790x2070
+    license: "CC0"
+    date: "2023-07-13"
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:Amelia earhart 1937.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_earhart_1937.jpg
+    size: 937x740
+    license: "Public domain"
+    date: ""
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg
+    size: 4824x3514
+    license: "Public domain"
+    date: "1937-03"
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:Lockheed Model 10 Electra (14842213859).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Model_10_Electra_(14842213859).jpg
+    size: 2400x1636
+    license: "CC0"
+    date: "2013-05-21"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 12).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_12).jpg
+    size: 2000x1355
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart, 8c airmail, 1963 issue.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart,_8c_airmail,_1963_issue.jpg
+    size: 940x1434
+    license: "Public domain"
+    date: "1963"
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:Amerikaanse pilote, vliegenier Amelia Earhart (1897-1937) in vliegoverall bij een vliegtuig, SFA005001551.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amerikaanse_pilote,_vliegenier_Amelia_Earhart_(1897-1937)_in_vliegoverall_bij_een_vliegtuig,_SFA005001551.jpg
+    size: 3380x2081
+    license: "Public domain"
+    date: "6 June 193"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart - GPN-2002-000211 (restored).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_-_GPN-2002-000211_(restored).jpg
+    size: 2991x2367
+    license: "Public domain"
+    date: ""
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 1).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_1).jpg
+    size: 2000x1333
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 2).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_2).jpg
+    size: 2000x1333
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 3).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_3).jpg
+    size: 1638x2000
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 4).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_4).jpg
+    size: 2000x1499
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 5).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_5).jpg
+    size: 1499x2000
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 6).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_6).jpg
+    size: 2000x1499
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 7).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_7).jpg
+    size: 2000x1499
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 8).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_8).jpg
+    size: 2000x1499
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 9).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_9).jpg
+    size: 1499x2000
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 10).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_10).jpg
+    size: 2000x1499
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 11).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_11).jpg
+    size: 2000x1499
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 13).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_13).jpg
+    size: 2000x1333
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 14).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_14).jpg
+    size: 1648x1999
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 15).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_15).jpg
+    size: 2000x1345
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 16).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_16).jpg
+    size: 2000x1367
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 17).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_17).jpg
+    size: 1586x2000
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 18).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_18).jpg
+    size: 2000x1333
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 19).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_19).jpg
+    size: 1282x2000
+    license: "CC0"
+    date: "1927-1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd8ca31eb48905ef27202f4a21ae (page 1).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Receiver,_Western_Wireless,_Type_7,_Earhart,_1935_Pacific_Flight_-_DPLA_-_3b50bd8ca31eb48905ef27202f4a21ae_(page_1).jpg
+    size: 2000x1538
+    license: "CC0"
+    date: "1930-1934"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd8ca31eb48905ef27202f4a21ae (page 2).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Receiver,_Western_Wireless,_Type_7,_Earhart,_1935_Pacific_Flight_-_DPLA_-_3b50bd8ca31eb48905ef27202f4a21ae_(page_2).jpg
+    size: 2000x1833
+    license: "CC0"
+    date: "1930-1934"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd8ca31eb48905ef27202f4a21ae (page 3).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Receiver,_Western_Wireless,_Type_7,_Earhart,_1935_Pacific_Flight_-_DPLA_-_3b50bd8ca31eb48905ef27202f4a21ae_(page_3).jpg
+    size: 2000x1493
+    license: "CC0"
+    date: "1930-1934"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd8ca31eb48905ef27202f4a21ae (page 4).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Receiver,_Western_Wireless,_Type_7,_Earhart,_1935_Pacific_Flight_-_DPLA_-_3b50bd8ca31eb48905ef27202f4a21ae_(page_4).jpg
+    size: 2000x1542
+    license: "CC0"
+    date: "1930-1934"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart NASA GPN-2000-001389.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_NASA_GPN-2000-001389.jpg
+    size: 2908x2400
+    license: "Public domain"
+    date: "1928-11-05"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart received by President Coolidge.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_received_by_President_Coolidge.jpg
+    size: 761x952
+    license: "Public domain"
+    date: "2 November"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart of transatlantic fame is received by President Coolidge. Miss Amelia Earhart of Boston (left) who was the first woman to fly across the Atlantic, was received by President LCCN2016889076.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_of_transatlantic_fame_is_received_by_President_Coolidge._Miss_Amelia_Earhart_of_Boston_(left)_who_was_the_first_woman_to_fly_across_the_Atlantic,_was_received_by_President_LCCN2016889076.jpg
+    size: 793x1024
+    license: "Public domain"
+    date: "1928"
+  - scene: friendship_1928
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart, 1928.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart,_1928.jpg
+    size: 2612x3921
+    license: "Public domain"
+    date: "The earlie"
+  - scene: friendship_1928
+    kind: photo
+    source: commons
+    title: "File:Earhart Climbs Burry Port Harbour Wall.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_Climbs_Burry_Port_Harbour_Wall.jpg
+    size: 2816x2084
+    license: "CC0"
+    date: "1928"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5b.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5b.jpg
+    size: 2080x1544
+    license: "Public domain"
+    date: ""
+  - scene: atlantic_1932
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B of Amelia Earhart c1932.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B_of_Amelia_Earhart_c1932.jpg
+    size: 3826x1823
+    license: "Public domain"
+    date: "circa 1932"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - Blick ins Cockpit.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_Blick_ins_Cockpit.jpg
+    size: 3847x4852
+    license: "CC0"
+    date: "2015-10-05"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed Vega 5B, Amelia Earhart - Transatlantikflug.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_Transatlantikflug.jpg
+    size: 8688x5792
+    license: "CC0"
+    date: "2016-12-28"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed 5B Vega, Bought by Amelia Earhart, 1930 (10437721436).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_5B_Vega,_Bought_by_Amelia_Earhart,_1930_(10437721436).jpg
+    size: 5184x3456
+    license: "CC0"
+    date: "2011-07-22"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed 5B Vega, Bought by Amelia Earhart, 1930 (10437160624).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_5B_Vega,_Bought_by_Amelia_Earhart,_1930_(10437160624).jpg
+    size: 3888x2592
+    license: "CC0"
+    date: "2009-07-16"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Lockheed 5B Vega, Bought by Amelia Earhart, 1930 (10665610274).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lockheed_5B_Vega,_Bought_by_Amelia_Earhart,_1930_(10665610274).jpg
+    size: 5184x3456
+    license: "CC0"
+    date: "1978-08-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Ob Nu 060509 AVA 001 422731993 PicID-Full Scale Model Lockheed Vega 5 Used in some taxiing scenes in the 2009 movie Amelia Mock-up of aircraft flown by Amelia Earhart who became the first woman to fly solo across the Atl (55689759186).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ob_Nu_060509_AVA_001_422731993_PicID-Full_Scale_Model_Lockheed_Vega_5_Used_in_some_taxiing_scenes_in_the_2009_movie_Amelia_Mock-up_of_aircraft_flown_by_Amelia_Earhart_who_became_the_first_woman_to_fly_solo_across_the_Atl_(55689759186).jpg
+    size: 2000x1566
+    license: "Public domain"
+    date: "4 December"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Aerial view of Maranhao2.JPG"
+    url: https://commons.wikimedia.org/wiki/File:Aerial_view_of_Maranhao2.JPG
+    size: 1331x1057
+    license: "Public domain"
+    date: "1931"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:StateLibQld 1 114664 Men and women who rival the birds, 1930.jpg"
+    url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_114664_Men_and_women_who_rival_the_birds,_1930.jpg
+    size: 733x1000
+    license: "Public domain"
+    date: "1930-06-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhartwalker.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhartwalker.jpg
+    size: 1062x1455
+    license: "Public domain"
+    date: "circa 1932"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart balchen.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_balchen.jpg
+    size: 1219x844
+    license: "Public domain"
+    date: "1932-05"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart and Duke Kahanamoku in Hawaii.JPG"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_and_Duke_Kahanamoku_in_Hawaii.JPG
+    size: 3112x2436
+    license: "Public domain"
+    date: "Dec., 1934"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:AMELIA EARHART AND MRS. FRANKLIN ROOSEVELT.jpg"
+    url: https://commons.wikimedia.org/wiki/File:AMELIA_EARHART_AND_MRS._FRANKLIN_ROOSEVELT.jpg
+    size: 723x930
+    license: "Public domain"
+    date: "[1935]"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Herbert Hoover and Amelia Earhart walking.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Herbert_Hoover_and_Amelia_Earhart_walking.jpg
+    size: 933x765
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Royal S. Copeland Amelia Earhart.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Royal_S._Copeland_Amelia_Earhart.jpg
+    size: 942x753
+    license: "Public domain"
+    date: "[1936]"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Herbert Hoover and Amelia Earhart2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Herbert_Hoover_and_Amelia_Earhart2.jpg
+    size: 936x762
+    license: "Public domain"
+    date: "[1932]"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart and husband George Putnam 1931.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_and_husband_George_Putnam_1931.jpg
+    size: 1148x1410
+    license: "Public domain"
+    date: "April 2, 1"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Charles Ulm and Amelia Earhart, Oakland Aerodrome, California, United States, 3 December 1934 (16287946731).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Charles_Ulm_and_Amelia_Earhart,_Oakland_Aerodrome,_California,_United_States,_3_December_1934_(16287946731).jpg
+    size: 1024x817
+    license: "No restrictions"
+    date: ""
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0024 (16231338381).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0024_(16231338381).jpg
+    size: 5799x9288
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0025 (15613343743).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0025_(15613343743).jpg
+    size: 5796x9282
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0014 (16231326831).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0014_(16231326831).jpg
+    size: 5751x7458
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0015 (15610777034).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0015_(15610777034).jpg
+    size: 5721x7452
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0016 (16047074329).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0016_(16047074329).jpg
+    size: 5694x7344
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0017 (16045673138).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0017_(16045673138).jpg
+    size: 5670x7344
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0018 (16232372382).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0018_(16232372382).jpg
+    size: 5736x7344
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0019 (16045671648).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0019_(16045671648).jpg
+    size: 5721x7338
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0020 (16045801810).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0020_(16045801810).jpg
+    size: 5667x7338
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0021 (16047331247).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0021_(16047331247).jpg
+    size: 5643x7122
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0022 (16231319001).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0022_(16231319001).jpg
+    size: 5640x7152
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart A-129 0023 (15613324623).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_A-129_0023_(15613324623).jpg
+    size: 5643x7134
+    license: "No restrictions"
+    date: "2015-01-08"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart and Fred Noonan in the Marshall Islands after their capture.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_and_Fred_Noonan_in_the_Marshall_Islands_after_their_capture.jpg
+    size: 1200x800
+    license: "Public domain"
+    date: "circa 1937"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Herbert Hoover presenting the National Geographic Society medal to Amelia Earhart; with Dr. Gilbert Grosvenor, at left. White House, Washington, D.C. LCCN2016889849.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Herbert_Hoover_presenting_the_National_Geographic_Society_medal_to_Amelia_Earhart;_with_Dr._Gilbert_Grosvenor,_at_left._White_House,_Washington,_D.C._LCCN2016889849.jpg
+    size: 1024x793
+    license: "Public domain"
+    date: "1932-06-21"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart, center. White House, Washington, D.C. LCCN2016889927.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart,_center._White_House,_Washington,_D.C._LCCN2016889927.jpg
+    size: 1024x793
+    license: "Public domain"
+    date: "1932"
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:ONI Photo Jaluit Harbor 1937.jpg"
+    url: https://commons.wikimedia.org/wiki/File:ONI_Photo_Jaluit_Harbor_1937.jpg
+    size: 4860x4101
+    license: "Public domain"
+    date: "2017-07-06"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:NPG 2011 77 7 Earhart.jpg"
+    url: https://commons.wikimedia.org/wiki/File:NPG_2011_77_7_Earhart.jpg
+    size: 4433x3400
+    license: "CC0"
+    date: "2 March 19"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Bernt Balchen och Amelia Earhart.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Bernt_Balchen_och_Amelia_Earhart.jpg
+    size: 2618x1414
+    license: "Public domain"
+    date: ""
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Smithsonian - NPG- Earhart - NPG.2011.77.2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Smithsonian_-_NPG-_Earhart_-_NPG.2011.77.2.jpg
+    size: 4000x3201
+    license: "CC0"
+    date: "20 July 19"
+  - scene: friendship_1928
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart by Underwood & Underwood, July 20, 1928, gelatin silver print, from the National Portrait Gallery - NPG-NPG 2011 77 2Earhart-000003.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_by_Underwood_%26_Underwood,_July_20,_1928,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_2011_77_2Earhart-000003.jpg
+    size: 4388x3511
+    license: "Public domain"
+    date: "1928-07-20"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhardt Oakland Airport, California, USA, 1934.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhardt_Oakland_Airport,_California,_USA,_1934.jpg
+    size: 1131x826
+    license: "Public domain"
+    date: "1934"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Amelia Earhart in a Stearman Hammond Y-1 with the US Department of Commerce's Bureau of Air Commerce Logo 1936. (47109236404).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amelia_Earhart_in_a_Stearman_Hammond_Y-1_with_the_US_Department_of_Commerce%27s_Bureau_of_Air_Commerce_Logo_1936._(47109236404).jpg
+    size: 9163x7568
+    license: "Public domain"
+    date: "2019-05-21"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Earhart Columbia.png"
+    url: https://commons.wikimedia.org/wiki/File:Earhart_Columbia.png
+    size: 1032x1478
+    license: "Public domain"
+    date: "1920-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:1929 Women's National Air Derby.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1929_Women%27s_National_Air_Derby.jpg
+    size: 2773x1975
+    license: "No restrictions"
+    date: "1929"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Los Angeles Air Force Base Celebrates Women’s History Month (2002960931).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Los_Angeles_Air_Force_Base_Celebrates_Women%E2%80%99s_History_Month_(2002960931).jpg
+    size: 1280x720
+    license: "Public domain"
+    date: "Taken on 2"
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:De Amerikaanse pilote,vliegenier Amelia Earhart (1897-1937) met een vliegenierscap op, naast twee, SFA005001555.jpg"
+    url: https://commons.wikimedia.org/wiki/File:De_Amerikaanse_pilote,vliegenier_Amelia_Earhart_(1897-1937)_met_een_vliegenierscap_op,_naast_twee,_SFA005001555.jpg
+    size: 3127x2270
+    license: "Public domain"
+    date: "1928"
+  - scene: electra_1937
+    kind: photo
+    source: commons
+    title: "File:De Amerikaanse pilote,vliegenier Amelia Earhart (1897-1937) met een rijbroek aan, SFA005001556.jpg"
+    url: https://commons.wikimedia.org/wiki/File:De_Amerikaanse_pilote,vliegenier_Amelia_Earhart_(1897-1937)_met_een_rijbroek_aan,_SFA005001556.jpg
+    size: 2059x3423
+    license: "Public domain"
+    date: "1928"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Pilote, SFA001004183.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Pilote,_SFA001004183.jpg
+    size: 2870x2126
+    license: "Public domain"
+    date: "before 193"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:ON THE “PRESIDENT ROOSEVELT- 20 Hrs. 40 Min.jpg"
+    url: https://commons.wikimedia.org/wiki/File:ON_THE_%E2%80%9CPRESIDENT_ROOSEVELT%22-_20_Hrs._40_Min.jpg
+    size: 1292x1524
+    license: "Public domain"
+    date: "1928-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Pg 52- 20 Hours 40 Min.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Pg_52-_20_Hours_40_Min.jpg
+    size: 780x1222
+    license: "Public domain"
+    date: "1928-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Pg 57- 20 Hours 40 Min.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Pg_57-_20_Hours_40_Min.jpg
+    size: 907x821
+    license: "Public domain"
+    date: "1928-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Pg 134- 20 Hours 40 Min.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Pg_134-_20_Hours_40_Min.jpg
+    size: 1472x1115
+    license: "Public domain"
+    date: "1928-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Pg 144- 20 Hours 40 Min.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Pg_144-_20_Hours_40_Min.jpg
+    size: 1370x1048
+    license: "Public domain"
+    date: "1928-01-01"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:The Fun of It-fp128-Earhart and flying advertisement.jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_Fun_of_It-fp128-Earhart_and_flying_advertisement.jpg
+    size: 2359x3604
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Doret, Miss Earhart, américaine, Costes - btv1b9051998t.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Doret,_Miss_Earhart,_am%C3%A9ricaine,_Costes_-_btv1b9051998t.jpg
+    size: 7000x5194
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:M. Ruthmann, Miss Paris, Doret, Fielseler Miss Earhart - btv1b9052019d.jpg"
+    url: https://commons.wikimedia.org/wiki/File:M._Ruthmann,_Miss_Paris,_Doret,_Fielseler_Miss_Earhart_-_btv1b9052019d.jpg
+    size: 7000x5194
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Doret, Miss Earhart, américaine, Costes - btv1b90524547.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Doret,_Miss_Earhart,_am%C3%A9ricaine,_Costes_-_btv1b90524547.jpg
+    size: 7000x5194
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Gare Saint-Lazare - arrivée de Miss Earhardt - btv1b90301526.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Gare_Saint-Lazare_-_arriv%C3%A9e_de_Miss_Earhardt_-_btv1b90301526.jpg
+    size: 7000x5233
+    license: "Public domain"
+    date: "1932date Q"
+  - scene: friendship_1928
+    kind: photo
+    source: commons
+    title: "File:The Three Crew Member of Friendship, Burry Port 1928.png"
+    url: https://commons.wikimedia.org/wiki/File:The_Three_Crew_Member_of_Friendship,_Burry_Port_1928.png
+    size: 4000x3002
+    license: "CC0"
+    date: "2025-05-04"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:United States Statutes at Large Volume 132 (page 1294 crop).jpg"
+    url: https://commons.wikimedia.org/wiki/File:United_States_Statutes_at_Large_Volume_132_(page_1294_crop).jpg
+    size: 2040x2894
+    license: "Public domain"
+    date: "2018"
+  - scene: portrait
+    kind: photo
+    source: commons
+    title: "File:Ob Nu 17 45 D 422772687 PicID-Commemorative plate plaque of Amelia Earhart 1970s Insilco Corporation International Silver Company Octagonal pewter plate with raised likeness of Amelia Earhart (55689932424).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ob_Nu_17_45_D_422772687_PicID-Commemorative_plate_plaque_of_Amelia_Earhart_1970s_Insilco_Corporation_International_Silver_Company_Octagonal_pewter_plate_with_raised_likeness_of_Amelia_Earhart_(55689932424).jpg
+    size: 1024x928
+    license: "Public domain"
+    date: "4 December"
