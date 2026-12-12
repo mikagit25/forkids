@@ -1,0 +1,22 @@
+# Chrome 12.12 - news-1927-01-d3 baylor from a NEW SOURCE: The Portal to Texas History (texashistory.unt.edu, UNT Libraries; 1927 newspaper = public domain). Files uploaded to inbox/other/ (the Portal has a bot check, server probably cannot reach it). Scan max 1500x1886 px.
+items:
+  - scene: baylor
+    kind: newspaper
+    source: texashistory
+    id: metapth1666800-m1-1
+    file: inbox/other/texas-cleburne-morning-review-1927-01-23-p1-ten-baylor-boys-die-banner.jpg
+    size: 1500x717
+    paper: Cleburne Morning Review (Cleburne, Tex.)
+    date: "1927-01-23"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1666800/m1/1/
+    note: "Front page top: banner TEN BAYLOR BOYS DIE IN RAILWAY CROSSING ACCIDENT and AP column ROUND ROCK IS SCENE OF AWFUL TRAGEDY SATURDAY (Round Rock, 22 Jan). Text only, no victims shown."
+  - scene: baylor
+    kind: newspaper
+    source: texashistory
+    id: metapth1666800-m1-1
+    file: inbox/other/texas-cleburne-morning-review-1927-01-23-p1-front-page.jpg
+    size: 1500x1886
+    paper: Cleburne Morning Review (Cleburne, Tex.)
+    date: "1927-01-23"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1666800/m1/1/
+    note: "Full front page, Sunday 23 Jan 1927 (Baylor banner across the top)."
