@@ -933,3 +933,16 @@ All in picks/chrome-2026-12-12/:
 - boulder: d3-9 Phil Swing 1921 + 2 Hiram Johnson portraits (LoC, PD). No pre-1928 Black Canyon photo found on Commons - USBR archive may have one if the server can reach it.
 - undercover: d3-9 Mellon 1927 (3 photos), Gen. Lincoln C. Andrews with Roy Haynes, prohibition chiefs at Ways and Means 1925, the bootlegs-in-Andrews-office joke photo.
 - extra: d3-6 mexico - Senate asks arbitration 26.01 (Houston).
+
+
+## Chrome 12.12 (21:00) - NEW TOPICS: Commons picks ready (server can fetch Commons directly)
+
+picks/chrome-2026-12-12/:
+- eastland-1915-1.yaml - 60 items: ship, capsized, rescue (6 marked graphic), FULL Chicago Tribune pages 25-28 Jul 1915 (~6300x8000, crop headlines/photos), Tribune cartoons/diagram/evidence letter, memorials. 2 PD films exist on Commons (rescue 24.7.1915, salvage 14.8.1915, webm 1280x720) - not listed, tell me if wanted.
+- sultana-1865-1.yaml - 7 items (Commons is thin). Chrome will try May 1865 newspapers later.
+- britannic-1916-1.yaml - 29 items: construction, interior designs, hospital ship 1915-16, sinking/survivors.
+- amelia-earhart-1.yaml - 114 PD items (scene tags by title keywords, mostly portrait - please re-sort).
+- lindbergh-1927-1.yaml - 245 PD items filtered to 1927 / Spirit / Paris / welcome.
+- mississippi-flood-1927-1.yaml - 57 PD items.
+All PD/CC0 only (CC BY modern photos only in eastland today-scene, attribution needed). Scene tags are provisional.
+Next from Chrome: newspapers for Lusitania 7-8 May 1915, Sultana May 1865, Eastland front pages from other states (state portals).
