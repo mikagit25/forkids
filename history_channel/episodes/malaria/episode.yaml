@@ -67,6 +67,10 @@ scenes:
     - {file: "web:wellcome:V0050112", image: "https://iiif.wellcomecollection.org/image/V0050112/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/zx5zqraj", rights: "Public Domain Mark", title: "A valley with the convent of San Cosimato, near Vicovaro, Lazio. Etching and engravin", date: "[between 178"}   # LoC via Chrome
     - {file: "web:wellcome:V0042437", image: "https://iiif.wellcomecollection.org/image/V0042437/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/utdewynm", rights: "Public Domain Mark", title: "Roman ruins in a landscape being admired by two young women and a man holding a book."}   # LoC via Chrome
     - {file: "web:wellcome:V0041027", image: "https://iiif.wellcomecollection.org/image/V0041027/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/xgkx8pjx", rights: "Public Domain Mark", title: "Two men securing a large block of stone on a cart drawn by four buffalo. Etching by A", date: "1800-1899"}   # LoC via Chrome
+    - {file: "curid:139595077", title: "A musical interlude in the Roman Campagna, 1838"}
+    - {file: "curid:75969312", title: "John Gadsby Chapman - Harvest on the Roman Campagna, 1868"}
+    - {file: "curid:31313339", title: "Edmund Hottenroth - Roman Campagna, 1862"}
+    - {file: "curid:134890742", title: "Roman Campagna with aqueduct, before 1897"}
 - id: bark
   chapter: "II. Cinchona Bark and Quinine"
   title: The Fever Tree
@@ -261,6 +265,10 @@ scenes:
   images:
     - {file: "web:wellcome:L0011627", image: "https://iiif.wellcomecollection.org/image/L0011627/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/t8gzzgpg", rights: "CC BY 4.0 (credit: Wellcome Collection)", title: "Record card showing patient's doses of quinine."}   # LoC via Chrome
     - {file: "web:nlm:101439835", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101439835-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101439835-img", rights: "NLM believes this item to be in the public domain", title: "[Ronald Ross, Walter Reed, and Alphonse Laveran]"}   # LoC via Chrome
+    - {file: "curid:146066821", title: "Julius Wagner-Jauregg, 1927"}
+    - {file: "curid:7549098", title: "Wagner-Jauregg and coworkers, Vienna clinic, c. 1925"}
+    - {file: "curid:91997475", title: "Professors of the Vienna medical faculty, 1908-1910s"}
+    - {file: "curid:65800016", title: "Memorial plaque to Nobel laureate Julius Wagner-Jauregg, Vienna (CC BY 3.0)"}
 - id: war
   title: Malaria at War
   narration: >
@@ -335,6 +343,8 @@ scenes:
     - {file: "web:nlm:101447080", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447080-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447080-img", rights: "NLM believes this item to be in the public domain", title: "[Pesticide drums in a dump]"}   # LoC via Chrome
     - {file: "web:nlm:101447081", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447081-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447081-img", rights: "NLM believes this item to be in the public domain", title: "Broken pesticide containers and bottles"}   # LoC via Chrome
     - {file: "web:nlm:101447082", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447082-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447082-img", rights: "NLM believes this item to be in the public domain", title: "Sacks and drums of pesticides are neatly stored in a warehouse"}   # LoC via Chrome
+    - {file: "curid:277288", title: "Rachel Carson, 1944 (US Fish and Wildlife Service)"}
+    - {file: "curid:68895654", title: "B-18 aircraft spraying DDT over forest, 1949 (US Forest Service)"}
 - id: project-523
   chapter: "V. Project 523 and Artemisinin"
   title: Project 523
@@ -356,6 +366,9 @@ scenes:
     - {file: "web:wellcome:L0039983", image: "https://iiif.wellcomecollection.org/image/L0039983/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/exgqkteq", rights: "Public Domain Mark", title: "Drug preparation, C16 Chinese painted book illustration"}   # LoC via Chrome
     - {file: "web:wellcome:L0039610", image: "https://iiif.wellcomecollection.org/image/L0039610/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/nrf7jwu9", rights: "Public Domain Mark", title: "C14 Chinese medication chart: Vomiting, coughing etc."}   # LoC via Chrome
     - {file: "web:nlm:101446950", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101446950-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101446950-img", rights: "NLM believes this item to be in the public domain", title: "[Malaria control program in Viet Nam]"}   # LoC via Chrome
+    - {file: "curid:155793045", title: "Artemisia annua (sweet wormwood), herbarium sheet, 1919"}
+    - {file: "curid:203583892", title: "Artemisia annua, sweet wormwood (CC BY 4.0)"}
+    - {file: "curid:113958763", title: "Artemisia annua in flower (CC BY 4.0)"}
 - id: artemisinin
   title: A Nobel Prize for a Herb
   narration: >
@@ -370,6 +383,8 @@ scenes:
     - {file: "web:wellcome:N0021587", image: "https://iiif.wellcomecollection.org/image/N0021587/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/mtq2jxt9", rights: "CC BY 4.0 (credit: Wellcome Collection)", title: "Artemisia annua (Sweet wormwood)"}   # LoC via Chrome
     - {file: "web:wellcome:N0021588", image: "https://iiif.wellcomecollection.org/image/N0021588/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/n5th49t7", rights: "CC BY 4.0 (credit: Wellcome Collection)", title: "Artemisia annua (Sweet wormwood)"}   # LoC via Chrome
     - {file: "web:wellcome:N0021589", image: "https://iiif.wellcomecollection.org/image/N0021589/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/f2mrfmy6", rights: "CC BY 4.0 (credit: Wellcome Collection)", title: "Artemisia annua (Sweet wormwood)"}   # LoC via Chrome
+    - {file: "curid:48829825", title: "Satoshi Omura, William C. Campbell and Tu Youyou, Nobel week, Stockholm 2015 (CC BY 2.0)"}
+    - {file: "curid:50018822", title: "Tu Youyou, Nobel Prize in Physiology or Medicine 2015 (CC BY 2.0)"}
 - id: today
   title: The War Goes On
   narration: >
@@ -387,6 +402,11 @@ scenes:
     - {file: "web:wellcome:B0008756", image: "https://iiif.wellcomecollection.org/image/B0008756/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/dynpuf65", rights: "CC BY 4.0 (Wellcome Collection)", title: "Mosquito (Anopheles stephensi) - modern micrograph", note: "today: the vector"}   # LoC via Chrome
     - {file: "web:wellcome:B0010254", image: "https://iiif.wellcomecollection.org/image/B0010254/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/bx9pv7cj", rights: "CC BY 4.0 (Wellcome Collection)", title: "Plasmodium ookinetes, malaria parasite life cycle, SEM", note: "today: the parasite"}   # LoC via Chrome
     - {file: "web:nlm:101442803", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101442803-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101442803-img", rights: "NLM believes this item to be in the public domain", title: "Malaria control campaign in Advance Section, Ledo, Assam, India"}   # LoC via Chrome
+    - {file: "curid:72085306", title: "Children at a launch of insecticide-treated net distribution (PD)"}
+    - {file: "curid:72085298", title: "Insecticide-treated net campaign (PD)"}
+    - {file: "curid:72085310", title: "Insecticide-treated net launch (PD)"}
+    - {file: "curid:72084450", title: "Insecticide-treated net, Tanzania 2016 (PD)"}
+    - {file: "curid:72084430", title: "Mother and child with a bed net, Tanzania 2016 (PD)"}
 thumbnail:
   scene: ross
   big: "MALARIA"
