@@ -1,0 +1,32 @@
+# Chrome 12.12 - baylor, BEST item so far: Houston Post-Dispatch Sunday 23 Jan 1927 p1 (Portal to Texas History, provided by Texas State Library and Archives Commission; 1927 = public domain). Native scan 1500x1941 - no larger version exists.
+items:
+  - scene: baylor
+    kind: newspaper_photo
+    source: texashistory
+    id: metapth1912517-m1-1
+    file: inbox/other/texas-houston-post-dispatch-1927-01-23-p1-baylor-team-photo-victims-of-crash.jpg
+    size: 826x676
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-01-23"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912517/m1/1/
+    note: "PHOTO of the Baylor basketball team (pre-crash team portrait, no victims shown) with caption VICTIMS OF CRASH AND THOSE WHO MISSED FATAL TRIP; caption names who was killed / uninjured / not in bus (e.g. Sam Dillow captain killed, Louis Slade uninjured, Coach Ralph Wolf uninjured). Use as the hero image for the baylor scene."
+  - scene: baylor
+    kind: newspaper
+    source: texashistory
+    id: metapth1912517-m1-1
+    file: inbox/other/texas-houston-post-dispatch-1927-01-23-p1-ten-baylor-stars-die-in-wreck-banner-and-photo.jpg
+    size: 1500x880
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-01-23"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912517/m1/1/
+    note: "Banner TEN BAYLOR STARS DIE IN WRECK + team photo + column Engine Hits Team Car At Crossing (Taylor / Round Rock AP)."
+  - scene: baylor
+    kind: newspaper
+    source: texashistory
+    id: metapth1912517-m1-1
+    file: inbox/other/texas-houston-post-dispatch-1927-01-23-p1-front-page.jpg
+    size: 1500x1941
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-01-23"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1912517/m1/1/
+    note: "Full front page 23 Jan 1927."
