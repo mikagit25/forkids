@@ -1,0 +1,42 @@
+# Chrome 12.12 evening - LUSITANIA newspapers, Saturday 8 May 1915 (day after the sinking). Portal to Texas History, public domain (1915). Scans ~1500 px wide. Text-only crops, no victims. 28 Texas papers carried it that day - more available on request (San Antonio Express, Galveston Tribune, El Paso Herald...).
+items:
+  - scene: sinking
+    kind: newspaper
+    source: texashistory
+    id: metapth1601094
+    file: inbox/other/texas-san-antonio-light-1915-05-08-p1-revised-total-of-lusitania-dead-1216-banner.jpg
+    size: 1500x760
+    paper: The San Antonio Light (San Antonio, Tex.)
+    date: "1915-05-08"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
+    note: "Top of front page: banner REVISED TOTAL OF LUSITANIA DEAD, 1216 / United States Awaits Full Report Before Rendering This Nation s Verdict + column UNITED STATES AWAITS DETAILS OF DISASTER + map of German advance east."
+  - scene: victims
+    kind: newspaper
+    source: texashistory
+    id: metapth1601094
+    file: inbox/other/texas-san-antonio-light-1915-05-08-p1-liner-carried-1919-survivors-column.jpg
+    size: 700x840
+    paper: The San Antonio Light (San Antonio, Tex.)
+    date: "1915-05-08"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
+    note: "Column LINER CARRIED 1919; SURVIVORS TOTAL 703 - Revised figures give passengers 1254 and crew 665, nearly two-thirds perished; CONTINUE SEARCH BUT WITHOUT HOPE. (Figures are those printed on 8 May, not final.)"
+  - scene: sinking
+    kind: newspaper
+    source: texashistory
+    id: metapth607559
+    file: inbox/other/texas-houston-post-1915-05-08-p1-over-1500-lives-lost-lusitania-torpedoed-banner.jpg
+    size: 1500x800
+    paper: The Houston Post (Houston, Tex.)
+    date: "1915-05-08"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
+    note: "Top of front page: banner OVER 1500 LIVES BELIEVED LOST WHEN STEAMER LUSITANIA WAS TORPEDOED + TWO EXPLOSIVES HIT SHIP THAT CARRIED 2257 PERSONS + SINKING OF CUNARD LINER CAUSED BREAK IN MARKETS."
+  - scene: warning
+    kind: newspaper
+    source: texashistory
+    id: metapth607559
+    file: inbox/other/texas-houston-post-1915-05-08-p1-lusitania-passengers-were-warned-column.jpg
+    size: 700x890
+    paper: The Houston Post (Houston, Tex.)
+    date: "1915-05-08"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
+    note: "Column LUSITANIA PASSENGERS WERE WARNED OF DANGER OF VOYAGE - Advertisements published in American newspapers and on eve of sailing passengers received telegrams from persons they did not know (New York, AP)."
