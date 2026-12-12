@@ -96,7 +96,7 @@ def build_plan(seed: int, beat_s: float, label: str = "CAR", kinds_list=None) ->
         P.cues.append(Cue(b + x, "vroom"))
     P.whistles.append(b + 40)
     b += 48
-    pb = PASS_BEATS * 10 + 26
+    pb = PASS_BEATS * 10 + 11          # was +26: ~8 s of empty road before the finale (pilot review 12.12)
     P.segs.append(("passby", b, b + pb, {}))
     P.cues.append(Cue(b + 1, "cars"))
     b += pb

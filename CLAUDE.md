@@ -36,7 +36,7 @@ python3 scripts/reauth_youtube.py --channel id # Calm Classics канал
 - **Задачи 9.12.2026 (просмотры обвалились): `docs/sacred_drift_tasks.md`** — встраивание партиями по 90/день (`scripts/sd_enable_embed.py`), Shorts SD остановлены (`#PAUSED-SD-SHORTS-091226#`), контроль ≈16.12.
 - Конфиг: `sacred_drift/config/channel_metadata_sd.yaml`
 - Очередь: `sacred_drift/output/queue/` → `--queue sd`
-- Живые стримы: 21:00–07:00 UTC, Пн/Ср/Пт/Вс (временно с 17.11.2026, против однообразия) (`live_stream.py --channel sd --slot eu`)
+- Живые стримы: **остановлены 12.12.2026** (`#PAUSED-SD-LIVE-121226#`); архивы переименованы уникально (`scripts/sd_rename_archives.py`)
 - **ЗАПРЕЩЕНО стримить классику (Musopen)** — Content ID риск на весь канал; все `*_classics_*` мета имеют `stream_safe: false`
 - Генерация: `generate_sd_compilation.py`, `generate_sacred_drift.py`
 - YouTube категория 10 (Music), `made_for_kids: false`
@@ -51,7 +51,7 @@ python3 scripts/reauth_youtube.py --channel id # Calm Classics канал
 | EN (Happy Bear) | шортсы | **на паузе с 04.12.2026** (`#PAUSED-KIDS-SHORTS-041226#`: 30 шортсов ≈ 100 просмотров; длинные 50–130/день) | 0 |
 | **Sacred Drift** | длинные | 20:00 UTC Пн (медитация, 1 ч), Ср + Сб (классика: `sd_piano_*`, meta `publish_dow: [2, 5]`) — с 24.11.2026, `#LIMITED-SD-3WK#` | 3/нед |
 | **Sacred Drift** | шортсы | ежедневно 10:00 UTC, по 2 | 14/нед |
-| **Sacred Drift** | **live stream** | 21:00–07:00 UTC, Пн/Ср/Пт/Вс (с 17.11.2026) | 4/нед |
+| **Sacred Drift** | **live stream** | **остановлены 12.12.2026** (`#PAUSED-SD-LIVE-121226#`, владелец: SD не больше 3–4 видео/нед, архивы = однообразный контент) | 0 |
 | Calm Classics | длинные | по мере генерации | по наличию |
 
 **Загрузка заранее (с 04.12.2026, решение владельца):** длинные видео EN и SD держатся загруженными на YouTube на 4 недели вперёд —
