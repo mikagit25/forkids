@@ -216,6 +216,15 @@ scenes:
     court added, the subject could simply be left out of the curriculum. The Butler Act stayed on the books for forty more years. Tennessee repealed it
     in 1967.'
   images:
+  - file: curid:51392883
+    title: The Rhea County Courthouse, Dayton, Tennessee, June 1925 (Smithsonian Institution Archives)
+    match: the little town of Dayton famous
+  - file: curid:4920114
+    title: John T. Scopes, June 1925 (Smithsonian Institution Archives)
+    match: John Scopes, a young high school teacher
+  - file: curid:51392897
+    title: Clarence Darrow questions William Jennings Bryan outdoors at Dayton, 20 July 1925 (Smithsonian Institution Archives)
+    match: and Clarence Darrow for the defence
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011601:0442/full/pct:100/0/default.jpg
     date: '1927-01-16'
     paper: South Bend News-Times (South Bend, Ind.)
@@ -249,6 +258,12 @@ scenes:
     date: '1927-02-05'
     crop: *id002
     match: the most baffling legal wet blanket
+  - file: curid:67828082
+    title: John T. Scopes, 1925 (Bain News Service, Library of Congress)
+    match: all four judges threw out the verdict
+  - file: curid:16578472
+    title: Dr. John R. Neal and John T. Scopes, 1925 (Bain News Service)
+    match: With no conviction, there was nothing left
 - id: texas
   chapter: III. Ma Ferguson Steps Down
   narration: 'On the eighteenth of January, Texas changed governors. Miriam Ferguson, Ma to her voters, had taken office two years before, the second woman
@@ -372,6 +387,18 @@ scenes:
     date: '1927-01-29'
     crop: *id003
     match: lived behind the walls of Bouchout
+  - file: curid:87234117
+    title: Emperor Maximilian and Empress Carlota of Mexico, 1860s
+    match: put the young couple on a throne
+  - file: curid:67481665
+    title: Carlota, Empress of Mexico, 1864 (Library of Congress)
+    match: held up, as the New York Herald Tribune
+  - file: curid:15637345
+    title: Charlotte, Empress of Mexico, portrait by Disdéri
+    match: Charlotte sailed to Europe to beg
+  - file: curid:85346153
+    title: The Empress Charlotte in her carriage in the park at Bouchout, about 1914
+    match: the name of Maximilian never passed
 - id: smith
   chapter: V. The Senator at the Door
   narration: On the nineteenth of January, the Senate galleries were full long before eleven in the morning. People sat on the floor in the aisles. Frank
@@ -440,6 +467,10 @@ scenes:
     date: '1927-02-05'
     crop: *id004
     match: A year later the Senate declared
+  - file: curid:67793201
+    title: Frank L. Smith (left) with Allen F. Moore at the White House after defeating Senator McKinley in the Illinois primary, 1926 (Harris & Ewing,
+      Library of Congress)
+    match: Smith had won the Republican primary
 - id: mexico
   chapter: VI. Arbitrate With Mexico?
   narration: 'All through these ten days the quarrel with Mexico went on. On the twelfth of January, Secretary of State Kellogg told the Senate Foreign
