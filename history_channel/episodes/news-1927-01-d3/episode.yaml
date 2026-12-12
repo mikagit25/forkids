@@ -225,6 +225,18 @@ scenes:
     - 0.95
     - 0.535
     match: were as necessary as spies in war
+  - file: curid:25653700
+    title: Gen. Lincoln C. Andrews (right) with Prohibition Commissioner Roy Haynes, 1925 (Library of Congress)
+    match: The report came from General Lincoln Andrews
+  - file: curid:67519472
+    title: Andrew Mellon placing a wreath on the statue of Alexander Hamilton, 11 January 1927 (Library of Congress)
+    match: On the twenty seventh of January, the Secretary
+  - file: curid:67799813
+    title: Andrew W. Mellon, Washington, D.C., 1920s (Library of Congress)
+    match: said the whist club had been run
+  - file: curid:67519054
+    title: A. W. Mellon and Ogden Mills, 4 February 1927 (Library of Congress)
+    match: Members of Congress let it be known
 - id: shanghai
   chapter: II. The Guards Go to China
   narration: On the twenty ninth of January, the Second Battalion of the Coldstream Guards marched out of Wellington Barracks in London. They were, the
@@ -670,6 +682,18 @@ scenes:
     - 0.655
     - 0.764
     match: In Paris, meanwhile
+  - file: curid:154756984
+    title: Poincaré speaks at the reopening of the Chambers, 12 November 1926 (Agence Rol, BnF Gallica)
+    match: The franc had collapsed the summer before
+  - file: curid:161193735
+    title: The Poincaré ministry of July 1926 (Agence Meurisse, BnF Gallica)
+    match: On the twenty fifth of January the French government
+  - file: curid:161621821
+    title: 'New Year''s reception at the Elysée, 1 January 1927: Poincaré and President Doumergue (BnF Gallica)'
+    match: Premier Raymond Poincare sent
+  - file: curid:161475322
+    title: Poincaré leaving a cabinet meeting at the Elysée (Agence Meurisse, BnF Gallica)
+    match: until further notice
 - id: baseball
   chapter: VI. The Man Who Built a League
   narration: The baseball scandal of the winter ended, as Time put it, with a head bigger than Ty Cobb's or Tris Speaker's being chopped off. Byron Bancroft
@@ -835,6 +859,12 @@ scenes:
     - 0.96
     - 0.785
     match: A new All American canal
+  - file: curid:66449368
+    title: Senator Hiram Johnson of California (Library of Congress)
+    match: The Swing-Johnson bill
+  - file: curid:66929573
+    title: Representative Phil D. Swing of California (National Photo Company, Library of Congress)
+    match: sponsored by members from California
 - id: closing
   narration: 'Next time: the first ten days of February 1927. The Shanghai Defence Force at sea, Ty Cobb in a new uniform, and more from the old papers.
     If you enjoyed this look through the magazines of a hundred years ago, subscribe, and come back in ten days for the next one.'
