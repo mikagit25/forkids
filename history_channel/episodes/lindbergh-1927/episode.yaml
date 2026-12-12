@@ -48,10 +48,14 @@ scenes:
   - Charles Lindbergh 1927
   - Spirit of St. Louis Le Bourget
   images:
+  - file: curid:161574008
+    match: At ten past ten on
   - file: curid:161151213
     match: a small silver plane appeared over Paris
   - file: curid:162061899
     match: A hundred and fifty thousand people
+  - file: curid:161248121
+    match: without a radio, across three
   - file: curid:161151039
     match: His name was Charles Lindbergh
 - id: prize
@@ -67,8 +71,12 @@ scenes:
   - Rene Fonck Sikorsky S-35
   - Roosevelt Field 1926
   images:
+  - file: curid:131584504
+    match: a French born hotel owner
   - file: curid:161481445
     match: Raymond Orteig, offered a prize
+  - file: curid:90880205
+    match: For five years nobody even
   - file: curid:157018365
     match: the French war hero Rene Fonck tried first
 - id: rivals
@@ -86,6 +94,10 @@ scenes:
   images:
   - file: curid:146403380
     match: By the spring of 1927, the race was on
+  - file: curid:162116378
+    match: The polar explorer Richard Byrd
+  - file: curid:131584412
+    match: Two Navy airmen, Noel Davis
 - id: airmail
   chapter: III. The Airmail Pilot
   narration: And then there was a young airmail pilot from the Middle West whom almost nobody had heard of. Charles Lindbergh had grown up in Little Falls, Minnesota,
@@ -103,6 +115,8 @@ scenes:
   images:
   - file: curid:7298455
     match: And then there was a young airmail pilot
+  - file: curid:145939169
+    match: Charles Lindbergh had grown up
   - file: curid:43192678
     match: He left college to learn to fly
   - file: curid:131585869
@@ -130,16 +144,24 @@ scenes:
   - Wright Whirlwind J-5
   - Spirit of St. Louis cockpit
   images:
+  - file: curid:154613994
+    match: Businessmen in St. Louis backed
+  - file: curid:160642206
+    match: Lindbergh added two thousand of
   - file: curid:154341087
     match: A small company in San Diego
   - file: curid:119469026
     match: Its engineer, Donald Hall
   - file: curid:119469023
     match: They named it the Spirit of St. Louis
+  - file: curid:162419511
+    match: It had one Wright Whirlwind
   - file: curid:67805397
     match: wings longer than usual
   - file: curid:161317009
     match: The main fuel tank sat in front of the pilot
+  - file: curid:161656513
+    match: so there was no front
   - file: curid:161655918
     match: or use a small periscope
   - file: curid:66956236
@@ -161,6 +183,10 @@ scenes:
   images:
   - file: curid:146403328
     match: Then he waited for the weather
+  - file: curid:146402979
+    match: On the night of the
+  - file: curid:146403345
+    match: It rained in the early
   - file: curid:146402975
     match: was wheeled out onto the muddy runway
   - file: curid:146644352
@@ -187,6 +213,8 @@ scenes:
   images:
   - file: curid:161934847
     match: He flew up the coast of New England
+  - file: curid:160338428
+    match: over Nova Scotia and Newfoundland.
   - file: curid:162728488
     match: Then came the night
   - file: curid:161151221
@@ -209,8 +237,12 @@ scenes:
   images:
   - file: curid:154614031
     match: After about twenty seven hours
+  - file: curid:161151052
+    match: he saw porpoises in the
   - file: curid:161851113
     match: Soon he saw a coast
+  - file: curid:161655890
+    match: in the south west of
   - file: curid:161194786
     match: Suddenly wide awake
 - id: paris
@@ -231,20 +263,40 @@ scenes:
   images:
   - file: curid:160642322
     match: He saw the lights of Paris
+  - file: curid:154410654
+    match: The airfield of Le Bourget
+  - file: curid:160558720
+    match: He only knew that it
   - file: curid:154699711
     match: Ahead he saw a great area of lights
+  - file: curid:160637548
+    match: and thought it might be
+  - file: curid:160637832
+    match: It was the headlights of
   - file: curid:160338446
     match: the biggest traffic jam
+  - file: curid:162096188
+    match: At twenty two minutes past
+  - file: curid:162545124
+    match: on Saturday the twenty first
   - file: curid:162089815
     match: the Spirit of St. Louis landed
+  - file: curid:162589473
+    match: Lindbergh had been in the
   - file: curid:161238701
     match: A crowd of about a hundred and fifty thousand
+  - file: curid:162728500
+    match: pulled him out of the
+  - file: curid:161080491
+    match: and carried him above their
   - file: curid:161227911
     match: Souvenir hunters began cutting
   - file: curid:161934837
     match: until soldiers with fixed bayonets
   - file: curid:154688435
     match: French airmen rescued him
+  - file: curid:161250308
+    match: where the American ambassador, Myron
   - file: curid:161250268
     match: That night, at the ambassador's residence
 - id: fame
@@ -264,6 +316,12 @@ scenes:
   images:
   - file: curid:9608572
     match: The world went wild
+  - file: curid:154553757
+    match: A song called Lucky Lindy
+  - file: curid:161206415
+    match: A song called Lucky Lindy
+  - file: curid:154756611
+    match: A song called Lucky Lindy
   - file: curid:161061037
     match: In Paris the President of France
   - file: curid:162728494
@@ -284,6 +342,14 @@ scenes:
     match: In New York, four million people
   - file: curid:131584545
     match: In January 1928
+  - file: curid:154602707
+    match: at twenty five, the youngest
+  - file: curid:160419848
+    match: at twenty five, the youngest
+  - file: curid:161193209
+    match: the youngest ever until 2019.
+  - file: curid:161334974
+    match: the youngest ever until 2019.
 - id: others
   chapter: X. The Others
   narration: For the other teams, the prize was gone, but the race went on. Two weeks later, on the fourth of June, Clarence Chamberlin took off in the Columbia with
@@ -298,6 +364,18 @@ scenes:
   images:
   - file: curid:161952560
     match: For the other teams, the prize was gone
+  - file: curid:160615471
+    match: but the race went on.
+  - file: curid:146403109
+    match: Clarence Chamberlin took off in
+  - file: curid:146403113
+    match: After forty two hours they
+  - file: curid:128316670
+    match: Richard Byrd and his crew
+  - file: curid:6450064
+    match: turned back to the coast,
+  - file: curid:146403365
+    match: about forty pilots tried long
 - id: boom
   chapter: XI. The Lindbergh Boom
   narration: That summer Lindbergh flew the Spirit of St. Louis to every one of the forty eight states, eighty two cities in three months, and spoke to millions of
@@ -313,12 +391,22 @@ scenes:
   images:
   - file: curid:5133657
     match: That summer Lindbergh flew
+  - file: curid:67543721
+    match: Louis to every one of
+  - file: curid:67531888
+    match: and spoke to millions of
   - file: curid:47212931
     match: His book, We
+  - file: curid:19024550
+    match: the number of letters sent
   - file: curid:86219798
     match: One woman pilot later said
+  - file: curid:19024597
+    match: people thought flyers came from
   - file: curid:16360379
     match: In April 1928
+  - file: curid:19024520
+    match: to Washington, and gave it
 - id: epilogue
   chapter: XII. After the Flight
   narration: His later life was far from simple. In 1932 his baby son was kidnapped and murdered, in a case that became known as the crime of the century. Before
@@ -330,8 +418,18 @@ scenes:
   images:
   - file: curid:112209186
     match: His later life was far from simple
+  - file: curid:146403098
+    match: In 1932 his baby son
+  - file: curid:146403332
+    match: in a case that became
+  - file: curid:146403339
+    match: and his speeches, some of
+  - file: curid:128086798
+    match: some of them openly antisemitic,
   - file: curid:162616846
     match: But on those two days in May 1927
+  - file: curid:157079460
+    match: a young man alone in
 - id: closing
   narration: If you enjoyed this flight through the archives, subscribe to Archive Tales.
   candidates: []
