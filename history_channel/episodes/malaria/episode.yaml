@@ -406,7 +406,7 @@ scenes:
     - {file: "curid:72085298", title: "Insecticide-treated net campaign (PD)"}
     - {file: "curid:72085310", title: "Insecticide-treated net launch (PD)"}
     - {file: "curid:72084450", title: "Insecticide-treated net, Tanzania 2016 (PD)"}
-    - {file: "curid:72084430", title: "Mother and child with a bed net, Tanzania 2016 (PD)"}
+    - {file: "curid:72084430", title: "A father with his baby, insecticide-treated net campaign, Tanzania 2016 (PD)"}
 thumbnail:
   scene: ross
   big: "MALARIA"
