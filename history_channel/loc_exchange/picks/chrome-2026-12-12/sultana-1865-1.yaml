@@ -1,0 +1,58 @@
+# Chrome 12.12 evening - SULTANA 1865 (maritime series #2). Wikimedia Commons, PD. Commons is thin (only these). Scenes: ship = the overloaded Sultana photographed at Helena, Ark., 26/27 Apr 1865 (day before the explosion); explosion = Harper s Weekly 20 May 1865 engraving + LoC print. More could come from May 1865 newspapers (Chronicling America, when loc.gov is up) and Tennessee/Arkansas state archives - Chrome will look.
+items:
+  - scene: explosion
+    kind: photo
+    source: commons
+    title: "File:Sultana Disaster.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Sultana_Disaster.jpg
+    size: 2048x1426
+    license: "Public domain"
+    date: ""
+  - scene: ship
+    kind: photo
+    source: commons
+    title: "File:Ill-fated Sultana, Helena, Arkansas, April 27, 1865.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ill-fated_Sultana,_Helena,_Arkansas,_April_27,_1865.jpg
+    size: 3757x2217
+    license: "Public domain"
+    date: "Taken on 2"
+  - scene: ship
+    kind: photo
+    source: commons
+    title: "File:Civil War Steamer Sultana tintype, 1865.png"
+    url: https://commons.wikimedia.org/wiki/File:Civil_War_Steamer_Sultana_tintype,_1865.png
+    size: 1638x1177
+    license: "Public domain"
+    date: "1865"
+  - scene: ship
+    kind: photo
+    source: commons
+    title: "File:Helena, Arkansas. April 26, 1865. Ill-fated Sultana LCCN2013647457.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Helena,_Arkansas._April_26,_1865._Ill-fated_Sultana_LCCN2013647457.jpg
+    size: 8037x4920
+    license: "Public domain"
+    date: "1865"
+  - scene: explosion
+    kind: photo
+    source: commons
+    title: "File:Explosion of the steamer SULTANA, April 28, 1865 LCCN2002699583.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Explosion_of_the_steamer_SULTANA,_April_28,_1865_LCCN2002699583.jpg
+    size: 1536x1179
+    license: "Public domain"
+    date: "1865"
+  - scene: ship
+    kind: photo
+    source: commons
+    title: "File:Civil War Steamer Sultana tintype, 1865 (cropped).png"
+    url: https://commons.wikimedia.org/wiki/File:Civil_War_Steamer_Sultana_tintype,_1865_(cropped).png
+    size: 1383x902
+    license: "Public domain"
+    date: "1865"
+  - scene: explosion
+    kind: photo
+    source: commons
+    title: "File:Explosion of the Steamer Sultana, April 28, 1865. From Harper's Weekly, 20 May 1865. - DPLA - ff3ea671ffa6f8e7a1ff708077a6757c.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Explosion_of_the_Steamer_%22Sultana,%22_April_28,_1865._From_Harper%27s_Weekly,_20_May_1865._-_DPLA_-_ff3ea671ffa6f8e7a1ff708077a6757c.jpg
+    size: 5585x3846
+    license: "No restrictions"
+    date: "1865date Q"
