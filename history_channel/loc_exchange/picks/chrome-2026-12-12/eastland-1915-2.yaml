@@ -1,0 +1,22 @@
+# Chrome 12.12 evening - EASTLAND in an out-of-state paper (shows it was national news). Houston Post, Sunday 25 July 1915 p1, Portal to Texas History, public domain. Text-only. 12 Texas papers had it that day (San Antonio Light/Express, El Paso Morning Times, Austin American...).
+items:
+  - scene: newspapers
+    kind: newspaper
+    source: texashistory
+    id: metapth607806-m1-1
+    file: inbox/other/texas-houston-post-1915-07-25-p1-1200-lost-lives-when-steamer-eastland-capsized-banner.jpg
+    size: 1500x800
+    paper: The Houston Post (Houston, Tex.)
+    date: "1915-07-25"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth607806/m1/1/
+    note: "Top of front page: banner 1200 LOST LIVES IN FEW FEET OF LAND WHEN STEAMER EASTLAND CAPSIZED + 2500 PERSONS FIGURED IN MAD STRUGGLE TO SURVIVE WHEN ACCIDENT OCCURRED (Western Electric employees outing). Figures as printed on 25 July, not final."
+  - scene: aftermath
+    kind: newspaper
+    source: texashistory
+    id: metapth607806-m1-1
+    file: inbox/other/texas-houston-post-1915-07-25-p1-eastland-captain-cause-is-mystery-and-facts-box.jpg
+    size: 700x900
+    paper: The Houston Post (Houston, Tex.)
+    date: "1915-07-25"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth607806/m1/1/
+    note: "Boxes: CAUSE IS MYSTERY TO ME, SAID CAPTAIN OF THE ILL-FATED EASTLAND (AP) + FACTS CONCERNING STEAMER EASTLAND AND THE ACCIDENT (figures, size, owner - as printed that day) + SOME PREVIOUS DISASTERS ON GREAT LAKES (table). Good for an infographic-style scene."
