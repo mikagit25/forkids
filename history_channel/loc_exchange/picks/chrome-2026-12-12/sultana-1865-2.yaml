@@ -1,0 +1,12 @@
+# Chrome 12.12 evening - SULTANA newspaper (1865). Portal to Texas History, public domain. Small 1865 type - use as a slow zoom/pan on the headline, not full-screen reading. Other Texas papers with short Sultana notes (same dates): Houston Tri-Weekly Telegraph 8 May 1865 (metapth235139 p2), Dallas Herald 18 May 1865 (metapth294314 p1), Bellville Countryman 16 May, La Grange Patriot 12 May, Neu-Braunfelser Zeitung 19 May.
+items:
+  - scene: explosion
+    kind: newspaper
+    source: texashistory
+    id: metapth235140-m1-1
+    file: inbox/other/texas-houston-tri-weekly-telegraph-1865-05-10-p1-loss-of-steamer-sultana-and-passengers.jpg
+    size: 700x1036
+    paper: The Houston Tri-Weekly Telegraph (Houston, Tex.)
+    date: "1865-05-10"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth235140/m1/1/
+    note: "Column LOSS OF STEAMER SULTANA AND PASSENGERS (reprinted from the Memphis Bulletin of 27 April) + STATEMENT OF HON. W. D. SNOW (Congressman-elect from Arkansas, a passenger). Text describes the explosion and deaths; no images."
