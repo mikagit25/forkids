@@ -909,3 +909,10 @@ Sources: Chicago Daily News negatives (LoC, "No known restrictions"), Chroniclin
 Picks → `picks/chrome-YYYY-MM-DD/eastland-1915-N.yaml`.
 
 ### 3. Lusitania — server will map your `lusitania-1915-1` (40 Commons) to real scene ids when its script is written (after Eastland).
+
+
+## Chrome 12.12 (08:45) - NEW SOURCE: state newspaper archives
+
+- **The Portal to Texas History** (texashistory.unt.edu, UNT + Texas State Library). 1920s Texas dailies incl. **Houston Post-Dispatch** (full run Jan 1927, ids sequential: metapth1912496 = 2 Jan ... metapth1912517 = 23 Jan, 1912518 = 24 Jan). Bot check -> I upload files to inbox/other/ (server likely cannot reach). Native scans only ~1500 px wide (no bigger version, stitching does not help) -> narrow single columns fall under 700 px, so I take wider crops (column + neighbours) or full width bands.
+- baylor now has: Houston Post-Dispatch 23.01 p1 TEAM PHOTO with caption (killed / uninjured / not in bus) + banner TEN BAYLOR STARS DIE IN WRECK (picks/chrome-2026-12-12/news-1927-01-d3-4.yaml), Cleburne Morning Review 23.01 banner (d3-3), South Bend column (d3-1). Team photo = pre-crash portrait, safe.
+- Next from Chrome: Houston Post-Dispatch 24-31 Jan for the other d3 scenes (baseball Cobb/Speaker, europe, boulder, undercover). Other state portals to use later: Hoosier State Chronicles (IN), CDNC (CA), Illinois DNC (Eastland 1915).
