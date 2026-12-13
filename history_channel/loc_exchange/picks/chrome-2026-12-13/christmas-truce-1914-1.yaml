@@ -1,0 +1,162 @@
+# Chrome 13.12 - CHRISTMAS-TRUCE-1914 from Wikimedia Commons (PD/CC0/CC BY only; NO CC BY-SA). NOT found on Commons as PD: IWM Q 11719/Q 11745/Q 70074/Q 70075 larger scans, football photos 1914-15, pre-1929 Schirrmann/Altena photos. Newspapers (news/football) come next from state portals.
+items:
+  - scene: day
+    kind: photo
+    source: commons
+    title: "File:1914-es karácsonyi fegyverszünet.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1914-es_kar%C3%A1csonyi_fegyversz%C3%BCnet.jpg
+    size: 1600x960
+    license: "Public domain"
+    note: "1914 photo of the truce (Hungarian-titled upload) - check if it duplicates Q50719/Q50720 already held"
+  - scene: day
+    kind: photo
+    source: commons
+    title: "File:German and British troops during the Christmas Truce of 1914 (27518523839).jpg"
+    url: https://commons.wikimedia.org/wiki/File:German_and_British_troops_during_the_Christmas_Truce_of_1914_(27518523839).jpg
+    size: 3508x2191
+    license: "CC BY 2.0"
+    note: "COLORIZED version (CC BY 2.0, attribution) of the photo: Northumberland Hussars, 7th Division, and German soldiers in No Man's Land, Bridoux-Rouge Banc sector, 25 Dec 1914. Mark as colorized."
+  - scene: cold-open
+    kind: photo
+    source: commons
+    title: "File:Punch 147 - 1914.12.23 - 519 - The Children's Truce.png"
+    url: https://commons.wikimedia.org/wiki/File:Punch_147_-_1914.12.23_-_519_-_The_Children%27s_Truce.png
+    size: 2325x3109
+    license: "Public domain"
+    note: "Punch cartoon THE CHILDREN'S TRUCE, 23 Dec 1914 - two days before the truce"
+  - scene: hulse
+    kind: photo
+    source: commons
+    title: "File:Infanterie-Regiment Nr. 104 - Truppenfahnen ca. 1914.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Infanterie-Regiment_Nr._104_-_Truppenfahnen_ca._1914.jpg
+    size: 1728x2295
+    license: "Public domain"
+    note: "Flags of the 5th Royal Saxon Infantry Regiment Kronprinz Nr. 104, c.1914-16 (Saxon troops)"
+  - scene: hulse
+    kind: photo
+    source: commons
+    title: "File:Saxon infantry storms the French lines at Craonne, 1914.png"
+    url: https://commons.wikimedia.org/wiki/File:Saxon_infantry_storms_the_French_lines_at_Craonne,_1914.png
+    size: 1843x1244
+    license: "Public domain"
+    note: "Saxon infantry 1914 (artwork) - generic Saxon troops"
+  - scene: hulse
+    kind: photo
+    source: commons
+    title: "File:Saxon infantry marching through ruined town in France 1915 (51706436788).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Saxon_infantry_marching_through_ruined_town_in_France_1915_(51706436788).jpg
+    size: 4290x3386
+    license: "CC BY 2.0"
+    note: "Saxon infantry marching through a ruined French town 1915 (CC BY 2.0)"
+  - scene: hulse
+    kind: photo
+    source: commons
+    title: "File:World War I The Border Regiment Hat Badge.jpg"
+    url: https://commons.wikimedia.org/wiki/File:World_War_I_The_Border_Regiment_Hat_Badge.jpg
+    size: 3740x3456
+    license: "Public domain"
+    note: "Border Regiment cap badge"
+  - scene: hulse
+    kind: photo
+    source: commons
+    title: "File:The British Army on the Western Front, 1914-1918 Q8364.jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_British_Army_on_the_Western_Front,_1914-1918_Q8364.jpg
+    size: 1300x989
+    license: "Public domain"
+    note: "Royal Welch Fusiliers in trenches at FLEURBAIX - dated 28 Dec 1917, NOT 1914: use only as the place, with care"
+  - scene: burial
+    kind: photo
+    source: commons
+    title: "File:British soldiers' graves in France (4687961241).jpg"
+    url: https://commons.wikimedia.org/wiki/File:British_soldiers%27_graves_in_France_(4687961241).jpg
+    size: 2500x1946
+    license: "No restrictions"
+    note: "Row of wooden crosses, British graves in France (Nov 1917 deaths) - generic front-line graves, no bodies"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:Indian troops charging German positions at Neuve Chapelle 1915.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Indian_troops_charging_German_positions_at_Neuve_Chapelle_1915.jpg
+    size: 3147x1971
+    license: "Public domain"
+    note: "Neuve Chapelle, March 1915 (published 1916)"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:Battle in the streets of Neuve-Chapelle France 11 March 1915 (51444301834).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Battle_in_the_streets_of_Neuve-Chapelle_France_11_March_1915_(51444301834).jpg
+    size: 6342x4406
+    license: "CC BY 2.0"
+    note: "Street fighting in Neuve Chapelle 11 March 1915 (CC BY 2.0)"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:Neuve-Chapelle (village en ruines) - btv1b6933722m.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Neuve-Chapelle_(village_en_ruines)_-_btv1b6933722m.jpg
+    size: 2751x2000
+    license: "Public domain"
+    note: "Neuve-Chapelle in ruins 1915 (Gallica)"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:Ruines de Neuve-Chapelle - btv1b6933720s.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ruines_de_Neuve-Chapelle_-_btv1b6933720s.jpg
+    size: 2751x2000
+    license: "Public domain"
+    note: "Ruins of Neuve-Chapelle 1915 (Gallica)"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:At Neuve Chapelle. Your friends need you. Be a man LCCN2003675358.jpg"
+    url: https://commons.wikimedia.org/wiki/File:At_Neuve_Chapelle._Your_friends_need_you._Be_a_man_LCCN2003675358.jpg
+    size: 4022x5000
+    license: "Public domain"
+    note: "British recruiting poster 1915 AT NEUVE CHAPELLE - YOUR FRIENDS NEED YOU (LoC)"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:Horace Smith-Dorrien LOC.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Horace_Smith-Dorrien_LOC.jpg
+    size: 3920x5504
+    license: "Public domain"
+    note: "Gen. Sir Horace Smith-Dorrien portrait (LoC)"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:Gen. Sir H. Smith-Dorrien LCCN2014697994.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Gen._Sir_H._Smith-Dorrien_LCCN2014697994.jpg
+    size: 4197x5759
+    license: "Public domain"
+    note: "Gen. Sir H. Smith-Dorrien (Bain/LoC)"
+  - scene: end
+    kind: photo
+    source: commons
+    title: "File:Général Sir Horace Smith Dorrien de l'expédition de John French - btv1b6931732c.jpg"
+    url: https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Sir_Horace_Smith_Dorrien_de_l%27exp%C3%A9dition_de_John_French_-_btv1b6931732c.jpg
+    size: 2000x2744
+    license: "Public domain"
+    note: "Smith-Dorrien 1914 (Gallica press photo)"
+  - scene: legacy
+    kind: photo
+    source: commons
+    title: "File:Versammlungssaal Jugendherberge Burg Altena.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Versammlungssaal_Jugendherberge_Burg_Altena.jpg
+    size: 2592x3872
+    license: "CC0"
+    note: "Burg Altena youth hostel - Schirrmann's first hostel (modern photo, CC0). No PD pre-1929 photo found on Commons."
+  - scene: legacy
+    kind: photo
+    source: commons
+    title: "File:Grab Richard Schirrmann.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Grab_Richard_Schirrmann.jpg
+    size: 2992x2992
+    license: "CC0"
+    note: "Grave of Richard Schirrmann (CC0, modern)"
+  - scene: legacy
+    kind: photo
+    source: commons
+    title: "File:Burg Altena - Altena aan de Lenne - Noordrijn-Westfalen (50575052363).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Burg_Altena_-_Altena_aan_de_Lenne_-_Noordrijn-Westfalen_(50575052363).jpg
+    size: 4134x2325
+    license: "CC BY 2.0"
+    note: "Burg Altena castle (CC BY 2.0)"
