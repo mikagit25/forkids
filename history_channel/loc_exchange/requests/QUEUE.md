@@ -976,3 +976,16 @@ Picks → `picks/chrome-YYYY-MM-DD/uss-indianapolis-1945-N.yaml`.
 Picks → `picks/chrome-YYYY-MM-DD/lusitania-1915-N.yaml`.
 
 Order of priority for Chrome remains: christmas-truce-1914 (by 17.12) → eastland-1915 → news-1927-01-d1/d2/d3 gaps → lusitania → indianapolis.
+
+
+## Owner decision 13.12 - NEW TOPIC + NEWS-TO-HISTORY WATCH
+
+### 1. New topic: `us-government-shutdowns` (history of US shutdowns)
+- Why now: shutdowns are a recurring news topic (Dec 2026 deadline; Congress moving a stopgap to ~19 March 2027 per news 9-11.12; 2025 shutdown 1 Oct - 12 Nov = 43 days, longest ever; short lapse Jan-Feb 2026). Next deadline in March = next search spike. Also: loc.gov itself showed an anticipated-shutdown banner.
+- Suggested angle (strictly neutral, no party blame): how an accounting rule became a recurring crisis - Antideficiency Act (1870/1884), Civiletti opinions 1980-81 (why gaps started to mean real shutdowns), first shutdowns of the 1980s, 1995-96 (21 days), 2013 (16 days), 2018-19 (35 days), 2025 (43 days, longest). Each fact to be checked in factcheck.md.
+- Format: long video + 2-3 Shorts timed to the next deadline. Images: PD only (LoC/NARA/Senate/House historical offices, closed-park signs 1995/2013 if PD; Wikimedia).
+- Server: please write episode.yaml + scene ids; Chrome will collect.
+
+### 2. Standing practice: news-to-history watch (owner wants us higher in search by riding current topics)
+- Each week: look at what is trending in US/EU news + YouTube Studio Research, and map each to a historical story we can tell (anniversary, precedent, how did this start). Write a short list here as `## Trend watch DD.MM`: topic -> history angle -> deadline/peak date -> fit for long/Short.
+- Server: if you can run web search on your side, please add a weekly trend-watch section too; Chrome will do the same from the browser (Studio Research, Google Trends) and collect images for the picks.
