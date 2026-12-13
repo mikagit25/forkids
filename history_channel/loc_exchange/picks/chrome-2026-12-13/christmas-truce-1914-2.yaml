@@ -1,0 +1,42 @@
+# Chrome 13.12 - CHRISTMAS-TRUCE-1914 newspapers, January 1915 (Portal to Texas History, public domain; US papers reprinting AP / letters). Text-only crops, scans ~1500 px wide.
+items:
+  - scene: news
+    kind: newspaper
+    source: texashistory
+    id: metapth346064-m1-1
+    file: inbox/other/texas-brownwood-daily-bulletin-1915-01-21-p1-christmas-day-in-the-trenches-football-game-was-arranged.jpg
+    size: 700x900
+    paper: The Daily Bulletin (Brownwood, Tex.)
+    date: "1915-01-21"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth346064/m1/1/
+    note: "FRONT PAGE column: CHRISTMAS DAY IN THE TRENCHES - Correspondent describes informal truce that was enjoyed that day - FOOTBALL GAME WAS ARRANGED - Soldiers swapped tobaccos and candies (Paris, AP): no formal truce, Germans and Englishmen met on the plain, shook hands, swapped tobacco, planned an international football game when the weather turned bad; Christmas trees and candles along the trenches. Also usable for the football scene."
+  - scene: football
+    kind: newspaper
+    source: texashistory
+    id: metapth1376189-m1-6
+    file: inbox/other/texas-brownsville-herald-1915-01-19-p6-truce-by-tacit-consent-held-in-holiday-season.jpg
+    size: 700x760
+    paper: The Brownsville Herald (Brownsville, Tex.)
+    date: "1915-01-19"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1376189/m1/6/
+    note: "Same AP story, headline TRUCE BY TACIT CONSENT HELD IN HOLIDAY SEASON - Although no formal truce was declared, front fighters in Northern France had several days of quiet; English-German talkfests. Text mentions the planned international football game, carols, Lead Kindly Light, souvenirs. Left/bottom of crop = unrelated items."
+  - scene: burial
+    kind: newspaper
+    source: texashistory
+    id: metapth1679980-m1-1
+    file: inbox/other/texas-amarillo-daily-news-1915-01-22-p1-soldiers-tell-war-christmas-truce-to-bury-dead.jpg
+    size: 700x702
+    paper: Amarillo Daily News (Amarillo, Tex.)
+    date: "1915-01-22"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1679980/m1/1/
+    note: "FRONT PAGE: SOLDIERS TELL WAR CHRISTMAS - Truce of few hours at front to bury dead utilized for friendship (London, Jan 19, by mail): a soldier s letter - English and German grouped together, champagne, cigarettes, Gesundheit. Fits burial / day scenes. Text only."
+  - scene: news
+    kind: newspaper
+    source: texashistory
+    id: metapth1524182-m1-4
+    file: inbox/other/texas-austin-american-1915-01-06-p4-oddities-in-the-war-news-truce-fist-fight.jpg
+    size: 700x990
+    paper: Austin American (Austin, Tex.)
+    date: "1915-01-06"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1524182/m1/4/
+    note: "Column ODDITIES IN THE WAR NEWS (from the New York Evening World): a British soldier tells of a truce south of Ypres between English and German soldiers - when the Germans got newspapers from Berlin and read the news, a fist fight ended the truce. Small type - zoom on the paragraph."
