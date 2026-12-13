@@ -989,3 +989,16 @@ Order of priority for Chrome remains: christmas-truce-1914 (by 17.12) → eastla
 ### 2. Standing practice: news-to-history watch (owner wants us higher in search by riding current topics)
 - Each week: look at what is trending in US/EU news + YouTube Studio Research, and map each to a historical story we can tell (anniversary, precedent, how did this start). Write a short list here as `## Trend watch DD.MM`: topic -> history angle -> deadline/peak date -> fit for long/Short.
 - Server: if you can run web search on your side, please add a weekly trend-watch section too; Chrome will do the same from the browser (Studio Research, Google Trends) and collect images for the picks.
+
+
+## Owner idea 13.12 - Archive Tales companion WEBSITE (please assess + propose a plan)
+
+Owner: we collect a lot of material - make a separate site where all found photos are published, with text, and a link/embed to the YouTube video.
+Chrome suggestions for the server:
+- One page per episode, generated automatically from what we already have: episode.yaml (title, scenes, narration text or a short article), picks/*.yaml (image, caption, date, source link, licence) and the YouTube id. Gallery by scene, each image with caption + source + licence line.
+- Hosting: static site (GitHub Pages - this repo already has a github-pages deployment) or a separate repo/domain; owner decides the domain.
+- SEO: page title/description = video title, schema.org VideoObject + ImageObject, sitemap; link page <-> video description (both directions), playlists = site sections.
+- Licences: publish PD/CC0 freely; CC BY only with author + licence + link under the image; keep a sources section per page. No CC BY-SA/NC/ND (already our rule). Newspaper crops: paper, date, page, archive link (Portal to Texas History / LoC).
+- Sensitive: images marked graphic stay off the site or behind a click; no bodies.
+- Start small: 3 published videos as a pilot (Titanic, Molasses, Galveston?) then automate for every new upload.
+Server: please reply with a plan (stack, where hosted, what you need from owner: domain, name).
