@@ -59,15 +59,100 @@ scenes:
     match: a single torpedo struck the Lusitania
   - file: curid:39212891
     match: sank in eighteen minutes
-- id: ship
-  chapter: I. The Greyhound of the Atlantic
-  narration: 'When she was launched on the Clyde in June 1906, the Lusitania was the largest passenger ship in the world,
-    until her sister was finished three months later. The British government had lent the Cunard Line the money to build her
-    and her sister, the Mauretania, and in return they were designed so that in a war they could be turned into armed cruisers.
-    In 1907 she crossed the Atlantic faster than any ship before her and took the Blue Riband from the Germans. For seven
-    years she carried passengers between Liverpool and New York: millionaires in her first class saloons, and thousands of
-    emigrants below. Her four tall funnels made her the best known silhouette on the ocean. When war broke out in August 1914,
-    many British liners were taken for war service. The Lusitania stayed on her regular route.'
+- id: race
+  chapter: I. The Race for the Atlantic
+  narration: 'At the end of the nineteenth century, the fastest and grandest ships on the North Atlantic were German. In 1897
+    the Kaiser Wilhelm der Grosse of the North German Lloyd took the Blue Riband, the unofficial prize for the fastest crossing,
+    from Cunard. Other German liners followed, bigger, faster and more luxurious than anything Britain had. Then an American
+    banker, J. P. Morgan, began buying up British shipping lines, and made offers for Cunard itself. Cunard''s chairman, Lord
+    Inverclyde, went to the British government for help. The government was worried about national prestige, and about losing
+    ships it would need in a war. In 1903 it agreed to lend Cunard two point six million pounds to build two new express liners,
+    at a low rate of interest, with a yearly subsidy for each ship and a contract to carry the mail. In return, the ships
+    had to be built to Admiralty specifications, so that in wartime they could serve as armed cruisers. The engines would
+    be steam turbines, a new design by Charles Parsons, that no liner of this size had ever used. The two ships were to be
+    named after Roman provinces: Mauretania, and Lusitania.'
+  images:
+  - file: curid:129329387
+    match: At the end of the
+  - file: curid:63896432
+    match: In 1897 the Kaiser Wilhelm
+  - file: curid:67481559
+    match: Other German liners followed
+  - file: curid:15719009
+    match: Then an American banker
+  - file: curid:33407613
+    match: and made offers for Cunard
+  - file: curid:63896535
+    match: Lord Inverclyde
+  - file: curid:167238681
+    match: The government was worried about
+  - file: curid:167210798
+    match: In 1903 it agreed to
+  - file: curid:168128670
+    match: with a yearly subsidy for
+  - file: curid:26201629
+    match: so that in wartime they
+  - file: curid:23666363
+    match: a new design by Charles
+  - file: curid:49503659
+    match: The two ships were to
+- id: build
+  chapter: II. Yard Number 367
+  narration: 'The Lusitania was designed by Leonard Peskett, and built by John Brown and Company at Clydebank in Scotland,
+    as yard number three hundred and sixty seven. Her keel was laid on the seventeenth of August 1904. The yard had to be
+    rebuilt for her: she was so long that she would be launched diagonally across the River Clyde, at the point where a tributary
+    joins it. Her hull was divided into thirteen watertight compartments, and her plating was of high tensile steel, held
+    together by triple rows of rivets. Below the waterline were twenty five boilers with one hundred and ninety two furnaces,
+    and four turbines driving four propellers. She was launched on the seventh of June 1906, before six hundred guests and
+    thousands of spectators. One thousand tons of drag chains slowed her as she slid into the river. On her trials in the
+    summer of 1907 she reached more than twenty five knots. But at high speed her stern shook so badly that the second class
+    cabins could not be used, and the whole area had to be stripped and stiffened before she was handed over to Cunard at
+    the end of August.'
+  images:
+  - file: curid:63197193
+    match: The Lusitania was designed by
+  - file: curid:43907988
+    match: The yard had to be
+  - file: curid:146139967
+    match: held together by triple rows
+  - file: curid:167238680
+    match: before six hundred guests and
+- id: maiden
+  chapter: III. Four Days and Nineteen Hours
+  narration: On the seventh of September 1907, the Lusitania left Liverpool on her maiden voyage. Two hundred thousand people
+    came to watch her go. She was the largest ship in the world, with room for more than two thousand passengers, and a crew
+    of over eight hundred. Fog slowed her, and she missed the record by half an hour. But when she reached New York on the
+    thirteenth of September, crowds lined the Hudson River from the Battery to her pier, and every policeman in the city had
+    been called out. On her second voyage, in October 1907, she crossed from Ireland to Sandy Hook in four days, nineteen
+    hours and fifty three minutes, and took the Blue Riband back from the Germans. Two months later her sister, the Mauretania,
+    entered service, a little faster still, and the two ships traded the record between them. The newspapers and cartoonists
+    of New York made her a symbol of the new age of speed.
+  images:
+  - file: curid:66689026
+    match: On the seventh of September
+  - file: curid:66689096
+    match: She was the largest ship
+  - file: curid:67307168
+    match: Fog slowed her
+  - file: curid:66790386
+    match: crowds lined the Hudson River
+  - file: curid:76431452
+    match: in October 1907
+  - file: curid:146140054
+    match: and took the Blue Riband
+  - file: curid:76435129
+    match: entered service
+- id: years
+  chapter: IV. The Greyhound of the Atlantic
+  narration: 'For eight years the Lusitania sailed between Liverpool and New York. She made two hundred and one crossings,
+    and carried more than two hundred and fifty thousand passengers. Her first class rooms were decorated like a country house,
+    with a domed dining saloon, a lounge and music room, a writing room and library, and an early form of air conditioning.
+    Below, in third class, travelled emigrants on their way to a new life. In the autumn of 1909 she took part in the Hudson
+    Fulton Celebration in New York. Wilbur Wright flew his aeroplane over the harbour, and several photographs show him passing
+    above the great liner: the newest ship and the newest machine. In January 1910, in the middle of the Atlantic, a huge
+    wave broke over her bow, smashed the windows of the bridge and pushed it back by several inches. She arrived in New York
+    a few hours late. When war broke out in August 1914, the Admiralty called up the big liners. But the Lusitania burned
+    too much coal to be useful as a cruiser, and she was soon released, never armed. She stayed on her regular route.'
   candidates:
   - RMS Lusitania launch 1906
   - Lusitania New York
@@ -75,58 +160,32 @@ scenes:
   - Cunard Line 1910
   - Mauretania Lusitania
   images:
-  - file: curid:98588098
-    match: When she was launched on the Clyde
-  - file: curid:5496283
-    match: the largest passenger ship in the world
-  - file: curid:63197193
-    match: until her sister was finished
-  - file: curid:43976649
-    match: until her sister was finished
-  - file: curid:43907988
-    match: until her sister was finished
-  - file: curid:44205333
-    match: The British government had lent
-  - file: curid:66689026
-    match: The British government had lent
-  - file: curid:66689096
-    match: the Mauretania, and in return
-  - file: curid:67307168
-    match: the Mauretania, and in return
-  - file: curid:66790386
-    match: and in return they were
-  - file: curid:76431452
-    match: and in return they were
-  - file: curid:43970175
-    match: and in return they were
-  - file: curid:66689123
-    match: In 1907 she crossed the Atlantic
-  - file: curid:70737516
-    match: took the Blue Riband
-  - file: curid:15724269
-    match: For seven years she carried
-  - file: curid:67191729
-    match: For seven years she carried
+  - file: curid:60494646
+    match: For eight years the Lusitania
   - file: curid:11449090
     match: between Liverpool and New York
-  - file: curid:15724264
-    match: millionaires in her first class saloons
-  - file: curid:98588103
-    match: and thousands of emigrants below
-  - file: curid:9587232
-    match: Her four tall funnels
+  - file: curid:53432231
+    match: and an early form of
+  - file: curid:53432669
+    match: in the middle of the
   - file: curid:134556464
     match: When war broke out in August 1914
-  - file: curid:146139967
-    match: many British liners were taken
-  - file: curid:146140054
-    match: many British liners were taken
+  - file: curid:98588098
+  - file: curid:5496283
+  - file: curid:43976649
+  - file: curid:44205333
+  - file: curid:43970175
+  - file: curid:66689123
+  - file: curid:70737516
+  - file: curid:15724269
+  - file: curid:67191729
+  - file: curid:15724264
+  - file: curid:98588103
+  - file: curid:9587232
   - file: curid:66807529
-    match: The Lusitania stayed on her
   - file: curid:66727666
-    match: The Lusitania stayed on her
 - id: warning
-  chapter: II. At Their Own Risk
+  chapter: V. At Their Own Risk
   narration: In February 1915, Germany declared the waters around the British Isles a war zone. Enemy ships there could be
     sunk without warning. The United States warned Berlin that it would hold Germany to strict accountability for any American
     lives lost. The Lusitania's funnels were painted dark grey, and she no longer flew a flag in the war zone. But nobody
@@ -168,8 +227,29 @@ scenes:
     match: Because of a delay
   - file: curid:67048760
     match: the day before the Lusitania
+- id: captain
+  chapter: VI. Bowler Bill
+  narration: In February 1915, on her way into Liverpool, the Lusitania raised the flag of the neutral United States off the
+    coast of Ireland, to confuse any submarine. It caused a diplomatic row. Her captain on that voyage, Daniel Dow, was worn
+    out by the strain, and in the spring Cunard gave the ship to one of its most experienced masters. William Thomas Turner
+    was fifty eight. The son of a sea captain from Liverpool, he had first gone to sea as a boy, and on that first voyage
+    his ship was wrecked near Ireland and he swam ashore. He joined Cunard in 1878, and got his first command in 1903. He
+    had been decorated for saving people from drowning, and he had commanded the Lusitania, the Mauretania and the Aquitania.
+    Passengers knew him as a superb seaman who disliked small talk. He wore a bowler hat whenever he went ashore on ship's
+    business, and the crews called him Bowler Bill.
+  images:
+  - file: curid:11351196
+    match: In February 1915
+  - file: curid:67880792
+    match: It caused a diplomatic row
+  - file: curid:67235525
+    match: William Thomas Turner was fifty
+  - file: curid:67315588
+    match: He joined Cunard in 1878
+  - file: curid:9510900
+    match: the Mauretania and the Aquitania
 - id: voyage
-  chapter: III. Pier 54
+  chapter: VII. Pier 54
   narration: 'On the first of May 1915, the Lusitania left Pier 54 in New York, two hours late. Her captain, William Turner,
     a veteran Cunard master known as Bowler Bill, told worried passengers that she was too fast for any submarine. There were
     one thousand nine hundred and sixty people on board: six hundred and ninety three crew and one thousand two hundred and
@@ -189,8 +269,6 @@ scenes:
   images:
   - file: curid:98588100
     match: On the first of May 1915
-  - file: curid:11351196
-    match: two hours late. Her captain
   - file: curid:66689061
     match: two hours late. Her captain
   - file: curid:67222786
@@ -207,14 +285,6 @@ scenes:
     match: with one hundred and fifty
   - file: curid:66873304
     match: One hundred and twenty four
-  - file: curid:67880792
-    match: One hundred and twenty four
-  - file: curid:67235525
-    match: Among the famous names were
-  - file: curid:67315588
-    match: the Broadway producer Charles Frohman
-  - file: curid:9510900
-    match: the writer Elbert Hubbard and
   - file: curid:66693905
     match: one of her four boiler
   - file: curid:66712235
@@ -222,15 +292,18 @@ scenes:
   - file: curid:67048772
     match: at twenty one knots she
 - id: uboat
-  chapter: IV. U-20
-  narration: 'In the North Sea, a German submarine, U-20, commanded by Kapitanleutnant Walther Schwieger, had set out on the
-    thirtieth of April. She sailed around the north of Scotland and down the west coast of Ireland. On the fifth and sixth
-    of May, off the south coast of Ireland, she sank a schooner and two British steamers. The Admiralty in London knew where
-    she was from intercepted radio signals, but those secrets were shared with almost nobody. On the evening of the sixth,
-    Captain Turner received the warnings: submarines active off the south coast of Ireland. Avoid headlands. Pass harbours
-    at full speed. Steer a mid channel course. On the morning of the seventh there was thick fog. Turner slowed the ship and
-    sounded the foghorn. By noon the fog had lifted, the sea was calm and smooth, and the sun was shining. The coast of Ireland
-    was in sight. U-20 was low on fuel, with only three torpedoes left. Schwieger had decided to head for home.'
+  chapter: VIII. U-20
+  narration: 'Walther Schwieger was thirty years old. He had joined the German navy in 1903, served in submarines since 1911,
+    and in December 1914 he was given command of U-20. In February 1915 he had fired a torpedo at a British hospital ship,
+    the Asturias, which he took for a troop transport. The torpedo failed to explode. On this patrol, U-20 had set out from
+    the North Sea on the thirtieth of April. She sailed around the north of Scotland and down the west coast of Ireland. On
+    the fifth and sixth of May, off the south coast of Ireland, she sank a schooner and two British steamers. The Admiralty
+    in London knew where she was from intercepted radio signals, but those secrets were shared with almost nobody. On the
+    evening of the sixth, Captain Turner received the warnings: submarines active off the south coast of Ireland. Avoid headlands.
+    Pass harbours at full speed. Steer a mid channel course. On the morning of the seventh there was thick fog. Turner slowed
+    the ship and sounded the foghorn. By noon the fog had lifted, the sea was calm and smooth, and the sun was shining. The
+    coast of Ireland was in sight. U-20 was low on fuel, with only three torpedoes left. Schwieger had decided to head for
+    home.'
   candidates:
   - German submarine U-20
   - Walther Schwieger
@@ -239,9 +312,7 @@ scenes:
   - Fastnet Rock lighthouse
   images:
   - file: curid:146764051
-    match: In the North Sea, a
   - file: curid:153947623
-    match: commanded by Kapitanleutnant Walther Schwieger
   - file: curid:113827798
     match: she sank a schooner and
   - file: curid:6255720
@@ -251,7 +322,7 @@ scenes:
   - file: curid:62855769
     match: and the sun was shining
 - id: sinking
-  chapter: V. Eighteen Minutes
+  chapter: IX. Eighteen Minutes
   narration: At twenty past one in the afternoon, Schwieger saw what looked like a forest of funnels and masts on the horizon.
     It was one large steamer, heading towards him. At ten past two, at a range of seven hundred metres, he fired one torpedo.
     On the bow of the Lusitania, an eighteen year old lookout, Leslie Morton, saw a white streak racing through the water
@@ -303,7 +374,7 @@ scenes:
   - file: curid:62994256
     match: eleven miles off the Old
 - id: queenstown
-  chapter: VI. Queenstown
+  chapter: X. Queenstown
   narration: The water was cold, about eleven degrees. Help came from the Irish coast, fishing boats, tugs and steamers, but
     it took hours, and many people in the water died of cold before it arrived. That evening the rescue boats brought seven
     hundred and sixty seven people into Queenstown, the harbour of Cork. Four of them died soon afterwards. Of the one thousand
@@ -348,7 +419,7 @@ scenes:
   - file: curid:146473040
     match: one hundred and forty eight were buried
 - id: reaction
-  chapter: VII. Too Proud to Fight
+  chapter: XI. Too Proud to Fight
   narration: 'The news shocked the world. In America, the magazine The Nation called it a deed for which a Hun would blush,
     a Turk be ashamed, and a Barbary pirate apologize. Former President Theodore Roosevelt called it piracy. In Germany, much
     of the press celebrated. The official line was that the Lusitania had been carrying war material, which was partly true:
@@ -396,7 +467,7 @@ scenes:
   - file: curid:146140008
     match: In August a German submarine
 - id: medal
-  chapter: VIII. The Medal
+  chapter: XII. The Medal
   narration: 'In August 1915, a Munich artist, Karl Goetz, made a satirical medal. On one side the Lusitania sinks, loaded
     with guns, under the words No Contraband. On the other, a skeleton sells tickets at the Cunard office: Business above
     all. Goetz meant it as an attack on Cunard and the British government for letting the ship sail. He made fewer than five
@@ -426,7 +497,7 @@ scenes:
   - file: curid:83882343
     match: for the Red Cross. After
 - id: posters
-  chapter: IX. Remember the Lusitania
+  chapter: XIII. Remember the Lusitania
   narration: In Britain the sinking became a rallying cry. Recruiting posters showed the drowning, and asked men to enlist
     and avenge them. In Ireland, Canada and the United States, the word Lusitania appeared on posters, postcards, songs and
     sermons. Remember the Lusitania, they said. America did not go to war in 1915. It took almost two more years, and Germany's
@@ -467,7 +538,7 @@ scenes:
   - file: curid:68030202
     match: Robert Lansing, later wrote that
 - id: cargo
-  chapter: X. Questions
+  chapter: XIV. Questions
   narration: 'For a century people have asked the same questions. Was the Lusitania deliberately put in danger by the British
     Admiralty, to drag America into the war? Historians have found no proof of a plot, but plenty of mistakes: warnings that
     were too vague, a codebook the Germans had broken, and secrets that were never passed on to merchant ships. What caused
@@ -475,7 +546,9 @@ scenes:
     blown up. He suspected coal dust in the nearly empty bunkers. Others blame a burst steam line. And was Captain Turner
     to blame? A British inquiry under Lord Mersey cleared him, and put the whole blame on the German government. Turner went
     back to sea. On New Year''s Day 1917 his new ship, the troopship Ivernia, was torpedoed in the Mediterranean. Once again,
-    he survived. Walther Schwieger was killed in September 1917, when his new submarine hit a mine.'
+    he survived. Walther Schwieger went on to sink the liner Hesperian in September 1915, and forty nine ships in all. He
+    was killed in September 1917, when his new submarine, U-88, most likely struck a mine. None of the forty three men aboard
+    survived.'
   candidates:
   - Lord Mersey inquiry
   - Lusitania inquiry 1915
@@ -488,8 +561,27 @@ scenes:
     match: What caused the second explosion?
   - file: curid:66981197
     match: and put the whole blame
+- id: wreck
+  chapter: XV. The Wreck
+  narration: The wreck was found on the sixth of October 1935, by a Glasgow salvage ship, the Orphir. A diver named Jim Jarrett
+    went down to her in an armoured diving suit, at a depth of about ninety three metres. In the same years an American submarine
+    inventor, Simon Lake, planned to reach her through a steel tube sunk from the surface, but he ran out of money. In 1967
+    the wreck was sold by the war insurers to an American diver, John Light, for one thousand pounds. In 1968 the venture
+    capitalist Gregg Bemis became a part owner, and later sole owner. In 1982 three of her four propellers were raised. In
+    1995 Ireland declared the Lusitania a heritage site, and divers now need a licence. In 2008 divers found about fifteen
+    thousand rounds of rifle ammunition in boxes in her bow, the same cartridges listed in her manifest, and left them where
+    they lay. Studies of the dive results by the Lawrence Livermore National Laboratory concluded in 2012 that the torpedo
+    itself sank her, and that the second explosion probably came from her boilers. Bemis never accepted it. He died in 2020,
+    and the wreck now belongs to a museum in Kinsale.
+  images:
+  - file: curid:194445476
+    match: The wreck was found on
+  - file: curid:511111
+    match: In 1967 the wreck was
+  - file: curid:84337209
+    match: In 2008 divers found about
 - id: today
-  chapter: XI. Off the Old Head
+  chapter: XVI. Off the Old Head
   narration: The Lusitania lies on her starboard side, about three hundred feet down, eleven miles off the Old Head of Kinsale.
     Her hull has collapsed over the years, and nets from fishing boats are draped across her. In Cobh, as Queenstown is now
     called, the victims buried in the Old Church Cemetery still lie there, and a memorial stands in the town by the harbour.
@@ -501,8 +593,6 @@ scenes:
   images:
   - file: curid:25821461
     match: The Lusitania lies on her
-  - file: curid:194445476
-    match: Her hull has collapsed over
   - file: curid:62090894
     match: the victims buried in the
 - id: closing
@@ -512,5 +602,3 @@ scenes:
   images:
   - file: curid:36620529
     match: If you want more true
-  - file: curid:84337209
-    match: subscribe to Archive Tales, and

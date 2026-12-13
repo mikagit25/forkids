@@ -1002,3 +1002,12 @@ Chrome suggestions for the server:
 - Sensitive: images marked graphic stay off the site or behind a click; no bodies.
 - Start small: 3 published videos as a pilot (Titanic, Molasses, Galveston?) then automate for every new upload.
 Server: please reply with a plan (stack, where hosted, what you need from owner: domain, name).
+
+
+## lusitania-1915 — расширен до ~22 мин (13.12, владелец: без лимита длины). Нужны фото для новых глав (PD/CC0/CC BY, ≥900 px)
+- `race` (I. The Race for the Atlantic): Kaiser Wilhelm II / Deutschland (HAPAG 1900), Lord Inverclyde, J. P. Morgan ~1902, Charles Parsons + Turbinia, Cunard 1903 — 6–8 шт.
+- `build` (II. Yard Number 367): John Brown Clydebank 1904–06, Lusitania на стапеле, спуск 7.06.1906, турбины/котлы, Engineering 1907 (спецвыпуск про Lusitania, IA) — 10+ шт. (сейчас 4)
+- `maiden` (III): Ливерпуль 7.09.1907, Нью-Йорк 13.09.1907, рекорд октябрь 1907, газеты/карикатуры 1907 — 5+ шт.
+- `captain` (VI. Bowler Bill): Turner в разные годы, Aquitania/Mauretania 1914, Daniel Dow — 4+ шт.
+- `wreck` (XV. The Wreck): Orphir 1935, Tritonia suit, Simon Lake, винт Lusitania (музеи), Кинсейл — 6+ шт.
+- `uboat`, `cargo`: U-20 / U-boats 1915–17, манифест Lusitania (NARA), Room 40 — по 4–5 шт.

@@ -1,0 +1,73 @@
+# uboat — IV. U-20
+
+In the North Sea, a German submarine, U-20, commanded by Kapitanleutnant Walther Schwieger, had set out on the thirtieth of April. She sailed around the north of Scotland and down the west coast of Ireland. On the fifth and sixth of May, off the south coast of Ireland, she sank a schooner and two British steamers. The Admiralty in London knew where she was from intercepted radio signals, but those secrets were shared with almost nobody. On the evening of the sixth, Captain Turner received the warnings: submarines active off the south coast of Ireland. Avoid headlands. Pass harbours at [...]
+
+| # | ref | source | date | W×H | licence | title |
+|---|---|---|---|---|---|---|
+| 1 | `curid:126280951` | commons | Taken on 17 February | 1169×2238 | Public domain | [U 20 submarine (Germany) - from, U-Boote Kiel 1914 (cropped)](https://commons.wikimedia.org/wiki/File:U_20_submarine_(Germany)_-_from,_U-Boote_Kiel_1914_(cropped).jpg) |
+| 2 | `curid:406205` | commons | 20 November 1947 | 4463×5599 | Public domain | [German submarine U-234 is torpedoed by USS Greenfish (SS-351), 20 Nove](https://commons.wikimedia.org/wiki/File:German_submarine_U-234_is_torpedoed_by_USS_Greenfish_(SS-351),_20_November_1947_(80-G-704673).jpg) |
+| 3 | `curid:5807129` | commons | 1916 | 1475×1013 | Public domain | [U 20 grounded Denmark 1916](https://commons.wikimedia.org/wiki/File:U_20_grounded_Denmark_1916.JPG) |
+| 4 | `curid:197917272` | commons | 1944-08-20 | 1901×1267 | Public domain | [German submarine U-1229 (cropped)](https://commons.wikimedia.org/wiki/File:German_submarine_U-1229_(cropped).jpg) |
+| 5 | `curid:12504118` | commons | 20 July 1943 | 5583×4118 | Public domain | [German submarine U-662 under attack off Brazil, 20 July 1943 (80-G-852](https://commons.wikimedia.org/wiki/File:German_submarine_U-662_under_attack_off_Brazil,_20_July_1943_(80-G-85240).jpg) |
+| 6 | `met:732912` | met | ca. 1905 | 600×413 | CC0 (Metropolitan Museum of Ar | [Spoon](https://www.metmuseum.org/art/collection/search/732912) |
+| 7 | `met:356036` | met | 1784–87 | 376×623 | CC0 (Metropolitan Museum of Ar | [Allgemeines historisches Taschenbuch, oder Abriss der merkwürdigsten n](https://www.metmuseum.org/art/collection/search/356036) |
+| 8 | `met:192729` | met | 1590s | 450×624 | CC0 (Metropolitan Museum of Ar | [Triton](https://www.metmuseum.org/art/collection/search/192729) |
+| 9 | `curid:68059632` | commons | 1919 | 7788×6355 | Public domain | [The "Deutschland," German super-sub, on exhibition at Yarmouth, Eng. P](https://commons.wikimedia.org/wiki/File:The_%22Deutschland,%22_German_super-sub,_on_exhibition_at_Yarmouth,_Eng._Photo_shows_Mr._Bottomley_addressing_a_crowd_of_sightseers_from_the_deck_of_the_submarine._LCCN2016651579.jpg) |
+| 10 | `curid:67859427` | commons | 1900 | 5710×4110 | Public domain | [Strandet tysk Undervandsbaad Jyllands Vestkyst LCCN2014719576](https://commons.wikimedia.org/wiki/File:Strandet_tysk_Undervandsbaad_Jyllands_Vestkyst_LCCN2014719576.jpg) |
+| 11 | `curid:5709915` | commons | 1916 | 992×496 | Public domain | [U Deutschland](https://commons.wikimedia.org/wiki/File:U_Deutschland.jpg) |
+| 12 | `curid:69399542` | commons | 1916 | 8045×10217 | Public domain | [German plan - (North Sea off the west coast of Jutland). LOC 201459200](https://commons.wikimedia.org/wiki/File:German_plan_-_(North_Sea_off_the_west_coast_of_Jutland)._LOC_2014592003-2.jpg) |
+| 13 | `curid:71984733` | commons | 1943 | 9570×7082 | Public domain | [Ubootshandbuch der Ostküste der Vereinigten Staaten von Nordamerika, N](https://commons.wikimedia.org/wiki/File:Ubootshandbuch_der_Ostk%C3%BCste_der_Vereinigten_Staaten_von_Nordamerika,_N%C3%B6rdlicher_Teil_(Atlas)._LOC_2010592347-20.jpg) |
+| 14 | `dpla:9050e1ef25e972850d3339066a230731` | dpla | 1918 | 106×150 | No Copyright - United States | [The German U-boat raid off the United States coast](https://digital.library.illinois.edu/items/c90c61c0-5a9d-0139-7734-02d0d7bfd6e4-9) |
+| 15 | `curid:33709388` | commons | 1915 | 2845×1768 | Public domain | [Willy Stöwer - Sinking of the Linda Blanche out of Liverpool](https://commons.wikimedia.org/wiki/File:Willy_St%C3%B6wer_-_Sinking_of_the_Linda_Blanche_out_of_Liverpool.jpg) |
+| 16 | `curid:39237835` | commons | 20 February 1915date | 3331×5044 | Public domain | [German U-boat submarine engraving 1915](https://commons.wikimedia.org/wiki/File:German_U-boat_submarine_engraving_1915.jpg) |
+| 17 | `curid:178891565` | commons | 1915date QS:P571,+19 | 3543×2022 | Public domain | [Boat on Lake Maggiore (1915), by Angelo Morbelli](https://commons.wikimedia.org/wiki/File:Boat_on_Lake_Maggiore_(1915),_by_Angelo_Morbelli.jpg) |
+| 18 | `curid:113827798` | commons | by 1919date QS:P,+19 | 3180×2284 | Public domain | [German U-Boat U14 attacks five English trawlers 1915 (51781373044)](https://commons.wikimedia.org/wiki/File:German_U-Boat_U14_attacks_five_English_trawlers_1915_(51781373044).jpg) |
+| 19 | `curid:113827793` | commons | by 1919date QS:P,+19 | 4224×2888 | Public domain | [German U-Boat U21 sinks two English steamships 1915 (51777115599)](https://commons.wikimedia.org/wiki/File:German_U-Boat_U21_sinks_two_English_steamships_1915_(51777115599).jpg) |
+| 20 | `curid:51226357` | commons |  | 1024×695 | Public domain | [German U-Boat LOC 23322359016](https://commons.wikimedia.org/wiki/File:German_U-Boat_LOC_23322359016.jpg) |
+| 21 | `curid:51226358` | commons |  | 1024×698 | Public domain | [German U-Boat in N.Y. LOC 23348491475](https://commons.wikimedia.org/wiki/File:German_U-Boat_in_N.Y._LOC_23348491475.jpg) |
+| 22 | `curid:51226435` | commons |  | 1024×688 | Public domain | [German U-boat in N.Y. LOC 22779062979](https://commons.wikimedia.org/wiki/File:German_U-boat_in_N.Y._LOC_22779062979.jpg) |
+| 23 | `smithsonian:NASM-2004-18530` | smithsonian | 1940s | 400×266 | CC0 | [Focke-Achgelis Fa 330A-1 Bachstelze (Water Wagtail)](http://n2t.net/ark:/65665/nv94a2d70c8-bafe-4215-8360-9efb361b5f8e) |
+| 24 | `europeana:91609/SMVK_VKM_fotografi_1967216` | europeana | 1912 | 1000×763 | CC0 | [båt, segelbåt, fotografi, photograph](https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_1967216) |
+| 25 | `europeana:91619/SMVK_EM_objekt_1031595` | europeana |  | 800×468 | CC0 | [leksak, spjut, docka, båtmodell, spear](https://www.europeana.eu/item/91619/SMVK_EM_objekt_1031595) |
+| 26 | `met:557841` | met | 1912; original ca. 1 | 599×608 | CC0 (Metropolitan Museum of Ar | [Funeral Boat, Tomb of Haremhab](https://www.metmuseum.org/art/collection/search/557841) |
+| 27 | `met:680347` | met | ca. 1550–1600 | 576×624 | CC0 (Metropolitan Museum of Ar | [The Last Judgment, Christ at top center surrounded by many figures, be](https://www.metmuseum.org/art/collection/search/680347) |
+| 28 | `met:924791` | met | Third quarter 18th c | 477×624 | CC0 (Metropolitan Museum of Ar | [Wine goblet](https://www.metmuseum.org/art/collection/search/924791) |
+| 29 | `curid:51225309` | commons |  | 1024×698 | Public domain | [U-Boat survivors LOC 24352386623](https://commons.wikimedia.org/wiki/File:U-Boat_survivors_LOC_24352386623.jpg) |
+| 30 | `curid:67534987` | commons | 1915 | 5754×4128 | Public domain | [U-III (German U-Boat) LCCN2014708835](https://commons.wikimedia.org/wiki/File:U-III_(German_U-Boat)_LCCN2014708835.jpg) |
+| 31 | `curid:67869855` | commons | 1915 | 1536×1058 | Public domain | [U. of Pa. varsity, 1915 LCCN91786304](https://commons.wikimedia.org/wiki/File:U._of_Pa._varsity,_1915_LCCN91786304.jpg) |
+| 32 | `curid:67326322` | commons | 1915 | 5697×4141 | Public domain | [U. of Pa. varsity, 1915 LCCN2014699320](https://commons.wikimedia.org/wiki/File:U._of_Pa._varsity,_1915_LCCN2014699320.jpg) |
+| 33 | `curid:67535087` | commons | 1915 | 5754×4179 | Public domain | [U-Boat at Navy Yard LCCN2014708840](https://commons.wikimedia.org/wiki/File:U-Boat_at_Navy_Yard_LCCN2014708840.tif) |
+| 34 | `dpla:ead52a033f6fc912b93ddd7a39eddeeb` | dpla | 1917? | 5712×8728 | No Copyright - United States | [Defeat the Kaiser and his U-boats : victory depends on which fails fir](http://digital.libraries.psu.edu/cdm/ref/collection/warposters/id/58) |
+| 35 | `curid:36620529` | commons | 1830date QS:P571,+18 | 2723×2005 | Public domain | [NEWENHAM(1830) p087 CORK - HEAD OF KINSALE WITH DE COURCY'S CASTLES](https://commons.wikimedia.org/wiki/File:NEWENHAM(1830)_p087_CORK_-_HEAD_OF_KINSALE_WITH_DE_COURCY%27S_CASTLES.jpg) |
+| 36 | `curid:84337209` | commons | 1890-10-24 | 14836×8251 | Public domain | [Admiralty Chart No 2049 Ireland south coast Kinsale to Wexford, Publis](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2049_Ireland_south_coast_Kinsale_to_Wexford,_Published_1890.jpg) |
+| 37 | `wellcome:e7htb4sf` | wellcome |  | 400×562 | Public Domain Mark | [Head of an old woman. Stipple engraving.](https://wellcomecollection.org/works/rtgwhv3j) |
+| 38 | `wellcome:kewatmxa` | wellcome |  | 400×602 | Public Domain Mark | [Head of an old woman. Stipple engraving.](https://wellcomecollection.org/works/ratq5efe) |
+| 39 | `wellcome:t5khw832` | wellcome |  | 400×539 | Public Domain Mark | [Head of an old man. Stipple engraving.](https://wellcomecollection.org/works/tsebsmtb) |
+| 40 | `wellcome:d76f2522` | wellcome |  | 400×555 | Public Domain Mark | [Head of an old man with a bandage laced through his hollow eye-sockets](https://wellcomecollection.org/works/vmgajbcy) |
+| 41 | `wellcome:u2gj6vdq` | wellcome |  | 400×457 | Public Domain Mark | [Measurements taken from the head of a 16 year old boy, who probably ha](https://wellcomecollection.org/works/sm9krvrw) |
+| 42 | `wellcome:bmrfmecr` | wellcome |  | 400×466 | Public Domain Mark | [Head and shoulders of a hideous old woman wearing an escoffin over a w](https://wellcomecollection.org/works/f5gdku4p) |
+| 43 | `wellcome:kekw67zz` | wellcome |  | 400×844 | Public Domain Mark | [[Undated Victorian handbill (Bristol, 1853?) advertising an appearance](https://wellcomecollection.org/works/t72658dr) |
+| 44 | `met:245517` | met | 2nd–1st century BCE | 600×450 | CC0 (Metropolitan Museum of Ar | [Terracotta head of an old woman](https://www.metmuseum.org/art/collection/search/245517) |
+| 45 | `met:248672` | met | ca. 1st century CE | 599×497 | CC0 (Metropolitan Museum of Ar | [Marble head of an old woman](https://www.metmuseum.org/art/collection/search/248672) |
+| 46 | `met:441024` | met | after 1610 | 466×625 | CC0 (Metropolitan Museum of Ar | [Head of an Old Woman](https://www.metmuseum.org/art/collection/search/441024) |
+| 47 | `met:551347` | met | 200–1 BCE | 600×450 | CC0 (Metropolitan Museum of Ar | [Head of an old man](https://www.metmuseum.org/art/collection/search/551347) |
+| 48 | `met:360810` | met | 1645 | 452×625 | CC0 (Metropolitan Museum of Ar | [Head of an old man with a large beard](https://www.metmuseum.org/art/collection/search/360810) |
+| 49 | `met:376682` | met |  | 426×624 | CC0 (Metropolitan Museum of Ar | [Head of Old Man](https://www.metmuseum.org/art/collection/search/376682) |
+| 50 | `met:248381` | met | 3rd–2nd century BCE | 600×600 | CC0 (Metropolitan Museum of Ar | [Terracotta head of an old woman](https://www.metmuseum.org/art/collection/search/248381) |
+| 51 | `met:307653` | met | 16th century (?) | 509×625 | CC0 (Metropolitan Museum of Ar | [Head of an old man](https://www.metmuseum.org/art/collection/search/307653) |
+| 52 | `curid:67577230` | commons | 1915 | 5910×4696 | Public domain | [R.M.S. Lusitania, hit by torpedos off Kinsale Head, Ireland LCCN200667](https://commons.wikimedia.org/wiki/File:R.M.S._Lusitania,_hit_by_torpedos_off_Kinsale_Head,_Ireland_LCCN2006677520.tif) |
+| 53 | `dpla:8c790164e59dbe99cebd675f01ce6b98` | dpla | ca. 1906-1923 | 1500×1245 | No Copyright - United States | [Yeocomico Church, Westmoreland County, Virginia](http://collections.digitalmaryland.org/cdm/ref/collection/bama/id/25) |
+| 54 | `curid:24251890` | commons | circa 1897 to circa  | 2000×2380 | No restrictions | [Fastnet Rock Lighthouse, Cork (8262872235)](https://commons.wikimedia.org/wiki/File:Fastnet_Rock_Lighthouse,_Cork_(8262872235).jpg) |
+| 55 | `curid:95796776` | commons | 2011-09-20 09:32 | 4000×3000 | CC BY 2.0 | [Fastnet Rock and Lighthouse (6183172337)](https://commons.wikimedia.org/wiki/File:Fastnet_Rock_and_Lighthouse_(6183172337).jpg) |
+| 56 | `curid:95788910` | commons | 2011-09-18 20:16 | 2232×2236 | CC BY 2.0 | [Fastnet lighthouse at night 2 (6182566103)](https://commons.wikimedia.org/wiki/File:Fastnet_lighthouse_at_night_2_(6182566103).jpg) |
+| 57 | `curid:95796686` | commons | 2011-09-14 18:41 | 2539×2539 | CC BY 2.0 | [Fastnet lighthouse (6179042868)](https://commons.wikimedia.org/wiki/File:Fastnet_lighthouse_(6179042868).jpg) |
+| 58 | `curid:100983461` | commons | 1907-09-28 | 1351×978 | Public domain | [Fastnet view from top of rock during construction](https://commons.wikimedia.org/wiki/File:Fastnet_view_from_top_of_rock_during_construction.jpg) |
+| 59 | `curid:95796698` | commons | 2011-09-16 09:49 | 2528×2540 | CC BY 2.0 | [Fastnet (6178846927)](https://commons.wikimedia.org/wiki/File:Fastnet_(6178846927).jpg) |
+| 60 | `met:701924` | met | 1889 | 599×360 | CC0 (Metropolitan Museum of Ar | [Race Rock, from the Lighthouses series (N119) issued by Duke Sons & Co](https://www.metmuseum.org/art/collection/search/701924) |
+| 61 | `met:701938` | met | 1889 | 599×346 | CC0 (Metropolitan Museum of Ar | [Penfield Reef, from the Lighthouses series (N119) issued by Duke Sons ](https://www.metmuseum.org/art/collection/search/701938) |
+| 62 | `met:701915` | met | 1889 | 401×625 | CC0 (Metropolitan Museum of Ar | [New London Harbor, from the Lighthouses series (N119) issued by Duke S](https://www.metmuseum.org/art/collection/search/701915) |
+| 63 | `met:701910` | met | 1889 | 599×361 | CC0 (Metropolitan Museum of Ar | [Stratford Shoal, from the Lighthouses series (N119) issued by Duke Son](https://www.metmuseum.org/art/collection/search/701910) |
+| 64 | `met:701939` | met | 1889 | 402×624 | CC0 (Metropolitan Museum of Ar | [Eddystone, English Channel, from the Lighthouses series (N119) issued ](https://www.metmuseum.org/art/collection/search/701939) |
+| 65 | `met:701900` | met | 1889 | 600×352 | CC0 (Metropolitan Museum of Ar | [Boston, from the Lighthouses series (N119) issued by Duke Sons & Co. t](https://www.metmuseum.org/art/collection/search/701900) |
+| 66 | `met:11305` | met | 1881 | 599×367 | CC0 (Metropolitan Museum of Ar | [Entrance to Harbor—Moonlight](https://www.metmuseum.org/art/collection/search/11305) |
+| 67 | `met:765742` | met | 1856 | 600×443 | CC0 (Metropolitan Museum of Ar | [Clipper Ship "Dreadnought" off Tuskar Light, 12 1/2 Days from New York](https://www.metmuseum.org/art/collection/search/765742) |

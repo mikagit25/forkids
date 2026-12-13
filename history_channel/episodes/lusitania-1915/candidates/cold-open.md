@@ -1,0 +1,30 @@
+# cold-open — 
+
+On the morning she sailed, the newspapers in New York printed a warning from the German embassy: travellers on British ships sail at their own risk. Six days later, eleven miles off the coast of Ireland, a single torpedo struck the Lusitania. The greatest liner on the Atlantic sank in eighteen minutes. Nearly twelve hundred people died, among them ninety four children and more than a hundred Americans.
+
+| # | ref | source | date | W×H | licence | title |
+|---|---|---|---|---|---|---|
+| 1 | `curid:9587232` | commons | between 1907 and 191 | 4291×2757 | Public domain | [RMS Lusitania coming into port, possibly in New York, 1907-13-crop](https://commons.wikimedia.org/wiki/File:RMS_Lusitania_coming_into_port,_possibly_in_New_York,_1907-13-crop.jpg) |
+| 2 | `curid:117519411` | commons | 1919-01-01 | 3438×5025 | Public domain | [Lusitania Sinking, the Greatest of Ocean Tragedies](https://commons.wikimedia.org/wiki/File:Lusitania_Sinking,_the_Greatest_of_Ocean_Tragedies.jpg) |
+| 3 | `curid:98588103` | commons | Between 1907 and cir | 1700×1248 | Public domain | [RMS Lusitania Wireless Room](https://commons.wikimedia.org/wiki/File:RMS_Lusitania_Wireless_Room.jpg) |
+| 4 | `curid:186379130` | commons | February 10, 1915 | 1072×1360 | Public domain | [Editorial cartoon by T E. Powers pertaining to incident with RMS Lusit](https://commons.wikimedia.org/wiki/File:Editorial_cartoon_by_T_E._Powers_pertaining_to_incident_with_RMS_Lusitania_prior_to_its_sinking,_1915.jpg) |
+| 5 | `curid:79566618` | commons | 1915-05-08 | 2291×1500 | Public domain | [19150508 Lusitania Sunk By a Submarine - The New York Times](https://commons.wikimedia.org/wiki/File:19150508_Lusitania_Sunk_By_a_Submarine_-_The_New_York_Times.png) |
+| 6 | `curid:2949086` | commons | 1911 | 1600×1136 | Public domain | [RMS Olympic, 1911](https://commons.wikimedia.org/wiki/File:RMS_Olympic,_1911.JPG) |
+| 7 | `curid:137202683` | commons | by 1915date QS:P,+19 | 1862×1048 | Public domain | [RMS Lusitania (The Illustrated War News, 1915)](https://commons.wikimedia.org/wiki/File:RMS_Lusitania_(The_Illustrated_War_News,_1915).jpg) |
+| 8 | `curid:98588101` | commons | 1915-05-01 | 1188×782 | Public domain | [Lusitania Leaving NY Harbor on Last Voyage](https://commons.wikimedia.org/wiki/File:Lusitania_Leaving_NY_Harbor_on_Last_Voyage.jpg) |
+| 9 | `smithsonian:ark:/65665/m3483835c77f7e43ea9809de7328252242` | smithsonian | 1940s | 304×400 | CC0 | [Pteridium aquilinum var. typicum R.M. Tryon](http://n2t.net/ark:/65665/34a23df79-c2c4-4cb8-856c-7be17e447c69) |
+| 10 | `curid:66689123` | commons | 1907 | 5665×3298 | Public domain | [RMS Lusitania, New York City, September 1907, stern-side view, during ](https://commons.wikimedia.org/wiki/File:RMS_Lusitania,_New_York_City,_September_1907,_stern-side_view,_during_maiden_voyage,_with_a_large_crowd_of_men,_in_foreground,_standing_on_top_of_barrels_LCCN2002721375.jpg) |
+| 11 | `curid:67320544` | commons | 1910 | 4179×5785 | Public domain | [J. Lane and Miss B. William, LUSITANIA LCCN2014699109](https://commons.wikimedia.org/wiki/File:J._Lane_and_Miss_B._William,_LUSITANIA_LCCN2014699109.jpg) |
+| 12 | `curid:67577151` | commons | 1915 | 5910×4696 | Public domain | [R.M.S. Lusitania, hit by torpedos off Kinsale Head, Ireland LCCN200667](https://commons.wikimedia.org/wiki/File:R.M.S._Lusitania,_hit_by_torpedos_off_Kinsale_Head,_Ireland_LCCN2006677520.jpg) |
+| 13 | `curid:67880461` | commons | 1915 | 4096×3286 | Public domain | [Taking body of "Lusitania" victim from "New York" LCCN97510258](https://commons.wikimedia.org/wiki/File:Taking_body_of_%22Lusitania%22_victim_from_%22New_York%22_LCCN97510258.jpg) |
+| 14 | `curid:67320421` | commons | 1915 | 4216×5816 | Public domain | [B. and Wm. Gardner, brothers rescued from LUSITANIA, May 24, 1915, Bai](https://commons.wikimedia.org/wiki/File:B._and_Wm._Gardner,_brothers_rescued_from_LUSITANIA,_May_24,_1915,_Bain_Coll.,_1915_LCCN2014699105.tif) |
+| 15 | `dpla:f2dedf0677a3c700ca35d92f80fe20d6` | dpla | [1915] | 350×496 | No Copyright - United States | [Enlist](http://digital.library.temple.edu/cdm/ref/collection/p16002coll9/id/3596) |
+| 16 | `curid:39212891` | commons | 15 May 1915date QS:P | 4198×2551 | Public domain | [Sinking of the Lusitania London Illus News](https://commons.wikimedia.org/wiki/File:Sinking_of_the_Lusitania_London_Illus_News.jpg) |
+| 17 | `curid:113867588` | commons | 2019-05-24 08:36 | 1712×1168 | CC BY 2.0 | [The sinking of the Lusitania 1915 (51790230093)](https://commons.wikimedia.org/wiki/File:The_sinking_of_the_Lusitania_1915_(51790230093).jpg) |
+| 18 | `curid:34735879` | commons | 2011-02-09 09:37:08 | 3003×2385 | No restrictions | [Sinking of the Lusitania](https://commons.wikimedia.org/wiki/File:Sinking_of_the_Lusitania.jpg) |
+| 19 | `curid:146764071` | commons | 2015-10-13 08:26:39 | 2645×4032 | CC0 | [Irishmen, Avenge the Lusitania, 1915](https://commons.wikimedia.org/wiki/File:Irishmen,_Avenge_the_Lusitania,_1915.jpg) |
+| 20 | `curid:67320463` | commons | 1915 | 5760×4223 | Public domain | [Dr. Carl Elmer Foss, survivor of the LUSITANIA sinking. Bain Coll., 19](https://commons.wikimedia.org/wiki/File:Dr._Carl_Elmer_Foss,_survivor_of_the_LUSITANIA_sinking._Bain_Coll.,_1915_LCCN2014699106.tif) |
+| 21 | `curid:32009490` | commons | 1915 | 4027×5000 | Public domain | [Irishmen - avenge the Lusitania. Join an Irish regiment to-day LCCN200](https://commons.wikimedia.org/wiki/File:Irishmen_-_avenge_the_Lusitania._Join_an_Irish_regiment_to-day_LCCN2003668198.tif) |
+| 22 | `dpla:dfa6640ba58c1ec12400a10416f8e89f` | dpla | [ca. 1915-1918] | 611×491 | No Copyright - United States | [Remember the Lusitania!](http://digital.library.temple.edu/cdm/ref/collection/p16002coll9/id/4189) |
+| 23 | `dpla:9f3b0396a4bcedf7d481a464ae51a3c3` | dpla | 1915-06-01 | 2064×2486 | No Copyright - United States | [Untitled](http://catalog.archives.gov/id/6011114) |
+| 24 | `dpla:311563e215ed443457d6674101b66f01` | dpla | 1915-06-10 | 2101×2421 | No Copyright - United States | [Untitled](http://catalog.archives.gov/id/6011116) |
