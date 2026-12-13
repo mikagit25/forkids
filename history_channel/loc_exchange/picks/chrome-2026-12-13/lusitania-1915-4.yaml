@@ -1,0 +1,68 @@
+# Chrome 13.12 - LUSITANIA voyage scene, Trove (pre-1929 PD). The Australasian (Melbourne) 15.05.1915 p56 full-page photo spread THE TORPEDOED LUSITANIA (photographs lent by Mr T. Baker). Panel (6) Painting the funnels not taken.
+items:
+  - scene: voyage
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-05-15-australasian-lusitania-1-ny-wharf-bow.jpg
+    size: 1343x2605
+    paper: "The Australasian (Melbourne, Vic.)"
+    date: "1915-05-15"
+    page: 56
+    article_url: https://trove.nla.gov.au/newspaper/article/142973126
+    caption: "(1) At the wharf in New York harbour ready for sea, drawing 34 feet of water - bow view with people on the pier."
+    license: "Public domain (published 1915)"
+  - scene: voyage
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-05-15-australasian-lusitania-2-liverpool.jpg
+    size: 2407x1412
+    paper: "The Australasian (Melbourne, Vic.)"
+    date: "1915-05-15"
+    page: 56
+    article_url: https://trove.nla.gov.au/newspaper/article/142973126
+    caption: "(2) At Liverpool - side view, passengers at the rails."
+    license: "Public domain (published 1915)"
+  - scene: voyage
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-05-15-australasian-lusitania-3-boats.jpg
+    size: 2257x1442
+    paper: "The Australasian (Melbourne, Vic.)"
+    date: "1915-05-15"
+    page: 56
+    article_url: https://trove.nla.gov.au/newspaper/article/142973126
+    caption: "(3) Some of the boats - lifeboats along the boat deck (useful for lifeboat/evacuation narration)."
+    license: "Public domain (published 1915)"
+  - scene: voyage
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-05-15-australasian-lusitania-4-promenade.jpg
+    size: 1760x1392
+    paper: "The Australasian (Melbourne, Vic.)"
+    date: "1915-05-15"
+    page: 56
+    article_url: https://trove.nla.gov.au/newspaper/article/142973126
+    caption: "(4) Promenade deck with deck chairs."
+    license: "Public domain (published 1915)"
+  - scene: voyage
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-05-15-australasian-lusitania-5-crossing.jpg
+    size: 1860x1193
+    paper: "The Australasian (Melbourne, Vic.)"
+    date: "1915-05-15"
+    page: 56
+    article_url: https://trove.nla.gov.au/newspaper/article/142973126
+    caption: "(5) Crossing the Atlantic - passengers on the open deck."
+    license: "Public domain (published 1915)"
+  - scene: voyage
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-05-15-australasian-lusitania-7-new-york.jpg
+    size: 2158x1343
+    paper: "The Australasian (Melbourne, Vic.)"
+    date: "1915-05-15"
+    page: 56
+    article_url: https://trove.nla.gov.au/newspaper/article/142973126
+    caption: "(7) At New York - full hull and four funnels at the pier, people on the quay."
+    license: "Public domain (published 1915)"
