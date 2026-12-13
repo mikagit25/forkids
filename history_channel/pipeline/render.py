@@ -408,6 +408,8 @@ def build_timeline(episode: dict, manifest: dict, timings: dict):
         if scene.get("chapter"):
             m = re.match(r"^([IVXLC]+)\.\s*(.+)$", scene["chapter"])
             kicker, title = (f"Chapter {m.group(1)}", m.group(2)) if m else ("", scene["chapter"])
+            if re.fullmatch(r"(?i)(chapter|part)\s*[0-9IVXLC]+\.?", title.strip()):   # owner 13.12: card = number + name
+                raise SystemExit(f"scene '{sid}': chapter '{scene['chapter']}' has no name; use 'I. <Name>'")
             chapters.append((t, title))
             shots.append(Shot(t, t + CARD, "card", card={"bg": imgs[0]["file"], "kicker": kicker, "title": title,
                                                          "sub": scene.get("date")}, seed=_seed(sid)))
