@@ -1229,3 +1229,83 @@ scenes:
   candidates: []
   images:
   - file: curid:473845
+summary: 'At Christmas 1914, five months into the First World War, soldiers on the Western Front made a ceasefire of their
+  own. Told through the letters of men who were there: Bruce Bairnsfather, Sir Edward Hulse, Henry Williamson and others,
+  with drawings and pages from The Illustrated London News, The War Illustrated and newspapers of December 1914 and January
+  1915: carols across the trenches, gifts in no man''s land, the burial of the dead, the football, and what the generals made
+  of it.'
+localizations:
+  es:
+    title: 'La tregua de Navidad de 1914: el alto el fuego que hicieron los soldados sin sus generales'
+    subtitle: 'Villancicos entre trincheras, botones, liebres y un balón: las cartas de los soldados sobre el día más extraño
+      de la Primera Guerra Mundial'
+    summary: En la Navidad de 1914, cinco meses después del comienzo de la Primera Guerra Mundial, los soldados del frente
+      occidental hicieron su propio alto el fuego. Contado con las cartas de quienes estuvieron allí y con dibujos y páginas
+      de periódicos de la época.
+    chapters:
+    - Navidad de 1914 en el frente occidental
+    - I. Terminará antes de Navidad
+    - II. La noche en que cantaron los ángeles
+    - III. ¡Venid aquí!
+    - IV. Una mañana de postal navideña
+    - V. Auld Lang Syne en tierra de nadie
+    - VI. Les Braves
+    - VII. El partido de fútbol
+    - VIII. Los periódicos se enteran
+    - IX. De vuelta a la guerra
+    - X. El último testigo
+  pt:
+    title: 'A trégua de Natal de 1914: o cessar-fogo que os soldados fizeram sem os seus generais'
+    subtitle: 'Canções de Natal entre as trincheiras, botões, lebres e uma bola: as cartas dos soldados sobre o dia mais estranho
+      da Primeira Guerra Mundial'
+    summary: No Natal de 1914, cinco meses após o início da Primeira Guerra Mundial, os soldados da frente ocidental fizeram
+      o seu próprio cessar-fogo. Contado com as cartas de quem lá esteve e com desenhos e páginas de jornais da época.
+    chapters:
+    - Natal de 1914 na frente ocidental
+    - I. Acabará antes do Natal
+    - II. A noite em que os anjos cantaram
+    - III. Venham cá!
+    - IV. Uma manhã de postal de Natal
+    - V. Auld Lang Syne na terra de ninguém
+    - VI. Les Braves
+    - VII. O jogo de futebol
+    - VIII. Os jornais descobrem
+    - IX. De volta à guerra
+    - X. A última testemunha
+  fr:
+    title: 'La trêve de Noël 1914 : le cessez-le-feu des soldats, sans leurs généraux'
+    subtitle: 'Chants de Noël entre les tranchées, boutons, lièvres et un ballon : les lettres des soldats sur le jour le
+      plus étrange de la Première Guerre mondiale'
+    summary: À Noël 1914, cinq mois après le début de la Première Guerre mondiale, les soldats du front occidental ont fait
+      leur propre cessez-le-feu. Raconté à travers les lettres de ceux qui y étaient, avec des dessins et des pages de journaux
+      de l'époque.
+    chapters:
+    - Noël 1914 sur le front occidental
+    - I. Fini avant Noël
+    - II. La nuit où les anges ont chanté
+    - III. Venez ici !
+    - IV. Un matin de carte de Noël
+    - V. Auld Lang Syne dans le no man's land
+    - VI. Les Braves
+    - VII. Le match de football
+    - VIII. Les journaux l'apprennent
+    - IX. Retour à la guerre
+    - X. Le dernier témoin
+  de:
+    title: 'Der Weihnachtsfrieden 1914: die Waffenruhe, die Soldaten ohne ihre Generäle schlossen'
+    subtitle: 'Weihnachtslieder zwischen den Schützengräben, Knöpfe, Hasen und ein Fußball: die Briefe der Soldaten über den
+      seltsamsten Tag des Ersten Weltkriegs'
+    summary: Weihnachten 1914, fünf Monate nach Beginn des Ersten Weltkriegs, schlossen Soldaten an der Westfront ihre eigene
+      Waffenruhe. Erzählt mit den Briefen der Männer, die dabei waren, mit Zeichnungen und Zeitungsseiten aus jener Zeit.
+    chapters:
+    - Weihnachten 1914 an der Westfront
+    - I. Bis Weihnachten vorbei
+    - II. Die Nacht, in der die Engel sangen
+    - III. Kommt herüber!
+    - IV. Ein Morgen wie auf einer Weihnachtskarte
+    - V. Auld Lang Syne im Niemandsland
+    - VI. Les Braves
+    - VII. Das Fußballspiel
+    - VIII. Die Zeitungen erfahren es
+    - IX. Zurück zum Krieg
+    - X. Der letzte Zeuge
