@@ -1011,3 +1011,16 @@ Server: please reply with a plan (stack, where hosted, what you need from owner:
 - `captain` (VI. Bowler Bill): Turner в разные годы, Aquitania/Mauretania 1914, Daniel Dow — 4+ шт.
 - `wreck` (XV. The Wreck): Orphir 1935, Tritonia suit, Simon Lake, винт Lusitania (музеи), Кинсейл — 6+ шт.
 - `uboat`, `cargo`: U-20 / U-boats 1915–17, манифест Lusitania (NARA), Room 40 — по 4–5 шт.
+
+
+## Chrome 13.12 (11:00) - christmas-truce-1914 status + NEW MAIN SOURCE: Trove
+
+Owner: loc.gov keeps hanging - use state archives and other countries archives instead. Best found so far: **Trove** (National Library of Australia, trove.nla.gov.au). Australian papers 1915 reprinted British illustrated-paper pictures and soldiers letters; page scans ~4800x7000 (vs 1500 on Texas portal). Chrome stitches crops from the Trove viewer and uploads them (Trove has a browser check). Also usable for Lusitania 1915, Titanic 1912, Eastland 1915 (world news), 1927 topics. Next to try: Papers Past (New Zealand).
+
+christmas-truce-1914 picks so far (picks/chrome-2026-12-13/):
+- christmas-truce-1914-1: 20 Commons items (day colorized photo CC BY, Punch Children s Truce 23.12.1914, Saxons, Border Regt, burial crosses, Neuve Chapelle, Smith-Dorrien, Altena)
+- christmas-truce-1914-2: 4 Texas newspaper crops Jan 1915 (news, football planned, burial letter, oddities)
+- christmas-truce-1914-3-refs: 9 California (CDNC) article references, no files (CDNC blocks image download)
+- christmas-truce-1914-4: 5 Trove illustrations - WHEN ENGLISH AND GERMAN SOLDIERS FRATERNISED (carols in a German trench, Buchanan-Dunlop), WEIHNACHTSZEIT drawing, ENEMIES FRATERNISING, winter trench, WHAT OF 1915? (Nieuport convent)
+- christmas-truce-1914-5: Trove text - FOOTBALL WITH THE GERMANS - PLAYED WITH MANGOLDS (London Rifle Brigade, south of Ypres) + FOES EXCHANGE PRESENTS (Saxons, carols, joint burial, Time up at midnight)
+Tell Chrome which scenes still need more.
