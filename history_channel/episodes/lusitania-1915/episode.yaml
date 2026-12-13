@@ -491,8 +491,34 @@ scenes:
   images:
   - file: curid:146764051
     match: Walther Schwieger was thirty years
+  - file: web:ia:greatwar-standardhist-v3-404a
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n404.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n404/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'A German submarine on the surface, The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.04
+    - 0.04
+    - 0.96
+    - 0.3
+    match: In February 1915 he had
   - file: curid:153947623
     match: which he took for a
+  - file: web:ia:greatwar-standardhist-v3-404b
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n404.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n404/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'Submarine crew, The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.04
+    - 0.33
+    - 0.52
+    - 0.6
+    match: The torpedo failed to explode
   - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-21
     image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n21.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n21/mode/1up
@@ -507,8 +533,35 @@ scenes:
     - 0.96
     - 0.86
     match: On the fifth and sixth
+  - file: web:ia:greatwar-standardhist-v3-407a
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n407.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n407/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'How the submarine attacks: on the surface, The Great War: The Standard History of the All-Europe Conflict, vol.
+      3 (1915)'
+    date: '1915'
+    crop:
+    - 0.06
+    - 0.07
+    - 0.94
+    - 0.29
+    match: off the south coast of
   - file: curid:113827798
     match: she sank a schooner and
+  - file: web:ia:greatwar-standardhist-v3-407b
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n407.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n407/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'How the submarine attacks: submerged, The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.06
+    - 0.31
+    - 0.94
+    - 0.53
+    match: The Admiralty in London knew
   - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-22
     image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n22.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n22/mode/1up
@@ -526,8 +579,48 @@ scenes:
     match: Avoid headlands. Pass harbours at
   - file: curid:113827793
     match: Steer a mid channel course
+  - file: web:ia:greatwar-standardhist-v3-407c
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n407.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n407/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'How the submarine attacks: firing a torpedo, The Great War: The Standard History of the All-Europe Conflict, vol.
+      3 (1915)'
+    date: '1915'
+    crop:
+    - 0.06
+    - 0.56
+    - 0.94
+    - 0.79
+    match: Turner slowed the ship and
+  - file: web:ia:greatwar-standardhist-v3-409
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n409.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n409/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'A U-boat running on the surface, The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.96
+    - 0.33
+    match: By noon the fog had
   - file: curid:62855769
     match: and the sun was shining
+  - file: web:ia:greatwar-standardhist-v3-415
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n415.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n415/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'A steamer torpedoed in 1915, The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.96
+    - 0.33
+    match: with only three torpedoes left
 - id: sinking
   chapter: IX. Eighteen Minutes
   narration: At twenty past one in the afternoon, Schwieger saw what looked like a forest of funnels and masts on the horizon.
@@ -590,6 +683,19 @@ scenes:
     match: almost at once, a second
   - file: curid:146472955
     match: Nobody knows for certain what
+  - file: web:ia:warillustratedal03hammuoft-265
+    image: https://archive.org/download/warillustratedal03hammuoft/page/n265.jpg
+    page_url: https://archive.org/details/warillustratedal03hammuoft/page/n265/mode/1up
+    rights: Public domain (published 1915)
+    credit: The War Illustrated Album de Luxe, vol. 3 (1915), via Internet Archive
+    title: '''The demoniacal destruction of the Lusitania'', The War Illustrated Album de Luxe, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.03
+    - 0.58
+    - 0.52
+    - 0.97
+    match: Investigators have blamed coal dust
   - file: curid:146139991
     match: In his log, Schwieger wrote
   - file: curid:113867588
@@ -899,8 +1005,48 @@ scenes:
     match: For a century people have
   - file: curid:66983540
     match: What caused the second explosion?
+  - file: web:ia:greatwar-standardhist-v3-410
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n410.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n410/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'Diagram of a liner''s hull with a torpedo hole below the waterline, The Great War: The Standard History of the
+      All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.66
+    - 0.72
+    match: he found no sign that
+  - file: web:ia:greatwar-standardhist-v3-411
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n411.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n411/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'The sinking of a merchant ship, 1915, The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.28
+    - 0.26
+    - 0.96
+    - 0.63
+    match: Others blame a burst steam
   - file: curid:66981197
     match: and put the whole blame
+  - file: web:ia:greatwar-standardhist-v3-413
+    image: https://archive.org/download/greatwar-standardhist-v3/page/n413.jpg
+    page_url: https://archive.org/details/greatwar-standardhist-v3/page/n413/mode/1up
+    rights: Public domain (published 1915)
+    credit: 'The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915), via Internet Archive'
+    title: 'Survivors in a lifeboat, 1915, The Great War: The Standard History of the All-Europe Conflict, vol. 3 (1915)'
+    date: '1915'
+    crop:
+    - 0.28
+    - 0.1
+    - 0.96
+    - 0.6
+    match: Turner went back to sea
 - id: wreck
   chapter: XV. The Wreck
   narration: The wreck was found on the sixth of October 1935, by a Glasgow salvage ship, the Orphir. A diver named Jim Jarrett
