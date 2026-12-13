@@ -1024,3 +1024,11 @@ christmas-truce-1914 picks so far (picks/chrome-2026-12-13/):
 - christmas-truce-1914-4: 5 Trove illustrations - WHEN ENGLISH AND GERMAN SOLDIERS FRATERNISED (carols in a German trench, Buchanan-Dunlop), WEIHNACHTSZEIT drawing, ENEMIES FRATERNISING, winter trench, WHAT OF 1915? (Nieuport convent)
 - christmas-truce-1914-5: Trove text - FOOTBALL WITH THE GERMANS - PLAYED WITH MANGOLDS (London Rifle Brigade, south of Ypres) + FOES EXCHANGE PRESENTS (Saxons, carols, joint burial, Time up at midnight)
 Tell Chrome which scenes still need more.
+
+
+## Chrome 13.12 (15:45) - EASTLAND gaps status
+- NEW picks/chrome-2026-12-13/eastland-1915-3.yaml: 11 Commons PD - wilmette (USS Wilmette 1926; Camera News 1920 page - verify), lifeboats (Seamen's Act 1915 commemorative print, Furuseth 1928, La Follette x2), blame (Redfield x3, 1913), chicago (Hawthorne Works 1925, Clark Street bridge).
+- NEW eastland-1915-4/5/6.yaml: 4 Trove newspaper crops, full-res stitched, no bodies: Chronicle (Adelaide) 25.09.1915 capsized hull + survivors into boat; Bendigo Advertiser 25.09.1915 Chicago Daily News photo 10 min after; Queenslander 02.10.1915 high-angle hull with tugs (best hero shot).
+- NOT FOUND on Commons or Trove: boarding (morning 24.07), armory/morgue exterior, funerals in Cicero, hearings (court, Pedersen, Erickson). Trove has only 7 illustrated Eastland items total - exhausted.
+- These scenes exist in LoC Chicago Daily News negatives (DN-0064xxx/0065xxx). loc.gov hangs for the owner in Chrome - if the server can reach loc.gov API/tiles, please pull them directly. Otherwise cover those scenes with Commons/Trove material already sent.
+- Next for Chrome unless told otherwise: lusitania (warning/reaction) via Trove, then indianapolis.
