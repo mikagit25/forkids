@@ -1,0 +1,46 @@
+# Chrome 13.12 - newspapers for two 1927 centenary topics (Portal to Texas History, public domain). For lindbergh-1927-1.yaml and mississippi-flood-1927-1.yaml (Commons photos).
+items:
+  - topic: lindbergh-1927
+    scene: paris
+    kind: newspaper
+    source: texashistory
+    id: metapth1923631
+    file: inbox/other/texas-houston-post-dispatch-1927-05-22-p1-lindbergh-dragged-off-to-bed-banner.jpg
+    size: 1500x760
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-05-22"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1923631/m1/1/
+    note: "Top of front page: banner LINDBERGH DRAGGED OFF TO BED (day after landing at Le Bourget). Lower half of crop is an unrelated Galveston beauty revue photo - crop to banner in video."
+  - topic: lindbergh-1927
+    scene: paris
+    kind: newspaper
+    source: texashistory
+    id: metapth1923631
+    file: inbox/other/texas-houston-post-dispatch-1927-05-22-p1-us-envoy-in-charge-of-airman-column.jpg
+    size: 700x900
+    paper: Houston Post-Dispatch (Houston, Tex.)
+    date: "1927-05-22"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1923631/m1/1/
+    note: "Column U.S. ENVOY IN CHARGE OF AIRMAN - Throngs Fight for Chance to See Hero, Who Sleeps Standing on Feet (Paris, 22 May, AP). Left part of crop = unrelated revue photo."
+  - topic: mississippi-flood-1927
+    scene: flood
+    kind: newspaper
+    source: texashistory
+    id: metapth1740839
+    file: inbox/other/texas-abilene-morning-news-1927-04-22-p1-arkansas-floods-claim-lives-of-21-banner.jpg
+    size: 1500x760
+    paper: The Abilene Morning News (Abilene, Tex.)
+    date: "1927-04-22"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1740839/m1/1/
+    note: "Top of front page: banner ARKANSAS FLOODS CLAIM LIVES OF 21 (figures as printed that day, early in the disaster)."
+  - topic: mississippi-flood-1927
+    scene: flood
+    kind: newspaper
+    source: texashistory
+    id: metapth1740839
+    file: inbox/other/texas-abilene-morning-news-1927-04-22-p1-refugee-boat-swamped-as-levee-breaks-column.jpg
+    size: 700x840
+    paper: The Abilene Morning News (Abilene, Tex.)
+    date: "1927-04-22"
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1740839/m1/1/
+    note: "Column REFUGEE BOAT SWAMPED AS LEVEE BREAKS - Messages to Helena of disaster unconfirmed; three drown on river near Stuttgart (Helena, Ark., 21 Apr, AP). Text only."
