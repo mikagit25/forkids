@@ -1,0 +1,299 @@
+# Chrome 13.12 - USS INDIANAPOLIS from Commons (PD US gov; one CC BY 2.0 flagged). Not found PD: wreck 2017 (Petrel) photos, Hashimoto portrait, Adrian Marks.
+items:
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:Atombombe Little Boy.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Atombombe_Little_Boy.jpg
+    size: 3000x2303
+    license: "Public domain"
+    date: ""
+    note: "Little Boy bomb casing (US gov photo)"
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:Atombombe Little Boy 2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Atombombe_Little_Boy_2.jpg
+    size: 2354x2618
+    license: "Public domain"
+    date: "1945-08"
+    note: "Little Boy (US gov photo, 1945)"
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:77-BT-110 (20887784612).jpg"
+    url: https://commons.wikimedia.org/wiki/File:77-BT-110_(20887784612).jpg
+    size: 2504x1852
+    license: "Public domain"
+    date: "1945-08"
+    note: "Project Alberta Tinian - Little Boy assembly series (77-BT, NARA)"
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:77-BT-116 (20709498048).jpg"
+    url: https://commons.wikimedia.org/wiki/File:77-BT-116_(20709498048).jpg
+    size: 2511x1816
+    license: "Public domain"
+    date: ".mw-parser"
+    note: "Little Boy assembly series (77-BT)"
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:77-BT-120 (20709496538).jpg"
+    url: https://commons.wikimedia.org/wiki/File:77-BT-120_(20709496538).jpg
+    size: 2476x1620
+    license: "Public domain"
+    date: ".mw-parser"
+    note: "Little Boy assembly series (77-BT)"
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:Photograph of Atomic Bomb Preparations at Tinian Island - DPLA - d200ecfb73d118ee3b6ee223f37d2fca.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_Atomic_Bomb_Preparations_at_Tinian_Island_-_DPLA_-_d200ecfb73d118ee3b6ee223f37d2fca.jpg
+    size: 3852x3029
+    license: "Public domain"
+    date: ""
+    note: "Atomic bomb preparations at Tinian (NARA via DPLA)"
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:USS Indianapolis (CA-35) off the Mare Island Naval Shipyard on 10 July 1945 (19-N-86911).jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_off_the_Mare_Island_Naval_Shipyard_on_10_July_1945_(19-N-86911).jpg
+    size: 3000x2043
+    license: "Public domain"
+    date: "10 July 19"
+    note: "USS Indianapolis off Mare Island, 10 July 1945 - days before leaving with the bomb components"
+  - scene: secret
+    kind: photo
+    source: commons
+    title: "File:Photograph of the USS Indianapolis (CA-35) - DPLA - 6efcc4e8e1f9d6c7a787cae641bc8bee.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_the_USS_Indianapolis_(CA-35)_-_DPLA_-_6efcc4e8e1f9d6c7a787cae641bc8bee.jpg
+    size: 7820x6395
+    license: "Public domain"
+    date: "10 July 19"
+    note: "USS Indianapolis, 10 July 1945 (NARA via DPLA, very large)"
+  - scene: tinian
+    kind: photo
+    source: commons
+    title: "File:Tinian Airfields 1945 Looking North To South.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Tinian_Airfields_1945_Looking_North_To_South.jpg
+    size: 1302x985
+    license: "Public domain"
+    date: "1945"
+    note: "Tinian airfields 1945"
+  - scene: tinian
+    kind: photo
+    source: commons
+    title: "File:West Field - B-29s on parking ramp.jpg"
+    url: https://commons.wikimedia.org/wiki/File:West_Field_-_B-29s_on_parking_ramp.jpg
+    size: 1151x788
+    license: "Public domain"
+    date: ""
+    note: "B-29s on Tinian"
+  - scene: tinian
+    kind: photo
+    source: commons
+    title: "File:Loading of the Little Boy nuclear bomb into the Boeing B-29 on Tinian, Mariana Island, 5 August 1945 (76048611).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Loading_of_the_Little_Boy_nuclear_bomb_into_the_Boeing_B-29_on_Tinian,_Mariana_Island,_5_August_1945_(76048611).jpg
+    size: 3675x2563
+    license: "Public domain"
+    date: "Taken on 5"
+    note: "Little Boy loaded into the B-29 Enola Gay, Tinian, 5 Aug 1945"
+  - scene: tinian
+    kind: photo
+    source: commons
+    title: "File:Deak Parsons supervises loading of Little Boy into Enola Gay.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Deak_Parsons_supervises_loading_of_Little_Boy_into_Enola_Gay.jpg
+    size: 900x714
+    license: "Public domain"
+    date: "Taken on 5"
+    note: "Parsons supervises loading of Little Boy"
+  - scene: tinian
+    kind: photo
+    source: commons
+    title: "File:Enola Gay2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Enola_Gay2.jpg
+    size: 2691x1849
+    license: "Public domain"
+    date: "2:58 pm, A"
+    note: "B-29 Enola Gay on Tinian, 1945"
+  - scene: tinian
+    kind: photo
+    source: commons
+    title: "File:Crew of the Enola Gay.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Crew_of_the_Enola_Gay.jpg
+    size: 3668x2787
+    license: "Public domain"
+    date: "1945-08"
+    note: "Enola Gay crew"
+  - scene: torpedo
+    kind: photo
+    source: commons
+    title: "File:USS Indianapolis (CA-35) at Pearl Harbor, circa in 1937 (NH 53230).jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_at_Pearl_Harbor,_circa_in_1937_(NH_53230).jpg
+    size: 5556x3704
+    license: "Public domain"
+    date: "circa 1937"
+    note: "USS Indianapolis at Pearl Harbor c.1937"
+  - scene: torpedo
+    kind: photo
+    source: commons
+    title: "File:USS Indianapolis (CA-35) underway at sea on 27 September 1939 (80-G-425615).jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_at_sea_on_27_September_1939_(80-G-425615).jpg
+    size: 2631x1480
+    license: "Public domain"
+    date: "27 Septemb"
+    note: "USS Indianapolis underway 1939"
+  - scene: torpedo
+    kind: photo
+    source: commons
+    title: "File:USS Indianapolis (CA-35) underway at sea, in 1943-1944 (NH 124466).jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_at_sea,_in_1943-1944_(NH_124466).jpg
+    size: 3000x2039
+    license: "Public domain"
+    date: "between Ma"
+    note: "USS Indianapolis underway 1943-44"
+  - scene: torpedo
+    kind: photo
+    source: commons
+    title: "File:USS Indianapolis (CA-35) underway in 1944 (stbd).jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_in_1944_(stbd).jpg
+    size: 1982x1485
+    license: "Public domain"
+    date: "1944"
+    note: "USS Indianapolis 1944"
+  - scene: torpedo
+    kind: photo
+    source: commons
+    title: "File:USS Indianapolis (CA-35) shelling Saipan in June 1944.jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_shelling_Saipan_in_June_1944.jpg
+    size: 3137x2352
+    license: "Public domain"
+    date: "1944-06-15"
+    note: "USS Indianapolis shelling Saipan, June 1944"
+  - scene: torpedo
+    kind: photo
+    source: commons
+    title: "File:USS Indianapolis (CA-35) - 19-N-29298.jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_-_19-N-29298.jpg
+    size: 5680x4587
+    license: "Public domain"
+    date: "20 April 1"
+    note: "USS Indianapolis at Mare Island, April 1942"
+  - scene: torpedo
+    kind: photo
+    source: commons
+    title: "File:Group Photograph Taken on the USS Indianapolis (CA-35) - DPLA - 18f9a1bd0f33bcb6b7ec04b3fbe5e1a5.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Group_Photograph_Taken_on_the_USS_Indianapolis_(CA-35)_-_DPLA_-_18f9a1bd0f33bcb6b7ec04b3fbe5e1a5.jpg
+    size: 10589x7399
+    license: "Public domain"
+    date: "18 July 19"
+    note: "Group photo aboard USS Indianapolis (check date in description)"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Photograph of Survivors of the USS Indianapolis (CA-35) Lined Up on Side of USS Tranquillity (AH-14) as She Docks at Guam - DPLA - fc8c5dad554a3afd3e655bc3ae615029.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_Survivors_of_the_USS_Indianapolis_(CA-35)_Lined_Up_on_Side_of_USS_Tranquillity_(AH-14)_as_She_Docks_at_Guam_-_DPLA_-_fc8c5dad554a3afd3e655bc3ae615029.jpg
+    size: 4616x5944
+    license: "Public domain"
+    date: "8 August 1"
+    note: "Survivors lined up aboard hospital ship USS Tranquillity, 8 Aug 1945"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Photograph of Survivors of the USS Indianapolis (CA-35) - DPLA - afb9af5f32306086c6e6ce5c017f4abb.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_Survivors_of_the_USS_Indianapolis_(CA-35)_-_DPLA_-_afb9af5f32306086c6e6ce5c017f4abb.jpg
+    size: 3048x3706
+    license: "Public domain"
+    date: "Taken on 1"
+    note: "Survivors (NARA via DPLA) - check for injuries"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Photograph of Survivors of the USS Indianapolis (CA-35) - DPLA - 035456602bcd6329871b0dc09e391bbc.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_Survivors_of_the_USS_Indianapolis_(CA-35)_-_DPLA_-_035456602bcd6329871b0dc09e391bbc.jpg
+    size: 3700x2976
+    license: "Public domain"
+    date: "August 194"
+    note: "Survivors (NARA via DPLA) - check for injuries"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Survivors of the USS Indianapolis (BUMED 09-7927-4), U.S. Navy BUMED Library and Archives (5833635532).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Survivors_of_the_USS_Indianapolis_(BUMED_09-7927-4),_U.S._Navy_BUMED_Library_and_Archives_(5833635532).jpg
+    size: 5662x4469
+    license: "CC BY 2.0"
+    date: "2009-06-18"
+    note: "Survivors (US Navy BUMED Library and Archives) - CC BY 2.0, credit required"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:APD-73 Bassett - DPLA - 88030a88dffc3affdf166b0c75f90987.jpg"
+    url: https://commons.wikimedia.org/wiki/File:APD-73_Bassett_-_DPLA_-_88030a88dffc3affdf166b0c75f90987.jpg
+    size: 2362x3150
+    license: "Public domain"
+    date: ""
+    note: "USS Bassett, rescue ship"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:USS Cecil J. Doyle (DE-368) war diary, 1-5 August 1945 (83573581).png"
+    url: https://commons.wikimedia.org/wiki/File:USS_Cecil_J._Doyle_(DE-368)_war_diary,_1-5_August_1945_(83573581).png
+    size: 7219x5083
+    license: "Public domain"
+    date: "1945-08"
+    note: "USS Cecil J. Doyle war diary 1-5 Aug 1945 (document)"
+  - scene: rescue
+    kind: photo
+    source: commons
+    title: "File:Consolidated PBY-6A Catalina USN in flight c1945.jpeg"
+    url: https://commons.wikimedia.org/wiki/File:Consolidated_PBY-6A_Catalina_USN_in_flight_c1945.jpeg
+    size: 1684x1266
+    license: "Public domain"
+    date: "1945-02"
+    note: "PBY Catalina in flight c.1945 (type flown by Lt Adrian Marks - generic)"
+  - scene: water
+    kind: photo
+    source: commons
+    title: "File:Pilot waits in life raft somewhere in South Pacific for rescue plane. - NARA - 520939.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Pilot_waits_in_life_raft_somewhere_in_South_Pacific_for_rescue_plane._-_NARA_-_520939.jpg
+    size: 2700x2700
+    license: "Public domain"
+    date: "April 1944"
+    note: "Life raft in the Pacific 1944 (generic illustration, not Indianapolis)"
+  - scene: blame
+    kind: photo
+    source: commons
+    title: "File:Charles B McVay III portrait.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Charles_B_McVay_III_portrait.jpg
+    size: 1200x1498
+    license: "Public domain"
+    date: "1945"
+    note: "Captain Charles B. McVay III, 1945"
+  - scene: hashimoto
+    kind: photo
+    source: commons
+    title: "File:80-G-351895 I-58 (Japanese Submarine, 1944-1946) I-53 (Japanese Submarine, 1943-1946).jpg"
+    url: https://commons.wikimedia.org/wiki/File:80-G-351895_I-58_(Japanese_Submarine,_1944-1946)_I-53_(Japanese_Submarine,_1943-1946).jpg
+    size: 6166x4844
+    license: "Public domain"
+    date: "1945-10-16"
+    note: "Japanese submarines I-58 and I-53, Oct 1945"
+  - scene: hashimoto
+    kind: photo
+    source: commons
+    title: "File:Japsubswfebwfub.png"
+    url: https://commons.wikimedia.org/wiki/File:Japsubswfebwfub.png
+    size: 1508x1106
+    license: "Public domain"
+    date: "1945-09"
+    note: "Japanese submarines after surrender, Sep 1945 (check I-58 in frame)"
+  - scene: hashimoto
+    kind: photo
+    source: commons
+    title: "File:I-58-010421.png"
+    url: https://commons.wikimedia.org/wiki/File:I-58-010421.png
+    size: 2246x1646
+    license: "Public domain"
+    date: "1 April 19"
+    note: "I-58, 1 April 1946 (check description)"
