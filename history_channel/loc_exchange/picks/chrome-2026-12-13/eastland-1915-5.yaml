@@ -1,0 +1,14 @@
+# Chrome 13.12 - EASTLAND-1915 Trove crop #3 (pre-1929 PD)
+items:
+  - scene: rescue
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-09-25-bendigo-eastland-capsized.jpg
+    size: 3080x2532
+    paper: "Bendigo Advertiser (Vic.)"
+    date: "1915-09-25"
+    page: 4
+    article_url: https://trove.nla.gov.au/newspaper/article/91095479
+    headline: "THE GREAT CHICAGO EXCURSION STEAMBOAT DISASTER."
+    caption: "PHOTOGRAPH OF THE CAPSIZED STEAMER EASTLAND - per the paper, taken by a Chicago Daily News photographer ten minutes after the disaster on Saturday 24 July; it says 2500-3000 persons were on board (paper's figure, check vs official count). Crowd on the hull, ladder, rescuers. Includes headline and caption."
+    license: "Public domain (published 1915)"
