@@ -59,6 +59,7 @@ scenes:
     match: a single torpedo struck the Lusitania
   - file: curid:39212891
     match: sank in eighteen minutes
+  - file: curid:163464308
 - id: race
   chapter: I. The Race for the Atlantic
   narration: 'At the end of the nineteenth century, the fastest and grandest ships on the North Atlantic were German. In 1897
@@ -74,12 +75,16 @@ scenes:
   images:
   - file: curid:129329387
     match: At the end of the
+  - file: curid:167238680
+    match: the fastest and grandest ships
   - file: curid:63896432
     match: In 1897 the Kaiser Wilhelm
   - file: curid:67481559
     match: Other German liners followed
   - file: curid:15719009
     match: Then an American banker
+  - file: curid:110253326
+    match: began buying up British shipping
   - file: curid:33407613
     match: and made offers for Cunard
   - file: curid:63896535
@@ -92,6 +97,8 @@ scenes:
     match: with a yearly subsidy for
   - file: curid:26201629
     match: so that in wartime they
+  - file: curid:53212366
+    match: The engines would be steam
   - file: curid:23666363
     match: a new design by Charles
   - file: curid:49503659
@@ -125,8 +132,12 @@ scenes:
     - 0.96
     - 0.5
     match: and built by John Brown
+  - file: curid:5496283
+    match: as yard number three hundred
   - file: curid:43907988
     match: The yard had to be
+  - file: curid:15724264
+    match: at the point where a
   - file: web:ia:sim_illustrated-london-news_1906-06-16_128_3504-4b
     image: https://archive.org/download/sim_illustrated-london-news_1906-06-16_128_3504/page/n4.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1906-06-16_128_3504/page/n4/mode/1up
@@ -142,21 +153,14 @@ scenes:
     match: Her hull was divided into
   - file: curid:146139967
     match: held together by triple rows
-  - file: web:ia:sim_illustrated-london-news_1906-06-16_128_3504-5a
-    image: https://archive.org/download/sim_illustrated-london-news_1906-06-16_128_3504/page/n5.jpg
-    page_url: https://archive.org/details/sim_illustrated-london-news_1906-06-16_128_3504/page/n5/mode/1up
-    rights: Public domain in the US (published 1906)
-    credit: The Illustrated London News, via Internet Archive
-    title: 'The new giant afloat: the Lusitania after her launch, The Illustrated London News, 16 June 1906'
-    date: '1906-06-16'
-    crop:
-    - 0.04
-    - 0.37
-    - 0.96
-    - 0.69
+  - file: curid:134556464
+    match: and four turbines driving four
+  - file: curid:98588098
     match: She was launched on the
-  - file: curid:167238680
-    match: before six hundred guests and
+  - file: curid:66807529
+    match: One thousand tons of drag
+  - file: curid:66712235
+    match: On her trials in the
 - id: maiden
   chapter: III. Four Days and Nineteen Hours
   narration: On the seventh of September 1907, the Lusitania left Liverpool on her maiden voyage. Two hundred thousand people
@@ -187,6 +191,8 @@ scenes:
     match: Two hundred thousand people came
   - file: curid:66689096
     match: She was the largest ship
+  - file: curid:171285041
+    match: with room for more than
   - file: web:ia:sim_illustrated-london-news_1907-09-14_131_3569-2b
     image: https://archive.org/download/sim_illustrated-london-news_1907-09-14_131_3569/page/n2.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1907-09-14_131_3569/page/n2/mode/1up
@@ -246,10 +252,6 @@ scenes:
     match: For eight years the Lusitania
   - file: curid:11449090
     match: between Liverpool and New York
-  - file: curid:98588098
-    match: She made two hundred and
-  - file: curid:5496283
-    match: She made two hundred and
   - file: curid:43976649
     match: and carried more than two
   - file: curid:44205333
@@ -266,18 +268,10 @@ scenes:
     match: in third class
   - file: curid:67191729
     match: travelled emigrants on their way
-  - file: curid:15724264
-    match: In the autumn of 1909
   - file: curid:98588103
     match: Wilbur Wright flew his aeroplane
-  - file: curid:9587232
-    match: and several photographs show him
   - file: curid:53432669
     match: in the middle of the
-  - file: curid:66807529
-    match: a huge wave broke over
-  - file: curid:66727666
-    match: smashed the windows of the
   - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15a
     image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
@@ -292,22 +286,6 @@ scenes:
     - 0.5
     - 0.33
     match: smashed the windows of the
-  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15b
-    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
-    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
-    rights: Public domain in the US (published 1915)
-    credit: The Illustrated London News, via Internet Archive
-    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
-      May 1915'
-    date: '1915-05-15'
-    crop:
-    - 0.5
-    - 0.08
-    - 0.94
-    - 0.33
-    match: She arrived in New York
-  - file: curid:134556464
-    match: When war broke out in August 1914
   - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15c
     image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
@@ -385,6 +363,8 @@ scenes:
     match: In February 1915, Germany declared
   - file: curid:66689075
     match: Enemy ships there could be
+  - file: curid:66727666
+    match: The United States warned Berlin
   - file: curid:5487476
     match: The Lusitania's funnels were painted dark grey
   - file: curid:5487897
@@ -393,10 +373,14 @@ scenes:
     match: the German ambassador in Washington
   - file: curid:66807149
     match: decided to warn the American
+  - file: curid:9587232
+    match: A notice was to appear
   - file: curid:66807152
     match: Travellers intending to embark on
   - file: curid:68144919
     match: Vessels flying the flag of
+  - file: curid:67048772
+    match: and travellers sail in the
   - file: web:texashistory:texas-houston-post-1915-05-08-p1-lusitania-passengers-were-warned-column
     image: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
     page_url: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
@@ -428,6 +412,20 @@ scenes:
     match: Cunard replaced him with one
   - file: curid:67235525
     match: William Thomas Turner was fifty
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15b
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
+      May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.5
+    - 0.08
+    - 0.94
+    - 0.33
+    match: The son of a sea
   - file: curid:15729601
     match: and on that first voyage
   - file: curid:67315588
@@ -475,10 +473,6 @@ scenes:
     match: One hundred and twenty four
   - file: curid:66693905
     match: one of her four boiler
-  - file: curid:66712235
-    match: and she was running at
-  - file: curid:67048772
-    match: at twenty one knots she
 - id: uboat
   chapter: VIII. U-20
   narration: 'Walther Schwieger was thirty years old. He had joined the German navy in 1903, served in submarines since 1911,
@@ -706,8 +700,6 @@ scenes:
     - 0.52
     - 0.97
     match: Investigators have blamed coal dust
-  - file: curid:146139991
-    match: In his log, Schwieger wrote
   - file: curid:113867588
     match: and that the name Lusitania
   - file: curid:117519411
@@ -739,8 +731,6 @@ scenes:
     - 0.97
     - 0.86
     match: She listed so badly that
-  - file: curid:163464308
-    match: and on the other side
   - file: curid:80557253
     match: She had forty eight lifeboats
   - file: curid:39212978
@@ -843,10 +833,10 @@ scenes:
     match: Alfred Vanderbilt was last seen
   - file: curid:146473066
     match: Charles Frohman, Elbert Hubbard and
+  - file: curid:146473040
+    match: Only two hundred and eighty
   - file: curid:65886625
     match: some of them washed up
-  - file: curid:146473040
-    match: one hundred and forty eight were buried
   - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-20
     image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n20.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n20/mode/1up
@@ -956,12 +946,22 @@ scenes:
     match: made a satirical medal. On
   - file: curid:83882333
     match: loaded with guns, under the
+  - file: curid:204122659
+    match: a skeleton sells tickets at
   - file: curid:83882332
     match: Goetz meant it as an
+  - file: curid:204122653
+    match: He made fewer than five
+  - file: curid:83882370
+    match: But he got the date
   - file: curid:83882369
     match: the Foreign Office saw a
   - file: curid:83882335
     match: sold in a little box
+  - file: curid:83882382
+    match: and that the wrong date
+  - file: curid:83882386
+    match: About a quarter of a
   - file: curid:83882343
     match: for the Red Cross. After
 - id: posters
@@ -983,26 +983,18 @@ scenes:
     match: In Britain the sinking became
   - file: curid:67175661
     match: In Britain the sinking became
-  - file: curid:31963237
+  - file: curid:2941642
     match: Recruiting posters showed the drowning
   - file: curid:32276800
     match: and asked men to enlist
-  - file: curid:32009271
-    match: In Ireland, Canada and the United States
   - file: curid:31898298
     match: the word Lusitania appeared on
-  - file: curid:32019270
-    match: Remember the Lusitania, they said
   - file: curid:168601735
     match: America did not go to war in 1915
   - file: curid:66147330
     match: It took almost two more
-  - file: curid:2941642
-    match: and Germany's decision in January
   - file: curid:9490219
     match: and the Zimmermann telegram
-  - file: curid:168601911
-    match: But the Lusitania had changed
   - file: curid:6202159
     match: and Wilson's Secretary of State
   - file: curid:68030202
@@ -1027,8 +1019,16 @@ scenes:
   images:
   - file: curid:66983457
     match: For a century people have
+  - file: curid:173724971
+    match: Was the Lusitania deliberately put
+  - file: curid:174521364
+    match: Historians have found no proof
+  - file: curid:23765499
+    match: a codebook the Germans had
   - file: curid:66983540
     match: What caused the second explosion?
+  - file: curid:8196566
+    match: When the explorer Robert Ballard
   - file: web:ia:greatwar-standardhist-v3-410
     image: https://archive.org/download/greatwar-standardhist-v3/page/n410.jpg
     page_url: https://archive.org/details/greatwar-standardhist-v3/page/n410/mode/1up
@@ -1056,6 +1056,8 @@ scenes:
     - 0.96
     - 0.63
     match: Others blame a burst steam
+  - file: curid:22669149
+    match: And was Captain Turner to
   - file: curid:66981197
     match: and put the whole blame
   - file: web:ia:greatwar-standardhist-v3-413
@@ -1071,6 +1073,14 @@ scenes:
     - 0.96
     - 0.6
     match: Turner went back to sea
+  - file: curid:5807129
+    match: the troopship Ivernia
+  - file: curid:126280951
+    match: Walther Schwieger went on to
+  - file: curid:67577230
+    match: He was killed in September
+  - file: curid:146140018
+    match: most likely struck a mine
 - id: wreck
   chapter: XV. The Wreck
   narration: The wreck was found on the sixth of October 1935, by a Glasgow salvage ship, the Orphir. A diver named Jim Jarrett
@@ -1086,10 +1096,32 @@ scenes:
   images:
   - file: curid:194445476
     match: The wreck was found on
+  - file: curid:150127550
+    match: by a Glasgow salvage ship
+  - file: curid:155749291
+    match: A diver named Jim Jarrett
+  - file: curid:798483
+    match: at a depth of about
+  - file: curid:2066047
+    match: planned to reach her through
   - file: curid:511111
     match: In 1967 the wreck was
+  - file: curid:586940
+    match: for one thousand pounds
+  - file: curid:586938
+    match: and later sole owner
+  - file: curid:121672223
+    match: In 1995 Ireland declared the
+  - file: curid:66486561
+    match: and divers now need a
   - file: curid:84337209
     match: In 2008 divers found about
+  - file: curid:199246316
+    match: and left them where they
+  - file: curid:158412773
+    match: Bemis never accepted it
+  - file: curid:141534566
+    match: the wreck now belongs to a museum in Kinsale
 - id: today
   chapter: XVI. Off the Old Head
   narration: The Lusitania lies on her starboard side, about three hundred feet down, eleven miles off the Old Head of Kinsale.
@@ -1103,8 +1135,14 @@ scenes:
   images:
   - file: curid:25821461
     match: The Lusitania lies on her
+  - file: curid:143962716
+    match: eleven miles off the Old
+  - file: curid:143962717
+    match: and nets from fishing boats
   - file: curid:62090894
     match: the victims buried in the
+  - file: curid:202857316
+    match: Of the hundreds of ships
 - id: closing
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic
     next.
@@ -1112,3 +1150,107 @@ scenes:
   images:
   - file: curid:36620529
     match: If you want more true
+summary: 'The full story of the Lusitania, from the race for the Atlantic to the wreck off the Old Head of Kinsale: built
+  with a British government loan to win back the Blue Riband from the Germans, she sailed from New York on 1 May 1915 after
+  the German embassy warned travellers in the newspapers. Six days later U-20 fired one torpedo, and she sank in 18 minutes.
+  Told with photographs, newspapers, magazines, posters and medals of the time: Captain Turner, Walther Schwieger, Queenstown,
+  Wilson''s ''too proud to fight'', the Goetz medal, the questions about the cargo and the second explosion, and the wreck
+  today.'
+localizations:
+  es:
+    title: 'El Lusitania: el aviso en el periódico y los 18 minutos que conmocionaron a Estados Unidos'
+    subtitle: El transatlántico más rápido, un submarino alemán sin combustible y casi mil doscientas vidas
+    summary: 'La historia completa del Lusitania: la carrera por el Atlántico, el aviso de la embajada alemana en los periódicos,
+      el torpedo del U-20, el hundimiento en 18 minutos, Queenstown, la medalla de Goetz y el pecio frente a Kinsale, con
+      fotografías, periódicos y carteles de la época.'
+    chapters:
+    - Frente a la costa de Irlanda, 7 de mayo de 1915
+    - I. La carrera por el Atlántico
+    - II. Casco número 367
+    - III. Cuatro días y diecinueve horas
+    - IV. El galgo del Atlántico
+    - V. Por su cuenta y riesgo
+    - VI. Bowler Bill
+    - VII. Muelle 54
+    - VIII. U-20
+    - IX. Dieciocho minutos
+    - X. Queenstown
+    - XI. Demasiado orgulloso para luchar
+    - XII. La medalla
+    - XIII. Recordad el Lusitania
+    - XIV. Preguntas
+    - XV. El pecio
+    - XVI. Frente al Old Head
+  pt:
+    title: 'O Lusitania: o aviso no jornal e os 18 minutos que chocaram os Estados Unidos'
+    subtitle: O transatlântico mais rápido, um submarino alemão sem combustível e quase mil e duzentas vidas
+    summary: 'A história completa do Lusitania: a corrida pelo Atlântico, o aviso da embaixada alemã nos jornais, o torpedo
+      do U-20, o naufrágio em 18 minutos, Queenstown, a medalha de Goetz e os destroços ao largo de Kinsale, com fotografias,
+      jornais e cartazes da época.'
+    chapters:
+    - Ao largo da Irlanda, 7 de maio de 1915
+    - I. A corrida pelo Atlântico
+    - II. Casco número 367
+    - III. Quatro dias e dezanove horas
+    - IV. O galgo do Atlântico
+    - V. Por sua conta e risco
+    - VI. Bowler Bill
+    - VII. Cais 54
+    - VIII. U-20
+    - IX. Dezoito minutos
+    - X. Queenstown
+    - XI. Orgulhoso demais para lutar
+    - XII. A medalha
+    - XIII. Lembrem-se do Lusitania
+    - XIV. Perguntas
+    - XV. Os destroços
+    - XVI. Ao largo do Old Head
+  fr:
+    title: 'Le Lusitania : l''avertissement dans le journal et les 18 minutes qui ont bouleversé l''Amérique'
+    subtitle: Le paquebot le plus rapide de l'Atlantique, un sous-marin allemand à court de carburant et près de mille deux
+      cents vies
+    summary: 'L''histoire complète du Lusitania : la course de l''Atlantique, l''avertissement de l''ambassade d''Allemagne
+      dans les journaux, la torpille du U-20, le naufrage en 18 minutes, Queenstown, la médaille de Goetz et l''épave au large
+      de Kinsale, avec des photographies, journaux et affiches d''époque.'
+    chapters:
+    - Au large de l'Irlande, 7 mai 1915
+    - I. La course de l'Atlantique
+    - II. Coque numéro 367
+    - III. Quatre jours et dix-neuf heures
+    - IV. Le lévrier de l'Atlantique
+    - V. À leurs risques et périls
+    - VI. Bowler Bill
+    - VII. Le quai 54
+    - VIII. U-20
+    - IX. Dix-huit minutes
+    - X. Queenstown
+    - XI. Trop fier pour se battre
+    - XII. La médaille
+    - XIII. Souvenez-vous du Lusitania
+    - XIV. Questions
+    - XV. L'épave
+    - XVI. Au large de l'Old Head
+  de:
+    title: 'Die Lusitania: die Warnung in der Zeitung und die 18 Minuten, die Amerika erschütterten'
+    subtitle: Der schnellste Liner des Atlantiks, ein deutsches U-Boot mit wenig Treibstoff und fast zwölfhundert Leben
+    summary: 'Die ganze Geschichte der Lusitania: das Rennen um den Atlantik, die Warnung der deutschen Botschaft in den Zeitungen,
+      der Torpedo von U 20, der Untergang in 18 Minuten, Queenstown, die Goetz-Medaille und das Wrack vor Kinsale, mit Fotos,
+      Zeitungen und Plakaten jener Zeit.'
+    chapters:
+    - Vor der Küste Irlands, 7. Mai 1915
+    - I. Das Rennen um den Atlantik
+    - II. Baunummer 367
+    - III. Vier Tage und neunzehn Stunden
+    - IV. Der Windhund des Atlantiks
+    - V. Auf eigene Gefahr
+    - VI. Bowler Bill
+    - VII. Pier 54
+    - VIII. U 20
+    - IX. Achtzehn Minuten
+    - X. Queenstown
+    - XI. Zu stolz zum Kämpfen
+    - XII. Die Medaille
+    - XIII. Denkt an die Lusitania
+    - XIV. Fragen
+    - XV. Das Wrack
+    - XVI. Vor dem Old Head
