@@ -102,14 +102,58 @@ scenes:
     match: Its huge Hawthorne Works
   - file: curid:149751695
     match: Many of its workers were immigrants
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.02
+    - 0.06
+    - 0.25
+    - 0.4
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576318
+    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
+    match: 'or the children of immigrants:'
   - file: curid:7289111
     match: Every summer the employees' club
   - file: curid:39686483
     match: across Lake Michigan at Michigan City
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.25
+    - 0.06
+    - 0.62
+    - 0.38
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576318
+    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
+    match: about forty miles away by
   - file: curid:149751678
     match: Members brought their families
   - file: curid:67392487
     match: and many brought their children
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.62
+    - 0.06
+    - 0.98
+    - 0.3
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576318
+    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
+    match: the club chartered five lake
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.25
+    - 0.38
+    - 0.62
+    - 0.6
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576318
+    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
+    match: and the Eastland
   - file: web:ia:1909-steamer-eastland-and-chicago-river-postcard
     image: https://archive.org/download/1909-steamer-eastland-and-chicago-river-postcard/1909 Steamer Eastland and Chicago
       River Postcard.jpg
@@ -123,6 +167,17 @@ scenes:
     match: between Clark and LaSalle Streets
   - file: curid:11163496
     match: right in the heart of the city
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.02
+    - 0.4
+    - 0.25
+    - 0.6
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576318
+    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
+    match: It was a cool
 - id: ship
   chapter: II. The Speed Queen
   narration: 'The Eastland had been built in 1903 at Port Huron, Michigan, for the Michigan Steamship Company, and she was
@@ -189,7 +244,27 @@ scenes:
     Haven. In 1907 she was sold and moved to Lake Erie, and for years she carried day trippers between Cleveland and the amusement
     park at Cedar Point. Her remaining cabins were taken out, and the tops of her smokestacks were cut down. Each change made
     her a little different from the ship that had been designed.
-  images: []
+  images:
+  - file: curid:134841515
+    match: Her first summer was not
+  - file: curid:134841569
+    match: in the Chicago River
+  - file: curid:160571052
+    match: which sank at its dock
+  - file: curid:134878877
+    match: on a trip to South
+  - file: curid:134879040
+    match: They said they had not
+  - file: curid:134878601
+    match: and the six were taken
+  - file: curid:134841538
+    match: and the captain was replaced
+  - file: curid:134841595
+    match: the Eastland was fast
+  - file: curid:67975690
+    match: In 1907 she was sold
+  - file: curid:134878898
+    match: Her remaining cabins were taken
 - id: lifeboats
   chapter: IV. The Lessons of the Titanic
   narration: 'The Titanic had gone down in 1912 with lifeboats for barely half of the people on board. In March 1915 Congress
@@ -227,7 +302,18 @@ scenes:
   - Chicago River dock 1915 crowd
   - Western Electric picnic 1915
   - women summer dresses 1915 Chicago
-  images: []
+  images:
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/6/6e/Chicago_Tribune_Jul_25_1915_page_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.0
+    - 0.03
+    - 1.0
+    - 0.25
+    date: '1915-07-25'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131540980
+    title: '''919 bodies recovered'', front page, Chicago Tribune, 25 July 1915, page 1'
+    match: toward the river
 - id: capsize
   chapter: VI. Twenty Eight Minutes Past Seven
   narration: At sixteen minutes past seven the engineers opened the valves to fill the tanks on the dock side, to pull her
@@ -249,6 +335,19 @@ scenes:
   images:
   - file: curid:67330257
     match: At sixteen minutes past seven
+  - file: web:ia:eastland-disaster-red-cross-magazine-sep-4x
+    image: https://archive.org/download/eastland-disaster-red-cross-magazine-sept-1915-original/eastland-disaster-red-cross-magazine-sept-1915-original/page/n4.jpg
+    page_url: https://archive.org/details/eastland-disaster-red-cross-magazine-sept-1915-original/page/n4/mode/1up
+    rights: Public domain (published 1915)
+    credit: The American Red Cross Magazine, via Internet Archive
+    title: '''Scene shortly after the Eastland rolled over'', The American Red Cross Magazine, September 1915'
+    date: '1915-09-01'
+    crop:
+    - 0.05
+    - 0.07
+    - 0.95
+    - 0.43
+    match: to pull her back upright
   - file: curid:24644095
     match: she listed to port quite
   - file: curid:67864479
@@ -267,6 +366,17 @@ scenes:
     match: The Eastland lay on her
   - file: curid:24644094
     match: with half her hull above the water
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/b/b4/Chicago_Tribune_Jul_25_1915_page_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.03
+    - 0.05
+    - 0.38
+    - 0.6
+    date: '1915-07-25'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131542752
+    title: '''Bird''s-eye view of charnel ship'', Chicago Tribune, 25 July 1915, page 7'
+    match: A young man who later
   - file: curid:33473103
     match: slowly turned over on its side
   - file: curid:99852761
@@ -294,10 +404,37 @@ scenes:
   images:
   - file: curid:67330302
     match: Help came at once
+  - file: web:ia:eastland-disaster-red-cross-magazine-sep-3x
+    image: https://archive.org/download/eastland-disaster-red-cross-magazine-sept-1915-original/eastland-disaster-red-cross-magazine-sept-1915-original/page/n3.jpg
+    page_url: https://archive.org/details/eastland-disaster-red-cross-magazine-sept-1915-original/page/n3/mode/1up
+    rights: Public domain (published 1915)
+    credit: The American Red Cross Magazine, via Internet Archive
+    title: Rescuers at the Eastland, The American Red Cross Magazine, September 1915
+    date: '1915-09-01'
+    crop:
+    - 0.05
+    - 0.07
+    - 0.95
+    - 0.52
+    match: pulled alongside the overturned hull
   - file: curid:131545910
     match: Firemen climbed onto the side of the hull
   - file: curid:67864511
     match: Some people escaped through the portholes
+  - file: web:ia:skandinaven-chicago-st.-paul-and-minneap-0x
+    image: https://archive.org/download/skandinaven-chicago-st.-paul-and-minneapolis-edition-july-30-1915/Skandinaven_Chicago,
+      St. Paul, and Minneapolis edition, July 30, 1915/page/n0.jpg
+    page_url: https://archive.org/details/skandinaven-chicago-st.-paul-and-minneapolis-edition-july-30-1915/page/n0/mode/1up
+    rights: Public domain (published 1915)
+    credit: Skandinaven (Chicago), via Internet Archive
+    title: The capsized Eastland, front page of Skandinaven (Chicago), 30 July 1915
+    date: '1915-07-30'
+    crop:
+    - 0.15
+    - 0.33
+    - 0.85
+    - 0.77
+    match: A deckhand from another steamer
   - file: curid:67330267
     match: drowned while saving passengers
   - file: curid:158833222
@@ -333,6 +470,19 @@ scenes:
     - 1.0
     - 0.13
     title: '''Bodies awaiting identification at Second Regiment Armory'', Chicago Sunday Tribune, 25 July 1915, page 4'
+  - file: web:ia:amerikan-narodni-kalendar-1916-297x
+    image: https://archive.org/download/amerikan-narodni-kalendar-1916/Amerikan-Narodni-Kalendar-1916/page/n297.jpg
+    page_url: https://archive.org/details/amerikan-narodni-kalendar-1916/page/n297/mode/1up
+    rights: Public domain (published 1915)
+    credit: Amerikán národní kalendář 1916, via Internet Archive
+    title: From the Eastland pages of the Amerikán národní kalendář 1916 (Chicago)
+    date: '1916-07-31'
+    crop:
+    - 0.07
+    - 0.05
+    - 0.93
+    - 0.4
+    match: On the floor of its
   - file: curid:131541062
     match: relatives were let in to look for their own
     crop:
@@ -341,6 +491,20 @@ scenes:
     - 0.75
     - 0.5
     title: '''Names of the missing in the Eastland passenger list'', Chicago Sunday Tribune, 25 July 1915, page 3'
+  - file: web:ia:skandinaven-chicago-st.-paul-and-minneap-2x
+    image: https://archive.org/download/skandinaven-chicago-st.-paul-and-minneapolis-edition-july-30-1915/Skandinaven_Chicago,
+      St. Paul, and Minneapolis edition, July 30, 1915/page/n2.jpg
+    page_url: https://archive.org/details/skandinaven-chicago-st.-paul-and-minneapolis-edition-july-30-1915/page/n2/mode/1up
+    rights: Public domain (published 1915)
+    credit: Skandinaven (Chicago), via Internet Archive
+    title: Eastland photograph in Skandinaven (Chicago), 30 July 1915
+    date: '1915-07-30'
+    crop:
+    - 0.25
+    - 0.08
+    - 0.66
+    - 0.46
+    match: and missed it
 - id: mourning
   chapter: IX. A City in Mourning
   narration: In the days that followed, hundreds of funerals were held in Chicago and Cicero. The Western Electric Company
@@ -383,6 +547,20 @@ scenes:
     match: The Western Electric Company gave
   - file: curid:131540602
     match: a public appeal raised
+  - file: web:ia:eastland-disaster-red-cross-magazine-sep-2x
+    image: https://archive.org/download/eastland-disaster-red-cross-magazine-sept-1915-original/eastland-disaster-red-cross-magazine-sept-1915-original/page/n2.jpg
+    page_url: https://archive.org/details/eastland-disaster-red-cross-magazine-sept-1915-original/page/n2/mode/1up
+    rights: Public domain (published 1915)
+    credit: The American Red Cross Magazine, via Internet Archive
+    title: '''The Eastland disaster: an incredible tragedy in the heart of Chicago'', by Ernest P. Bicknell, The American
+      Red Cross Magazine, September 1915'
+    date: '1915-09-01'
+    crop:
+    - 0.03
+    - 0.02
+    - 0.97
+    - 0.35
+    match: The new Chicago chapter of
   - file: curid:131576221
     match: visiting every family that had
   - file: curid:99852787
@@ -391,6 +569,17 @@ scenes:
     match: Within minutes it had become
   - file: curid:98513698
     match: then a reporter
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/6/6e/Chicago_Tribune_Mon_Jul_26_1915_page_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.18
+    - 0.06
+    - 0.62
+    - 0.3
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576441
+    title: '''More pictures of those who died on the Eastland'', Chicago Tribune, 26 July 1915, page 5'
+    match: He also wrote a poem
 - id: blame
   chapter: X. Who Was to Blame?
   narration: 'On the day of the disaster the captain, the chief engineer and both mates were arrested. Federal and county
@@ -431,6 +620,8 @@ scenes:
   - file: curid:146640595
     match: the Department of Commerce held its own board of inquiry
     title: President Wilson with his cabinet, including Commerce Secretary William Redfield, 1916 (Library of Congress)
+  - file: curid:131540156
+    match: A Cook County grand jury
   - file: curid:131540042
     match: It indicted
     crop:
@@ -441,7 +632,28 @@ scenes:
     title: '''Ready to indict six men'', front page, Chicago Daily Tribune, 28 July 1915'
   - file: curid:67191676
     match: the defence was led by Clarence Darrow
-  - file: curid:131540156
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/2/29/Chicago_Tribune_Jul_26_1915_page_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.33
+    - 0.17
+    - 0.72
+    - 0.64
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576053
+    title: '''Fixing the blame'', cartoon on the front page, Chicago Tribune, 26 July 1915, page 1'
+    match: testified that her first owners
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/2/23/Chicago_Tribune_Jul_28_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.25
+    - 0.12
+    - 0.68
+    - 0.42
+    date: '1915-07-28'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131540042
+    title: Front page cartoon, Chicago Tribune, 28 July 1915, front page
+    match: When she was launched
 - id: wilmette
   chapter: XI. The Ship That Came Back
   narration: 'On the fourteenth of August, after weeks of work, the Eastland was pumped out and pulled upright. She was sold
@@ -459,8 +671,35 @@ scenes:
   - UC-97 submarine Chicago 1919
   - naval reserve Great Lakes 1920s
   images:
+  - file: web:ia:eastland-disaster-red-cross-magazine-sep-1x
+    image: https://archive.org/download/eastland-disaster-red-cross-magazine-sept-1915-original/eastland-disaster-red-cross-magazine-sept-1915-original/page/n1.jpg
+    page_url: https://archive.org/details/eastland-disaster-red-cross-magazine-sept-1915-original/page/n1/mode/1up
+    rights: Public domain (published 1915)
+    credit: The American Red Cross Magazine, via Internet Archive
+    title: '''Raising the ill-fated excursion steamer Eastland after the black tragedy in the Chicago River'', The American
+      Red Cross Magazine, September 1915'
+    date: '1915-09-01'
+    crop:
+    - 0.04
+    - 0.03
+    - 0.96
+    - 0.92
+    match: On the fourteenth of August
   - file: curid:140058352
     match: rebuilt as a gunboat
+  - file: web:ia:amerikan-narodni-kalendar-1916-298x
+    image: https://archive.org/download/amerikan-narodni-kalendar-1916/Amerikan-Narodni-Kalendar-1916/page/n298.jpg
+    page_url: https://archive.org/details/amerikan-narodni-kalendar-1916/page/n298/mode/1up
+    rights: Public domain (published 1915)
+    credit: Amerikán národní kalendář 1916, via Internet Archive
+    title: '''Pohled na Eastland'' (view of the Eastland), Amerikán národní kalendář 1916'
+    date: '1916-07-31'
+    crop:
+    - 0.07
+    - 0.55
+    - 0.93
+    - 0.92
+    match: one who had fired the
   - file: curid:140056994
     match: For a quarter of a century
     title: Chicago Sunday Tribune, 28 October 1926, page 44 (the Wilmette and the naval reserve)
