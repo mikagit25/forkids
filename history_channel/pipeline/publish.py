@@ -316,7 +316,8 @@ def playlists_for(episode: dict) -> list[str]:
         return [PLAYLIST_SERIES]
     text = " ".join([str(episode.get("title", "")), str(episode.get("slug", "")),
                      " ".join(map(str, episode.get("tags", []) or []))]).lower()
-    return [PLAYLIST_DISASTERS] if any(w in text for w in DISASTER_WORDS) else []
+    # whole words only: "fire" must not match "ceasefire" (christmas-truce-1914 landed in Disasters, 13.12)
+    return [PLAYLIST_DISASTERS] if any(re.search(rf"\b{re.escape(w)}\b", text) for w in DISASTER_WORDS) else []
 
 
 def add_to_playlists(yt, episode: dict, vid: str) -> list[str]:
