@@ -111,10 +111,50 @@ scenes:
   images:
   - file: curid:63197193
     match: The Lusitania was designed by
+  - file: web:ia:sim_illustrated-london-news_1906-06-16_128_3504-4a
+    image: https://archive.org/download/sim_illustrated-london-news_1906-06-16_128_3504/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1906-06-16_128_3504/page/n4/mode/1up
+    rights: Public domain in the US (published 1906)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The biggest ship afloat'': the Lusitania compared with other great ships, The Illustrated London News, 16 June
+      1906'
+    date: '1906-06-16'
+    crop:
+    - 0.04
+    - 0.04
+    - 0.96
+    - 0.5
+    match: and built by John Brown
   - file: curid:43907988
     match: The yard had to be
+  - file: web:ia:sim_illustrated-london-news_1906-06-16_128_3504-4b
+    image: https://archive.org/download/sim_illustrated-london-news_1906-06-16_128_3504/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1906-06-16_128_3504/page/n4/mode/1up
+    rights: Public domain in the US (published 1906)
+    credit: The Illustrated London News, via Internet Archive
+    title: The launch of the Lusitania at Clydebank, 7 June 1906, The Illustrated London News, 16 June 1906
+    date: '1906-06-16'
+    crop:
+    - 0.04
+    - 0.5
+    - 0.96
+    - 0.96
+    match: Her hull was divided into
   - file: curid:146139967
     match: held together by triple rows
+  - file: web:ia:sim_illustrated-london-news_1906-06-16_128_3504-5a
+    image: https://archive.org/download/sim_illustrated-london-news_1906-06-16_128_3504/page/n5.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1906-06-16_128_3504/page/n5/mode/1up
+    rights: Public domain in the US (published 1906)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'The new giant afloat: the Lusitania after her launch, The Illustrated London News, 16 June 1906'
+    date: '1906-06-16'
+    crop:
+    - 0.04
+    - 0.37
+    - 0.96
+    - 0.69
+    match: She was launched on the
   - file: curid:167238680
     match: before six hundred guests and
 - id: maiden
@@ -130,8 +170,34 @@ scenes:
   images:
   - file: curid:66689026
     match: On the seventh of September
+  - file: web:ia:sim_illustrated-london-news_1907-09-14_131_3569-2a
+    image: https://archive.org/download/sim_illustrated-london-news_1907-09-14_131_3569/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1907-09-14_131_3569/page/n2/mode/1up
+    rights: Public domain in the US (published 1907)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''How to realise the vast proportions of the Lusitania'', The Illustrated London News, 14 September 1907'
+    date: '1907-09-14'
+    crop:
+    - 0.03
+    - 0.05
+    - 0.97
+    - 0.28
+    match: the Lusitania left Liverpool on
   - file: curid:66689096
     match: She was the largest ship
+  - file: web:ia:sim_illustrated-london-news_1907-09-14_131_3569-2b
+    image: https://archive.org/download/sim_illustrated-london-news_1907-09-14_131_3569/page/n2.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1907-09-14_131_3569/page/n2/mode/1up
+    rights: Public domain in the US (published 1907)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Lusitania compared with buildings and monuments, The Illustrated London News, 14 September 1907
+    date: '1907-09-14'
+    crop:
+    - 0.03
+    - 0.28
+    - 0.97
+    - 0.63
+    match: and a crew of over
   - file: curid:67307168
     match: Fog slowed her
   - file: curid:66790386
@@ -140,6 +206,20 @@ scenes:
     match: in October 1907
   - file: curid:146140054
     match: and took the Blue Riband
+  - file: web:ia:sim_illustrated-london-news_1907-09-21_131_3570-6a
+    image: https://archive.org/download/sim_illustrated-london-news_1907-09-21_131_3570/page/n6.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1907-09-21_131_3570/page/n6/mode/1up
+    rights: Public domain in the US (published 1907)
+    credit: The Illustrated London News, via Internet Archive
+    title: The Lusitania's sister, the Mauretania, leaving the Tyne for her trials, The Illustrated London News, 21 September
+      1907
+    date: '1907-09-21'
+    crop:
+    - 0.58
+    - 0.7
+    - 0.98
+    - 0.96
+    match: Two months later her sister
   - file: curid:76435129
     match: entered service
 - id: years
@@ -164,26 +244,124 @@ scenes:
     match: For eight years the Lusitania
   - file: curid:11449090
     match: between Liverpool and New York
+  - file: curid:98588098
+    match: She made two hundred and
+  - file: curid:5496283
+    match: She made two hundred and
+  - file: curid:43976649
+    match: and carried more than two
+  - file: curid:44205333
+    match: Her first class rooms were
+  - file: curid:43970175
+    match: with a domed dining saloon
+  - file: curid:66689123
+    match: a lounge and music room
   - file: curid:53432231
     match: and an early form of
+  - file: curid:70737516
+    match: in third class
+  - file: curid:15724269
+    match: in third class
+  - file: curid:67191729
+    match: travelled emigrants on their way
+  - file: curid:15724264
+    match: In the autumn of 1909
+  - file: curid:98588103
+    match: Wilbur Wright flew his aeroplane
+  - file: curid:9587232
+    match: and several photographs show him
   - file: curid:53432669
     match: in the middle of the
+  - file: curid:66807529
+    match: a huge wave broke over
+  - file: curid:66727666
+    match: smashed the windows of the
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15a
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
+      May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.06
+    - 0.08
+    - 0.5
+    - 0.33
+    match: smashed the windows of the
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15b
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
+      May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.5
+    - 0.08
+    - 0.94
+    - 0.33
+    match: She arrived in New York
   - file: curid:134556464
     match: When war broke out in August 1914
-  - file: curid:98588098
-  - file: curid:5496283
-  - file: curid:43976649
-  - file: curid:44205333
-  - file: curid:43970175
-  - file: curid:66689123
-  - file: curid:70737516
-  - file: curid:15724269
-  - file: curid:67191729
-  - file: curid:15724264
-  - file: curid:98588103
-  - file: curid:9587232
-  - file: curid:66807529
-  - file: curid:66727666
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15c
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
+      May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.06
+    - 0.33
+    - 0.5
+    - 0.5800000000000001
+    match: the Admiralty called up the
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15d
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
+      May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.5
+    - 0.33
+    - 0.94
+    - 0.5800000000000001
+    match: But the Lusitania burned too
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15e
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
+      May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.06
+    - 0.58
+    - 0.5
+    - 0.83
+    match: and she was soon released
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-15f
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n15.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n15/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The floating hotel-palace sunk by the Germans'': interiors of the Lusitania, The Illustrated London News, 15
+      May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.5
+    - 0.58
+    - 0.94
+    - 0.83
+    match: She stayed on her regular
 - id: warning
   chapter: V. At Their Own Risk
   narration: In February 1915, Germany declared the waters around the British Isles a war zone. Enemy ships there could be
@@ -312,9 +490,38 @@ scenes:
   - Fastnet Rock lighthouse
   images:
   - file: curid:146764051
+    match: Walther Schwieger was thirty years
   - file: curid:153947623
+    match: which he took for a
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-21
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n21.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n21/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The great liner sunk by a German submarine'': the Lusitania in section, and a submarine to scale (left half),
+      The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.04
+    - 0.06
+    - 0.96
+    - 0.86
+    match: On the fifth and sixth
   - file: curid:113827798
     match: she sank a schooner and
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-22
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n22.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n22/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''And the type of craft which caused her loss'' (right half), The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.04
+    - 0.06
+    - 0.96
+    - 0.86
+    match: 'Captain Turner received the warnings:'
   - file: curid:6255720
     match: Avoid headlands. Pass harbours at
   - file: curid:113827793
@@ -343,6 +550,19 @@ scenes:
   images:
   - file: curid:162978269
     match: At twenty past one in
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-16a
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n16.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n16/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Facsimile sketches by a survivor of the Lusitania: the torpedo strikes, The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.04
+    - 0.07
+    - 0.96
+    - 0.5
+    match: Schwieger saw what looked like
   - file: curid:137202683
     match: It was one large steamer
   - file: curid:67577151
@@ -353,6 +573,19 @@ scenes:
     match: Leslie Morton, saw a white
   - file: curid:34106866
     match: The torpedo struck the starboard side
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-16b
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n16.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n16/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: 'Facsimile sketches by a survivor: the last of the Lusitania, The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.04
+    - 0.5
+    - 0.96
+    - 0.92
+    match: There was a muffled explosion
   - file: curid:70737462
     match: almost at once, a second
   - file: curid:146472955
@@ -363,6 +596,33 @@ scenes:
     match: and that the name Lusitania
   - file: curid:117519411
     match: The ship could not be steered
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-17
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n17.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n17/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The sinking of the Lusitania: the appalling crime near the Old Head of Kinsale'' (left half), The Illustrated
+      London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.03
+    - 0.06
+    - 0.97
+    - 0.86
+    match: The power failed and the
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-18
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n18.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n18/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The sinking of the Lusitania'' (right half), The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.03
+    - 0.06
+    - 0.97
+    - 0.86
+    match: She listed so badly that
   - file: curid:163464308
     match: and on the other side
   - file: curid:80557253
@@ -373,6 +633,19 @@ scenes:
     match: Eighteen minutes after the torpedo
   - file: curid:62994256
     match: eleven miles off the Old
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-19
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n19.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n19/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: Facsimile sketches by a survivor of the Lusitania, The Illustrated London News, 15 May 1915
+    date: '1915-05-15'
+    crop:
+    - 0.04
+    - 0.06
+    - 0.96
+    - 0.9
+    match: Captain Turner was washed off
 - id: queenstown
   chapter: X. Queenstown
   narration: The water was cold, about eleven degrees. Help came from the Irish coast, fishing boats, tugs and steamers, but
@@ -392,6 +665,19 @@ scenes:
   images:
   - file: curid:5083888
     match: The water was cold, about
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-3
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n3.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n3/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''On the face of the waters: immediately after the Lusitania sank'', The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.04
+    - 0.06
+    - 0.96
+    - 0.88
+    match: Help came from the Irish
   - file: curid:67880582
     match: fishing boats, tugs and steamers
   - file: curid:146139979
@@ -410,6 +696,33 @@ scenes:
     title: '''Liner Carried 1919; Survivors Total 703'', The San Antonio Light, 8 May 1915 (figures as first reported)'
     date: '1915-05-08'
     match: Of the one thousand nine hundred
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-4
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n4.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n4/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''Sinking of the great liner Lusitania: going down, the struggle for life'', The Illustrated London News, 15 May
+      1915'
+    date: '1915-05-15'
+    crop:
+    - 0.04
+    - 0.06
+    - 0.96
+    - 0.88
+    match: one thousand one hundred and
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-5
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n5.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n5/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''The loss of the Lusitania: saved and missing'', The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.02
+    - 0.02
+    - 0.98
+    - 0.98
+    match: among them ninety four children
   - file: curid:67320421
     match: Alfred Vanderbilt was last seen
   - file: curid:146473066
@@ -418,6 +731,33 @@ scenes:
     match: some of them washed up
   - file: curid:146473040
     match: one hundred and forty eight were buried
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-20
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n20.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n20/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''Germany''s greatest piracy: the torpedoing of the Lusitania'', survivors and Queenstown, The Illustrated London
+      News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.02
+    - 0.02
+    - 0.98
+    - 0.98
+    match: The youngest survivor
+  - file: web:ia:sim_illustrated-london-news_1915-05-15_146_3969-23
+    image: https://archive.org/download/sim_illustrated-london-news_1915-05-15_146_3969/page/n23.jpg
+    page_url: https://archive.org/details/sim_illustrated-london-news_1915-05-15_146_3969/page/n23/mode/1up
+    rights: Public domain in the US (published 1915)
+    credit: The Illustrated London News, via Internet Archive
+    title: '''1,145 lost, 764 saved: survivors from the ill-fated Lusitania'', The Illustrated London News, 15 May 1915'
+    date: '1915-05-15'
+    crop:
+    - 0.02
+    - 0.02
+    - 0.98
+    - 0.98
+    match: was three months old
 - id: reaction
   chapter: XI. Too Proud to Fight
   narration: 'The news shocked the world. In America, the magazine The Nation called it a deed for which a Hun would blush,
