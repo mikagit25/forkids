@@ -1,0 +1,19 @@
+# cold-open — 
+
+In July 1945 the cruiser Indianapolis raced across the Pacific with a secret cargo: the heart of the first atomic bomb. Four days after she delivered it, two torpedoes tore her open, and she sank in twelve minutes. About nine hundred men went into the sea. For four days, nobody came. Only three hundred and sixteen of them lived.
+
+| # | ref | source | date | W×H | licence | title |
+|---|---|---|---|---|---|---|
+| 1 | `curid:695024` | commons | circa 1937date QS:P5 | 5556×3704 | Public domain | [USS Indianapolis (CA-35) at Pearl Harbor, circa in 1937 (NH 53230)](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_at_Pearl_Harbor,_circa_in_1937_(NH_53230).jpg) |
+| 2 | `curid:15824221` | commons | 27 September 1939dat | 2631×1480 | Public domain | [USS Indianapolis (CA-35) underway at sea on 27 September 1939 (80-G-42](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_at_sea_on_27_September_1939_(80-G-425615).jpg) |
+| 3 | `curid:15937498` | commons | 1939-09-27 | 2901×1993 | Public domain | [USS Indianapolis (CA-35) underway in 1939](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_in_1939.jpg) |
+| 4 | `curid:19918841` | commons | between May 1943 and | 3000×2039 | Public domain | [USS Indianapolis (CA-35) underway at sea, in 1943-1944 (NH 124466)](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_at_sea,_in_1943-1944_(NH_124466).jpg) |
+| 5 | `curid:32236639` | commons | 1944 | 1951×1455 | Public domain | [USS Indianapolis (CA-35) at anchor in 1944](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_at_anchor_in_1944.jpg) |
+| 6 | `curid:1183412` | commons | 10 July 1945date QS: | 3000×2043 | Public domain | [USS Indianapolis (CA-35) off the Mare Island Naval Shipyard on 10 July](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_off_the_Mare_Island_Naval_Shipyard_on_10_July_1945_(19-N-86911).jpg) |
+| 7 | `curid:32236621` | commons | 1944 | 1976×1482 | Public domain | [USS Indianapolis (CA-35) underway in 1944 (port)](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_in_1944_(port).jpg) |
+| 8 | `curid:32236606` | commons | 1944 | 1982×1485 | Public domain | [USS Indianapolis (CA-35) underway in 1944 (stbd)](https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_in_1944_(stbd).jpg) |
+| 9 | `curid:96943131` | commons | 10 July 1945date QS: | 7820×6395 | Public domain | [Photograph of the USS Indianapolis (CA-35) - DPLA - 6efcc4e8e1f9d6c7a7](https://commons.wikimedia.org/wiki/File:Photograph_of_the_USS_Indianapolis_(CA-35)_-_DPLA_-_6efcc4e8e1f9d6c7a787cae641bc8bee.jpg) |
+| 10 | `curid:96924750` | commons | August 1945date QS:P | 3700×2976 | Public domain | [Photograph of Survivors of the USS Indianapolis (CA-35) - DPLA - 03545](https://commons.wikimedia.org/wiki/File:Photograph_of_Survivors_of_the_USS_Indianapolis_(CA-35)_-_DPLA_-_035456602bcd6329871b0dc09e391bbc.jpg) |
+| 11 | `curid:96623091` | commons | 8 August 1945date QS | 4616×5944 | Public domain | [Photograph of Survivors of the USS Indianapolis (CA-35) Lined Up on Si](https://commons.wikimedia.org/wiki/File:Photograph_of_Survivors_of_the_USS_Indianapolis_(CA-35)_Lined_Up_on_Side_of_USS_Tranquillity_(AH-14)_as_She_Docks_at_Guam_-_DPLA_-_fc8c5dad554a3afd3e655bc3ae615029.jpg) |
+| 12 | `curid:17095876` | commons | 17 November 1936date | 3000×2337 | Public domain | [Franklin D. Roosevelt aboard the USS Indianapolis, Cruise to South Ame](https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_aboard_the_USS_Indianapolis,_Cruise_to_South_America_-_NARA_-_197103.jpg) |
+| 13 | `smithsonian:NMAAHC-2010_66_104_001` | smithsonian | 1940s 1939-1945 | 400×321 | CC0 | [Photograph of James Lane firing a gun on the deck of the USS Indianapo](https://nmaahc.si.edu/object/nmaahc_2010.66.104) |
