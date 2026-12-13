@@ -1,0 +1,26 @@
+# Chrome 13.12 - EASTLAND-1915 newspaper crops from Trove (Australia), pre-1929 PD. Collage also had panels with victims/divers - NOT taken.
+items:
+  - scene: rescue
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-09-25-chronicle-eastland-capsized.jpg
+    size: 2940x1329
+    paper: "The Chronicle (Adelaide, SA)"
+    date: "1915-09-25"
+    page: 28
+    article_url: https://trove.nla.gov.au/newspaper/article/87237296
+    headline: "AN AMERICAN RIVER TRAGEDY."
+    caption: "Panel 1 - the steamship Eastland capsized at her dock in the Chicago River on July 24; crowds and rescuers on the hull, tug alongside. Includes the banner headline."
+    license: "Public domain (published 1915)"
+  - scene: rescue
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-09-25-chronicle-eastland-survivors.jpg
+    size: 1306x1450
+    paper: "The Chronicle (Adelaide, SA)"
+    date: "1915-09-25"
+    page: 28
+    article_url: https://trove.nla.gov.au/newspaper/article/87237296
+    caption: "Panel 5 - survivors escaping from the side of the vessel into tugboats (paper's own caption). No bodies in crop."
+    license: "Public domain (published 1915)"
+# More Trove leads (not yet cropped): Bendigo Advertiser 25.09.1915 p4 art 91095479 (photo of capsized Eastland, Chicago Daily News) and art 91095478 (eyewitness account by A. F. Fitterer); Queenslander News Budget 02.10.1915 p1 art 290720045.
