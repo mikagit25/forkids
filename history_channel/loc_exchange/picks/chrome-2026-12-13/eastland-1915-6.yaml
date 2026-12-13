@@ -1,0 +1,14 @@
+# Chrome 13.12 - EASTLAND-1915 Trove crop #4 (pre-1929 PD). Strong hero shot: high-angle view of the capsized hull with rescuers walking on it and tugs alongside.
+items:
+  - scene: rescue
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-10-02-queenslander-eastland-aerial.jpg
+    size: 2978x3439
+    paper: "Queenslander News Budget (Brisbane, Qld.)"
+    date: "1915-10-02"
+    page: 1
+    article_url: https://trove.nla.gov.au/newspaper/article/290720045
+    headline: "A Terrible Disaster."
+    caption: "Photo only (no printed caption in crop). Article text: steamer Eastland capsized alongside a Chicago wharf; holes were cut in the ship's side to extricate those trapped. Paper says nearly 1000 drowned (check official figure)."
+    license: "Public domain (published 1915)"
