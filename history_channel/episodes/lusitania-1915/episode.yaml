@@ -183,6 +183,8 @@ scenes:
     - 0.97
     - 0.28
     match: the Lusitania left Liverpool on
+  - file: curid:53432746
+    match: Two hundred thousand people came
   - file: curid:66689096
     match: She was the largest ship
   - file: web:ia:sim_illustrated-london-news_1907-09-14_131_3569-2b
@@ -418,14 +420,22 @@ scenes:
   images:
   - file: curid:11351196
     match: In February 1915
+  - file: curid:6962472
+    match: the Lusitania raised the flag
   - file: curid:67880792
     match: It caused a diplomatic row
+  - file: curid:30948419
+    match: Cunard replaced him with one
   - file: curid:67235525
     match: William Thomas Turner was fifty
+  - file: curid:15729601
+    match: and on that first voyage
   - file: curid:67315588
     match: He joined Cunard in 1878
   - file: curid:9510900
     match: the Mauretania and the Aquitania
+  - file: curid:30960536
+    match: Passengers knew him as a
 - id: voyage
   chapter: VII. Pier 54
   narration: 'On the first of May 1915, the Lusitania left Pier 54 in New York, two hours late. Her captain, William Turner,
@@ -902,16 +912,28 @@ scenes:
     title: '''Revised Total of Lusitania Dead, 1216'', The San Antonio Light, 8 May 1915'
     date: '1915-05-08'
     match: Former President Theodore Roosevelt
+  - file: curid:67520552
+    match: much of the press celebrated
+  - file: curid:116694749
+    match: The official line was that
   - file: curid:192023925
     match: 'which was partly true: in'
   - file: curid:146642528
     match: President Woodrow Wilson did not
+  - file: curid:51486940
+    match: Three days after the sinking
+  - file: curid:66438211
+    match: His critics never let him
   - file: curid:146642537
     match: Wilson sent Germany three stern
   - file: curid:146139961
     match: His Secretary of State, William
+  - file: curid:67191381
+    match: thought they were too provocative
   - file: curid:146140008
     match: In August a German submarine
+  - file: curid:67191397
+    match: Germany backed down
 - id: medal
   chapter: XII. The Medal
   narration: 'In August 1915, a Munich artist, Karl Goetz, made a satirical medal. On one side the Lusitania sinks, loaded
@@ -958,6 +980,8 @@ scenes:
   - Congress declares war April 1917
   images:
   - file: curid:146764071
+    match: In Britain the sinking became
+  - file: curid:67175661
     match: In Britain the sinking became
   - file: curid:31963237
     match: Recruiting posters showed the drowning
