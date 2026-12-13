@@ -1,0 +1,46 @@
+# Chrome 13.12 - LUSITANIA queenstown scene, Trove newspaper crops (pre-1929 PD). Page header: THE SINKING OF THE LUSITANIA. SOME OF THE SURVIVORS. SCENES AT QUEENSTOWN. Photos credited to UK press (Photopress etc.), reprinted 1915. Panel (5) Cuban consul not taken.
+items:
+  - scene: queenstown
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-07-08-punch-lusitania-mayor.jpg
+    size: 3057x2275
+    paper: "Punch (Melbourne, Vic.)"
+    date: "1915-07-08"
+    page: 24
+    article_url: https://trove.nla.gov.au/newspaper/article/138699963
+    caption: "(1) The Lord Mayor of Cork, Henry O Shee, congratulates some of the survivors on their rescue (Queenstown)."
+    license: "Public domain (published 1915)"
+  - scene: queenstown
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-07-08-punch-lusitania-lifeboats.jpg
+    size: 3087x1502
+    paper: "Punch (Melbourne, Vic.)"
+    date: "1915-07-08"
+    page: 24
+    article_url: https://trove.nla.gov.au/newspaper/article/138699963
+    caption: "(4) Some of the Lusitania lifeboats in Queenstown harbour, from which the survivors were taken."
+    license: "Public domain (published 1915)"
+  - scene: queenstown
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-07-08-punch-lusitania-brandell.jpg
+    size: 1399x1891
+    paper: "Punch (Melbourne, Vic.)"
+    date: "1915-07-08"
+    page: 24
+    article_url: https://trove.nla.gov.au/newspaper/article/138699963
+    caption: "(2) Actress Josephine Brandell with John Edward Williams, aged 10, who had a narrow escape from drowning."
+    license: "Public domain (published 1915)"
+  - scene: queenstown
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-07-08-punch-lusitania-blanket.jpg
+    size: 1429x2275
+    paper: "Punch (Melbourne, Vic.)"
+    date: "1915-07-08"
+    page: 24
+    article_url: https://trove.nla.gov.au/newspaper/article/138699963
+    caption: "(3) Many survivors were without clothes - one of the men wrapped in a blanket."
+    license: "Public domain (published 1915)"
