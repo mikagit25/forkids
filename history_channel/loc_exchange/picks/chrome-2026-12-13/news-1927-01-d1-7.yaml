@@ -1,0 +1,152 @@
+# Chrome 13.12 - news-1927-01-d1 gaps. Glozel: server may already have some of these Agence Rol/Meurisse frames - dedupe. Ford: no PD photo of the Shipping Board ship scrapping found on Commons. Montreal: Houston Post-Dispatch crops (Texas portal native 1500 px width, so crops are ~740-1500 px).
+items:
+  - scene: ford
+    kind: photo
+    source: commons
+    title: "File:Henry Ford, 2-9-27 LCCN2016842846.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Henry_Ford,_2-9-27_LCCN2016842846.jpg
+    size: 5647x4551
+    license: "Public domain"
+    note: "Henry Ford, 9 Feb 1927 (LoC Harris & Ewing)"
+  - scene: ford
+    kind: photo
+    source: commons
+    title: "File:Henry Ford, full-length portrait, standing, facing slightly left, leaving the White House after calling on the president LCCN94508175.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Henry_Ford,_full-length_portrait,_standing,_facing_slightly_left,_leaving_the_White_House_after_calling_on_the_president_LCCN94508175.jpg
+    size: 3242x4096
+    license: "Public domain"
+    note: "Henry Ford leaving the White House, 1927"
+  - scene: ford
+    kind: photo
+    source: commons
+    title: "File:Criss-Crossed Conveyors, River Rouge Plant, Ford Motor Company.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Criss-Crossed_Conveyors,_River_Rouge_Plant,_Ford_Motor_Company.jpg
+    size: 3197x4000
+    license: "Public domain"
+    note: "River Rouge plant, 1927 (Charles Sheeler photo) - Commons says PD, verify"
+  - scene: ford
+    kind: photo
+    source: commons
+    title: "File:River Rouge aerial 4a25915r.jpg"
+    url: https://commons.wikimedia.org/wiki/File:River_Rouge_aerial_4a25915r.jpg
+    size: 4446x3149
+    license: "Public domain"
+    note: "River Rouge plant aerial (LoC, date unknown - check it is 1920s; boat slip with ships would fit the scrapping story)"
+  - scene: ford
+    kind: photo
+    source: commons
+    title: "File:Henry Ford (Pacific) - btv1b53177233d.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Henry_Ford_(Pacific)_-_btv1b53177233d.jpg
+    size: 6277x8802
+    license: "Public domain"
+    note: "Henry Ford 1927 (Gallica, Agence Pacific)"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Fouille-Glozel-1.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Fouille-Glozel-1.jpg
+    size: 6106x4568
+    license: "Public domain"
+    note: "Excavation at Glozel, Nov 1927"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Fouille-Glozel-2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Fouille-Glozel-2.jpg
+    size: 6561x4668
+    license: "Public domain"
+    note: "Excavation at Glozel, Nov 1927"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Glozel-commission internationale.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Glozel-commission_internationale.jpg
+    size: 5574x3629
+    license: "Public domain"
+    note: "International commission at Glozel, Nov 1927"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Hamal-Nandrin, de Belgique, au musée de Glozel (1927).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hamal-Nandrin,_de_Belgique,_au_mus%C3%A9e_de_Glozel_(1927).jpg
+    size: 4198x6070
+    license: "Public domain"
+    note: "Hamal-Nandrin at the Glozel museum 1927"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Le docteur Morlet examinant une pièce rare (à Glozel).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Le_docteur_Morlet_examinant_une_pi%C3%A8ce_rare_(%C3%A0_Glozel).jpg
+    size: 2562x2878
+    license: "Public domain"
+    note: "Dr Morlet examining a find at Glozel"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:La ferme et le musée de Glozel appartenant à Fradin - btv1b90393711.jpg"
+    url: https://commons.wikimedia.org/wiki/File:La_ferme_et_le_mus%C3%A9e_de_Glozel_appartenant_%C3%A0_Fradin_-_btv1b90393711.jpg
+    size: 7000x5217
+    license: "Public domain"
+    note: "Fradin farm and museum at Glozel, 1927"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Nandry (), Fower, Morlet, abbé Tavret et Miss Garolle (ou Garotte) examinant une brique - musée de Glozel - btv1b9039445w.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Nandry_(),_Fower,_Morlet,_abb%C3%A9_Tavret_et_Miss_Garolle_(ou_Garotte)_examinant_une_brique_-_mus%C3%A9e_de_Glozel_-_btv1b9039445w.jpg
+    size: 7000x5215
+    license: "Public domain"
+    note: "Commission members examining a brick, 1927"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Les fouilles de Glozel - btv1b9039361n.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Les_fouilles_de_Glozel_-_btv1b9039361n.jpg
+    size: 7000x5217
+    license: "Public domain"
+    note: "Excavations at Glozel 1927"
+  - scene: glozel
+    kind: photo
+    source: commons
+    title: "File:Musée de Glozel - pièces rares - préhistoire - btv1b90393585.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_Glozel_-_pi%C3%A8ces_rares_-_pr%C3%A9histoire_-_btv1b90393585.jpg
+    size: 7000x5215
+    license: "Public domain"
+    note: "Glozel museum - finds (tablets) 1927"
+  - scene: rosebowl
+    kind: photo
+    source: commons
+    title: "File:Hoffman-Biff-1926.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hoffman-Biff-1926.jpg
+    size: 3123x4908
+    license: "Public domain"
+    note: "Biff Hoffman, Stanford 1926 - verify on 1927 Rose Bowl roster"
+  - scene: rosebowl
+    kind: photo
+    source: commons
+    title: "File:George Bogue.jpg"
+    url: https://commons.wikimedia.org/wiki/File:George_Bogue.jpg
+    size: 3619x7279
+    license: "Public domain"
+    note: "George Bogue, Stanford 1926 - verify on 1927 Rose Bowl roster"
+  - scene: montreal
+    kind: newspaper
+    source: texashistory
+    file: inbox/other/texas-1927-01-13-houston-laurier-palace-photo.jpg
+    size: 740x760
+    paper: Houston Post-Dispatch
+    date: "1927-01-13"
+    page: 1
+    article_url: https://texashistory.unt.edu/ark:/67531/metapth1912507/m1/1/
+    caption: "WHERE 77 CHILDREN DIED IN FIRE PANIC - P&A photo of the Laurier Palace theater, Montreal (paper calls it an interior view; looks like the facade). No bodies."
+    license: "Public domain (pre-1929)"
+  - scene: montreal
+    kind: newspaper
+    source: texashistory
+    file: inbox/other/texas-1927-01-10-houston-75-die-movie-fire-banner.jpg
+    size: 1500x1050
+    paper: Houston Post-Dispatch
+    date: "1927-01-10"
+    page: 1
+    article_url: https://texashistory.unt.edu/ark:/67531/metapth1912504/m1/1/
+    caption: "Front page banner 75 DIE IN MOVIE FIRE PANIC + AP story Many Others Hurt As Children Fall In Frenzied Rush (upper half of page incl. masthead)."
+    license: "Public domain (pre-1929)"
