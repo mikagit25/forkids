@@ -79,10 +79,34 @@ scenes:
     match: When she was launched on the Clyde
   - file: curid:5496283
     match: the largest passenger ship in the world
+  - file: curid:63197193
+    match: until her sister was finished
+  - file: curid:43976649
+    match: until her sister was finished
+  - file: curid:43907988
+    match: until her sister was finished
+  - file: curid:44205333
+    match: The British government had lent
+  - file: curid:66689026
+    match: The British government had lent
+  - file: curid:66689096
+    match: the Mauretania, and in return
+  - file: curid:67307168
+    match: the Mauretania, and in return
+  - file: curid:66790386
+    match: and in return they were
+  - file: curid:76431452
+    match: and in return they were
+  - file: curid:43970175
+    match: and in return they were
   - file: curid:66689123
     match: In 1907 she crossed the Atlantic
   - file: curid:70737516
     match: took the Blue Riband
+  - file: curid:15724269
+    match: For seven years she carried
+  - file: curid:67191729
+    match: For seven years she carried
   - file: curid:11449090
     match: between Liverpool and New York
   - file: curid:15724264
@@ -93,6 +117,14 @@ scenes:
     match: Her four tall funnels
   - file: curid:134556464
     match: When war broke out in August 1914
+  - file: curid:146139967
+    match: many British liners were taken
+  - file: curid:146140054
+    match: many British liners were taken
+  - file: curid:66807529
+    match: The Lusitania stayed on her
+  - file: curid:66727666
+    match: The Lusitania stayed on her
 - id: warning
   chapter: II. At Their Own Risk
   narration: In February 1915, Germany declared the waters around the British Isles a war zone. Enemy ships there could be
@@ -112,8 +144,20 @@ scenes:
   images:
   - file: curid:186379130
     match: In February 1915, Germany declared
+  - file: curid:66689075
+    match: Enemy ships there could be
   - file: curid:5487476
     match: The Lusitania's funnels were painted dark grey
+  - file: curid:5487897
+    match: and she no longer flew
+  - file: curid:66807144
+    match: the German ambassador in Washington
+  - file: curid:66807149
+    match: decided to warn the American
+  - file: curid:66807152
+    match: Travellers intending to embark on
+  - file: curid:68144919
+    match: Vessels flying the flag of
   - file: web:texashistory:texas-houston-post-1915-05-08-p1-lusitania-passengers-were-warned-column
     image: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
     page_url: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
@@ -122,6 +166,8 @@ scenes:
     title: '''Lusitania Passengers Were Warned of Danger of Voyage'', The Houston Post, 8 May 1915'
     date: '1915-05-08'
     match: Because of a delay
+  - file: curid:67048760
+    match: the day before the Lusitania
 - id: voyage
   chapter: III. Pier 54
   narration: 'On the first of May 1915, the Lusitania left Pier 54 in New York, two hours late. Her captain, William Turner,
@@ -143,8 +189,38 @@ scenes:
   images:
   - file: curid:98588100
     match: On the first of May 1915
+  - file: curid:11351196
+    match: two hours late. Her captain
+  - file: curid:66689061
+    match: two hours late. Her captain
+  - file: curid:67222786
+    match: William Turner, a veteran Cunard
+  - file: curid:70737497
+    match: a veteran Cunard master known
+  - file: curid:66689139
+    match: told worried passengers that she
   - file: curid:11342240
     match: There were one thousand nine hundred and sixty people
+  - file: curid:66689159
+    match: mostly British and Canadian, with
+  - file: curid:67226381
+    match: with one hundred and fifty
+  - file: curid:66873304
+    match: One hundred and twenty four
+  - file: curid:67880792
+    match: One hundred and twenty four
+  - file: curid:67235525
+    match: Among the famous names were
+  - file: curid:67315588
+    match: the Broadway producer Charles Frohman
+  - file: curid:9510900
+    match: the writer Elbert Hubbard and
+  - file: curid:66693905
+    match: one of her four boiler
+  - file: curid:66712235
+    match: and she was running at
+  - file: curid:67048772
+    match: at twenty one knots she
 - id: uboat
   chapter: IV. U-20
   narration: 'In the North Sea, a German submarine, U-20, commanded by Kapitanleutnant Walther Schwieger, had set out on the
@@ -161,7 +237,19 @@ scenes:
   - U-boat 1915
   - Old Head of Kinsale
   - Fastnet Rock lighthouse
-  images: []
+  images:
+  - file: curid:146764051
+    match: In the North Sea, a
+  - file: curid:153947623
+    match: commanded by Kapitanleutnant Walther Schwieger
+  - file: curid:113827798
+    match: she sank a schooner and
+  - file: curid:6255720
+    match: Avoid headlands. Pass harbours at
+  - file: curid:113827793
+    match: Steer a mid channel course
+  - file: curid:62855769
+    match: and the sun was shining
 - id: sinking
   chapter: V. Eighteen Minutes
   narration: At twenty past one in the afternoon, Schwieger saw what looked like a forest of funnels and masts on the horizon.
@@ -182,18 +270,38 @@ scenes:
   - Lusitania lifeboats
   - Old Head of Kinsale
   images:
+  - file: curid:162978269
+    match: At twenty past one in
+  - file: curid:137202683
+    match: It was one large steamer
   - file: curid:67577151
     match: At ten past two
+  - file: curid:146139999
+    match: On the bow of the
+  - file: curid:146140063
+    match: Leslie Morton, saw a white
   - file: curid:34106866
     match: The torpedo struck the starboard side
+  - file: curid:70737462
+    match: almost at once, a second
+  - file: curid:146472955
+    match: Nobody knows for certain what
   - file: curid:146139991
     match: In his log, Schwieger wrote
+  - file: curid:113867588
+    match: and that the name Lusitania
   - file: curid:117519411
     match: The ship could not be steered
+  - file: curid:163464308
+    match: and on the other side
   - file: curid:80557253
     match: She had forty eight lifeboats
   - file: curid:39212978
     match: Only six were launched successfully
+  - file: curid:105564181
+    match: Eighteen minutes after the torpedo
+  - file: curid:62994256
+    match: eleven miles off the Old
 - id: queenstown
   chapter: VI. Queenstown
   narration: The water was cold, about eleven degrees. Help came from the Irish coast, fishing boats, tugs and steamers, but
@@ -211,6 +319,12 @@ scenes:
   - Lusitania survivors Queenstown
   - Old Church Cemetery Cobh
   images:
+  - file: curid:5083888
+    match: The water was cold, about
+  - file: curid:67880582
+    match: fishing boats, tugs and steamers
+  - file: curid:146139979
+    match: and many people in the
   - file: curid:92891330
     match: That evening the rescue boats
   - file: curid:146473072
@@ -227,6 +341,10 @@ scenes:
     match: Of the one thousand nine hundred
   - file: curid:67320421
     match: Alfred Vanderbilt was last seen
+  - file: curid:146473066
+    match: Charles Frohman, Elbert Hubbard and
+  - file: curid:65886625
+    match: some of them washed up
   - file: curid:146473040
     match: one hundred and forty eight were buried
 - id: reaction
@@ -255,6 +373,10 @@ scenes:
     title: '''Over 1500 Lives Believed Lost When Steamer Lusitania Was Torpedoed'', The Houston Post, 8 May 1915'
     date: '1915-05-08'
     match: The news shocked the world
+  - file: curid:11350642
+    match: the magazine The Nation called
+  - file: curid:155538303
+    match: and a Barbary pirate apologize
   - file: web:texashistory:texas-san-antonio-light-1915-05-08-p1-revised-total-of-lusitania-dead-1216-banner
     image: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
     page_url: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
@@ -263,6 +385,16 @@ scenes:
     title: '''Revised Total of Lusitania Dead, 1216'', The San Antonio Light, 8 May 1915'
     date: '1915-05-08'
     match: Former President Theodore Roosevelt
+  - file: curid:192023925
+    match: 'which was partly true: in'
+  - file: curid:146642528
+    match: President Woodrow Wilson did not
+  - file: curid:146642537
+    match: Wilson sent Germany three stern
+  - file: curid:146139961
+    match: His Secretary of State, William
+  - file: curid:146140008
+    match: In August a German submarine
 - id: medal
   chapter: VIII. The Medal
   narration: 'In August 1915, a Munich artist, Karl Goetz, made a satirical medal. On one side the Lusitania sinks, loaded
@@ -281,6 +413,18 @@ scenes:
   images:
   - file: curid:70738436
     match: In August 1915, a Munich artist, Karl Goetz
+  - file: curid:40932126
+    match: made a satirical medal. On
+  - file: curid:83882333
+    match: loaded with guns, under the
+  - file: curid:83882332
+    match: Goetz meant it as an
+  - file: curid:83882369
+    match: the Foreign Office saw a
+  - file: curid:83882335
+    match: sold in a little box
+  - file: curid:83882343
+    match: for the Red Cross. After
 - id: posters
   chapter: IX. Remember the Lusitania
   narration: In Britain the sinking became a rallying cry. Recruiting posters showed the drowning, and asked men to enlist
@@ -296,18 +440,32 @@ scenes:
   - Irish recruiting poster Lusitania
   - Congress declares war April 1917
   images:
+  - file: curid:146764071
+    match: In Britain the sinking became
   - file: curid:31963237
     match: Recruiting posters showed the drowning
+  - file: curid:32276800
+    match: and asked men to enlist
   - file: curid:32009271
     match: In Ireland, Canada and the United States
+  - file: curid:31898298
+    match: the word Lusitania appeared on
   - file: curid:32019270
     match: Remember the Lusitania, they said
   - file: curid:168601735
     match: America did not go to war in 1915
+  - file: curid:66147330
+    match: It took almost two more
+  - file: curid:2941642
+    match: and Germany's decision in January
   - file: curid:9490219
     match: and the Zimmermann telegram
   - file: curid:168601911
     match: But the Lusitania had changed
+  - file: curid:6202159
+    match: and Wilson's Secretary of State
+  - file: curid:68030202
+    match: Robert Lansing, later wrote that
 - id: cargo
   chapter: X. Questions
   narration: 'For a century people have asked the same questions. Was the Lusitania deliberately put in danger by the British
@@ -323,7 +481,13 @@ scenes:
   - Lusitania inquiry 1915
   - Captain Turner Cunard
   - Lusitania wreck
-  images: []
+  images:
+  - file: curid:66983457
+    match: For a century people have
+  - file: curid:66983540
+    match: What caused the second explosion?
+  - file: curid:66981197
+    match: and put the whole blame
 - id: today
   chapter: XI. Off the Old Head
   narration: The Lusitania lies on her starboard side, about three hundred feet down, eleven miles off the Old Head of Kinsale.
@@ -334,9 +498,19 @@ scenes:
   - Lusitania memorial Cobh
   - Old Head of Kinsale
   - Lusitania Peace Memorial Cobh
-  images: []
+  images:
+  - file: curid:25821461
+    match: The Lusitania lies on her
+  - file: curid:194445476
+    match: Her hull has collapsed over
+  - file: curid:62090894
+    match: the victims buried in the
 - id: closing
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic
     next.
   candidates: []
-  images: []
+  images:
+  - file: curid:36620529
+    match: If you want more true
+  - file: curid:84337209
+    match: subscribe to Archive Tales, and
