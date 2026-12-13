@@ -119,6 +119,39 @@ def photo_canvas(rgb: np.ndarray, L, CW, CH) -> np.ndarray:
     return bg.clip(0, 255).astype(np.uint8)
 
 
+TEXT_SOURCES = ("newspaper", "texashistory", "paperspast", "chronam")
+
+
+def reading(it: dict | None, w: int, h: int) -> str:
+    """Newspaper clippings are 'read' (owner 13.12): tall columns scroll top -> bottom, larger than a photo;
+    wide banners get a closer look that drifts left -> right. `read: false` in episode.yaml turns it off,
+    `read: true` turns it on for any scan (e.g. a magazine page)."""
+    if not it or it.get("read") is False or not (it.get("read") or it.get("source") in TEXT_SOURCES):
+        return ""
+    return "scroll" if h / w >= 0.7 else "sweep"
+
+
+def scroll_canvas(rgb: np.ndarray, CW, CH) -> np.ndarray:
+    """The clipping at ~84% of the frame width on a tall blurred backdrop; the camera slides down it."""
+    h, w = rgb.shape[:2]
+    tw = min(CW * 0.84, max(CW * 0.55, w * 5 * CW / 3840))   # small scans: not wider than ~5x their pixels
+    if h * tw / w > 3.2 * CH:
+        tw = 3.2 * CH * w / h
+    nw, nh = int(tw), int(h * tw / w)
+    m = int(CH * 0.07)
+    TH = max(CH, nh + 2 * m)
+    bg = cv2.resize(rgb, (CW // 8, max(1, TH // 8)), interpolation=cv2.INTER_AREA)
+    bg = (cv2.resize(cv2.GaussianBlur(bg, (0, 0), 6), (CW, TH), interpolation=cv2.INTER_LINEAR) * 0.38).astype(np.float32)
+    x, y = (CW - nw) // 2, (TH - nh) // 2
+    pad = max(6, nw // 160)
+    sh = np.zeros((TH, CW), np.float32)
+    sh[y - pad + 40:y + nh + pad + 40, x - pad + 20:x + nw + pad + 20] = 0.65
+    bg *= (1 - cv2.GaussianBlur(sh, (0, 0), 28))[..., None]
+    bg[y - pad:y + nh + pad, x - pad:x + nw + pad] = (232, 226, 212)
+    bg[y:y + nh, x:x + nw] = cv2.resize(rgb, (nw, nh), interpolation=cv2.INTER_AREA if nw < w else cv2.INTER_CUBIC)
+    return bg.clip(0, 255).astype(np.uint8)
+
+
 def depth_canvas(d: np.ndarray, L, CW, CH) -> np.ndarray:
     if L["fill"]:
         r = cv2.resize(d, (L["nw"], L["nh"]), interpolation=cv2.INTER_LINEAR)
@@ -249,6 +282,7 @@ class Shot:
     color: np.ndarray | None = field(default=None, repr=False)
     depth: np.ndarray | None = field(default=None, repr=False)
     full_bleed: bool = True
+    read: str = ""            # "scroll" | "sweep" for newspaper clippings (see reading())
 
 
 def _seed(s: str) -> int:
@@ -316,8 +350,8 @@ def _framing(scene: dict) -> dict:
     out = {}
     for q in (scene.get("images") or []) or []:
         ref = q.get("file")
-        if ref and any(k in q for k in ("frame", "zoom", "pan", "detail", "teaser")):
-            out[ref] = {k: q[k] for k in ("frame", "zoom", "pan", "detail", "teaser") if k in q}
+        if ref and any(k in q for k in ("frame", "zoom", "pan", "detail", "teaser", "read")):
+            out[ref] = {k: q[k] for k in ("frame", "zoom", "pan", "detail", "teaser", "read") if k in q}
     return out
 
 
@@ -485,6 +519,12 @@ def motion(shot: Shot, p: float, CW, CH):
         ax, ay, bx, by = fx0, fy0, fx0, fy0
     else:
         it = shot.item or {}
+        if shot.read == "sweep" and not it.get("pan") and not it.get("zoom"):
+            e = smooth(p) * 0.6 + p * 0.4                       # near-constant speed, like reading a line
+            z = 1.24 + 0.04 * e
+            hw, hh = CW / (2 * z), CH / (2 * z)
+            fx, fy = 0.30 + 0.40 * e, 0.40 + 0.12 * e
+            return z, float(np.clip(fx * CW, hw, CW - hw)), float(np.clip(fy * CH, hh, CH - hh)), True
         fx, fy = (it.get("frame") or (0.5, 0.5))[:2]          # point of interest (default: centre)
         zmax = 1.10 if shot.full_bleed else 1.05
         zoom = it.get("zoom")
@@ -552,9 +592,17 @@ class Renderer:
         W, H, CW, CH = self.W, self.H, self.CW, self.CH
         if sh.kind == "photo":
             f = sh.item["file"]
+            path = self.ep_dir / f
+            if not sh.read and not sh.detail:
+                sh.read = reading(sh.item, *Image.open(path).size)
+            if sh.read == "scroll":
+                key = ("r", f)
+                if key not in self.cache:
+                    self.cache[key] = cv2.cvtColor(scroll_canvas(load_rgb(path), CW, CH), cv2.COLOR_RGB2BGR)
+                sh.canvas, sh.depth, sh.color, sh.full_bleed, sh.colorize = self.cache[key], None, None, False, False
+                return
             key = ("p", f)
             if key not in self.cache:
-                path = self.ep_dir / f
                 rgb = load_rgb(path)
                 L = layout(rgb.shape[1], rgb.shape[0], CW, CH)
                 canvas = cv2.cvtColor(photo_canvas(rgb, L, CW, CH), cv2.COLOR_RGB2BGR)
@@ -605,7 +653,12 @@ class Renderer:
         p = float(np.clip((t - sh.start + XF / 2) / span, 0, 1))
         if sh.kind == "map":
             return sh.canvas.frame(float(np.clip((t - sh.start) / max(sh.end - sh.start, 0.1), 0, 1)))
-        z, cx, cy, zin = motion(sh, p, CW, CH)
+        if sh.read == "scroll":                                  # slide down the column while it is read out
+            TH = sh.canvas.shape[0]
+            e = smooth(p) * 0.35 + p * 0.65
+            z, cx, cy, zin = 1.0, CW / 2, CH / 2 + e * (TH - CH), True
+        else:
+            z, cx, cy, zin = motion(sh, p, CW, CH)
         s = z * W / CW
         M = np.float32([[s, 0, W / 2 - s * cx], [0, s, H / 2 - s * cy]])
         f = cv2.warpAffine(sh.canvas, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)

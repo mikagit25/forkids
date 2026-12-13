@@ -44,9 +44,10 @@ references:
 - 'Wikipedia: Sinking of RMS Lusitania; RMS Lusitania; Walther Schwieger; William Thomas Turner'
 scenes:
 - id: cold-open
-  narration: 'On the morning she sailed, the newspapers in New York printed a warning from the German embassy: travellers on British ships sail at their own risk.
-    Six days later, eleven miles off the coast of Ireland, a single torpedo struck the Lusitania. The greatest liner on the Atlantic sank in eighteen minutes. Nearly
-    twelve hundred people died, among them ninety four children and more than a hundred Americans.'
+  narration: 'On the morning she sailed, the newspapers in New York printed a warning from the German embassy: travellers
+    on British ships sail at their own risk. Six days later, eleven miles off the coast of Ireland, a single torpedo struck
+    the Lusitania. The greatest liner on the Atlantic sank in eighteen minutes. Nearly twelve hundred people died, among them
+    ninety four children and more than a hundred Americans.'
   speed: 1.0
   candidates:
   - RMS Lusitania
@@ -60,12 +61,13 @@ scenes:
     match: sank in eighteen minutes
 - id: ship
   chapter: I. The Greyhound of the Atlantic
-  narration: 'When she was launched on the Clyde in June 1906, the Lusitania was the largest passenger ship in the world, until her sister was finished three months
-    later. The British government had lent the Cunard Line the money to build her and her sister, the Mauretania, and in return they were designed so that in a war
-    they could be turned into armed cruisers. In 1907 she crossed the Atlantic faster than any ship before her and took the Blue Riband from the Germans. For seven
-    years she carried passengers between Liverpool and New York: millionaires in her first class saloons, and thousands of emigrants below. Her four tall funnels
-    made her the best known silhouette on the ocean. When war broke out in August 1914, many British liners were taken for war service. The Lusitania stayed on her
-    regular route.'
+  narration: 'When she was launched on the Clyde in June 1906, the Lusitania was the largest passenger ship in the world,
+    until her sister was finished three months later. The British government had lent the Cunard Line the money to build her
+    and her sister, the Mauretania, and in return they were designed so that in a war they could be turned into armed cruisers.
+    In 1907 she crossed the Atlantic faster than any ship before her and took the Blue Riband from the Germans. For seven
+    years she carried passengers between Liverpool and New York: millionaires in her first class saloons, and thousands of
+    emigrants below. Her four tall funnels made her the best known silhouette on the ocean. When war broke out in August 1914,
+    many British liners were taken for war service. The Lusitania stayed on her regular route.'
   candidates:
   - RMS Lusitania launch 1906
   - Lusitania New York
@@ -93,13 +95,15 @@ scenes:
     match: When war broke out in August 1914
 - id: warning
   chapter: II. At Their Own Risk
-  narration: In February 1915, Germany declared the waters around the British Isles a war zone. Enemy ships there could be sunk without warning. The United States
-    warned Berlin that it would hold Germany to strict accountability for any American lives lost. The Lusitania's funnels were painted dark grey, and she no longer
-    flew a flag in the war zone. But nobody could disguise her shape. In April, the German ambassador in Washington, Count Bernstorff, decided to warn the American
-    public. A notice was to appear in fifty American newspapers. Travellers intending to embark on the Atlantic voyage, it said, are reminded that a state of war
-    exists. Vessels flying the flag of Great Britain are liable to destruction in those waters, and travellers sail in the war zone on the ships of Great Britain
-    or her allies at their own risk. Because of a delay, the notice appeared on the thirtieth of April, the day before the Lusitania sailed, in some papers right
-    next to Cunard's advertisement for her voyage.
+  narration: In February 1915, Germany declared the waters around the British Isles a war zone. Enemy ships there could be
+    sunk without warning. The United States warned Berlin that it would hold Germany to strict accountability for any American
+    lives lost. The Lusitania's funnels were painted dark grey, and she no longer flew a flag in the war zone. But nobody
+    could disguise her shape. In April, the German ambassador in Washington, Count Bernstorff, decided to warn the American
+    public. A notice was to appear in fifty American newspapers. Travellers intending to embark on the Atlantic voyage, it
+    said, are reminded that a state of war exists. Vessels flying the flag of Great Britain are liable to destruction in those
+    waters, and travellers sail in the war zone on the ships of Great Britain or her allies at their own risk. Because of
+    a delay, the notice appeared on the thirtieth of April, the day before the Lusitania sailed, in some papers right next
+    to Cunard's advertisement for her voyage.
   candidates:
   - German embassy warning Lusitania newspaper
   - New York newspaper May 1915
@@ -110,14 +114,24 @@ scenes:
     match: In February 1915, Germany declared
   - file: curid:5487476
     match: The Lusitania's funnels were painted dark grey
+  - file: web:texashistory:texas-houston-post-1915-05-08-p1-lusitania-passengers-were-warned-column
+    image: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
+    rights: Public domain (published 1915)
+    credit: Houston Post, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Lusitania Passengers Were Warned of Danger of Voyage'', The Houston Post, 8 May 1915'
+    date: '1915-05-08'
+    match: Because of a delay
 - id: voyage
   chapter: III. Pier 54
-  narration: 'On the first of May 1915, the Lusitania left Pier 54 in New York, two hours late. Her captain, William Turner, a veteran Cunard master known as Bowler
-    Bill, told worried passengers that she was too fast for any submarine. There were one thousand nine hundred and sixty people on board: six hundred and ninety
-    three crew and one thousand two hundred and sixty four passengers, mostly British and Canadian, with one hundred and fifty nine Americans. One hundred and twenty
-    four of the passengers were children. Among the famous names were the millionaire sportsman Alfred Vanderbilt, the Broadway producer Charles Frohman, the writer
-    Elbert Hubbard and the Irish art collector Sir Hugh Lane. To save coal, one of her four boiler rooms had been closed, and she was running at reduced speed. Still,
-    at twenty one knots she was faster than any submarine.'
+  narration: 'On the first of May 1915, the Lusitania left Pier 54 in New York, two hours late. Her captain, William Turner,
+    a veteran Cunard master known as Bowler Bill, told worried passengers that she was too fast for any submarine. There were
+    one thousand nine hundred and sixty people on board: six hundred and ninety three crew and one thousand two hundred and
+    sixty four passengers, mostly British and Canadian, with one hundred and fifty nine Americans. One hundred and twenty
+    four of the passengers were children. Among the famous names were the millionaire sportsman Alfred Vanderbilt, the Broadway
+    producer Charles Frohman, the writer Elbert Hubbard and the Irish art collector Sir Hugh Lane. To save coal, one of her
+    four boiler rooms had been closed, and she was running at reduced speed. Still, at twenty one knots she was faster than
+    any submarine.'
   candidates:
   - Lusitania New York 1915 departure
   - Pier 54 New York
@@ -133,12 +147,14 @@ scenes:
     match: There were one thousand nine hundred and sixty people
 - id: uboat
   chapter: IV. U-20
-  narration: 'In the North Sea, a German submarine, U-20, commanded by Kapitanleutnant Walther Schwieger, had set out on the thirtieth of April. She sailed around
-    the north of Scotland and down the west coast of Ireland. On the fifth and sixth of May, off the south coast of Ireland, she sank a schooner and two British steamers.
-    The Admiralty in London knew where she was from intercepted radio signals, but those secrets were shared with almost nobody. On the evening of the sixth, Captain
-    Turner received the warnings: submarines active off the south coast of Ireland. Avoid headlands. Pass harbours at full speed. Steer a mid channel course. On the
-    morning of the seventh there was thick fog. Turner slowed the ship and sounded the foghorn. By noon the fog had lifted, the sea was calm and smooth, and the sun
-    was shining. The coast of Ireland was in sight. U-20 was low on fuel, with only three torpedoes left. Schwieger had decided to head for home.'
+  narration: 'In the North Sea, a German submarine, U-20, commanded by Kapitanleutnant Walther Schwieger, had set out on the
+    thirtieth of April. She sailed around the north of Scotland and down the west coast of Ireland. On the fifth and sixth
+    of May, off the south coast of Ireland, she sank a schooner and two British steamers. The Admiralty in London knew where
+    she was from intercepted radio signals, but those secrets were shared with almost nobody. On the evening of the sixth,
+    Captain Turner received the warnings: submarines active off the south coast of Ireland. Avoid headlands. Pass harbours
+    at full speed. Steer a mid channel course. On the morning of the seventh there was thick fog. Turner slowed the ship and
+    sounded the foghorn. By noon the fog had lifted, the sea was calm and smooth, and the sun was shining. The coast of Ireland
+    was in sight. U-20 was low on fuel, with only three torpedoes left. Schwieger had decided to head for home.'
   candidates:
   - German submarine U-20
   - Walther Schwieger
@@ -148,15 +164,18 @@ scenes:
   images: []
 - id: sinking
   chapter: V. Eighteen Minutes
-  narration: At twenty past one in the afternoon, Schwieger saw what looked like a forest of funnels and masts on the horizon. It was one large steamer, heading towards
-    him. At ten past two, at a range of seven hundred metres, he fired one torpedo. On the bow of the Lusitania, an eighteen year old lookout, Leslie Morton, saw
-    a white streak racing through the water and shouted a warning through his megaphone. The torpedo struck the starboard side near the bridge. There was a muffled
-    explosion, and then, almost at once, a second, much bigger one. Nobody knows for certain what caused it. Investigators have blamed coal dust, a boiler, or a steam
-    line. In his log, Schwieger wrote that the ship heeled over to starboard very quickly, and that the name Lusitania became visible in golden letters. The ship
-    could not be steered or stopped. The power failed and the inside of the ship went dark. She listed so badly that the lifeboats on one side swung too far out to
-    board, and on the other side they jammed against the hull. She had forty eight lifeboats, more than enough for everyone. Only six were launched successfully.
-    Eighteen minutes after the torpedo struck, the Lusitania was gone, eleven miles off the Old Head of Kinsale. Captain Turner was washed off the bridge and survived
-    three hours in the water, clinging to a floating chair.
+  narration: At twenty past one in the afternoon, Schwieger saw what looked like a forest of funnels and masts on the horizon.
+    It was one large steamer, heading towards him. At ten past two, at a range of seven hundred metres, he fired one torpedo.
+    On the bow of the Lusitania, an eighteen year old lookout, Leslie Morton, saw a white streak racing through the water
+    and shouted a warning through his megaphone. The torpedo struck the starboard side near the bridge. There was a muffled
+    explosion, and then, almost at once, a second, much bigger one. Nobody knows for certain what caused it. Investigators
+    have blamed coal dust, a boiler, or a steam line. In his log, Schwieger wrote that the ship heeled over to starboard very
+    quickly, and that the name Lusitania became visible in golden letters. The ship could not be steered or stopped. The power
+    failed and the inside of the ship went dark. She listed so badly that the lifeboats on one side swung too far out to board,
+    and on the other side they jammed against the hull. She had forty eight lifeboats, more than enough for everyone. Only
+    six were launched successfully. Eighteen minutes after the torpedo struck, the Lusitania was gone, eleven miles off the
+    Old Head of Kinsale. Captain Turner was washed off the bridge and survived three hours in the water, clinging to a floating
+    chair.
   candidates:
   - Lusitania sinking illustration
   - Lusitania torpedo 1915
@@ -177,13 +196,15 @@ scenes:
     match: Only six were launched successfully
 - id: queenstown
   chapter: VI. Queenstown
-  narration: The water was cold, about eleven degrees. Help came from the Irish coast, fishing boats, tugs and steamers, but it took hours, and many people in the
-    water died of cold before it arrived. That evening the rescue boats brought seven hundred and sixty seven people into Queenstown, the harbour of Cork. Four of
-    them died soon afterwards. Of the one thousand nine hundred and sixty people on board, one thousand one hundred and ninety seven were lost, among them ninety
-    four children and about one hundred and twenty eight Americans. Alfred Vanderbilt was last seen tying a life jacket onto a woman holding a baby. Charles Frohman,
-    Elbert Hubbard and Sir Hugh Lane were lost too. Only two hundred and eighty nine bodies were recovered, some of them washed up as far away as Wales. In Queenstown,
-    one hundred and forty eight were buried in the Old Church Cemetery. The youngest survivor, Audrey Pearl, was three months old. She became the last living survivor
-    of the Lusitania.
+  narration: The water was cold, about eleven degrees. Help came from the Irish coast, fishing boats, tugs and steamers, but
+    it took hours, and many people in the water died of cold before it arrived. That evening the rescue boats brought seven
+    hundred and sixty seven people into Queenstown, the harbour of Cork. Four of them died soon afterwards. Of the one thousand
+    nine hundred and sixty people on board, one thousand one hundred and ninety seven were lost, among them ninety four children
+    and about one hundred and twenty eight Americans. Alfred Vanderbilt was last seen tying a life jacket onto a woman holding
+    a baby. Charles Frohman, Elbert Hubbard and Sir Hugh Lane were lost too. Only two hundred and eighty nine bodies were
+    recovered, some of them washed up as far away as Wales. In Queenstown, one hundred and forty eight were buried in the
+    Old Church Cemetery. The youngest survivor, Audrey Pearl, was three months old. She became the last living survivor of
+    the Lusitania.
   candidates:
   - Queenstown Lusitania 1915
   - Cobh Lusitania funeral
@@ -196,33 +217,62 @@ scenes:
     match: Four of them died soon afterwards
   - file: curid:67320417
     match: Of the one thousand nine hundred and sixty
+  - file: web:texashistory:texas-san-antonio-light-1915-05-08-p1-liner-carried-1919-survivors-column
+    image: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
+    rights: Public domain (published 1915)
+    credit: San Antonio Light, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Liner Carried 1919; Survivors Total 703'', The San Antonio Light, 8 May 1915 (figures as first reported)'
+    date: '1915-05-08'
+    match: Of the one thousand nine hundred
   - file: curid:67320421
     match: Alfred Vanderbilt was last seen
   - file: curid:146473040
     match: one hundred and forty eight were buried
 - id: reaction
   chapter: VII. Too Proud to Fight
-  narration: 'The news shocked the world. In America, the magazine The Nation called it a deed for which a Hun would blush, a Turk be ashamed, and a Barbary pirate
-    apologize. Former President Theodore Roosevelt called it piracy. In Germany, much of the press celebrated. The official line was that the Lusitania had been carrying
-    war material, which was partly true: in her hold were about four million two hundred thousand rifle cartridges and nearly five thousand empty shell cases, all
-    listed in her manifest and allowed under American law. President Woodrow Wilson did not want war. Three days after the sinking he told an audience in Philadelphia:
-    there is such a thing as a man being too proud to fight. His critics never let him forget it. Wilson sent Germany three stern notes demanding an apology, compensation,
-    and a promise that it would not happen again. His Secretary of State, William Jennings Bryan, thought they were too provocative, and resigned. In August a German
-    submarine sank another liner, the Arabic. Germany backed down, and for a time called off attacks on passenger ships without warning.'
+  narration: 'The news shocked the world. In America, the magazine The Nation called it a deed for which a Hun would blush,
+    a Turk be ashamed, and a Barbary pirate apologize. Former President Theodore Roosevelt called it piracy. In Germany, much
+    of the press celebrated. The official line was that the Lusitania had been carrying war material, which was partly true:
+    in her hold were about four million two hundred thousand rifle cartridges and nearly five thousand empty shell cases,
+    all listed in her manifest and allowed under American law. President Woodrow Wilson did not want war. Three days after
+    the sinking he told an audience in Philadelphia: there is such a thing as a man being too proud to fight. His critics
+    never let him forget it. Wilson sent Germany three stern notes demanding an apology, compensation, and a promise that
+    it would not happen again. His Secretary of State, William Jennings Bryan, thought they were too provocative, and resigned.
+    In August a German submarine sank another liner, the Arabic. Germany backed down, and for a time called off attacks on
+    passenger ships without warning.'
   candidates:
   - Woodrow Wilson 1915
   - William Jennings Bryan 1915
   - Theodore Roosevelt 1915
   - Lusitania newspaper headline May 1915
-  images: []
+  images:
+  - file: web:texashistory:texas-houston-post-1915-05-08-p1-over-1500-lives-lost-lusitania-torpedoed-banner
+    image: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth607559/m1/1/
+    rights: Public domain (published 1915)
+    credit: Houston Post, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Over 1500 Lives Believed Lost When Steamer Lusitania Was Torpedoed'', The Houston Post, 8 May 1915'
+    date: '1915-05-08'
+    match: The news shocked the world
+  - file: web:texashistory:texas-san-antonio-light-1915-05-08-p1-revised-total-of-lusitania-dead-1216-banner
+    image: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1601094/m1/1/
+    rights: Public domain (published 1915)
+    credit: San Antonio Light, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)
+    title: '''Revised Total of Lusitania Dead, 1216'', The San Antonio Light, 8 May 1915'
+    date: '1915-05-08'
+    match: Former President Theodore Roosevelt
 - id: medal
   chapter: VIII. The Medal
-  narration: 'In August 1915, a Munich artist, Karl Goetz, made a satirical medal. On one side the Lusitania sinks, loaded with guns, under the words No Contraband.
-    On the other, a skeleton sells tickets at the Cunard office: Business above all. Goetz meant it as an attack on Cunard and the British government for letting
-    the ship sail. He made fewer than five hundred. But he got the date wrong: he put the fifth of May instead of the seventh. In London, the Foreign Office saw a
-    gift. In 1916 the department store owner Harry Gordon Selfridge produced copies, sold in a little box with a leaflet that claimed the Germans had struck the medal
-    to celebrate the sinking, and that the wrong date proved it had been planned in advance. About a quarter of a million were sold, for the Red Cross. After the
-    war Goetz said he regretted the medal, because of the hatred it had caused.'
+  narration: 'In August 1915, a Munich artist, Karl Goetz, made a satirical medal. On one side the Lusitania sinks, loaded
+    with guns, under the words No Contraband. On the other, a skeleton sells tickets at the Cunard office: Business above
+    all. Goetz meant it as an attack on Cunard and the British government for letting the ship sail. He made fewer than five
+    hundred. But he got the date wrong: he put the fifth of May instead of the seventh. In London, the Foreign Office saw
+    a gift. In 1916 the department store owner Harry Gordon Selfridge produced copies, sold in a little box with a leaflet
+    that claimed the Germans had struck the medal to celebrate the sinking, and that the wrong date proved it had been planned
+    in advance. About a quarter of a million were sold, for the Red Cross. After the war Goetz said he regretted the medal,
+    because of the hatred it had caused.'
   candidates:
   - Lusitania medal Goetz
   - Karl Goetz medal
@@ -233,11 +283,12 @@ scenes:
     match: In August 1915, a Munich artist, Karl Goetz
 - id: posters
   chapter: IX. Remember the Lusitania
-  narration: In Britain the sinking became a rallying cry. Recruiting posters showed the drowning, and asked men to enlist and avenge them. In Ireland, Canada and
-    the United States, the word Lusitania appeared on posters, postcards, songs and sermons. Remember the Lusitania, they said. America did not go to war in 1915.
-    It took almost two more years, and Germany's decision in January 1917 to sink every ship without warning, and the Zimmermann telegram, before Congress declared
-    war in April 1917. But the Lusitania had changed how Americans saw the war, and Wilson's Secretary of State, Robert Lansing, later wrote that from that day he
-    was convinced the United States would one day become Britain's ally.
+  narration: In Britain the sinking became a rallying cry. Recruiting posters showed the drowning, and asked men to enlist
+    and avenge them. In Ireland, Canada and the United States, the word Lusitania appeared on posters, postcards, songs and
+    sermons. Remember the Lusitania, they said. America did not go to war in 1915. It took almost two more years, and Germany's
+    decision in January 1917 to sink every ship without warning, and the Zimmermann telegram, before Congress declared war
+    in April 1917. But the Lusitania had changed how Americans saw the war, and Wilson's Secretary of State, Robert Lansing,
+    later wrote that from that day he was convinced the United States would one day become Britain's ally.
   candidates:
   - Remember the Lusitania poster
   - Take up the sword of justice poster
@@ -259,12 +310,14 @@ scenes:
     match: But the Lusitania had changed
 - id: cargo
   chapter: X. Questions
-  narration: 'For a century people have asked the same questions. Was the Lusitania deliberately put in danger by the British Admiralty, to drag America into the
-    war? Historians have found no proof of a plot, but plenty of mistakes: warnings that were too vague, a codebook the Germans had broken, and secrets that were
-    never passed on to merchant ships. What caused the second explosion? When the explorer Robert Ballard examined the wreck in 1993, he found no sign that the cargo
-    had blown up. He suspected coal dust in the nearly empty bunkers. Others blame a burst steam line. And was Captain Turner to blame? A British inquiry under Lord
-    Mersey cleared him, and put the whole blame on the German government. Turner went back to sea. On New Year''s Day 1917 his new ship, the troopship Ivernia, was
-    torpedoed in the Mediterranean. Once again, he survived. Walther Schwieger was killed in September 1917, when his new submarine hit a mine.'
+  narration: 'For a century people have asked the same questions. Was the Lusitania deliberately put in danger by the British
+    Admiralty, to drag America into the war? Historians have found no proof of a plot, but plenty of mistakes: warnings that
+    were too vague, a codebook the Germans had broken, and secrets that were never passed on to merchant ships. What caused
+    the second explosion? When the explorer Robert Ballard examined the wreck in 1993, he found no sign that the cargo had
+    blown up. He suspected coal dust in the nearly empty bunkers. Others blame a burst steam line. And was Captain Turner
+    to blame? A British inquiry under Lord Mersey cleared him, and put the whole blame on the German government. Turner went
+    back to sea. On New Year''s Day 1917 his new ship, the troopship Ivernia, was torpedoed in the Mediterranean. Once again,
+    he survived. Walther Schwieger was killed in September 1917, when his new submarine hit a mine.'
   candidates:
   - Lord Mersey inquiry
   - Lusitania inquiry 1915
@@ -273,15 +326,17 @@ scenes:
   images: []
 - id: today
   chapter: XI. Off the Old Head
-  narration: The Lusitania lies on her starboard side, about three hundred feet down, eleven miles off the Old Head of Kinsale. Her hull has collapsed over the years,
-    and nets from fishing boats are draped across her. In Cobh, as Queenstown is now called, the victims buried in the Old Church Cemetery still lie there, and a
-    memorial stands in the town by the harbour. Of the hundreds of ships sunk by submarines in the First World War, the Lusitania is still the one that people remember.
+  narration: The Lusitania lies on her starboard side, about three hundred feet down, eleven miles off the Old Head of Kinsale.
+    Her hull has collapsed over the years, and nets from fishing boats are draped across her. In Cobh, as Queenstown is now
+    called, the victims buried in the Old Church Cemetery still lie there, and a memorial stands in the town by the harbour.
+    Of the hundreds of ships sunk by submarines in the First World War, the Lusitania is still the one that people remember.
   candidates:
   - Lusitania memorial Cobh
   - Old Head of Kinsale
   - Lusitania Peace Memorial Cobh
   images: []
 - id: closing
-  narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic next.
+  narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic
+    next.
   candidates: []
   images: []
