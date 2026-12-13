@@ -113,10 +113,6 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131576318
     title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
     match: 'or the children of immigrants:'
-  - file: curid:7289111
-    match: Every summer the employees' club
-  - file: curid:39686483
-    match: across Lake Michigan at Michigan City
   - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
     crop:
     - 0.25
@@ -130,8 +126,6 @@ scenes:
     match: about forty miles away by
   - file: curid:149751678
     match: Members brought their families
-  - file: curid:67392487
-    match: and many brought their children
   - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
     crop:
     - 0.62
@@ -163,10 +157,6 @@ scenes:
     title: Steamer Eastland and the Chicago River, postcard, 1909
     date: '1909'
     match: tied up on the south bank
-  - file: curid:67265865
-    match: between Clark and LaSalle Streets
-  - file: curid:11163496
-    match: right in the heart of the city
   - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
     crop:
     - 0.02
@@ -280,10 +270,22 @@ scenes:
   - lifeboats Titanic 1912
   - Titanic lifeboat 1912 photograph
   images:
+  - file: curid:200366313
+    match: The Titanic had gone down
+  - file: curid:52706416
+    match: In March 1915 Congress passed
+  - file: curid:17033806
+    match: Among many other things
   - file: curid:131576161
     match: Some lake shipowners warned
+  - file: curid:2559985
+    match: narrow steamers could not carry
+  - file: curid:67883745
+    match: The owners of the Eastland
   - file: curid:131547135
     match: They added the boats
+  - file: curid:41967895
+    match: and she now carried the
   - file: curid:131576629
     match: Nobody had ever carried out a proper stability test
 - id: boarding
@@ -303,6 +305,12 @@ scenes:
   - Western Electric picnic 1915
   - women summer dresses 1915 Chicago
   images:
+  - file: curid:7289111
+    match: Passengers began going aboard at
+  - file: curid:7288913
+    match: The ship's chief engineer
+  - file: curid:39686483
+    match: as they were every morning
   - newspaper: https://upload.wikimedia.org/wikipedia/commons/6/6e/Chicago_Tribune_Jul_25_1915_page_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
     crop:
     - 0.0
@@ -314,6 +322,10 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131540980
     title: '''919 bodies recovered'', front page, Chicago Tribune, 25 July 1915, page 1'
     match: toward the river
+  - file: curid:67392487
+    match: and she straightened again
+  - file: curid:67265865
+    match: damp morning many people went
 - id: capsize
   chapter: VI. Twenty Eight Minutes Past Seven
   narration: At sixteen minutes past seven the engineers opened the valves to fill the tanks on the dock side, to pull her
@@ -348,6 +360,8 @@ scenes:
     - 0.95
     - 0.43
     match: to pull her back upright
+  - file: curid:11163496
+    match: At seven twenty three
   - file: curid:24644095
     match: she listed to port quite
   - file: curid:67864479
@@ -622,6 +636,17 @@ scenes:
     title: President Wilson with his cabinet, including Commerce Secretary William Redfield, 1916 (Library of Congress)
   - file: curid:131540156
     match: A Cook County grand jury
+  - file: curid:131545943
+    crop:
+    - 0.12
+    - 0.8
+    - 0.37
+    - 1.0
+    title: '''Eastland disaster'': theatres announce that no motion pictures of the catastrophe will be shown, Chicago Sunday
+      Tribune, 25 July 1915, page 9'
+    match: the handling of the water
+  - file: curid:67191685
+    match: and the way the ship
   - file: curid:131540042
     match: It indicted
     crop:
@@ -643,6 +668,8 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131576053
     title: '''Fixing the blame'', cartoon on the front page, Chicago Tribune, 26 July 1915, page 1'
     match: testified that her first owners
+  - file: curid:67864183
+    match: I did not worry about
   - newspaper: https://upload.wikimedia.org/wikipedia/commons/2/23/Chicago_Tribune_Jul_28_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
     crop:
     - 0.25
@@ -685,8 +712,12 @@ scenes:
     - 0.96
     - 0.92
     match: On the fourteenth of August
+  - file: curid:157326056
+    match: the Eastland was pumped out
   - file: curid:140058352
     match: rebuilt as a gunboat
+  - file: curid:9571901
+    match: she was given a strange
   - file: web:ia:amerikan-narodni-kalendar-1916-298x
     image: https://archive.org/download/amerikan-narodni-kalendar-1916/Amerikan-Narodni-Kalendar-1916/page/n298.jpg
     page_url: https://archive.org/details/amerikan-narodni-kalendar-1916/page/n298/mode/1up
@@ -703,6 +734,8 @@ scenes:
   - file: curid:140056994
     match: For a quarter of a century
     title: Chicago Sunday Tribune, 28 October 1926, page 44 (the Wilmette and the naval reserve)
+  - file: curid:106932700
+    match: with Admiral William Leahy
 - id: today
   chapter: XII. Remembering
   narration: For decades the Eastland was almost forgotten outside Chicago. The Titanic had its legends and its films. The
@@ -740,23 +773,12 @@ scenes:
     match: On the hundredth anniversary
   - file: curid:38886010
     match: a memorial in the shape
-  - file: curid:34040623
-    match: a memorial in the shape
-  - file: curid:131545943
-    match: the first known film of the rescue was discovered
-    crop:
-    - 0.12
-    - 0.8
-    - 0.37
-    - 1.0
-    title: '''Eastland disaster'': theatres announce that no motion pictures of the catastrophe will be shown, Chicago Sunday
-      Tribune, 25 July 1915, page 9'
   - file: curid:38885997
     match: The river still runs between Clark and LaSalle
-  - file: curid:34040622
-    match: past the place where the
 - id: closing
   narration: If you want more stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic
     next.
   candidates: []
-  images: []
+  images:
+  - file: curid:34040623
+  - file: curid:34040622

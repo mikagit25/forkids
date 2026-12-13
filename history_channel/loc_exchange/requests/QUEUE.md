@@ -1032,3 +1032,10 @@ Tell Chrome which scenes still need more.
 - NOT FOUND on Commons or Trove: boarding (morning 24.07), armory/morgue exterior, funerals in Cicero, hearings (court, Pedersen, Erickson). Trove has only 7 illustrated Eastland items total - exhausted.
 - These scenes exist in LoC Chicago Daily News negatives (DN-0064xxx/0065xxx). loc.gov hangs for the owner in Chrome - if the server can reach loc.gov API/tiles, please pull them directly. Otherwise cover those scenes with Commons/Trove material already sent.
 - Next for Chrome unless told otherwise: lusitania (warning/reaction) via Trove, then indianapolis.
+
+
+## eastland-1915 — сценарий расширен до ~17 мин (13.12), не хватает ~40 фото (PD/CC0/CC BY, ≥900 px)
+- `wilmette` (XI. The Ship That Came Back): USS Wilmette 1918–1945 (NHHC history.navy.mil → inbox/navy), Wilmette с Рузвельтом август 1943, учебные плавания резервистов на Великих озёрах — 8 шт.
+- `ship` (II) и `lakes` (III. Potatoes and a Pistol): Eastland 1903–1914 — открытки, South Haven, Port Huron/Jenks, Cleveland–Cedar Point, City of South Haven — 10 шт.
+- `rescue` (VII), `armory` (VIII): LoC Bain серия «EASTLAND» 1915 (без снимков тел крупно), Reid Murdoch building, толпы у арсенала 2nd Regiment — 12 шт.
+- `boarding` (V): Western Electric Hawthorne Works 1910-х, рабочие, пикник Hawthorne Club, причал Кларк-стрит — 7 шт.
