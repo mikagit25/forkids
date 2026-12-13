@@ -1,0 +1,25 @@
+# Chrome 13.12 - LUSITANIA extra, Trove (pre-1929 PD)
+items:
+  - scene: voyage
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-05-28-westernmail-lusitania-captain-turner.jpg
+    size: 915x1725
+    paper: "Western Mail (Perth, WA)"
+    date: "1915-05-28"
+    page: 6
+    article_url: https://trove.nla.gov.au/newspaper/article/37426398
+    caption: "THE CAPTAIN OF THE ILL-FATED LUSITANIA - portrait of Captain W. T. Turner in uniform; paper notes he was among the survivors. Good for blame/inquiry scene too."
+    license: "Public domain (published 1915)"
+  - scene: reaction
+    kind: cartoon
+    source: trove
+    file: inbox/other/trove-1915-07-17-darlingdowns-lusitania-babies-cartoon.jpg
+    size: 1255x1460
+    paper: "Darling Downs Gazette (Qld.)"
+    date: "1915-07-17"
+    page: 3
+    article_url: https://trove.nla.gov.au/newspaper/article/188221778
+    caption: "THE 40 LUSITANIA BABIES - 'BUT WHY DID YOU KILL US?' - cartoon reprinted from the New York World (1915): a cloaked Kaiser-like figure faced by ghostly children."
+    note: "Wartime opinion cartoon - present as an example of US/Allied press reaction, not as fact. No graphic content."
+    license: "Public domain (published 1915)"
