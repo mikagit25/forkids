@@ -553,6 +553,10 @@ scenes:
     match: But some families blamed him
   - file: curid:1351857
     match: and some of them wrote
+  cards:
+  - big: '1968'
+    text: ''
+    match: In 1968
 - id: cleared
   chapter: XI. A School Project
   narration: The survivors never blamed their captain. Half a century later, in 1996, a sixth grade schoolboy, Hunter Scott,
@@ -582,6 +586,13 @@ scenes:
   - file: curid:16215460
     match: the man who had sunk
   - file: curid:8210245
+    match: In October 2000
+  cards:
+  - big: '1996'
+    text: a sixth grade history project
+    match: Half a century later
+  - big: '2000'
+    text: Congress clears Captain McVay
     match: In October 2000
 - id: hashimoto
   chapter: XII. The Man Who Sank Her
@@ -625,6 +636,10 @@ scenes:
     match: In 1999 Hashimoto wrote to
   - file: curid:1587146
     match: that zigzagging would have made
+  cards:
+  - big: '1990'
+    text: Hashimoto meets the survivors at Pearl Harbor
+    match: In December 1990
 - id: wreck
   chapter: XIII. Found at Last
   narration: 'For seventy two years nobody knew exactly where the Indianapolis lay. An expedition in 2001 took four survivors
@@ -664,6 +679,13 @@ scenes:
     match: where sailors learn to stay
   - file: curid:114397168
     match: dedicated in 1995
+  cards:
+  - big: 72 years
+    text: before the wreck was found
+    match: For seventy two years
+  - big: 18,000 ft
+    text: the depth of the wreck in the Philippine Sea
+    match: On the nineteenth of August 2017
 - id: closing
   narration: If you want more true stories from the archives, subscribe to Archive Tales.
   candidates: []

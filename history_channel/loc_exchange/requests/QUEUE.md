@@ -1039,3 +1039,8 @@ Tell Chrome which scenes still need more.
 - `ship` (II) и `lakes` (III. Potatoes and a Pistol): Eastland 1903–1914 — открытки, South Haven, Port Huron/Jenks, Cleveland–Cedar Point, City of South Haven — 10 шт.
 - `rescue` (VII), `armory` (VIII): LoC Bain серия «EASTLAND» 1915 (без снимков тел крупно), Reid Murdoch building, толпы у арсенала 2nd Regiment — 12 шт.
 - `boarding` (V): Western Electric Hawthorne Works 1910-х, рабочие, пикник Hawthorne Club, причал Кларк-стрит — 7 шт.
+
+
+## uss-indianapolis-1945 — расширен до ~17,5 мин, 140 фото; осталось ~11 (13.12)
+- `water` (VII. Four Days in the Sea): выжившие Indianapolis на Пелелиу/Гуаме, в госпитале, на борту спасателей (NHHC 80-G-49032x, NH 96871 и др. → inbox/navy) — 4 шт.
+- `rescue`, `blame`, `cleared`, `hashimoto`, `wreck`: Gwinn/Marks/Catalina 1945, суд над Маквеем ноябрь 1945, Hunter Scott, Hashimoto (фото 1945–1990, если PD), Petrel/находка 2017 (только PD/CC BY) — по 1–2 шт.
