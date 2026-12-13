@@ -230,13 +230,13 @@ scenes:
 - id: captain
   chapter: VI. Bowler Bill
   narration: In February 1915, on her way into Liverpool, the Lusitania raised the flag of the neutral United States off the
-    coast of Ireland, to confuse any submarine. It caused a diplomatic row. Her captain on that voyage, Daniel Dow, was worn
-    out by the strain, and in the spring Cunard gave the ship to one of its most experienced masters. William Thomas Turner
-    was fifty eight. The son of a sea captain from Liverpool, he had first gone to sea as a boy, and on that first voyage
-    his ship was wrecked near Ireland and he swam ashore. He joined Cunard in 1878, and got his first command in 1903. He
-    had been decorated for saving people from drowning, and he had commanded the Lusitania, the Mauretania and the Aquitania.
-    Passengers knew him as a superb seaman who disliked small talk. He wore a bowler hat whenever he went ashore on ship's
-    business, and the crews called him Bowler Bill.
+    coast of Ireland, to confuse any submarine. It caused a diplomatic row. Her captain on that voyage was Daniel Dow. In
+    the spring, Cunard replaced him with one of its most experienced masters. William Thomas Turner was fifty eight. The son
+    of a sea captain from Liverpool, he had first gone to sea as a boy, and on that first voyage his ship was wrecked near
+    Ireland and he swam ashore. He joined Cunard in 1878, and got his first command in 1903. He had been decorated for saving
+    people from drowning, and he had commanded the Lusitania, the Mauretania and the Aquitania. Passengers knew him as a superb
+    seaman who disliked small talk. He wore a bowler hat whenever he went ashore on ship's business, and the crews called
+    him Bowler Bill.
   images:
   - file: curid:11351196
     match: In February 1915
