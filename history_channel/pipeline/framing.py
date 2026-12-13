@@ -83,6 +83,9 @@ def framing_sheets(ep_dir: Path, episode: dict):
                       bool(sh.end - sh.start > 10.5 or seen[key] > 1 and not sh.detail)))
         sh.canvas = sh.depth = sh.color = None
 
+    for im, l1, l2, bad in tiles:
+        if bad:
+            print(f"   ! check: {l1}  {l2}  (longer than 10.5 s or repeated)")
     rows_per = 5
     per = COLS * rows_per
     for pi in range(0, len(tiles), per):
