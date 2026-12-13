@@ -1,0 +1,15 @@
+# Chrome 13.12 - LUSITANIA uboat/warning, Trove (pre-1929 PD).
+items:
+  - scene: uboat
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1915-06-22-register-lusitania-going-down.jpg
+    size: 3000x3080
+    paper: "The Register (Adelaide, SA)"
+    date: "1915-06-22"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/59602316
+    headline: "THE LUSITANIA GOING DOWN AFTER SHE HAD BEEN TORPEDOED BY A GERMAN SUBMARINE."
+    caption: "Artist's drawing (not a photo) reproduced from The Illustrated London News: the liner listing and sinking by the bow, lifeboat in foreground. Crop includes headline + full caption text."
+    note: "Caption text also usable for scene warning: says the German Embassy in Washington issued a warning on the eve of sailing (1 May) and passengers treated it as bluff; ship sailed with 1,906 on board (paper's figures - verify). Also quotes the Kinsale coroner's jury verdict ('wilful and wholesale murder') - the British view of the time, present as a quote, keep narration neutral."
+    license: "Public domain (published 1915)"
