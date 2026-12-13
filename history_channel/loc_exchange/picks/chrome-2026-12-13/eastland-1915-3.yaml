@@ -1,0 +1,99 @@
+# Chrome 13.12 - EASTLAND-1915 gaps from Commons (PD only). Not found on Commons: boarding (morning 24.07), armory, mourning/funerals - Chrome will look in newspapers (Trove / state portals). Verify the 1920 Camera News page actually shows Wilmette before use.
+items:
+  - scene: wilmette
+    kind: photo
+    source: commons
+    title: "File:USS Wilmette aerial gun Oct. 1926.jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Wilmette_aerial_gun_Oct._1926.jpg
+    size: 1393x1929
+    license: "Public domain"
+    date: "1926-10-28"
+    note: "Former Eastland, converted to the training gunboat USS Wilmette"
+  - scene: wilmette
+    kind: photo
+    source: commons
+    title: "File:Camera News Jun 14, 1920.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Camera_News_Jun_14,_1920.jpg
+    size: 6209x7374
+    license: "Public domain"
+    date: "1920-06-14"
+    note: "Former Eastland, converted to the training gunboat USS Wilmette"
+  - scene: lifeboats
+    kind: photo
+    source: commons
+    title: "File:Commemorating the passage of the Seamen's Act, The Dawn of the New Day, March 4, 1915.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Commemorating_the_passage_of_the_Seamen%27s_Act,_The_Dawn_of_the_New_Day,_March_4,_1915.jpg
+    size: 2664x4296
+    license: "Public domain"
+    date: "1915-03-04"
+    note: "Seamen s Act (La Follette Act), signed 4 March 1915 - lifeboat rules relevant to the Eastland story"
+  - scene: lifeboats
+    kind: photo
+    source: commons
+    title: "File:Andrew Furuseth 1928.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Andrew_Furuseth_1928.jpg
+    size: 959x1197
+    license: "Public domain"
+    date: "1928-09-03"
+    note: "Seamen s Act (La Follette Act), signed 4 March 1915 - lifeboat rules relevant to the Eastland story"
+  - scene: blame
+    kind: photo
+    source: commons
+    title: "File:W.C. Redfield LCCN2014691509.jpg"
+    url: https://commons.wikimedia.org/wiki/File:W.C._Redfield_LCCN2014691509.jpg
+    size: 5779x4253
+    license: "Public domain"
+    date: "1913"
+    note: "Commerce Secretary William C. Redfield (his department oversaw the Steamboat Inspection Service) - check in factcheck whether he went to Chicago"
+  - scene: blame
+    kind: photo
+    source: commons
+    title: "File:William C. Redfield, three-quarter length portrait, facing front, seated in office LCCN96500347.jpg"
+    url: https://commons.wikimedia.org/wiki/File:William_C._Redfield,_three-quarter_length_portrait,_facing_front,_seated_in_office_LCCN96500347.jpg
+    size: 4096x3259
+    license: "Public domain"
+    date: "1913"
+    note: "Commerce Secretary William C. Redfield (his department oversaw the Steamboat Inspection Service) - check in factcheck whether he went to Chicago"
+  - scene: blame
+    kind: photo
+    source: commons
+    title: "File:REDFIELD, WILLIAM COX. REP. FROM NEW YORK, 1911-1913; SEC. OF COMMERCE, 1913-1919 LCCN2016864378.jpg"
+    url: https://commons.wikimedia.org/wiki/File:REDFIELD,_WILLIAM_COX._REP._FROM_NEW_YORK,_1911-1913;_SEC._OF_COMMERCE,_1913-1919_LCCN2016864378.jpg
+    size: 7602x10252
+    license: "Public domain"
+    date: "1913"
+    note: "Commerce Secretary William C. Redfield (his department oversaw the Steamboat Inspection Service) - check in factcheck whether he went to Chicago"
+  - scene: chicago
+    kind: photo
+    source: commons
+    title: "File:Hawthorne, Illinois Works of the Western Electric Company, 1925.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hawthorne,_Illinois_Works_of_the_Western_Electric_Company,_1925.jpg
+    size: 2698x994
+    license: "Public domain"
+    date: "1925"
+    note: "Chicago setting"
+  - scene: chicago
+    kind: photo
+    source: commons
+    title: "File:Clark Street bridge, by P. B. Greene.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Clark_Street_bridge,_by_P._B._Greene.jpg
+    size: 2737x1401
+    license: "Public domain"
+    date: "Coverage: "
+    note: "Chicago setting"
+  - scene: lifeboats
+    kind: photo
+    source: commons
+    title: "File:Robt. M. La Follette LCCN2003688670.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Robt._M._La_Follette_LCCN2003688670.jpg
+    size: 4571x5977
+    license: "Public domain"
+    note: "Senator Robert M. La Follette, sponsor of the Seamen s Act 1915"
+  - scene: lifeboats
+    kind: photo
+    source: commons
+    title: "File:Sen. La Follette LCCN2016821728.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Sen._La_Follette_LCCN2016821728.jpg
+    size: 4322x6005
+    license: "Public domain"
+    note: "Senator Robert M. La Follette, sponsor of the Seamen s Act 1915"
