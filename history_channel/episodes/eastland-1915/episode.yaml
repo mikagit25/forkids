@@ -94,6 +94,8 @@ scenes:
   - Michigan City Indiana 1910s
   - Chicago 1915 street
   images:
+  - file: curid:67396915
+    match: In 1915 the Western Electric
   - file: curid:37704076
     match: one of the biggest employers in Chicago
   - file: curid:149751634
@@ -106,6 +108,8 @@ scenes:
     match: across Lake Michigan at Michigan City
   - file: curid:149751678
     match: Members brought their families
+  - file: curid:67392487
+    match: and many brought their children
   - file: web:ia:1909-steamer-eastland-and-chicago-river-postcard
     image: https://archive.org/download/1909-steamer-eastland-and-chicago-river-postcard/1909 Steamer Eastland and Chicago
       River Postcard.jpg
@@ -115,6 +119,8 @@ scenes:
     title: Steamer Eastland and the Chicago River, postcard, 1909
     date: '1909'
     match: tied up on the south bank
+  - file: curid:67265865
+    match: between Clark and LaSalle Streets
   - file: curid:11163496
     match: right in the heart of the city
 - id: ship
@@ -227,6 +233,10 @@ scenes:
   - Eastland disaster crowd bridge
   - overturned steamer Eastland hull
   images:
+  - file: curid:67330257
+    match: At sixteen minutes past seven
+  - file: curid:24644095
+    match: she listed to port quite
   - file: curid:67864479
     match: she started over, slow at first
   - file: curid:131542780
@@ -239,10 +249,14 @@ scenes:
     - 0.6
     - 0.55
     title: '''Bird''s-eye view of charnel ship'', Chicago Sunday Tribune, 25 July 1915, page 7'
+  - file: curid:131576390
+    match: The Eastland lay on her
   - file: curid:24644094
     match: with half her hull above the water
   - file: curid:33473103
     match: slowly turned over on its side
+  - file: curid:99852761
+    match: in good weather
   - file: curid:24644096
     match: The people on the upper decks
 - id: rescue
@@ -263,10 +277,14 @@ scenes:
   - Chicago police 1915
   - Eastland divers 1915
   images:
+  - file: curid:67330302
+    match: Help came at once
   - file: curid:131545910
     match: Firemen climbed onto the side of the hull
   - file: curid:67864511
     match: Some people escaped through the portholes
+  - file: curid:67330267
+    match: drowned while saving passengers
   - file: curid:158833222
     match: A Western Electric nurse, Helen Repa
   - file: curid:131542717
@@ -343,8 +361,18 @@ scenes:
     match: In the days that followed
   - file: curid:131576245
     match: hundreds of funerals were held
+  - file: curid:131547119
+    match: The Western Electric Company gave
   - file: curid:131540602
     match: a public appeal raised
+  - file: curid:131576221
+    match: visiting every family that had
+  - file: curid:99852787
+    match: wrote that the steamer had
+  - file: curid:98513677
+    match: Within minutes it had become
+  - file: curid:98513698
+    match: then a reporter
 - id: blame
   chapter: IX. Who Was to Blame?
   narration: 'On the day of the disaster the captain, the chief engineer and both mates were arrested. Federal and county
@@ -370,6 +398,8 @@ scenes:
     title: '''Cause Is Mystery to Me, Said Captain of the Ill-Fated Eastland'', The Houston Post, 25 July 1915'
     date: '1915-07-25'
     match: On the day of the disaster the captain
+  - file: curid:131542767
+    match: the chief engineer and both
   - file: curid:131576053
     match: were arrested
     crop:
@@ -391,6 +421,8 @@ scenes:
     title: '''Ready to indict six men'', front page, Chicago Daily Tribune, 28 July 1915'
   - file: curid:67191676
     match: the defence was led by Clarence Darrow
+  - file: curid:131540156
+    match: The ship's builder testified that
 - id: wilmette
   chapter: X. The Ship That Came Back
   narration: 'On the fourteenth of August, after weeks of work, the Eastland was pumped out and pulled upright. She was sold
@@ -421,6 +453,10 @@ scenes:
   - Chicago River Clark Street today
   - Eastland memorial Bohemian National Cemetery
   images:
+  - file: curid:128464550
+    match: For decades the Eastland was
+  - file: curid:65542857
+    match: For decades the Eastland was
   - file: curid:131547063
     match: The Titanic had its legends
     crop:
@@ -429,8 +465,20 @@ scenes:
     - 0.5
     - 0.2
     title: '''Marine disasters of history and toll of human lives'', Chicago Sunday Tribune, 25 July 1915, page 12'
+  - file: curid:77224466
+    match: The Eastland had a few
   - file: curid:102533488
     match: In 1989 a historical marker
+  - file: curid:129215198
+    match: where the ship had turned
+  - file: curid:79747645
+    match: where the ship had turned
+  - file: curid:149681343
+    match: On the hundredth anniversary
+  - file: curid:38886010
+    match: a memorial in the shape
+  - file: curid:34040623
+    match: a memorial in the shape
   - file: curid:131545943
     match: the first known film of the rescue was discovered
     crop:
@@ -442,6 +490,8 @@ scenes:
       Tribune, 25 July 1915, page 9'
   - file: curid:38885997
     match: The river still runs between Clark and LaSalle
+  - file: curid:34040622
+    match: past the place where the
 - id: closing
   narration: If you want more stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic
     next.
