@@ -1,0 +1,47 @@
+# Chrome 13.12 - CHRISTMAS-TRUCE-1914 from TROVE (National Library of Australia). Australian papers Jan-Mar 1915 reprinted British illustrated-paper pictures and soldiers letters; published 1915 = public domain. Full-resolution crops stitched from the Trove page viewer (page scans ~4800x7000), so much sharper than US state-portal scans. Trove search Christmas truce 25.12.1914-31.03.1915 = 220 articles; more on request.
+items:
+  - scene: day
+    kind: newspaper_illustration
+    source: trove
+    file: inbox/other/trove-chronicle-adelaide-1915-02-27-p43-when-english-and-german-soldiers-fraternised-photo.jpg
+    size: 2335x2860
+    paper: The Chronicle (Adelaide, SA)
+    date: "1915-02-27"
+    page_url: https://trove.nla.gov.au/newspaper/article/95776131
+    note: "BEST PICTURE: WHEN ENGLISH AND GERMAN SOLDIERS FRATERNISED - British and German soldiers together in a German trench singing; caption: Major A. H. Buchanan-Dunlop of the 1st Leicesters was one of the moving spirits and sang carols of peace in a German trench; the Germans melodeon-player was the accompanist. Probably a reproduced illustration/composite from a British weekly - check provenance before calling it a photograph."
+  - scene: day
+    kind: newspaper_illustration
+    source: trove
+    file: inbox/other/trove-critic-adelaide-1915-02-24-p12-weihnachtszeit-christmas-truce-british-and-germans-fraternised.jpg
+    size: 2320x2620
+    paper: Critic (Adelaide, SA)
+    date: "1915-02-24"
+    page_url: https://trove.nla.gov.au/newspaper/article/212159461
+    note: "Drawing WEIHNACHTSZEIT, THE CHRISTMAS TRUCE - HOW THE BRITISH AND GERMANS FRATERNISED: German soldiers with a small Christmas tree and wreaths in the snow, a British soldier taking their photograph. Artist not named on the crop (likely a British illustrated weekly reprint)."
+  - scene: day
+    kind: newspaper_illustration
+    source: trove
+    file: inbox/other/trove-darling-downs-gazette-1915-02-27-p7-christmas-truce-enemies-fraternising-illustration.jpg
+    size: 1910x1890
+    paper: Darling Downs Gazette (Toowoomba, Qld)
+    date: "1915-02-27"
+    page_url: https://trove.nla.gov.au/newspaper/article/196952921
+    note: "Illustration THE CHRISTMAS TRUCE - ENEMIES FRATERNISING: soldiers of both sides meeting in the snow between the lines (newspaper halftone, contrasty)."
+  - scene: cold-open
+    kind: newspaper_illustration
+    source: trove
+    file: inbox/other/trove-critic-adelaide-1915-02-24-p12-winter-trench-scene-1914.jpg
+    size: 2015x2800
+    paper: Critic (Adelaide, SA)
+    date: "1915-02-24"
+    page_url: https://trove.nla.gov.au/newspaper/article/212159461
+    note: "Painting/illustration of a snowy front-line trench, soldiers cooking - winter 1914 atmosphere; caption not on crop (same page as the Weihnachtszeit drawing). Not necessarily British - use as generic winter trench."
+  - scene: end
+    kind: newspaper_illustration
+    source: trove
+    file: inbox/other/trove-critic-adelaide-1915-02-24-p12-what-of-1915-shelled-convent-nieuport-crucifix.jpg
+    size: 2075x2822
+    paper: Critic (Adelaide, SA)
+    date: "1915-02-24"
+    page_url: https://trove.nla.gov.au/newspaper/article/212159461
+    note: "Photo WHAT OF 1915? - A FORCIBLE COMMENTARY ON THE SEASON OF GOOD WILL WITH WHICH THE YEAR 1914 CLOSED: Convent of the Sisters of the Poor, Nieuport, wall demolished by a German shell, crucifix behind almost unharmed - war is war. Strong closing image."
