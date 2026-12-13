@@ -1,0 +1,20 @@
+# Chrome 13.12 - CHRISTMAS-TRUCE-1914 text columns from TROVE (Australia), 1915 = public domain. Sharp full-resolution scans.
+items:
+  - scene: football
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-examiner-launceston-1915-02-13-p10-football-with-the-germans-played-with-mangolds.jpg
+    size: 708x2539
+    paper: Examiner (Launceston, Tas.)
+    date: "1915-02-13"
+    page_url: https://trove.nla.gov.au/newspaper/article/50801633
+    note: "FOOTBALL WITH THE GERMANS - PLAYED WITH MANGOLDS - A CHRISTMAS DAY TRUCE: a father s letter - his son Maurice Hurndale, London Rifle Brigade, played football with the enemy on Christmas Day (ball = mangolds/beets); front trenches about four miles south of Ypres. Long column - use the top (headlines) for video; full text for the script."
+  - scene: news
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-geelong-advertiser-1915-01-04-p3-a-christmas-truce-foes-exchange-presents.jpg
+    size: 804x1792
+    paper: Geelong Advertiser (Vic.)
+    date: "1915-01-04"
+    page_url: https://trove.nla.gov.au/newspaper/article/120927619
+    note: "A CHRISTMAS TRUCE - FOES EXCHANGE PRESENTS: soldiers letters - men left trenches on Christmas Eve, exchanged wine, chocolate, puddings; Germans (mostly Saxons) shouted Englishmen, sing to us; carols While Shepherds Watched, Lead Kindly Light, Abide With Me; the English helped bury the German dead, a German captain read the service in German and English; Germans set up Christmas trees with candles; at midnight on the 25th a British officer fired a revolver = Time up. Covers news, hulse (Saxons), burial and end in one clipping."
