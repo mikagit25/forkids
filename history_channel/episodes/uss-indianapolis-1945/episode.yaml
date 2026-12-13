@@ -74,6 +74,7 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis (CA-35), 1932-1945, sunk in the Philippine Sea, 30 July 1945
     match: she sank in twelve minutes
+  - file: curid:38015792
 - id: ship
   chapter: I. The President's Ship
   narration: The Indianapolis was one of the so called treaty cruisers, built under the limits of the naval treaties of the
@@ -98,7 +99,9 @@ scenes:
     rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis at high speed on her trials, 1932
+    match: The Indianapolis was one of
   - file: curid:70781286
+    match: the daughter of a former
   - file: curid:695024
     match: commissioned in November 1932
   - file: web:navy:navy-nh-903-indianapolis-from-a-painting-no-8-by-lieutenant-arthu
@@ -170,18 +173,40 @@ scenes:
     rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis at Cold Bay, Alaska, October 1942
+    match: In February 1942
   - file: web:navy:navy-nh-94639-indianapolis-photo-nh-94639-mail-buoy-watch-aboard-us
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
     rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
     credit: U.S. Navy / Naval History and Heritage Command
     title: '''Mail buoy watch'' aboard USS Indianapolis in the Bering Sea'
+    match: south of Rabaul
   - file: web:navy:navy-19-n-47563-indianapolis-steaming-down-the-channel-off-the-mare-i
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
     rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis off Mare Island Navy Yard, 2 May 1943
+    match: and the last two by
+  - file: web:navy:navy-19-n-76906-indianapolis-off-the-mare-island-navy-yard-9-dec-1944
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis off Mare Island Navy Yard, 9 December 1944
+    match: Then she was sent north
+  - file: curid:428916
+    match: where the Japanese had landed
+  - file: curid:428873
+    match: she shelled the harbour of
+  - file: curid:8474483
+    match: On the night of the
+  - file: curid:17334971
+    match: she found a Japanese cargo
+  - file: curid:58524815
+    match: carrying troops and munitions
+  - file: curid:8474657
+    match: The Indianapolis opened fire
 - id: war
   chapter: III. Flagship of the Fifth Fleet
   narration: From the end of 1943 she fought across the central Pacific, at Tarawa, Kwajalein and the Palau Islands. In 1943
@@ -203,6 +228,7 @@ scenes:
   images:
   - file: curid:70704100
     title: Crew of USS Indianapolis under the 8-inch guns, July 1944 (80-G-287122)
+    match: From the end of 1943
   - file: curid:96590211
     match: commander of the Fifth Fleet
   - file: web:navy:navy-nh-53233-indianapolis-commander-fifth-fleet-with-his-staff-on-
@@ -244,6 +270,8 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis in a Pacific harbor, May-October 1944
     match: the Battle of the Philippine Sea
+  - file: curid:83807537
+    match: she was the first ship
   - file: web:navy:navy-nh-49705-indianapolis-photographed-on-board-uss-indianapolis-c
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -258,21 +286,10 @@ scenes:
     title: Anti-aircraft fire against kamikazes off Okinawa, May 1945 (USS New Mexico)
   - file: curid:32236621
     match: a Japanese fighter dived out of the morning twilight
-  - file: curid:38015792
-    match: The pilot released his bomb
   - file: curid:3593716
     match: The bomb went down through
-  - file: curid:56919614
-    match: Nine men were killed
   - file: curid:56922989
     match: The damaged cruiser steamed home
-  - file: web:navy:navy-19-n-76906-indianapolis-off-the-mare-island-navy-yard-9-dec-1944
-    image: https://www.history.navy.mil/our-collections/photography.html
-    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
-    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
-    credit: U.S. Navy / Naval History and Heritage Command
-    title: USS Indianapolis off Mare Island Navy Yard, 9 December 1944
-    match: to Mare Island in California for repairs
 - id: secret
   chapter: IV. The Secret Cargo
   narration: 'She was still in the yard in July 1945 when she was given a top secret mission. A crate and a heavy canister
@@ -299,12 +316,18 @@ scenes:
     match: She was still in the yard in July 1945
   - file: curid:70724958
     match: A crate and a heavy
+  - file: curid:70724964
+    match: The crate held the parts
   - file: curid:70724962
     match: the one that would be
   - file: curid:70724963
     match: held its enriched uranium
   - file: curid:70724965
     match: travelling incognito
+  - file: curid:70724967
+    match: whose job was to watch
+  - file: curid:70724971
+    match: The captain was Charles McVay
   - file: curid:251037
     match: who had commanded the ship
   - file: web:navy:navy-19-n-86914-indianapolis-astern-mare-island-10-july-1945
@@ -349,8 +372,12 @@ scenes:
     match: and the cargo was lifted
   - file: curid:256858
     match: on the morning of the
+  - file: curid:70724972
+    match: the bomb built from it
   - file: curid:70724969
     match: But by then the Indianapolis
+  - file: curid:70724974
+    match: From Tinian she sailed to
   - file: web:navy:navy-80-g-336932-indianapolis-crew-in-well-deck-1945
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -362,6 +389,10 @@ scenes:
     match: in the Philippines
   - file: curid:30819369
     match: and no equipment to listen
+  - file: curid:70724979
+    match: the head of the Manhattan
+  - file: curid:70724983
+    match: so designed that a single
 - id: torpedo
   chapter: VI. Twelve Minutes
   narration: Just after midnight on the thirtieth of July, the Japanese submarine I-58, commanded by Mochitsura Hashimoto,
@@ -427,10 +458,24 @@ scenes:
   images:
   - file: curid:202398149
     match: Why did nobody come
+  - file: curid:102576752
+    match: The Navy assumed that big
   - file: curid:141918227
     match: When the Indianapolis did not
+  - file: curid:103958347
+    match: she was simply taken off
+  - file: curid:103381068
+    match: The operations officer at Tacloban
+  - file: curid:34156174
+    match: knew at once that she
+  - file: curid:103381164
+    match: It was common for ships
   - file: curid:1183412
     match: Distress messages were probably sent
+  - file: curid:65866011
+    match: Records released many years later
+  - file: curid:91278952
+    match: 'and none acted: one commander'
   - file: curid:50339358
     match: another had ordered his men
 - id: rescue
@@ -454,8 +499,24 @@ scenes:
   images:
   - file: curid:88724587
     match: At twenty five past eleven
+  - file: curid:96924750
+    match: a Navy bomber on a
+  - file: curid:84023866
+    match: piloted by Lieutenant Wilbur Gwinn
+  - file: curid:109107262
+    match: He dropped a raft and
+  - file: curid:1429596
+    match: Lieutenant Richard Atteberry
+  - file: curid:97061888
+    match: A Catalina flying boat came
   - file: curid:80563109
     match: Marks broke standing orders against
+  - file: curid:5000508
+    match: He took fifty six men
+  - file: curid:45286474
+    match: After the rescue it was
+  - file: curid:38062523
+    match: so that the men in
   - file: curid:96623091
     match: Of about nine hundred men
   - file: web:navy:navy-80-g-490322-indianapolis-survivors-en-route-to-hospital-aug-1945
@@ -465,7 +526,6 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis survivors on the way to hospital, Peleliu, August 1945
     match: three hundred and sixteen were alive
-  - file: curid:96924750
 - id: blame
   chapter: X. The Captain
   narration: 'In November 1945, Captain McVay was court martialled, for failing to zigzag. He was the only captain of the
@@ -481,8 +541,18 @@ scenes:
   images:
   - file: curid:193167751
     match: In November 1945
+  - file: curid:73965739
+    match: for failing to zigzag
+  - file: curid:110031664
+    match: The Navy even called Commander
+  - file: curid:2674996
+    match: the man who had sunk
   - file: curid:56934574
     match: McVay was convicted
+  - file: curid:70791411
+    match: But some families blamed him
+  - file: curid:1351857
+    match: and some of them wrote
 - id: cleared
   chapter: XI. A School Project
   narration: The survivors never blamed their captain. Half a century later, in 1996, a sixth grade schoolboy, Hunter Scott,
@@ -499,10 +569,20 @@ scenes:
   images:
   - file: curid:10328595
     match: The survivors never blamed their
+  - file: curid:991237
+    match: Half a century later
+  - file: curid:59838676
+    match: a sixth grade schoolboy
   - file: curid:10328599
     match: He interviewed survivors and collected
+  - file: curid:8210241
+    match: commander of a new nuclear
+  - file: curid:114584628
+    match: and his analysis showed that
   - file: curid:16215460
     match: the man who had sunk
+  - file: curid:8210245
+    match: In October 2000
 - id: hashimoto
   chapter: XII. The Man Who Sank Her
   narration: 'And what of the man who sank her? Mochitsura Hashimoto was born in Kyoto in 1909, the son of a Shinto priest.
@@ -523,8 +603,28 @@ scenes:
   images:
   - file: curid:141873075
     match: And what of the man
+  - file: curid:404563
+    match: Mochitsura Hashimoto was born in
+  - file: curid:223876
+    match: He had been aboard a
+  - file: curid:148354090
+    match: which also carried kaiten
+  - file: curid:1136397
+    match: He did not use them
+  - file: curid:28089666
+    match: he was treated more like
   - file: curid:200541138
     match: with an introduction by the
+  - file: curid:28089667
+    match: After the war he commanded
+  - file: curid:141873076
+    match: a Shinto priest at a
+  - file: curid:21335326
+    match: One of the survivors
+  - file: curid:16009818
+    match: In 1999 Hashimoto wrote to
+  - file: curid:1587146
+    match: that zigzagging would have made
 - id: wreck
   chapter: XIII. Found at Last
   narration: 'For seventy two years nobody knew exactly where the Indianapolis lay. An expedition in 2001 took four survivors
@@ -544,13 +644,28 @@ scenes:
   images:
   - file: curid:64589009
     match: For seventy two years nobody
+  - file: curid:194138011
+    match: An expedition in 2001 took
+  - file: curid:147463649
+    match: found only scraps of metal
+  - file: curid:114397166
+    match: On the nineteenth of August
   - file: curid:64588961
     match: the research ship Petrel
   - file: curid:15043271
     match: in the Philippine Sea
+  - file: curid:114859279
+    match: lies a mile and a
+  - file: curid:21346302
+    match: Since 1960 the survivors had
   - file: curid:16215432
     match: fourteen of them came to
+  - file: curid:114397165
+    match: where sailors learn to stay
+  - file: curid:114397168
+    match: dedicated in 1995
 - id: closing
   narration: If you want more true stories from the archives, subscribe to Archive Tales.
   candidates: []
-  images: []
+  images:
+  - file: curid:56919614
