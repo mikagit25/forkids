@@ -60,7 +60,27 @@ scenes:
     stopped selling oil to Japan altogether. Without oil, Japan''s war machine would grind to a halt within months. Its leaders
     decided to seize the oil of the Dutch East Indies by force, and to knock out the one fleet that could stop them. As one
     Japanese phrase put it, they would strike before the oil gauge ran empty.'
-  images: []
+  images:
+  - file: curid:115099545
+    match: The road to Pearl Harbor
+  - file: curid:161578068
+    match: Japan had invaded Manchuria in
+  - file: curid:161964064
+    match: It had almost no oil
+  - file: curid:17841716
+    match: As Japan's war in China
+  - file: curid:53677140
+    match: no machine tools
+  - file: curid:190078153
+    match: In 1940 President Roosevelt moved
+  - file: curid:177652116
+    match: to warn Japan off
+  - file: curid:140214099
+    match: the United States stopped selling
+  - file: curid:142419083
+    match: Its leaders decided to seize
+  - file: curid:27985739
+    match: As one Japanese phrase put
 - id: plan
   chapter: II. Yamamoto's Gamble
   narration: The plan belonged to Admiral Isoroku Yamamoto, commander of Japan's Combined Fleet. He had studied at Harvard
@@ -71,36 +91,42 @@ scenes:
     and a rudder extension, to run in the shallow water. Pilots trained for months. A spy in the Japanese consulate in Honolulu,
     Takeo Yoshikawa, reported which ships lay where.
   images:
-  - file: curid:148299455
+  - file: curid:473785
     match: The plan belonged to Admiral
-  - file: curid:167828197
+  - file: curid:140750493
     match: commander of Japan's Combined Fleet
-  - file: curid:16878361
+  - file: curid:143464886
     match: He had studied at Harvard
-  - file: curid:15299774
+  - file: curid:91337503
     match: and he had opposed a
-  - file: curid:15363606
+  - file: curid:152112292
     match: He did not want a
-  - file: curid:53305
+  - file: curid:167828197
+    match: He did not want a
+  - file: curid:16878361
     match: and he believed only a
-  - file: curid:16370176
+  - file: curid:15299774
     match: He had to threaten to
-  - file: curid:2118481
-    match: His planners studied the British
-  - file: curid:10955438
+  - file: curid:53305
     match: where torpedo planes had sunk
-  - file: curid:10964200
+  - file: curid:16370176
+    match: where torpedo planes had sunk
+  - file: curid:2118481
     match: Pearl Harbor was shallow
-  - file: curid:10964222
+  - file: curid:10955438
     match: so the Japanese adapted their
-  - file: curid:10964292
+  - file: curid:10964200
     match: to run in the shallow
-  - file: curid:10964268
+  - file: curid:10964222
     match: Pilots trained for months
-  - file: curid:10955390
+  - file: curid:10964292
+    match: Pilots trained for months
+  - file: curid:10964268
     match: A spy in the Japanese
-  - file: curid:10947108
+  - file: curid:10955390
     match: Takeo Yoshikawa
+  - file: curid:10947108
+    match: reported which ships lay where
 - id: talks
   chapter: III. The Last Offer
   narration: 'All through 1941, diplomats talked in Washington. Japan offered to pull back from southern Indochina if the
@@ -112,15 +138,19 @@ scenes:
   - file: curid:10582840
     match: All through 1941
   - file: curid:6004599
-    match: Japan offered to pull back
+    match: diplomats talked in Washington
+  - file: curid:161815593
+    match: On the twenty sixth of
   - file: curid:10901343
-    match: the American Secretary of State
+    match: answered with a note demanding
   - file: curid:16455693
     match: on the other side of
   - file: curid:286891
-    match: two battleships
+    match: a Japanese fleet sailed from
   - file: curid:1136397
-    match: eleven destroyers and eight tankers
+    match: three cruisers
+  - file: curid:158420286
+    match: On the first of December
 - id: midget
   chapter: IV. The First Shots
   narration: 'Before dawn on the seventh of December, five Japanese submarines off Oahu released five midget submarines, each
@@ -132,8 +162,18 @@ scenes:
   images:
   - file: curid:70709568
     match: Before dawn on the seventh
+  - file: curid:3981165
+    match: each with two men and
+  - file: curid:69600357
+    match: At a quarter to four
   - file: curid:25853185
-    match: the Ward sank a midget
+    match: At six thirty seven
+  - file: curid:2697619
+    match: more than an hour before
+  - file: curid:56376194
+    match: One midget submarine ran aground
+  - file: curid:404563
+    match: Ensign Kazuo Sakamaki
 - id: radar
   chapter: V. The Echo on the Screen
   narration: At Opana Point, on the northern tip of Oahu, the Army had a new mobile radar set. It was still in training, and
@@ -143,8 +183,19 @@ scenes:
     in from California that morning, from almost the same direction. The privates had never seen such a large formation, but
     they did not say how large it was.
   images:
-  - file: curid:9437171
-    match: At Opana Point
+  - file: curid:67954566
+    match: the Army had a new
+  - file: curid:1151367
+    match: and on that Sunday morning
+  - file: curid:1151212
+    match: Shortly after seven they saw
+  - file: curid:1151410
+    match: They phoned the information centre
+  - file: curid:1151541
+    match: was new to the job
+  - file: curid:1151522
+    match: from almost the same direction
+  - file: curid:1151475
 - id: message
   chapter: VI. The Fourteen Part Message
   narration: 'In Washington, the Japanese embassy was decoding a long message from Tokyo, in fourteen parts. It ordered the
@@ -154,7 +205,27 @@ scenes:
     own typists were so slow that the ambassadors only delivered the message more than an hour after the bombs had fallen.
     Even then, it did not declare war. In 1999 a Japanese professor, Takeo Iguchi, found a war diary entry from that day which
     read: our deceptive diplomacy is steadily proceeding toward success.'
-  images: []
+  images:
+  - file: curid:96663042
+    match: In Washington
+  - file: curid:67008179
+    match: In Washington
+  - file: curid:113974591
+    match: the Japanese embassy was decoding
+  - file: curid:113970590
+    match: It ordered the ambassadors to
+  - file: curid:6998186
+    match: Washington time
+  - file: curid:161835619
+    match: American codebreakers had already read
+  - file: curid:45165925
+    match: The odd timing alarmed some
+  - file: curid:191755570
+    match: but because of communication problems
+  - file: curid:114305547
+    match: The embassy's own typists were
+  - file: curid:96302527
+    match: In 1999 a Japanese professor
 - id: wave1
   chapter: VII. This Is Not Drill
   narration: 'From the carriers north of Oahu, the first wave took off: one hundred and eighty three planes led by Commander
@@ -186,6 +257,8 @@ scenes:
     match: sailors were sitting down to
   - file: curid:51108358
     match: Within minutes the radio message
+  - file: curid:102130524
+    match: Air raid Pearl Harbor
 - id: row
   chapter: VIII. Battleship Row
   narration: The Arizona was hit by four armour piercing bombs. One went down into her forward magazine, and the battleship
@@ -197,8 +270,6 @@ scenes:
     a machine gun he had never been trained to fire. He became the first Black American to receive the Navy Cross. The California
     was sunk at her moorings, and burning oil spread across the water.
   images:
-  - file: curid:157393357
-    match: The Arizona was hit by
   - file: curid:17408534
     match: One went down into her
   - file: curid:1147053
@@ -242,42 +313,36 @@ scenes:
     dock, the destroyers Cassin and Downes burned. The destroyer Shaw was badly damaged when bombs penetrated her forward
     magazine, and blew up in a huge explosion.
   images:
-  - file: curid:17408679
-    match: Only one battleship got under
-  - file: curid:17408710
-    match: damaged by a torpedo
-  - file: curid:17408692
-    match: and with her captain ashore
   - file: curid:17104055
-    match: Lieutenant Commander Thomas took her
+    match: and with her captain ashore
   - file: curid:17104042
-    match: heading for the open sea
+    match: and with her captain ashore
   - file: curid:17104036
-    match: The Japanese bombers of the
+    match: Lieutenant Commander Thomas took her
   - file: curid:17104011
-    match: hoping to sink her in
+    match: heading for the open sea
   - file: curid:33041143
-    match: Hit again and again
+    match: heading for the open sea
   - file: curid:17104053
-    match: she was deliberately run aground
+    match: The Japanese bombers of the
   - file: curid:17104051
-    match: in a dry dock
+    match: hoping to sink her in
   - file: curid:17104030
-    match: the destroyers Cassin and Downes
+    match: hoping to sink her in
   - file: curid:17104023
-    match: The destroyer Shaw was badly
+    match: Hit again and again
   - file: curid:1140726
-    match: and blew up in a
+    match: she was deliberately run aground
   - file: curid:148218748
-    match: and blew up in a
+    match: she was deliberately run aground
   - file: curid:16567472
-    match: and blew up in a
+    match: in a dry dock
   - file: curid:37002649
-    match: and blew up in a
+    match: the destroyers Cassin and Downes
   - file: curid:33070416
-    match: and blew up in a
+    match: the destroyers Cassin and Downes
   - file: curid:33168000
-    match: and blew up in a
+    match: The destroyer Shaw was badly
   - file: curid:112096350
     match: and blew up in a
 - id: airfields
@@ -311,12 +376,8 @@ scenes:
     match: among them two young lieutenants
   - file: curid:70709310
     match: George Welch and Kenneth Taylor
-  - file: curid:70781972
-    match: Firemen from Honolulu raced to
   - file: curid:16372926
     match: the only civilian firefighters ever
-  - file: curid:10328560
-    match: Sixty eight civilians died across
 - id: ninety
   chapter: XI. Ninety Minutes
   narration: 'Then came the second wave, a hundred and seventy one planes. Ninety minutes after it began, the attack was over.
@@ -325,47 +386,35 @@ scenes:
     But the attack had missed what mattered most. The three American aircraft carriers were not in the harbour: the Enterprise,
     the Lexington and the Saratoga were all at sea or on the American coast.'
   images:
-  - file: curid:42680323
-    match: Then came the second wave
   - file: curid:16370439
     match: Then came the second wave
   - file: curid:17104047
-    match: Then came the second wave
-  - file: curid:17104020
-    match: Then came the second wave
-  - file: curid:42680317
-    match: Then came the second wave
-  - file: curid:16566683
-    match: Then came the second wave
-  - file: curid:17104034
-    match: Then came the second wave
-  - file: curid:148299406
-    match: Then came the second wave
-  - file: curid:70709586
-    match: Then came the second wave
-  - file: curid:143039383
     match: a hundred and seventy one
-  - file: curid:16572047
+  - file: curid:17104020
     match: Ninety minutes after it began
-  - file: curid:142401938
+  - file: curid:42680317
+    match: Ninety minutes after it began
+  - file: curid:16566683
     match: the attack was over
-  - file: curid:7520453
-    match: the attack was over
-  - file: curid:286903
+  - file: curid:17104034
     match: Two thousand four hundred and
-  - file: curid:15607746
+  - file: curid:148299406
+    match: Two thousand four hundred and
+  - file: curid:70709586
     match: Eighteen ships had been sunk
-  - file: curid:102130524
+  - file: curid:16572047
     match: among them five battleships
+  - file: curid:7520453
+    match: among them five battleships
+  - file: curid:286903
+    match: The Japanese lost twenty nine
+  - file: curid:148299455
+    match: The Japanese lost twenty nine
+  - file: curid:15363606
+    match: The Japanese lost twenty nine
   - file: curid:8251350
-    match: The Japanese lost twenty nine
-  - file: curid:96302527
-    match: The Japanese lost twenty nine
-  - file: curid:17222254
     match: But the attack had missed
   - file: curid:17222273
-    match: The three American aircraft carriers
-  - file: curid:9937331
     match: the Lexington and the Saratoga
 - id: third
   chapter: XII. The Third Wave That Never Came
@@ -379,13 +428,19 @@ scenes:
   - file: curid:145956350
     match: On the Japanese carriers
   - file: curid:16370287
-    match: against the shipyards
+    match: some officers wanted a third
   - file: curid:854899
-    match: Chuichi Nagumo
+    match: the dry docks and the
   - file: curid:6967295
-    match: He turned for home
+    match: The admiral in command
   - file: curid:70709012
-    match: A Japanese admiral
+    match: The American guns had found
+  - file: curid:9937331
+    match: Admiral Nimitz later said that
+  - file: curid:142401938
+    match: Yamamoto himself came to regret
+  - file: curid:15607746
+    match: 'summed it up: we won'
 - id: infamy
   chapter: XIII. A Date Which Will Live in Infamy
   narration: 'In America, the news broke in the early afternoon. Radio programmes were interrupted. Three professional football
@@ -396,48 +451,42 @@ scenes:
     a Japanese attack on America, and Britain declared war on Japan nine hours before the United States did. Within months,
     more than a hundred thousand Japanese Americans on the West Coast were forced from their homes into camps.'
   images:
+  - file: curid:148267976
+    match: In America
   - file: curid:28518594
     match: the news broke in the
   - file: curid:16278697
-    match: Radio programmes were interrupted
-  - file: curid:148267976
-    match: Three professional football games were
+    match: the news broke in the
   - file: curid:16928228
-    match: in Washington
+    match: Radio programmes were interrupted
   - file: curid:65455324
-    match: officials and officers kept being
-  - file: curid:16894947
-    match: The next day President Roosevelt
+    match: Three professional football games were
   - file: curid:16926262
-    match: a date which will live
+    match: in Washington
   - file: curid:155539673
-    match: a date which will live
+    match: officials and officers kept being
   - file: curid:17215085
-    match: a date which will live
+    match: officials and officers kept being
   - file: curid:17207668
-    match: a date which will live
+    match: The next day President Roosevelt
   - file: curid:16940808
     match: a date which will live
   - file: curid:17220700
-    match: a date which will live
-  - file: curid:16941553
-    match: a date which will live
-  - file: curid:17207656
-    match: a date which will live
-  - file: curid:30368381
-    match: a date which will live
-  - file: curid:16895207
     match: Less than an hour later
-  - file: curid:16926643
+  - file: curid:16941553
+    match: Less than an hour later
+  - file: curid:17207656
     match: On the eleventh of December
-  - file: curid:2574979
+  - file: curid:30368381
     match: Germany and Italy declared war
-  - file: curid:16926555
+  - file: curid:16895207
+    match: Germany and Italy declared war
+  - file: curid:16926643
     match: Winston Churchill had promised to
-  - file: curid:167828664
+  - file: curid:2574979
     match: and Britain declared war on
-  - file: curid:88523609
-    match: Within months
+  - file: curid:16926555
+    match: and Britain declared war on
 - id: knew
   chapter: XIV. Did Roosevelt Know?
   narration: 'Ever since, some writers have claimed that President Roosevelt knew the attack was coming, and let it happen
@@ -449,9 +498,14 @@ scenes:
     a message that arrived too late, and the belief that Japan would never dare.'
   images:
   - file: curid:80775287
-    match: some writers have claimed that
-  - file: curid:22411503
-    match: and let it happen to
+  - file: curid:25264675
+  - file: curid:92856066
+  - file: curid:150597741
+  - file: curid:42680323
+  - file: curid:67639187
+  - file: curid:200862619
+  - file: curid:70705421
+  - file: curid:148267890
 - id: salvage
   chapter: XV. Raising the Fleet
   narration: After the attack, Navy divers and shipyard workers spent some twenty thousand hours underwater. Within six months
@@ -463,34 +517,133 @@ scenes:
   - file: curid:70709790
     match: After the attack
   - file: curid:17408473
-    match: Navy divers and shipyard workers
+    match: After the attack
   - file: curid:148218634
-    match: Within six months five battleships
+    match: Navy divers and shipyard workers
   - file: curid:17408547
-    match: Within six months five battleships
-  - file: curid:16568171
     match: Within six months five battleships
   - file: curid:66436871
     match: Of the twenty one ships
   - file: curid:112096349
     match: all but three returned to
   - file: curid:112095936
-    match: all but three returned to
-  - file: curid:17408668
-    match: all but three returned to
-  - file: curid:66436859
     match: In October 1944
+  - file: curid:17408668
+    match: In October 1944
+  - file: curid:66436859
+    match: at the Battle of Surigao
   - file: curid:66436821
     match: battleships raised from the mud
-  - file: curid:148337877
-    match: She still lies where she
   - file: curid:17408537
-    match: and a memorial to all
+    match: The Arizona was never raised
   - file: curid:70709818
-    match: and a memorial to all
+    match: She still lies where she
   - file: curid:70709810
     match: and a memorial to all
 - id: closing
   chapter: ''
   narration: If you want more true stories from the archives, subscribe to Archive Tales.
-  images: []
+  images:
+  - file: curid:143039383
+summary: 'The full story of the Japanese attack on Pearl Harbor on 7 December 1941: the oil embargo that set the clock ticking,
+  Admiral Yamamoto''s gamble, the midget submarine sunk an hour before the bombs, the radar echo that was explained away,
+  and the fourteen-part message that arrived too late. Ninety minutes on Battleship Row, the Arizona, the Oklahoma, the Nevada''s
+  run for the sea, Doris Miller at the machine gun, the third wave that never came, and the question that has never gone away:
+  did Roosevelt know? Told with US Navy and National Archives photographs, captured Japanese photographs and wartime posters.'
+localizations:
+  es:
+    title: 'Pearl Harbor: lo que realmente ocurrió el 7 de diciembre de 1941'
+    subtitle: 'El eco del radar, el mensaje que llegó tarde, los noventa minutos y la pregunta que nunca desapareció: ¿lo
+      sabía alguien?'
+    summary: 'La historia completa del ataque japonés a Pearl Harbor: el embargo de petróleo, la apuesta de Yamamoto, el minisubmarino
+      hundido una hora antes de las bombas, el eco del radar ignorado, el mensaje en catorce partes, noventa minutos en la
+      fila de acorazados, Doris Miller, la tercera oleada que nunca llegó y la pregunta: ¿lo sabía Roosevelt?'
+    chapters:
+    - Oahu, 7 de diciembre de 1941
+    - I. Antes de que se acabara el petróleo
+    - II. La apuesta de Yamamoto
+    - III. La última oferta
+    - IV. Los primeros disparos
+    - V. El eco en la pantalla
+    - VI. El mensaje en catorce partes
+    - VII. Esto no es un simulacro
+    - VIII. La fila de acorazados
+    - IX. La huida del Nevada
+    - X. Los aeródromos
+    - XI. Noventa minutos
+    - XII. La tercera oleada que nunca llegó
+    - XIII. Una fecha que vivirá en la infamia
+    - XIV. ¿Lo sabía Roosevelt?
+    - XV. Reflotar la flota
+  pt:
+    title: 'Pearl Harbor: o que realmente aconteceu em 7 de dezembro de 1941'
+    subtitle: 'O eco no radar, a mensagem atrasada, os noventa minutos e a pergunta que nunca desapareceu: alguém sabia?'
+    summary: 'A história completa do ataque japonês a Pearl Harbor: o embargo de petróleo, a aposta de Yamamoto, o minissubmarino
+      afundado uma hora antes das bombas, o eco de radar ignorado, a mensagem em catorze partes, noventa minutos na fila dos
+      encouraçados, Doris Miller, a terceira onda que nunca veio e a pergunta: Roosevelt sabia?'
+    chapters:
+    - Oahu, 7 de dezembro de 1941
+    - I. Antes que o petróleo acabasse
+    - II. A aposta de Yamamoto
+    - III. A última oferta
+    - IV. Os primeiros tiros
+    - V. O eco na tela
+    - VI. A mensagem em catorze partes
+    - VII. Isto não é um exercício
+    - VIII. A fila dos encouraçados
+    - IX. A fuga do Nevada
+    - X. Os aeródromos
+    - XI. Noventa minutos
+    - XII. A terceira onda que nunca veio
+    - XIII. Uma data que viverá na infâmia
+    - XIV. Roosevelt sabia?
+    - XV. Reerguendo a frota
+  fr:
+    title: 'Pearl Harbor : ce qui s''est vraiment passé le 7 décembre 1941'
+    subtitle: 'L''écho radar, le message arrivé trop tard, les quatre-vingt-dix minutes et la question qui ne s''est jamais
+      éteinte : quelqu''un savait-il ?'
+    summary: 'L''histoire complète de l''attaque japonaise sur Pearl Harbor : l''embargo pétrolier, le pari de Yamamoto, le
+      sous-marin de poche coulé une heure avant les bombes, l''écho radar ignoré, le message en quatorze parties, quatre-vingt-dix
+      minutes sur la rangée des cuirassés, Doris Miller, la troisième vague qui ne vint jamais et la question : Roosevelt
+      savait-il ?'
+    chapters:
+    - Oahu, 7 décembre 1941
+    - I. Avant la panne de pétrole
+    - II. Le pari de Yamamoto
+    - III. La dernière offre
+    - IV. Les premiers tirs
+    - V. L'écho sur l'écran
+    - VI. Le message en quatorze parties
+    - VII. Ceci n'est pas un exercice
+    - VIII. La rangée des cuirassés
+    - IX. La fuite du Nevada
+    - X. Les aérodromes
+    - XI. Quatre-vingt-dix minutes
+    - XII. La troisième vague qui ne vint jamais
+    - XIII. Une date qui restera marquée d'infamie
+    - XIV. Roosevelt savait-il ?
+    - XV. Renflouer la flotte
+  de:
+    title: 'Pearl Harbor: Was am 7. Dezember 1941 wirklich geschah'
+    subtitle: 'Das Radarecho, die verspätete Nachricht, die neunzig Minuten und die Frage, die nie verschwand: Wusste jemand
+      Bescheid?'
+    summary: 'Die ganze Geschichte des japanischen Angriffs auf Pearl Harbor: das Ölembargo, Yamamotos Wette, das Kleinst-U-Boot,
+      das eine Stunde vor den Bomben versenkt wurde, das ignorierte Radarecho, die Nachricht in vierzehn Teilen, neunzig Minuten
+      an der Schlachtschiffreihe, Doris Miller, die dritte Welle, die nie kam, und die Frage: Wusste Roosevelt Bescheid?'
+    chapters:
+    - Oahu, 7. Dezember 1941
+    - I. Bevor das Öl ausging
+    - II. Yamamotos Wette
+    - III. Das letzte Angebot
+    - IV. Die ersten Schüsse
+    - V. Das Echo auf dem Schirm
+    - VI. Die Nachricht in vierzehn Teilen
+    - VII. Dies ist keine Übung
+    - VIII. Die Schlachtschiffreihe
+    - IX. Die Flucht der Nevada
+    - X. Die Flugplätze
+    - XI. Neunzig Minuten
+    - XII. Die dritte Welle, die nie kam
+    - XIII. Ein Tag, der in Schande fortleben wird
+    - XIV. Wusste Roosevelt Bescheid?
+    - XV. Die Flotte wird gehoben
