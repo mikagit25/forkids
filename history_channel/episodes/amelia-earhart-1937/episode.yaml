@@ -1,0 +1,195 @@
+title: 'Amelia Earhart: What Really Happened on Her Last Flight'
+intro_chapter: Howland Island, 2 July 1937
+subtitle: The last radio calls, the costliest search in American history, and the theories that never went away
+slug: amelia-earhart-1937
+language: en
+era:
+- 1897
+- 1940
+visual_context: Amelia Earhart 1920s 1930s aviator Lockheed Electra Vega Friendship 1928
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 193772
+  mood: somber
+thumbnail:
+  scene: electra
+  big: AMELIA EARHART
+  small: '1937'
+tags:
+- Amelia Earhart
+- Amelia Earhart disappearance
+- what happened to Amelia Earhart
+- Fred Noonan
+- Howland Island
+- Lockheed Electra
+- Itasca
+- Nikumaroro
+- aviation history
+- women in aviation
+- '1937'
+- mystery
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: Amelia Earhart; Fred Noonan; Lockheed Model 10 Electra; Nikumaroro (texts in research/amelia-earhart-1937/,
+  not in git)'
+scenes:
+- id: cold-open
+  chapter: ''
+  narration: On the morning of the second of July 1937, a coast guard ship waited beside a tiny island in the middle of the
+    Pacific. Its radio operators could hear a woman's voice, loud and clear. She believed she was right above them, but she
+    could not see the ship, and her fuel was running out. She was the most famous woman pilot in the world, nearly at the
+    end of a flight around the globe. Within the hour, the voice stopped. Amelia Earhart was never seen again. What really
+    happened that morning?
+  images: []
+- id: kansas
+  chapter: I. It's Just Like Flying
+  narration: 'Amelia Mary Earhart was born on the twenty fourth of July 1897, in Atchison, Kansas, in the house of her grandfather,
+    a former judge. Her mother did not believe in raising nice little girls. Amelia and her younger sister climbed trees,
+    hunted rats with a rifle, and kept a collection of moths and toads. When she was seven, with the help of an uncle, she
+    built a ramp like a roller coaster and fixed it to the roof of the tool shed. She came down in a wooden box, with a bruised
+    lip and a torn dress, and said: Oh, Pidge, it''s just like flying. When she saw her first real aeroplane, at the Iowa
+    State Fair at the age of ten, she was not impressed. It was, she said, a thing of rusty wire and wood, and not at all
+    interesting. Her father drank, and lost his job, and the family moved from town to town. In her high school yearbook in
+    Chicago, the caption under her name read: the girl in brown who walks alone. She kept a scrapbook of newspaper stories
+    about women who had succeeded in men''s professions.'
+  images: []
+- id: toronto
+  chapter: II. The Red Aeroplane
+  narration: At Christmas in 1917, visiting her sister in Toronto, she saw wounded soldiers coming home from the war. She
+    trained as a nurse's aide with the Red Cross, and worked at a military hospital, where she listened to the stories of
+    the pilots. In 1918 the influenza pandemic reached Toronto, and she caught pneumonia. A sinus infection left her with
+    headaches for the rest of her life. At an air show in Toronto, a war pilot dived his little red plane at her and a friend
+    to make them run. She stood her ground. I believe, she said later, that little red aeroplane said something to me as it
+    swished by.
+  images: []
+- id: lessons
+  chapter: III. I Knew I Had to Fly
+  narration: On the twenty eighth of December 1920, in Long Beach, California, her father took her to an air meet. The next
+    day she paid ten dollars for a ten minute flight with a pilot named Frank Hawks. By the time I had got two or three hundred
+    feet off the ground, she said, I knew I had to fly. She worked as a photographer, a truck driver and a stenographer to
+    pay for lessons, and on the third of January 1921 she had her first, with one of the few women instructors in the country,
+    Neta Snook. She cut her hair short, and slept in her new leather flying coat to make it look old. Six months later she
+    bought a second hand yellow biplane and called it The Canary. In October 1922 she flew it to fourteen thousand feet, a
+    world record for women. In May 1923 she became only the sixteenth woman in the United States to receive a pilot's licence.
+  images: []
+- id: boston
+  chapter: IV. The Girl in Denison House
+  narration: 'Money ran out. A bad investment swallowed her inheritance, and she sold her planes. After her parents divorced,
+    she drove her mother across the continent in a yellow sports car she called the Yellow Peril, and settled near Boston.
+    She worked as a teacher, and then as a social worker at Denison House, a settlement house for immigrant families, and
+    in her spare time she flew, wrote newspaper columns about flying, and helped run a small airport. In April 1928 the telephone
+    rang at Denison House. A man named Hilton Railey asked her a question: How would you like to be the first woman to cross
+    the Atlantic?'
+  images: []
+- id: friendship
+  chapter: V. Just Baggage
+  narration: After Charles Lindbergh's flight in 1927, a rich American woman living in London, Amy Guest, wanted a woman to
+    be the first to fly the Atlantic. She bought a seaplane, named it Friendship, and when her family would not let her go
+    herself, she looked for the right sort of girl. The publisher George Putnam found Amelia. On the seventeenth of June 1928
+    the Friendship took off from Newfoundland, with Wilmer Stultz flying and Louis Gordon as mechanic. Earhart had no training
+    for flying in cloud, so she kept the log. The radio failed. After nearly twenty one hours they came down in an estuary
+    in South Wales, at Burry Port, and at first nobody came out to meet them. Amelia became world famous overnight. But she
+    knew the truth. Bill did all the flying, she said. I was just baggage, like a sack of potatoes. Maybe some day I'll try
+    it alone.
+  images: []
+- id: lindy
+  chapter: VI. Lady Lindy
+  narration: 'The newspapers called her Lady Lindy, because she looked like Lindbergh. New York gave the crew a ticker tape
+    parade, and President Coolidge received them at the White House. George Putnam made her a star: lecture tours, a book,
+    columns in Cosmopolitan, her own line of clothes and luggage. In 1929 she flew in the first women''s air race across America,
+    and helped found the Ninety Nines, an organisation of women pilots, and became its first president. In February 1931 she
+    married Putnam, after he had proposed six times. On their wedding day she handed him a letter: she would not hold him
+    to any medieval code of faithfulness, and she might need, now and then, to be by herself, for she could not endure at
+    all times the confinement of even an attractive cage. She kept her own name.'
+  images: []
+- id: solo
+  chapter: VII. From America
+  narration: 'On the twentieth of May 1932, five years to the day after Lindbergh, she took off alone from Harbour Grace in
+    Newfoundland in a red Lockheed Vega. She flew through strong winds and ice, and her instruments failed. After almost fifteen
+    hours she landed in a pasture near Derry, in Northern Ireland. A farm hand asked her: Have you flown far? From America,
+    she said. She was the first woman to fly the Atlantic alone. Congress gave her the Distinguished Flying Cross; she was
+    the first woman to receive it. She became a friend of Eleanor Roosevelt. In January 1935 she became the first person to
+    fly alone from Hawaii to California, a route on which other pilots had died, and listened to an opera broadcast from New
+    York on the way. Then she flew alone from Los Angeles to Mexico City, and from Mexico City to New Jersey.'
+  images: []
+- id: electra
+  chapter: VIII. The Flying Laboratory
+  narration: 'There was one flight she wanted more than any other: around the world, as near its waistline as could be. Purdue
+    University, where she advised women students, raised the money for a new twin engined Lockheed Electra, fitted with extra
+    fuel tanks. She called it her flying laboratory. For navigators she chose Harry Manning, a ship''s captain and radio operator,
+    and Fred Noonan, who had charted Pan American''s flying boat routes across the Pacific. In March 1937 they set off westward
+    from Oakland, and reached Hawaii. But on take off from Luke Field at Pearl Harbor, the Electra swung out of control, the
+    landing gear collapsed, and the plane slid along on its belly. Nobody was hurt, but the aircraft had to be shipped back
+    to California for repairs. Some witnesses said a tyre had burst. Others said the pilot had made a mistake.'
+  images: []
+- id: around
+  chapter: IX. Around the World
+  narration: By the time the Electra was repaired, the plan had changed. This time she would fly east, starting from Miami.
+    Harry Manning, the only member of the crew who was really skilled with the radio, had left. And some of the heavy navigation
+    and radio equipment was taken out to save weight. On the first of June 1937, Earhart and Noonan left Miami. They flew
+    through South America, across the Atlantic to Africa, then over the Red Sea to Karachi, across India and South East Asia,
+    sending back reports for the newspapers on the way. On the twenty ninth of June they landed at Lae, in New Guinea. Twenty
+    two thousand miles were behind them. Seven thousand remained, almost all of it over the Pacific.
+  images: []
+- id: howland
+  chapter: X. We Must Be on You
+  narration: On the morning of the second of July, at ten o'clock, the Electra took off from Lae, heavy with fuel. Its target
+    was Howland Island, a flat strip of land two kilometres long, ten feet high, and more than two thousand five hundred miles
+    away. To help them find it, the Coast Guard cutter Itasca waited off the island, ready to send radio signals and to make
+    smoke. Through the night Itasca heard Earhart's reports, broken by static. At a quarter past six she asked for a bearing,
+    and whistled into her microphone to give them a signal. But the ship's direction finder could not pick up her frequency.
+    A radioman later said he was sitting there sweating blood, because he couldn't do a darn thing about it. At about half
+    past seven, the ship's log recorded that she had only half an hour of fuel left, and that she thought she was near the
+    ship but could not find it, flying at a thousand feet. Her signal was as loud as it could be. She was very close. At eight
+    o'clock she said she could hear the ship's Morse signals, but could not find their direction. The last message gave a
+    line of position, one fifty seven, three three seven. Then there was silence.
+  images: []
+- id: why
+  chapter: XI. What Went Wrong
+  narration: Later investigations found a chain of small failures. The ship and the plane had arranged their radio schedules
+    using time systems half an hour apart. The Itasca could not transmit voice on the frequency Earhart asked for. The direction
+    finding receiver in the Electra had been fitted just before the flight, and she had been given only a short introduction
+    to it. In a test at Lae, she had not been able to get a bearing. The radio expert who had left the crew might have solved
+    all of this. And the navigator's single line approach to a tiny island could easily have missed it by a few miles in the
+    morning haze. The United States government concluded that the plane had run out of fuel and gone into the sea.
+  images: []
+- id: search
+  chapter: XII. The Greatest Search
+  narration: 'About an hour after her last message, the Itasca began to search. The Navy joined it, with the battleship Colorado
+    among its ships. The official search went on until the nineteenth of July. It was the most expensive search in American
+    history up to that time, about four million dollars, and it found nothing: no wreckage, no oil, no bodies. Radio amateurs
+    reported hearing calls from Earhart for days afterwards, most of them false. George Putnam paid for private searches of
+    other islands. In January 1939, Amelia Earhart was declared legally dead.'
+  images: []
+- id: theories
+  chapter: XIII. The Theories
+  narration: 'Most historians believe the simplest answer: the Electra ran out of fuel, ditched near Howland, and sank, perhaps
+    eighteen thousand feet down. But for almost ninety years people have looked for other answers. One theory says she flew
+    south and landed on the reef of Gardner Island, now Nikumaroro, and died there as a castaway. Expeditions have searched
+    the island again and again; in 2019 Robert Ballard searched its waters and found nothing. Another says she was captured
+    by the Japanese in the Marshall Islands or on Saipan. Another, that she turned back to New Britain. In 1970 a book even
+    claimed she had survived and was living in New Jersey under another name; the woman named sued, and the book was withdrawn.
+    Deep sea sonar searches near Howland in 2003 and 2006, and again in 2024, found no wreck. In September 2025 the American
+    government ordered all its records about Earhart to be released. And in October 2026, an expedition went to Nikumaroro
+    to examine a mysterious object in the lagoon that some believed was her plane. It turned out to be a clump of trees.'
+  images: []
+- id: legacy
+  chapter: XIV. The Girl Who Walked Alone
+  narration: 'The truth may be that there is no secret at all: just a small island, a big ocean, a radio that would not give
+    a bearing, and an aeroplane with its tanks running dry. What made Amelia Earhart unforgettable was not only how she disappeared,
+    but how she lived. She was a nurse, a social worker, a record breaker, and a woman who told her husband she would not
+    live in a cage. In the Second World War, more than a thousand women flew for the Women Airforce Service Pilots, a generation
+    she had inspired. The house where she was born in Atchison, Kansas, is now a museum, run by the Ninety Nines, the women
+    pilots'' organisation she led. The Electra has never been found.'
+  images: []
+- id: closing
+  chapter: ''
+  narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about Charles
+    Lindbergh next.
+  images: []
