@@ -1080,3 +1080,10 @@ Tell Chrome which scenes still need more.
 - `hospital`/`recall`: госпитальные суда 1915–16 (интерьеры, медсёстры VAD, Мудрос/Лемнос, Галлиполи раненые), капитан Bartlett.
 - `organ`: Welte-орган в Seewen (CC BY, если есть), `wreck`: Кусто 1975 (только PD/CC BY), Simon Mills.
 - `cold-open`: 3–4 сильных горизонтальных кадра Britannic в белой окраске с красными крестами.
+
+
+## pearl-harbor-1941 — сценарий готов (~14.5 мин, 15 глав), 154 фото Commons; пусто/мало (PD: LoC Harris&Ewing, NARA, PD-Japan до 1946):
+- `oil` (I): Маньчжурия 1931, Китай 1937, японские танкеры/нефть, Рузвельт 1940, Коноэ — 8 шт.
+- `message` (VI) / `talks` (III): Номура и Курусу у Хэлла (ноябрь–декабрь 1941, Harris & Ewing), посольство Японии в Вашингтоне, Cordell Hull — 6 шт.
+- `radar` (V) / `midget` (IV): SCR-270, Opana Point, USS Ward, сверхмалая подлодка Ha-19 на берегу — 5 шт.
+- `knew` (XIV): Kimmel, Short, Roberts Commission 1942, слушания Конгресса 1945–46 — 6 шт.
