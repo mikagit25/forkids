@@ -1,0 +1,42 @@
+# Chrome 14.12 - EASTLAND from LoC Prints & Photographs (No known restrictions on publication). Browser can only get the 1024 px service JPEG (TIFFs blocked by CORS) - below the 900 px rule; if the server can reach tile.loc.gov / cdn.loc.gov please replace with the TIFF masters. Also seen, not downloaded: 2025665547 Eastland in River, Chicago (1907).
+items:
+  - scene: ship
+    kind: photo
+    source: loc
+    loc_id: "2016806552"
+    url: https://www.loc.gov/pictures/item/2016806552/
+    file: inbox/other/loc-2016806552-steamer-eastland-cleveland-1911.jpg
+    size: 1024x815
+    caption: "Steamer Eastland, Cleveland, Ohio [1911?] - Detroit Publishing Co."
+    master: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16100/4a16159a.tif"
+    license: "No known restrictions on publication (LoC)"
+  - scene: lakes
+    kind: photo
+    source: loc
+    loc_id: "2016815800"
+    url: https://www.loc.gov/pictures/item/2016815800/
+    file: inbox/other/loc-2016815800-str-eastland-cleveland.jpg
+    size: 1024x820
+    caption: "[Str. Eastland, Cleveland, Ohio] between 1900 and 1915 - Detroit Publishing Co."
+    master: "(TIFF 4a25410a.tif in same LoC det folder)"
+    license: "No known restrictions on publication (LoC)"
+  - scene: lakes
+    kind: photo
+    source: loc
+    loc_id: "2016815801"
+    url: https://www.loc.gov/pictures/item/2016815801/
+    file: inbox/other/loc-2016815801-str-eastland-cleveland.jpg
+    size: 1024x818
+    caption: "[Str. Eastland, Cleveland, Ohio] between 1900 and 1915 - Detroit Publishing Co."
+    master: "(TIFF 4a25411a.tif)"
+    license: "No known restrictions on publication (LoC)"
+  - scene: rescue
+    kind: photo
+    source: loc
+    loc_id: "2007661460"
+    url: https://www.loc.gov/pictures/item/2007661460/
+    file: inbox/other/loc-2007661460-wreck-of-eastland-panorama.jpg
+    size: 1519x420
+    caption: "The wreck of the Eastland, c1915 - panoramic photograph (crowd and capsized hull). Small file; full TIFF 6a04191u.tif at LoC."
+    master: ""
+    license: "No known restrictions on publication (LoC)"
