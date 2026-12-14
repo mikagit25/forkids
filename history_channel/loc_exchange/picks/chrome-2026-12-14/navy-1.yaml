@@ -1,0 +1,47 @@
+# Chrome 14.12 - NHHC (history.navy.mil) images, US Navy / National Archives = public domain. Files in inbox/navy. Old NHHC photo-page URLs now 404; images fetched via DAM rendition (1280 px) except 80-G-490311 (original).
+items:
+  - episode: eastland-1915
+    scene: wilmette
+    kind: photo
+    source: nhhc
+    catalog: "19-N-10494"
+    file: inbox/navy/nhhc-19-N-10494-uss-wilmette-c1918.jpg
+    size: 1280x966
+    caption: "USS Wilmette (ex-Eastland) pierside at Chicago in winter, possibly 1918-19 (caption per Shipscribe/NHHC)."
+    license: "Public domain (US Navy / NARA)"
+  - episode: eastland-1915
+    scene: wilmette
+    kind: photo
+    source: nhhc
+    catalog: "19-N-14232"
+    file: inbox/navy/nhhc-19-N-14232-uss-wilmette-1920s.jpg
+    size: 1280x1015
+    caption: "USS Wilmette underway off Chicago, probably early 1920s."
+    license: "Public domain (US Navy / NARA)"
+  - episode: eastland-1915
+    scene: wilmette
+    kind: photo
+    source: nhhc
+    catalog: "80-G-K-2881"
+    file: inbox/navy/nhhc-80-G-K-2881-wilmette-war-bond-exhibit-1944.jpg
+    size: 1280x1037
+    caption: "6th War Bond Exhibit, Chicago, Dec 1944 - waterfront from a Coast Guard helicopter; USS Wilmette (IX-29) in the foreground, LCI-1097 at the pier. Color."
+    license: "Public domain (US Navy / NARA)"
+  - episode: uss-indianapolis-1945
+    scene: water
+    kind: photo
+    source: nhhc
+    catalog: "80-G-490311"
+    file: inbox/navy/nhhc-80-G-490311-indianapolis-survivors-purple-heart-guam.jpg
+    size: 5383x4546
+    caption: "Adm. Raymond Spruance awards the Purple Heart to RM1c Joseph Moran and fellow Indianapolis survivors at Base Hospital #18, Guam (with BGM3c Glenn Morgan and S1c Louis Bitonti). Original full-size file."
+    license: "Public domain (US Navy / NARA)"
+  - episode: uss-indianapolis-1945
+    scene: water
+    kind: photo
+    source: nhhc
+    catalog: "80-G-490322"
+    file: inbox/navy/nhhc-80-G-490322-stretchers-verify.jpg
+    size: 1280x1038
+    caption: "Men on stretchers being loaded near an ambulance, 1945 - NHHC caption page not reachable; series is near 80-G-490311 but neighbours 490313-490320 show Japanese POWs. VERIFY it is Indianapolis survivors before use."
+    license: "Public domain (US Navy / NARA)"
