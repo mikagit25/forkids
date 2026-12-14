@@ -58,7 +58,13 @@ scenes:
     interesting. Her father drank, and lost his job, and the family moved from town to town. In her high school yearbook in
     Chicago, the caption under her name read: the girl in brown who walks alone. She kept a scrapbook of newspaper stories
     about women who had succeeded in men''s professions.'
-  images: []
+  images:
+  - file: curid:254348
+    match: Amelia Mary Earhart was born
+  - file: curid:84790057
+    match: with the help of an
+  - file: curid:113932772
+    match: a thing of rusty wire
 - id: toronto
   chapter: II. The Red Aeroplane
   narration: At Christmas in 1917, visiting her sister in Toronto, she saw wounded soldiers coming home from the war. She
@@ -77,7 +83,11 @@ scenes:
     Neta Snook. She cut her hair short, and slept in her new leather flying coat to make it look old. Six months later she
     bought a second hand yellow biplane and called it The Canary. In October 1922 she flew it to fourteen thousand feet, a
     world record for women. In May 1923 she became only the sixteenth woman in the United States to receive a pilot's licence.
-  images: []
+  images:
+  - file: curid:147427940
+    match: On the twenty eighth of
+  - file: curid:167614041
+    match: and on the third of
 - id: boston
   chapter: IV. The Girl in Denison House
   narration: 'Money ran out. A bad investment swallowed her inheritance, and she sold her planes. After her parents divorced,
@@ -86,7 +96,13 @@ scenes:
     in her spare time she flew, wrote newspaper columns about flying, and helped run a small airport. In April 1928 the telephone
     rang at Denison House. A man named Hilton Railey asked her a question: How would you like to be the first woman to cross
     the Atlantic?'
-  images: []
+  images:
+  - file: curid:149682868
+    match: Money ran out
+  - file: curid:149665329
+    match: she drove her mother across
+  - file: curid:147426568
+    match: and in her spare time
 - id: friendship
   chapter: V. Just Baggage
   narration: After Charles Lindbergh's flight in 1927, a rich American woman living in London, Amy Guest, wanted a woman to
@@ -97,7 +113,29 @@ scenes:
     in South Wales, at Burry Port, and at first nobody came out to meet them. Amelia became world famous overnight. But she
     knew the truth. Bill did all the flying, she said. I was just baggage, like a sack of potatoes. Maybe some day I'll try
     it alone.
-  images: []
+  images:
+  - file: curid:147454399
+    match: After Charles Lindbergh's flight in
+  - file: curid:147454400
+    match: wanted a woman to be
+  - file: curid:147508949
+    match: named it Friendship
+  - file: curid:147508956
+    match: she looked for the right
+  - file: curid:147454405
+    match: On the seventeenth of June
+  - file: curid:171138544
+    match: Earhart had no training for
+  - file: curid:171046578
+    match: The radio failed
+  - file: curid:146375230
+    match: at Burry Port
+  - file: curid:146375243
+    match: Amelia became world famous overnight
+  - file: curid:111508074
+    match: Bill did all the flying
+  - file: curid:167576822
+    match: like a sack of potatoes
 - id: lindy
   chapter: VI. Lady Lindy
   narration: 'The newspapers called her Lady Lindy, because she looked like Lindbergh. New York gave the crew a ticker tape
@@ -107,7 +145,29 @@ scenes:
     married Putnam, after he had proposed six times. On their wedding day she handed him a letter: she would not hold him
     to any medieval code of faithfulness, and she might need, now and then, to be by herself, for she could not endure at
     all times the confinement of even an attractive cage. She kept her own name.'
-  images: []
+  images:
+  - file: curid:510351
+    match: The newspapers called her Lady
+  - file: curid:27940545
+    match: because she looked like Lindbergh
+  - file: curid:67816636
+    match: and President Coolidge received them
+  - file: curid:12373966
+    match: George Putnam made her a
+  - file: curid:124295988
+    match: her own line of clothes
+  - file: curid:36830242
+    match: and helped found the Ninety
+  - file: curid:146856723
+    match: an organisation of women pilots
+  - file: curid:146796763
+    match: In February 1931 she married
+  - file: curid:140683788
+    match: On their wedding day she
+  - file: curid:113821121
+    match: and she might need
+  - file: curid:43926073
+    match: for she could not endure
 - id: solo
   chapter: VII. From America
   narration: 'On the twentieth of May 1932, five years to the day after Lindbergh, she took off alone from Harbour Grace in
@@ -117,7 +177,61 @@ scenes:
     the first woman to receive it. She became a friend of Eleanor Roosevelt. In January 1935 she became the first person to
     fly alone from Hawaii to California, a route on which other pilots had died, and listened to an opera broadcast from New
     York on the way. Then she flew alone from Los Angeles to Mexico City, and from Mexico City to New Jersey.'
-  images: []
+  images:
+  - file: curid:149220860
+    match: On the twentieth of May
+  - file: curid:42702475
+    match: On the twentieth of May
+  - file: curid:592984
+    match: five years to the day
+  - file: curid:16556954
+    match: five years to the day
+  - file: curid:90711071
+    match: she took off alone from
+  - file: curid:15161761
+    match: she took off alone from
+  - file: curid:154305309
+    match: She flew through strong winds
+  - file: curid:155055221
+    match: and her instruments failed
+  - file: curid:161259056
+    match: and her instruments failed
+  - file: curid:161985887
+    match: After almost fifteen hours she
+  - file: curid:149222067
+    match: After almost fifteen hours she
+  - file: curid:67829958
+    match: in Northern Ireland
+  - file: curid:67831572
+    match: 'A farm hand asked her:'
+  - file: curid:27940550
+    match: 'A farm hand asked her:'
+  - file: curid:27945151
+    match: She was the first woman
+  - file: curid:25823439
+    match: She was the first woman
+  - file: curid:27940542
+    match: Congress gave her the Distinguished
+  - file: curid:112571502
+    match: She became a friend of
+  - file: curid:136914868
+    match: She became a friend of
+  - file: curid:169564546
+    match: In January 1935 she became
+  - file: curid:169564560
+    match: In January 1935 she became
+  - file: curid:169564569
+    match: a route on which other
+  - file: curid:27940548
+    match: and listened to an opera
+  - file: curid:27940549
+    match: and listened to an opera
+  - file: curid:27945356
+    match: Then she flew alone from
+  - file: curid:27940543
+    match: Then she flew alone from
+  - file: curid:27940546
+    match: and from Mexico City to
 - id: electra
   chapter: VIII. The Flying Laboratory
   narration: 'There was one flight she wanted more than any other: around the world, as near its waistline as could be. Purdue
@@ -127,7 +241,27 @@ scenes:
     from Oakland, and reached Hawaii. But on take off from Luke Field at Pearl Harbor, the Electra swung out of control, the
     landing gear collapsed, and the plane slid along on its belly. Nobody was hurt, but the aircraft had to be shipped back
     to California for repairs. Some witnesses said a tyre had burst. Others said the pilot had made a mistake.'
-  images: []
+  images:
+  - file: curid:37655244
+    match: There was one flight she
+  - file: curid:25878426
+    match: Purdue University
+  - file: curid:27940552
+    match: raised the money for a
+  - file: curid:27940551
+    match: She called it her flying
+  - file: curid:89813890
+    match: a ship's captain and radio
+  - file: curid:107302627
+    match: who had charted Pan American's
+  - file: curid:27940553
+    match: and reached Hawaii
+  - file: curid:79010776
+    match: the Electra swung out of
+  - file: curid:169570428
+    match: and the plane slid along
+  - file: curid:169570430
+    match: but the aircraft had to
 - id: around
   chapter: IX. Around the World
   narration: By the time the Electra was repaired, the plan had changed. This time she would fly east, starting from Miami.
@@ -136,7 +270,37 @@ scenes:
     through South America, across the Atlantic to Africa, then over the Red Sea to Karachi, across India and South East Asia,
     sending back reports for the newspapers on the way. On the twenty ninth of June they landed at Lae, in New Guinea. Twenty
     two thousand miles were behind them. Seven thousand remained, almost all of it over the Pacific.
-  images: []
+  images:
+  - file: curid:10818679
+    match: By the time the Electra
+  maps:
+  - match: On the first of June 1937
+    style: route
+    title: The world flight, June 1937
+    region:
+    - -100
+    - -30
+    - 170
+    - 40
+    points:
+    - - -80.19
+      - 25.77
+      - Miami
+    - - -35.2
+      - -5.8
+      - Natal, Brazil
+    - - -17.45
+      - 14.7
+      - Dakar
+    - - 67.0
+      - 24.86
+      - Karachi
+    - - 100.5
+      - 13.75
+      - Bangkok
+    - - 147.0
+      - -6.73
+      - Lae
 - id: howland
   chapter: X. We Must Be on You
   narration: On the morning of the second of July, at ten o'clock, the Electra took off from Lae, heavy with fuel. Its target
@@ -149,7 +313,27 @@ scenes:
     ship but could not find it, flying at a thousand feet. Her signal was as loud as it could be. She was very close. At eight
     o'clock she said she could hear the ship's Morse signals, but could not find their direction. The last message gave a
     line of position, one fifty seven, three three seven. Then there was silence.
-  images: []
+  images:
+  - file: curid:169570435
+    match: On the morning of the
+  - file: curid:169570440
+    match: But the ship's direction finder
+  maps:
+  - match: Its target was Howland Island
+    style: route
+    title: Lae to Howland Island, 2 July 1937
+    region:
+    - 140
+    - -12
+    - 190
+    - 10
+    points:
+    - - 147.0
+      - -6.73
+      - Lae
+    - - 183.38
+      - 0.8
+      - Howland Island
 - id: why
   chapter: XI. What Went Wrong
   narration: Later investigations found a chain of small failures. The ship and the plane had arranged their radio schedules
@@ -178,7 +362,11 @@ scenes:
     Deep sea sonar searches near Howland in 2003 and 2006, and again in 2024, found no wreck. In September 2025 the American
     government ordered all its records about Earhart to be released. And in October 2026, an expedition went to Nikumaroro
     to examine a mysterious object in the lagoon that some believed was her plane. It turned out to be a clump of trees.'
-  images: []
+  images:
+  - file: curid:52963425
+    match: Most historians believe the simplest
+  - file: curid:52963440
+    match: that she turned back to
 - id: legacy
   chapter: XIV. The Girl Who Walked Alone
   narration: 'The truth may be that there is no secret at all: just a small island, a big ocean, a radio that would not give
@@ -187,7 +375,23 @@ scenes:
     live in a cage. In the Second World War, more than a thousand women flew for the Women Airforce Service Pilots, a generation
     she had inspired. The house where she was born in Atchison, Kansas, is now a museum, run by the Ninety Nines, the women
     pilots'' organisation she led. The Electra has never been found.'
-  images: []
+  images:
+  - file: curid:141559748
+    match: The truth may be that
+  - file: curid:183563436
+    match: and an aeroplane with its
+  - file: curid:87542654
+    match: but how she lived
+  - file: curid:108964048
+    match: a social worker
+  - file: curid:108964052
+    match: and a woman who told
+  - file: curid:108964063
+    match: more than a thousand women
+  - file: curid:155231562
+    match: The house where she was
+  - file: curid:87542653
+    match: run by the Ninety Nines
 - id: closing
   chapter: ''
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about Charles

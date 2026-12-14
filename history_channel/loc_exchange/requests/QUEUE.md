@@ -1051,3 +1051,18 @@ Tell Chrome which scenes still need more.
 - Owner-approved slow scan of 80-G-490280..490420 (1 req/1.5 s): extra images there are Aug-Sep 1945 surrender/conference photos, none identifiable as Indianapolis without captions - not sent.
 - NHHC site search has nothing PD for Hashimoto, McVay court martial (only McVay Jr./father portraits NH 47809-47812), Gwinn/Marks, wreck. Survivor album pages exist but images there are only 450 px.
 - Eastland ship/lakes/armory/boarding: Commons and DPLA exhausted for PD >=900 px. Remaining sources are LoC (Detroit Publishing, Bain) - loc.gov hangs in Chrome; if the server can reach loc.gov, please pull those directly.
+
+
+## РОСТ КАНАЛА (14.12, владелец): сначала самые узнаваемые/трендовые темы. Фото PD/CC0/CC BY, ≥900 px, по 120+ на тему
+Порядок (самое известное первым):
+1. **apollo-11-1969** — Moon landing «как было на самом деле»: NASA (PD) — Saturn V, экипаж, LM, следы, Mission Control, 1202 alarm, Хьюстон, возвращение, карантин.
+2. **hindenburg-1937** — Lakehurst: только PD (US Navy/NARA, газеты до 1929 — нет; 1937 газеты/фото только если PD-US-no-notice); Zeppelin-строительство, рейсы 1936, интерьеры.
+3. **pearl-harbor-1941** — US Navy/NARA PD (много в Commons), японские фото (captured, PD).
+4. **lincoln-assassination-1865** — LoC PD: Ford's Theatre, Booth, погоня, заговорщики, суд, казнь (без крупных планов тел), похоронный поезд.
+### Криминальная история (владелец: «маньяки, громкие ограбления, преступления в разрезе истории»). Графичные снимки — только с карточкой-предупреждением, никогда в превью.
+5. **jack-the-ripper-1888** — уже есть picks (jack-the-ripper*.yaml); добрать: Illustrated Police News 1888 (PD), карты Уайтчепела, письма «Dear Boss», Punch.
+6. **db-cooper-1971** — FBI Vault (PD): скетчи, плакаты розыска, Boeing 727, найденные купюры 1980, карта зоны прыжка.
+7. **mona-lisa-theft-1911** — Gallica/Agence Rol (PD): пустая стена Лувра, Перуджа, газеты 1911–1913, возвращение во Флоренции 1913.
+8. **bonnie-and-clyde-1934** — FBI Vault/Texas Portal (PD): плакаты розыска, их фото (найденные плёнки 1933 — проверить PD), машина после засады (без тел крупно).
+9. **lindbergh-kidnapping-1932** — FBI Vault/NJ (PD): постер розыска, лестница, Хауптман, суд 1935 (связка с эпизодом lindbergh-1927).
+10. **al-capone** / **alcatraz-escape-1962** — FBI/NARA PD.
