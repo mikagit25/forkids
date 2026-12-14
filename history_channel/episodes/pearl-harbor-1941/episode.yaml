@@ -1,0 +1,192 @@
+title: 'Pearl Harbor: What Really Happened on December 7, 1941'
+intro_chapter: Oahu, 7 December 1941
+subtitle: 'The radar echo, the late message, the ninety minutes, and the question that never went away: did anyone know?'
+slug: pearl-harbor-1941
+language: en
+era:
+- 1930
+- 1946
+visual_context: Pearl Harbor 7 December 1941 attack battleships Arizona Oahu US Navy
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 19411207
+  mood: somber
+thumbnail:
+  scene: row
+  big: PEARL HARBOR
+  small: '1941'
+content_warning: true
+playlists: []
+tags:
+- Pearl Harbor
+- attack on Pearl Harbor
+- December 7 1941
+- USS Arizona
+- World War 2
+- WW2
+- Day of Infamy
+- Yamamoto
+- Doris Miller
+- Did Roosevelt know
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: Attack on Pearl Harbor; USS Arizona (BB-39); Doris Miller; Isoroku Yamamoto (texts in research/pearl-harbor-1941/,
+  not in git)'
+scenes:
+- id: cold-open
+  chapter: ''
+  narration: 'Sunday, the seventh of December 1941. Shortly after seven in the morning, two privates at a radar station on
+    Oahu saw the biggest formation they had ever seen on their screen, coming in from the north. They reported it. An officer
+    decided it was a flight of American bombers. Before eight o''clock, the first Japanese planes reached Pearl Harbor. In
+    ninety minutes, two thousand four hundred and three Americans were dead. For more than eighty years people have asked:
+    how could it happen, and did anyone know?'
+  images: []
+- id: oil
+  chapter: I. Before the Oil Ran Out
+  narration: 'The road to Pearl Harbor began with oil. Japan had invaded Manchuria in 1931, and China in 1937. It had almost
+    no oil of its own, and most of what it used came from the United States. As Japan''s war in China went on, the Americans
+    tightened the screws: first no aircraft, no machine tools, no aviation fuel. In 1940 President Roosevelt moved the Pacific
+    Fleet from San Diego to Hawaii, to warn Japan off. In July 1941, after Japan took over French Indochina, the United States
+    stopped selling oil to Japan altogether. Without oil, Japan''s war machine would grind to a halt within months. Its leaders
+    decided to seize the oil of the Dutch East Indies by force, and to knock out the one fleet that could stop them. As one
+    Japanese phrase put it, they would strike before the oil gauge ran empty.'
+  images: []
+- id: plan
+  chapter: II. Yamamoto's Gamble
+  narration: The plan belonged to Admiral Isoroku Yamamoto, commander of Japan's Combined Fleet. He had studied at Harvard
+    and served as naval attaché in Washington, and he had opposed a war with the United States. He did not want a long war,
+    and he believed only a crushing first blow could buy Japan time. He had to threaten to resign before the naval staff accepted
+    his idea. His planners studied the British attack on the Italian fleet at Taranto in 1940, where torpedo planes had sunk
+    battleships in harbour. Pearl Harbor was shallow, so the Japanese adapted their torpedoes with an anti roll mechanism
+    and a rudder extension, to run in the shallow water. Pilots trained for months. A spy in the Japanese consulate in Honolulu,
+    Takeo Yoshikawa, reported which ships lay where.
+  images: []
+- id: talks
+  chapter: III. The Last Offer
+  narration: 'All through 1941, diplomats talked in Washington. Japan offered to pull back from southern Indochina if the
+    sanctions were lifted. On the twenty sixth of November, the American Secretary of State, Cordell Hull, answered with a
+    note demanding that Japan leave China completely. That same day, on the other side of the world, a Japanese fleet sailed
+    from a remote bay in the Kuril Islands: six aircraft carriers, two battleships, three cruisers, eleven destroyers and
+    eight tankers. On the first of December, Emperor Hirohito gave his final approval.'
+  images: []
+- id: midget
+  chapter: IV. The First Shots
+  narration: 'Before dawn on the seventh of December, five Japanese submarines off Oahu released five midget submarines, each
+    with two men and two torpedoes, to slip into the harbour. At a quarter to four in the morning, a minesweeper saw a periscope
+    near the harbour entrance and alerted the destroyer Ward. At six thirty seven, the Ward sank a midget submarine: the first
+    American shots of the Pacific war, more than an hour before the air attack. Warnings like this were still being processed
+    when the bombs began to fall. One midget submarine ran aground. Its commander, Ensign Kazuo Sakamaki, swam ashore and
+    became the first Japanese prisoner of the war.'
+  images: []
+- id: radar
+  chapter: V. The Echo on the Screen
+  narration: At Opana Point, on the northern tip of Oahu, the Army had a new mobile radar set. It was still in training, and
+    on that Sunday morning two privates, Joseph Lockard and George Elliott, were keeping it running after their shift. Shortly
+    after seven they saw a huge echo on the screen, coming closer. They phoned the information centre at Fort Shafter. The
+    only officer there, Lieutenant Kermit Tyler, was new to the job. He knew that a flight of American B-17 bombers was due
+    in from California that morning, from almost the same direction. The privates had never seen such a large formation, but
+    they did not say how large it was.
+  images: []
+- id: message
+  chapter: VI. The Fourteen Part Message
+  narration: 'In Washington, the Japanese embassy was decoding a long message from Tokyo, in fourteen parts. It ordered the
+    ambassadors to hand it to the Americans at one o''clock in the afternoon, Washington time, which was half past seven in
+    the morning in Hawaii. American codebreakers had already read most of it. The odd timing alarmed some officers, and they
+    tried to warn Pearl Harbor, but because of communication problems the warning did not arrive before the attack. The embassy''s
+    own typists were so slow that the ambassadors only delivered the message more than an hour after the bombs had fallen.
+    Even then, it did not declare war. In 1999 a Japanese professor, Takeo Iguchi, found a war diary entry from that day which
+    read: our deceptive diplomacy is steadily proceeding toward success.'
+  images: []
+- id: wave1
+  chapter: VII. This Is Not Drill
+  narration: 'From the carriers north of Oahu, the first wave took off: one hundred and eighty three planes led by Commander
+    Mitsuo Fuchida, torpedo bombers, dive bombers and Zero fighters. At seven forty eight they struck. Dive bombers hit the
+    airfields first, so that no fighters could rise to meet them. Then the torpedo bombers came in low over the water towards
+    Battleship Row, where seven battleships lay moored in pairs beside Ford Island. On the ships, sailors were sitting down
+    to breakfast or getting ready for church. Within minutes the radio message went out from the Navy''s patrol wing command:
+    Air raid Pearl Harbor. This is not drill.'
+  images: []
+- id: row
+  chapter: VIII. Battleship Row
+  narration: The Arizona was hit by four armour piercing bombs. One went down into her forward magazine, and the battleship
+    exploded in a ball of fire. One thousand one hundred and seventy seven men died on her, almost half of all the Americans
+    killed that day. The Oklahoma was hit by torpedo after torpedo and rolled over, trapping hundreds inside; four hundred
+    and twenty nine died. The West Virginia took seven torpedoes and sank upright. Her captain, Mervyn Bennion, was mortally
+    wounded on his bridge and kept giving orders until he died. A mess attendant on board, Doris Miller, who was serving breakfast
+    and collecting laundry when the attack began, carried wounded men to safety, helped move his captain, and then took over
+    a machine gun he had never been trained to fire. He became the first Black American to receive the Navy Cross. The California
+    was sunk at her moorings, and burning oil spread across the water.
+  images: []
+- id: nevada
+  chapter: IX. The Nevada Runs
+  narration: Only one battleship got under way. The Nevada, damaged by a torpedo, raised steam, and with her captain ashore,
+    Lieutenant Commander Thomas took her out past the burning Arizona, heading for the open sea. The Japanese bombers of the
+    second wave saw her moving and went for her, hoping to sink her in the narrow channel and block the harbour for months.
+    Hit again and again, she was deliberately run aground so that she would not sink in the entrance. Meanwhile, in a dry
+    dock, the destroyers Cassin and Downes burned. The destroyer Shaw was badly damaged when bombs penetrated her forward
+    magazine, and blew up in a huge explosion.
+  images: []
+- id: airfields
+  chapter: X. The Airfields
+  narration: At Hickam, Wheeler, Kaneohe and Ford Island, the American planes had been parked wingtip to wingtip, in neat
+    rows, to guard them against sabotage. That made them perfect targets. Of the four hundred and two American aircraft in
+    Hawaii, one hundred and eighty eight were destroyed. Only a handful of fighters got into the air. Eight Army pilots managed
+    to take off, and six of them were credited with shooting down Japanese planes, among them two young lieutenants, George
+    Welch and Kenneth Taylor. Firemen from Honolulu raced to Hickam Field; three of them were killed, the only civilian firefighters
+    ever attacked by a foreign power on American soil. Sixty eight civilians died across Oahu.
+  images: []
+- id: ninety
+  chapter: XI. Ninety Minutes
+  narration: 'Then came the second wave, a hundred and seventy one planes. Ninety minutes after it began, the attack was over.
+    Two thousand four hundred and three Americans were dead and one thousand one hundred and seventy eight wounded. Eighteen
+    ships had been sunk or run aground, among them five battleships. The Japanese lost twenty nine planes and sixty four men.
+    But the attack had missed what mattered most. The three American aircraft carriers were not in the harbour: the Enterprise,
+    the Lexington and the Saratoga were all at sea or on the American coast.'
+  images: []
+- id: third
+  chapter: XII. The Third Wave That Never Came
+  narration: 'On the Japanese carriers, some officers wanted a third strike, against the shipyards, the dry docks and the
+    huge tanks that held the Pacific Fleet''s fuel oil. The admiral in command, Chuichi Nagumo, said no. The American guns
+    had found their range in the second wave; his planes would have to land after dark; his fuel was low; and he did not know
+    where the American carriers were. He turned for home. Admiral Nimitz later said that destroying those fuel tanks would
+    have prolonged the war by two years. Yamamoto himself came to regret it. A Japanese admiral, Chuichi Hara, summed it up:
+    we won a great tactical victory at Pearl Harbor, and thereby lost the war.'
+  images: []
+- id: infamy
+  chapter: XIII. A Date Which Will Live in Infamy
+  narration: 'In America, the news broke in the early afternoon. Radio programmes were interrupted. Three professional football
+    games were being played that afternoon; at one of them, in Washington, officials and officers kept being called to the
+    telephone until the stadium was half empty. The next day President Roosevelt spoke to Congress: yesterday, December 7,
+    1941, a date which will live in infamy. Less than an hour later Congress declared war on Japan. On the eleventh of December,
+    Germany and Italy declared war on the United States. Winston Churchill had promised to declare war within the hour of
+    a Japanese attack on America, and Britain declared war on Japan nine hours before the United States did. Within months,
+    more than a hundred thousand Japanese Americans on the West Coast were forced from their homes into camps.'
+  images: []
+- id: knew
+  chapter: XIV. Did Roosevelt Know?
+  narration: 'Ever since, some writers have claimed that President Roosevelt knew the attack was coming, and let it happen
+    to bring America into the war. They point to his decision to keep the fleet at Pearl Harbor, to intercepted Japanese messages,
+    and to warnings that were not passed on. Most historians reject the theory. American commanders expected an attack, but
+    in the Philippines or South East Asia, not in Hawaii. The historian Warren Kimball asked why Roosevelt, who adored his
+    navy, would sacrifice his battleship fleet when he could have set a trap for the Japanese instead. The real story, most
+    historians conclude, is a chain of failures: warnings that were not taken seriously, a radar echo that was explained away,
+    a message that arrived too late, and the belief that Japan would never dare.'
+  images: []
+- id: salvage
+  chapter: XV. Raising the Fleet
+  narration: After the attack, Navy divers and shipyard workers spent some twenty thousand hours underwater. Within six months
+    five battleships and two cruisers had been patched up and refloated. Of the twenty one ships sunk or damaged, all but
+    three returned to service. In October 1944, at the Battle of Surigao Strait in the Philippines, battleships raised from
+    the mud of Pearl Harbor fought in the last battle between battleships in history. The Arizona was never raised. She still
+    lies where she sank, and a memorial to all who died that day is built across her remains.
+  images: []
+- id: closing
+  chapter: ''
+  narration: If you want more true stories from the archives, subscribe to Archive Tales.
+  images: []
