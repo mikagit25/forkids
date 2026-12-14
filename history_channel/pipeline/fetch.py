@@ -498,6 +498,7 @@ WEB_HOSTS = {"nsarchives": ("archives.novascotia.ca",), "nlm": ("collections.nlm
              "rijks": ("iiif.micr.io", "rijksmuseum.nl"),        # Rijksmuseum (Public Domain Mark), picks via Chrome
              "navy": ("history.navy.mil",),   # NHHC photos (US Navy, PD), dropped into inbox by Chrome
              "texashistory": ("texashistory.unt.edu",),   # Portal to Texas History (UNT), 1920s Texas papers, PD; bot check -> inbox by Chrome
+             "trove": ("trove.nla.gov.au", "nla.gov.au"),   # Trove (NLA) pre-1929 Australian papers, PD; crops dropped into inbox by Chrome
              "cia": ("cia.gov",)}               # CIA FOIA Reading Room PDFs (US Government work, PD); pages OCR'd by ocr_pdf.sh -> inbox/cia
 
 

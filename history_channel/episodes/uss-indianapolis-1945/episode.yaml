@@ -53,13 +53,6 @@ scenes:
   - USS Indianapolis 1945
   images:
   - file: curid:19918841
-  - file: web:navy:navy-19-n-86911-indianapolis-final-overhaul-mare-island-10-july-1945
-    image: https://www.history.navy.mil/our-collections/photography.html
-    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
-    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
-    credit: U.S. Navy / Naval History and Heritage Command
-    title: USS Indianapolis off Mare Island after her final overhaul, 10 July 1945
-    match: raced across the Pacific with a secret cargo
   - file: web:navy:navy-nh-73655-indianapolis-preparing-to-leave-tinian-after-deliveri
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -67,14 +60,13 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: USS Indianapolis preparing to leave Tinian after delivering atomic bomb components, c. 26 July 1945
     match: the heart of the first atomic bomb
-  - file: web:navy:navy-nh-67829-indianapolis-sunk-into-the-philippine-sea-30-july-194
-    image: https://www.history.navy.mil/our-collections/photography.html
-    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
-    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
-    credit: U.S. Navy / Naval History and Heritage Command
-    title: USS Indianapolis (CA-35), 1932-1945, sunk in the Philippine Sea, 30 July 1945
-    match: she sank in twelve minutes
   - file: curid:38015792
+  - file: curid:70724971
+  - file: curid:251037
+  - file: curid:70724970
+  - file: curid:70724979
+  - file: curid:31047716
+  - file: curid:128165761
 - id: ship
   chapter: I. The President's Ship
   narration: The Indianapolis was one of the so called treaty cruisers, built under the limits of the naval treaties of the
@@ -229,8 +221,6 @@ scenes:
   - file: curid:70704100
     title: Crew of USS Indianapolis under the 8-inch guns, July 1944 (80-G-287122)
     match: From the end of 1943
-  - file: curid:96590211
-    match: commander of the Fifth Fleet
   - file: web:navy:navy-nh-53233-indianapolis-commander-fifth-fleet-with-his-staff-on-
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -279,15 +269,11 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: Admirals Spruance, Mitscher, Nimitz and Lee on board USS Indianapolis
     match: In February 1945 she was with the carriers
-  - file: curid:32236639
-    match: then off Iwo Jima
   - file: curid:100552216
     match: On the thirty first of March, off Okinawa
     title: Anti-aircraft fire against kamikazes off Okinawa, May 1945 (USS New Mexico)
   - file: curid:32236621
     match: a Japanese fighter dived out of the morning twilight
-  - file: curid:3593716
-    match: The bomb went down through
   - file: curid:56922989
     match: The damaged cruiser steamed home
 - id: secret
@@ -320,16 +306,16 @@ scenes:
     match: The crate held the parts
   - file: curid:70724962
     match: the one that would be
+  - file: curid:96611669
+    match: lined with lead and chained
   - file: curid:70724963
     match: held its enriched uranium
   - file: curid:70724965
     match: travelling incognito
   - file: curid:70724967
     match: whose job was to watch
-  - file: curid:70724971
-    match: The captain was Charles McVay
-  - file: curid:251037
-    match: who had commanded the ship
+  - file: curid:96943131
+    match: and he used it as
   - file: web:navy:navy-19-n-86914-indianapolis-astern-mare-island-10-july-1945
     image: https://www.history.navy.mil/our-collections/photography.html
     page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
@@ -374,6 +360,10 @@ scenes:
     match: on the morning of the
   - file: curid:70724972
     match: the bomb built from it
+  - file: curid:18329818
+    match: Among the messages the ground
+  - file: curid:18332436
+    match: Among the messages the ground
   - file: curid:70724969
     match: But by then the Indianapolis
   - file: curid:70724974
@@ -385,14 +375,14 @@ scenes:
     credit: U.S. Navy / Naval History and Heritage Command
     title: Crew of USS Indianapolis in the well deck, 1945
     match: some of her crew went ashore
-  - file: curid:70724970
-    match: in the Philippines
+  - file: curid:97697538
+    match: and on the twenty eighth
   - file: curid:30819369
     match: and no equipment to listen
-  - file: curid:70724979
-    match: the head of the Manhattan
   - file: curid:70724983
     match: so designed that a single
+  - file: curid:4012928
+    match: The weather was hazy
 - id: torpedo
   chapter: VI. Twelve Minutes
   narration: Just after midnight on the thirtieth of July, the Japanese submarine I-58, commanded by Mochitsura Hashimoto,
@@ -411,14 +401,33 @@ scenes:
   images:
   - file: curid:38792686
     match: Just after midnight on the
+  - file: web:navy:navy-nh-67829-indianapolis-sunk-into-the-philippine-sea-30-july-194
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis (CA-35), 1932-1945, sunk in the Philippine Sea, 30 July 1945
+    match: the Japanese submarine I-58
   - file: curid:80563076
     match: He thought she was a
+  - file: curid:4139919
+    match: one at the bow and
   - file: curid:80563088
     match: The power failed
+  - file: curid:958519
+    match: There were not enough life
   - file: curid:141873068
     match: and few of the rafts
   - file: curid:203027293
     match: About three hundred of the
+  - file: curid:109891030
+    match: about nine hundred
+  - file: web:navy:navy-19-n-86911-indianapolis-final-overhaul-mare-island-10-july-1945
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography/us-navy-ships/battleships/indianapolis-ca-35.html
+    rights: Public domain (U.S. Navy photograph, Naval History and Heritage Command / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command
+    title: USS Indianapolis off Mare Island after her final overhaul, 10 July 1945
 - id: water
   chapter: VII. Four Days in the Sea
   narration: The survivors gathered in groups, some around the few rafts, most simply in their life jackets, holding on to
@@ -435,12 +444,49 @@ scenes:
   images:
   - file: curid:85806431
     match: The survivors gathered in groups
-  - file: curid:96636852
-    match: At night they shivered with
+  - file: curid:16898539
+    match: some around the few rafts
+  - file: web:navy:nhhc-80-G-490311-indianapolis-survivors-purple-heart-guam
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography.html
+    rights: Public domain (U.S. Navy photograph, NHHC / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command, 80-G-490311
+    title: 'Adm. Raymond Spruance awards the Purple Heart to RM1c Joseph Moran and fellow Indianapolis survivors at Base Hospital
+      #18, Guam (with BGM3c Glenn Morgan and S1c Louis Bitonti). Original full-size file.'
+    match: Fuel oil coated their skin
   - file: curid:95955911
     match: men who drank sea water
+  - file: web:navy:nhhc-80-G-490322-stretchers-verify
+    image: https://www.history.navy.mil/our-collections/photography.html
+    page_url: https://www.history.navy.mil/our-collections/photography.html
+    rights: Public domain (U.S. Navy photograph, NHHC / NARA)
+    credit: U.S. Navy / Naval History and Heritage Command, 80-G-490322
+    title: Indianapolis survivors en route to a hospital after their rescue, early August 1945; ambulance marked U.S.N. Base
+      Hospital No. 20 (Peleliu). Released 14 Aug 1945
+    match: and attacked men at the
   - file: curid:80563097
     match: How many were killed by
+  - file: curid:96924750
+  - file: curid:97037695
+  maps:
+  - match: The survivors gathered in groups
+    style: route
+    title: Guam to Leyte, July 1945
+    region:
+    - 118
+    - 4
+    - 150
+    - 20
+    points:
+    - - 144.75
+      - 13.44
+      - Guam
+    - - 134.8
+      - 12.03
+      - Indianapolis sinks, 30 July
+    - - 125.0
+      - 11.24
+      - Leyte
 - id: nobody
   chapter: VIII. Nobody Came
   narration: 'Why did nobody come? Several things went wrong at once. The Navy assumed that big ships arrived on time unless
@@ -478,6 +524,25 @@ scenes:
     match: 'and none acted: one commander'
   - file: curid:50339358
     match: another had ordered his men
+  maps:
+  - match: Why did nobody come
+    style: spread
+    title: Where she was expected
+    region:
+    - 118
+    - 4
+    - 150
+    - 20
+    points:
+    - - 144.75
+      - 13.44
+      - 'Guam: removed from the plot'
+    - - 125.0
+      - 11.24
+      - 'Leyte: arrival assumed'
+    - - 134.24
+      - 7.0
+      - 'Peleliu: patrol planes'
 - id: rescue
   chapter: IX. Found by Chance
   narration: At twenty five past eleven on the morning of the second of August, a Navy bomber on a routine patrol, piloted
@@ -499,8 +564,6 @@ scenes:
   images:
   - file: curid:88724587
     match: At twenty five past eleven
-  - file: curid:96924750
-    match: a Navy bomber on a
   - file: curid:84023866
     match: piloted by Lieutenant Wilbur Gwinn
   - file: curid:109107262
@@ -515,6 +578,8 @@ scenes:
     match: He took fifty six men
   - file: curid:45286474
     match: After the rescue it was
+  - file: curid:18248171
+    match: After dark the destroyer escort
   - file: curid:38062523
     match: so that the men in
   - file: curid:96623091
@@ -547,6 +612,8 @@ scenes:
     match: The Navy even called Commander
   - file: curid:2674996
     match: the man who had sunk
+  - file: curid:110031661
+    match: Hashimoto said that zigzagging would
   - file: curid:56934574
     match: McVay was convicted
   - file: curid:70791411
@@ -577,12 +644,14 @@ scenes:
     match: Half a century later
   - file: curid:59838676
     match: a sixth grade schoolboy
-  - file: curid:10328599
-    match: He interviewed survivors and collected
+  - file: curid:114441209
+    match: chose the Indianapolis for a
   - file: curid:8210241
     match: commander of a new nuclear
   - file: curid:114584628
     match: and his analysis showed that
+  - file: curid:114441244
+    match: The case reached the Senate
   - file: curid:16215460
     match: the man who had sunk
   - file: curid:8210245
@@ -618,6 +687,8 @@ scenes:
     match: Mochitsura Hashimoto was born in
   - file: curid:223876
     match: He had been aboard a
+  - file: curid:198175277
+    match: and in 1944 he was
   - file: curid:148354090
     match: which also carried kaiten
   - file: curid:1136397
@@ -661,6 +732,8 @@ scenes:
     match: For seventy two years nobody
   - file: curid:194138011
     match: An expedition in 2001 took
+  - file: curid:114441214
+    match: and found nothing
   - file: curid:147463649
     match: found only scraps of metal
   - file: curid:114397166
@@ -691,3 +764,93 @@ scenes:
   candidates: []
   images:
   - file: curid:56919614
+summary: 'The full story of the heavy cruiser USS Indianapolis: President Roosevelt''s favourite ship, flagship of the Fifth
+  Fleet, and in July 1945 the carrier of the parts of the first atomic bomb. Four days after delivering them to Tinian she
+  was sunk by the Japanese submarine I-58 in twelve minutes. About nine hundred men went into the sea; for four days nobody
+  came. Told with US Navy and National Archives photographs: the rescue, the court martial of Captain McVay, the schoolboy
+  who cleared his name, the submarine commander Mochitsura Hashimoto, and the discovery of the wreck in 2017.'
+localizations:
+  es:
+    title: 'USS Indianapolis: el barco que llevó la bomba atómica y los cuatro días que siguieron'
+    subtitle: Un crucero, una carga secreta, un submarino japonés y cuatro días en el mar
+    summary: 'La historia completa del crucero USS Indianapolis: el barco de Roosevelt, buque insignia de la Quinta Flota,
+      portador de las piezas de la primera bomba atómica, hundido en doce minutos por el submarino I-58. Cuatro días en el
+      mar, el rescate, el consejo de guerra del capitán McVay y el hallazgo del pecio en 2017.'
+    chapters:
+    - El mar de Filipinas, julio de 1945
+    - I. El barco del presidente
+    - II. Niebla y fuego
+    - III. Buque insignia de la Quinta Flota
+    - IV. La carga secreta
+    - V. Tinian
+    - VI. Doce minutos
+    - VII. Cuatro días en el mar
+    - VIII. Nadie vino
+    - IX. Hallados por casualidad
+    - X. El capitán
+    - XI. Un trabajo escolar
+    - XII. El hombre que lo hundió
+    - XIII. Encontrado por fin
+  pt:
+    title: 'USS Indianapolis: o navio que levou a bomba atómica e os quatro dias que se seguiram'
+    subtitle: Um cruzador, uma carga secreta, um submarino japonês e quatro dias no mar
+    summary: 'A história completa do cruzador USS Indianapolis: o navio de Roosevelt, navio-almirante da Quinta Frota, portador
+      das peças da primeira bomba atómica, afundado em doze minutos pelo submarino I-58. Quatro dias no mar, o resgate, o
+      conselho de guerra do capitão McVay e a descoberta dos destroços em 2017.'
+    chapters:
+    - O mar das Filipinas, julho de 1945
+    - I. O navio do presidente
+    - II. Nevoeiro e fogo
+    - III. Navio-almirante da Quinta Frota
+    - IV. A carga secreta
+    - V. Tinian
+    - VI. Doze minutos
+    - VII. Quatro dias no mar
+    - VIII. Ninguém veio
+    - IX. Encontrados por acaso
+    - X. O capitão
+    - XI. Um trabalho escolar
+    - XII. O homem que o afundou
+    - XIII. Encontrado finalmente
+  fr:
+    title: 'USS Indianapolis : le navire qui transporta la bombe atomique et les quatre jours qui suivirent'
+    subtitle: Un croiseur, une cargaison secrète, un sous-marin japonais et quatre jours en mer
+    summary: 'L''histoire complète du croiseur USS Indianapolis : le navire de Roosevelt, navire amiral de la Cinquième Flotte,
+      transporteur des pièces de la première bombe atomique, coulé en douze minutes par le sous-marin I-58. Quatre jours en
+      mer, le sauvetage, la cour martiale du capitaine McVay et la découverte de l''épave en 2017.'
+    chapters:
+    - La mer des Philippines, juillet 1945
+    - I. Le navire du président
+    - II. Brouillard et feu
+    - III. Navire amiral de la Cinquième Flotte
+    - IV. La cargaison secrète
+    - V. Tinian
+    - VI. Douze minutes
+    - VII. Quatre jours en mer
+    - VIII. Personne n'est venu
+    - IX. Retrouvés par hasard
+    - X. Le capitaine
+    - XI. Un exposé d'écolier
+    - XII. L'homme qui l'a coulé
+    - XIII. Enfin retrouvé
+  de:
+    title: 'USS Indianapolis: das Schiff, das die Atombombe brachte, und die vier Tage danach'
+    subtitle: Ein Kreuzer, eine geheime Fracht, ein japanisches U-Boot und vier Tage im Meer
+    summary: 'Die ganze Geschichte des Kreuzers USS Indianapolis: Roosevelts Schiff, Flaggschiff der Fünften Flotte, Transporter
+      der Teile der ersten Atombombe, in zwölf Minuten vom U-Boot I-58 versenkt. Vier Tage im Meer, die Rettung, das Kriegsgericht
+      gegen Kapitän McVay und die Entdeckung des Wracks 2017.'
+    chapters:
+    - Die Philippinensee, Juli 1945
+    - I. Das Schiff des Präsidenten
+    - II. Nebel und Feuer
+    - III. Flaggschiff der Fünften Flotte
+    - IV. Die geheime Fracht
+    - V. Tinian
+    - VI. Zwölf Minuten
+    - VII. Vier Tage im Meer
+    - VIII. Niemand kam
+    - IX. Zufällig gefunden
+    - X. Der Kapitän
+    - XI. Ein Schulprojekt
+    - XII. Der Mann, der sie versenkte
+    - XIII. Endlich gefunden
