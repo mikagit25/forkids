@@ -1044,3 +1044,10 @@ Tell Chrome which scenes still need more.
 ## uss-indianapolis-1945 — расширен до ~17,5 мин, 140 фото; осталось ~11 (13.12)
 - `water` (VII. Four Days in the Sea): выжившие Indianapolis на Пелелиу/Гуаме, в госпитале, на борту спасателей (NHHC 80-G-49032x, NH 96871 и др. → inbox/navy) — 4 шт.
 - `rescue`, `blame`, `cleared`, `hashimoto`, `wreck`: Gwinn/Marks/Catalina 1945, суд над Маквеем ноябрь 1945, Hunter Scott, Hashimoto (фото 1945–1990, если PD), Petrel/находка 2017 (только PD/CC BY) — по 1–2 шт.
+
+## Chrome 14.12 (19:45) - NHHC status (eastland wilmette + indianapolis)
+- NEW inbox/navy + picks/chrome-2026-12-14/navy-1.yaml: wilmette 19-N-10494 (c.1918), 19-N-14232 (1920s), 80-G-K-2881 (War Bond exhibit Chicago Dec 1944, color); indianapolis water 80-G-490311 (Spruance, Purple Heart, Base Hospital 18 Guam, original 5383 px) and 80-G-490322 (survivors to Base Hospital 20, Peleliu - caption confirmed on NHHC topic page).
+- NHHC note: old photo-page URLs now 404, many photo pages too. Images still load from DAM: /bin/imageDownload image=/content/dam/nhhc/our-collections/photography/images/<FOLDER>/<ID>(.tif) with rendition=cq5dam.web.1280.1280.jpeg (1280 px). Folder names: 19-N-10000, 19-N-14000, 80-G-490000, 80-G-K-02000. NH-series paths (NH 76513, NH 96871) not found this way.
+- Owner-approved slow scan of 80-G-490280..490420 (1 req/1.5 s): extra images there are Aug-Sep 1945 surrender/conference photos, none identifiable as Indianapolis without captions - not sent.
+- NHHC site search has nothing PD for Hashimoto, McVay court martial (only McVay Jr./father portraits NH 47809-47812), Gwinn/Marks, wreck. Survivor album pages exist but images there are only 450 px.
+- Eastland ship/lakes/armory/boarding: Commons and DPLA exhausted for PD >=900 px. Remaining sources are LoC (Detroit Publishing, Bain) - loc.gov hangs in Chrome; if the server can reach loc.gov, please pull those directly.
