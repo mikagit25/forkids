@@ -1066,3 +1066,10 @@ Tell Chrome which scenes still need more.
 8. **bonnie-and-clyde-1934** — FBI Vault/Texas Portal (PD): плакаты розыска, их фото (найденные плёнки 1933 — проверить PD), машина после засады (без тел крупно).
 9. **lindbergh-kidnapping-1932** — FBI Vault/NJ (PD): постер розыска, лестница, Хауптман, суд 1935 (связка с эпизодом lindbergh-1927).
 10. **al-capone** / **alcatraz-escape-1962** — FBI/NARA PD.
+
+
+## amelia-earhart-1937 — сценарий готов (~16 мин, 14 глав), 113 фото; нужно ещё ~25 (PD/CC BY, ≥900 px)
+- `toronto` (II): Торонто 1917–18, Spadina Military Hospital, VAD-медсёстры, авиашоу CNE ~1920 — 5 шт.
+- `kansas` (I), `lessons` (III): Атчисон, дом-музей, Iowa State Fair ~1908; Neta Snook, Kinner Airster «Canary», Long Beach 1920–21 — 6 шт.
+- `boston` (IV): Denison House, Medford/Quincy (Dennison Airport) 1927–28 — 3 шт.
+- `around` (IX), `howland` (X), `search` (XII): остановки 1937 (Natal, Dakar, Karachi, Bandung/Lae), USCGC Itasca 1937, USS Colorado и самолёты поиска июль 1937, газеты 2–5 июля 1937 (только PD) — 10 шт.

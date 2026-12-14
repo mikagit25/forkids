@@ -46,7 +46,10 @@ scenes:
     could not see the ship, and her fuel was running out. She was the most famous woman pilot in the world, nearly at the
     end of a flight around the globe. Within the hour, the voice stopped. Amelia Earhart was never seen again. What really
     happened that morning?
-  images: []
+  images:
+  - file: curid:33614996
+  - file: curid:163149769
+  - file: curid:124466531
 - id: kansas
   chapter: I. It's Just Like Flying
   narration: 'Amelia Mary Earhart was born on the twenty fourth of July 1897, in Atchison, Kansas, in the house of her grandfather,
@@ -116,14 +119,20 @@ scenes:
   images:
   - file: curid:147454399
     match: After Charles Lindbergh's flight in
+  - file: curid:147426363
+    match: a rich American woman living
   - file: curid:147454400
     match: wanted a woman to be
   - file: curid:147508949
     match: named it Friendship
   - file: curid:147508956
     match: she looked for the right
+  - file: curid:134749283
+    match: The publisher George Putnam found
   - file: curid:147454405
     match: On the seventeenth of June
+  - file: curid:134749285
+    match: with Wilmer Stultz flying and
   - file: curid:171138544
     match: Earhart had no training for
   - file: curid:171046578
@@ -150,6 +159,8 @@ scenes:
     match: The newspapers called her Lady
   - file: curid:27940545
     match: because she looked like Lindbergh
+  - file: curid:11384960
+    match: New York gave the crew
   - file: curid:67816636
     match: and President Coolidge received them
   - file: curid:12373966
@@ -160,6 +171,8 @@ scenes:
     match: and helped found the Ninety
   - file: curid:146856723
     match: an organisation of women pilots
+  - file: curid:121550872
+    match: and became its first president
   - file: curid:146796763
     match: In February 1931 she married
   - file: curid:140683788
@@ -181,6 +194,20 @@ scenes:
   - file: curid:149220860
     match: On the twentieth of May
   - file: curid:42702475
+    match: On the twentieth of May
+  - file: curid:36678409
+    match: On the twentieth of May
+  - file: curid:36678410
+    match: On the twentieth of May
+  - file: curid:36678411
+    match: On the twentieth of May
+  - file: curid:36678413
+    match: On the twentieth of May
+  - file: curid:36678412
+    match: On the twentieth of May
+  - file: curid:36678422
+    match: On the twentieth of May
+  - file: curid:36678419
     match: On the twentieth of May
   - file: curid:592984
     match: five years to the day
@@ -244,6 +271,8 @@ scenes:
   images:
   - file: curid:37655244
     match: There was one flight she
+  - file: curid:142795339
+    match: as near its waistline as
   - file: curid:25878426
     match: Purdue University
   - file: curid:27940552
@@ -254,6 +283,8 @@ scenes:
     match: a ship's captain and radio
   - file: curid:107302627
     match: who had charted Pan American's
+  - file: curid:33436910
+    match: In March 1937 they set
   - file: curid:27940553
     match: and reached Hawaii
   - file: curid:79010776
@@ -273,6 +304,8 @@ scenes:
   images:
   - file: curid:10818679
     match: By the time the Electra
+  - file: curid:134748951
+    match: the plan had changed
   maps:
   - match: On the first of June 1937
     style: route
@@ -342,7 +375,15 @@ scenes:
     to it. In a test at Lae, she had not been able to get a bearing. The radio expert who had left the crew might have solved
     all of this. And the navigator's single line approach to a tiny island could easily have missed it by a few miles in the
     morning haze. The United States government concluded that the plane had run out of fuel and gone into the sea.
-  images: []
+  images:
+  - file: curid:78229142
+    match: Later investigations found a chain
+  - file: curid:78228155
+    match: The Itasca could not transmit
+  - file: curid:9398398
+    match: In a test at Lae
+  - file: curid:3701546
+    match: The radio expert who had
 - id: search
   chapter: XII. The Greatest Search
   narration: 'About an hour after her last message, the Itasca began to search. The Navy joined it, with the battleship Colorado
@@ -350,7 +391,13 @@ scenes:
     history up to that time, about four million dollars, and it found nothing: no wreckage, no oil, no bodies. Radio amateurs
     reported hearing calls from Earhart for days afterwards, most of them false. George Putnam paid for private searches of
     other islands. In January 1939, Amelia Earhart was declared legally dead.'
-  images: []
+  images:
+  - file: curid:163149729
+    match: About an hour after her
+  - file: curid:163149794
+    match: The official search went on
+  - file: curid:1998449
+    match: Radio amateurs reported hearing calls
 - id: theories
   chapter: XIII. The Theories
   narration: 'Most historians believe the simplest answer: the Electra ran out of fuel, ditched near Howland, and sank, perhaps
@@ -365,8 +412,16 @@ scenes:
   images:
   - file: curid:52963425
     match: Most historians believe the simplest
+  - file: curid:178156162
+    match: ditched near Howland
+  - file: curid:12532239
+    match: now Nikumaroro
   - file: curid:52963440
     match: that she turned back to
+  - file: curid:4081546
+    match: In 1970 a book even
+  - file: curid:67799227
+    match: found no wreck
 - id: legacy
   chapter: XIV. The Girl Who Walked Alone
   narration: 'The truth may be that there is no secret at all: just a small island, a big ocean, a radio that would not give
@@ -378,8 +433,12 @@ scenes:
   images:
   - file: curid:141559748
     match: The truth may be that
+  - file: curid:163149883
+    match: a radio that would not
   - file: curid:183563436
     match: and an aeroplane with its
+  - file: curid:163149875
+    match: What made Amelia Earhart unforgettable
   - file: curid:87542654
     match: but how she lived
   - file: curid:108964048
@@ -388,10 +447,14 @@ scenes:
     match: and a woman who told
   - file: curid:108964063
     match: more than a thousand women
+  - file: curid:201193634
+    match: a generation she had inspired
   - file: curid:155231562
     match: The house where she was
   - file: curid:87542653
     match: run by the Ninety Nines
+  - file: curid:201194071
+    match: The Electra has never been
 - id: closing
   chapter: ''
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about Charles
