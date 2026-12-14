@@ -60,7 +60,29 @@ scenes:
     over its slipways, the Arrol Gantry, wide enough to build two of the giants side by side. Work on the Olympic began in
     1908, and on the Titanic in 1909. Their designed speed was about twenty one knots: slower than the Cunard greyhounds,
     but fast enough to cross the Atlantic in under a week.'
-  images: []
+  images:
+  - file: curid:41950279
+    match: two men sat down to
+  - file: curid:202028834
+    match: and Lord Pirrie
+  - file: curid:70738287
+    match: was about to launch the
+  - file: curid:7107053
+    match: the fastest ships in the
+  - file: curid:83268472
+    match: Instead it would build three
+  - file: curid:19181970
+    match: each about two hundred and
+  - file: curid:10433990
+    match: and the third
+  - file: curid:66689181
+    match: They were so big that
+  - file: curid:141340393
+    match: wide enough to build two
+  - file: curid:18496885
+    match: Work on the Olympic began
+  - file: curid:18496939
+    match: Their designed speed was about
 - id: name
   chapter: II. Gigantic?
   narration: For more than a century, people have argued about the third ship's name. Some newspapers in November 1911 reported
@@ -68,7 +90,19 @@ scenes:
     after the Titanic sank, the company quietly chose a less boastful name. White Star and Harland and Wolff always denied
     it. The shipyard's own archive manager and historian, Tom McCluskie, said he had never seen any official reference to
     the name Gigantic. Whatever she was first meant to be called, she was launched as Britannic.
-  images: []
+  images:
+  - file: curid:3554500
+    match: For more than a century
+  - file: curid:19048607
+    match: Some newspapers in November 1911
+  - file: curid:66685074
+    match: The story goes that after
+  - file: curid:67717986
+    match: White Star and Harland and
+  - file: curid:5625261
+    match: Tom McCluskie
+  - file: curid:161069164
+    match: Whatever she was first meant
 - id: after
   chapter: III. After the Titanic
   narration: Her keel was laid on the thirtieth of November 1911, on the slip where the Olympic had been built. Five months
@@ -78,7 +112,35 @@ scenes:
     survive only four. She was made wider, and given a bigger turbine. And on her boat deck appeared huge new gantry davits,
     like cranes, each able to launch six lifeboats, even on the far side of the ship. She would carry forty eight lifeboats,
     room for more than everyone on board. No ship would ever again run out of boats, they said.
-  images: []
+  images:
+  - file: curid:5882723
+    match: Her keel was laid on
+  - file: curid:19050971
+    match: on the slip where the
+  - file: curid:88804413
+    match: Five months later
+  - file: curid:97860932
+    match: and the work on her
+  - file: curid:97861072
+    match: The inquiries had shown what
+  - file: curid:99222274
+    match: and the Britannic was redesigned
+  - file: curid:99222278
+    match: Six of her fifteen watertight
+  - file: curid:99222279
+    match: and she was made to
+  - file: curid:41879929
+    match: The Titanic could survive only
+  - file: curid:97861652
+    match: and given a bigger turbine
+  - file: curid:7416860
+    match: And on her boat deck
+  - file: curid:83268464
+    match: each able to launch six
+  - file: curid:36404853
+    match: She would carry forty eight
+  - file: curid:19014205
+    match: room for more than everyone
 - id: launch
   chapter: IV. Launched into a War
   narration: 'All these changes took time. The Britannic was not launched until the twenty sixth of February 1914, and the
@@ -88,7 +150,19 @@ scenes:
     cabin, and a pipe organ ordered from Germany. But in August 1914, the First World War began. Shipyards were ordered to
     put warships first, and work on the Britannic slowed almost to a stop. In May 1915 she was made ready to enter service
     at four weeks'' notice. That same month, the Lusitania was sunk off Ireland.'
-  images: []
+  images:
+  - file: curid:97861200
+    match: All these changes took time
+  - file: curid:99222275
+    match: There were speeches for the
+  - file: curid:99222280
+    match: and in September she went
+  - file: curid:99222282
+    match: private bathrooms in almost every
+  - file: curid:99222284
+    match: the First World War began
+  - file: curid:99222285
+    match: In May 1915 she was
 - id: hospital
   chapter: V. The Hospital Ship
   narration: 'In 1915 the Allies landed at Gallipoli, and the wounded came in thousands. Large hospital ships were needed.
@@ -100,7 +174,27 @@ scenes:
     Mudros, on the Greek island of Lemnos, the base for the Dardanelles, calling at Naples on the way for coal. Her days followed
     a strict routine: patients woken at six, breakfast at half past, the captain''s inspection, lunch at half past twelve,
     tea at half past four, and lights out at half past eight.'
-  images: []
+  images:
+  - file: curid:9599974
+    match: In 1915 the Allies landed
+  - file: curid:97094986
+    match: Large hospital ships were needed
+  - file: curid:97861544
+    match: the Britannic was requisitioned
+  - file: curid:97862252
+    match: and she became His Majesty's
+  - file: curid:97872578
+    match: three thousand three hundred and
+  - file: curid:98907082
+    match: three hundred and thirty six
+  - file: curid:98907179
+    match: On the twenty third of
+  - file: curid:98907266
+    match: the base for the Dardanelles
+  - file: curid:99481187
+    match: breakfast at half past
+  - file: curid:99481188
+    match: lunch at half past twelve
 - id: recall
   chapter: VI. Back to War
   narration: She made three voyages, and in June 1916 she came home to Belfast to be turned back into a passenger liner. The
@@ -108,7 +202,11 @@ scenes:
     the Admiralty recalled her. She went back to the Mediterranean, came through a violent storm on the way to Naples, and
     on another voyage her crew were quarantined at Mudros after an outbreak of food poisoning. On the twelfth of November
     1916 she left Southampton on her sixth voyage.
-  images: []
+  images:
+  - file: curid:97872407
+    match: She made three voyages
+  - file: curid:97872959
+    match: On the twenty sixth of
 - id: violet
   chapter: VII. Miss Unsinkable
   narration: 'Among those on board was a twenty nine year old nurse of the Voluntary Aid Detachment, Violet Jessop. She had
@@ -118,7 +216,17 @@ scenes:
     it was lowered, an officer handed her a baby to look after. In the morning she was picked up by the Carpathia. Now she
     was on the third sister. Two other Titanic survivors were on the Britannic with her: the stoker Arthur Priest, and the
     lookout Archie Jewell.'
-  images: []
+  images:
+  - file: curid:103255377
+    match: Among those on board was
+  - file: curid:177884271
+    match: and had gone to sea
+  - file: curid:197795089
+    match: off the Isle of Wight
+  - file: curid:192307932
+    match: she was ordered into lifeboat
+  - file: curid:191782633
+    match: In the morning she was
 - id: kea
   chapter: VIII. The Kea Channel
   narration: 'A storm kept the Britannic at Naples, and Captain Bartlett sailed in a break in the weather. Early on the twenty
@@ -127,7 +235,9 @@ scenes:
     crew, three hundred and fifteen men of the Royal Army Medical Corps, seventy seven nurses and the captain. She was on
     her way out to collect the wounded, so there were no patients yet. A month before, on the twenty first of October, the
     German submarine U-73, commanded by Gustav Sieß, had laid mines in that channel.'
-  images: []
+  images:
+  - file: curid:41991990
+    match: A storm kept the Britannic
 - id: mine
   chapter: IX. Fifty Five Minutes
   narration: 'At twelve minutes past eight, as the staff sat at breakfast, there was an explosion on the starboard side, near
@@ -153,7 +263,9 @@ scenes:
     four. About a hundred and fifty reached the little port of Korissia on Kea, where the surviving doctors and nurses treated
     the injured on the quayside, using aprons and pieces of lifebelt as bandages. Of the one thousand and sixty six people
     on board, one thousand and thirty six survived. The Britannic was the largest ship lost in the First World War.
-  images: []
+  images:
+  - file: curid:5252166
+    match: Compared with the Titanic
 - id: organ
   chapter: XI. The Lost Organ
   narration: 'Many of the treasures meant for the Britannic never reached her. The pipe organ ordered from the Welte company
@@ -162,7 +274,11 @@ scenes:
     its main parts by the German organ builders: Britanik. The organ that was built for the Titanic''s sister still plays,
     in a Swiss museum. After the war, Germany handed over ships as reparations, and White Star received the giant liner Bismarck
     to replace the Britannic. She sailed as the Majestic.'
-  images: []
+  images:
+  - file: curid:30177011
+    match: Many of the treasures meant
+  - file: curid:26823638
+    match: found a word written on
 - id: wreck
   chapter: XII. Cousteau Finds Her
   narration: 'On the thirteenth of November 1975, the French explorer Jacques Cousteau found the wreck with sonar, about a
@@ -174,7 +290,13 @@ scenes:
     doors open. Divers have died exploring her. In 2025 Greece announced that her lookout bell had been raised. The last survivor
     of the Britannic, George Perman, who had been a fifteen year old Scout on board, died in the year 2000. Violet Jessop
     went back to sea after the war, and retired to a village in Suffolk. She died in 1971, at the age of eighty three.'
-  images: []
+  images:
+  - file: curid:67582754
+    match: On the thirteenth of November
+  - file: curid:34685724
+    match: Her bow is badly bent
+  - file: curid:141158716
+    match: In 2025 Greece announced that
 - id: closing
   chapter: ''
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic

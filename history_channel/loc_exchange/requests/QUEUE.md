@@ -1073,3 +1073,10 @@ Tell Chrome which scenes still need more.
 - `kansas` (I), `lessons` (III): Атчисон, дом-музей, Iowa State Fair ~1908; Neta Snook, Kinner Airster «Canary», Long Beach 1920–21 — 6 шт.
 - `boston` (IV): Denison House, Medford/Quincy (Dennison Airport) 1927–28 — 3 шт.
 - `around` (IX), `howland` (X), `search` (XII): остановки 1937 (Natal, Dakar, Karachi, Bandung/Lae), USCGC Itasca 1937, USS Colorado и самолёты поиска июль 1937, газеты 2–5 июля 1937 (только PD) — 10 шт.
+
+
+## britannic-1916 — сценарий готов (~14 мин, 12 глав), 61 фото; нужно ~50 (PD/CC BY)
+- `mine`/`kea`/`rescue`: гибель 21.11.1916 — французская пресса (Gallica «Navire-hôpital britannique coulé»), Le Miroir/L'Illustration 1916, HMS Scourge/Heroic, Кея/Корисия, Пирей, выжившие (Britannic's survivors.jpg).
+- `hospital`/`recall`: госпитальные суда 1915–16 (интерьеры, медсёстры VAD, Мудрос/Лемнос, Галлиполи раненые), капитан Bartlett.
+- `organ`: Welte-орган в Seewen (CC BY, если есть), `wreck`: Кусто 1975 (только PD/CC BY), Simon Mills.
+- `cold-open`: 3–4 сильных горизонтальных кадра Britannic в белой окраске с красными крестами.
