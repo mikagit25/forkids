@@ -460,3 +460,99 @@ scenes:
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about Charles
     Lindbergh next.
   images: []
+summary: 'The full story of Amelia Earhart, from a Kansas girlhood and her first ride in an aeroplane to the first woman to
+  fly the Atlantic alone, and her attempt to fly around the world at the equator in 1937. Her last radio calls near tiny Howland
+  Island, what went wrong with the radio and the navigation, the costliest air and sea search in American history up to that time, and the theories
+  that never went away: crashed and sank, castaway on Nikumaroro, or captured by the Japanese. Told with photographs from
+  the Library of Congress, the Smithsonian, the National Archives and the press of the time.'
+localizations:
+  es:
+    title: 'Amelia Earhart: lo que realmente ocurrió en su último vuelo'
+    subtitle: Las últimas llamadas de radio, la búsqueda más costosa de la historia estadounidense y las teorías que nunca
+      desaparecieron
+    summary: 'La historia completa de Amelia Earhart: de su infancia en Kansas a primera mujer en cruzar sola el Atlántico,
+      y su intento de dar la vuelta al mundo en 1937. Sus últimas llamadas cerca de la isla Howland, qué falló, la gran búsqueda
+      de la Armada y las teorías: hundimiento, náufraga en Nikumaroro o capturada por los japoneses.'
+    chapters:
+    - Isla Howland, 2 de julio de 1937
+    - I. Es como volar
+    - II. El avión rojo
+    - III. Sabía que tenía que volar
+    - IV. La chica de Denison House
+    - V. Solo equipaje
+    - VI. Lady Lindy
+    - VII. Desde América
+    - VIII. El laboratorio volante
+    - IX. La vuelta al mundo
+    - X. Debemos estar sobre ustedes
+    - XI. Qué salió mal
+    - XII. La mayor búsqueda
+    - XIII. Las teorías
+    - XIV. La chica que caminaba sola
+  pt:
+    title: 'Amelia Earhart: o que realmente aconteceu em seu último voo'
+    subtitle: As últimas chamadas de rádio, a busca mais cara da história americana e as teorias que nunca desapareceram
+    summary: 'A história completa de Amelia Earhart: da infância no Kansas a primeira mulher a cruzar sozinha o Atlântico,
+      e sua tentativa de dar a volta ao mundo em 1937. As últimas chamadas perto da ilha Howland, o que deu errado, a grande
+      busca da Marinha e as teorias: afundou, náufraga em Nikumaroro ou capturada pelos japoneses.'
+    chapters:
+    - Ilha Howland, 2 de julho de 1937
+    - I. É como voar
+    - II. O avião vermelho
+    - III. Eu sabia que tinha de voar
+    - IV. A moça de Denison House
+    - V. Só bagagem
+    - VI. Lady Lindy
+    - VII. Da América
+    - VIII. O laboratório voador
+    - IX. A volta ao mundo
+    - X. Devemos estar sobre vocês
+    - XI. O que deu errado
+    - XII. A maior busca
+    - XIII. As teorias
+    - XIV. A moça que andava sozinha
+  fr:
+    title: 'Amelia Earhart : ce qui s''est vraiment passé lors de son dernier vol'
+    subtitle: Les derniers appels radio, la recherche la plus coûteuse de l'histoire américaine et les théories qui ne se
+      sont jamais éteintes
+    summary: 'L''histoire complète d''Amelia Earhart : de son enfance au Kansas à la première femme à traverser seule l''Atlantique,
+      et sa tentative de tour du monde en 1937. Ses derniers appels près de l''île Howland, ce qui a mal tourné, les grandes
+      recherches de la Navy et les théories : abîmée en mer, naufragée sur Nikumaroro ou capturée par les Japonais.'
+    chapters:
+    - Île Howland, 2 juillet 1937
+    - I. C'est comme voler
+    - II. L'avion rouge
+    - III. Je savais que je devais voler
+    - IV. La jeune femme de Denison House
+    - V. Un simple bagage
+    - VI. Lady Lindy
+    - VII. Depuis l'Amérique
+    - VIII. Le laboratoire volant
+    - IX. Le tour du monde
+    - X. Nous devons être au-dessus de vous
+    - XI. Ce qui a mal tourné
+    - XII. La plus grande recherche
+    - XIII. Les théories
+    - XIV. La fille qui marchait seule
+  de:
+    title: 'Amelia Earhart: Was auf ihrem letzten Flug wirklich geschah'
+    subtitle: Die letzten Funksprüche, die teuerste Suche der amerikanischen Geschichte und die Theorien, die nie verschwanden
+    summary: 'Die ganze Geschichte von Amelia Earhart: von der Kindheit in Kansas bis zur ersten Frau, die allein über den
+      Atlantik flog, und ihr Versuch, 1937 die Welt zu umrunden. Die letzten Funksprüche bei der Howlandinsel, was schiefging,
+      die bis dahin teuerste Suche und die Theorien: ins Meer gestürzt, gestrandet auf Nikumaroro oder von den Japanern gefangen.'
+    chapters:
+    - Howlandinsel, 2. Juli 1937
+    - I. Es ist wie Fliegen
+    - II. Das rote Flugzeug
+    - III. Ich wusste, ich musste fliegen
+    - IV. Die junge Frau vom Denison House
+    - V. Nur Gepäck
+    - VI. Lady Lindy
+    - VII. Aus Amerika
+    - VIII. Das fliegende Labor
+    - IX. Um die Welt
+    - X. Wir müssten über Ihnen sein
+    - XI. Was schiefging
+    - XII. Die größte Suche
+    - XIII. Die Theorien
+    - XIV. Das Mädchen, das allein ging
