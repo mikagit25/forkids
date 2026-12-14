@@ -45,21 +45,21 @@ references:
 scenes:
 - id: cold-open
   chapter: ''
-  narration: On the morning of the twenty first of November 1916, the largest ship in the world flying the red cross was steaming
-    through a narrow channel in the Aegean Sea. She was the younger sister of the Titanic, built to be the safest of them
-    all. At twelve minutes past eight she struck a mine. Fifty five minutes later she was gone. On board was a nurse who had
-    already survived the Titanic.
+  narration: On the morning of the twenty first of November 1916, a giant hospital ship, painted white with great red crosses,
+    was steaming through a narrow channel in the Aegean Sea. She was the younger sister of the Titanic, built to be the safest
+    of them all. At twelve minutes past eight she struck a mine. Fifty five minutes later she was gone. On board was a nurse
+    who had already survived the Titanic.
   images: []
 - id: three
   chapter: I. Three Giants
   narration: 'In 1907, two men sat down to plan the future of the White Star Line: its chairman, J. Bruce Ismay, and Lord
     Pirrie, the head of the Harland and Wolff shipyard in Belfast. Their rival, Cunard, was about to launch the Lusitania
     and the Mauretania, the fastest ships in the world. White Star would not try to beat them for speed. Instead it would
-    build three ships of unmatched size and luxury, each about two hundred and seventy metres long. Even their names announced
-    their size: Olympic, Titanic, and the third, Britannic. They were so big that the shipyard had to build a new steel framework
-    over its slipways, the Arrol Gantry, wide enough to build two of the giants side by side. Work on the Olympic began in
-    1908, and on the Titanic in 1909. Their designed speed was about twenty one knots: slower than the Cunard greyhounds,
-    but fast enough to cross the Atlantic in under a week.'
+    build three ships of unmatched size and luxury. Even their names announced their size: Olympic, Titanic, and the third,
+    Britannic. They were so big that the shipyard had to build a new steel framework over its slipways, the Arrol Gantry,
+    wide enough to build two of the giants side by side. Work on the Olympic began in 1908, and on the Titanic in 1909. Their
+    designed speed was about twenty two knots: slower than the Cunard greyhounds, but fast enough to cross the Atlantic in
+    under a week.'
   images:
   - file: curid:41950279
     match: two men sat down to
@@ -197,11 +197,11 @@ scenes:
     match: lunch at half past twelve
 - id: recall
   chapter: VI. Back to War
-  narration: She made three voyages, and in June 1916 she came home to Belfast to be turned back into a passenger liner. The
-    government paid White Star seventy five thousand pounds for the work. It did not last. On the twenty sixth of August 1916
-    the Admiralty recalled her. She went back to the Mediterranean, came through a violent storm on the way to Naples, and
-    on another voyage her crew were quarantined at Mudros after an outbreak of food poisoning. On the twelfth of November
-    1916 she left Southampton on her sixth voyage.
+  narration: After several voyages, in June 1916 she came home to Belfast to be turned back into a passenger liner. The government
+    paid White Star seventy five thousand pounds for the work. It did not last. On the twenty sixth of August 1916 the Admiralty
+    recalled her. She went back to the Mediterranean, came through a violent storm on the way to Naples, and on another voyage
+    her crew were quarantined at Mudros after an outbreak of food poisoning. On the twelfth of November 1916 she left Southampton
+    on her sixth voyage.
   images:
   - file: curid:97872407
     match: She made three voyages
@@ -209,13 +209,12 @@ scenes:
     match: On the twenty sixth of
 - id: violet
   chapter: VII. Miss Unsinkable
-  narration: 'Among those on board was a twenty nine year old nurse of the Voluntary Aid Detachment, Violet Jessop. She had
+  narration: Among those on board was a twenty nine year old nurse of the Voluntary Aid Detachment, Violet Jessop. She had
     been born in Argentina to Irish parents, and had gone to sea as a stewardess, like her mother. In 1911 she was a stewardess
     on the Olympic when it collided with the British cruiser Hawke, off the Isle of Wight. In April 1912 she was transferred
-    to the Olympic''s new sister, the Titanic. On the night of the iceberg, she was ordered into lifeboat sixteen, and as
-    it was lowered, an officer handed her a baby to look after. In the morning she was picked up by the Carpathia. Now she
-    was on the third sister. Two other Titanic survivors were on the Britannic with her: the stoker Arthur Priest, and the
-    lookout Archie Jewell.'
+    to the Olympic's new sister, the Titanic. On the night of the iceberg, she was ordered into lifeboat sixteen, and as it
+    was lowered, an officer handed her a baby to look after. In the morning she was picked up by the Carpathia. Now she was
+    on the third sister.
   images:
   - file: curid:103255377
     match: Among those on board was
@@ -240,19 +239,19 @@ scenes:
     match: A storm kept the Britannic
 - id: mine
   chapter: IX. Fifty Five Minutes
-  narration: 'At twelve minutes past eight, as the staff sat at breakfast, there was an explosion on the starboard side, near
-    the bow. Doctors and nurses ran to their posts. Captain Bartlett ordered the watertight doors closed and an SOS sent.
-    Ships heard it, but the Britannic heard nothing back: the blast had snapped her radio aerial. The damage was worse than
-    it should have been. A watertight door between two boiler rooms failed to close. And along the lower decks, nurses had
-    opened the portholes to air the wards. Within minutes the ship had listed, the open portholes went under, and the water
-    poured in. With more than six compartments flooding, the safest of the sisters could not stay afloat. Bartlett turned
-    her towards Kea, hoping to beach her. Without his order, two lifeboats were lowered on the port side. The ship was still
-    moving, and they were drawn into her turning propellers and smashed. Violet Jessop was in one of them. She jumped, was
-    pulled under, and struck her head, but she survived. Thirty people were killed. By ten to nine, thirty five lifeboats
-    were away. At nine o''clock, with the water at D Deck, the captain sounded two long blasts on the whistle, and swam to
-    a boat. Violet Jessop watched the end. She dipped her head a little, she wrote, then a little lower and still lower. All
-    the deck machinery fell into the sea like a child''s toys. Then she took a fearful plunge, her stern rearing hundreds
-    of feet into the air, until with a final roar she disappeared into the depths. It was seven minutes past nine.'
+  narration: 'At twelve minutes past eight there was an explosion on the starboard side, near the bow. Doctors and nurses
+    ran to their posts. Captain Bartlett ordered the watertight doors closed and an SOS sent. Ships heard it, but the Britannic
+    heard nothing back: the blast had snapped her radio aerial. The damage was worse than it should have been. A watertight
+    door between two boiler rooms failed to close. And along the lower decks, nurses had opened the portholes to air the wards.
+    Within minutes the ship had listed, the open portholes went under, and the water poured in. With more than six compartments
+    flooding, the safest of the sisters could not stay afloat. Bartlett turned her towards Kea, hoping to beach her. Without
+    his order, two lifeboats were lowered on the port side. The ship was still moving, and they were drawn into her turning
+    propellers and smashed. Violet Jessop was in one of them. She jumped into the sea and suffered a serious head injury,
+    but she survived. By ten to nine, thirty five lifeboats were away. At nine o''clock, with the water at D Deck, the captain
+    sounded two long blasts on the whistle, the signal to abandon ship. Violet Jessop watched the end. She dipped her head
+    a little, she wrote, then a little lower and still lower. All the deck machinery fell into the sea like a child''s toys.
+    Then she took a fearful plunge, her stern rearing hundreds of feet into the air, until with a final roar she disappeared
+    into the depths. It was seven minutes past nine.'
   images: []
 - id: rescue
   chapter: X. Fishermen of Kea
@@ -262,7 +261,8 @@ scenes:
     boats and took on three hundred and thirty nine survivors; the armed boarding steamer Heroic took four hundred and ninety
     four. About a hundred and fifty reached the little port of Korissia on Kea, where the surviving doctors and nurses treated
     the injured on the quayside, using aprons and pieces of lifebelt as bandages. Of the one thousand and sixty six people
-    on board, one thousand and thirty six survived. The Britannic was the largest ship lost in the First World War.
+    on board, one thousand and thirty six survived. Thirty died. The Britannic was the largest ship lost in the First World
+    War.
   images:
   - file: curid:5252166
     match: Compared with the Titanic
@@ -286,10 +286,10 @@ scenes:
     Macbeth Mitchell, then eighty six. The Britannic lies on her starboard side, hiding the hole made by the mine. Her bow
     is badly bent, because she was longer than the sea was deep: her bow hit the bottom while her stern was still above the
     surface. In 1995 Robert Ballard, who found the Titanic, visited her. In 1996 the wreck was bought by the historian Simon
-    Mills. In 2003 divers found mine anchors near the wreck, confirming the German records of U-73, and found several watertight
-    doors open. Divers have died exploring her. In 2025 Greece announced that her lookout bell had been raised. The last survivor
-    of the Britannic, George Perman, who had been a fifteen year old Scout on board, died in the year 2000. Violet Jessop
-    went back to sea after the war, and retired to a village in Suffolk. She died in 1971, at the age of eighty three.'
+    Mills. In 2003 divers found mine anchors near the wreck, confirming the German records of U-73. In 2025 Greece announced
+    that her lookout bell had been raised. The last survivor of the Britannic, George Perman, who had been a fifteen year
+    old Scout on board, died in the year 2000. Violet Jessop went back to sea after the war, and retired to a village in Suffolk.
+    She died in 1971, at the age of eighty three.'
   images:
   - file: curid:67582754
     match: On the thirteenth of November
