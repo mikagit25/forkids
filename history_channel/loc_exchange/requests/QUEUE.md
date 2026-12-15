@@ -1087,3 +1087,11 @@ Tell Chrome which scenes still need more.
 - `message` (VI) / `talks` (III): Номура и Курусу у Хэлла (ноябрь–декабрь 1941, Harris & Ewing), посольство Японии в Вашингтоне, Cordell Hull — 6 шт.
 - `radar` (V) / `midget` (IV): SCR-270, Opana Point, USS Ward, сверхмалая подлодка Ha-19 на берегу — 5 шт.
 - `knew` (XIV): Kimmel, Short, Roberts Commission 1942, слушания Конгресса 1945–46 — 6 шт.
+
+## amelia-earhart-1937 — СРОЧНО, выход 25.12 (озвучено, 15.4 мин; framing 15.12: не хватает ~35 фото). PD/CC0/CC BY, до 1945:
+- `theories` (+8): Никумароро/Гарднер 1930-е (британская колонизация 1938–40), USS Colorado гидросамолёты над островами 1937, Маршалловы о-ва/Сайпан 1930-х, Итаска 1937.
+- `kansas` (+4) / `cold-open` (+3): Атчисон 1890–1910, дом деда (Earhart Birthplace), Earhart ребёнком/подростком (LoC/Purdue/Schlesinger если PD), Iowa State Fair 1907, Чикаго Hyde Park HS.
+- `lessons` (+5): Лонг-Бич 1920–21, Kinner Field/Kinner Airster, Frank Hawks, ранние лицензии/FAI 1923.
+- `why` (+4) / `search` (+2): Itasca 1937 (радиорубка, NARA 26-G), радиопеленгатор, USS Colorado/Lexington в поиске июль 1937, газетные заголовки июля 1937.
+- `howland` (+4) / `around` (+2): Лаэ 1937 (Guinea Airways), Electra в Майами/Пуэрто-Рико/Карачи июнь 1937, Нунан 1937.
+- `boston` (+5): Denison House Boston 1920-х, Бостон 1920-х, Dennison Airport, Earhart социальный работник.

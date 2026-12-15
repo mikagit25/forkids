@@ -68,6 +68,9 @@ scenes:
     match: with the help of an
   - file: curid:113932772
     match: a thing of rusty wire
+  - file: curid:69856723
+  - file: curid:36299364
+  - file: curid:96856552
 - id: toronto
   chapter: II. The Red Aeroplane
   narration: At Christmas in 1917, visiting her sister in Toronto, she saw wounded soldiers coming home from the war. She
@@ -76,7 +79,14 @@ scenes:
     headaches for the rest of her life. At an air show in Toronto, a war pilot dived his little red plane at her and a friend
     to make them run. She stood her ground. I believe, she said later, that little red aeroplane said something to me as it
     swished by.
-  images: []
+  images:
+  - file: curid:53063541
+  - file: curid:12123363
+  - file: curid:40108027
+  - file: curid:199006823
+  - file: curid:113606020
+  - file: curid:192052317
+  - file: curid:192052315
 - id: lessons
   chapter: III. I Knew I Had to Fly
   narration: On the twenty eighth of December 1920, in Long Beach, California, her father took her to an air meet. The next
@@ -91,6 +101,9 @@ scenes:
     match: On the twenty eighth of
   - file: curid:167614041
     match: and on the third of
+  - file: curid:9545301
+  - file: curid:6463159
+  - file: curid:146375243
 - id: boston
   chapter: IV. The Girl in Denison House
   narration: 'Money ran out. A bad investment swallowed her inheritance, and she sold her planes. After her parents divorced,
@@ -139,8 +152,6 @@ scenes:
     match: The radio failed
   - file: curid:146375230
     match: at Burry Port
-  - file: curid:146375243
-    match: Amelia became world famous overnight
   - file: curid:111508074
     match: Bill did all the flying
   - file: curid:167576822
@@ -269,8 +280,6 @@ scenes:
     landing gear collapsed, and the plane slid along on its belly. Nobody was hurt, but the aircraft had to be shipped back
     to California for repairs. Some witnesses said a tyre had burst. Others said the pilot had made a mistake.'
   images:
-  - file: curid:37655244
-    match: There was one flight she
   - file: curid:142795339
     match: as near its waistline as
   - file: curid:25878426
@@ -283,10 +292,6 @@ scenes:
     match: a ship's captain and radio
   - file: curid:107302627
     match: who had charted Pan American's
-  - file: curid:33436910
-    match: In March 1937 they set
-  - file: curid:27940553
-    match: and reached Hawaii
   - file: curid:79010776
     match: the Electra swung out of
   - file: curid:169570428
@@ -306,6 +311,9 @@ scenes:
     match: By the time the Electra
   - file: curid:134748951
     match: the plan had changed
+  - file: curid:37655244
+  - file: curid:33436910
+  - file: curid:6443954
   maps:
   - match: On the first of June 1937
     style: route
@@ -351,6 +359,11 @@ scenes:
     match: On the morning of the
   - file: curid:169570440
     match: But the ship's direction finder
+  - file: curid:77740792
+  - file: curid:77740794
+  - file: curid:77740790
+  - file: curid:77740791
+  - file: curid:77740795
   maps:
   - match: Its target was Howland Island
     style: route
@@ -459,12 +472,13 @@ scenes:
   chapter: ''
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about Charles
     Lindbergh next.
-  images: []
+  images:
+  - file: curid:27940553
 summary: 'The full story of Amelia Earhart, from a Kansas girlhood and her first ride in an aeroplane to the first woman to
   fly the Atlantic alone, and her attempt to fly around the world at the equator in 1937. Her last radio calls near tiny Howland
-  Island, what went wrong with the radio and the navigation, the costliest air and sea search in American history up to that time, and the theories
-  that never went away: crashed and sank, castaway on Nikumaroro, or captured by the Japanese. Told with photographs from
-  the Library of Congress, the Smithsonian, the National Archives and the press of the time.'
+  Island, what went wrong with the radio and the navigation, the costliest air and sea search in American history up to that
+  time, and the theories that never went away: crashed and sank, castaway on Nikumaroro, or captured by the Japanese. Told
+  with photographs from the Library of Congress, the Smithsonian, the National Archives and the press of the time.'
 localizations:
   es:
     title: 'Amelia Earhart: lo que realmente ocurrió en su último vuelo'
