@@ -1,0 +1,42 @@
+# Chrome 15.12 - AMELIA EARHART search/why: USS Colorado (Commons) + USCG Historian photos (public domain, credit USCG Historian / National Archives). USCG files NOT in inbox - GitHub upload from Chrome kept stalling; please download from url (media.defense.gov direct JPG).
+items:
+  - scene: search
+    kind: photo
+    source: commons
+    title: "File:USS Colorado (BB-45) New York 1932.jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Colorado_(BB-45)_New_York_1932.jpg
+    size: 1897x1507
+    license: "Public domain"
+    note: "USS Colorado c.1932 - the battleship whose floatplanes searched the Phoenix Islands (incl. Gardner/Nikumaroro) in July 1937"
+  - scene: search
+    kind: photo
+    source: commons
+    title: "File:USS Colorado (BB-45) overhead view 1932.jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Colorado_(BB-45)_overhead_view_1932.jpg
+    size: 1897x1489
+    license: "Public domain"
+    note: "USS Colorado overhead view c.1932 (catapult floatplanes visible?)"
+  - scene: why
+    kind: photo
+    source: uscg
+    url: https://media.defense.gov/2023/Jul/20/2003263681/-1/-1/0/230720-G-G0000-102.JPG
+    page: https://www.history.uscg.mil/Our-Collections/Photos/igphoto/2003263681/
+    size: 6573x5089
+    license: "Public domain (USCG / US gov)"
+    note: "Radio room and radiomen of a 250-ft Lake-class cutter, c.1934 - USCG Historian says it could be CGC ITASCA (Itasca was Lake class). Use as the radio room where Earhart was heard."
+  - scene: search
+    kind: photo
+    source: uscg
+    url: https://media.defense.gov/2022/Mar/14/2002955993/-1/-1/0/370702-G-CG969-1001.JPG
+    page: https://www.history.uscg.mil/Our-Collections/Photos/igphoto/2002955993/
+    size: 5616x3744
+    license: "Public domain (USCG / US gov)"
+    note: "ITASCA logbook page 2 July 1937 (National Archives) - documents the shift from aid-to-navigation to search and rescue for Earhart."
+  - scene: why
+    kind: photo
+    source: uscg
+    url: (see page - DOWNLOAD PHOTO link, VIRIN 230720-G-G0000-104)
+    page: https://www.history.uscg.mil/Our-Collections/Photos/igphoto/2003263687/
+    size: 6568x5084
+    license: "Public domain (USCG / US gov)"
+    note: "Wardroom of a 250-ft Lake-class cutter, c.1934 (could be Itasca) - optional"
