@@ -45,14 +45,23 @@ scenes:
     Parliament had already done something even stranger: the year 1751 began in late March and ended on the thirty first of
     December, less than ten months later. For most of English history, New Year''s Day was not in January at all. So who decided
     when the year begins, and how did a newspaper in New York turn the stroke of midnight into the biggest party on earth?'
-  images: []
+  images:
+  - file: curid:34912405
+  - file: curid:6369840
+  - file: curid:26749729
 - id: spring
   chapter: I. A New Year in Spring
   narration: 'For most of history, the year did not begin in the dead of winter. In ancient Babylon, around four thousand
     years ago, the new year was a spring festival, in the month of Nisan, around the March equinox, when the land came back
     to life. The earliest Roman calendar began in March too, and had only ten months. That is why our ninth to twelfth months
     still carry the wrong numbers: September, October, November and December mean the seventh, eighth, ninth and tenth months.'
-  images: []
+  images:
+  - file: curid:66455941
+  - file: curid:36125352
+  - file: curid:157794527
+  - file: curid:60511715
+  - file: curid:18804257
+  - file: curid:46341642
 - id: janus
   chapter: II. The Two Faced God
   narration: 'January was named after Janus, the Roman god of doorways and beginnings, who was shown with two faces, one looking
@@ -61,7 +70,15 @@ scenes:
     slowly became the start of the year. In 46 BC Julius Caesar reformed the calendar: three hundred and sixty five days,
     with an extra day every fourth year. His Julian calendar came into force on the first of January, 45 BC, and was used
     across Europe for more than sixteen hundred years.'
-  images: []
+  images:
+  - file: curid:148504177
+  - file: curid:73369089
+  - file: curid:184333481
+  - file: curid:161649843
+  cards:
+  - big: 1 Jan 45 BC
+    text: Caesar's Julian calendar comes into force
+    match: His Julian calendar came into force
 - id: which
   chapter: III. Which New Year?
   narration: 'But the Christian world was not comfortable with a pagan new year. In medieval Europe, the year began on many
@@ -85,6 +102,14 @@ scenes:
     only in 1923.'
   images:
   - file: curid:89412742
+  - file: curid:135486307
+  - file: curid:82454407
+  - file: curid:60164641
+  - file: curid:36597519
+  cards:
+  - big: 4 → 15 Oct 1582
+    text: ten days removed by Pope Gregory XIII
+    match: Thursday the fourth of October 1582
 - id: feb30
   chapter: V. The Thirtieth of February
   narration: 'Other countries had even stranger journeys. Sweden decided to catch up gradually, by skipping leap days one
@@ -94,7 +119,17 @@ scenes:
     decreed that Wednesday the thirty first of January would be followed by Thursday the fourteenth of February. That is why
     the October Revolution is remembered on the seventh of November. And because the Russian Orthodox Church kept the old
     calendar, many people in Russia and Eastern Europe still celebrate a second, Old New Year, on the fourteenth of January.'
-  images: []
+  images:
+  - file: curid:81429768
+  - file: curid:119775375
+  - file: curid:113997834
+  cards:
+  - big: 30 February 1712
+    text: the only one in history, in Sweden
+    match: the thirtieth of February
+  - big: 31 Jan → 14 Feb 1918
+    text: Soviet Russia drops thirteen days
+    match: In 1918 the Bolshevik
 - id: eleven
   chapter: VI. Give Us Our Eleven Days
   narration: 'Britain finally gave in with the Calendar Act of 1750, known as Chesterfield''s Act after the Earl of Chesterfield,
@@ -108,6 +143,13 @@ scenes:
     words lying on the floor of an election dinner.'
   images:
   - file: curid:152837
+  - file: curid:6363292
+  - file: curid:6363290
+  - file: curid:89893513
+  cards:
+  - big: 2 → 14 Sept 1752
+    text: Britain and its colonies lose eleven days
+    match: Wednesday the second of September
 - id: auld
   chapter: VII. Auld Lang Syne
   narration: In Scotland, New Year, or Hogmanay, was the great winter festival, and it gave the world its New Year's song.
@@ -115,7 +157,13 @@ scenes:
     that had never been in print, and that he had taken it down from an old man. Parts of it had in fact been printed decades
     earlier. Auld lang syne means old long since, or for the sake of old times. In 1799 it was set to the tune we sing today,
     and Scottish emigrants carried it all over the world.
-  images: []
+  images:
+  - file: curid:165663228
+  - file: curid:149790103
+  - file: curid:37600928
+  - file: curid:90352734
+  - file: curid:10094594
+  - file: curid:35494092
 - id: firstfoot
   chapter: VIII. The First Foot
   narration: 'Scotland also kept one of the oldest New Year customs: first footing. The first person to step into a house
@@ -125,6 +173,7 @@ scenes:
     the new year. In return, he is given food and drink.'
   images:
   - file: curid:5598805
+  - file: curid:36519284
 - id: resolutions
   chapter: IX. Promises
   narration: The New Year's resolution is older than the date itself. Around four thousand years ago, at their spring new
@@ -135,7 +184,13 @@ scenes:
     began holding watchnight services, praying as the old year ended. On the night of the thirty first of December 1862, enslaved
     African Americans gathered in churches to wait for midnight, when President Lincoln's Emancipation Proclamation would
     take effect. They called it Freedom's Eve.
-  images: []
+  images:
+  - file: curid:100909372
+  - file: curid:115190474
+  - file: curid:39353937
+  - file: curid:65440764
+  - file: curid:135348972
+  - file: curid:37141014
 - id: square
   chapter: X. The Party at Times Square
   narration: 'In America, the big public New Year''s party used to happen downtown, around Trinity Church, where crowds gathered
@@ -150,6 +205,10 @@ scenes:
   - file: curid:66364897
   - file: curid:65903437
   - file: curid:15998536
+  - file: curid:143076042
+  - file: curid:68110388
+  - file: curid:85314205
+  - file: curid:68099523
 - id: ball
   chapter: XI. The Ball Drops
   narration: 'Ochs wanted something new. His chief electrician, Walter Palmer, suggested a time ball, after seeing one on
@@ -162,6 +221,12 @@ scenes:
   images:
   - file: curid:67136899
   - file: curid:30929450
+  - file: curid:42683736
+  - file: curid:42683420
+  cards:
+  - big: 31 Dec 1907
+    text: the first ball drop in Times Square
+    match: On the thirty first of December 1907
 - id: lombardo
   chapter: XII. Mr. New Year's Eve
   narration: From 1929, many Americans spent New Year's Eve with the radio. That year a Canadian bandleader, Guy Lombardo,
@@ -171,12 +236,20 @@ scenes:
     as Mr. New Year's Eve.
   images:
   - file: curid:183631556
+  - file: curid:451574
+  - file: curid:88955354
+  - file: curid:46805260
+  - file: curid:44851257
+  - file: curid:42837306
 - id: dimout
   chapter: XIII. The Silent New Years
   narration: Only twice has the ball not dropped. During the Second World War, New York was under wartime lighting restrictions.
     On the New Year's Eves of 1942 and 1943, the ball stayed dark. Instead, the crowd in Times Square kept a minute of silence
     just before midnight, and then the sound of church bells was played from sound trucks parked in the square.
-  images: []
+  images:
+  - file: curid:34096133
+  - file: curid:16936051
+  - file: curid:17012450
 - id: grapes
   chapter: XIV. Twelve Grapes and Other Customs
   narration: 'Many New Year customs are younger than they look. In Spain, people eat twelve grapes at midnight, one for each
@@ -185,7 +258,11 @@ scenes:
     celebration in Times Square only in 1979, and on television in the 1960s. Today the ball in Times Square is twelve and
     a half feet wide, covered with crystal panels and thousands of lights. But it still does exactly what the first one did
     in 1907: it falls for the last seconds of the year.'
-  images: []
+  images:
+  - file: curid:19248622
+  - file: curid:85197799
+  - file: curid:114897607
+  - file: curid:140036526
 - id: closing
   chapter: ''
   narration: From a spring festival in Babylon to a ball on a flagpole in New York. Happy New Year from Archive Tales. If
