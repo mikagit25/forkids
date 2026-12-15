@@ -1,0 +1,179 @@
+title: 'When Christmas Was Banned: The Surprising History of Christmas'
+intro_chapter: Boston, 1659
+subtitle: From a crime in Puritan Boston to the tree, the card, the lights and the man in the red suit
+slug: christmas-history
+language: en
+era:
+- 1600
+- 1960
+visual_context: Christmas history Puritans Santa Claus Thomas Nast Christmas tree Victorian
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 20261225
+  mood: warm
+thumbnail:
+  scene: nast
+  big: CHRISTMAS BANNED
+  small: '1659'
+playlists: []
+tags:
+- history of Christmas
+- when Christmas was banned
+- Puritans Christmas
+- Santa Claus history
+- Thomas Nast
+- Christmas tree history
+- A Christmas Carol
+- Yes Virginia
+- NORAD Santa
+- Christmas facts
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: Christmas; Christmas controversies; Santa Claus; Thomas Nast; A Visit from St. Nicholas; Christmas tree; A Christmas
+  Carol; Christmas card; Yes, Virginia; Christmas lights; National Christmas Tree; NORAD Tracks Santa (texts in research,
+  not in git)'
+scenes:
+- id: cold-open
+  chapter: ''
+  narration: In 1659, in Boston, it became a crime to celebrate Christmas. Anyone caught feasting or refusing to work on the
+    twenty fifth of December could be fined five shillings. In England, a few years earlier, Parliament had abolished the
+    holiday altogether, and Oliver Cromwell's soldiers were ordered to confiscate Christmas dinners. So how did a forbidden
+    festival become the biggest holiday of the year, with a tree, cards, lights, and a man in a red suit? Almost every part
+    of the Christmas we know is younger than you think.
+  images: []
+- id: date
+  chapter: I. Why the Twenty Fifth?
+  narration: The Bible does not give a date for the birth of Jesus. Early Christians remembered it, but did not agree on a
+    day. The earliest document to name the twenty fifth of December is a Roman calendar known as the Chronograph of 354; historians
+    date that part of it to the year 336. The same calendar names the twenty fifth of December as the birthday of the Invincible
+    Sun, a Roman god. In the Roman world it was the traditional date of the winter solstice, and a festival of the sun had
+    been held on that day since the year 274. A week before came Saturnalia, the most popular Roman holiday, with feasting,
+    gambling and gifts. Whether the Church chose the date to replace the pagan festivals, or for reasons of its own, historians
+    still argue.
+  images: []
+- id: misrule
+  chapter: II. The Lord of Misrule
+  narration: 'In the Middle Ages, Christmas was not a quiet family day. It was a public festival that lasted twelve days,
+    until Epiphany on the sixth of January. Lords held huge feasts: in 1377, King Richard the Second of England gave a Christmas
+    dinner at which twenty eight oxen and three hundred sheep were eaten. Carols were at first dances in a ring, and some
+    churchmen condemned them as lewd. Misrule was part of the fun: drinking, gambling, dressing up, and turning the world
+    upside down for a few days. Gifts were usually given at New Year, not at Christmas, and by the seventeenth century the
+    English Christmas meant lavish dinners, masques and pageants. To some Protestants, all of this was a scandal.'
+  images: []
+- id: ban
+  chapter: III. The Year Christmas Was Cancelled
+  narration: 'The Puritans, the strictest English Protestants, found no Christmas in the Bible. To them it was a Catholic
+    invention, the trappings of popery, an excuse for drunkenness and disorder. In 1640 the Parliament of Scotland abolished
+    Christmas. After the Civil War, the Puritans who now ruled England went further: in 1647 Parliament banned the celebration
+    of Christmas, and the day was to be kept as a day of fasting. Oliver Cromwell ordered his troops to confiscate any special
+    meals made on Christmas Day. People did not accept it quietly. Pro Christmas riots broke out in several cities. In Canterbury
+    the rioters held the town for weeks, decorated doorways with holly and shouted royalist slogans, and in places crowds
+    brought out footballs as a sign of festive misrule. In 1652 an anonymous pamphlet, The Vindication of Christmas, mourned
+    the old customs: roast apples on the fire, cards, dancing, carols and old Father Christmas. Many families kept the feast
+    in secret, and sang carols behind closed doors.'
+  images: []
+- id: restored
+  chapter: IV. The King Comes Home
+  narration: The ban lasted thirteen years. In 1660 King Charles the Second returned to the throne, the Puritan laws were
+    declared void, and Christmas was legal again in England. But it did not bounce back everywhere. In Scotland, the Presbyterian
+    church discouraged it for centuries, and Christmas Day did not become a bank holiday in Scotland until 1871.
+  images: []
+- id: boston
+  chapter: V. Five Shillings in Boston
+  narration: Across the ocean, the Puritans of New England felt the same way. The Pilgrims who landed at Plymouth spent their
+    first Christmas in America, in 1620, at work, building their first house. Ministers such as Cotton Mather preached against
+    the holiday, because scripture did not command it and because the celebrations were often rowdy. In 1659 Massachusetts
+    made it an offence to keep Christmas, with a fine of five shillings. The law was repealed in the 1680s, after England
+    sent a royal governor, Edmund Andros. But it was not until the middle of the nineteenth century that Christmas became
+    fashionable in New England.
+  images: []
+- id: nick
+  chapter: VI. Saint Nicholas Comes to New York
+  narration: 'The man who would bring the presents arrived through New York. Dutch settlers had brought Sinterklaas, Saint
+    Nicholas, the bishop who gave gifts to children in early December. The name Santa Claus appeared in the American press
+    in 1773. In 1809 the writer Washington Irving, in a comic history of New York, turned him into a jolly Dutch figure with
+    a pipe. Then, on the twenty third of December 1823, a newspaper in Troy, New York, the Sentinel, printed an anonymous
+    poem: A Visit from St. Nicholas. You know it as The Night Before Christmas. It gave him a sleigh, eight flying reindeer
+    with names, and a trip down the chimney on Christmas Eve. In 1837 a professor, Clement Clarke Moore, was named as the
+    author. Members of another New York family have argued ever since that the real author was their ancestor, Henry Livingston,
+    who had died years before Moore claimed it.'
+  images: []
+- id: carol
+  chapter: VII. Mr Dickens Saves Christmas
+  narration: 'In London, in 1843, Charles Dickens was already famous. As a boy he had worked in a blacking factory while his father
+    sat in a debtors'' prison, and after a visit to a ragged school for street children he wrote a short ghost story about
+    a miser. A Christmas Carol was published on the nineteenth of December 1843. The first edition sold out by Christmas Eve,
+    and by the end of 1844 there were thirteen editions. Scrooge, Bah! Humbug! and Merry Christmas went into everyday speech,
+    and the idea of Christmas as a time for family, kindness and charity went with them. That same December, a civil servant,
+    Henry Cole, who had helped to introduce the Penny Post, commissioned the first commercial Christmas card. It showed a
+    family raising their glasses, with the words: A Merry Christmas and a Happy New Year. About two thousand were printed,
+    at a shilling each, and the picture of a family drinking wine together caused some controversy.'
+  images: []
+- id: tree
+  chapter: VIII. The Queen's Tree
+  narration: The Christmas tree came from the Baltic and Germany. In Tallinn and Riga, as early as 1441, a merchants' brotherhood
+    set up a decorated tree in its guild hall, and danced around it in the town square. In 1539 a tree was placed in Strasbourg
+    Cathedral. German Lutherans brought trees into their homes and lit them with candles. In Britain, the German born Queen
+    Charlotte set one up for a children's party in 1800. A young princess, Victoria, grew up with one. On Christmas Eve 1832,
+    aged thirteen, she wrote in her diary about two large trees hung with lights and sugar ornaments, with the presents placed
+    round them. When she married her German cousin, Prince Albert, the fashion spread. And in 1848 the Illustrated London
+    News printed a picture of the royal family around their tree at Windsor Castle. Two years later, an American magazine,
+    Godey's Lady's Book, copied it exactly, except that it removed the queen's tiara and Prince Albert's moustache, to turn
+    the royals into an American family. Within a few years, middle class homes on both sides of the Atlantic had trees, and
+    in 1856 a newspaper reported the death of a woman whose dress caught fire as she lit the candles on her tree.
+  images: []
+- id: nast
+  chapter: IX. The Cartoonist Who Drew Santa
+  narration: What did Santa Claus look like? For decades, nobody agreed. Then came Thomas Nast, a German born cartoonist at
+    Harper's Weekly, the most popular magazine in America. In its issue of the third of January 1863, in the middle of the
+    Civil War, he drew Santa Claus visiting a Union army camp, dressed in the stars and stripes, handing out presents. In
+    his hand is a puppet labelled Jeff, for the Confederate president, Jefferson Davis, with a rope around its neck. It is
+    generally recognised as the first picture of the modern Santa. Nast had grown up with the German Belsnickel, a fur clad
+    gift bringer, and he went on drawing Christmas pictures for Harper's until 1886. Meanwhile, Christmas was becoming American
+    law. By 1860 fourteen states had made it a legal holiday, and on the twenty eighth of June 1870 it became a federal holiday.
+    In 1874 the printer Louis Prang began selling Christmas cards in America, and became known as the father of the American
+    Christmas card.
+  images: []
+- id: virginia
+  chapter: X. Yes, Virginia
+  narration: 'In 1897 an eight year old girl in New York, Virginia O''Hanlon, asked her father whether Santa Claus was real.
+    He told her: if you see it in The Sun, it''s so. So she wrote to The Sun. On the twenty first of September 1897, the newspaper
+    answered her in an unsigned editorial. Yes, Virginia, there is a Santa Claus, it said. He exists as certainly as love
+    and generosity and devotion exist. It was written by an editor, Francis Pharcellus Church, and nobody knew it was his
+    until after his death. It became the most reprinted newspaper editorial in the English language, and The Sun reprinted
+    it every Christmas until the paper closed in 1950.'
+  images: []
+- id: lights
+  chapter: XI. Lights
+  narration: 'For centuries, Christmas trees were lit with real candles. In December 1882, Edward Johnson, a partner of Thomas
+    Edison, showed off a tree at his home near Fifth Avenue in New York, hand wired with eighty red, white and blue electric
+    bulbs the size of walnuts. Electric lights were expensive at first, and the electrical industry wanted to sell more of
+    them. In 1923 an industry group suggested that the President of the United States should light a tree. On Christmas Eve,
+    Calvin Coolidge touched a button at the foot of the tree, and a forty eight foot fir from his home state of Vermont, given
+    by Middlebury College, lit up on the Ellipse near the White House with more than two and a half thousand electric bulbs.
+    Three thousand schoolchildren sang carols, and the ceremony was broadcast on the radio. It has happened every year since:
+    the National Christmas Tree.'
+  images: []
+- id: myths
+  chapter: XII. The Myths
+  narration: Some of the best known Christmas stories are not quite true. Coca Cola did not invent Santa Claus, or his red
+    suit. In the 1930s its artist, Haddon Sundblom, painted a warm, grandfatherly Santa for the company's advertisements,
+    and those pictures were seen by millions. But Thomas Nast had drawn a round, white bearded Santa seventy years earlier,
+    and in England Father Christmas had been pictured in scarlet robes since the sixteenth century. Another story is true,
+    though. In 1955 a Sears department store in Colorado Springs printed a telephone number in a newspaper advertisement,
+    for children to call Santa. The number was wrong by one digit, and it rang at the operations centre of the Continental
+    Air Defense Command. The officer on duty, Colonel Harry Shoup, at first thought it was a prank. Then he realised a child
+    was asking for Santa, and played along. That is how the American military came to track Santa's sleigh every Christmas
+    Eve, as it has done ever since.
+  images: []
+- id: closing
+  chapter: ''
+  narration: From a fine of five shillings to the biggest holiday of the year. Merry Christmas from Archive Tales. If you
+    want more true stories from the archives, subscribe.
+  images: []
