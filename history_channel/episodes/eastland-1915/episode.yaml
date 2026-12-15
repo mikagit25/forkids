@@ -113,17 +113,6 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131576318
     title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
     match: 'or the children of immigrants:'
-  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-    crop:
-    - 0.25
-    - 0.06
-    - 0.62
-    - 0.38
-    date: '1915-07-26'
-    paper: Chicago Daily Tribune
-    page_url: https://commons.wikimedia.org/?curid=131576318
-    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
-    match: about forty miles away by
   - file: curid:149751678
     match: Members brought their families
   - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -137,17 +126,6 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131576318
     title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
     match: the club chartered five lake
-  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-    crop:
-    - 0.25
-    - 0.38
-    - 0.62
-    - 0.6
-    date: '1915-07-26'
-    paper: Chicago Daily Tribune
-    page_url: https://commons.wikimedia.org/?curid=131576318
-    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
-    match: and the Eastland
   - file: web:ia:1909-steamer-eastland-and-chicago-river-postcard
     image: https://archive.org/download/1909-steamer-eastland-and-chicago-river-postcard/1909 Steamer Eastland and Chicago
       River Postcard.jpg
@@ -228,6 +206,16 @@ scenes:
     rights: No known restrictions on publication (Library of Congress, Detroit Publishing Co.)
     title: Steamer Eastland, Cleveland, Ohio
     date: '1911'
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/5/54/Chicago_Tribune_Jul_25_1915_page_11.jpg
+    date: '1915-07-25'
+    paper: Chicago Tribune
+    page_url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_11.jpg
+    crop:
+    - 0.11
+    - 0.04
+    - 0.37
+    - 0.34
+    read: false
 - id: lakes
   chapter: III. Potatoes and a Pistol
   narration: Her first summer was not a happy one. On the twenty seventh of July 1903, in the Chicago River, she struck a
@@ -326,6 +314,28 @@ scenes:
   - Western Electric picnic 1915
   - women summer dresses 1915 Chicago
   images:
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.25
+    - 0.06
+    - 0.62
+    - 0.38
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576318
+    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
+    match: about forty miles away by
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    crop:
+    - 0.25
+    - 0.38
+    - 0.62
+    - 0.6
+    date: '1915-07-26'
+    paper: Chicago Daily Tribune
+    page_url: https://commons.wikimedia.org/?curid=131576318
+    title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
+    match: and the Eastland
   - file: curid:7289111
     match: Passengers began going aboard at
   - file: curid:7288913
@@ -515,6 +525,16 @@ scenes:
     - 0.16
     title: '''Partial list of the rescued'', Chicago Sunday Tribune, 25 July 1915, page 6'
   - file: curid:16165676
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/7/76/Chicago_Tribune_Jul_26_1915_page_6.jpg
+    date: '1915-07-26'
+    paper: Chicago Tribune
+    page_url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_6.jpg
+    crop:
+    - 0.0
+    - 0.62
+    - 0.17
+    - 0.73
+    read: false
 - id: armory
   chapter: VIII. The Armory
   narration: 'By the afternoon, the dead were carried to the Second Regiment Armory on the Near West Side. On the floor of
@@ -648,6 +668,16 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131576441
     title: '''More pictures of those who died on the Eastland'', Chicago Tribune, 26 July 1915, page 5'
     match: He also wrote a poem
+  - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg
+    date: '1915-07-26'
+    paper: Chicago Tribune
+    page_url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_26_1915_page_4.jpg
+    crop:
+    - 0.01
+    - 0.57
+    - 0.5
+    - 0.98
+    read: false
 - id: blame
   chapter: X. Who Was to Blame?
   narration: 'On the day of the disaster the captain, the chief engineer and both mates were arrested. Federal and county
