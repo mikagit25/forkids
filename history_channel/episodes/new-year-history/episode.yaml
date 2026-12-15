@@ -1,0 +1,194 @@
+title: 'Why the New Year Starts on January 1: The Strange History of New Year''s Eve'
+intro_chapter: Britain, September 1752
+subtitle: Eleven lost days, a year that lasted nine months, and how a New York newspaper invented the ball drop
+slug: new-year-history
+language: en
+era:
+- 1500
+- 1960
+visual_context: New Year history calendar Julius Caesar Gregorian calendar 1752 Times Square ball 1907
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 20270101
+  mood: warm
+thumbnail:
+  scene: ball
+  big: 11 LOST DAYS
+  small: '1752'
+playlists: []
+tags:
+- history of New Year
+- New Year's Eve history
+- Times Square ball drop
+- 1752 calendar change
+- eleven lost days
+- Gregorian calendar
+- Julius Caesar calendar
+- Auld Lang Syne
+- Guy Lombardo
+- January 1
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: New Year''s Day; New Year''s Eve; Julian calendar; Gregorian calendar; Calendar (New Style) Act 1750; Auld Lang
+  Syne; Times Square Ball; One Times Square; Guy Lombardo (texts in research, not in git)'
+scenes:
+- id: cold-open
+  chapter: ''
+  narration: 'On the evening of Wednesday the second of September 1752, people all over Britain and its American colonies
+    went to bed. When they woke up, it was Thursday the fourteenth of September. Eleven days had vanished. A year earlier,
+    Parliament had already done something even stranger: the year 1751 began in late March and ended on the thirty first of
+    December, less than ten months later. For most of English history, New Year''s Day was not in January at all. So who decided
+    when the year begins, and how did a newspaper in New York turn the stroke of midnight into the biggest party on earth?'
+  images: []
+- id: spring
+  chapter: I. A New Year in Spring
+  narration: 'For most of history, the year did not begin in the dead of winter. In ancient Babylon, around four thousand
+    years ago, the new year was a spring festival, in the month of Nisan, around the March equinox, when the land came back
+    to life. The earliest Roman calendar began in March too, and had only ten months. That is why our ninth to twelfth months
+    still carry the wrong numbers: September, October, November and December mean the seventh, eighth, ninth and tenth months.'
+  images: []
+- id: janus
+  chapter: II. The Two Faced God
+  narration: 'January was named after Janus, the Roman god of doorways and beginnings, who was shown with two faces, one looking
+    back at the old year and one looking forward to the new. In the year 153 BC, the first of January became the day when
+    Rome''s new consuls took office, and because Romans counted their years by the names of their consuls, the first of January
+    slowly became the start of the year. In 46 BC Julius Caesar reformed the calendar: three hundred and sixty five days,
+    with an extra day every fourth year. His Julian calendar came into force on the first of January, 45 BC, and was used
+    across Europe for more than sixteen hundred years.'
+  images: []
+- id: which
+  chapter: III. Which New Year?
+  narration: 'But the Christian world was not comfortable with a pagan new year. In medieval Europe, the year began on many
+    different dates: at Christmas, on the first of March, on Easter, or on the twenty fifth of March, the feast of the Annunciation,
+    known in England as Lady Day. For centuries, the English legal year began on the twenty fifth of March. So the twenty
+    fourth of March 1707 was followed by the twenty fifth of March 1708. Other countries moved back to January much earlier:
+    Venice in 1522, France in 1564, and Scotland in 1600. Englishmen dealing with Scotland or the Continent had to write their
+    dates twice, in what was called dual dating.'
+  images:
+  - file: curid:24348620
+  - file: curid:3086473
+- id: gregory
+  chapter: IV. The Missing Ten Days
+  narration: 'There was a second problem. Caesar''s year of three hundred and sixty five and a quarter days was slightly too
+    long, by about eleven minutes. Over the centuries the error added up, and the calendar drifted against the sun and the
+    seasons, which mattered most for the date of Easter. In the eighth century the English monk Bede noticed the error. By
+    the 1500s it had grown to ten days. In 1582 Pope Gregory the Thirteenth issued a decree: leap years would be skipped in
+    most century years, and ten days would be removed at once. In Catholic Spain, Portugal, Italy and Poland, Thursday the
+    fourth of October 1582 was followed by Friday the fifteenth of October. Protestant countries were slow to follow a reform
+    from Rome, and some held out for almost two centuries. Greece, the last country in Europe, changed its civil calendar
+    only in 1923.'
+  images:
+  - file: curid:89412742
+- id: feb30
+  chapter: V. The Thirtieth of February
+  narration: 'Other countries had even stranger journeys. Sweden decided to catch up gradually, by skipping leap days one
+    at a time from 1700. It skipped the first one, in 1700, but the next two were not skipped, and the country ended up out
+    of step with everyone. To fix it, in 1712 Sweden added a day instead: the thirtieth of February, the only one in history.
+    It finally switched in 1753. Russia kept the old calendar until after the revolution. In 1918 the Bolshevik government
+    decreed that Wednesday the thirty first of January would be followed by Thursday the fourteenth of February. That is why
+    the October Revolution is remembered on the seventh of November. And because the Russian Orthodox Church kept the old
+    calendar, many people in Russia and Eastern Europe still celebrate a second, Old New Year, on the fourteenth of January.'
+  images: []
+- id: eleven
+  chapter: VI. Give Us Our Eleven Days
+  narration: 'Britain finally gave in with the Calendar Act of 1750, known as Chesterfield''s Act after the Earl of Chesterfield,
+    who proposed it in the House of Lords. It did two things. First, the legal year would begin on the first of January, so
+    1751 was cut short and the day after the thirty first of December 1751 became the first of January 1752. Second, it caught
+    up with the rest of Europe by deleting eleven days: Wednesday the second of September 1752 was followed by Thursday the
+    fourteenth. To be fair, rents and wages due on fixed days were moved on by eleven days, so nobody would lose money. That
+    is why the British tax year still ends on the fifth of April: it is the old Lady Day, plus eleven days. History books
+    often say that angry crowds rioted, shouting give us our eleven days. Historians have found no record of any such riot.
+    The slogan comes from a satirical painting by William Hogarth, made a few years later, which shows a placard with those
+    words lying on the floor of an election dinner.'
+  images:
+  - file: curid:152837
+- id: auld
+  chapter: VII. Auld Lang Syne
+  narration: In Scotland, New Year, or Hogmanay, was the great winter festival, and it gave the world its New Year's song.
+    In 1788 the poet Robert Burns sent a song to a collection of Scottish music, saying it was an old song, of the olden times,
+    that had never been in print, and that he had taken it down from an old man. Parts of it had in fact been printed decades
+    earlier. Auld lang syne means old long since, or for the sake of old times. In 1799 it was set to the tune we sing today,
+    and Scottish emigrants carried it all over the world.
+  images: []
+- id: firstfoot
+  chapter: VIII. The First Foot
+  narration: 'Scotland also kept one of the oldest New Year customs: first footing. The first person to step into a house
+    after midnight brings the luck for the whole year. In many places the ideal first foot was a tall, dark haired man, and
+    some say the custom goes back to the Vikings, when a blond stranger at the door meant trouble. He must never arrive empty
+    handed. He brings gifts: a silver coin, shortbread or black bun, salt, a lump of coal for the fire, and whisky to toast
+    the new year. In return, he is given food and drink.'
+  images:
+  - file: curid:5598805
+- id: resolutions
+  chapter: IX. Promises
+  narration: The New Year's resolution is older than the date itself. Around four thousand years ago, at their spring new
+    year festival, Babylonians made promises to pay their debts and return the farm tools they had borrowed. Romans made promises
+    to Janus. Medieval knights renewed their vows of chivalry at the end of the Christmas season. In 1671 a Scottish writer,
+    Anne Halkett, wrote a list headed Resolutions in her diary on the second of January. By 1813, a Boston newspaper was already
+    complaining about people who sinned all December, planning to start the year with new resolutions. In the 1700s the Methodists
+    began holding watchnight services, praying as the old year ended. On the night of the thirty first of December 1862, enslaved
+    African Americans gathered in churches to wait for midnight, when President Lincoln's Emancipation Proclamation would
+    take effect. They called it Freedom's Eve.
+  images: []
+- id: square
+  chapter: X. The Party at Times Square
+  narration: 'In America, the big public New Year''s party used to happen downtown, around Trinity Church, where crowds gathered
+    to hear the bells. That changed because of a newspaper. In 1904 The New York Times, owned by Adolph Ochs, built a new
+    tower on Longacre Square in Midtown, and persuaded the city to rename the square after the paper: Times Square. To celebrate
+    its new home, on the night of the thirty first of December 1904, the Times set off fireworks from the roof of the tower
+    at midnight. About two hundred thousand people came. The old party at Trinity Church was suddenly forgotten. The fireworks
+    were repeated every year, until the city banned fireworks over the crowd, for safety.'
+  images:
+  - file: curid:34802960
+  - file: curid:24877487
+  - file: curid:66364897
+  - file: curid:65903437
+  - file: curid:15998536
+- id: ball
+  chapter: XI. The Ball Drops
+  narration: 'Ochs wanted something new. His chief electrician, Walter Palmer, suggested a time ball, after seeing one on
+    the Western Union Telegraph Building downtown. A metalworker named Jacob Starr built the ball: five feet across, made
+    of iron and wood, lit by one hundred light bulbs, and weighing seven hundred pounds. Six men hoisted it up the flagpole
+    with a rope. On the thirty first of December 1907, it was lowered from the top of the pole, beginning ten seconds before
+    midnight. When it reached the bottom, it lit signs on the tower spelling 1908. To promote the event, waiters in nearby
+    hotels wore top hats with lights that spelled 1908, switched on at midnight. After the 1919 to 1920 celebration, the first
+    ball was replaced by one made only of iron.'
+  images:
+  - file: curid:67136899
+  - file: curid:30929450
+- id: lombardo
+  chapter: XII. Mr. New Year's Eve
+  narration: From 1929, many Americans spent New Year's Eve with the radio. That year a Canadian bandleader, Guy Lombardo,
+    and his orchestra, the Royal Canadians, began broadcasting from the Roosevelt Hotel in New York, in what was called radio's
+    first nationwide New Year's Eve broadcast. Every broadcast ended with Lombardo's version of Auld Lang Syne. Time magazine
+    reported that Americans would simply not believe it was New Year's Day until Guy Lombardo announced it. He became known
+    as Mr. New Year's Eve.
+  images:
+  - file: curid:183631556
+- id: dimout
+  chapter: XIII. The Silent New Years
+  narration: Only twice has the ball not dropped. During the Second World War, New York was under wartime lighting restrictions.
+    On the New Year's Eves of 1942 and 1943, the ball stayed dark. Instead, the crowd in Times Square kept a minute of silence
+    just before midnight, and then the sound of church bells was played from sound trucks parked in the square.
+  images: []
+- id: grapes
+  chapter: XIV. Twelve Grapes and Other Customs
+  narration: 'Many New Year customs are younger than they look. In Spain, people eat twelve grapes at midnight, one for each
+    stroke of the clock. The custom is recorded in the 1890s, but it became popular in 1909, when grape growers in Alicante
+    had a huge harvest and promoted it to sell their surplus. Even the countdown is recent. It became a regular part of the
+    celebration in Times Square only in 1979, and on television in the 1960s. Today the ball in Times Square is twelve and
+    a half feet wide, covered with crystal panels and thousands of lights. But it still does exactly what the first one did
+    in 1907: it falls for the last seconds of the year.'
+  images: []
+- id: closing
+  chapter: ''
+  narration: From a spring festival in Babylon to a ball on a flagpole in New York. Happy New Year from Archive Tales. If
+    you want more true stories from the archives, subscribe.
+  images:
+  - file: curid:8390037
