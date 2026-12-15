@@ -1,0 +1,186 @@
+# Chrome 15.12 - CHRISTMAS HISTORY (proposed new topic: when Christmas was banned / how Nast made Santa / the tree). Commons PD. Newspaper pages (1890s-1920s Christmas) can be added from Chronicling America by server.
+items:
+  - scene: ban
+    kind: image
+    source: commons
+    title: "File:Frontispiece to ''The Vindication of Christmas'' by John Taylor, 1652.png"
+    url: https://commons.wikimedia.org/wiki/File:Frontispiece_to_%27%27The_Vindication_of_Christmas%27%27_by_John_Taylor,_1652.png
+    size: 897x772
+    license: "Public domain"
+    note: "Frontispiece of The Vindication of Christmas, 1652 - pamphlet protesting the Puritan ban (897x772, small; use as insert)"
+  - scene: ban
+    kind: image
+    source: commons
+    title: "File:Oliver Cromwell by Robert Walker.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_by_Robert_Walker.jpg
+    size: 2400x2981
+    license: "Public domain"
+    note: "Oliver Cromwell - Parliament abolished Christmas feasts in the 1640s-50s"
+  - scene: ban
+    kind: image
+    source: commons
+    title: "File:Puritans going to church) - G.H. Boughton '84 LCCN2006678318.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Puritans_going_to_church)_-_G.H._Boughton_%2784_LCCN2006678318.jpg
+    size: 7375x10096
+    license: "Public domain"
+    note: "Boughton, Puritans going to church (print 1885) - New England Puritans; Massachusetts fined Christmas-keeping 1659-1681"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:Santa Claus 1863 Harpers.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Santa_Claus_1863_Harpers.jpg
+    size: 2524x3714
+    license: "Public domain"
+    note: "Thomas Nast, Santa Claus in Camp, Harpers Weekly 3 Jan 1863 - first Nast Santa (Civil War)"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:Merry Old Santa Claus, by Thomas Nast, 1881.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Merry_Old_Santa_Claus,_by_Thomas_Nast,_1881.jpg
+    size: 1064x1512
+    license: "Public domain"
+    note: "Nast, Merry Old Santa Claus, 1881 - the image that fixed the modern Santa"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:Merry Christmas to All, by Thomas Nast.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Merry_Christmas_to_All,_by_Thomas_Nast.jpg
+    size: 2659x1897
+    license: "Public domain"
+    note: "Nast, Merry Christmas to All, 1865"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:Santa Claus and his Works, by Thomas Nast and P Webster.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Santa_Claus_and_his_Works,_by_Thomas_Nast_and_P_Webster.jpg
+    size: 2753x3200
+    license: "Public domain"
+    note: "Nast, Santa Claus and his Works (workshop, North Pole)"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:Caught, Thomas Nast, 1892.png"
+    url: https://commons.wikimedia.org/wiki/File:Caught,_Thomas_Nast,_1892.png
+    size: 2735x3586
+    license: "Public domain"
+    note: "Nast, Caught, 1892"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:The Author of 'A Visit from St. Nicholas' - Clement C. Moore.png"
+    url: https://commons.wikimedia.org/wiki/File:The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore.png
+    size: 836x1114
+    license: "Public domain"
+    note: "Clement Clarke Moore, author of A Visit from St. Nicholas (1823)"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:SantaClausCDV1872L.R.Bronk-rwLIPACK-ownerA.jpg"
+    url: https://commons.wikimedia.org/wiki/File:SantaClausCDV1872L.R.Bronk-rwLIPACK-ownerA.jpg
+    size: 2040x3039
+    license: "CC0"
+    note: "Santa Claus carte de visite photo, 1872"
+  - scene: santa
+    kind: image
+    source: commons
+    title: "File:Child dreaming of Santa Claus cph.3b11721.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Child_dreaming_of_Santa_Claus_cph.3b11721.jpg
+    size: 1520x1088
+    license: "Public domain"
+    note: "Child dreaming of Santa Claus, c1910 (LoC)"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Victoria and Albert Christmas Tree.png"
+    url: https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Christmas_Tree.png
+    size: 1787x2306
+    license: "Public domain"
+    note: "Queen Victoria, Albert and children at the Christmas tree, Illustrated London News 1848 - made the tree fashionable"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Christmas tree at Windsor Castle - drawn by J.L. Williams. LCCN96522234.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Christmas_tree_at_Windsor_Castle_-_drawn_by_J.L._Williams._LCCN96522234.jpg
+    size: 2368x3464
+    license: "Public domain"
+    note: "Christmas tree at Windsor Castle, J.L. Williams"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:President Coolidge illuminating the community Christmas tree, which has been erected on the Monument Grounds, south of the White House LCCN92517016.jpg"
+    url: https://commons.wikimedia.org/wiki/File:President_Coolidge_illuminating_the_community_Christmas_tree,_which_has_been_erected_on_the_Monument_Grounds,_south_of_the_White_House_LCCN92517016.jpg
+    size: 1023x1536
+    license: "Public domain"
+    note: "Coolidge lights the first National Community Christmas Tree, 24 Dec 1923"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Community Christmas tree, 12-24-23 LCCN2016848492.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Community_Christmas_tree,_12-24-23_LCCN2016848492.jpg
+    size: 4380x6075
+    license: "Public domain"
+    note: "Community Christmas tree, Washington, 24 Dec 1923"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:The National Christmas Tree presented to President Coolidge by Middlebury College as a gift from his home state has been set up in Wash. D.C. immediately behind the White House LCCN98518085.jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_National_Christmas_Tree_presented_to_President_Coolidge_by_Middlebury_College_as_a_gift_from_his_home_state_has_been_set_up_in_Wash._D.C._immediately_behind_the_White_House_LCCN98518085.jpg
+    size: 3281x4096
+    license: "Public domain"
+    note: "The National Christmas Tree presented to Coolidge, 1923"
+  - scene: home
+    kind: image
+    source: commons
+    title: "File:Little girl hanging up stocking by fireplace, retouched.png"
+    url: https://commons.wikimedia.org/wiki/File:Little_girl_hanging_up_stocking_by_fireplace,_retouched.png
+    size: 3272x4096
+    license: "Public domain"
+    note: "Girl hanging stocking by the fireplace (c1900s)"
+  - scene: home
+    kind: image
+    source: commons
+    title: "File:Grandpa's visit Christmas morning.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Grandpa%27s_visit_Christmas_morning.jpg
+    size: 731x802
+    license: "Public domain"
+    note: "Grandpa visit Christmas morning"
+  - scene: shopping
+    kind: image
+    source: commons
+    title: "File:Small children gazing at Macy's Christmas window display, New York City. LCCN2017658563.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Small_children_gazing_at_Macy%27s_Christmas_window_display,_New_York_City._LCCN2017658563.jpg
+    size: 1536x1171
+    license: "Public domain"
+    note: "Children at Macys Christmas window, 1908"
+  - scene: shopping
+    kind: image
+    source: commons
+    title: "File:Christmas shoppers LOC 2162691773.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Christmas_shoppers_LOC_2162691773.jpg
+    size: 753x1024
+    license: "No restrictions"
+    note: "Christmas shoppers c1910 (LoC)"
+  - scene: war
+    kind: image
+    source: commons
+    title: "File:Peace. Your Gift To The Nation. A Merry Christmas. - NARA - 512601.jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22Peace._Your_Gift_To_The_Nation._A_Merry_Christmas.%22_-_NARA_-_512601.jpg
+    size: 2191x3000
+    license: "Public domain"
+    note: "WWI-era Christmas poster"
+  - scene: war
+    kind: image
+    source: commons
+    title: "File:Tommies buying their misletoe (4688663068).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Tommies_buying_their_misletoe_(4688663068).jpg
+    size: 2500x1732
+    license: "No restrictions"
+    note: "British soldiers buying mistletoe, 1918"
+  - scene: war
+    kind: image
+    source: commons
+    title: "File:Xmas boxes for U.S. soldiers LOC 24207608223.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Xmas_boxes_for_U.S._soldiers_LOC_24207608223.jpg
+    size: 1024x733
+    license: "Public domain"
+    note: "Christmas boxes for US soldiers, WWI"
