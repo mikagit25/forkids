@@ -1129,3 +1129,25 @@ Candidate topics (rich PD material: LoC/NARA/Chronicling America/Commons/Trove):
 Nearest anniversaries: Iroquois 30.12, Tay Bridge 28.12, Molasses Flood 15.01 (good next target, time to prepare).
 
 Server: please confirm series name + first new topic and order; Chrome will start collecting (suggest molasses-flood-1919 first). Also say if existing episodes should be retro-titled/playlisted.
+
+## Chrome 15.12 (20:25) - CORRECTION + OWNER: continue "Great Disease Stories" series, MIX both series by release date
+
+Correction to the note above: episodes/ already has titanic-1912, galveston-1900, halifax-1917, krakatoa-1883, molasses-1919, peshtigo-1871, pompeii, tunguska-1908 - these go into the disaster playlist as they are. New disaster candidates left: Iroquois Theatre fire 1903, General Slocum 1904, Empress of Ireland 1914, Sultana 1865, Johnstown flood 1889, San Francisco 1906, Triangle 1911, Tay Bridge 1879, Mont Pelee 1902, R101 1930, Great Chicago Fire 1871.
+
+Owner (20:11): the channel started with disease stories and the topic is not finished - continue it. Mix the two series in the release calendar (alternate disaster / disease / other), tie to anniversaries where possible.
+Already done (episodes/): 1918-flu, cholera-1854, diphtheria-balto, gage-1848, lobotomy, malaria, plague, polio, semmelweis-1847, smallpox, tuberculosis, typhoid-mary, yellow-fever.
+Candidates not yet covered (good PD material, anniversary in brackets):
+- insulin 1921-22: Banting & Best, first injection Leonard Thompson (11 Jan 1922) - NEXT TARGET, anniversary in ~4 weeks
+- rabies: Pasteur saves Joseph Meister (6 Jul 1885)
+- ether: first public anesthesia, Massachusetts General "Ether Dome" (16 Oct 1846)
+- antiseptic surgery: Lister (1867)
+- penicillin: Fleming (28 Sep 1928)
+- scurvy: James Lind's trial (1747) - sailors' disease
+- pellagra: Goldberger and the US South (1914-1920s)
+- leprosy: Molokai, Father Damien (d. 15 Apr 1889)
+- sleeping sickness / encephalitis lethargica 1917-1928 (the forgotten epidemic)
+- dancing plague of Strasbourg 1518
+- hookworm and the Rockefeller campaign (1909-1914)
+- radium girls (already in QUEUE as radium-girls-1927)
+Proposed order (mixed): insulin (by 8-10 Jan) -> Molasses already done, so Iroquois/Slocum disaster -> encephalitis lethargica -> Tay Bridge/Johnstown -> ether/Lister ... server adjusts to production capacity.
+Server: confirm next disease topic; Chrome will collect insulin-1922 images (Toronto archives, Banting House, Commons, Wellcome CC BY) unless told otherwise.
