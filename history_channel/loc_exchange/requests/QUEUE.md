@@ -1175,3 +1175,14 @@ Picks committed (picks/chrome-2026-12-15/):
 - drugs-history-1.yaml - 18 (patent/coca/absinthe/law/dens/cannabis)
 Encephalitis lethargica: Commons is nearly empty (Wellcome 'sleeping sickness' files are African trypanosomiasis - a different disease, do not use). Needs Wellcome Collection / NLM search - next session.
 Chrome: switching now to christmas-history gaps (server request above) - top priority.
+
+## new-year-history — ВЫХОД 27.12 (сценарий готов, ~14 мин, 14 глав; 68 фото, нужно ~130). Сцены (`scene:`):
+- `cold-open` (+4): Британия 1752 (календари/альманахи 1752, Хогарт), Таймс-сквер в новогоднюю ночь (до 1929).
+- `which` (+5) / `janus` (+3): Lady Day / Благовещение (гравюры), средневековые календари (Часословы — январь-пир), Янус (монеты, гравюры).
+- `feb30` (+5): шведский календарь/альманах 1712 с 30 февраля, Карл XII, декрет СНК 24.01.1918 о календаре (газета «Известия»/«Правда» 1918 если PD), Петроград 1918.
+- `eleven` (+3): Акт 1750/51 (титул), альманахи 1752, Hogarth «An Election Entertainment» (лучший скан).
+- `firstfoot` (+6): Хогманай/Эдинбург XIX–нач. XX в., Tron Kirk, гравюры «first foot», шотландские открытки.
+- `ball` (+6) / `square` (+2): Times Tower 1905–1910 ночью, новогодние толпы 1905–1928 (Bain, NY Tribune/Evening World 1 Jan 1905/1908 — Chronicling America вырезки), Jacob Starr/Artkraft Strauss если PD.
+- `dimout` (+3): Times Square 1942–43 dimout (OWI/FSA, LoC), новогодняя ночь 1942.
+- `grapes` (+4): Пуэрта-дель-Соль, часы Casa de Correos, 1900–1930; Aliante виноград 1909.
+- `closing` (+2): новогодние открытки до 1929.
