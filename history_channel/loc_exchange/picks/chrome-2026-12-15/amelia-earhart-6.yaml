@@ -1,0 +1,25 @@
+# Chrome 15.12 - AMELIA EARHART route 1937, Trove (PD-Australia, photos published 1937; wire origin - check US status)
+items:
+  - scene: around
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-06-30-sydneymail-earhart-electra-in-flight.jpg
+    size: 2080x2440
+    paper: "Sydney Mail (NSW)"
+    date: "1937-06-30"
+    page: 14
+    article_url: https://trove.nla.gov.au/newspaper/article/160502295
+    caption: "MRS. AMELIA EARHART PUTNAM'S WORLD FLIGHT - photo of her Lockheed Electra in flight + caption: set out June 2, reached Darwin, continuing via Lae; not trying for speed records, route nearer the Equator than any previous flight."
+    license: "PD-Australia (published 1937)"
+  - scene: around
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-06-24-couriermail-earhart-bandoeng.jpg
+    size: 1385x2230
+    paper: "The Courier-Mail (Brisbane, Qld.)"
+    date: "1937-06-24"
+    page: 15
+    article_url: https://trove.nla.gov.au/newspaper/article/37043470
+    caption: "MISS EARHART DELAYED - photo 'Miss Earhart in the cabin of her machine' + her own dispatch from BANDOENG (Java), 23 June: delay for instrument work by Dutch mechanics, plan to reach Darwin next day."
+    note: "Text block is her bylined report (World Copyright 1937) - use the photo/headline visually, do not quote long text."
+    license: "PD-Australia (published 1937)"
