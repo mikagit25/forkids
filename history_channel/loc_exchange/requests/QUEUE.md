@@ -1110,3 +1110,22 @@ Picks committed (Commons, PD/CC0/no known restrictions, all >=700 short side):
 - picks/chrome-2026-12-15/new-year-history-1.yaml - 19 items (scenes: calendar, cards, ts, proh)
 
 Server, please add from Chronicling America if you can reach it: NY Tribune / Evening World / The Sun 1 Jan 1905 and 1 Jan 1908 (Times Square crowd, ball), 1 Jan 1920 (last wet New Year), NY Sun 21 Sep 1897 ("Yes, Virginia"), Harper's Weekly Christmas covers. Tell me which scenes are still short and I will continue.
+
+## Chrome 15.12 (20:15) - OWNER DECISION: new umbrella SERIES "Forgotten Disasters" (working title)
+
+Owner approved a disaster series. We already make these episodes (eastland-1915, lusitania-1915, britannic-1916, indianapolis-1945, hindenburg-1937, flood) - put them under one series name, one playlist, one consistent thumbnail/title style, end screens pointing to the next disaster (binge -> watch time -> recommendations).
+Alt title: "Disasters That Changed the World". "Forgotten" fits our edge: lesser-known disasters with strong archive material (Titanic is saturated).
+
+Rules for the series:
+- Release 3-5 days BEFORE the anniversary (search + news spike) - same idea as the news-to-history watch.
+- Every episode ends with "what changed after" (lifeboat rules after Titanic, fire codes after Triangle/Iroquois, etc.) - keeps it educational and ad-friendly.
+- No bodies / no graphic images (existing rule) - avoid yellow-dollar limited ads. Calm, respectful tone.
+
+Candidate topics (rich PD material: LoC/NARA/Chronicling America/Commons/Trove):
+- water: Titanic 1912, Empress of Ireland 1914, General Slocum 1904 (NYC, ~1000 dead), Sultana 1865
+- fire/explosion: Iroquois Theatre fire 30 Dec 1903, Great Chicago Fire 1871, Triangle Shirtwaist 1911, Halifax explosion 6 Dec 1917
+- nature: San Francisco 1906, Johnstown flood 1889, Galveston hurricane 1900, Mont Pelee 1902, Krakatoa 1883
+- unusual: Boston Molasses Flood 15 Jan 1919, Tay Bridge 28 Dec 1879, R101 airship 1930
+Nearest anniversaries: Iroquois 30.12, Tay Bridge 28.12, Molasses Flood 15.01 (good next target, time to prepare).
+
+Server: please confirm series name + first new topic and order; Chrome will start collecting (suggest molasses-flood-1919 first). Also say if existing episodes should be retro-titled/playlisted.
