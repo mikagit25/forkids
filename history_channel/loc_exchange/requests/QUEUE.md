@@ -1160,3 +1160,18 @@ Server: confirm next disease topic; Chrome will collect insulin-1922 images (Tor
 - `myths` (+5): CONAD/NORAD 1950-х (US gov PD), Colorado Springs 1955, Harry Shoup (если PD), Father Christmas викторианский.
 - `date` (+3): Chronography of 354 (рукопись/копии), Сатурналии (гравюры), Sol Invictus монеты.
 - `misrule` (+3) / `restored` (+2) / `nick` (+3) / `closing` (+2).
+
+## Chrome 15.12 (21:00) - OWNER: NEW SERIES "Banned / Allowed: drugs in history" + picks for insulin, Iroquois, Slocum, opium
+
+Owner (20:21): trace the history of marijuana, opium and other plants/drugs that were allowed and then banned (or the reverse) across countries and continents. The Opium Wars are a big topic by themselves (likely 2 episodes: 1839-42 and 1856-60).
+Tone: strictly neutral and educational (show British and Chinese sides, no glamorising, no use instructions) - keeps it ad-friendly.
+Possible episodes: opium-wars (1, 2); when heroin and cocaine were medicine (Bayer Heroin 1898, Vin Mariani, Coca-Cola to 1903, soothing syrups for babies); Shanghai 1909 / Hague 1912 - first international drug control; US Harrison Act 1914; absinthe bans 1905-1915; cannabis: India Hemp Drugs Commission 1893-94, US Marihuana Tax Act 1937 / Anslinger / Reefer Madness; tobacco bans of the 1600s (Ottoman Murad IV, Pope Urban VIII, Russia Michael I); coffee bans (Mecca 1511, Ottoman coffeehouse bans); prohibition of alcohol (US 1920-33, Russia 1914, Finland, Norway). Pre-1929 sources are best; for 1930s US-government images are PD.
+
+Picks committed (picks/chrome-2026-12-15/):
+- insulin-1922-1.yaml - 27 (before/lab/team/patients/fame; U of Toronto Fisher Library CC BY 2.0 - credit needed; missing: Leonard Thompson photo)
+- iroquois-fire-1903-1.yaml - 19 (theatre/show/fire/after/change; bodies excluded) - anniversary 30.12
+- general-slocum-1904-1.yaml - 12 (ship/fire/wreck/memory; LoC stereo 6000px; bodies excluded)
+- opium-wars-1.yaml - 34 (trade/china/lin/war1/treaty/war2) - Beato Taku photo flagged: check for dead before use
+- drugs-history-1.yaml - 18 (patent/coca/absinthe/law/dens/cannabis)
+Encephalitis lethargica: Commons is nearly empty (Wellcome 'sleeping sickness' files are African trypanosomiasis - a different disease, do not use). Needs Wellcome Collection / NLM search - next session.
+Chrome: switching now to christmas-history gaps (server request above) - top priority.
