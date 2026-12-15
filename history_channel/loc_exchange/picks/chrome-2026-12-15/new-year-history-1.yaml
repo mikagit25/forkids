@@ -1,0 +1,154 @@
+# Chrome 15.12 - NEW YEAR HISTORY (proposed: Times Square 1904/1907 ball, last wet New Year 1919-20, why 1 January). Commons PD. Server: NYT/NY Tribune 1 Jan 1905 and 1 Jan 1908 front pages from Chronicling America would be ideal.
+items:
+  - scene: calendar
+    kind: image
+    source: commons
+    title: "File:Inter gravissimas.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Inter_gravissimas.jpg
+    size: 925x800
+    license: "Public domain"
+    note: "Inter gravissimas, papal bull of 1582 creating the Gregorian calendar"
+  - scene: calendar
+    kind: image
+    source: commons
+    title: "File:William Hogarth 028.jpg"
+    url: https://commons.wikimedia.org/wiki/File:William_Hogarth_028.jpg
+    size: 2024x1607
+    license: "Public domain"
+    note: "Hogarth, An Election Entertainment 1754 - banner Give us our Eleven Days (Britain switched 1752; 1 Jan became New Year 1752)"
+  - scene: cards
+    kind: image
+    source: commons
+    title: "File:Ayn gut nev Jahr.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ayn_gut_nev_Jahr.jpg
+    size: 1700x2663
+    license: "Public domain"
+    note: "15th-century New Year woodcut greeting - one of the oldest"
+  - scene: cards
+    kind: image
+    source: commons
+    title: "File:FoelixHicNovusAnnus.jpg"
+    url: https://commons.wikimedia.org/wiki/File:FoelixHicNovusAnnus.jpg
+    size: 722x941
+    license: "Public domain"
+    note: "16th-century New Year greeting"
+  - scene: cards
+    kind: image
+    source: commons
+    title: "File:Die Gartenlaube (1897) 894.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1897)_894.jpg
+    size: 3067x4202
+    license: "Public domain"
+    note: "New Year illustration, Die Gartenlaube 1897"
+  - scene: cards
+    kind: image
+    source: commons
+    title: "File:Charles R. Knight New Years's Card.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Charles_R._Knight_New_Years%27s_Card.jpg
+    size: 1583x861
+    license: "Public domain"
+    note: "Charles R. Knight New Year card 1922"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:Longacre Square, New York City, 1898 (No. 2).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Longacre_Square,_New_York_City,_1898_(No._2).jpg
+    size: 1363x1083
+    license: "Public domain"
+    note: "Longacre Square 1898 - before it was Times Square"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:One Times Square under construction 1903.jpg"
+    url: https://commons.wikimedia.org/wiki/File:One_Times_Square_under_construction_1903.jpg
+    size: 2300x2899
+    license: "Public domain"
+    note: "Times Tower under construction 1903"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:Times Building, (New York City) LCCN2002698424.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Times_Building,_(New_York_City)_LCCN2002698424.jpg
+    size: 6556x10308
+    license: "Public domain"
+    note: "Times Building 1906 (6556x10308) - first New Year party here 31 Dec 1904, first ball drop 31 Dec 1907"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:Lithographs of New York in 1904 drawn by Joseph Pennell. No. 12, The Times Building - J. Pennell. LCCN2012648929.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lithographs_of_New_York_in_1904_drawn_by_Joseph_Pennell._No._12,_The_Times_Building_-_J._Pennell._LCCN2012648929.jpg
+    size: 5016x7208
+    license: "Public domain"
+    note: "Pennell lithograph of the Times Building, 1904"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:Times Square Hotel Astor, New York 1909.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Times_Square_Hotel_Astor,_New_York_1909.jpg
+    size: 3200x2551
+    license: "Public domain"
+    note: "Times Square and Hotel Astor 1909"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:Getting Fight Extras, 7 P.M. Times Square. LOC nclc.03677.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Getting_Fight_Extras,_7_P.M._Times_Square._LOC_nclc.03677.jpg
+    size: 5000x3659
+    license: "Public domain"
+    note: "Crowd at Times Square at night c1910 (crowd/night mood)"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:Peace rumor, New York. Crowd at Times Square holding up Extras telling about the signing of the Armistice. The... - NARA - 533477.tif"
+    url: https://commons.wikimedia.org/wiki/File:Peace_rumor,_New_York._Crowd_at_Times_Square_holding_up_Extras_telling_about_the_signing_of_the_Armistice._The..._-_NARA_-_533477.tif
+    size: 3000x2336
+    license: "Public domain"
+    note: "Crowd in Times Square, peace rumor Nov 1918"
+  - scene: ts
+    kind: image
+    source: commons
+    title: "File:Times Square, 1929.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Times_Square,_1929.jpg
+    size: 774x936
+    license: "Public domain"
+    note: "Times Square 1929"
+  - scene: proh
+    kind: image
+    source: commons
+    title: "File:JudgeMagazine27Dec1919.jpg"
+    url: https://commons.wikimedia.org/wiki/File:JudgeMagazine27Dec1919.jpg
+    size: 1360x1702
+    license: "Public domain"
+    note: "Judge magazine 27 Dec 1919 - last New Year before Prohibition"
+  - scene: proh
+    kind: image
+    source: commons
+    title: "File:JudgeMagazine3Jan1920.jpg"
+    url: https://commons.wikimedia.org/wiki/File:JudgeMagazine3Jan1920.jpg
+    size: 1700x2087
+    license: "Public domain"
+    note: "Judge magazine 3 Jan 1920"
+  - scene: proh
+    kind: image
+    source: commons
+    title: "File:5 Prohibition Disposal(9).jpg"
+    url: https://commons.wikimedia.org/wiki/File:5_Prohibition_Disposal(9).jpg
+    size: 5120x4070
+    license: "Public domain"
+    note: "Police pour seized liquor into sewer, NYC 1921"
+  - scene: proh
+    kind: image
+    source: commons
+    title: "File:New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the height of prohibition LCCN99405169.jpg"
+    url: https://commons.wikimedia.org/wiki/File:New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg
+    size: 5120x4070
+    license: "Public domain"
+    note: "NYC deputy police commissioner watching liquor being poured, 1921"
+  - scene: proh
+    kind: image
+    source: commons
+    title: "File:Lincoln and prohibition (1921) (14759584556).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lincoln_and_prohibition_(1921)_(14759584556).jpg
+    size: 2192x1122
+    license: "No restrictions"
+    note: "Prohibition-era cartoon/illustration 1921"
