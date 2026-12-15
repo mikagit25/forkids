@@ -223,6 +223,11 @@ scenes:
     match: She changed owners several times
   - file: curid:131540212
     match: about two inches thick
+  - file: loc:2016806552
+    image: https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16100/4a16159v.jpg
+    rights: No known restrictions on publication (Library of Congress, Detroit Publishing Co.)
+    title: Steamer Eastland, Cleveland, Ohio
+    date: '1911'
 - id: lakes
   chapter: III. Potatoes and a Pistol
   narration: Her first summer was not a happy one. On the twenty seventh of July 1903, in the Chicago River, she struck a
@@ -255,6 +260,16 @@ scenes:
     match: In 1907 she was sold
   - file: curid:134878898
     match: Her remaining cabins were taken
+  - file: loc:2016815800
+    image: https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25400/4a25410v.jpg
+    rights: No known restrictions on publication (Library of Congress, Detroit Publishing Co.)
+    title: Str. Eastland, Cleveland, Ohio
+    date: 1900-1915
+  - file: loc:2016815801
+    image: https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25400/4a25411v.jpg
+    rights: No known restrictions on publication (Library of Congress, Detroit Publishing Co.)
+    title: Str. Eastland, Cleveland, Ohio
+    date: 1900-1915
 - id: lifeboats
   chapter: IV. The Lessons of the Titanic
   narration: 'The Titanic had gone down in 1912 with lifeboats for barely half of the people on board. In March 1915 Congress
@@ -499,6 +514,7 @@ scenes:
     - 1.0
     - 0.16
     title: '''Partial list of the rescued'', Chicago Sunday Tribune, 25 July 1915, page 6'
+  - file: curid:16165676
 - id: armory
   chapter: VIII. The Armory
   narration: 'By the afternoon, the dead were carried to the Second Regiment Armory on the Near West Side. On the floor of
@@ -742,6 +758,7 @@ scenes:
   - UC-97 submarine Chicago 1919
   - naval reserve Great Lakes 1920s
   images:
+  - file: curid:16165667
   - file: web:ia:eastland-disaster-red-cross-magazine-sep-1x
     image: https://archive.org/download/eastland-disaster-red-cross-magazine-sept-1915-original/eastland-disaster-red-cross-magazine-sept-1915-original/page/n1.jpg
     page_url: https://archive.org/details/eastland-disaster-red-cross-magazine-sept-1915-original/page/n1/mode/1up
