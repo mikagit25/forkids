@@ -1,0 +1,142 @@
+# Chrome 15.12 - AMELIA EARHART: Smithsonian NASM objects, CC0 (modern museum photos of her real artifacts - goggles, flying suit, Vega 5B, medals, Medford trophy). Use as B-roll/inserts; not period photos. loc.gov is down today.
+items:
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Goggles, Flying, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19580054000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00632&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Coat, Flying, Amelia Earhart, Civilian"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19610155000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2023-01488&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Lockheed Vega 5B, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19670093000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-A19670093000-NASM2018-10363-000001&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Medal, Amelia Earhart, First Woman to Cross the Atlantic Solo"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19640148000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-A19640148000cp01&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19500108000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-E08AF4D8FF612_02&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Medal, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19640146000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-A19640146000cp01&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Scissors, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19830227000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2026-90157-000001&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Badge, Amelia Earhart, Civilian"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A20010275000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-A20010275000cp01&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Chest, Trophy, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A20030156000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-3CC5B48DA7912_001&max=4000
+    license: CC0
+  - scene: why
+    kind: object
+    source: smithsonian
+    title: "Pennant, Pacific Flight, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19750015000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00618&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Suit, Flying, Civilian, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19750817000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2026-90158&max=4000
+    license: CC0
+  - scene: around
+    kind: object
+    source: smithsonian
+    title: "Model, Static, Lockheed Electra, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19600213000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-EF8EFC1C95DD2_001&max=4000
+    license: CC0
+  - scene: boston
+    kind: object
+    source: smithsonian
+    title: "Trophy, City of Medford, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19600202000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00636&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Ribbon, Amelia Earhart Award, Civil Air Patrol"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19840097051
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-A19840097051cp03&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Book, Amelia Earhart, The Fun of It"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_I20211460001
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00617&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Medal, National Geographic Society Medal, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19640145000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-397CD75CC2D62_01&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Menu, Aeronautical Chamber of Commerce Banquet, Amelia Earhart"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19970043000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-A19970043000cp01&max=4000
+    license: CC0
+  - scene: around
+    kind: object
+    source: smithsonian
+    title: "Trophy, Amelia Earhart, World Flight, Katherine Stinson Award"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19500112000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2022-03717A-000001&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Medal, Amelia Earhart First Woman to Cross the Atlantic"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19950879000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-16ECA570046E2_001&max=4000
+    license: CC0
+  - scene: cold-open
+    kind: object
+    source: smithsonian
+    title: "Medal, Amelia Earhart First Woman to Cross the Atlantic Solo"
+    page: https://collections.si.edu/search/detail/edanmdm:nasm_A19950880000
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2014-04802&max=4000
+    license: CC0
