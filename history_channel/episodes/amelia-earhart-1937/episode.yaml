@@ -350,6 +350,30 @@ scenes:
     rights: CC0 (Smithsonian Open Access)
     credit: Smithsonian National Air and Space Museum
     title: Model, Static, Lockheed Electra, Amelia Earhart (museum object)
+  - file: web:trove:trove-1937-06-30-sydneymail-earhart-electra-in-flight
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Sydney Mail, 1937-06-30, via Trove (National Library of Australia)
+    title: Earhart's Lockheed Electra in flight, June 1937
+    date: '1937-06-30'
+    crop:
+    - 0
+    - 0
+    - 1
+    - 0.72
+  - file: web:trove:trove-1937-06-24-couriermail-earhart-bandoeng
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Courier-Mail (Brisbane), 1937-06-24, via Trove (National Library of Australia)
+    title: Earhart in the cabin of the Electra, Bandoeng, June 1937
+    date: '1937-06-24'
+    crop:
+    - 0
+    - 0.04
+    - 1
+    - 0.34
   maps:
   - match: On the first of June 1937
     style: route
@@ -392,6 +416,57 @@ scenes:
     o'clock she said she could hear the ship's Morse signals, but could not find their direction. The last message gave a
     line of position, one fifty seven, three three seven. Then there was silence.
   images:
+  - file: web:trove:trove-1937-07-24-telegraph-earhart-lae-4-electra-over-lae
+    image: https://trove.nla.gov.au/newspaper/article/184555738
+    page_url: https://trove.nla.gov.au/newspaper/article/184555738
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Telegraph (Brisbane), 1937-07-24, via Trove (National Library of Australia)
+    title: The Electra over Lae, June 1937
+    date: '1937-07-24'
+  - file: web:trove:trove-1937-07-24-telegraph-earhart-lae-3-descending-cockpit
+    image: https://trove.nla.gov.au/newspaper/article/184555738
+    page_url: https://trove.nla.gov.au/newspaper/article/184555738
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Telegraph (Brisbane), 1937-07-24, via Trove (National Library of Australia)
+    title: Earhart in the cockpit at Lae
+    date: '1937-07-24'
+  - file: web:trove:trove-1937-07-24-telegraph-earhart-lae-5-climbs-from-cockpit
+    image: https://trove.nla.gov.au/newspaper/article/184555738
+    page_url: https://trove.nla.gov.au/newspaper/article/184555738
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Telegraph (Brisbane), 1937-07-24, via Trove (National Library of Australia)
+    title: Earhart climbs from the cockpit at Lae
+    date: '1937-07-24'
+  - file: web:trove:trove-1937-07-24-telegraph-earhart-lae-2-electra-in-hangar
+    image: https://trove.nla.gov.au/newspaper/article/184555738
+    page_url: https://trove.nla.gov.au/newspaper/article/184555738
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Telegraph (Brisbane), 1937-07-24, via Trove (National Library of Australia)
+    title: The Electra NR16020 in the Guinea Airways hangar, Lae
+    date: '1937-07-24'
+  - file: web:trove:trove-1937-07-24-telegraph-earhart-lae-6-joubert-chat
+    image: https://trove.nla.gov.au/newspaper/article/184555738
+    page_url: https://trove.nla.gov.au/newspaper/article/184555738
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Telegraph (Brisbane), 1937-07-24, via Trove (National Library of Australia)
+    title: Earhart at Lae, 1937
+    date: '1937-07-24'
+  - file: web:trove:trove-1937-07-24-telegraph-earhart-lae-7-group-with-noonan
+    image: https://trove.nla.gov.au/newspaper/article/184555738
+    page_url: https://trove.nla.gov.au/newspaper/article/184555738
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Telegraph (Brisbane), 1937-07-24, via Trove (National Library of Australia)
+    title: Earhart and Fred Noonan with Guinea Airways staff, Lae
+    date: '1937-07-24'
+  - file: web:trove:trove-1937-07-24-telegraph-earhart-lae-1-portrait-before-howland
+    image: https://trove.nla.gov.au/newspaper/article/184555738
+    page_url: https://trove.nla.gov.au/newspaper/article/184555738
+    rights: Public domain (Australian photograph published 1937; PD in Australia, not restored in the US)
+    credit: The Telegraph (Brisbane), 1937-07-24, via Trove (National Library of Australia)
+    title: One of the last photographs of Amelia Earhart, Lae, 1937
+    date: '1937-07-24'
+  - file: curid:166954439
+  - file: curid:105250877
   - file: curid:169570435
     match: On the morning of the
   - file: curid:169570440
@@ -401,12 +476,6 @@ scenes:
   - file: curid:77740790
   - file: curid:77740791
   - file: curid:77740795
-  - file: curid:166954439
-  - file: curid:166954440
-  - file: curid:87186199
-  - file: curid:87186305
-  - file: curid:105250877
-  - file: curid:105354560
   maps:
   - match: Its target was Howland Island
     style: route
