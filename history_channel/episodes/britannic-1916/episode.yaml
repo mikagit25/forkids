@@ -163,6 +163,7 @@ scenes:
     match: the First World War began
   - file: curid:99222285
     match: In May 1915 she was
+  - file: curid:194476376
 - id: hospital
   chapter: V. The Hospital Ship
   narration: 'In 1915 the Allies landed at Gallipoli, and the wounded came in thousands. Large hospital ships were needed.
@@ -195,6 +196,12 @@ scenes:
     match: breakfast at half past
   - file: curid:99481188
     match: lunch at half past twelve
+  - file: curid:30947287
+  - file: curid:30958328
+  - file: curid:30950290
+  - file: curid:36496227
+  - file: curid:36496240
+  - file: curid:36038988
 - id: recall
   chapter: VI. Back to War
   narration: After several voyages, in June 1916 she came home to Belfast to be turned back into a passenger liner. The government
@@ -207,6 +214,9 @@ scenes:
     match: She made three voyages
   - file: curid:97872959
     match: On the twenty sixth of
+  - file: curid:30946176
+  - file: curid:31600968
+  - file: curid:157578442
 - id: violet
   chapter: VII. Miss Unsinkable
   narration: Among those on board was a twenty nine year old nurse of the Voluntary Aid Detachment, Violet Jessop. She had
@@ -226,6 +236,8 @@ scenes:
     match: she was ordered into lifeboat
   - file: curid:191782633
     match: In the morning she was
+  - file: curid:92029276
+  - file: curid:36216967
 - id: kea
   chapter: VIII. The Kea Channel
   narration: 'A storm kept the Britannic at Naples, and Captain Bartlett sailed in a break in the weather. Early on the twenty
@@ -237,6 +249,8 @@ scenes:
   images:
   - file: curid:41991990
     match: A storm kept the Britannic
+  - file: curid:97873166
+  - file: curid:14798847
 - id: mine
   chapter: IX. Fifty Five Minutes
   narration: 'At twelve minutes past eight there was an explosion on the starboard side, near the bow. Doctors and nurses
@@ -252,7 +266,8 @@ scenes:
     a little, she wrote, then a little lower and still lower. All the deck machinery fell into the sea like a child''s toys.
     Then she took a fearful plunge, her stern rearing hundreds of feet into the air, until with a final roar she disappeared
     into the depths. It was seven minutes past nine.'
-  images: []
+  images:
+  - file: curid:160425150
 - id: rescue
   chapter: X. Fishermen of Kea
   narration: Compared with the Titanic, the people of the Britannic were lucky. The water was about twenty degrees, not below
@@ -266,6 +281,7 @@ scenes:
   images:
   - file: curid:5252166
     match: Compared with the Titanic
+  - file: curid:6950284
 - id: organ
   chapter: XI. The Lost Organ
   narration: 'Many of the treasures meant for the Britannic never reached her. The pipe organ ordered from the Welte company
