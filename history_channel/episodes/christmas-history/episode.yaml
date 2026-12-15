@@ -49,6 +49,9 @@ scenes:
   images:
   - file: curid:46503915
   - file: curid:46506739
+  - file: curid:51714512
+  - file: curid:21878858
+  - file: curid:2660522
 - id: date
   chapter: I. Why the Twenty Fifth?
   narration: The Bible does not give a date for the birth of Jesus. Early Christians remembered it, but did not agree on a
@@ -63,6 +66,13 @@ scenes:
   - file: curid:15169519
   - file: curid:2371350
   - file: curid:37586873
+  cards:
+  - big: AD 336
+    text: the earliest record of 25 December as Christmas, in Rome
+    match: historians date that part
+  - big: AD 274
+    text: Rome's festival of the Invincible Sun on 25 December
+    match: a festival of the sun
 - id: misrule
   chapter: II. The Lord of Misrule
   narration: 'In the Middle Ages, Christmas was not a quiet family day. It was a public festival that lasted twelve days,
@@ -76,6 +86,13 @@ scenes:
   - file: curid:46506870
   - file: curid:46110602
   - file: curid:46846968
+  - file: curid:113704927
+  - file: curid:90184461
+  - file: curid:64335451
+  cards:
+  - big: '1377'
+    text: 'Richard II''s Christmas feast: 28 oxen and 300 sheep'
+    match: in 1377
 - id: ban
   chapter: III. The Year Christmas Was Cancelled
   narration: 'The Puritans, the strictest English Protestants, found no Christmas in the Bible. To them it was a Catholic
@@ -91,6 +108,17 @@ scenes:
   - file: curid:46384132
   - file: curid:6363194
   - file: curid:10511429
+  - file: curid:127824743
+  - file: curid:174280994
+  - file: curid:28678378
+  - file: curid:28678383
+  - file: curid:73069779
+  - file: curid:28250708
+  - file: curid:146885232
+  cards:
+  - big: '1647'
+    text: Parliament bans the celebration of Christmas
+    match: in 1647 Parliament banned
 - id: restored
   chapter: IV. The King Comes Home
   narration: The ban lasted thirteen years. In 1660 King Charles the Second returned to the throne, the Puritan laws were
@@ -131,7 +159,12 @@ scenes:
   - file: curid:3341236
   - file: curid:66327101
   - file: curid:90237914
-  - file: curid:78977602
+  - file: curid:114865134
+  - file: curid:33328322
+  - file: curid:16634615
+  - file: curid:145542734
+  - file: curid:64302314
+  - file: curid:457877
 - id: carol
   chapter: VII. Mr Dickens Saves Christmas
   narration: 'In London, in 1843, Charles Dickens was already famous. As a boy he had worked in a blacking factory while his
@@ -143,14 +176,22 @@ scenes:
     showed a family raising their glasses, with the words: A Merry Christmas and a Happy New Year. About two thousand were
     printed, at a shilling each, and the picture of a family drinking wine together caused some controversy.'
   images:
+  - file: curid:6363551
+  - file: curid:2600214
   - file: curid:4581698
   - file: curid:4586143
   - file: curid:31452782
   - file: curid:45672829
   - file: curid:63809644
-  - file: curid:4582990
   - file: curid:9793467
   - file: curid:3095682
+  cards:
+  - big: 19 Dec 1843
+    text: A Christmas Carol is published; sold out by Christmas Eve
+    match: A Christmas Carol was published
+  - big: 2,050
+    text: the first Christmas cards, printed for Henry Cole, a shilling each
+    match: About two thousand
 - id: tree
   chapter: VIII. The Queen's Tree
   narration: The Christmas tree came from the Baltic and Germany. In Tallinn and Riga, as early as 1441, a merchants' brotherhood
@@ -166,6 +207,18 @@ scenes:
   images:
   - file: curid:30129125
   - file: curid:68203843
+  - file: curid:26431319
+  - file: curid:92128386
+  - file: curid:30188975
+  - file: curid:60500338
+  - file: curid:156751291
+  - file: curid:142755397
+  - file: curid:54340556
+  - file: curid:12251536
+  - file: curid:156001591
+  - file: curid:113533129
+  - file: curid:154307265
+  - file: curid:113176854
 - id: nast
   chapter: IX. The Cartoonist Who Drew Santa
   narration: What did Santa Claus look like? For decades, nobody agreed. Then came Thomas Nast, a German born cartoonist at
@@ -178,8 +231,6 @@ scenes:
     In 1874 the printer Louis Prang began selling Christmas cards in America, and became known as the father of the American
     Christmas card.
   images:
-  - file: curid:3162592
-  - file: curid:479639
   - file: curid:22673037
   - file: curid:22673825
   - file: curid:3218237
@@ -202,6 +253,10 @@ scenes:
   - file: curid:2545129
   - file: curid:67864529
   - file: curid:53633550
+  - file: curid:46884575
+  - file: curid:17794721
+  - file: curid:47672459
+  - file: curid:68146470
 - id: lights
   chapter: XI. Lights
   narration: 'For centuries, Christmas trees were lit with real candles. In December 1882, Edward Johnson, a partner of Thomas
@@ -216,6 +271,11 @@ scenes:
   - file: curid:67754741
   - file: curid:67664510
   - file: curid:67801775
+  - file: curid:65516852
+  - file: curid:15625757
+  - file: curid:156398918
+  - file: curid:143384520
+  - file: curid:203608841
 - id: myths
   chapter: XII. The Myths
   narration: Some of the best known Christmas stories are not quite true. Coca Cola did not invent Santa Claus, or his red
@@ -228,12 +288,112 @@ scenes:
     was asking for Santa, and played along. That is how the American military came to track Santa's sleigh every Christmas
     Eve, as it has done ever since.
   images:
-  - file: curid:53217303
-  - file: curid:51225374
   - file: curid:63186941
   - file: curid:46951814
+  - file: curid:113517903
+  - file: curid:64551944
+  - file: curid:169568346
+  - file: curid:41351210
+  - file: curid:163409626
+  - file: curid:49236394
+  cards:
+  - big: '1955'
+    text: a one-digit misprint in a Sears advertisement
+    match: In 1955 a Sears
 - id: closing
   chapter: ''
   narration: From a fine of five shillings to the biggest holiday of the year. Merry Christmas from Archive Tales. If you
     want more true stories from the archives, subscribe.
-  images: []
+  images:
+  - file: curid:479639
+  - file: curid:10907349
+summary: 'The surprising history of Christmas: why the twenty fifth of December, the medieval feasts of misrule, the year
+  the English Parliament banned Christmas and riots broke out, the five shilling fine in Puritan Boston, how Dutch Sinterklaas
+  became Santa Claus in New York, Dickens''s A Christmas Carol and the first Christmas card in 1843, Queen Victoria''s tree,
+  Thomas Nast''s first Santa in 1863, Yes Virginia, the first electric tree lights and the first National Christmas Tree,
+  and the myths about Coca-Cola and NORAD. Told with period engravings, paintings, newspapers and photographs.'
+localizations:
+  es:
+    title: 'Cuando la Navidad fue prohibida: la sorprendente historia de la Navidad'
+    subtitle: De delito en el Boston puritano al árbol, la tarjeta, las luces y el hombre del traje rojo
+    summary: 'La sorprendente historia de la Navidad: por qué el 25 de diciembre, la prohibición del Parlamento inglés en
+      1647, la multa de cinco chelines en Boston, cómo Sinterklaas se convirtió en Santa Claus, Dickens y la primera tarjeta
+      de 1843, el árbol de la reina Victoria, el primer Santa de Thomas Nast, «Sí, Virginia», las primeras luces eléctricas
+      y los mitos de Coca-Cola y NORAD.'
+    chapters:
+    - Boston, 1659
+    - I. ¿Por qué el 25?
+    - II. El señor del desgobierno
+    - III. El año en que se canceló la Navidad
+    - IV. El rey vuelve
+    - V. Cinco chelines en Boston
+    - VI. San Nicolás llega a Nueva York
+    - VII. Dickens salva la Navidad
+    - VIII. El árbol de la reina
+    - IX. El dibujante que creó a Santa Claus
+    - X. Sí, Virginia
+    - XI. Luces
+    - XII. Los mitos
+  pt:
+    title: 'Quando o Natal foi proibido: a surpreendente história do Natal'
+    subtitle: De crime na Boston puritana à árvore, ao cartão, às luzes e ao homem de roupa vermelha
+    summary: 'A surpreendente história do Natal: por que 25 de dezembro, a proibição do Parlamento inglês em 1647, a multa
+      de cinco xelins em Boston, como Sinterklaas virou Papai Noel, Dickens e o primeiro cartão de 1843, a árvore da rainha
+      Vitória, o primeiro Papai Noel de Thomas Nast, «Sim, Virginia», as primeiras luzes elétricas e os mitos da Coca-Cola
+      e do NORAD.'
+    chapters:
+    - Boston, 1659
+    - I. Por que o dia 25?
+    - II. O senhor da desordem
+    - III. O ano em que o Natal foi cancelado
+    - IV. O rei volta
+    - V. Cinco xelins em Boston
+    - VI. São Nicolau chega a Nova York
+    - VII. Dickens salva o Natal
+    - VIII. A árvore da rainha
+    - IX. O cartunista que desenhou o Papai Noel
+    - X. Sim, Virginia
+    - XI. Luzes
+    - XII. Os mitos
+  fr:
+    title: 'Quand Noël était interdit : l''histoire surprenante de Noël'
+    subtitle: D'un délit dans la Boston puritaine au sapin, à la carte, aux lumières et à l'homme en rouge
+    summary: 'L''histoire surprenante de Noël : pourquoi le 25 décembre, l''interdiction du Parlement anglais en 1647, l''amende
+      de cinq shillings à Boston, comment Sinterklaas devint Santa Claus, Dickens et la première carte de 1843, le sapin de
+      la reine Victoria, le premier père Noël de Thomas Nast, « Oui, Virginia », les premières guirlandes électriques et les
+      mythes de Coca-Cola et du NORAD.'
+    chapters:
+    - Boston, 1659
+    - I. Pourquoi le 25 ?
+    - II. Le seigneur du désordre
+    - III. L'année où Noël fut annulé
+    - IV. Le roi revient
+    - V. Cinq shillings à Boston
+    - VI. Saint Nicolas arrive à New York
+    - VII. Dickens sauve Noël
+    - VIII. Le sapin de la reine
+    - IX. Le dessinateur qui inventa le père Noël
+    - X. Oui, Virginia
+    - XI. Les lumières
+    - XII. Les mythes
+  de:
+    title: 'Als Weihnachten verboten war: die überraschende Geschichte von Weihnachten'
+    subtitle: Vom Vergehen im puritanischen Boston zu Baum, Karte, Lichtern und dem Mann im roten Anzug
+    summary: 'Die überraschende Geschichte von Weihnachten: warum der 25. Dezember, das Verbot durch das englische Parlament
+      1647, die Strafe von fünf Schilling in Boston, wie aus Sinterklaas Santa Claus wurde, Dickens und die erste Weihnachtskarte
+      1843, Queen Victorias Baum, Thomas Nasts erster Santa, „Ja, Virginia“, die ersten elektrischen Lichter und die Mythen
+      um Coca-Cola und NORAD.'
+    chapters:
+    - Boston, 1659
+    - I. Warum der 25.?
+    - II. Der Herr der Unordnung
+    - III. Das Jahr, in dem Weihnachten abgeschafft wurde
+    - IV. Der König kehrt zurück
+    - V. Fünf Schilling in Boston
+    - VI. Sankt Nikolaus kommt nach New York
+    - VII. Dickens rettet Weihnachten
+    - VIII. Der Baum der Königin
+    - IX. Der Zeichner, der den Weihnachtsmann erfand
+    - X. Ja, Virginia
+    - XI. Lichter
+    - XII. Die Mythen
