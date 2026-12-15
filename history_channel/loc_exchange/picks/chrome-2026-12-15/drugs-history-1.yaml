@@ -1,0 +1,146 @@
+# Chrome 15.12 - DRUGS ALLOWED AND BANNED in history (NEW SERIES idea from owner 15.12: opium, heroin, cocaine, cannabis, absinthe; laws by country). Commons. Neutral, educational, no glamorising.
+items:
+  - scene: patent
+    kind: image
+    source: commons
+    title: "File:Bayer Heroin bottle.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Bayer_Heroin_bottle.jpg
+    size: 1203x2550
+    license: "Public domain"
+    note: "Bayer Heroin bottle - sold as cough medicine from 1898"
+  - scene: patent
+    kind: image
+    source: commons
+    title: "File:Laudanum.jpeg"
+    url: https://commons.wikimedia.org/wiki/File:Laudanum.jpeg
+    size: 1704x2272
+    license: "Public domain"
+    note: "Laudanum bottle - opium tincture, legal everywhere in the 19th c."
+  - scene: patent
+    kind: image
+    source: commons
+    title: "File:Empty bottle for opium tincture, London, England, 1880-1940 Wellcome L0058761.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Empty_bottle_for_opium_tincture,_London,_England,_1880-1940_Wellcome_L0058761.jpg
+    size: 2610x3969
+    license: "CC BY 4.0"
+    note: "Opium tincture bottle, London 1880-1900 - attribution required"
+  - scene: patent
+    kind: image
+    source: commons
+    title: "File:Mrs. Winslow's Soothing Syrup for children teething (37138031816).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mrs._Winslow%27s_Soothing_Syrup_for_children_teething_(37138031816).jpg
+    size: 3432x2184
+    license: "No restrictions"
+    note: "Mrs Winslows Soothing Syrup - morphine syrup for teething babies"
+  - scene: patent
+    kind: image
+    source: commons
+    title: "File:An unscrupulous chemist selling a child arsenic and laudanum Wellcome V0011589.jpg"
+    url: https://commons.wikimedia.org/wiki/File:An_unscrupulous_chemist_selling_a_child_arsenic_and_laudanum_Wellcome_V0011589.jpg
+    size: 2300x3098
+    license: "CC BY 4.0"
+    note: "Caricature: chemist selling a child arsenic and laudanum - attribution required"
+  - scene: coca
+    kind: image
+    source: commons
+    title: "File:Bouteille vin Mariani Portraits 1893.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Bouteille_vin_Mariani_Portraits_1893.jpg
+    size: 2398x3068
+    license: "Public domain"
+    note: "Vin Mariani - coca wine endorsed by popes and celebrities, 1893"
+  - scene: coca
+    kind: image
+    source: commons
+    title: "File:Vin Mariani Robida Vie Parisienne 1888.jpeg"
+    url: https://commons.wikimedia.org/wiki/File:Vin_Mariani_Robida_Vie_Parisienne_1888.jpeg
+    size: 1717x2380
+    license: "Public domain"
+    note: "Vin Mariani ad, 1888"
+  - scene: coca
+    kind: image
+    source: commons
+    title: "File:Cocacola-5cents-1900.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Cocacola-5cents-1900.jpg
+    size: 2371x3261
+    license: "Public domain"
+    note: "Coca-Cola ad c1890-1900 (contained coca until 1903)"
+  - scene: absinthe
+    kind: image
+    source: commons
+    title: "File:Affiche absinthe.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Affiche_absinthe.jpg
+    size: 1037x1655
+    license: "Public domain"
+    note: "Absinthe poster 1910 (banned France 1915, Switzerland 1910, US 1912)"
+  - scene: law
+    kind: image
+    source: commons
+    title: "File:Report of the International opium commission, Shanghai, China, February 1 to February 26, 1909 (1909) (14803111873).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Report_of_the_International_opium_commission,_Shanghai,_China,_February_1_to_February_26,_1909_(1909)_(14803111873).jpg
+    size: 3296x2884
+    license: "No restrictions"
+    note: "Report of the International Opium Commission, Shanghai 1909 - first international drug control"
+  - scene: law
+    kind: image
+    source: commons
+    title: "File:De leder der Opiumconferatie voor het huis van den heer J, Inventarisnummer NL-HlmNHA 1100 KNA006018054.JPG"
+    url: https://commons.wikimedia.org/wiki/File:De_leder_der_Opiumconferatie_voor_het_huis_van_den_heer_J,_Inventarisnummer_NL-HlmNHA_1100_KNA006018054.JPG
+    size: 1105x823
+    license: "CC0"
+    note: "Hague Opium Conference 1912-14"
+  - scene: law
+    kind: image
+    source: commons
+    title: "File:Invoercertificaat Tweede Opiumverdrag.png"
+    url: https://commons.wikimedia.org/wiki/File:Invoercertificaat_Tweede_Opiumverdrag.png
+    size: 921x913
+    license: "Public domain"
+    note: "Import certificate under the 2nd Opium Convention 1925"
+  - scene: dens
+    kind: image
+    source: commons
+    title: "File:An Opium Den, Chinatown, San Francisco, California (NYPL b11707328-G89F406 020F).tiff"
+    url: https://commons.wikimedia.org/wiki/File:An_Opium_Den,_Chinatown,_San_Francisco,_California_(NYPL_b11707328-G89F406_020F).tiff
+    size: 3072x1788
+    license: "Public domain"
+    note: "Opium den, Chinatown San Francisco (NYPL)"
+  - scene: dens
+    kind: image
+    source: commons
+    title: "File:French opium den.jpg"
+    url: https://commons.wikimedia.org/wiki/File:French_opium_den.jpg
+    size: 1379x1729
+    license: "Public domain"
+    note: "French opium den"
+  - scene: dens
+    kind: image
+    source: commons
+    title: "File:Opium den.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Opium_den.jpg
+    size: 1369x1155
+    license: "Public domain"
+    note: "Opium den 1908"
+  - scene: cannabis
+    kind: image
+    source: commons
+    title: "File:Harry Jacob Anslinger portrait 1930.tif"
+    url: https://commons.wikimedia.org/wiki/File:Harry_Jacob_Anslinger_portrait_1930.tif
+    size: 1163x1536
+    license: "Public domain"
+    note: "Harry Anslinger, head of the Federal Bureau of Narcotics from 1930"
+  - scene: cannabis
+    kind: image
+    source: commons
+    title: "File:Sharman and Anslinger (Closer U.S.-Canada Marihuana (Marijuana) control discussed. Washington, D.C., March 24. Closer cooperation in the control of the use of marihuana weed is expected to be the outcome of a LCCN2016873283 (cropped)).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Sharman_and_Anslinger_(Closer_U.S.-Canada_Marihuana_(Marijuana)_control_discussed._Washington,_D.C.,_March_24._Closer_cooperation_in_the_control_of_the_use_of_marihuana_weed_is_expected_to_be_the_outcome_of_a_LCCN2016873283_(cropped)).jpg
+    size: 3090x4049
+    license: "Public domain"
+    note: "Sharman and Anslinger discuss US-Canada marihuana control, 1938"
+  - scene: cannabis
+    kind: image
+    source: commons
+    title: "File:Reefer Madness (1936).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Reefer_Madness_(1936).jpg
+    size: 822x1200
+    license: "Public domain"
+    note: "Reefer Madness 1936 poster"

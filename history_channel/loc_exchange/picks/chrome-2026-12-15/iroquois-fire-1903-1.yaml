@@ -1,0 +1,154 @@
+# Chrome 15.12 - IROQUOIS THEATRE FIRE, Chicago, 30 Dec 1903 (disaster series; anniversary 30.12). Commons PD/CC0. Excluded on purpose: police guarding the dead, bodies. Chronicling America Chicago papers 31 Dec 1903 - 2 Jan 1904 would add front pages.
+items:
+  - scene: theatre
+    kind: image
+    source: commons
+    title: "File:Foyer of the Iroquois Theatre (Chicago, 1903) (hi-res).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Foyer_of_the_Iroquois_Theatre_(Chicago,_1903)_(hi-res).jpg
+    size: 1920x1192
+    license: "Public domain"
+    note: "Foyer of the brand-new Iroquois Theatre, advertised as absolutely fireproof, opened Nov 1903"
+  - scene: theatre
+    kind: image
+    source: commons
+    title: "File:IroquoisTheater.jpg"
+    url: https://commons.wikimedia.org/wiki/File:IroquoisTheater.jpg
+    size: 1157x771
+    license: "Public domain"
+    note: "Iroquois Theater exterior 1903"
+  - scene: theatre
+    kind: image
+    source: commons
+    title: "File:Iroquois theatre ... Chicago; souvenir programme (IA iroquoistheatrec00iroqrich).pdf"
+    url: https://commons.wikimedia.org/wiki/File:Iroquois_theatre_..._Chicago;_souvenir_programme_(IA_iroquoistheatrec00iroqrich).pdf
+    size: 893x1402
+    license: "Public domain"
+    note: "Souvenir programme of the theatre"
+  - scene: show
+    kind: image
+    source: commons
+    title: "File:Eddie Foy as Sister Anne in Mr. Bluebeard (NYPL ps the cd90 1372).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Eddie_Foy_as_Sister_Anne_in_%22Mr._Bluebeard%22_(NYPL_ps_the_cd90_1372).jpg
+    size: 1454x1784
+    license: "Public domain"
+    note: "Eddie Foy in Mr. Bluebeard, 1903 - he tried to calm the audience"
+  - scene: show
+    kind: image
+    source: commons
+    title: "File:Eddie Foy (SAYRE 11855).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Eddie_Foy_(SAYRE_11855).jpg
+    size: 2832x3768
+    license: "Public domain"
+    note: "Eddie Foy portrait"
+  - scene: fire
+    kind: image
+    source: commons
+    title: "File:Cutaway diagram of the Iroquois Theatre Fire.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Cutaway_diagram_of_the_Iroquois_Theatre_Fire.jpg
+    size: 1292x1068
+    license: "Public domain"
+    note: "Cutaway diagram of the fire - how it spread"
+  - scene: fire
+    kind: image
+    source: commons
+    title: "File:Incendie du théatre Iroquois (Chicago, 1904).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Incendie_du_th%C3%A9atre_Iroquois_(Chicago,_1904).jpg
+    size: 1169x1355
+    license: "Public domain"
+    note: "French magazine illustration of the fire, 1904"
+  - scene: fire
+    kind: image
+    source: commons
+    title: "File:Escapees from the Iroquois Theatre fire.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Escapees_from_the_Iroquois_Theatre_fire.jpg
+    size: 1952x1272
+    license: "Public domain"
+    note: "Survivors escaping"
+  - scene: after
+    kind: image
+    source: commons
+    title: "File:Panorama of the Iroquois Theatre, after the fire.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Panorama_of_the_Iroquois_Theatre,_after_the_fire.jpg
+    size: 7256x2552
+    license: "Public domain"
+    note: "Panorama of the burned auditorium (no bodies)"
+  - scene: after
+    kind: image
+    source: commons
+    title: "File:Cast of Mr Bluebeard in the Iroquois Theatre, after the fire.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Cast_of_Mr_Bluebeard_in_the_Iroquois_Theatre,_after_the_fire.jpg
+    size: 2048x1536
+    license: "Public domain"
+    note: "Cast of Mr Bluebeard after the fire"
+  - scene: after
+    kind: image
+    source: commons
+    title: "File:Chicago-iroquois-theater-fire-04-measuring-the-exit-where-hundreds-were-killed-and-burned.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago-iroquois-theater-fire-04-measuring-the-exit-where-hundreds-were-killed-and-burned.jpg
+    size: 1373x909
+    license: "CC0"
+    note: "Investigators measuring the exit where hundreds died - locked doors"
+  - scene: after
+    kind: image
+    source: commons
+    title: "File:Chicago-iroquois-theater-fire-02-scene-on-the-stage-when-the-fire-started.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Chicago-iroquois-theater-fire-02-scene-on-the-stage-when-the-fire-started.jpg
+    size: 1365x717
+    license: "CC0"
+    note: "Stage after the fire"
+  - scene: after
+    kind: image
+    source: commons
+    title: "File:Partial fatality list for the Iroquois Theatre fire (1903).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Partial_fatality_list_for_the_Iroquois_Theatre_fire_(1903).jpg
+    size: 2132x5388
+    license: "Public domain"
+    note: "Partial fatality list (newspaper column, document)"
+  - scene: after
+    kind: image
+    source: commons
+    title: "File:Members of the Hull family.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Members_of_the_Hull_family.jpg
+    size: 1402x1550
+    license: "Public domain"
+    note: "Hull family - victims (portrait)"
+  - scene: change
+    kind: image
+    source: commons
+    title: "File:McCutcheonIroquoisFire.jpg"
+    url: https://commons.wikimedia.org/wiki/File:McCutcheonIroquoisFire.jpg
+    size: 2120x2266
+    license: "Public domain"
+    note: "John T. McCutcheon cartoon on the fire"
+  - scene: change
+    kind: image
+    source: commons
+    title: "File:McCutcheonIroquoisSundayDin.jpg"
+    url: https://commons.wikimedia.org/wiki/File:McCutcheonIroquoisSundayDin.jpg
+    size: 2250x3048
+    license: "Public domain"
+    note: "McCutcheon cartoon - empty chair at Sunday dinner"
+  - scene: change
+    kind: image
+    source: commons
+    title: "File:Iroquois Theater editorial cartoon.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Iroquois_Theater_editorial_cartoon.jpg
+    size: 864x1200
+    license: "Public domain"
+    note: "Editorial cartoon 1904"
+  - scene: change
+    kind: image
+    source: commons
+    title: "File:Shafer cartoon about asbestos curtains.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Shafer_cartoon_about_asbestos_curtains.jpg
+    size: 1874x1644
+    license: "Public domain"
+    note: "Cartoon about asbestos curtains - fire safety reform"
+  - scene: change
+    kind: image
+    source: commons
+    title: "File:A grim teacher (re, Iroquois, Slocum, and Titanic disasters), April 20, 1912 (NBY 5757).jpg"
+    url: https://commons.wikimedia.org/wiki/File:A_grim_teacher_(re,_Iroquois,_Slocum,_and_Titanic_disasters),_April_20,_1912_(NBY_5757).jpg
+    size: 3270x3600
+    license: "Public domain"
+    note: "A grim teacher cartoon 1912 - Iroquois, Slocum, Titanic lessons (also for slocum)"
