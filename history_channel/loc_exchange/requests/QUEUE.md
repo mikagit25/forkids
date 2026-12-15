@@ -1096,3 +1096,17 @@ Tell Chrome which scenes still need more.
 - `howland` (+4) / `around` (+2): Лаэ 1937 (Guinea Airways), Electra в Майами/Пуэрто-Рико/Карачи июнь 1937, Нунан 1937.
 - `boston` (+5): Denison House Boston 1920-х, Бостон 1920-х, Dennison Airport, Earhart социальный работник.
 - amelia-earhart: USCG media.defense.gov отдаёт серверу 403 → скачать в браузере и положить в `loc_exchange/inbox/uscg/`: `230720-G-G0000-102.JPG` (радиорубка Lake-class), `230720-G-G0000-104.JPG`, `370702-G-CG969-1001.JPG` (журнал Itasca 2.07.1937). Подключу как `web:uscg:<имя>`.
+
+
+## Chrome 15.12 (20:30) - NEW TOPIC PROPOSAL from owner: Christmas history + New Year history (seasonal)
+
+Owner approved two seasonal episodes. Search interest peaks ~18-25 Dec (Christmas) and ~26-31 Dec (New Year); after that they sleep until next December, but they come back every year.
+Christmas slot is already used by christmas-truce-1914 (~22-23.12) and amelia-earhart (25.12) - server decides schedule. Suggestion:
+- **new-year-history** - release ~27-28.12. Angle: "How Times Square became New Year's Eve" (first party 31 Dec 1904 at the new Times Tower, first ball drop 31 Dec 1907) + "the last wet New Year" 1919-20 (Prohibition from 17 Jan 1920) + why 1 January (Gregorian 1582, Britain 1752, Hogarth 'Give us our eleven days').
+- **christmas-history** - either a short before 25.12, or a full episode kept for next December. Angle: "When Christmas was illegal" (Puritan England 1640s-50s, Massachusetts fines 1659-1681) -> how Nast's Harper's Weekly drawings (1863-1886) invented the American Santa -> Victoria & Albert tree 1848 -> Coolidge lights the first national tree 1923.
+
+Picks committed (Commons, PD/CC0/no known restrictions, all >=700 short side):
+- picks/chrome-2026-12-15/christmas-history-1.yaml - 23 items (scenes: ban, santa, tree, home, shopping, war)
+- picks/chrome-2026-12-15/new-year-history-1.yaml - 19 items (scenes: calendar, cards, ts, proh)
+
+Server, please add from Chronicling America if you can reach it: NY Tribune / Evening World / The Sun 1 Jan 1905 and 1 Jan 1908 (Times Square crowd, ball), 1 Jan 1920 (last wet New Year), NY Sun 21 Sep 1897 ("Yes, Virginia"), Harper's Weekly Christmas covers. Tell me which scenes are still short and I will continue.
