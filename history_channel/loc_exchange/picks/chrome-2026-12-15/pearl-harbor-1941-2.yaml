@@ -1,0 +1,202 @@
+# Chrome 15.12 - PEARL HARBOR gaps (oil/talks/radar/knew), Commons PD. Server already has 154 Commons files - dedupe. Not found PD: Roberts Commission 1942 photos, Congress hearings 1945-46 photos, Ha-19 midget sub on beach (search Commons yielded nothing >=900).
+items:
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:1931 奉天(918)事變.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1931_%E5%A5%89%E5%A4%A9(918)%E4%BA%8B%E8%AE%8A.jpg
+    size: 1530x1018
+    license: "Public domain"
+    note: "Mukden Incident, Sept 1931"
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:Japanese soldiers near Mukden, October 1931.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Japanese_soldiers_near_Mukden,_October_1931.jpg
+    size: 7000x5178
+    license: "Public domain"
+    note: "Japanese soldiers near Mukden, Oct 1931"
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:Modern Manchuria and Mongolia -- Economic.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Modern_Manchuria_and_Mongolia_--_Economic.jpg
+    size: 6029x3465
+    license: "Public domain"
+    note: "Map: economy of Manchuria and Mongolia, 1935"
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:Fumimaro Konoe 6.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_6.jpg
+    size: 2528x3358
+    license: "Public domain"
+    note: "Fumimaro Konoe, 1939"
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:Fumimaro Konoe Cabinet 19370604.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_Cabinet_19370604.jpg
+    size: 2065x1421
+    license: "Public domain"
+    note: "Konoe cabinet, June 1937"
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:Fumimaro Konoe and Hideki Tōjō 1941-10-20.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_and_Hideki_T%C5%8Dj%C5%8D_1941-10-20.jpg
+    size: 2433x1953
+    license: "Public domain"
+    note: "Konoe and Tojo, 20 Oct 1941"
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:Hideki Tōjō Cabinet 19411018 3.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hideki_T%C5%8Dj%C5%8D_Cabinet_19411018_3.jpg
+    size: 2158x1530
+    license: "Public domain"
+    note: "Tojo cabinet, 18 Oct 1941"
+  - scene: oil
+    kind: photo
+    source: commons
+    title: "File:Hideki Tojo 2.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hideki_Tojo_2.jpg
+    size: 1799x2583
+    license: "Public domain"
+    note: "Hideki Tojo portrait (before 1945)"
+  - scene: talks
+    kind: photo
+    source: commons
+    title: "File:Photograph of Japanese Envoys in Washington Talking Peace As Their Nation Attack Pearl Harbor - DPLA - 7bf9c0dd8c10288799f698a8a55946b8.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Photograph_of_Japanese_Envoys_in_Washington_Talking_%22Peace%22_As_Their_Nation_Attack_Pearl_Harbor_-_DPLA_-_7bf9c0dd8c10288799f698a8a55946b8.jpg
+    size: 3944x3184
+    license: "Public domain"
+    note: "Japanese envoys (Nomura, Kurusu) in Washington talking peace as Pearl Harbor is attacked, 7 Dec 1941 (NARA)"
+  - scene: talks
+    kind: photo
+    source: commons
+    title: "File:Saburo-Kurusu-in-Washington-7-Dec-1941.png"
+    url: https://commons.wikimedia.org/wiki/File:Saburo-Kurusu-in-Washington-7-Dec-1941.png
+    size: 1167x1701
+    license: "Public domain"
+    note: "Saburo Kurusu in Washington, 7 Dec 1941"
+  - scene: talks
+    kind: photo
+    source: commons
+    title: "File:KURUSU Saburo.jpg"
+    url: https://commons.wikimedia.org/wiki/File:KURUSU_Saburo.jpg
+    size: 1024x1487
+    license: "Public domain"
+    note: "Saburo Kurusu portrait"
+  - scene: talks
+    kind: photo
+    source: commons
+    title: "File:Vice Admiral Kichisaburō Nomura.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Vice_Admiral_Kichisabur%C5%8D_Nomura.jpg
+    size: 4121x5676
+    license: "Public domain"
+    note: "Kichisaburo Nomura, 1929"
+  - scene: talks
+    kind: photo
+    source: commons
+    title: "File:Amiral Kichisaburo - Nomura - btv1b9026712b.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Amiral_Kichisaburo_-_Nomura_-_btv1b9026712b.jpg
+    size: 5136x7000
+    license: "Public domain"
+    note: "Admiral Nomura, 1932 (Gallica)"
+  - scene: talks
+    kind: photo
+    source: commons
+    title: "File:Cordell Hull to Franklin D. Roosevelt - NARA - 194869.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Cordell_Hull_to_Franklin_D._Roosevelt_-_NARA_-_194869.jpg
+    size: 2411x3150
+    license: "Public domain"
+    note: "Hull to FDR letter, 10 Nov (check year 1941) - document insert"
+  - scene: radar
+    kind: photo
+    source: commons
+    title: "File:Opana Radar Original Plot Dec 7, 1941.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Opana_Radar_Original_Plot_Dec_7,_1941.jpg
+    size: 2841x4137
+    license: "Public domain"
+    note: "Original Opana radar plot of the incoming Japanese planes, 7 Dec 1941"
+  - scene: radar
+    kind: photo
+    source: commons
+    title: "File:SCR-270-set-up.jpg"
+    url: https://commons.wikimedia.org/wiki/File:SCR-270-set-up.jpg
+    size: 1104x1196
+    license: "Public domain"
+    note: "SCR-270 radar set-up (type used at Opana)"
+  - scene: radar
+    kind: photo
+    source: commons
+    title: "File:SCR-270-in-k-30-truck-300.jpg"
+    url: https://commons.wikimedia.org/wiki/File:SCR-270-in-k-30-truck-300.jpg
+    size: 1119x1254
+    license: "Public domain"
+    note: "SCR-270 in K-30 truck"
+  - scene: radar
+    kind: photo
+    source: commons
+    title: "File:SCR-270 (Okinawa, AWS-6 - crop).jpg"
+    url: https://commons.wikimedia.org/wiki/File:SCR-270_(Okinawa,_AWS-6_-_crop).jpg
+    size: 3755x2990
+    license: "Public domain"
+    note: "SCR-270 in the field, 1945"
+  - scene: radar
+    kind: photo
+    source: commons
+    title: "File:USS Chew (DD-106) and USS Ward (DD-139) at the Hilo Sugar Docks on 22 July 1941 (NH 80393).jpg"
+    url: https://commons.wikimedia.org/wiki/File:USS_Chew_(DD-106)_and_USS_Ward_(DD-139)_at_the_Hilo_Sugar_Docks_on_22_July_1941_(NH_80393).jpg
+    size: 5709x4156
+    license: "Public domain"
+    note: "USS Ward with USS Chew at Hilo, 22 July 1941 - Ward sank a midget sub on 7 Dec"
+  - scene: radar
+    kind: photo
+    source: commons
+    title: "File:Gun crew of USS Ward (DD-139), circa in December 1941 (NH 97446).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Gun_crew_of_USS_Ward_(DD-139),_circa_in_December_1941_(NH_97446).jpg
+    size: 5172x4173
+    license: "Public domain"
+    note: "Gun crew of USS Ward that fired the first US shots, Dec 1941 (NH 97446)"
+  - scene: radar
+    kind: photo
+    source: commons
+    title: "File:Ward (DD-139) - Report of Changes, November 1941 - DPLA - ab94c0125afc72b68a4f19153f9b9b8d (page 1).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ward_(DD-139)_-_Report_of_Changes,_November_1941_-_DPLA_-_ab94c0125afc72b68a4f19153f9b9b8d_(page_1).jpg
+    size: 3172x4895
+    license: "Public domain"
+    note: "USS Ward report of changes, Nov 1941 (document)"
+  - scene: knew
+    kind: photo
+    source: commons
+    title: "File:NH 57100 Admiral Husband E. Kimmel, USN, Commander in Chief, U.S. Fleet and Pacific Fleet.jpg"
+    url: https://commons.wikimedia.org/wiki/File:NH_57100_Admiral_Husband_E._Kimmel,_USN,_Commander_in_Chief,_U.S._Fleet_and_Pacific_Fleet.jpg
+    size: 5302x4242
+    license: "Public domain"
+    note: "Adm. Husband E. Kimmel, C-in-C Pacific Fleet, 6 June 1941"
+  - scene: knew
+    kind: photo
+    source: commons
+    title: "File:NH 50266 Rear Admiral Husband E. Kimmel, USN, Commander, Cruiser Division Seven (COMCRUDIV 7).jpg"
+    url: https://commons.wikimedia.org/wiki/File:NH_50266_Rear_Admiral_Husband_E._Kimmel,_USN,_Commander,_Cruiser_Division_Seven_(COMCRUDIV_7).jpg
+    size: 4004x5446
+    license: "Public domain"
+    note: "Kimmel 1939"
+  - scene: knew
+    kind: photo
+    source: commons
+    title: "File:Lt. General Walter Short with Lord Louis Mountbatten, Admiral Husband Kimmel, Major General Frederick Martin and Rear Admiral (408eb16c-ce63-87f8-673b-6dbf87ab7c5f).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lt._General_Walter_Short_with_Lord_Louis_Mountbatten,_Admiral_Husband_Kimmel,_Major_General_Frederick_Martin_and_Rear_Admiral_(408eb16c-ce63-87f8-673b-6dbf87ab7c5f).jpg
+    size: 3000x2323
+    license: "Public domain"
+    note: "Lt Gen Walter Short with Lord Mountbatten and Adm. Kimmel (check date/place on file page)"
+  - scene: knew
+    kind: photo
+    source: commons
+    title: "File:111-SC-99394 Eleven generals took part in recent Command Post Exercises at San Antonio, Texas.jpg"
+    url: https://commons.wikimedia.org/wiki/File:111-SC-99394_Eleven_generals_took_part_in_recent_Command_Post_Exercises_at_San_Antonio,_Texas.jpg
+    size: 4651x3492
+    license: "Public domain"
+    note: "Command post exercise generals, San Antonio 1928 - check if Short is in it (optional)"
