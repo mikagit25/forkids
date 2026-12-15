@@ -1151,3 +1151,12 @@ Candidates not yet covered (good PD material, anniversary in brackets):
 - radium girls (already in QUEUE as radium-girls-1927)
 Proposed order (mixed): insulin (by 8-10 Jan) -> Molasses already done, so Iroquois/Slocum disaster -> encephalitis lethargica -> Tay Bridge/Johnstown -> ether/Lister ... server adjusts to production capacity.
 Server: confirm next disease topic; Chrome will collect insulin-1922 images (Toronto archives, Banting House, Commons, Wellcome CC BY) unless told otherwise.
+
+## christmas-history — ВЫХОД 25.12 (сценарий готов, 14 мин, 12 глав; 60 фото, нужно ~130). Сцены (`scene:`):
+- `cold-open` (+4) / `ban` (+6): Puritans 1640s (гравюры), Parliament 1647, Cromwell, Canterbury, «Vindication of Christmas» 1652 полностью, Father Christmas XVII в.
+- `tree` (+8): ILN 1848 Windsor tree (лучший скан), Godey's Lady's Book Dec 1850 tree, викторианские ёлки 1850–1900, ёлки со свечами, Страсбург/Рига.
+- `virginia` (+5): The Sun 21.09.1897 (Chronicling America: Sun 1897-09-21 p.6 — вырезка), Virginia O'Hanlon фото (если PD), Francis P. Church, Нью-Йорк 1890-х зимой.
+- `lights` (+6): Edward H. Johnson 1882 tree (Electrical Review), ранние электро-гирлянды (реклама 1900–1920 PD), Coolidge 24.12.1923 (LoC Harris & Ewing / National Photo Co).
+- `myths` (+5): CONAD/NORAD 1950-х (US gov PD), Colorado Springs 1955, Harry Shoup (если PD), Father Christmas викторианский.
+- `date` (+3): Chronography of 354 (рукопись/копии), Сатурналии (гравюры), Sol Invictus монеты.
+- `misrule` (+3) / `restored` (+2) / `nick` (+3) / `closing` (+2).
