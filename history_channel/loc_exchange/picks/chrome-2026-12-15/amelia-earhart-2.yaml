@@ -1,0 +1,178 @@
+# Chrome 15.12 - AMELIA EARHART urgent gaps, Commons, all <=1945 (no 1974 Documerica / 2015 photos of Atchison used). Not found PD on Commons: Itasca 1937 radio room, USS Colorado 1937 planes, Denison House, Dennison Airport, Earhart as child, Hyde Park HS.
+items:
+  - scene: theories
+    kind: photo
+    source: commons
+    title: "File:Gardiner's or Kemins Island (Nikumaroro), Phoenix Group, by the U.S.Ex.Ex. 1840. Flint's Island, by the U.S.Ex.Ex. 1841. McKeans (IA dr gardiners-or-kemins-island-nikumaroro-phoenix-group-by-the-usexex-6978000).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Gardiner%27s_or_Kemins_Island_(Nikumaroro),_Phoenix_Group,_by_the_U.S.Ex.Ex._1840._Flint%27s_Island,_by_the_U.S.Ex.Ex._1841._McKeans_(IA_dr_gardiners-or-kemins-island-nikumaroro-phoenix-group-by-the-usexex-6978000).jpg
+    size: 1150x1536
+    license: "Public domain"
+    note: "Nikumaroro (Gardner Island) as drawn by the US Exploring Expedition 1840 - island shape/lagoon for the Nikumaroro theory"
+  - scene: theories
+    kind: photo
+    source: commons
+    title: "File:Garapan in ruins 1944.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Garapan_in_ruins_1944.jpg
+    size: 3200x2345
+    license: "Public domain"
+    note: "Garapan, Saipan, 1944 - setting of the Saipan capture theory"
+  - scene: theories
+    kind: photo
+    source: commons
+    title: "File:Garapan Fire, Saipan, 3 July 1944.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Garapan_Fire,_Saipan,_3_July_1944.jpg
+    size: 2876x2320
+    license: "Public domain"
+    note: "Garapan fire, 3 July 1944"
+  - scene: theories
+    kind: photo
+    source: commons
+    title: "File:A Marine bazooka team in the ruins of Garapan, Saipan. (49479939413).jpg"
+    url: https://commons.wikimedia.org/wiki/File:A_Marine_bazooka_team_in_the_ruins_of_Garapan,_Saipan._(49479939413).jpg
+    size: 5581x4525
+    license: "Public domain"
+    note: "US Marines in Garapan ruins, 1944"
+  - scene: kansas
+    kind: photo
+    source: commons
+    title: "File:Sanborn Fire Insurance Map from Atchison, Atchison County, Kansas, 1901, Plate 0011.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Atchison,_Atchison_County,_Kansas,_1901,_Plate_0011.jpg
+    size: 6450x7650
+    license: "Public domain"
+    note: "Atchison, Kansas 1901 Sanborn map plate (period street map; check the plate shows the Earhart grandparents block on N. Terrace)"
+  - scene: kansas
+    kind: photo
+    source: commons
+    title: "File:Sanborn Fire Insurance Map from Atchison, Atchison County, Kansas, 1910, Plate 0016.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Atchison,_Atchison_County,_Kansas,_1910,_Plate_0016.jpg
+    size: 6450x7650
+    license: "Public domain"
+    note: "Atchison 1910 Sanborn map plate"
+  - scene: lessons
+    kind: photo
+    source: commons
+    title: "File:Neta kinner field 1921 s.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Neta_kinner_field_1921_s.jpg
+    size: 1393x1997
+    license: "Public domain"
+    note: "Neta Snook at Kinner Field, 1921"
+  - scene: lessons
+    kind: photo
+    source: commons
+    title: "File:Neta Snook Southern - GPN-2002-000197.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Neta_Snook_Southern_-_GPN-2002-000197.jpg
+    size: 2357x2986
+    license: "Public domain"
+    note: "Neta Snook (NASA GPN file; image date 1980 is upload metadata - check it is the 1920s portrait)"
+  - scene: lessons
+    kind: photo
+    source: commons
+    title: "File:AL77A-052 Frank Hawks (14521005115).jpg"
+    url: https://commons.wikimedia.org/wiki/File:AL77A-052_Frank_Hawks_(14521005115).jpg
+    size: 1392x1000
+    license: "Public domain"
+    note: "Frank Hawks (SDASM archive) - gave Earhart her first airplane ride 1920"
+  - scene: lessons
+    kind: photo
+    source: commons
+    title: "File:Frank Hawks and Oscar E. Grubb, 1929.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Frank_Hawks_and_Oscar_E._Grubb,_1929.jpg
+    size: 3559x4208
+    license: "CC BY 4.0"
+    note: "Frank Hawks with Oscar Grubb, 1929 - CC BY 4.0, credit per file page"
+  - scene: why
+    kind: photo
+    source: commons
+    title: "File:NH 858 Captain Leigh Noyes, USN.jpg"
+    url: https://commons.wikimedia.org/wiki/File:NH_858_Captain_Leigh_Noyes,_USN.jpg
+    size: 1100x1540
+    license: "Public domain"
+    note: "Capt. Leigh Noyes, USN - verify he commanded USS Lexington during the July 1937 search"
+  - scene: howland
+    kind: photo
+    source: commons
+    title: "File:Guinea Airways aircraft being loaded.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Guinea_Airways_aircraft_being_loaded.jpg
+    size: 3833x2555
+    license: "Public domain"
+    note: "Guinea Airways aircraft being loaded, Lae area c.1938 - Lae airfield context (last takeoff 2 July 1937)"
+  - scene: howland
+    kind: photo
+    source: commons
+    title: "File:Guinea Airways staff photo.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Guinea_Airways_staff_photo.jpg
+    size: 3437x2206
+    license: "Public domain"
+    note: "Guinea Airways staff, c.1938"
+  - scene: howland
+    kind: photo
+    source: commons
+    title: "File:People standing around Guinea Airways Ltd plane(GN14410).jpg"
+    url: https://commons.wikimedia.org/wiki/File:People_standing_around_Guinea_Airways_Ltd_plane(GN14410).jpg
+    size: 3264x2448
+    license: "CC0"
+    note: "People around a Guinea Airways plane (CC0, date not given)"
+  - scene: howland
+    kind: photo
+    source: commons
+    title: "File:People disembarking from Guinea Airways Ltd plane(GN14413).jpg"
+    url: https://commons.wikimedia.org/wiki/File:People_disembarking_from_Guinea_Airways_Ltd_plane(GN14413).jpg
+    size: 3264x2448
+    license: "CC0"
+    note: "Passengers disembarking from a Guinea Airways plane (CC0, date not given)"
+  - scene: howland
+    kind: photo
+    source: commons
+    title: "File:KITLV A498 - Vliegveld te Lae in Nieuw-Guinea, KITLV 377659.tiff"
+    url: https://commons.wikimedia.org/wiki/File:KITLV_A498_-_Vliegveld_te_Lae_in_Nieuw-Guinea,_KITLV_377659.tiff
+    size: 3129x1512
+    license: "CC BY 4.0"
+    note: "Lae airfield, New Guinea (KITLV, CC BY 4.0, date unknown - check pre-1945)"
+  - scene: howland
+    kind: photo
+    source: commons
+    title: "File:KITLV A498 - Vliegveld te Lae te Nieuw-Guinea, KITLV 377669.tiff"
+    url: https://commons.wikimedia.org/wiki/File:KITLV_A498_-_Vliegveld_te_Lae_te_Nieuw-Guinea,_KITLV_377669.tiff
+    size: 3193x1844
+    license: "CC BY 4.0"
+    note: "Lae airfield (KITLV, CC BY 4.0)"
+  - scene: boston
+    kind: photo
+    source: commons
+    title: "File:Washington Street at Lagrange Street, 1920s.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Washington_Street_at_Lagrange_Street,_1920s.jpg
+    size: 3409x1924
+    license: "Public domain"
+    note: "Boston, Washington St 1920s"
+  - scene: boston
+    kind: photo
+    source: commons
+    title: "File:Streetcar at junction east of Dudley Street Terminal, 1920s.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Streetcar_at_junction_east_of_Dudley_Street_Terminal,_1920s.jpg
+    size: 1992x1299
+    license: "Public domain"
+    note: "Boston streetcar, Dudley St, 1920s"
+  - scene: boston
+    kind: photo
+    source: commons
+    title: "File:BrattleSt ca1920 Boston BPL 08 02 001024.jpg"
+    url: https://commons.wikimedia.org/wiki/File:BrattleSt_ca1920_Boston_BPL_08_02_001024.jpg
+    size: 1200x912
+    license: "Public domain"
+    note: "Brattle St, Boston c.1920 (BPL)"
+  - scene: boston
+    kind: photo
+    source: commons
+    title: "File:Commercial St. and Custom House, Boston, Mass., by Leon H. Abdalian, copyright July 1920, from the Digital Commonwealth - commonwealth fj236n06s.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Commercial_St._and_Custom_House,_Boston,_Mass.,_by_Leon_H._Abdalian,_copyright_July_1920,_from_the_Digital_Commonwealth_-_commonwealth_fj236n06s.jpg
+    size: 3969x4921
+    license: "Public domain"
+    note: "Commercial St and Custom House, Boston, 1920"
+  - scene: boston
+    kind: photo
+    source: commons
+    title: "File:Stuart and Berkeley Streets site, early 1920s.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Stuart_and_Berkeley_Streets_site,_early_1920s.jpg
+    size: 2948x2458
+    license: "Public domain"
+    note: "Stuart and Berkeley Streets, Boston, early 1920s"
