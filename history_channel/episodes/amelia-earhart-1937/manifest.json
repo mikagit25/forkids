@@ -308,6 +308,29 @@
     "toronto": [
       {
         "source": "commons",
+        "id": "commons:15463256",
+        "title": "Arthur Lismer - Olympic with Returned Soldiers",
+        "description": "War artist Arthur Lismer captured the return of the troopship SS Olympic (centre) to Halifax harbour following the First World War. Olympic's multi-coloured dazzle camouflage, added in 1917 at the height of the German U-Boat threat, was intended to make the ship more difficult to identify and target. The painting also provides a glimpse of the busy Halifax dockyard, Canada's principal wartime nava",
+        "date": "1919",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Arthur_Lismer_-_Olympic_with_Returned_Soldiers.jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Arthur_Lismer_-_Olympic_with_Returned_Soldiers.jpg/3840px-Arthur_Lismer_-_Olympic_with_Returned_Soldiers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "credit": "Arthur Lismer, https://www.warmuseum.ca/collections/artifact/1013868",
+        "width": 3840,
+        "height": 2879,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Arthur_Lismer_-_Olympic_with_Returned_Soldiers.jpg/1920px-Arthur_Lismer_-_Olympic_with_Returned_Soldiers.jpg"
+        ],
+        "file": "media/commons_15463256_dd39db.jpg",
+        "use": true,
+        "query": "curid:15463256",
+        "ref": "curid:15463256",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
         "id": "commons:53063541",
         "title": "Aerial photographs for Hanlan's Point beach and Scarboro Beach Park, Toronto, Ontario, taken in the summer of 1917 or 1918. The tower at Scarboro Beach Park is clearly visible in the centre of the (6079352707)",
         "description": "Aerial photographs for Hanlan's Point beach and Scarboro Beach Park, Toronto, Ontario, taken in the summer of 1917 or 1918. The tower at Scarboro Beach Park is clearly visible in the centre of the lower photograph, as is the 'Shoot-the-Chutes' ride.\nPart of an album compiled by George Edward Munk, a trainer at Camp Mohawk, one of the Royal Flying Corps pilot training camps near Deseronto, Ontario.",
@@ -3357,7 +3380,7 @@
   "sig": {
     "cold-open": "5e69b8ff25e9",
     "kansas": "b14a7f31a284",
-    "toronto": "682788930380",
+    "toronto": "d23fcaffecba",
     "lessons": "b9b52befa4c0",
     "boston": "b2ff42d0ac2d",
     "friendship": "c40888b34762",
