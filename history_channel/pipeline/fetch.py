@@ -499,6 +499,8 @@ WEB_HOSTS = {"nsarchives": ("archives.novascotia.ca",), "nlm": ("collections.nlm
              "navy": ("history.navy.mil",),   # NHHC photos (US Navy, PD), dropped into inbox by Chrome
              "texashistory": ("texashistory.unt.edu",),   # Portal to Texas History (UNT), 1920s Texas papers, PD; bot check -> inbox by Chrome
              "trove": ("trove.nla.gov.au", "nla.gov.au"),   # Trove (NLA) pre-1929 Australian papers, PD; crops dropped into inbox by Chrome
+             "uscg": ("media.defense.gov", "history.uscg.mil"),   # US Coast Guard Historian photos (US gov, PD)
+             "si": ("ids.si.edu", "si.edu"),          # Smithsonian Open Access objects (CC0), picks via Chrome
              "cia": ("cia.gov",)}               # CIA FOIA Reading Room PDFs (US Government work, PD); pages OCR'd by ocr_pdf.sh -> inbox/cia
 
 

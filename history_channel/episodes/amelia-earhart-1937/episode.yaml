@@ -50,6 +50,24 @@ scenes:
   - file: curid:33614996
   - file: curid:163149769
   - file: curid:124466531
+  - file: web:si:NASM-NASM2011-00632
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00632&max=4000
+    page_url: https://collections.si.edu/search/detail/edanmdm:nasm_A19580054000
+    rights: CC0 (Smithsonian Open Access)
+    credit: Smithsonian National Air and Space Museum
+    title: Goggles, Flying, Amelia Earhart (museum object)
+  - file: web:si:NASM-NASM2023-01488
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2023-01488&max=4000
+    page_url: https://collections.si.edu/search/detail/edanmdm:nasm_A19610155000
+    rights: CC0 (Smithsonian Open Access)
+    credit: Smithsonian National Air and Space Museum
+    title: Coat, Flying, Amelia Earhart, Civilian (museum object)
+  - file: web:si:NASM-NASM2026-90158
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2026-90158&max=4000
+    page_url: https://collections.si.edu/search/detail/edanmdm:nasm_A19750817000
+    rights: CC0 (Smithsonian Open Access)
+    credit: Smithsonian National Air and Space Museum
+    title: Suit, Flying, Civilian, Amelia Earhart (museum object)
 - id: kansas
   chapter: I. It's Just Like Flying
   narration: 'Amelia Mary Earhart was born on the twenty fourth of July 1897, in Atchison, Kansas, in the house of her grandfather,
@@ -63,14 +81,13 @@ scenes:
     about women who had succeeded in men''s professions.'
   images:
   - file: curid:254348
-    match: Amelia Mary Earhart was born
   - file: curid:84790057
-    match: with the help of an
   - file: curid:113932772
-    match: a thing of rusty wire
   - file: curid:69856723
   - file: curid:36299364
   - file: curid:96856552
+  - file: curid:143124681
+  - file: curid:143124737
 - id: toronto
   chapter: II. The Red Aeroplane
   narration: At Christmas in 1917, visiting her sister in Toronto, she saw wounded soldiers coming home from the war. She
@@ -82,11 +99,15 @@ scenes:
   images:
   - file: curid:53063541
   - file: curid:12123363
-  - file: curid:40108027
-  - file: curid:199006823
   - file: curid:113606020
-  - file: curid:192052317
-  - file: curid:192052315
+  cards:
+  - big: '1918'
+    text: influenza reaches Toronto; Amelia, a nurse's aide, falls ill with pneumonia
+    match: In 1918 the influenza
+  quote:
+    text: I believe that little red aeroplane said something to me as it swished by.
+    source: Amelia Earhart, on the air show in Toronto
+    match: I believe, she said later
 - id: lessons
   chapter: III. I Knew I Had to Fly
   narration: On the twenty eighth of December 1920, in Long Beach, California, her father took her to an air meet. The next
@@ -98,12 +119,18 @@ scenes:
     world record for women. In May 1923 she became only the sixteenth woman in the United States to receive a pilot's licence.
   images:
   - file: curid:147427940
-    match: On the twenty eighth of
   - file: curid:167614041
-    match: and on the third of
   - file: curid:9545301
-  - file: curid:6463159
   - file: curid:146375243
+  - file: curid:41507920
+  - file: curid:131146210
+  cards:
+  - big: 14,000 ft
+    text: world altitude record for women, October 1922
+    match: In October 1922
+  - big: 16th
+    text: woman in the United States to receive a pilot's licence, May 1923
+    match: In May 1923
 - id: boston
   chapter: IV. The Girl in Denison House
   narration: 'Money ran out. A bad investment swallowed her inheritance, and she sold her planes. After her parents divorced,
@@ -119,6 +146,17 @@ scenes:
     match: she drove her mother across
   - file: curid:147426568
     match: and in her spare time
+  - file: curid:117209165
+  - file: curid:117254408
+  - file: curid:9467757
+  - file: curid:120263501
+  - file: curid:142677868
+  - file: web:si:NASM-NASM2011-00636
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00636&max=4000
+    page_url: https://collections.si.edu/search/detail/edanmdm:nasm_A19600202000
+    rights: CC0 (Smithsonian Open Access)
+    credit: Smithsonian National Air and Space Museum
+    title: Trophy, City of Medford, Amelia Earhart (museum object)
 - id: friendship
   chapter: V. Just Baggage
   narration: After Charles Lindbergh's flight in 1927, a rich American woman living in London, Amy Guest, wanted a woman to
@@ -206,12 +244,6 @@ scenes:
     match: On the twentieth of May
   - file: curid:42702475
     match: On the twentieth of May
-  - file: curid:36678409
-    match: On the twentieth of May
-  - file: curid:36678410
-    match: On the twentieth of May
-  - file: curid:36678411
-    match: On the twentieth of May
   - file: curid:36678413
     match: On the twentieth of May
   - file: curid:36678412
@@ -296,8 +328,9 @@ scenes:
     match: the Electra swung out of
   - file: curid:169570428
     match: and the plane slid along
-  - file: curid:169570430
-    match: but the aircraft had to
+  - file: curid:36678409
+  - file: curid:36678410
+  - file: curid:36678411
 - id: around
   chapter: IX. Around the World
   narration: By the time the Electra was repaired, the plan had changed. This time she would fly east, starting from Miami.
@@ -309,11 +342,13 @@ scenes:
   images:
   - file: curid:10818679
     match: By the time the Electra
-  - file: curid:134748951
-    match: the plan had changed
   - file: curid:37655244
-  - file: curid:33436910
-  - file: curid:6443954
+  - file: web:si:NASM-EF8EFC1C95DD2_001
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-EF8EFC1C95DD2_001&max=4000
+    page_url: https://collections.si.edu/search/detail/edanmdm:nasm_A19600213000
+    rights: CC0 (Smithsonian Open Access)
+    credit: Smithsonian National Air and Space Museum
+    title: Model, Static, Lockheed Electra, Amelia Earhart (museum object)
   maps:
   - match: On the first of June 1937
     style: route
@@ -342,6 +377,7 @@ scenes:
     - - 147.0
       - -6.73
       - Lae
+    sentences: 3
 - id: howland
   chapter: X. We Must Be on You
   narration: On the morning of the second of July, at ten o'clock, the Electra took off from Lae, heavy with fuel. Its target
@@ -364,6 +400,12 @@ scenes:
   - file: curid:77740790
   - file: curid:77740791
   - file: curid:77740795
+  - file: curid:166954439
+  - file: curid:166954440
+  - file: curid:87186199
+  - file: curid:87186305
+  - file: curid:105250877
+  - file: curid:105354560
   maps:
   - match: Its target was Howland Island
     style: route
@@ -390,13 +432,17 @@ scenes:
     morning haze. The United States government concluded that the plane had run out of fuel and gone into the sea.
   images:
   - file: curid:78229142
-    match: Later investigations found a chain
   - file: curid:78228155
-    match: The Itasca could not transmit
   - file: curid:9398398
-    match: In a test at Lae
+  - file: curid:169570430
   - file: curid:3701546
-    match: The radio expert who had
+  - file: curid:86914263
+  - file: web:si:NASM-NASM2011-00618
+    image: https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00618&max=4000
+    page_url: https://collections.si.edu/search/detail/edanmdm:nasm_A19750015000
+    rights: CC0 (Smithsonian Open Access)
+    credit: Smithsonian National Air and Space Museum
+    title: Pennant, Pacific Flight, Amelia Earhart (museum object)
 - id: search
   chapter: XII. The Greatest Search
   narration: 'About an hour after her last message, the Itasca began to search. The Navy joined it, with the battleship Colorado
@@ -405,12 +451,42 @@ scenes:
     reported hearing calls from Earhart for days afterwards, most of them false. George Putnam paid for private searches of
     other islands. In January 1939, Amelia Earhart was declared legally dead.'
   images:
-  - file: curid:163149729
-    match: About an hour after her
-  - file: curid:163149794
-    match: The official search went on
   - file: curid:1998449
-    match: Radio amateurs reported hearing calls
+  - file: curid:6761887
+  - file: curid:6761917
+  - file: curid:17071833
+  - file: curid:1649697
+  - file: curid:16187234
+  maps:
+  - match: The Navy joined it
+    sentences: 1
+    style: spread
+    title: The search, July 1937
+    region:
+    - 170
+    - -8
+    - 195
+    - 6
+    points:
+    - - 183.38
+      - 0.8
+      - Howland Island
+    - - 183.52
+      - 0.19
+      - Baker Island
+    - - 185.46
+      - -4.67
+      - Gardner Island
+    - - 188.6
+      - -3.1
+      - Phoenix Islands
+  cards:
+  - big: $4,000,000
+    text: the cost of the search, the most expensive in American history up to that time
+    match: It was the most expensive search
+  - big: 19 July 1937
+    text: the official search is called off
+    match: The official search went on
 - id: theories
   chapter: XIII. The Theories
   narration: 'Most historians believe the simplest answer: the Electra ran out of fuel, ditched near Howland, and sank, perhaps
@@ -424,17 +500,39 @@ scenes:
     to examine a mysterious object in the lagoon that some believed was her plane. It turned out to be a clump of trees.'
   images:
   - file: curid:52963425
-    match: Most historians believe the simplest
   - file: curid:178156162
-    match: ditched near Howland
-  - file: curid:12532239
-    match: now Nikumaroro
-  - file: curid:52963440
-    match: that she turned back to
+  - file: curid:194143074
   - file: curid:4081546
-    match: In 1970 a book even
+  - file: curid:145268848
+  - file: curid:27721822
+  - file: curid:52963440
   - file: curid:67799227
-    match: found no wreck
+  maps:
+  - match: One theory says she flew south
+    sentences: 3
+    style: spread
+    title: Where did she go? The theories
+    region:
+    - 140
+    - -12
+    - 195
+    - 20
+    points:
+    - - 183.38
+      - 0.8
+      - Howland Island
+    - - 185.46
+      - -4.67
+      - Nikumaroro (Gardner Island)
+    - - 171.9
+      - 6.08
+      - Marshall Islands
+    - - 145.75
+      - 15.18
+      - Saipan
+    - - 151.5
+      - -5.5
+      - New Britain
 - id: legacy
   chapter: XIV. The Girl Who Walked Alone
   narration: 'The truth may be that there is no secret at all: just a small island, a big ocean, a radio that would not give
@@ -446,8 +544,6 @@ scenes:
   images:
   - file: curid:141559748
     match: The truth may be that
-  - file: curid:163149883
-    match: a radio that would not
   - file: curid:183563436
     match: and an aeroplane with its
   - file: curid:163149875
@@ -456,10 +552,6 @@ scenes:
     match: but how she lived
   - file: curid:108964048
     match: a social worker
-  - file: curid:108964052
-    match: and a woman who told
-  - file: curid:108964063
-    match: more than a thousand women
   - file: curid:201193634
     match: a generation she had inspired
   - file: curid:155231562

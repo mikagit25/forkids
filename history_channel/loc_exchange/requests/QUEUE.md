@@ -1095,3 +1095,4 @@ Tell Chrome which scenes still need more.
 - `why` (+4) / `search` (+2): Itasca 1937 (радиорубка, NARA 26-G), радиопеленгатор, USS Colorado/Lexington в поиске июль 1937, газетные заголовки июля 1937.
 - `howland` (+4) / `around` (+2): Лаэ 1937 (Guinea Airways), Electra в Майами/Пуэрто-Рико/Карачи июнь 1937, Нунан 1937.
 - `boston` (+5): Denison House Boston 1920-х, Бостон 1920-х, Dennison Airport, Earhart социальный работник.
+- amelia-earhart: USCG media.defense.gov отдаёт серверу 403 → скачать в браузере и положить в `loc_exchange/inbox/uscg/`: `230720-G-G0000-102.JPG` (радиорубка Lake-class), `230720-G-G0000-104.JPG`, `370702-G-CG969-1001.JPG` (журнал Itasca 2.07.1937). Подключу как `web:uscg:<имя>`.
