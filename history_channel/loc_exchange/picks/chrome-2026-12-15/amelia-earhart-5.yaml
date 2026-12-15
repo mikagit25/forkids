@@ -1,0 +1,79 @@
+# Chrome 15.12 - AMELIA EARHART at LAE 1937: The Telegraph (Brisbane) 24.07.1937 p7 LAST PICTURES OF TRAGIC EARHART FLIGHT - FIRST RELEASE IN AUSTRALIA. Full-res stitched from Trove. Rights: Australian photo published 1937 = public domain in Australia (pre-1955 photos); probably taken locally at Lae (Guinea Airways), US status not stated - check before use.
+items:
+  - scene: howland
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-07-24-telegraph-earhart-lae-1-portrait-before-howland.jpg
+    size: 1764x1896
+    paper: "The Telegraph (Brisbane, Qld.)"
+    date: "1937-07-24"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/184555738
+    caption: "One of the last photographs of Amelia Earhart before she set out for Howland Island (Lae, late June/early July 1937)."
+    license: "PD-Australia (photo published 1937)"
+  - scene: howland
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-07-24-telegraph-earhart-lae-2-electra-in-hangar.jpg
+    size: 2958x1896
+    paper: "The Telegraph (Brisbane, Qld.)"
+    date: "1937-07-24"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/184555738
+    caption: "Her Lockheed Electra (registration NR16020 visible) in a Guinea Airways hangar at Lae, where engineers serviced it before the last flight; crowd in front."
+    license: "PD-Australia (photo published 1937)"
+  - scene: howland
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-07-24-telegraph-earhart-lae-3-descending-cockpit.jpg
+    size: 1747x1875
+    paper: "The Telegraph (Brisbane, Qld.)"
+    date: "1937-07-24"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/184555738
+    caption: "Earhart about to descend from the cockpit after taxiing into a Guinea Airways hangar at Lae."
+    license: "PD-Australia (photo published 1937)"
+  - scene: howland
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-07-24-telegraph-earhart-lae-4-electra-over-lae.jpg
+    size: 1207x1814
+    paper: "The Telegraph (Brisbane, Qld.)"
+    date: "1937-07-24"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/184555738
+    caption: "The Electra flies over Lae on its last landing before the fatal flight (small plane in sky; short side ok)."
+    license: "PD-Australia (photo published 1937)"
+  - scene: howland
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-07-24-telegraph-earhart-lae-5-climbs-from-cockpit.jpg
+    size: 1768x1904
+    paper: "The Telegraph (Brisbane, Qld.)"
+    date: "1937-07-24"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/184555738
+    caption: "Earhart climbs from the cockpit at Lae, smiling."
+    license: "PD-Australia (photo published 1937)"
+  - scene: howland
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-07-24-telegraph-earhart-lae-6-joubert-chat.jpg
+    size: 2357x1386
+    paper: "The Telegraph (Brisbane, Qld.)"
+    date: "1937-07-24"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/184555738
+    caption: "Mrs L. J. Joubert (American, wife of the Bulolo Gold Dredging manager) chats with Earhart at Lae."
+    license: "PD-Australia (photo published 1937)"
+  - scene: howland
+    kind: newspaper
+    source: trove
+    file: inbox/other/trove-1937-07-24-telegraph-earhart-lae-7-group-with-noonan.jpg
+    size: 2365x1354
+    paper: "The Telegraph (Brisbane, Qld.)"
+    date: "1937-07-24"
+    page: 7
+    article_url: https://trove.nla.gov.au/newspaper/article/184555738
+    caption: "Group of Americans at Lae on her arrival: Mr and Mrs Joubert, Mrs F. C. Jacobs, Earhart, F. C. Jacobs (New Guinea Goldfields) and navigator Capt. Fred Noonan."
+    license: "PD-Australia (photo published 1937)"
