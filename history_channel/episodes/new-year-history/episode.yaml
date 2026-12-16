@@ -50,6 +50,10 @@ scenes:
   - file: curid:6369840
   - file: curid:26749729
   - file: curid:67152390
+  - file: curid:61141185
+  - file: curid:36060375
+  - file: curid:108133962
+  - file: curid:81240297
 - id: spring
   chapter: I. A New Year in Spring
   narration: 'For most of history, the year did not begin in the dead of winter. In ancient Babylon, around four thousand
@@ -112,6 +116,11 @@ scenes:
   - file: curid:82454407
   - file: curid:60164641
   - file: curid:36597519
+  - file: curid:60880264
+  - file: curid:40911437
+  - file: curid:52495745
+  - file: curid:32838625
+  - file: curid:65377
   cards:
   - big: 4 → 15 Oct 1582
     text: ten days removed by Pope Gregory XIII
@@ -133,6 +142,7 @@ scenes:
   - file: curid:33636039
   - file: curid:43844569
   - file: curid:43844613
+  - file: curid:165681529
   cards:
   - big: 30 February 1712
     text: the only one in history, in Sweden
@@ -158,6 +168,12 @@ scenes:
   - file: curid:89893513
   - file: curid:165757835
   - file: curid:89889999
+  - file: curid:61141120
+  - file: curid:61141142
+  - file: curid:61141156
+  - file: curid:36667836
+  - file: curid:36667819
+  - file: curid:90015751
   cards:
   - big: 2 → 14 Sept 1752
     text: Britain and its colonies lose eleven days
@@ -209,6 +225,11 @@ scenes:
   - file: curid:65440764
   - file: curid:135348972
   - file: curid:37141014
+  - file: curid:49068833
+  - file: curid:152965204
+  - file: curid:10766913
+  - file: curid:4611687
+  - file: curid:5336802
 - id: square
   chapter: X. The Party at Times Square
   narration: 'In America, the big public New Year''s party used to happen downtown, around Trinity Church, where crowds gathered
@@ -242,6 +263,11 @@ scenes:
   - file: curid:42683736
   - file: curid:42683420
   - file: curid:43994458
+  - file: curid:85907619
+  - file: curid:15513501
+  - file: curid:17280161
+  - file: curid:67227606
+  - file: curid:35315835
   cards:
   - big: 31 Dec 1907
     text: the first ball drop in Times Square
@@ -294,3 +320,97 @@ scenes:
   - file: curid:8390037
   - file: curid:8943579
   - file: curid:5187773
+summary: 'Why does the year begin on the first of January? The strange history of New Year: the Babylonian spring festival,
+  Janus and Julius Caesar, the centuries when England''s year began on 25 March, Pope Gregory''s ten missing days in 1582,
+  Sweden''s thirtieth of February, Britain''s eleven lost days in 1752 and the myth of the calendar riots, Auld Lang Syne
+  and first-footing, resolutions and Freedom''s Eve 1862, and how a New York newspaper invented the Times Square party in
+  1904 and the ball drop in 1907. Told with period prints, paintings, maps and photographs.'
+localizations:
+  es:
+    title: 'Por qué el año empieza el 1 de enero: la extraña historia de la Nochevieja'
+    subtitle: Once días perdidos, un año de nueve meses y cómo un periódico de Nueva York inventó la bola de Times Square
+    summary: 'La extraña historia del Año Nuevo: Babilonia, Jano y Julio César, el año inglés que empezaba el 25 de marzo,
+      los diez días que eliminó Gregorio XIII, el 30 de febrero sueco, los once días perdidos de 1752, Auld Lang Syne, la
+      Noche de la Libertad de 1862 y la primera bola de Times Square en 1907.'
+    chapters:
+    - Gran Bretaña, septiembre de 1752
+    - I. Un año nuevo en primavera
+    - II. El dios de dos caras
+    - III. ¿Qué año nuevo?
+    - IV. Los diez días perdidos
+    - V. El 30 de febrero
+    - VI. Devuélvannos nuestros once días
+    - VII. Auld Lang Syne
+    - VIII. El primer visitante
+    - IX. Promesas
+    - X. La fiesta de Times Square
+    - XI. Cae la bola
+    - XII. Mr. New Year's Eve
+    - XIII. Los años nuevos en silencio
+    - XIV. Doce uvas y otras costumbres
+  pt:
+    title: 'Por que o ano começa em 1º de janeiro: a estranha história do Réveillon'
+    subtitle: Onze dias perdidos, um ano de nove meses e como um jornal de Nova York inventou a bola da Times Square
+    summary: 'A estranha história do Ano Novo: Babilônia, Jano e Júlio César, o ano inglês que começava em 25 de março, os
+      dez dias removidos por Gregório XIII, o 30 de fevereiro sueco, os onze dias perdidos de 1752, Auld Lang Syne, a Noite
+      da Liberdade de 1862 e a primeira bola da Times Square em 1907.'
+    chapters:
+    - Grã-Bretanha, setembro de 1752
+    - I. Um ano novo na primavera
+    - II. O deus de duas faces
+    - III. Qual ano novo?
+    - IV. Os dez dias perdidos
+    - V. O 30 de fevereiro
+    - VI. Devolvam nossos onze dias
+    - VII. Auld Lang Syne
+    - VIII. O primeiro visitante
+    - IX. Promessas
+    - X. A festa da Times Square
+    - XI. A bola desce
+    - XII. Mr. New Year's Eve
+    - XIII. Os réveillons silenciosos
+    - XIV. Doze uvas e outros costumes
+  fr:
+    title: 'Pourquoi l''année commence le 1er janvier : l''étrange histoire du Nouvel An'
+    subtitle: Onze jours perdus, une année de neuf mois et comment un journal new-yorkais inventa la boule de Times Square
+    summary: 'L''étrange histoire du Nouvel An : Babylone, Janus et Jules César, l''année anglaise qui commençait le 25 mars,
+      les dix jours supprimés par Grégoire XIII, le 30 février suédois, les onze jours perdus de 1752, Auld Lang Syne, la
+      Nuit de la liberté de 1862 et la première boule de Times Square en 1907.'
+    chapters:
+    - Grande-Bretagne, septembre 1752
+    - I. Un nouvel an au printemps
+    - II. Le dieu aux deux visages
+    - III. Quel nouvel an ?
+    - IV. Les dix jours disparus
+    - V. Le 30 février
+    - VI. Rendez-nous nos onze jours
+    - VII. Auld Lang Syne
+    - VIII. Le premier visiteur
+    - IX. Promesses
+    - X. La fête de Times Square
+    - XI. La boule descend
+    - XII. Mr. New Year's Eve
+    - XIII. Les réveillons silencieux
+    - XIV. Douze raisins et autres coutumes
+  de:
+    title: 'Warum das Jahr am 1. Januar beginnt: die seltsame Geschichte von Silvester'
+    subtitle: Elf verlorene Tage, ein Jahr von neun Monaten und wie eine New Yorker Zeitung die Times-Square-Kugel erfand
+    summary: 'Die seltsame Geschichte von Neujahr: Babylon, Janus und Julius Caesar, das englische Jahr, das am 25. März begann,
+      die zehn von Gregor XIII. gestrichenen Tage, der schwedische 30. Februar, die elf verlorenen Tage von 1752, Auld Lang
+      Syne, die Freiheitsnacht 1862 und die erste Kugel am Times Square 1907.'
+    chapters:
+    - Großbritannien, September 1752
+    - I. Neujahr im Frühling
+    - II. Der Gott mit zwei Gesichtern
+    - III. Welches Neujahr?
+    - IV. Die zehn verlorenen Tage
+    - V. Der 30. Februar
+    - VI. Gebt uns unsere elf Tage zurück
+    - VII. Auld Lang Syne
+    - VIII. Der erste Gast
+    - IX. Vorsätze
+    - X. Die Party am Times Square
+    - XI. Die Kugel fällt
+    - XII. Mr. New Year's Eve
+    - XIII. Die stillen Silvesternächte
+    - XIV. Zwölf Trauben und andere Bräuche
