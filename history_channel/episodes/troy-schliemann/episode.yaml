@@ -1275,3 +1275,94 @@ thumbnail:
   scene: doerpfeld
   big: TROY
   small: THE MAN WHO DUG UP A MYTH
+intro_chapter: Hissarlik, May 1873
+summary: The true story of Heinrich Schliemann, the businessman who set out to prove that Homer's Troy was real. The hill
+  of Hissarlik and Frank Calvert, who showed him where to dig; the great trench; the gold he called Priam's Treasure, smuggled
+  out of the Ottoman Empire; Sophia in the Jewels of Helen; Mycenae; Dörpfeld's walls of the sixth city; and how the treasure
+  vanished from Berlin in 1945 and reappeared in Moscow fifty years later. Told with 19th-century photographs, Schliemann's
+  own atlases, maps and museum photographs.
+localizations:
+  es:
+    title: 'Troya: el hombre que desenterró un mito y el oro que desapareció'
+    subtitle: Heinrich Schliemann, la colina de Hisarlik, el «Tesoro de Príamo» y adónde fue
+    summary: 'La historia real de Heinrich Schliemann: la colina de Hisarlik y Frank Calvert, la gran trinchera, el oro que
+      llamó Tesoro de Príamo y sacó de contrabando del Imperio otomano, Micenas, y cómo el tesoro desapareció de Berlín en
+      1945 y reapareció en Moscú cincuenta años después.'
+    chapters:
+    - Hisarlik, mayo de 1873
+    - I. Una ciudad en un poema
+    - II. El chico del almacén
+    - III. La colina del inglés
+    - IV. La gran trinchera
+    - V. El oro en el muro
+    - VI. De contrabando
+    - VII. Mil años demasiado pronto
+    - VIII. Máscaras y reyes
+    - IX. Navidad en Nápoles
+    - X. Los muros de la sexta ciudad
+    - XI. El oro va a Berlín
+    - XII. Cincuenta años de silencio
+    - XIII. El hombre que desenterró un mito
+  pt:
+    title: 'Troia: o homem que desenterrou um mito e o ouro que desapareceu'
+    subtitle: Heinrich Schliemann, a colina de Hisarlik, o «Tesouro de Príamo» e para onde foi
+    summary: 'A história real de Heinrich Schliemann: a colina de Hisarlik e Frank Calvert, a grande trincheira, o ouro que
+      chamou de Tesouro de Príamo e contrabandeou do Império Otomano, Micenas, e como o tesouro sumiu de Berlim em 1945 e
+      reapareceu em Moscou cinquenta anos depois.'
+    chapters:
+    - Hisarlik, maio de 1873
+    - I. Uma cidade num poema
+    - II. O rapaz da mercearia
+    - III. A colina do inglês
+    - IV. A grande trincheira
+    - V. O ouro no muro
+    - VI. Contrabando
+    - VII. Mil anos cedo demais
+    - VIII. Máscaras e reis
+    - IX. Natal em Nápoles
+    - X. Os muros da sexta cidade
+    - XI. O ouro vai para Berlim
+    - XII. Cinquenta anos de silêncio
+    - XIII. O homem que desenterrou um mito
+  fr:
+    title: 'Troie : l''homme qui déterra un mythe et l''or qui disparut'
+    subtitle: Heinrich Schliemann, la colline d'Hissarlik, le « Trésor de Priam » et où il est allé
+    summary: 'La véritable histoire d''Heinrich Schliemann : la colline d''Hissarlik et Frank Calvert, la grande tranchée,
+      l''or qu''il appela le Trésor de Priam et fit sortir en contrebande de l''Empire ottoman, Mycènes, et comment le trésor
+      disparut de Berlin en 1945 pour réapparaître à Moscou cinquante ans plus tard.'
+    chapters:
+    - Hissarlik, mai 1873
+    - I. Une ville dans un poème
+    - II. Le commis épicier
+    - III. La colline de l'Anglais
+    - IV. La grande tranchée
+    - V. L'or dans le mur
+    - VI. En contrebande
+    - VII. Mille ans trop tôt
+    - VIII. Masques et rois
+    - IX. Noël à Naples
+    - X. Les murs de la sixième ville
+    - XI. L'or part pour Berlin
+    - XII. Cinquante ans de silence
+    - XIII. L'homme qui déterra un mythe
+  de:
+    title: 'Troja: Der Mann, der einen Mythos ausgrub, und das verschwundene Gold'
+    subtitle: Heinrich Schliemann, der Hügel Hisarlık, der „Schatz des Priamos“ und wohin er verschwand
+    summary: 'Die wahre Geschichte Heinrich Schliemanns: der Hügel Hisarlık und Frank Calvert, der große Graben, das Gold,
+      das er den Schatz des Priamos nannte und aus dem Osmanischen Reich schmuggelte, Mykene, und wie der Schatz 1945 aus
+      Berlin verschwand und fünfzig Jahre später in Moskau wieder auftauchte.'
+    chapters:
+    - Hisarlık, Mai 1873
+    - I. Eine Stadt in einem Gedicht
+    - II. Der Krämerlehrling
+    - III. Der Hügel des Engländers
+    - IV. Der große Graben
+    - V. Das Gold in der Mauer
+    - VI. Geschmuggelt
+    - VII. Tausend Jahre zu früh
+    - VIII. Masken und Könige
+    - IX. Weihnachten in Neapel
+    - X. Die Mauern der sechsten Stadt
+    - XI. Das Gold geht nach Berlin
+    - XII. Fünfzig Jahre Schweigen
+    - XIII. Der Mann, der einen Mythos ausgrub
