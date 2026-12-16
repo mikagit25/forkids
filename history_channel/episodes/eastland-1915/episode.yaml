@@ -225,6 +225,13 @@ scenes:
     read: false
   - file: curid:81782059
   - file: curid:51843047
+  - file: web:commons:commons-80751032-eastland-postcard
+    image: https://upload.wikimedia.org/wikipedia/commons/Eastland_1.png
+    page_url: https://commons.wikimedia.org/wiki/File:Eastland_1.png
+    rights: Public domain (postcard, 1915)
+    credit: Real-photo postcard, 1915 (Wikimedia Commons)
+    title: S.S. Eastland at the dock, smoke from both funnels (postcard)
+    date: '1915'
   cards:
   - big: '565'
     text: suggested names in the 1903 contest
@@ -278,6 +285,13 @@ scenes:
     title: Str. Eastland, Cleveland, Ohio
     date: 1900-1915
   - file: curid:189312847
+  - file: web:commons:commons-80751035-eastland-postcard
+    image: https://upload.wikimedia.org/wikipedia/commons/Eastland_2.png
+    page_url: https://commons.wikimedia.org/wiki/File:Eastland_2.png
+    rights: Public domain (postcard, 1915)
+    credit: Real-photo postcard, 1915 (Wikimedia Commons)
+    title: S.S. Eastland under way (postcard)
+    date: '1915'
 - id: lifeboats
   chapter: IV. The Lessons of the Titanic
   narration: 'The Titanic had gone down in 1912 with lifeboats for barely half of the people on board. In March 1915 Congress
@@ -555,6 +569,13 @@ scenes:
     - 0.17
     - 0.73
     read: false
+  - file: web:commons:commons-80751037-eastland-postcard
+    image: https://upload.wikimedia.org/wikipedia/commons/Eastland_3.png
+    page_url: https://commons.wikimedia.org/wiki/File:Eastland_3.png
+    rights: Public domain (postcard, 1915)
+    credit: Real-photo postcard, 1915 (Wikimedia Commons)
+    title: Eastland disaster, 8 a.m. July 24, 1915 — the capsized hull and rescue boats (postcard)
+    date: '1915'
 - id: armory
   chapter: VIII. The Armory
   narration: 'By the afternoon, the dead were carried to the Second Regiment Armory on the Near West Side. On the floor of
