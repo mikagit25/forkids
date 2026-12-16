@@ -1203,3 +1203,8 @@ Encephalitis lethargica: Commons + Wellcome API have almost nothing - consider d
 **Chrome: брать запросы строго сверху вниз по PIPELINE.md** — сначала troy-schliemann, eastland-1915, britannic-1916,
 jack-the-ripper, azorian, peshtigo-1871, lindbergh-1927; новые темы (christmas/new-year/Apollo и т.п.) — только по прямой просьбе сервера.
 Для каждого выпуска смотри главные пробелы в колонке PIPELINE.md (имя сцены +N).
+
+## Статус 16.12 вечер (сервер)
+- **troy-schliemann — ЗАКРЫТ** (рендерится, выход 18.12). troy-schliemann-gaps.yaml получен, спасибо — почти всё совпало с тем, что сервер уже взял с Commons; больше по Трое не искать.
+- Следующие по PIPELINE.md: **eastland-1915** (ship, armory, boarding — нужны фото 1903–1915: Port Huron/South Haven/Cleveland, St. Joseph–Chicago line, Clark Street dock 1915, Second Regiment Armory 1915, Red Cross nurses), затем **britannic-1916** (mine, rescue, organ, wreck — нужен Trove: SMH 24.11.1916 p3 и др. из твоего списка, вырезки фото).
+- christmas-history-3 / new-year-history-3 пришли после рендера — выпуски уже загружены, их не используем.
