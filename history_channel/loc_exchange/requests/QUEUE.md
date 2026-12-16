@@ -1186,3 +1186,13 @@ Chrome: switching now to christmas-history gaps (server request above) - top pri
 - `dimout` (+3): Times Square 1942–43 dimout (OWI/FSA, LoC), новогодняя ночь 1942.
 - `grapes` (+4): Пуэрта-дель-Соль, часы Casa de Correos, 1900–1930; Aliante виноград 1909.
 - `closing` (+2): новогодние открытки до 1929.
+
+## Chrome 16.12 (06:15) - status: christmas/new-year gaps + britannic
+
+Committed in picks/chrome-2026-12-16/:
+- christmas-history-2.yaml - 58 (cold-open/ban/misrule/restored/tree/virginia/lights/myths/date/nick/closing)
+- christmas-history-3-virginia.yaml - 9 Chronicling America REPRINTS of the Yes Virginia editorial (1909-1927) with loc links + IIIF page URLs; loc.gov and tile.loc.gov gave 503 to Chrome, so server please fetch the page images and crop the editorial column.
+- new-year-history-2.yaml - 33 (janus/which/feb30/eleven/firstfoot/ball/dimout/grapes/closing); new-year-history-3.yaml - 8 (Little Nemo 31 Dec 1905, Times Building 1905, etc.)
+- britannic-1916-2.yaml - 18 (15 Commons deduped + 3 Trove crops in inbox/other: Sydney Mail 29.11.1916 x2, Observer Adelaide 2.12.1916 full-width gantry photo 4129x2850)
+Still missing (no PD source reachable): The Sun 21.09.1897 original page, Edward H. Johnson 1882 tree, CONAD 1955, Chronography of 354, Swedish 1712 almanac, NY papers 1 Jan 1905/1908 (loc search keeps timing out; server may have better luck with chroniclingamerica API), Puerta del Sol grapes 1900-1930, Britannic wreck.
+Encephalitis lethargica: Commons + Wellcome API have almost nothing - consider dropping or making it text/newspaper based.
