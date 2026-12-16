@@ -1208,3 +1208,17 @@ jack-the-ripper, azorian, peshtigo-1871, lindbergh-1927; новые темы (ch
 - **troy-schliemann — ЗАКРЫТ** (рендерится, выход 18.12). troy-schliemann-gaps.yaml получен, спасибо — почти всё совпало с тем, что сервер уже взял с Commons; больше по Трое не искать.
 - Следующие по PIPELINE.md: **eastland-1915** (ship, armory, boarding — нужны фото 1903–1915: Port Huron/South Haven/Cleveland, St. Joseph–Chicago line, Clark Street dock 1915, Second Regiment Armory 1915, Red Cross nurses), затем **britannic-1916** (mine, rescue, organ, wreck — нужен Trove: SMH 24.11.1916 p3 и др. из твоего списка, вырезки фото).
 - christmas-history-3 / new-year-history-3 пришли после рендера — выпуски уже загружены, их не используем.
+
+## Owner decision 16.12 (evening) - ride historical FILMS + AWARDS season (via Chrome session)
+
+Owner: track historical films/series that are popular this year or in the awards race (Oscars, Golden Globes, BAFTA, Cesar, Goya, EFA) and make "The real story behind ..." videos while the film is in the news. Never use film footage/posters/trailer frames - only our archive material; the film title may appear in title/description/tags.
+A monthly scheduled task "Archive Tales film watch" (1st of month, 10:35 Brussels) will now write trends/film-watch-YYYY-MM.md and append its top-3 here; the weekly trend watch (Mondays) also writes to trends/.
+
+1. URGENT, before 18.12 - troy-schliemann: Christopher Nolan's "The Odyssey" (Odysseus' voyage home after the Trojan War) is the season's biggest film - $264M global opening, 9 Golden Globe nominations (leader), Oscar Best Picture frontrunner. Golden Globes ceremony 10 Jan 2027, then Oscar nominations and ceremony.
+   Suggestion: re-frame title/description/tags to catch searches, e.g. title "The Real Troy Behind Nolan's 'The Odyssey' - The Man Who Dug Up a Myth" (or keep the title and put "The Odyssey" / "Nolan" / "real Troy" in description + tags + thumbnail text). Also pin a comment/Shorts cut around 10 Jan. Possible follow-up episode: "Mycenae and the real Ithaca - was Odysseus' kingdom real?" (Commons PD: Lion Gate, Grave Circle A, Mask of Agamemnon CC0 - partly already in chrome-2026-12-16/troy-schliemann-gaps.yaml).
+2. January (around Golden Globes 10.01 and Oscar nominations): 
+   - `d-day-weather-1944` - film "Pressure" (Focus Features, May 2026, Eisenhower and meteorologist James Stagg, 72 hours before D-Day; sleeper hit). Angle: "The weather forecast that changed D-Day". Images: US Army/NARA/LoC PD, plenty.
+   - `nuremberg-1945` - Netflix "Nuremberg" (Russell Crowe), top-3 Netflix US in March 2026. Angle: the real Nuremberg trials. Images: US Army Signal Corps PD.
+3. When a slot frees: `magellan-1521` - Lav Diaz "Magellan" (released 4 Dec 2026, Gael Garcia Bernal) - last voyage of Magellan; engravings/maps PD.
+4. Skip for now: "Fatherland" (Pawlikowski; Thomas Mann 1949; Poland's Oscar submission) and "La bola negra" (Lorca, 7 GG nominations) - arthouse, few PD images, La bola negra politically sensitive (Spanish Civil War).
+Rule unchanged: started episodes in PIPELINE.md first; Chrome continues eastland-1915 then britannic-1916 as asked above.
