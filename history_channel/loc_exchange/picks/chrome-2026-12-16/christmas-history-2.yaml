@@ -1,0 +1,466 @@
+# Chrome 16.12 - CHRISTMAS-HISTORY gaps for 25.12 (server list 15.12). Commons PD/CC0/no known restrictions. NOT FOUND on Commons: Vindication of Christmas full scan, Canterbury riot 1647, Parliament 1647 order, The Sun 21.09.1897 clipping (needs Chronicling America), Virginia OHanlon / Francis Church photos, Edward H. Johnson 1882 tree, CONAD 1955 / Harry Shoup, Chronography of 354. Will try Chronicling America (via loc.gov homepage) for The Sun 1897 next.
+items:
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:Childe Hassam - Winter, Midnight (1894).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Childe_Hassam_-_Winter,_Midnight_(1894).jpg
+    size: 2556x3118
+    license: "Public domain"
+    note: "Hassam, Winter Midnight NYC 1894 - atmospheric opener"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:Childe Hassam Snowstorm Madison Square.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Childe_Hassam_Snowstorm_Madison_Square.jpg
+    size: 2432x2916
+    license: "Public domain"
+    note: "Hassam, Snowstorm Madison Square c1890"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:Krohg-SeamstressChristmasEve.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Krohg-SeamstressChristmasEve.jpg
+    size: 4757x3476
+    license: "Public domain"
+    note: "Krohg, Seamstress on Christmas Eve 1893"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:ChristmasEve1878.jpg"
+    url: https://commons.wikimedia.org/wiki/File:ChristmasEve1878.jpg
+    size: 1260x931
+    license: "Public domain"
+    note: "Christmas Eve 1878 illustration"
+  - scene: ban
+    kind: image
+    source: commons
+    title: "File:FatherChristmastrial.jpg"
+    url: https://commons.wikimedia.org/wiki/File:FatherChristmastrial.jpg
+    size: 846x978
+    license: "Public domain"
+    note: "The trial of Father Christmas - 17th-c. pamphlet woodcut (Puritan ban era)"
+  - scene: ban
+    kind: image
+    source: commons
+    title: "File:The Committee; or Popery in Masquerade (BM 1849,0315.82).jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_Committee;_or_Popery_in_Masquerade_(BM_1849,0315.82).jpg
+    size: 1238x1600
+    license: "Public domain"
+    note: "The Committee, 1680 satire of the Puritan committees (British Museum)"
+  - scene: ban
+    kind: image
+    source: commons
+    title: "File:Clarendon's History of the Rebellion - P. La Vergne - Michael van der Gucht - Flight of Charles II - original scan.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Clarendon%27s_History_of_the_Rebellion_-_P._La_Vergne_-_Michael_van_der_Gucht_-_Flight_of_Charles_II_-_original_scan.jpg
+    size: 9080x6520
+    license: "Public domain"
+    note: "Clarendon History of the Rebellion engraving - Civil War era"
+  - scene: misrule
+    kind: image
+    source: commons
+    title: "File:Down the Broad Stairs Trooped the Motley Train of the Lord of Misrule.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Down_the_Broad_Stairs_Trooped_the_Motley_Train_of_the_Lord_of_Misrule.jpg
+    size: 1873x2709
+    license: "Public domain"
+    note: "Lord of Misrule procession, 1887 illustration"
+  - scene: misrule
+    kind: image
+    source: commons
+    title: "File:The Abbot of Unreasons - L'Abbé de la Déraison.jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_Abbot_of_Unreasons_-_L%27Abb%C3%A9_de_la_D%C3%A9raison.jpg
+    size: 3556x2412
+    license: "Public domain"
+    note: "The Abbot of Unreason, 1837"
+  - scene: misrule
+    kind: image
+    source: commons
+    title: "File:Mummers, by Robert Seymour, 1836.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mummers,_by_Robert_Seymour,_1836.jpg
+    size: 1635x917
+    license: "Public domain"
+    note: "Mummers, Seymour 1836"
+  - scene: misrule
+    kind: image
+    source: commons
+    title: "File:Christmas celebrated by people playing instruments, eating a Wellcome V0040156.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Christmas_celebrated_by_people_playing_instruments,_eating_a_Wellcome_V0040156.jpg
+    size: 2860x2464
+    license: "Public domain"
+    note: "Old English Christmas revelry"
+  - scene: misrule
+    kind: image
+    source: commons
+    title: "File:Aston Hall - Christmas Revels poster - 1859.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Aston_Hall_-_Christmas_Revels_poster_-_1859.jpg
+    size: 782x1199
+    license: "Public domain"
+    note: "Christmas Revels poster 1859"
+  - scene: restored
+    kind: image
+    source: commons
+    title: "File:Christmas and his children, by Robert Seymour, 1836.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Christmas_and_his_children,_by_Robert_Seymour,_1836.jpg
+    size: 1058x1713
+    license: "Public domain"
+    note: "Old Christmas and his children, Seymour 1836"
+  - scene: restored
+    kind: image
+    source: commons
+    title: "File:Old Christmas riding a goat, by Robert Seymour, 1836.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Old_Christmas_riding_a_goat,_by_Robert_Seymour,_1836.jpg
+    size: 976x1192
+    license: "Public domain"
+    note: "Old Christmas riding a goat, 1836"
+  - scene: restored
+    kind: image
+    source: commons
+    title: "File:Christmas with the Yule Log, Illustrated London News, 23 Dec 1848.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Christmas_with_the_Yule_Log,_Illustrated_London_News,_23_Dec_1848.jpg
+    size: 799x967
+    license: "Public domain"
+    note: "Yule log, Illustrated London News"
+  - scene: restored
+    kind: image
+    source: commons
+    title: "File:Charles Dickens-A Christmas Carol-Title page-First edition 1843.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Charles_Dickens-A_Christmas_Carol-Title_page-First_edition_1843.jpg
+    size: 2552x2114
+    license: "Public domain"
+    note: "A Christmas Carol title page 1843 - Dickens revives Christmas"
+  - scene: restored
+    kind: image
+    source: commons
+    title: "File:Mr Fezziwig's Ball - A Christmas Carol (1843), frontispiece - BL.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Mr_Fezziwig%27s_Ball_-_A_Christmas_Carol_(1843),_frontispiece_-_BL.jpg
+    size: 1269x1924
+    license: "CC0"
+    note: "Mr Fezziwigs Ball, Leech 1843"
+  - scene: restored
+    kind: image
+    source: commons
+    title: "File:Ghost of Christmas Present John Leech 1843.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ghost_of_Christmas_Present_John_Leech_1843.jpg
+    size: 1096x1692
+    license: "Public domain"
+    note: "Ghost of Christmas Present, Leech 1843"
+  - scene: restored
+    kind: image
+    source: commons
+    title: "File:Marley's Ghost-John Leech, 1843.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Marley%27s_Ghost-John_Leech,_1843.jpg
+    size: 1408x2305
+    license: "Public domain"
+    note: "Marleys Ghost, Leech 1843"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:The Christmas Tree - Godey's Lady's Book, 1850.jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_Christmas_Tree_-_Godey%27s_Lady%27s_Book,_1850.jpg
+    size: 1854x2822
+    license: "Public domain"
+    note: "Godeys Lady Book Dec 1850 - Americanised royal tree (Victoria removed)"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:1840 Weihnachten Maedchen-Gabentisch anagoria.JPG"
+    url: https://commons.wikimedia.org/wiki/File:1840_Weihnachten_Maedchen-Gabentisch_anagoria.JPG
+    size: 3168x4265
+    license: "Public domain"
+    note: "German Christmas table 1840"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:August Heinrich Niedmann Der Christbaum 1874.jpg"
+    url: https://commons.wikimedia.org/wiki/File:August_Heinrich_Niedmann_Der_Christbaum_1874.jpg
+    size: 2173x2835
+    license: "Public domain"
+    note: "Niedmann, The Christmas tree 1874"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Knud Larsen Decorating the Christmas tree 1897.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Knud_Larsen_Decorating_the_Christmas_tree_1897.jpg
+    size: 1522x1048
+    license: "Public domain"
+    note: "Knud Larsen, Decorating the Christmas tree 1897"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Leopold Kalckreuth - Children by the Christmas tree - 186305 - National Museum in Warsaw.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Leopold_Kalckreuth_-_Children_by_the_Christmas_tree_-_186305_-_National_Museum_in_Warsaw.jpg
+    size: 4000x3400
+    license: "Public domain"
+    note: "Kalckreuth, Children by the Christmas tree"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Christmas Tree by Aleksey Korin (1910).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Christmas_Tree_by_Aleksey_Korin_(1910).jpg
+    size: 1420x2145
+    license: "Public domain"
+    note: "Korin, Christmas tree 1910"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Lovis Corinth Weihnachtsbescherung 1913.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Weihnachtsbescherung_1913.jpg
+    size: 2001x3000
+    license: "Public domain"
+    note: "Corinth, Christmas presents 1913"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Die Gartenlaube (1888) Nr49 Beilage.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1888)_Nr49_Beilage.jpg
+    size: 2240x3450
+    license: "Public domain"
+    note: "Gartenlaube 1888 Christmas plate"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Strasbourg, place Kléber, marché de Noël 1866.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Strasbourg,_place_Kl%C3%A9ber,_march%C3%A9_de_No%C3%ABl_1866.jpg
+    size: 1000x777
+    license: "Public domain"
+    note: "Strasbourg Christmas market 1866 - tree tradition from Alsace"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Frankfurt Weihnachtsmarkt 1851.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Frankfurt_Weihnachtsmarkt_1851.jpg
+    size: 1225x854
+    license: "Public domain"
+    note: "Frankfurt Christmas market 1851"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:ChristmarktBerlin1796.jpg"
+    url: https://commons.wikimedia.org/wiki/File:ChristmarktBerlin1796.jpg
+    size: 1897x1445
+    license: "Public domain"
+    note: "Berlin Christmas market 1796"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Karl Wenzel Zajicek Christkindlmarkt Am Hof.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Karl_Wenzel_Zajicek_Christkindlmarkt_Am_Hof.jpg
+    size: 3272x2497
+    license: "Public domain"
+    note: "Vienna Christmas market, Zajicek"
+  - scene: tree
+    kind: image
+    source: commons
+    title: "File:Their first glimpse.png"
+    url: https://commons.wikimedia.org/wiki/File:Their_first_glimpse.png
+    size: 1032x1536
+    license: "Public domain"
+    note: "Their first glimpse - children see the tree (US, c1900)"
+  - scene: virginia
+    kind: image
+    source: commons
+    title: "File:Santa Claus LCCN95504975.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Santa_Claus_LCCN95504975.jpg
+    size: 2962x3685
+    license: "Public domain"
+    note: "Santa Claus print c1890s (LoC) - era of the Virginia letter"
+  - scene: virginia
+    kind: image
+    source: commons
+    title: "File:Rose O'Neill - When We All Believe (Santa Claus and children illustration from the 1903 December 2 issue of Puck).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Rose_O%27Neill_-_When_We_All_Believe_(Santa_Claus_and_children_illustration_from_the_1903_December_2_issue_of_Puck).jpg
+    size: 7696x5152
+    license: "Public domain"
+    note: "Rose ONeill, When We All Believe (Santa and children) 1903"
+  - scene: virginia
+    kind: image
+    source: commons
+    title: "File:Christmas at Dan Beck's..jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22Christmas_at_Dan_Beck%27s.%22.jpg
+    size: 3992x5910
+    license: "Public domain"
+    note: "Christmas at Dan Becks c1900"
+  - scene: lights
+    kind: image
+    source: commons
+    title: "File:Pacific Gas and Electric magazine (1912) (14780837981).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Pacific_Gas_and_Electric_magazine_(1912)_(14780837981).jpg
+    size: 1778x1156
+    license: "No restrictions"
+    note: "PG&E magazine 1912 - early electric Christmas lighting"
+  - scene: lights
+    kind: image
+    source: commons
+    title: "File:Community Christmas tree, (U.S. Capitol, Washington, D.C.) LCCN2016825066.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Community_Christmas_tree,_(U.S._Capitol,_Washington,_D.C.)_LCCN2016825066.jpg
+    size: 5128x6460
+    license: "Public domain"
+    note: "Community Christmas tree at the US Capitol (LoC)"
+  - scene: myths
+    kind: image
+    source: commons
+    title: "File:NORAD Tracks Santa 2007 Ops Center.jpg"
+    url: https://commons.wikimedia.org/wiki/File:NORAD_Tracks_Santa_2007_Ops_Center.jpg
+    size: 1800x1196
+    license: "Public domain"
+    note: "NORAD Tracks Santa operations center (US gov PD)"
+  - scene: myths
+    kind: image
+    source: commons
+    title: "File:NORAD tracks Santa 2013 131224-F-UN972-017.jpg"
+    url: https://commons.wikimedia.org/wiki/File:NORAD_tracks_Santa_2013_131224-F-UN972-017.jpg
+    size: 2710x1800
+    license: "Public domain"
+    note: "NORAD volunteers tracking Santa 2013"
+  - scene: myths
+    kind: image
+    source: commons
+    title: "File:NTS Santa Trackers Wanted - 2006.jpg"
+    url: https://commons.wikimedia.org/wiki/File:NTS_Santa_Trackers_Wanted_-_2006.jpg
+    size: 1200x1500
+    license: "Public domain"
+    note: "NORAD Santa Trackers Wanted poster 2006"
+  - scene: myths
+    kind: image
+    source: commons
+    title: "File:Victorian depictions of Father Christmas.jpeg"
+    url: https://commons.wikimedia.org/wiki/File:Victorian_depictions_of_Father_Christmas.jpeg
+    size: 708x2272
+    license: "Public domain"
+    note: "Victorian depictions of Father Christmas"
+  - scene: date
+    kind: image
+    source: commons
+    title: "File:Saturnalia by Antoine Callet.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Saturnalia_by_Antoine_Callet.jpg
+    size: 2044x2048
+    license: "CC0"
+    note: "Saturnalia by Antoine Callet (1783)"
+  - scene: date
+    kind: image
+    source: commons
+    title: "File:The Saturnalia (Pinwell).png"
+    url: https://commons.wikimedia.org/wiki/File:The_Saturnalia_(Pinwell).png
+    size: 1137x1579
+    license: "Public domain"
+    note: "The Saturnalia, Pinwell 1863"
+  - scene: date
+    kind: image
+    source: commons
+    title: "File:Sigillarium.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Sigillarium.jpg
+    size: 792x792
+    license: "Public domain"
+    note: "Sigillaria - Saturnalia gift figurines, 1778 engraving"
+  - scene: date
+    kind: image
+    source: commons
+    title: "File:Romerskt bronsmynt med guden Sol, 241-243 - Skoklosters slott - 110741.tif"
+    url: https://commons.wikimedia.org/wiki/File:Romerskt_bronsmynt_med_guden_Sol,_241-243_-_Skoklosters_slott_-_110741.tif
+    size: 6084x5792
+    license: "Public domain"
+    note: "Roman coin with Sol Invictus, 241-243 AD"
+  - scene: date
+    kind: image
+    source: commons
+    title: "File:Bronze coin of Licinius I with Sol.png"
+    url: https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Licinius_I_with_Sol.png
+    size: 3210x1702
+    license: "CC0"
+    note: "Coin of Licinius I with Sol"
+  - scene: date
+    kind: image
+    source: commons
+    title: "File:Saturn -1587.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Saturn_-1587.jpg
+    size: 2500x2250
+    license: "Public domain"
+    note: "Saturn engraving 1587"
+  - scene: nick
+    kind: image
+    source: commons
+    title: "File:Saint Nicholas icon, Lebanon (14th Century).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Saint_Nicholas_icon,_Lebanon_(14th_Century).jpg
+    size: 2320x3424
+    license: "Public domain"
+    note: "St Nicholas icon, 14th c."
+  - scene: nick
+    kind: image
+    source: commons
+    title: "File:St. Nicholas icon Gregoriou monastery.jpg"
+    url: https://commons.wikimedia.org/wiki/File:St._Nicholas_icon_Gregoriou_monastery.jpg
+    size: 2732x3531
+    license: "Public domain"
+    note: "St Nicholas icon, 15th c."
+  - scene: nick
+    kind: image
+    source: commons
+    title: "File:Saint Nicholas Icon Lubok.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Saint_Nicholas_Icon_Lubok.jpg
+    size: 2235x2865
+    license: "Public domain"
+    note: "St Nicholas Russian lubok 1720"
+  - scene: nick
+    kind: image
+    source: commons
+    title: "File:Sinterklaas te paard, RP-T-1969-928.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Sinterklaas_te_paard,_RP-T-1969-928.jpg
+    size: 1792x2804
+    license: "CC0"
+    note: "Sinterklaas on horseback (Rijksmuseum)"
+  - scene: nick
+    kind: image
+    source: commons
+    title: "File:Leven van St. Nicolaas Vie de Saint Nicolas (titel op object), RP-P-OB-201.830.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Leven_van_St._Nicolaas_Vie_de_Saint_Nicolas_(titel_op_object),_RP-P-OB-201.830.jpg
+    size: 4942x6051
+    license: "CC0"
+    note: "Life of St Nicholas print sheet (Rijksmuseum)"
+  - scene: nick
+    kind: image
+    source: commons
+    title: "File:Das festliche Jahr img403 St Niklas in Ostfriesland.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img403_St_Niklas_in_Ostfriesland.jpg
+    size: 704x929
+    license: "Public domain"
+    note: "St Niklas in East Frisia 1863"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Victorian Christmas postcard by Raphael Tuck & Sons.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Victorian_Christmas_postcard_by_Raphael_Tuck_%26_Sons.jpg
+    size: 1924x1452
+    license: "Public domain"
+    note: "Victorian Christmas card, Raphael Tuck"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Merry Christmas & a Happy New Year (LOC).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Merry_Christmas_%26_a_Happy_New_Year_(LOC).jpg
+    size: 1024x751
+    license: "No restrictions"
+    note: "Merry Christmas card 1880 (LoC)"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Victorian Primroses Christmas card.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Victorian_Primroses_Christmas_card.jpg
+    size: 1503x1163
+    license: "Public domain"
+    note: "Victorian Christmas card"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Postcard. To wish you Christmas joys. Rotary Photographic series. S 689. (ca 1908). (5015575099).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Postcard._To_wish_you_Christmas_joys._Rotary_Photographic_series._S_689._(ca_1908)._(5015575099).jpg
+    size: 3952x6300
+    license: "No restrictions"
+    note: "Christmas postcard 1908"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Theodor Hosemann Der Nussknacker 1889.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Theodor_Hosemann_Der_Nussknacker_1889.jpg
+    size: 2999x3624
+    license: "Public domain"
+    note: "Hosemann, The Nutcracker seller 1889"
