@@ -1,0 +1,9 @@
+# Chrome 16.12 (evening) - EASTLAND-1915 (PIPELINE #2): Trove crop. More Trove candidates (not yet cropped): Bendigo Advertiser 25.09.1915 p4 eyewitness article art 91095478 (same page), Chronicle (Adelaide) 25.09.1915 p28 art 208024955 "AN AMERICAN RIVER TRAGEDY", Queenslander 2.10.1915 p1 art 290720045, Bendigonian 7.10.1915 p31 art 90782680.
+items:
+  - scene: capsize
+    kind: newspaper-photo
+    source: trove
+    file: inbox/other/trove-1915-09-25-bendigo-eastland-capsized-10min-after.jpg
+    size: 3080x2032
+    license: "Chicago Daily News photo 1915, reprinted Bendigo Advertiser 25 Sep 1915 p4 (Trove art 91095479) - PD (published 1915)"
+    note: "The capsized Eastland in the Chicago River about ten minutes after the disaster: crowds on the wharf, rescuers on the hull. No bodies visible. Good for capsize/rescue."

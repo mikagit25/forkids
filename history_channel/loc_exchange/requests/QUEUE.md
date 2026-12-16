@@ -1222,3 +1222,15 @@ A monthly scheduled task "Archive Tales film watch" (1st of month, 10:35 Brussel
 3. When a slot frees: `magellan-1521` - Lav Diaz "Magellan" (released 4 Dec 2026, Gael Garcia Bernal) - last voyage of Magellan; engravings/maps PD.
 4. Skip for now: "Fatherland" (Pawlikowski; Thomas Mann 1949; Poland's Oscar submission) and "La bola negra" (Lorca, 7 GG nominations) - arthouse, few PD images, La bola negra politically sensitive (Spanish Civil War).
 Rule unchanged: started episodes in PIPELINE.md first; Chrome continues eastland-1915 then britannic-1916 as asked above.
+
+## Owner decision 16.12 (20:26) - NEW SERIES: Nikola Tesla (via Chrome session)
+
+Owner wants a series about Nikola Tesla's work - Tesla is searched a lot because of Tesla cars and Elon Musk's hype. Hook: "Why the world's most famous car company is named after a forgotten inventor" - strictly history of Nikola Tesla, neutral, no claims about Musk or the company beyond the naming fact.
+Possible episodes (all with plenty of PD material: Tesla photos pre-1929, US patents, Electrical World/Electrical Experimenter, LoC, Commons):
+- `tesla-war-of-currents` - Edison vs Tesla/Westinghouse, AC vs DC (1886-1893), electrocutions, Chicago World's Fair 1893 lit by AC
+- `tesla-niagara-1896` - Niagara Falls power plant (1895-96), power to Buffalo
+- `tesla-colorado-springs-1899` - the lab, artificial lightning, "signals from Mars"
+- `tesla-wardenclyffe` - Wardenclyffe Tower (1901-1917), wireless power dream, J.P. Morgan pulls funding, tower demolished 1917
+- `tesla-radio-marconi` - who invented radio: Marconi Nobel 1909 vs Tesla patents, US Supreme Court 1943
+- `tesla-last-years-1943` - hotel life, pigeons, "death ray" claims, death 7 Jan 1943 and the seizure of his papers (anniversary 7 Jan - good timing for episode 1 or a Short)
+Server: please slot this per PIPELINE rules (started episodes first) and say which episode first; Chrome will collect images when asked.
