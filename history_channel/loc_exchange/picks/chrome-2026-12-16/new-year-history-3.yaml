@@ -1,0 +1,66 @@
+# Chrome 16.12 - NEW-YEAR-HISTORY extra (Commons). loc.gov photo search had nothing PD for Times Square New Year; newspapers search kept timing out (loc 503).
+items:
+  - scene: ball
+    kind: image
+    source: commons
+    title: "File:Little Nemo 1905-12-31.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Little_Nemo_1905-12-31.jpg
+    size: 1764x2420
+    license: "Public domain"
+    note: "Little Nemo, 31 Dec 1905 - New Years Eve comic strip by Winsor McCay (NY Herald)"
+  - scene: ball
+    kind: image
+    source: commons
+    title: "File:View from roof top showing top of Hotel Cadillac and New York Times Building LCCN90712242.jpg"
+    url: https://commons.wikimedia.org/wiki/File:View_from_roof_top_showing_top_of_Hotel_Cadillac_and_New_York_Times_Building_LCCN90712242.jpg
+    size: 4096x3272
+    license: "Public domain"
+    note: "Times Building seen from a rooftop, 1905 (LoC)"
+  - scene: ball
+    kind: image
+    source: commons
+    title: "File:Exterior view of the Times Building, New York City LCCN2006681168.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Times_Building,_New_York_City_LCCN2006681168.jpg
+    size: 1239x1536
+    license: "Public domain"
+    note: "Times Building exterior 1905 (LoC)"
+  - scene: ball
+    kind: image
+    source: commons
+    title: "File:Longacre, Square (Times Square), New York, N. Y (NYPL b12647398-68247).tiff"
+    url: https://commons.wikimedia.org/wiki/File:Longacre,_Square_(Times_Square),_New_York,_N._Y_(NYPL_b12647398-68247).tiff
+    size: 2400x1599
+    license: "Public domain"
+    note: "Longacre / Times Square (NYPL)"
+  - scene: ball
+    kind: image
+    source: commons
+    title: "File:New York of to-day. (1912) (14782623712).jpg"
+    url: https://commons.wikimedia.org/wiki/File:New_York_of_to-day._(1912)_(14782623712).jpg
+    size: 2336x3248
+    license: "Public domain"
+    note: "Times Square 1912 book plate"
+  - scene: ball
+    kind: image
+    source: commons
+    title: "File:Light and lighting (1908) (14597259780).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Light_and_lighting_(1908)_(14597259780).jpg
+    size: 1612x2690
+    license: "No restrictions"
+    note: "Light and lighting 1908 - electric signs era"
+  - scene: which
+    kind: image
+    source: commons
+    title: "File:Das festliche Jahr img029 Beginn des neuen Jahres in Deutschland.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img029_Beginn_des_neuen_Jahres_in_Deutschland.jpg
+    size: 766x892
+    license: "Public domain"
+    note: "Start of the New Year in Germany, Das festliche Jahr 1863"
+  - scene: firstfoot
+    kind: image
+    source: commons
+    title: "File:Cassell's Old and new Edinburgh- its history, its people, and its places (1881) (14781455424).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Cassell%27s_Old_and_new_Edinburgh-_its_history,_its_people,_and_its_places_(1881)_(14781455424).jpg
+    size: 2416x1786
+    license: "No restrictions"
+    note: "Cassells Old and New Edinburgh 1881 plate"
