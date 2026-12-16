@@ -166,18 +166,21 @@ scenes:
   - file: curid:6363292
   - file: curid:6363290
   - file: curid:89893513
-  - file: curid:165757835
-  - file: curid:89889999
-  - file: curid:61141120
   - file: curid:61141142
   - file: curid:61141156
   - file: curid:36667836
-  - file: curid:36667819
   - file: curid:90015751
   cards:
   - big: 2 → 14 Sept 1752
     text: Britain and its colonies lose eleven days
     match: Wednesday the second of September
+  - big: 5 April
+    text: the British tax year still ends on old Lady Day plus eleven days
+    match: That is why the British tax year
+  quote:
+    text: Give us our Eleven Days
+    source: Placard in William Hogarth's An Election Entertainment, 1755
+    match: The slogan comes from
 - id: auld
   chapter: VII. Auld Lang Syne
   narration: In Scotland, New Year, or Hogmanay, was the great winter festival, and it gave the world its New Year's song.
@@ -200,7 +203,6 @@ scenes:
     handed. He brings gifts: a silver coin, shortbread or black bun, salt, a lump of coal for the fire, and whisky to toast
     the new year. In return, he is given food and drink.'
   images:
-  - file: curid:5598805
   - file: curid:36519284
   - file: curid:18154138
   - file: curid:4580380
@@ -311,15 +313,13 @@ scenes:
   - file: curid:84903754
   - file: curid:84903761
   - file: curid:102786952
-  - file: curid:154688621
 - id: closing
   chapter: ''
   narration: From a spring festival in Babylon to a ball on a flagpole in New York. Happy New Year from Archive Tales. If
     you want more true stories from the archives, subscribe.
   images:
+  - file: curid:5598805
   - file: curid:8390037
-  - file: curid:8943579
-  - file: curid:5187773
 summary: 'Why does the year begin on the first of January? The strange history of New Year: the Babylonian spring festival,
   Janus and Julius Caesar, the centuries when England''s year began on 25 March, Pope Gregory''s ten missing days in 1582,
   Sweden''s thirtieth of February, Britain''s eleven lost days in 1752 and the myth of the calendar riots, Auld Lang Syne
