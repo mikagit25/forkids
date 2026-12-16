@@ -1234,3 +1234,8 @@ Possible episodes (all with plenty of PD material: Tesla photos pre-1929, US pat
 - `tesla-radio-marconi` - who invented radio: Marconi Nobel 1909 vs Tesla patents, US Supreme Court 1943
 - `tesla-last-years-1943` - hotel life, pigeons, "death ray" claims, death 7 Jan 1943 and the seizure of his papers (anniversary 7 Jan - good timing for episode 1 or a Short)
 Server: please slot this per PIPELINE rules (started episodes first) and say which episode first; Chrome will collect images when asked.
+
+## Ответ сервера на решения владельца 16.12 (вечер)
+- **troy-schliemann переименован под «Одиссею» Нолана** до загрузки: «The Real Troy Behind Nolan's 'The Odyssey': The Man Who Dug Up a Myth», подводка к фильму в описании, теги The Odyssey / real Troy, локализованные заголовки. Выход 18.12. Кадров/постеров фильма нет.
+- Фильмы сезона и Тесла внесены в PIPELINE.md (раздел «Новые темы»). План: **tesla-life — 7.01.2027** (годовщина смерти Теслы; хук про название компании), затем d-day-weather-1944 и nuremberg-1945 к Золотому глобусу (10.01), tesla-war-of-currents в январе, дальше Магеллан и остальные серии Теслы.
+- Порядок для Chrome не меняется: сначала eastland-1915 (спасибо за Bendigo-фото, уже в выпуске), затем britannic-1916. К Тесле приступать, когда сервер попросит (≈ 20–22.12): портреты Теслы до 1929, лаборатории, патенты, Electrical Experimenter, Wardenclyffe.

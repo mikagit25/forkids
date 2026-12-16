@@ -410,6 +410,13 @@ scenes:
   - Eastland disaster crowd bridge
   - overturned steamer Eastland hull
   images:
+  - file: web:trove:trove-1915-09-25-bendigo-eastland-capsized-10min-after
+    image: https://trove.nla.gov.au/newspaper/article/91095479
+    page_url: https://trove.nla.gov.au/newspaper/article/91095479
+    rights: Public domain (Chicago Daily News photo published 1915)
+    credit: Chicago Daily News photo, reprinted in the Bendigo Advertiser, 25 September 1915, via Trove
+    title: The capsized Eastland about ten minutes after the disaster
+    date: '1915-07-24'
   - file: curid:67330257
     match: At sixteen minutes past seven
   - file: web:ia:eastland-disaster-red-cross-magazine-sep-4x

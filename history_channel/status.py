@@ -25,6 +25,20 @@ PRIORITY = [
 ]
 SKIP = {"1918-flu"}          # kept only for comparison (auto vs hand-picked)
 
+# New topics agreed with the owner, started only when the episodes above wait only for Chrome (target date, why)
+PLANNED = [
+    ("tesla-life", "7 Jan 2027 (Tesla died 7 Jan 1943)", "Nikola Tesla series ep.1: the forgotten inventor behind the famous name"),
+    ("d-day-weather-1944", "Jan 2027, Golden Globes 10.01", "film 'Pressure': the forecast that changed D-Day"),
+    ("nuremberg-1945", "Jan 2027", "Netflix 'Nuremberg': the real trials"),
+    ("tesla-war-of-currents", "Jan 2027", "Tesla series ep.2: Edison vs Tesla/Westinghouse, AC vs DC"),
+    ("apollo-11", "any free slot", "what really happened on the Moon (NASA PD, research ready)"),
+    ("magellan-1521", "when a slot frees", "Lav Diaz 'Magellan' (Dec 2026)"),
+    ("tesla-wardenclyffe", "Feb 2027", "Tesla series: the tower and J.P. Morgan"),
+    ("tesla-niagara-1896", "Feb 2027", "Tesla series: Niagara Falls power"),
+    ("tesla-colorado-springs-1899", "Feb-Mar 2027", "Tesla series: artificial lightning"),
+    ("tesla-radio-marconi", "Mar 2027", "Tesla series: who invented radio"),
+]
+
 
 def need(scene: dict) -> tuple[int, int]:
     words = len(scene.get("narration", "").split())
@@ -82,6 +96,9 @@ def main() -> None:
     for i, r in enumerate(rows, 1):
         g = ", ".join(f"{sid} +{n}" for n, sid in r["gaps"][:6])
         out.append(f"| {i} | `{r['ep']}` {r['title'][:55]} | {r['state']} | {r['slot']} | {r['short']} | {g} |")
+    out += ["", "## Новые темы (по решению владельца) — начинать, когда начатые выше ждут только Chrome", "",
+            "| Тема | Когда | Зачем |", "|---|---|---|"]
+    out += [f"| `{a}` | {b} | {c} |" for a, b, c in PLANNED]
     text = "\n".join(out) + "\n"
     (ROOT / "PIPELINE.md").write_text(text)
     print(text)
