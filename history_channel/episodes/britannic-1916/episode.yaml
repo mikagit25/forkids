@@ -49,7 +49,15 @@ scenes:
     was steaming through a narrow channel in the Aegean Sea. She was the younger sister of the Titanic, built to be the safest
     of them all. At twelve minutes past eight she struck a mine. Fifty five minutes later she was gone. On board was a nurse
     who had already survived the Titanic.
-  images: []
+  images:
+  - file: curid:94967009
+  - file: web:trove:trove-1916-12-02-observer-adelaide-britannic-in-gantry
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/
+    rights: Public domain (Australian photograph published 1916; PD in Australia and the US)
+    credit: Observer (Adelaide) 2 Dec 1916 p25 (Trove art 164177103) via Trove (NLA)
+    title: SINKING OF THE MAMMOTH WHITE STAR LINER BRITANNIC, full-width photo before launch
+    date: '1916'
 - id: three
   chapter: I. Three Giants
   narration: 'In 1907, two men sat down to plan the future of the White Star Line: its chairman, J. Bruce Ismay, and Lord
@@ -141,6 +149,13 @@ scenes:
     match: She would carry forty eight
   - file: curid:19014205
     match: room for more than everyone
+  - file: web:trove:trove-1916-11-29-sydneymail-britannic-1-funnel-davits
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/
+    rights: Public domain (Australian photograph published 1916; PD in Australia and the US)
+    credit: Sydney Mail 29 Nov 1916 p11 (Trove art 160388443) via Trove (NLA)
+    title: Britannic funnel and gantry davits
+    date: '1916'
 - id: launch
   chapter: IV. Launched into a War
   narration: 'All these changes took time. The Britannic was not launched until the twenty sixth of February 1914, and the
@@ -164,6 +179,13 @@ scenes:
   - file: curid:99222285
     match: In May 1915 she was
   - file: curid:194476376
+  - file: web:trove:trove-1916-11-29-sydneymail-britannic-2-under-construction
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/
+    rights: Public domain (Australian photograph published 1916; PD in Australia and the US)
+    credit: Sydney Mail 29 Nov 1916 p11 via Trove (NLA)
+    title: hull in the Arrol gantry, Belfast
+    date: '1916'
 - id: hospital
   chapter: V. The Hospital Ship
   narration: 'In 1915 the Allies landed at Gallipoli, and the wounded came in thousands. Large hospital ships were needed.
@@ -202,6 +224,9 @@ scenes:
   - file: curid:36496227
   - file: curid:36496240
   - file: curid:36038988
+  - file: curid:30945261
+  - file: curid:45245547
+  - file: curid:36055201
 - id: recall
   chapter: VI. Back to War
   narration: After several voyages, in June 1916 she came home to Belfast to be turned back into a passenger liner. The government
@@ -238,6 +263,7 @@ scenes:
     match: In the morning she was
   - file: curid:92029276
   - file: curid:36216967
+  - file: curid:120362348
 - id: kea
   chapter: VIII. The Kea Channel
   narration: 'A storm kept the Britannic at Naples, and Captain Bartlett sailed in a break in the weather. Early on the twenty
@@ -251,6 +277,30 @@ scenes:
     match: A storm kept the Britannic
   - file: curid:97873166
   - file: curid:14798847
+  - file: curid:978183
+  maps:
+  - match: Early on the twenty first of November she rounded Cape Matapan
+    sentences: 2
+    style: route
+    title: The last voyage, November 1916
+    region:
+    - 10
+    - 34
+    - 30
+    - 42
+    points:
+    - - 14.27
+      - 40.85
+      - Naples
+    - - 22.48
+      - 36.38
+      - Cape Matapan
+    - - 24.03
+      - 37.65
+      - Kea Channel
+    - - 25.23
+      - 39.87
+      - Mudros (destination)
 - id: mine
   chapter: IX. Fifty Five Minutes
   narration: 'At twelve minutes past eight there was an explosion on the starboard side, near the bow. Doctors and nurses
@@ -268,6 +318,20 @@ scenes:
     into the depths. It was seven minutes past nine.'
   images:
   - file: curid:160425150
+  - file: curid:153788084
+  - file: curid:52529080
+  cards:
+  - big: 08:12
+    text: 21 November 1916 — explosion on the starboard side
+    match: At twelve minutes past eight there was
+  - big: 09:07
+    text: the Britannic disappears, fifty five minutes after the mine
+    match: It was seven minutes past nine
+  quote:
+    text: She dipped her head a little, then a little lower and still lower. All the deck machinery fell into the sea like
+      a child's toys.
+    source: Violet Jessop, memoir
+    match: She dipped her head a little
 - id: rescue
   chapter: X. Fishermen of Kea
   narration: Compared with the Titanic, the people of the Britannic were lucky. The water was about twenty degrees, not below
@@ -282,6 +346,14 @@ scenes:
   - file: curid:5252166
     match: Compared with the Titanic
   - file: curid:6950284
+  - file: curid:53198402
+  cards:
+  - big: 1,036
+    text: survived of 1,066 on board; thirty died
+    match: Of the one thousand and sixty six people on board
+  - big: 20 °C
+    text: water temperature — the Titanic's was below freezing
+    match: The water was about twenty degrees
 - id: organ
   chapter: XI. The Lost Organ
   narration: 'Many of the treasures meant for the Britannic never reached her. The pipe organ ordered from the Welte company
@@ -295,6 +367,9 @@ scenes:
     match: Many of the treasures meant
   - file: curid:26823638
     match: found a word written on
+  - file: curid:7472632
+  - file: curid:12012083
+  - file: curid:7494651
 - id: wreck
   chapter: XII. Cousteau Finds Her
   narration: 'On the thirteenth of November 1975, the French explorer Jacques Cousteau found the wreck with sonar, about a
@@ -313,6 +388,30 @@ scenes:
     match: Her bow is badly bent
   - file: curid:141158716
     match: In 2025 Greece announced that
+  cards:
+  - big: 122 m
+    text: depth of the wreck in the Kea Channel, found by Cousteau in 1975
+    match: On the thirteenth of November 1975
+  maps:
+  - match: The Britannic lies on her starboard side
+    sentences: 1
+    style: spread
+    title: The wreck of the Britannic
+    region:
+    - 23.6
+    - 37.4
+    - 24.6
+    - 38.0
+    points:
+    - - 24.284
+      - 37.701
+      - Wreck of the Britannic
+    - - 24.33
+      - 37.66
+      - Korissia, Kea
+    - - 24.02
+      - 37.65
+      - Cape Sounion
 - id: closing
   chapter: ''
   narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic
