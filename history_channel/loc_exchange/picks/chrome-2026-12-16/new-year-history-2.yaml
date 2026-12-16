@@ -1,0 +1,266 @@
+# Chrome 16.12 - NEW-YEAR-HISTORY gaps for 27.12 (server list 15.12). Commons PD/CC0/CC BY. NOT FOUND on Commons: Swedish 1712 almanac with 30 February, Izvestia/Pravda Jan 1918 decree page, almanacs 1752, first-foot engravings / Scottish cards, Times Tower at night 1905-10, NY Tribune/Evening World 1 Jan 1905/1908 (Chronicling America), Puerta del Sol 1900-1930 grapes photos. Next: loc.gov via homepage for Times Square New Year crowds + 1905/1908 papers.
+items:
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:Cafe, New Year's Eve LCCN2014694999.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Cafe,_New_Year%27s_Eve_LCCN2014694999.jpg
+    size: 4216x5760
+    license: "Public domain"
+    note: "Cafe on New Years Eve, 1910 (LoC) - party mood"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:The great white way B'way south from 42nd St. LCCN2003689456.jpg"
+    url: https://commons.wikimedia.org/wiki/File:%22The_great_white_way%22_B%27way_south_from_42nd_St._LCCN2003689456.jpg
+    size: 1237x1536
+    license: "Public domain"
+    note: "The Great White Way, Broadway south from 42nd St, 1908"
+  - scene: janus
+    kind: image
+    source: commons
+    title: "File:Keizer Augustus brengt een offer voor de tempel van Janus, RP-P-OB-56.394.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Keizer_Augustus_brengt_een_offer_voor_de_tempel_van_Janus,_RP-P-OB-56.394.jpg
+    size: 4996x6448
+    license: "CC0"
+    note: "Augustus sacrificing at the Temple of Janus, 1738 print (Rijksmuseum CC0)"
+  - scene: janus
+    kind: image
+    source: commons
+    title: "File:Miniature du Temple de Janus (f. 204v), manuscrit de L'Histoire ancienne jusqu'à César de Saint-Jean-d'Acre (Ms 562), 1260-1270, conservé à la Bibliothèque municipale de Dijon.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Miniature_du_Temple_de_Janus_(f._204v),_manuscrit_de_%22L%27Histoire_ancienne_jusqu%27%C3%A0_C%C3%A9sar%22_de_Saint-Jean-d%27Acre_(Ms_562),_1260-1270,_conserv%C3%A9_%C3%A0_la_Biblioth%C3%A8que_municipale_de_Dijon.jpg
+    size: 755x843
+    license: "Public domain"
+    note: "Medieval miniature of the Temple of Janus"
+  - scene: janus
+    kind: image
+    source: commons
+    title: "File:Roman republican coin; As depicting Janus (FindID 785393).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Roman_republican_coin;_As_depicting_Janus_(FindID_785393).jpg
+    size: 6728x3822
+    license: "CC BY 2.0"
+    note: "Roman As coin with two-faced Janus (Portable Antiquities Scheme) - attribution required"
+  - scene: janus
+    kind: image
+    source: commons
+    title: "File:Moulegeblazen flesje met dubbele Januskop, aan de ene zijde een man met baard, een de andere zijde een vrouwenhoofd, anoniem, ca 199, MAS.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Moulegeblazen_flesje_met_dubbele_Januskop,_aan_de_ene_zijde_een_man_met_baard,_een_de_andere_zijde_een_vrouwenhoofd,_anoniem,_ca_199,_MAS.jpg
+    size: 1200x1558
+    license: "CC0"
+    note: "Glass flask with double Janus head (Rijksmuseum CC0)"
+  - scene: which
+    kind: image
+    source: commons
+    title: "File:Les Très Riches Heures du duc de Berry Janvier.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg
+    size: 1333x2062
+    license: "Public domain"
+    note: "Tres Riches Heures, January - New Year feast and gift-giving, c1412-16"
+  - scene: which
+    kind: image
+    source: commons
+    title: "File:MS 65 fol 2r - January.jpg"
+    url: https://commons.wikimedia.org/wiki/File:MS_65_fol_2r_-_January.jpg
+    size: 1337x1866
+    license: "Public domain"
+    note: "Tres Riches Heures January (alternate scan)"
+  - scene: which
+    kind: image
+    source: commons
+    title: "File:Fasti Antiates maiores reconstruction.png"
+    url: https://commons.wikimedia.org/wiki/File:Fasti_Antiates_maiores_reconstruction.png
+    size: 5558x2884
+    license: "CC0"
+    note: "Reconstruction of the Fasti Antiates - oldest Roman calendar (CC0 diagram)"
+  - scene: which
+    kind: image
+    source: commons
+    title: "File:Book of Hours, Annunciation, Walters Manuscript W.194, fol. 22v.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Book_of_Hours,_Annunciation,_Walters_Manuscript_W.194,_fol._22v.jpg
+    size: 1180x1800
+    license: "CC0"
+    note: "Annunciation (Lady Day, 25 March - old English New Year), Book of Hours (Walters CC0)"
+  - scene: feb30
+    kind: image
+    source: commons
+    title: "File:David Klöcker Ehrenstrahl - Charles XII of Sweden 1697.jpg"
+    url: https://commons.wikimedia.org/wiki/File:David_Kl%C3%B6cker_Ehrenstrahl_-_Charles_XII_of_Sweden_1697.jpg
+    size: 2475x2953
+    license: "Public domain"
+    note: "Charles XII of Sweden as a boy, 1697 - Sweden had 30 February in 1712"
+  - scene: feb30
+    kind: image
+    source: commons
+    title: "File:David von Krafft - King Charles XII of Sweden.jpg"
+    url: https://commons.wikimedia.org/wiki/File:David_von_Krafft_-_King_Charles_XII_of_Sweden.jpg
+    size: 1989x2781
+    license: "Public domain"
+    note: "Charles XII by David von Krafft"
+  - scene: feb30
+    kind: image
+    source: commons
+    title: "File:May 1st 1918, Petrograd (14335742622).jpg"
+    url: https://commons.wikimedia.org/wiki/File:May_1st_1918,_Petrograd_(14335742622).jpg
+    size: 4034x3176
+    license: "No restrictions"
+    note: "Petrograd 1918 - the year Soviet Russia jumped 13 days (31 Jan -> 14 Feb 1918)"
+  - scene: feb30
+    kind: image
+    source: commons
+    title: "File:Speech of Grigory Zinoviev on May 1st 1918 Petrograd.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Speech_of_Grigory_Zinoviev_on_May_1st_1918_Petrograd.jpg
+    size: 3764x2587
+    license: "Public domain"
+    note: "Petrograd 1918 street scene"
+  - scene: eleven
+    kind: image
+    source: commons
+    title: "File:William Hogarth 028.jpg"
+    url: https://commons.wikimedia.org/wiki/File:William_Hogarth_028.jpg
+    size: 2024x1607
+    license: "Public domain"
+    note: "Hogarth, An Election Entertainment 1754 - Give us our Eleven Days banner"
+  - scene: eleven
+    kind: image
+    source: commons
+    title: "File:LordChesterfield, PA06610.jpg"
+    url: https://commons.wikimedia.org/wiki/File:LordChesterfield,_PA06610.jpg
+    size: 2792x3733
+    license: "Public domain"
+    note: "Lord Chesterfield - sponsor of the Calendar Act 1750"
+  - scene: eleven
+    kind: image
+    source: commons
+    title: "File:Lord Philip Dormer Stanhope, Earl of Chesterfield (BM 1902,1011.306).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lord_Philip_Dormer_Stanhope,_Earl_of_Chesterfield_(BM_1902,1011.306).jpg
+    size: 1135x1600
+    license: "Public domain"
+    note: "Chesterfield engraving (British Museum)"
+  - scene: firstfoot
+    kind: image
+    source: commons
+    title: "File:General Assembly at the Tron Kirk, Edinburgh.jpg"
+    url: https://commons.wikimedia.org/wiki/File:General_Assembly_at_the_Tron_Kirk,_Edinburgh.jpg
+    size: 1924x1272
+    license: "Public domain"
+    note: "Tron Kirk, Edinburgh 1783 - where Hogmanay crowds gather"
+  - scene: firstfoot
+    kind: image
+    source: commons
+    title: "File:New Tron Kirk.jpg"
+    url: https://commons.wikimedia.org/wiki/File:New_Tron_Kirk.jpg
+    size: 1524x2032
+    license: "Public domain"
+    note: "Tron Kirk (historic photo)"
+  - scene: firstfoot
+    kind: image
+    source: commons
+    title: "File:High Street From College Open (-4) LACMA M.2008.40.98.4.jpg"
+    url: https://commons.wikimedia.org/wiki/File:High_Street_From_College_Open_(-4)_LACMA_M.2008.40.98.4.jpg
+    size: 2100x1582
+    license: "Public domain"
+    note: "Edinburgh High Street print (LACMA PD)"
+  - scene: firstfoot
+    kind: image
+    source: commons
+    title: "File:John Knox's house, Edinburgh (NBY 438276).jpg"
+    url: https://commons.wikimedia.org/wiki/File:John_Knox%27s_house,_Edinburgh_(NBY_438276).jpg
+    size: 3600x2363
+    license: "Public domain"
+    note: "Edinburgh Royal Mile 1903"
+  - scene: firstfoot
+    kind: image
+    source: commons
+    title: "File:Parade in High street in Edinburgh High St, Edinr (titel op object), RP-F-F18501.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Parade_in_High_street_in_Edinburgh_High_St,_Edinr_(titel_op_object),_RP-F-F18501.jpg
+    size: 6146x4248
+    license: "CC0"
+    note: "Parade on Edinburgh High Street (CC0)"
+  - scene: firstfoot
+    kind: image
+    source: commons
+    title: "File:Highland Gathering, New Year's Day, Sydney Showground, 1 January 1937 - photographer Sam Hood (11656633936).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Highland_Gathering,_New_Year%27s_Day,_Sydney_Showground,_1_January_1937_-_photographer_Sam_Hood_(11656633936).jpg
+    size: 1400x1060
+    license: "No restrictions"
+    note: "Highland Gathering on New Years Day, Sydney 1937 - Scottish New Year abroad"
+  - scene: ball
+    kind: image
+    source: commons
+    title: "File:The meccas of the world; the play of modern life in New York, Paris, Vienna, Madrid and London (1913) (14781395694).jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_meccas_of_the_world;_the_play_of_modern_life_in_New_York,_Paris,_Vienna,_Madrid_and_London_(1913)_(14781395694).jpg
+    size: 1444x2224
+    license: "No restrictions"
+    note: "Times Square at night, 1913 book plate"
+  - scene: dimout
+    kind: image
+    source: commons
+    title: "File:Times Square during the wartime dimout at night8d22787v.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Times_Square_during_the_wartime_dimout_at_night8d22787v.jpg
+    size: 993x1024
+    license: "Public domain"
+    note: "Times Square during the wartime dimout, 1942-43 (LoC) - ball not dropped 1942 and 1943"
+  - scene: dimout
+    kind: image
+    source: commons
+    title: "File:Times Square on a Rainy Day 1943 John Vachon.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Times_Square_on_a_Rainy_Day_1943_John_Vachon.jpg
+    size: 3505x3486
+    license: "Public domain"
+    note: "Times Square 1943, John Vachon (OWI)"
+  - scene: dimout
+    kind: image
+    source: commons
+    title: "File:New York, New York. Camel cigarette advertisement at Times Square8d14368u original.jpg"
+    url: https://commons.wikimedia.org/wiki/File:New_York,_New_York._Camel_cigarette_advertisement_at_Times_Square8d14368u_original.jpg
+    size: 9091x6805
+    license: "Public domain"
+    note: "Camel smoking billboard, Times Square 1943 (OWI)"
+  - scene: grapes
+    kind: image
+    source: commons
+    title: "File:Gezicht op Puerta del Sol in Madrid, RP-F-F16045-A.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Gezicht_op_Puerta_del_Sol_in_Madrid,_RP-F-F16045-A.jpg
+    size: 6950x5410
+    license: "CC0"
+    note: "Puerta del Sol, Madrid, 19th c. photo (Rijksmuseum CC0) - 12 grapes tradition"
+  - scene: grapes
+    kind: image
+    source: commons
+    title: "File:Gezicht op Puerta del Sol in Madrid, RP-F-F16045-B.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Gezicht_op_Puerta_del_Sol_in_Madrid,_RP-F-F16045-B.jpg
+    size: 6996x5396
+    license: "CC0"
+    note: "Puerta del Sol, second view"
+  - scene: grapes
+    kind: image
+    source: commons
+    title: "File:1878-01-30, La Ilustración Española y Americana, Festejos reales en Madrid, Pellicer.jpg"
+    url: https://commons.wikimedia.org/wiki/File:1878-01-30,_La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana,_Festejos_reales_en_Madrid,_Pellicer.jpg
+    size: 4733x3287
+    license: "Public domain"
+    note: "La Ilustracion Espanola y Americana, Jan 1878"
+  - scene: grapes
+    kind: image
+    source: commons
+    title: "File:Guillermo, conde de Morphy - M. Huerta, 3 Puerta del Sol, Madrid - btv1b8422792w.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Guillermo,_conde_de_Morphy_-_M._Huerta,_3_Puerta_del_Sol,_Madrid_-_btv1b8422792w.jpg
+    size: 2824x4032
+    license: "Public domain"
+    note: "Puerta del Sol shopfront, 19th c."
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Von-Allexandria.png"
+    url: https://commons.wikimedia.org/wiki/File:Von-Allexandria.png
+    size: 1501x2333
+    license: "Public domain"
+    note: "New Year greeting print c1450"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Cardmain3.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Cardmain3.jpg
+    size: 1750x1184
+    license: "Public domain"
+    note: "Antique New Year card"
