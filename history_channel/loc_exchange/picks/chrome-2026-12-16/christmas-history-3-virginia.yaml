@@ -1,0 +1,69 @@
+# Chrome 16.12 - christmas-history scene virginia: "Is There a Santa Claus?" (NY Sun editorial 21 Sep 1897, Francis P. Church) - pre-1929 newspaper REPRINTS found on loc.gov (Chronicling America). loc.gov + tile.loc.gov returned 503 to Chrome, so no files - server please fetch the IIIF page image (full/pct:100) and crop the editorial column (search term on page: OHanlon). Public domain (US, pre-1929).
+# Original: The Sun (New York) 21 Sep 1897 page 6 - https://www.loc.gov/resource/sn83030272/1897-09-21/ed-1/?sp=6 (unverified page number, from server note).
+items:
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 7 of The Lancaster gazette (Lancaster, N.H.), December 8, 1915"
+    url: https://www.loc.gov/resource/sn90062225/1915-12-08/ed-1/
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_avocet_ver01:data:sn90062225:00541314866:1915120801:0394/full/pct:100/0/default.jpg
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 2 of The Columbus commercial (Columbus, Miss.), December 10, 1916"
+    url: https://www.loc.gov/resource/sn87065028/1916-12-10/ed-1/
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 7 of The Wolf Point herald (Wolf Point, Mont.), December 23, 1927"
+    url: https://www.loc.gov/resource/sn86075272/1927-12-23/ed-1/
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 8 of The Columbus commercial (Columbus, Miss.), December 23, 1909"
+    url: https://www.loc.gov/resource/sn87065028/1909-12-23/ed-1/
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_fluttershy_ver01:data:sn87065028:00295878137:1909122301:0021/full/pct:100/0/default.jpg
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 3 of The Aberdeen weekly (Aberdeen, Miss.), December 12, 1919"
+    url: https://www.loc.gov/resource/sn86074011/1919-12-12/ed-1/
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 4 of The Hattiesburg news (Hattiesburg, Miss.), December 13, 1909"
+    url: https://www.loc.gov/resource/sn87065167/1909-12-13/ed-1/
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 1 of Greenwood daily commonwealth (Greenwood, Miss.), December 24, 1919"
+    url: https://www.loc.gov/resource/sn87065131/1919-12-24/ed-1/
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 4 of Okolona messenger (Okolona, Miss.), December 29, 1909"
+    url: https://www.loc.gov/resource/sn87065462/1909-12-29/ed-1/
+    image: https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_hoitytoity_ver01:data:sn87065462:00295878253:1909122901:0335/full/pct:100/0/default.jpg
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
+  - scene: virginia
+    kind: newspaper
+    source: loc-chronam
+    title: "Image 4 of Ellsworth American (Ellsworth, Me.), December 19, 1923"
+    url: https://www.loc.gov/resource/sn84022374/1923-12-19/ed-1/
+    license: "Public domain (pre-1929, Chronicling America)"
+    note: "reprint of the Yes Virginia editorial - crop the column with VIRGINIA OHANLON"
