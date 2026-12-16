@@ -6,7 +6,7 @@
 
 | # | Выпуск | Состояние | Слот | Не хватает фото (оценка) | Главные пробелы |
 |---|---|---|---|---|---|
-| 1 | `troy-schliemann` Troy: The Man Who Dug Up a Myth — and the Gold That Van | voiced |  | 11 | treasure +4, merchant +2, cold-open +2, legacy +1, closing +1, berlin +1 |
+| 1 | `troy-schliemann` Troy: The Man Who Dug Up a Myth — and the Gold That Van | voiced | 2026-12-18 | 11 | treasure +4, merchant +2, cold-open +2, legacy +1, closing +1, berlin +1 |
 | 2 | `eastland-1915` The Eastland Disaster: The Ship That Capsized at the Do | voiced |  | 34 | ship +10, armory +7, boarding +5, capsize +3, wilmette +2, mourning +2 |
 | 3 | `britannic-1916` Britannic: Titanic's Sister, the Safest Ship of All, Sa | voiced |  | 60 | mine +18, wreck +10, rescue +8, organ +6, kea +6, cold-open +5 |
 | 4 | `jack-the-ripper` Jack the Ripper: The Autumn of Terror in Victorian Lond | voiced |  | 64 | annie +9, polly +7, chalk +7, mary-jane +6, from-hell +6, double-event +6 |
