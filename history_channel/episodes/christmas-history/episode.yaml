@@ -52,6 +52,10 @@ scenes:
   - file: curid:51714512
   - file: curid:21878858
   - file: curid:2660522
+  - file: curid:15989433
+  - file: curid:636370
+  - file: curid:25076333
+  - file: curid:84717077
 - id: date
   chapter: I. Why the Twenty Fifth?
   narration: The Bible does not give a date for the birth of Jesus. Early Christians remembered it, but did not agree on a
@@ -66,6 +70,11 @@ scenes:
   - file: curid:15169519
   - file: curid:2371350
   - file: curid:37586873
+  - file: curid:32008455
+  - file: curid:79770256
+  - file: curid:91232284
+  - file: curid:53728192
+  - file: curid:195471228
   cards:
   - big: AD 336
     text: the earliest record of 25 December as Christmas, in Rome
@@ -89,6 +98,9 @@ scenes:
   - file: curid:113704927
   - file: curid:90184461
   - file: curid:64335451
+  - file: curid:72113611
+  - file: curid:36637008
+  - file: curid:204270903
   cards:
   - big: '1377'
     text: 'Richard II''s Christmas feast: 28 oxen and 300 sheep'
@@ -115,6 +127,8 @@ scenes:
   - file: curid:73069779
   - file: curid:28250708
   - file: curid:146885232
+  - file: curid:457834
+  - file: curid:90001764
   cards:
   - big: '1647'
     text: Parliament bans the celebration of Christmas
@@ -129,6 +143,7 @@ scenes:
   - file: curid:83835997
   - file: curid:85506381
   - file: curid:6235868
+  - file: curid:46576034
 - id: boston
   chapter: V. Five Shillings in Boston
   narration: Across the ocean, the Puritans of New England felt the same way. The Pilgrims who landed at Plymouth spent their
@@ -165,6 +180,12 @@ scenes:
   - file: curid:145542734
   - file: curid:64302314
   - file: curid:457877
+  - file: curid:97879360
+  - file: curid:145390609
+  - file: curid:6847792
+  - file: curid:85325564
+  - file: curid:85645206
+  - file: curid:31551898
 - id: carol
   chapter: VII. Mr Dickens Saves Christmas
   narration: 'In London, in 1843, Charles Dickens was already famous. As a boy he had worked in a blacking factory while his
@@ -219,6 +240,12 @@ scenes:
   - file: curid:113533129
   - file: curid:154307265
   - file: curid:113176854
+  - file: curid:99175577
+  - file: curid:83051365
+  - file: curid:436829
+  - file: curid:669039
+  - file: curid:17143419
+  - file: curid:2532144
 - id: nast
   chapter: IX. The Cartoonist Who Drew Santa
   narration: What did Santa Claus look like? For decades, nobody agreed. Then came Thomas Nast, a German born cartoonist at
@@ -257,6 +284,8 @@ scenes:
   - file: curid:17794721
   - file: curid:47672459
   - file: curid:68146470
+  - file: curid:68171986
+  - file: curid:113136004
 - id: lights
   chapter: XI. Lights
   narration: 'For centuries, Christmas trees were lit with real candles. In December 1882, Edward Johnson, a partner of Thomas
@@ -276,6 +305,8 @@ scenes:
   - file: curid:156398918
   - file: curid:143384520
   - file: curid:203608841
+  - file: curid:43319438
+  - file: curid:66658039
 - id: myths
   chapter: XII. The Myths
   narration: Some of the best known Christmas stories are not quite true. Coca Cola did not invent Santa Claus, or his red
@@ -296,6 +327,10 @@ scenes:
   - file: curid:41351210
   - file: curid:163409626
   - file: curid:49236394
+  - file: curid:9528749
+  - file: curid:39374329
+  - file: curid:9528733
+  - file: curid:45630077
   cards:
   - big: '1955'
     text: a one-digit misprint in a Sears advertisement
@@ -307,6 +342,11 @@ scenes:
   images:
   - file: curid:479639
   - file: curid:10907349
+  - file: curid:183046837
+  - file: curid:122710155
+  - file: curid:182553517
+  - file: curid:45249838
+  - file: curid:17732513
 summary: 'The surprising history of Christmas: why the twenty fifth of December, the medieval feasts of misrule, the year
   the English Parliament banned Christmas and riots broke out, the five shilling fine in Puritan Boston, how Dutch Sinterklaas
   became Santa Claus in New York, Dickens''s A Christmas Carol and the first Christmas card in 1843, Queen Victoria''s tree,

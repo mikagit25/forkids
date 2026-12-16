@@ -49,6 +49,7 @@ scenes:
   - file: curid:34912405
   - file: curid:6369840
   - file: curid:26749729
+  - file: curid:67152390
 - id: spring
   chapter: I. A New Year in Spring
   narration: 'For most of history, the year did not begin in the dead of winter. In ancient Babylon, around four thousand
@@ -75,6 +76,7 @@ scenes:
   - file: curid:73369089
   - file: curid:184333481
   - file: curid:161649843
+  - file: curid:76324208
   cards:
   - big: 1 Jan 45 BC
     text: Caesar's Julian calendar comes into force
@@ -90,6 +92,10 @@ scenes:
   images:
   - file: curid:24348620
   - file: curid:3086473
+  - file: curid:108560
+  - file: curid:8427743
+  - file: curid:102134928
+  - file: curid:123387894
 - id: gregory
   chapter: IV. The Missing Ten Days
   narration: 'There was a second problem. Caesar''s year of three hundred and sixty five and a quarter days was slightly too
@@ -123,6 +129,10 @@ scenes:
   - file: curid:81429768
   - file: curid:119775375
   - file: curid:113997834
+  - file: curid:33635738
+  - file: curid:33636039
+  - file: curid:43844569
+  - file: curid:43844613
   cards:
   - big: 30 February 1712
     text: the only one in history, in Sweden
@@ -146,6 +156,8 @@ scenes:
   - file: curid:6363292
   - file: curid:6363290
   - file: curid:89893513
+  - file: curid:165757835
+  - file: curid:89889999
   cards:
   - big: 2 → 14 Sept 1752
     text: Britain and its colonies lose eleven days
@@ -174,6 +186,12 @@ scenes:
   images:
   - file: curid:5598805
   - file: curid:36519284
+  - file: curid:18154138
+  - file: curid:4580380
+  - file: curid:27262392
+  - file: curid:67085307
+  - file: curid:85091190
+  - file: curid:41524109
 - id: resolutions
   chapter: IX. Promises
   narration: The New Year's resolution is older than the date itself. Around four thousand years ago, at their spring new
@@ -223,6 +241,7 @@ scenes:
   - file: curid:30929450
   - file: curid:42683736
   - file: curid:42683420
+  - file: curid:43994458
   cards:
   - big: 31 Dec 1907
     text: the first ball drop in Times Square
@@ -263,9 +282,15 @@ scenes:
   - file: curid:85197799
   - file: curid:114897607
   - file: curid:140036526
+  - file: curid:84903754
+  - file: curid:84903761
+  - file: curid:102786952
+  - file: curid:154688621
 - id: closing
   chapter: ''
   narration: From a spring festival in Babylon to a ball on a flagpole in New York. Happy New Year from Archive Tales. If
     you want more true stories from the archives, subscribe.
   images:
   - file: curid:8390037
+  - file: curid:8943579
+  - file: curid:5187773
