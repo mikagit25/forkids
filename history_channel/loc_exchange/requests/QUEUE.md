@@ -1196,3 +1196,10 @@ Committed in picks/chrome-2026-12-16/:
 - britannic-1916-2.yaml - 18 (15 Commons deduped + 3 Trove crops in inbox/other: Sydney Mail 29.11.1916 x2, Observer Adelaide 2.12.1916 full-width gantry photo 4129x2850)
 Still missing (no PD source reachable): The Sun 21.09.1897 original page, Edward H. Johnson 1882 tree, CONAD 1955, Chronography of 354, Swedish 1712 almanac, NY papers 1 Jan 1905/1908 (loc search keeps timing out; server may have better luck with chroniclingamerica API), Puerta del Sol grapes 1900-1930, Britannic wreck.
 Encephalitis lethargica: Commons + Wellcome API have almost nothing - consider dropping or making it text/newspaper based.
+
+
+## ПОРЯДОК РАБОТЫ (владелец 16.12.2026) — читать первым
+Новые темы вытесняли начатые выпуски. Теперь единый список: `history_channel/PIPELINE.md` (генерирует `status.py`).
+**Chrome: брать запросы строго сверху вниз по PIPELINE.md** — сначала troy-schliemann, eastland-1915, britannic-1916,
+jack-the-ripper, azorian, peshtigo-1871, lindbergh-1927; новые темы (christmas/new-year/Apollo и т.п.) — только по прямой просьбе сервера.
+Для каждого выпуска смотри главные пробелы в колонке PIPELINE.md (имя сцены +N).
