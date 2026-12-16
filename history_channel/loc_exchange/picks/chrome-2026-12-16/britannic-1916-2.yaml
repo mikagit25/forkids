@@ -1,0 +1,144 @@
+# Chrome 16.12 - BRITANNIC-1916 extra (server asked ~50 for mine/kea/rescue/hospital/organ/wreck/cold-open). Commons only; deduped against chrome-2026-12-12/britannic-1916-1.yaml. Wreck: no PD/CC BY photos on Commons. Next: Trove (Australian 1916-17 papers) for sinking reports.
+items:
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:19161123 Hospital Ship Brittanic Sunk - The New York Times.jpg"
+    url: https://commons.wikimedia.org/wiki/File:19161123_Hospital_Ship_Brittanic_Sunk_-_The_New_York_Times.jpg
+    size: 1350x1825
+    license: "Public domain"
+    note: "New York Times 23 Nov 1916 front page - Britannic sunk"
+  - scene: ship
+    kind: image
+    source: commons
+    title: "File:Britannic under construction.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Britannic_under_construction.jpg
+    size: 6600x4964
+    license: "Public domain"
+    note: "Britannic under construction, Belfast 1914 (6600px)"
+  - scene: hospital
+    kind: image
+    source: commons
+    title: "File:'neuralia', Hospital Ship, Receiving Wounded Aboard, 6.15pm, July 21st 1915 Art.IWMART4405.jpg"
+    url: https://commons.wikimedia.org/wiki/File:%27neuralia%27,_Hospital_Ship,_Receiving_Wounded_Aboard,_6.15pm,_July_21st_1915_Art.IWMART4405.jpg
+    size: 3508x2407
+    license: "Public domain"
+    note: "Hospital ship Neuralia receiving wounded, 21 July 1915 (war art, PD)"
+  - scene: hospital
+    kind: image
+    source: commons
+    title: "File:Hospital ship off Anzac Cove, Gallipoli - Photograph taken by J M (20964191784).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Hospital_ship_off_Anzac_Cove,_Gallipoli_-_Photograph_taken_by_J_M_(20964191784).jpg
+    size: 5985x3482
+    license: "No restrictions"
+    note: "Hospital ship off Anzac Cove, Gallipoli 1915"
+  - scene: hospital
+    kind: image
+    source: commons
+    title: "File:RAMC 838, Captain J. Pearson, Photoalbum Wellcome L0032626.jpg"
+    url: https://commons.wikimedia.org/wiki/File:RAMC_838,_Captain_J._Pearson,_Photoalbum_Wellcome_L0032626.jpg
+    size: 4392x3428
+    license: "Public domain"
+    note: "RAMC photo album 1915 - medical staff of the Gallipoli era (Wellcome, PD)"
+  - scene: people
+    kind: image
+    source: commons
+    title: "File:Violet Jessop in Voluntary Aid Detachment Uniform.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg
+    size: 960x1513
+    license: "Public domain"
+    note: "Violet Jessop in VAD uniform - survived Olympic collision, Titanic and Britannic"
+  - scene: people
+    kind: image
+    source: commons
+    title: "File:Charles Alfred Bartlett.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Charles_Alfred_Bartlett.jpg
+    size: 936x1248
+    license: "Public domain"
+    note: "Captain Charles Bartlett, master of Britannic"
+  - scene: people
+    kind: image
+    source: commons
+    title: "File:Commodore Bartlett CYC.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Commodore_Bartlett_CYC.jpg
+    size: 1330x950
+    license: "Public domain"
+    note: "Commodore Bartlett (later portrait, 1925)"
+  - scene: mine
+    kind: image
+    source: commons
+    title: "File:Gustav Siess (c. 1918).png"
+    url: https://commons.wikimedia.org/wiki/File:Gustav_Siess_(c._1918).png
+    size: 1200x1664
+    license: "Public domain"
+    note: "Gustav Siess, commander of U-73 which laid the mines in the Kea Channel"
+  - scene: mine
+    kind: image
+    source: commons
+    title: "File:German submarines in Cherbourg NH 197.jpg"
+    url: https://commons.wikimedia.org/wiki/File:German_submarines_in_Cherbourg_NH_197.jpg
+    size: 4069x2858
+    license: "Public domain"
+    note: "German U-boats incl. minelayer types at Cherbourg after the war (NHHC NH 197)"
+  - scene: kea
+    kind: image
+    source: commons
+    title: "File:ISS009-E-15405-Kea-Makronisos.JPG"
+    url: https://commons.wikimedia.org/wiki/File:ISS009-E-15405-Kea-Makronisos.JPG
+    size: 1581x1153
+    license: "Public domain"
+    note: "Kea and Makronisos from the ISS (NASA PD) - map shot for the Kea Channel"
+  - scene: rescue
+    kind: image
+    source: commons
+    title: "File:HMS Scourge at sea (15832433805).jpg"
+    url: https://commons.wikimedia.org/wiki/File:HMS_Scourge_at_sea_(15832433805).jpg
+    size: 1273x937
+    license: "No restrictions"
+    note: "HMS Scourge - destroyer that rescued Britannic survivors"
+  - scene: organ
+    kind: image
+    source: commons
+    title: "File:Welte organ britannic II.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Welte_organ_britannic_II.jpg
+    size: 1904x2504
+    license: "Public domain"
+    note: "Welte Philharmonie organ built for Britannic, 1914 (now in Seewen museum)"
+  - scene: organ
+    kind: image
+    source: commons
+    title: "File:Welte Organ Steinway hamburg.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Welte_Organ_Steinway_hamburg.jpg
+    size: 5044x3903
+    license: "Public domain"
+    note: "Welte organ showroom Hamburg 1912 - context"
+  - scene: organ
+    kind: image
+    source: commons
+    title: "File:Welte organ harrods.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Welte_organ_harrods.jpg
+    size: 2326x1654
+    license: "Public domain"
+    note: "Welte organ at Harrods 1912"
+  - scene: ship
+    kind: newspaper-photo
+    source: trove
+    file: inbox/other/trove-1916-11-29-sydneymail-britannic-1-funnel-davits.jpg
+    size: 1605x1951
+    license: "PD-Australia (pre-1955 photo); US: published 1916 - PD"
+    note: "Sydney Mail 29 Nov 1916 p11 (Trove art 160388443) - Britannic funnel and gantry davits"
+  - scene: ship
+    kind: newspaper-photo
+    source: trove
+    file: inbox/other/trove-1916-11-29-sydneymail-britannic-2-under-construction.jpg
+    size: 2695x1951
+    license: "PD-Australia (pre-1955 photo); US: published 1916 - PD"
+    note: "Sydney Mail 29 Nov 1916 p11 - hull in the Arrol gantry, Belfast"
+  - scene: cold-open
+    kind: newspaper-photo
+    source: trove
+    file: inbox/other/trove-1916-12-02-observer-adelaide-britannic-in-gantry.jpg
+    size: 4129x2850
+    license: "PD-Australia (pre-1955 photo); US: published 1916 - PD"
+    note: "Observer (Adelaide) 2 Dec 1916 p25 (Trove art 164177103) - SINKING OF THE MAMMOTH WHITE STAR LINER BRITANNIC, full-width photo before launch"
+# Also on Trove (not cropped): SMH 24 Nov 1916 p3 art 15695615, Evening News 23 Nov 1916 p1 art 114366313, Brisbane Courier 24 Nov p7 art 20127405, Town and Country Journal 29 Nov p14 art 263605208; stewardess letter Punch (Melbourne) 17 May 1917 p28.
