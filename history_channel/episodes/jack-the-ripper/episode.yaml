@@ -64,41 +64,6 @@ scenes:
     title: A typical poor district of the East End, London
     date: c1926
     note: East End street (1926, published)
-  - file: web:ia:peopleofabyss00londiala-p33
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$33/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n32
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate - verified photo (street scene)
-    date: '1903'
-    note: plate on leaf $33 or $34 - if this one is blank use the other; verified photo (street scene)
-  - file: web:ia:peopleofabyss00londiala-p87
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$87/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n86
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate - verified photo
-    date: '1903'
-    note: plate on leaf $87 or $88 - if this one is blank use the other; verified photo
-  - file: web:ia:peopleofabyss00londiala-p103
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$103/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n102
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $103 or $104 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p119
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$119/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n118
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $119 or $120 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p145
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$145/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n144
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $145 or $146 - if this one is blank use the other; caption on plate
   - file: web:ia:peopleofabyss00londiala-p150
     image: https://iiif.archive.org/iiif/peopleofabyss00londiala$150/full/full/0/default.jpg
     page_url: https://archive.org/details/peopleofabyss00londiala/page/n149
@@ -106,42 +71,6 @@ scenes:
     title: The People of the Abyss plate - caption 'Under the Arches'
     date: '1903'
     note: plate on leaf $149 or $150 - if this one is blank use the other; caption 'Under the Arches'
-  - file: web:ia:peopleofabyss00londiala-p153
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$153/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n152
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $153 or $154 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p157
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$157/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n156
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $157 or $158 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p161
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$161/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n160
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $161 or $162 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p187
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$187/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n186
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $187 or $188 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p201
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$201/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n200
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate - caption 'The municipal dwellings not far from Lemon Street'
-    date: '1903'
-    note: plate on leaf $201 or $202 - if this one is blank use the other; caption 'The municipal dwellings not far from Lemon
-      Street'
   - file: web:ia:peopleofabyss00londiala-p260
     image: https://iiif.archive.org/iiif/peopleofabyss00londiala$260/full/full/0/default.jpg
     page_url: https://archive.org/details/peopleofabyss00londiala/page/n259
@@ -149,34 +78,7 @@ scenes:
     title: The People of the Abyss plate - caption 'Devonshire Place, Lisson Grove'
     date: '1903'
     note: plate on leaf $259 or $260 - if this one is blank use the other; caption 'Devonshire Place, Lisson Grove'
-  - file: web:ia:peopleofabyss00londiala-p273
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$273/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n272
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $273 or $274 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p283
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$283/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n282
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate - caption 'View in Wapping'
-    date: '1903'
-    note: plate on leaf $283 or $284 - if this one is blank use the other; caption 'View in Wapping'
-  - file: web:ia:peopleofabyss00londiala-p299
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$299/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n298
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $299 or $300 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p331
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$331/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n330
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $331 or $332 - if this one is blank use the other; caption on plate
+  - file: curid:74734890
 - id: doss
   title: Fourpence a Night
   narration: 'Thousands of people had no home at all. Every night, about eight thousand five hundred of them slept in the
@@ -214,6 +116,8 @@ scenes:
     title: The People of the Abyss plate - caption 'A small doss-house'
     date: '1903'
     note: plate on leaf $293 or $294 - if this one is blank use the other; caption 'A small doss-house'
+  - file: curid:74734891
+  - file: curid:74734899
 - id: police
   title: The Police of 1888
   narration: 'The streets were watched by the Metropolitan Police, a force less than sixty years old. Its commissioner was
@@ -269,6 +173,8 @@ scenes:
     - 0.91
   - file: curid:134036497
   - file: curid:96267250
+  - file: curid:74734895
+  - file: curid:98891012
 - id: before
   title: Before the Autumn
   narration: 'Violence against women in the East End was not new. In April 1888, Emma Smith was attacked by a gang of two
@@ -329,6 +235,29 @@ scenes:
     rights: Public Domain Mark
     title: 'The London Hospital, Whitechapel: the facade. Engraving, 1826, after J. Greig,'
   - file: curid:134038880
+  - file: curid:74734894
+  - file: curid:74734889
+  - file: web:ia:peopleofabyss00londiala-p103
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$103/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n102
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $103 or $104 - if this one is blank use the other; caption on plate
+  - file: web:ia:peopleofabyss00londiala-p119
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$119/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n118
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $119 or $120 - if this one is blank use the other; caption on plate
+  - file: web:ia:peopleofabyss00londiala-p145
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$145/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n144
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $145 or $146 - if this one is blank use the other; caption on plate
 - id: annie
   title: Annie
   narration: 'Annie Chapman was the daughter of a soldier. She had married a coachman and lived for a time in Windsor, near
@@ -344,7 +273,31 @@ scenes:
   - Annie Chapman
   - Dorset Street Spitalfields 1890s
   - Windsor 1880s
-  images: null
+  images:
+  - file: curid:92694971
+  - file: curid:74724872
+  - file: curid:204014414
+  - file: web:ia:peopleofabyss00londiala-p153
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$153/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n152
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $153 or $154 - if this one is blank use the other; caption on plate
+  - file: web:ia:peopleofabyss00londiala-p157
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$157/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n156
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $157 or $158 - if this one is blank use the other; caption on plate
+  - file: web:ia:peopleofabyss00londiala-p161
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$161/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n160
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $161 or $162 - if this one is blank use the other; caption on plate
 - id: leather-apron
   title: Leather Apron
   narration: 'Panic swept the East End. Newspapers wrote about a mysterious figure the locals called Leather Apron. The stories
@@ -425,6 +378,20 @@ scenes:
   - file: curid:79443469
   - file: curid:144539188
   - file: curid:144559841
+  - file: web:ia:peopleofabyss00londiala-p331
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$331/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n330
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $331 or $332 - if this one is blank use the other; caption on plate
+  - file: web:ia:peopleofabyss00londiala-p87
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$87/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n86
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate - verified photo
+    date: '1903'
+    note: plate on leaf $87 or $88 - if this one is blank use the other; verified photo
 - id: chalk
   title: Writing on the Wall
   narration: 'That same night, a policeman found a piece of Eddowes''s apron in a doorway in Goulston Street. Above it, on
@@ -439,7 +406,30 @@ scenes:
   - Whitechapel synagogue 1880s
   - chalk wall Victorian street
   - Petticoat Lane 1880s
-  images: null
+  images:
+  - file: curid:74734901
+  - file: curid:74734900
+  - file: web:ia:peopleofabyss00londiala-p187
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$187/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n186
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $187 or $188 - if this one is blank use the other; caption on plate
+  - file: web:ia:peopleofabyss00londiala-p273
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$273/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n272
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $273 or $274 - if this one is blank use the other; caption on plate
+  - file: web:ia:peopleofabyss00londiala-p299
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$299/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n298
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate
+    date: '1903'
+    note: plate on leaf $299 or $300 - if this one is blank use the other; caption on plate
 - id: from-hell
   title: From Hell
   narration: 'On the sixteenth of October, George Lusk, the head of the Vigilance Committee, received a small box in the post.
@@ -454,7 +444,22 @@ scenes:
   - George Lusk
   - London Hospital Whitechapel 1880s
   - Whitechapel Vigilance Committee
-  images: null
+  images:
+  - file: web:ia:peopleofabyss00londiala-p201
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$201/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n200
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate - caption 'The municipal dwellings not far from Lemon Street'
+    date: '1903'
+    note: plate on leaf $201 or $202 - if this one is blank use the other; caption 'The municipal dwellings not far from Lemon
+      Street'
+  - file: web:ia:peopleofabyss00londiala-p283
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$283/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n282
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate - caption 'View in Wapping'
+    date: '1903'
+    note: plate on leaf $283 or $284 - if this one is blank use the other; caption 'View in Wapping'
 - id: mary-jane
   chapter: IV. Mary Jane Kelly, the Manhunt and the Suspects
   title: Mary Jane
@@ -474,6 +479,14 @@ scenes:
   images:
   - file: curid:32926255
   - file: curid:134038106
+  - file: curid:202056510
+  - file: web:ia:peopleofabyss00londiala-p33
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$33/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n32
+    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
+    title: The People of the Abyss plate - verified photo (street scene)
+    date: '1903'
+    note: plate on leaf $33 or $34 - if this one is blank use the other; verified photo (street scene)
 - id: investigation
   title: The Hunt
   narration: 'The police carried out the largest manhunt London had ever seen. Detective Inspector Frederick Abberline was
@@ -558,6 +571,7 @@ scenes:
   - file: curid:110791230
   - file: curid:110791235
   - file: curid:110791207
+  - file: curid:159884137
 - id: legend
   title: The Legend
   narration: 'The Ripper became a children''s bogeyman, then a character in films, plays, operas, songs and hundreds of books.
