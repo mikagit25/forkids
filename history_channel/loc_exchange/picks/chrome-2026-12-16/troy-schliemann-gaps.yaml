@@ -1,0 +1,186 @@
+# Chrome 16.12 - TROY-SCHLIEMANN gaps (PIPELINE #1, slot 18.12): treasure/merchant/cold-open/legacy/berlin/closing. Commons; deduped vs all troy/schliemann files in repo. Note: no PD photo of the 1945 removal of the treasure to Moscow found.
+items:
+  - scene: treasure
+    kind: image
+    source: commons
+    title: "File:Big golden diadem with pendants.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Big_golden_diadem_with_pendants.jpg
+    size: 958x1699
+    license: "Public domain"
+    note: "Big gold diadem from Priams Treasure (the one Sophia wore in the photo)"
+  - scene: treasure
+    kind: image
+    source: commons
+    title: "File:Golden diadem with pendants.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Golden_diadem_with_pendants.jpg
+    size: 1661x2548
+    license: "Public domain"
+    note: "Gold diadem with pendants, Priams Treasure"
+  - scene: treasure
+    kind: image
+    source: commons
+    title: "File:Basket earring, gold.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Basket_earring,_gold.jpg
+    size: 1024x1759
+    license: "Public domain"
+    note: "Gold basket earring, Priams Treasure"
+  - scene: treasure
+    kind: image
+    source: commons
+    title: "File:Les bijoux du Trésor de Priam (Neues Museum, Berlin) (6099516116).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Les_bijoux_du_Tr%C3%A9sor_de_Priam_(Neues_Museum,_Berlin)_(6099516116).jpg
+    size: 768x1024
+    license: "CC BY 2.0"
+    note: "Priams Treasure jewellery replicas, Neues Museum Berlin - attribution required"
+  - scene: treasure
+    kind: image
+    source: commons
+    title: "File:Ilios; the city and country of the Trojans. The results of researches and discoveries on the site of Troy and throughout the Troad in the years 1871-72-73-78-79, including an autobiography of the (14590378679).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Ilios;_the_city_and_country_of_the_Trojans._The_results_of_researches_and_discoveries_on_the_site_of_Troy_and_throughout_the_Troad_in_the_years_1871-72-73-78-79,_including_an_autobiography_of_the_(14590378679).jpg
+    size: 1472x2312
+    license: "No restrictions"
+    note: "Ilios (1880) plate - Schliemanns own drawings of the finds"
+  - scene: merchant
+    kind: image
+    source: commons
+    title: "File:Heinrich Schliemann Kohn BNF Gallica.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_Kohn_BNF_Gallica.jpg
+    size: 1996x2755
+    license: "Public domain"
+    note: "Heinrich Schliemann portrait 1883 (BnF)"
+  - scene: merchant
+    kind: image
+    source: commons
+    title: "File:Семья Шлимана.png"
+    url: https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%BC%D1%8C%D1%8F_%D0%A8%D0%BB%D0%B8%D0%BC%D0%B0%D0%BD%D0%B0.png
+    size: 1032x1304
+    license: "Public domain"
+    note: "Schliemann family photo"
+  - scene: merchant
+    kind: image
+    source: commons
+    title: "File:Schliemannhaus in Ankershagen.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Schliemannhaus_in_Ankershagen.jpg
+    size: 2048x1536
+    license: "CC BY 3.0"
+    note: "Schliemanns childhood home, Ankershagen (CC BY 3.0) - attribution required"
+  - scene: merchant
+    kind: image
+    source: commons
+    title: "File:Heinrich Schliemann Brief Mai 1877.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_Brief_Mai_1877.jpg
+    size: 854x1046
+    license: "Public domain"
+    note: "Schliemann letter, May 1877"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:Troy Schliemann trench from S (1991).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Troy_Schliemann_trench_from_S_(1991).jpg
+    size: 4644x3047
+    license: "CC BY 4.0"
+    note: "The great Schliemann trench at Troy today - cut through the layers (CC BY 4.0) - attribution required"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:Troy Cross Section.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Troy_Cross_Section.jpg
+    size: 2816x2112
+    license: "CC BY 2.0"
+    note: "Cross-section of the layers of Troy (CC BY 2.0) - attribution required"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:Legendary walls of Troy (8708672267).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Legendary_walls_of_Troy_(8708672267).jpg
+    size: 4288x2848
+    license: "CC BY 2.0"
+    note: "Walls of Troy (CC BY 2.0) - attribution required"
+  - scene: cold-open
+    kind: image
+    source: commons
+    title: "File:View of surrounding plains - Troy (8708440361).jpg"
+    url: https://commons.wikimedia.org/wiki/File:View_of_surrounding_plains_-_Troy_(8708440361).jpg
+    size: 4288x2848
+    license: "CC BY 2.0"
+    note: "Plain of Troy from the mound (CC BY 2.0) - attribution required"
+  - scene: legacy
+    kind: image
+    source: commons
+    title: "File:Lion Gate Mykene with Wilhelm Dörpfeld 1891.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Lion_Gate_Mykene_with_Wilhelm_D%C3%B6rpfeld_1891.jpg
+    size: 1920x2560
+    license: "Public domain"
+    note: "Lion Gate at Mycenae with Wilhelm Doerpfeld, 1891"
+  - scene: legacy
+    kind: image
+    source: commons
+    title: "File:Wilhelm Dörpfeld.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Wilhelm_D%C3%B6rpfeld.jpg
+    size: 787x1100
+    license: "Public domain"
+    note: "Wilhelm Doerpfeld, Schliemanns architect who corrected his dating"
+  - scene: legacy
+    kind: image
+    source: commons
+    title: "File:Gold death-mask known as ‘Mask of Agamemnon,’ Mycenae, Grave Circle A, Grave V, 16th cent. BC. (28423089016).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Gold_death-mask_known_as_%E2%80%98Mask_of_Agamemnon,%E2%80%99_Mycenae,_Grave_Circle_A,_Grave_V,_16th_cent._BC._(28423089016).jpg
+    size: 5184x3456
+    license: "CC0"
+    note: "Mask of Agamemnon (CC0)"
+  - scene: legacy
+    kind: image
+    source: commons
+    title: "File:The Grave Circle A (16th cent. B.C.) in the citadel of Mycenae on 26 March 2019.jpg"
+    url: https://commons.wikimedia.org/wiki/File:The_Grave_Circle_A_(16th_cent._B.C.)_in_the_citadel_of_Mycenae_on_26_March_2019.jpg
+    size: 6000x4000
+    license: "CC0"
+    note: "Grave Circle A at Mycenae, dug by Schliemann 1876 (CC0)"
+  - scene: berlin
+    kind: image
+    source: commons
+    title: "File:Treppenhaus Neues Museum um 1850.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Treppenhaus_Neues_Museum_um_1850.jpg
+    size: 4496x3585
+    license: "Public domain"
+    note: "Neues Museum Berlin staircase c1850 - home of the Schliemann collection"
+  - scene: berlin
+    kind: image
+    source: commons
+    title: "File:Berlin and its environs; handbook for travellers (1905) (14778488895).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Berlin_and_its_environs;_handbook_for_travellers_(1905)_(14778488895).jpg
+    size: 1668x1604
+    license: "No restrictions"
+    note: "Berlin travel handbook 1905 plate"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Themistocles von Eckenbrecher, House of Heinrich Schliemann, 1890, NGA 56235.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Themistocles_von_Eckenbrecher,_House_of_Heinrich_Schliemann,_1890,_NGA_56235.jpg
+    size: 3311x3272
+    license: "CC0"
+    note: "Iliou Melathron, Schliemanns palace in Athens, 1890 painting (CC0)"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Telegram from Heinrich Schliemann to King George I of Greece (27839396783).jpg"
+    url: https://commons.wikimedia.org/wiki/File:Telegram_from_Heinrich_Schliemann_to_King_George_I_of_Greece_(27839396783).jpg
+    size: 5184x3456
+    license: "CC0"
+    note: "Schliemanns telegram to King George I of Greece (CC0)"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Reconstruction of Iliupersis by Polygnotus.JPG"
+    url: https://commons.wikimedia.org/wiki/File:Reconstruction_of_Iliupersis_by_Polygnotus.JPG
+    size: 9446x2363
+    license: "Public domain"
+    note: "Reconstruction of the Sack of Troy painting by Polygnotus, 1893"
+  - scene: closing
+    kind: image
+    source: commons
+    title: "File:Adam Elsheimer - The Burning of Troy - WGA7505.jpg"
+    url: https://commons.wikimedia.org/wiki/File:Adam_Elsheimer_-_The_Burning_of_Troy_-_WGA7505.jpg
+    size: 1417x1023
+    license: "Public domain"
+    note: "Elsheimer, The Burning of Troy"
