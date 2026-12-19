@@ -146,6 +146,28 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131576318
     title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
     match: It was a cool
+  - file: curid:51843047
+  cards:
+  - big: 5 steamers
+    text: chartered for the Hawthorne Club picnic, 24 July 1915
+    match: For the 1915 picnic
+  maps:
+  - match: Every summer the employees' club
+    sentences: 1
+    style: route
+    title: Chicago to Michigan City, 24 July 1915
+    region:
+    - -88.2
+    - 41.3
+    - -86.6
+    - 42.2
+    points:
+    - - -87.632
+      - 41.887
+      - Clark Street dock, Chicago
+    - - -86.895
+      - 41.722
+      - Michigan City, Indiana
 - id: ship
   chapter: II. The Speed Queen
   narration: 'The Eastland had been built in 1903 at Port Huron, Michigan, for the Michigan Steamship Company, and she was
@@ -213,18 +235,7 @@ scenes:
     rights: No known restrictions on publication (Library of Congress, Detroit Publishing Co.)
     title: Steamer Eastland, Cleveland, Ohio
     date: '1911'
-  - newspaper: https://upload.wikimedia.org/wikipedia/commons/5/54/Chicago_Tribune_Jul_25_1915_page_11.jpg
-    date: '1915-07-25'
-    paper: Chicago Tribune
-    page_url: https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Jul_25_1915_page_11.jpg
-    crop:
-    - 0.11
-    - 0.04
-    - 0.37
-    - 0.34
-    read: false
   - file: curid:81782059
-  - file: curid:51843047
   - file: web:commons:commons-80751032-eastland-postcard
     image: https://upload.wikimedia.org/wikipedia/commons/Eastland_1.png
     page_url: https://commons.wikimedia.org/wiki/File:Eastland_1.png
@@ -242,6 +253,29 @@ scenes:
   - big: 15–20 tons
     text: of concrete added high up in the ship, 1914
     match: With more concrete near the aft gangway
+  maps:
+  - match: In 1914 she came back to Lake Michigan
+    sentences: 1
+    style: spread
+    title: The Eastland's Lake Michigan, 1903–1915
+    region:
+    - -88.3
+    - 41.4
+    - -85.8
+    - 43.0
+    points:
+    - - -87.63
+      - 41.89
+      - Chicago
+    - - -86.27
+      - 42.4
+      - South Haven
+    - - -86.48
+      - 42.11
+      - St. Joseph
+    - - -86.9
+      - 41.72
+      - Michigan City
 - id: lakes
   chapter: III. Potatoes and a Pistol
   narration: Her first summer was not a happy one. On the twenty seventh of July 1903, in the Chicago River, she struck a
@@ -254,8 +288,6 @@ scenes:
     park at Cedar Point. Her remaining cabins were taken out, and the tops of her smokestacks were cut down. Each change made
     her a little different from the ship that had been designed.
   images:
-  - file: curid:134841515
-    match: Her first summer was not
   - file: curid:134841569
     match: in the Chicago River
   - file: curid:160571052
@@ -284,7 +316,6 @@ scenes:
     rights: No known restrictions on publication (Library of Congress, Detroit Publishing Co.)
     title: Str. Eastland, Cleveland, Ohio
     date: 1900-1915
-  - file: curid:189312847
   - file: web:commons:commons-80751035-eastland-postcard
     image: https://upload.wikimedia.org/wikipedia/commons/Eastland_2.png
     page_url: https://commons.wikimedia.org/wiki/File:Eastland_2.png
@@ -358,7 +389,6 @@ scenes:
     paper: Chicago Daily Tribune
     page_url: https://commons.wikimedia.org/?curid=131576318
     title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
-    match: about forty miles away by
   - newspaper: https://upload.wikimedia.org/wikipedia/commons/4/4f/Chicago_Tribune_Jul_26_1915_page_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
     crop:
     - 0.25
@@ -369,28 +399,17 @@ scenes:
     paper: Chicago Daily Tribune
     page_url: https://commons.wikimedia.org/?curid=131576318
     title: '''How death''s finger touched merrymakers of Hawthorne Club'', Chicago Tribune, 26 July 1915, page 4'
-    match: and the Eastland
   - file: curid:7289111
-    match: Passengers began going aboard at
   - file: curid:7288913
-    match: The ship's chief engineer
   - file: curid:39686483
-    match: as they were every morning
-  - newspaper: https://upload.wikimedia.org/wikipedia/commons/6/6e/Chicago_Tribune_Jul_25_1915_page_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-    crop:
-    - 0.0
-    - 0.03
-    - 1.0
-    - 0.25
-    date: '1915-07-25'
-    paper: Chicago Daily Tribune
-    page_url: https://commons.wikimedia.org/?curid=131540980
-    title: '''919 bodies recovered'', front page, Chicago Tribune, 25 July 1915, page 1'
-    match: toward the river
   - file: curid:67392487
-    match: and she straightened again
-  - file: curid:67265865
-    match: damp morning many people went
+  cards:
+  - big: 6:53 a.m.
+    text: the Eastland begins to lean toward the river
+    match: At six fifty three
+  - big: 2,500
+    text: passengers aboard by 7:10 — the gangway is closed
+    match: By ten past seven
 - id: capsize
   chapter: VI. Twenty Eight Minutes Past Seven
   narration: At sixteen minutes past seven the engineers opened the valves to fill the tanks on the dock side, to pull her
@@ -434,20 +453,10 @@ scenes:
     match: to pull her back upright
   - file: curid:11163496
     match: At seven twenty three
-  - file: curid:24644095
-    match: she listed to port quite
   - file: curid:67864479
     match: she started over, slow at first
   - file: curid:131542780
     match: rested on the bottom
-  - file: curid:131542752
-    match: The river there was only about twenty feet deep
-    crop:
-    - 0.03
-    - 0.06
-    - 0.6
-    - 0.55
-    title: '''Bird''s-eye view of charnel ship'', Chicago Sunday Tribune, 25 July 1915, page 7'
   - file: curid:131576390
     match: The Eastland lay on her
   - file: curid:24644094
@@ -463,8 +472,6 @@ scenes:
     page_url: https://commons.wikimedia.org/?curid=131542752
     title: '''Bird''s-eye view of charnel ship'', Chicago Tribune, 25 July 1915, page 7'
     match: A young man who later
-  - file: curid:33473103
-    match: slowly turned over on its side
   - file: curid:99852761
     match: in good weather
   - file: curid:24644096
@@ -905,6 +912,13 @@ scenes:
     title: 6th War Bond Exhibit, Chicago, Dec 1944 - waterfront from a Coast Guard helicopter; USS Wilmette (IX-29) in the
       foreground, LCI-1097 at the pier. Color.
     match: on a ten day fishing
+  cards:
+  - big: USS Wilmette
+    text: commissioned 20 September 1918
+    match: On the twentieth of September 1918
+  - big: UC-97
+    text: German submarine sunk by the Wilmette in Lake Michigan, 7 June 1921
+    match: On the seventh of June 1921
 - id: today
   chapter: XII. Remembering
   narration: For decades the Eastland was almost forgotten outside Chicago. The Titanic had its legends and its films. The
@@ -951,3 +965,91 @@ scenes:
   images:
   - file: curid:34040623
   - file: curid:34040622
+content_warning: true
+summary: On the morning of 24 July 1915, the excursion steamer Eastland rolled over while still tied to her dock in the Chicago
+  River. 844 passengers and crew died, most of them young workers of the Western Electric Hawthorne Works and their families,
+  on their way to the company picnic. The story of a top-heavy ship, the lifeboats added after the Titanic, the minutes on
+  the hull, the Second Regiment Armory, the trials that blamed no one, and the ship that came back as the warship USS Wilmette.
+  Told with 1915 newspapers, real-photo postcards and archive photographs.
+localizations:
+  es:
+    title: 'El desastre del Eastland: el barco que volcó en el muelle (Chicago, 1915)'
+    subtitle: '844 personas murieron a menos de seis metros de la orilla: el desastre olvidado tres años después del Titanic'
+    summary: El 24 de julio de 1915 el vapor Eastland volcó amarrado a su muelle en el río Chicago. Murieron 844 personas,
+      sobre todo jóvenes trabajadores de la Western Electric que iban al pícnic de la empresa. El barco inestable, los botes
+      añadidos tras el Titanic, el arsenal, los juicios sin culpables y el barco que volvió como el buque de guerra USS Wilmette.
+    chapters:
+    - Chicago, 24 de julio de 1915
+    - I. Día de pícnic
+    - II. La reina de la velocidad
+    - III. Patatas y una pistola
+    - IV. Las lecciones del Titanic
+    - V. Dos mil quinientos a bordo
+    - VI. Las siete y veintiocho
+    - VII. Sobre el casco
+    - VIII. El arsenal
+    - IX. Una ciudad de luto
+    - X. ¿Quién tuvo la culpa?
+    - XI. El barco que volvió
+    - XII. Recordar
+  pt:
+    title: 'O desastre do Eastland: o navio que virou no cais (Chicago, 1915)'
+    subtitle: '844 pessoas morreram a menos de seis metros da margem: o desastre esquecido três anos depois do Titanic'
+    summary: Em 24 de julho de 1915 o vapor Eastland virou ainda amarrado ao cais no rio Chicago. Morreram 844 pessoas, sobretudo
+      jovens operários da Western Electric a caminho do piquenique da empresa. O navio instável, os botes acrescentados depois
+      do Titanic, o arsenal, os julgamentos sem culpados e o navio que voltou como o navio de guerra USS Wilmette.
+    chapters:
+    - Chicago, 24 de julho de 1915
+    - I. Dia de piquenique
+    - II. A rainha da velocidade
+    - III. Batatas e uma pistola
+    - IV. As lições do Titanic
+    - V. Dois mil e quinhentos a bordo
+    - VI. Sete e vinte e oito
+    - VII. Sobre o casco
+    - VIII. O arsenal
+    - IX. Uma cidade de luto
+    - X. De quem foi a culpa?
+    - XI. O navio que voltou
+    - XII. Lembrar
+  fr:
+    title: 'La catastrophe de l''Eastland : le navire qui chavira à quai (Chicago, 1915)'
+    subtitle: '844 morts à moins de six mètres de la rive : la catastrophe oubliée, trois ans après le Titanic'
+    summary: Le 24 juillet 1915, le vapeur Eastland chavira encore amarré à son quai sur la rivière Chicago. 844 morts, surtout
+      de jeunes ouvriers de la Western Electric en route pour le pique-nique de l'entreprise. Un navire instable, les canots
+      ajoutés après le Titanic, l'arsenal, des procès sans coupables et le navire revenu sous le nom de USS Wilmette.
+    chapters:
+    - Chicago, 24 juillet 1915
+    - I. Jour de pique-nique
+    - II. La reine de la vitesse
+    - III. Des pommes de terre et un pistolet
+    - IV. Les leçons du Titanic
+    - V. Deux mille cinq cents à bord
+    - VI. Sept heures vingt-huit
+    - VII. Sur la coque
+    - VIII. L'arsenal
+    - IX. Une ville en deuil
+    - X. À qui la faute ?
+    - XI. Le navire qui revint
+    - XII. Se souvenir
+  de:
+    title: 'Die Eastland-Katastrophe: Das Schiff, das am Kai kenterte (Chicago, 1915)'
+    subtitle: '844 Menschen starben keine sechs Meter vom Ufer entfernt: die vergessene Katastrophe drei Jahre nach der Titanic'
+    summary: Am 24. Juli 1915 kenterte der Ausflugsdampfer Eastland noch am Kai im Chicago River. 844 Menschen starben, vor
+      allem junge Arbeiter der Western Electric auf dem Weg zum Firmenpicknick. Ein kopflastiges Schiff, die nach der Titanic
+      zusätzlich angebrachten Rettungsboote, die Waffenhalle, Prozesse ohne Schuldige und das Schiff, das als Kriegsschiff
+      USS Wilmette zurückkam.
+    chapters:
+    - Chicago, 24. Juli 1915
+    - I. Picknicktag
+    - II. Die Königin der Geschwindigkeit
+    - III. Kartoffeln und eine Pistole
+    - IV. Die Lehren der Titanic
+    - V. Zweitausendfünfhundert an Bord
+    - VI. Sieben Uhr achtundzwanzig
+    - VII. Auf dem Rumpf
+    - VIII. Die Waffenhalle
+    - IX. Eine Stadt in Trauer
+    - X. Wer war schuld?
+    - XI. Das Schiff, das zurückkam
+    - XII. Erinnern
