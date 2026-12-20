@@ -408,6 +408,25 @@ scenes:
     date: Studies in Intelligence, fall 1985; released 2010
   - file: curid:9472927
     match: Most of the crew had no idea
+  - {file: "curid:51705533", match: "through the Strait of Magellan"}
+  - {file: "curid:39597273"}
+  maps:
+  - match: So in August 1973 it sailed from Bermuda
+    sentences: 2
+    style: route
+    title: The Glomar Explorer's voyage, 1973
+    region: [-126, -58, -24, 40]
+    points:
+    - [-64.8, 32.3, "Bermuda, Aug 1973"]
+    - [-36.0, -5.0, ""]
+    - [-48.0, -30.0, ""]
+    - [-64.0, -50.0, ""]
+    - [-70.9, -53.3, "Strait of Magellan"]
+    - [-76.5, -46.0, ""]
+    - [-71.6, -33.0, "Valparaíso, 12 Sep 1973"]
+    - [-82.0, -12.0, ""]
+    - [-96.0, 10.0, ""]
+    - [-118.2, 33.75, "Long Beach"]
   cards:
   - big: 12,745
     text: nautical miles in fifty days, Bermuda to Long Beach
@@ -625,29 +644,6 @@ scenes:
     - 0.148
     - 0.894
     - 0.483
-  - file: web:cia:0005607353-p27a
-    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
-    page_url: https://www.cia.gov/readingroom/document/0005607353
-    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
-    title: CIA, Engineering for AZORIAN, p. 27 — one of Clementine's feet
-    date: CIA history; released
-    crop:
-    - 0.127
-    - 0.092
-    - 0.88
-    - 0.438
-  - file: web:cia:0005607353-p29a
-    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
-    page_url: https://www.cia.gov/readingroom/document/0005607353
-    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
-    title: CIA, Engineering for AZORIAN, p. 29 — Figure 25, 'Clementine with her bridle being readied for use'
-    date: CIA history; released
-    crop:
-    - 0.092
-    - 0.086
-    - 0.917
-    - 0.925
-    rotate: 90
 - id: onsite
   chapter: VIII. On Station
   date: July 1974
@@ -683,6 +679,30 @@ scenes:
     - 0.06
     - 0.97
     - 0.72
+  - file: web:cia:0005607353-p27a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 27 — one of Clementine's feet
+    date: CIA history; released
+    crop:
+    - 0.127
+    - 0.092
+    - 0.88
+    - 0.438
+  - file: web:cia:0005607353-p29a
+    image: https://www.cia.gov/readingroom/docs/DOC_0005607353.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005607353
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, Engineering for AZORIAN, p. 29 — Figure 25, 'Clementine with her bridle being readied for use'
+    date: CIA history; released
+    crop:
+    - 0.092
+    - 0.086
+    - 0.917
+    - 0.925
+    rotate: 90
+  - {file: "curid:25645501", match: "Typhoon Gilda sent long swells"}
   cards:
   - big: 72 hours
     text: welders repair cracks behind canvas screens during Typhoon Gilda
@@ -744,6 +764,8 @@ scenes:
     note: Aerial view of a Soviet missile range instrumentation ship, US DoD; 2952x1964
   - file: curid:17233063
     match: Soviet sailors photographed the Glomar
+  - {file: "curid:114413561", match: "Then the helicopter took off"}
+  - {file: "curid:96417365", match: "The Mission Director had crates"}
   cards:
   - big: 18 Jul 1974
     text: the Soviet range ship Chazhma closes to within a mile
@@ -795,6 +817,8 @@ scenes:
     title: S-2E Tracker of VS-35 over Soviet trawler in the Gulf of Tonkin 1967
     date: '1967'
     note: US Navy S-2E Tracker shadowing a Soviet trawler (AGI), Gulf of Tonkin 1967 - Soviet trawlers watching US ships; 4723x3522
+  - {file: "curid:146166453", match: "Four days later a Soviet"}
+  - {file: "curid:96451685", match: "Its sailors, in fatigues"}
 - id: blackout
   chapter: XI. Blacked Out
   date: August 1974
@@ -859,10 +883,9 @@ scenes:
     rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
     title: CIA, The Story of the Hughes Glomar Explorer, p. 48
     date: Studies in Intelligence, fall 1985; released 2010
-  - file: curid:601856
-    match: the Soviet naval flag
-  - file: curid:178509881
-    match: gave President Boris Yeltsin
+  - {file: "curid:1473899", match: "In October 1992, after the end"}
+  - {file: "curid:178509881"}
+  - {file: "curid:601856"}
   cards:
   - big: '6'
     text: Soviet sailors found in the recovered section
@@ -1007,12 +1030,6 @@ scenes:
     rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
     title: CIA, The Story of the Hughes Glomar Explorer, p. 49 — cost-benefit
     date: Studies in Intelligence, fall 1985; released 2010
-  - file: web:cia:0005301269-p50
-    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
-    page_url: https://www.cia.gov/readingroom/document/0005301269
-    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
-    title: CIA, The Story of the Hughes Glomar Explorer, p. 50 — last page
-    date: Studies in Intelligence, fall 1985; released 2010
   - file: web:cia:0005301269-p21a
     image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
     page_url: https://www.cia.gov/readingroom/document/0005301269
@@ -1025,13 +1042,6 @@ scenes:
     - 0.761
     - 0.847
     rotate: 90
-  - file: web:commons:Glomar_Patch
-    image: https://upload.wikimedia.org/wikipedia/commons/4/4f/Glomar_Patch.jpg
-    page_url: https://commons.wikimedia.org/wiki/File:Glomar_Patch.jpg
-    rights: Public domain - Central Intelligence Agency
-    title: Glomar Patch.jpg
-    date: '2022-07-29'
-    note: Glomar Explorer mission patch (CIA Museum); 800x533
   - file: web:commons:Hughes_Glomar_Explorer_coveralls_and_ashtray_are_examples_of
     image: https://upload.wikimedia.org/wikipedia/commons/2/26/Hughes_Glomar_Explorer_coveralls_and_ashtray_are_examples_of_the_depth_of_cover_that_CIA_and_Hughes_manufactured_for_the_expedition_and_these_artifacts_have_never_been_displayed_before_at_the_CIA_Museum_in_2022.jpg
     page_url: https://commons.wikimedia.org/wiki/File:Hughes_Glomar_Explorer_coveralls_and_ashtray_are_examples_of_the_depth_of_cover_that_CIA_and_Hughes_manufactured_for_the_expedition_and_these_artifacts_have_never_been_displayed_before_at_the_CIA_Museum_in_2022.jpg
@@ -1053,12 +1063,6 @@ scenes:
     title: '[Gerald R. Ford, half-length portrait, facing front, with arms crossed]'
     date: 1974 Aug. 27.
     note: Official portrait of President Gerald R. Ford, 1974 (White House) - public domain; v.jpg checked
-  - file: loc:2012646604
-    image: https://tile.loc.gov/storage-services/service/pnp/ds/01500/01510v.jpg
-    rights: US government work - public domain
-    title: '[Secretary of State Henry Kissinger and President Gerald Ford seated at a conference table'
-    date: 1975 June 4.
-    note: Secretary of State Henry Kissinger and President Ford, 4 June 1975; v.jpg checked
   - file: curid:12766864
     match: laid up in reserve
   - file: curid:128568022
@@ -1068,7 +1072,20 @@ scenes:
     watching Archive Tales.
 
     '
-  images: []
+  images:
+  - file: web:commons:Glomar_Patch
+    image: https://upload.wikimedia.org/wikipedia/commons/4/4f/Glomar_Patch.jpg
+    page_url: https://commons.wikimedia.org/wiki/File:Glomar_Patch.jpg
+    rights: Public domain - Central Intelligence Agency
+    title: Glomar Patch.jpg
+    date: '2022-07-29'
+    note: Glomar Explorer mission patch (CIA Museum); 800x533
+  - file: web:cia:0005301269-p50
+    image: https://www.cia.gov/readingroom/docs/DOC_0005301269.pdf
+    page_url: https://www.cia.gov/readingroom/document/0005301269
+    rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
+    title: CIA, The Story of the Hughes Glomar Explorer, p. 50 — last page
+    date: Studies in Intelligence, fall 1985; released 2010
 thumbnail:
   scene: glomar
   big: PROJECT AZORIAN

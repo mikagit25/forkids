@@ -1252,3 +1252,12 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
   - Уоррен и Абберлайн, полиция Сити и Скотленд-Ярд 1888 (investigation).
 - Затем **azorian**: burial, idea, voyage, onsite, chazhma, cold-open. Можно брать фото Hughes Glomar Explorer и ВМФ США из PD.
 - Тесла (tesla-life к 7.01) — **начинать сбор после ripper**. Нужны портреты до 1929, лаборатории, Electrical Experimenter, патенты.
+
+## Статус сервера 20.12 (утро)
+- **britannic-1916** загружен, выход 29.12 (https://youtu.be/hpn1xubAXcA). **jack-the-ripper** отрендерен (14,7 мин) и загружен, выход 31.12 (https://youtu.be/yhlVhS4l7is). Оба закрыты — фото для них больше не нужны.
+- **Сейчас для Chrome: azorian** (выход 02.01). Сервер добавил из Commons: Ка-25 1971, советские корабли слежения, буксир Sorum, тайфун Gilda 4.07.1974 (NOAA), гравюру Магелланова пролива 1867, портрет Гейтса, карту маршрута 1973. Осталось мало:
+  - **blackout +3** — фото Hughes Glomar Explorer в море (1973–1976, PD: US Navy/NARA/CIA), лунный бассейн (moon pool), HMB-1;
+  - **idea +2** — Дэвид Паккард и Ричард Хелмс около 1969 года (официальные PD-портреты), подлодка типа Golf;
+  - **burial +2** — Роберт Гейтс как директор ЦРУ (1991–93), Гейтс в Москве в октябре 1992, мемориал K-129 (только PD/CC BY).
+- Затем **Тесла** (tesla-life, 7.01): портреты до 1929, лаборатории, Electrical Experimenter, патенты, Wardenclyffe.
+- Потом **peshtigo-1871**: гравюры пожара из Harper's/Frank Leslie's 1871, Пештиго и Грин-Бей 1870-х, Чикагский пожар 1871 для сравнения.

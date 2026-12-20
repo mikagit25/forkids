@@ -242,6 +242,8 @@ class MapShot:
                         cv2.circle(ov, (int(x), int(y)), rr, red, max(2, int(4 * self.s)), cv2.LINE_AA)
                         f = cv2.addWeighted(ov, al, f, 1 - al, 0)
         for i in reached:
+            if not self.labels[i]:      # unlabeled waypoint: only bends the route, no dot
+                continue
             x, y = self.xy[i]
             cv2.circle(f, (int(x), int(y)), int(11 * self.s), ink, -1, cv2.LINE_AA)
             cv2.circle(f, (int(x), int(y)), int(6 * self.s), (220, 230, 238), -1, cv2.LINE_AA)
