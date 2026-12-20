@@ -106,8 +106,6 @@ scenes:
     match: By the spring of 1927, the race was on
   - file: curid:162116378
     match: The polar explorer Richard Byrd
-  - file: curid:131584412
-    match: Two Navy airmen, Noel Davis
   - {file: "curid:90897206", match: "The polar explorer Richard Byrd"}
   - {file: "curid:32327285", match: "Clarence Chamberlin and Bert Acosta"}
   - {file: "curid:10017289", match: "two famous war pilots, Charles Nungesser"}
@@ -144,12 +142,10 @@ scenes:
     match: Then he flew the mail
   - file: curid:146373471
     match: Lindbergh decided he would try
-  - file: curid:146373492
-    match: What kind of man would live
   - {file: "curid:146403126", match: "the son of a congressman"}
   - {file: "curid:67310387", match: "He left college to learn to fly"}
   - {file: "curid:146403154", match: "wing walking and parachuting"}
-  - {file: "curid:50077502", match: "Then he flew the mail between St. Louis and Chicago"}
+  - {file: "curid:50077502", match: "Then he flew the mail between"}
 - id: plane
   chapter: IV. Built in Sixty Days
   narration: Businessmen in St. Louis backed him, with a bank loan of fifteen thousand dollars. Lindbergh added two thousand
@@ -170,7 +166,7 @@ scenes:
   - Spirit of St. Louis cockpit
   images:
   - file: curid:154613994
-    match: Businessmen in St. Louis backed
+    match: Businessmen in
   - file: curid:160642206
     match: Lindbergh added two thousand of
   - file: curid:154341087
@@ -178,7 +174,7 @@ scenes:
   - file: curid:119469026
     match: Its engineer, Donald Hall
   - file: curid:119469023
-    match: They named it the Spirit of St. Louis
+    match: They named it the Spirit
   - file: curid:162419511
     match: It had one Wright Whirlwind
   - file: curid:67805397
@@ -193,6 +189,9 @@ scenes:
     match: He even trimmed the edges of his maps
   - file: curid:67755069
     match: On the tenth of May
+  - {file: "curid:154445372", match: "To see ahead"}
+  - {file: "curid:146373502"}
+  - {file: "curid:9140283"}
 - id: takeoff
   chapter: V. Roosevelt Field
   narration: "Then he waited for the weather. For a week the American teams sat at the airfields of Long Island, waiting for the fog over the Atlantic to lift. The Columbia was ready, but it was held on the ground by a court order, because its owner, Charles Levine, had quarrelled with his navigator, Lloyd Bertaud, who sued to stop the flight. Byrd's America was still being tested, and Byrd let the young airmail pilot use the long runway he had prepared at Roosevelt Field. On the night of the nineteenth of May, with the weather over the Atlantic beginning to clear, he hardly slept. It rained in the early morning of Friday the twentieth, as the Spirit of St. Louis was wheeled out onto the muddy runway at Roosevelt Field. With its full load it weighed two and a half tons, a thousand pounds more than it had ever lifted. Men pushed at the wing struts to help it move. At seven fifty two it rolled down the field, slowly gathering speed through the mud. It cleared the telephone wires at the end of the field by about twenty feet. A crowd of perhaps a thousand people watched it go. He carried five sandwiches and two canteens of water. When someone asked whether that was enough, he is said to have answered that if he got to Paris he would not need any more, and if he did not get to Paris he would not need any more either."
@@ -218,6 +217,10 @@ scenes:
     match: At seven fifty two
   - file: curid:146373522
     match: It cleared the telephone wires
+  - {file: "curid:67805432", match: "For a week the American teams"}
+  - {file: "curid:66614785"}
+  - {file: "curid:146373553"}
+  - {file: "curid:146373526", match: "A crowd of perhaps a thousand"}
 - id: ocean
   chapter: VI. Night over the Atlantic
   narration: "He flew up the coast of New England, over Nova Scotia and Newfoundland. At a quarter past seven that evening the people of St. John's saw him pass low over the hills and head out to sea. He navigated by dead reckoning, with an earth inductor compass, a clock and his charts. He had left the sextant behind. Then came the night. Fog covered the ocean, and he climbed to ten thousand feet to stay above it. He flew into a towering storm cloud, put his hand out of the window and felt the sting of ice. Ice was forming on the wings, and he turned back into clear air and found a way around. By midnight he was halfway to Paris. The worst enemy was sleep. He had been awake for more than a day before he took off. His eyes kept closing. He came down to ten feet above the waves to keep his mind clear. Before dawn on the second day, he began to hallucinate, and kept falling asleep for seconds at a time. The plane itself, which was deliberately unstable, kept twisting and dipping, and every time it did, it woke him."
@@ -254,6 +257,7 @@ scenes:
   - file: curid:162050522
     match: Before dawn on the second day
   - {file: "curid:127047618", match: "By midnight he was halfway to Paris"}
+  - {file: "curid:128350211", match: "By midnight he was halfway"}
 - id: ireland
   chapter: VII. Fishing Boats
   narration: 'After about twenty seven hours, he saw porpoises in the water, and then a few small fishing boats. He circled
@@ -314,7 +318,7 @@ scenes:
   - file: curid:162545124
     match: on Saturday the twenty first
   - file: curid:162089815
-    match: the Spirit of St. Louis landed
+    match: At twenty two minutes past ten
   - file: curid:162589473
     match: Lindbergh had been in the
   - file: curid:161238701

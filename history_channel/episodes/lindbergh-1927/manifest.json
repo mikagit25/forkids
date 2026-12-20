@@ -381,28 +381,6 @@
       },
       {
         "source": "commons",
-        "id": "commons:131584412",
-        "title": "Charles Lindbergh and mother passing by the U.S. Capitol in automobile with John Hays Hammond in June 1927",
-        "description": "Chicago Tribune Jun 12 1927 page 3 Charles Lindbergh pictorial",
-        "date": "1927-06-12",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_and_mother_passing_by_the_U.S._Capitol_in_automobile_with_John_Hays_Hammond_in_June_1927.jpg",
-        "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Charles_Lindbergh_and_mother_passing_by_the_U.S._Capitol_in_automobile_with_John_Hays_Hammond_in_June_1927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "license": "Public domain",
-        "credit": "Wide World Photo transmitted by A. T. & T., https://www.newspapers.com/image/355202453/ Chicago Tribune 12 Jun 1927, Sun · Page 3",
-        "width": 1447,
-        "height": 2030,
-        "download_fallbacks": [],
-        "file": "media/commons_131584412_0e05b3.jpg",
-        "use": true,
-        "query": "curid:131584412",
-        "ref": "curid:131584412",
-        "colorize": false,
-        "picked": true,
-        "score": 1.0,
-        "match": "Two Navy airmen, Noel Davis"
-      },
-      {
-        "source": "commons",
         "id": "commons:90897206",
         "title": "B Acosta R Byrd George Otto Noville B Balchen",
         "description": "Bert Acosta Richard Byrd George Otto Noville Bernt Balchen",
@@ -411,8 +389,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/B_Acosta_R_Byrd_George_Otto_Noville_B_Balchen.jpg/1920px-B_Acosta_R_Byrd_George_Otto_Noville_B_Balchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Unknown authorUnknown author, KSAK:s tidning Flygrevyn",
-        "width": 1920,
-        "height": 1488,
+        "width": 2103,
+        "height": 1630,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/B_Acosta_R_Byrd_George_Otto_Noville_B_Balchen.jpg/1920px-B_Acosta_R_Byrd_George_Otto_Noville_B_Balchen.jpg"
         ],
@@ -481,8 +459,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lt._Comdr.%2C_Noel_Davis_%26_Lt._Comdr_Stanton_H._Wooster%2C_4-11-27_LCCN2016843000.jpg/3840px-Lt._Comdr.%2C_Noel_Davis_%26_Lt._Comdr_Stanton_H._Wooster%2C_4-11-27_LCCN2016843000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "National Photo Company Collection, Library of Congress\n\nCatalog: https://lccn.loc.gov/2016843000\nImage download: https://cdn.loc.gov/service/pnp/npcc/16700/16736v.jpg\nOriginal url: https://www.loc.gov",
-        "width": 3840,
-        "height": 3082,
+        "width": 5720,
+        "height": 4591,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Lt._Comdr.%2C_Noel_Davis_%26_Lt._Comdr_Stanton_H._Wooster%2C_4-11-27_LCCN2016843000.jpg/1920px-Lt._Comdr.%2C_Noel_Davis_%26_Lt._Comdr_Stanton_H._Wooster%2C_4-11-27_LCCN2016843000.jpg"
         ],
@@ -505,8 +483,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/The_%22American_Legion%22_biplane_in_which_a_New_York_to_Paris_flight_will_be_attempted_arrives_in_Washington._The_%22American_Legion%2C%22_the_huge_biplane_in_which_Lieut._Commander_Noel_Davis_of_the_LCCN2016888333.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Harris & Ewing, photographer, Library of Congress\n\nCatalog: https://lccn.loc.gov/2016888333\nImage download: https://cdn.loc.gov/service/pnp/hec/34400/34419v.jpg\nOriginal url: https://www.loc.gov/pictu",
-        "width": 3840,
-        "height": 2974,
+        "width": 10008,
+        "height": 7752,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_%22American_Legion%22_biplane_in_which_a_New_York_to_Paris_flight_will_be_attempted_arrives_in_Washington._The_%22American_Legion%2C%22_the_huge_biplane_in_which_Lieut._Commander_Noel_Davis_of_the_LCCN2016888333.jpg/1920px-The_%22American_Legion%22_biplane_in_which_a_New_York_to_Paris_flight_will_be_attempted_arrives_in_Washington._The_%22American_Legion%2C%22_the_huge_biplane_in_which_Lieut._Commander_Noel_Davis_of_the_LCCN2016888333.jpg"
         ],
@@ -706,30 +684,6 @@
       },
       {
         "source": "commons",
-        "id": "commons:146373492",
-        "title": "Charles Lindbergh (1902-1974), Amerikaans luchtvaartpionier die als eerste piloot solo en non-stop, SFA002004478",
-        "description": "Description: Charles Lindbergh (1902-1974), American aviation pioneer who was the first pilot to fly solo and non-stop across the Atlantic Ocean, from New York to Paris (May 20-21, 1927) in his plane, the \"Spirit of St. Louis\". Here is the [ticker-tape] parade for Lindbergh in New York City.",
-        "date": "1927",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_(1902-1974),_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop,_SFA002004478.jpg",
-        "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "license": "Public domain",
-        "credit": "Unknown authorUnknown author, https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA002004478&searchtype=0#ctr-thumbnails",
-        "width": 2268,
-        "height": 3176,
-        "download_fallbacks": [
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004478.jpg/1920px-Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004478.jpg"
-        ],
-        "file": "media/commons_146373492_cdf729.jpg",
-        "use": true,
-        "query": "curid:146373492",
-        "ref": "curid:146373492",
-        "colorize": false,
-        "picked": true,
-        "score": 1.0,
-        "match": "What kind of man would live"
-      },
-      {
-        "source": "commons",
         "id": "commons:146403126",
         "title": "Charles Lindbergh (1902-1974) op zevenjarige leeftijd samen met zijn vader, Charles A, SFA022002354",
         "description": "Omschrijving: Charles Lindbergh (1902-1974) op zevenjarige leeftijd samen met zijn vader, Charles A. Lindbergh, die lid was van het Congres, poserend voor de fotograaf. Washington, 1909.",
@@ -762,8 +716,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Charles_Lindbergh%2C_wearing_helmet_with_goggles_up%2C_in_open_cockpit_of_airplane_at_Lambert_Field%2C_St._Louis%2C_Missouri_LCCN2002722130.jpg/3840px-Charles_Lindbergh%2C_wearing_helmet_with_goggles_up%2C_in_open_cockpit_of_airplane_at_Lambert_Field%2C_St._Louis%2C_Missouri_LCCN2002722130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress, Library of Congress\n\nCatalog: https://lccn.loc.gov/2002722130\nImage download: https://cdn.loc.gov/service/pnp/cph/3b10000/3b16000/3b16300",
-        "width": 3840,
-        "height": 3059,
+        "width": 5784,
+        "height": 4607,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Charles_Lindbergh%2C_wearing_helmet_with_goggles_up%2C_in_open_cockpit_of_airplane_at_Lambert_Field%2C_St._Louis%2C_Missouri_LCCN2002722130.jpg/1920px-Charles_Lindbergh%2C_wearing_helmet_with_goggles_up%2C_in_open_cockpit_of_airplane_at_Lambert_Field%2C_St._Louis%2C_Missouri_LCCN2002722130.jpg"
         ],
@@ -810,8 +764,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Loading_airmail_onto_de_Havilland.jpg/3840px-Loading_airmail_onto_de_Havilland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "CC0",
         "credit": "Unidentified photographer, Smithsonian Institution\nhttps://www.flickr.com/photos/smithsonian/2551171842/in/photolist-r7iK2t-77pxEi-od6CgP-roKy58-owa5dZ-odtGia-4Trqvq-ouseBQ-oeWubr-ocTafP-tDwi9n-tiWj8N",
-        "width": 3840,
-        "height": 2655,
+        "width": 5702,
+        "height": 3942,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Loading_airmail_onto_de_Havilland.jpg/1920px-Loading_airmail_onto_de_Havilland.jpg"
         ],
@@ -822,7 +776,7 @@
         "colorize": false,
         "picked": true,
         "score": 1.0,
-        "match": "Then he flew the mail between St. Louis and Chicago"
+        "match": "Then he flew the mail between"
       }
     ],
     "plane": [
@@ -836,8 +790,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241541b.jpg/3840px-Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241541b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241541b.jpg/1920px-Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241541b.jpg"
         ],
@@ -848,7 +802,7 @@
         "colorize": false,
         "picked": true,
         "score": 1.0,
-        "match": "Businessmen in St. Louis backed"
+        "match": "Businessmen in"
       },
       {
         "source": "commons",
@@ -860,8 +814,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241539h.jpg/3840px-Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241539h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241539h.jpg/1920px-Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_plein_d%27huile%2C_1927_-_btv1b53241539h.jpg"
         ],
@@ -884,8 +838,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_de_Benjamin_Franklin_Mahoney%2C_constructeur_de_l%27appareil_de_Charles_Lindbergh_le_%22Spirit_of_St-Louis%22_-_btv1b9056743q.jpg/3840px-Portrait_de_Benjamin_Franklin_Mahoney%2C_constructeur_de_l%27appareil_de_Charles_Lindbergh_le_%22Spirit_of_St-Louis%22_-_btv1b9056743q.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 2971,
-        "height": 4000,
+        "width": 5199,
+        "height": 7000,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_de_Benjamin_Franklin_Mahoney%2C_constructeur_de_l%27appareil_de_Charles_Lindbergh_le_%22Spirit_of_St-Louis%22_-_btv1b9056743q.jpg/1920px-Portrait_de_Benjamin_Franklin_Mahoney%2C_constructeur_de_l%27appareil_de_Charles_Lindbergh_le_%22Spirit_of_St-Louis%22_-_btv1b9056743q.jpg"
         ],
@@ -944,7 +898,7 @@
         "colorize": false,
         "picked": true,
         "score": 1.0,
-        "match": "They named it the Spirit of St. Louis"
+        "match": "They named it the Spirit"
       },
       {
         "source": "commons",
@@ -956,8 +910,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/L%27avant_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b532415471.jpg/3840px-L%27avant_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b532415471.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/L%27avant_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b532415471.jpg/1920px-L%27avant_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b532415471.jpg"
         ],
@@ -980,8 +934,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Charles_Lindbergh_and_airplane_%22Spirit_of_St._Louis%22_LCCN2016888581.jpg/3840px-Charles_Lindbergh_and_airplane_%22Spirit_of_St._Louis%22_LCCN2016888581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Harris & Ewing, photographer, Library of Congress\n\nCatalog: https://lccn.loc.gov/2016888581\nImage download: https://cdn.loc.gov/service/pnp/hec/34600/34667v.jpg\nOriginal url: https://www.loc.gov/pictu",
-        "width": 3840,
-        "height": 2974,
+        "width": 10008,
+        "height": 7752,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Charles_Lindbergh_and_airplane_%22Spirit_of_St._Louis%22_LCCN2016888581.jpg/1920px-Charles_Lindbergh_and_airplane_%22Spirit_of_St._Louis%22_LCCN2016888581.jpg"
         ],
@@ -1004,8 +958,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord%2C_1927_-_btv1b53241526r.jpg/3840px-Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord%2C_1927_-_btv1b53241526r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord%2C_1927_-_btv1b53241526r.jpg/1920px-Avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord%2C_1927_-_btv1b53241526r.jpg"
         ],
@@ -1028,8 +982,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lindbergh_devant_son_avion_%28le_Spirit_of_Saint-Louis%29_avec_un_ing%C3%A9nieur%2C_1927_-_btv1b53241528n.jpg/3840px-Lindbergh_devant_son_avion_%28le_Spirit_of_Saint-Louis%29_avec_un_ing%C3%A9nieur%2C_1927_-_btv1b53241528n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Lindbergh_devant_son_avion_%28le_Spirit_of_Saint-Louis%29_avec_un_ing%C3%A9nieur%2C_1927_-_btv1b53241528n.jpg/1920px-Lindbergh_devant_son_avion_%28le_Spirit_of_Saint-Louis%29_avec_un_ing%C3%A9nieur%2C_1927_-_btv1b53241528n.jpg"
         ],
@@ -1052,8 +1006,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%28Avion_de%29_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord_et_le_si%C3%A8ge%2C_1927_-_btv1b53241540w.jpg/3840px-%28Avion_de%29_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord_et_le_si%C3%A8ge%2C_1927_-_btv1b53241540w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3066,
-        "height": 4000,
+        "width": 4639,
+        "height": 6051,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/%28Avion_de%29_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord_et_le_si%C3%A8ge%2C_1927_-_btv1b53241540w.jpg/1920px-%28Avion_de%29_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_le_tableau_de_bord_et_le_si%C3%A8ge%2C_1927_-_btv1b53241540w.jpg"
         ],
@@ -1111,6 +1065,76 @@
         "picked": true,
         "score": 1.0,
         "match": "On the tenth of May"
+      },
+      {
+        "source": "commons",
+        "id": "commons:154445372",
+        "title": "Le tableau de bord de l'avion de Lindbergh (le Spirit of Saint-Louis), 1927 - btv1b53241557f",
+        "description": "Sujet : Avions -- Tableaux de bord\nMonoplans -- États-Unis\nLe Bourget (Seine-Saint-Denis, France)\nAéroport du Bourget\nRéférence bibliographique : Meurisse, 54316 A\nAppartient à l’ensemble documentaire : Pho20Meu\nImage de presse\nCouverture : .. mai 1927\n\nLangue : français",
+        "date": "1927date QS:P571,+1927-00-00T00:00:00Z/9",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Le_tableau_de_bord_de_l%27avion_de_Lindbergh_(le_Spirit_of_Saint-Louis),_1927_-_btv1b53241557f.jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Le_tableau_de_bord_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b53241557f.jpg/3840px-Le_tableau_de_bord_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b53241557f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
+        "width": 3840,
+        "height": 2944,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Le_tableau_de_bord_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b53241557f.jpg/1920px-Le_tableau_de_bord_de_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29%2C_1927_-_btv1b53241557f.jpg"
+        ],
+        "file": "media/commons_154445372_89d857.jpg",
+        "use": true,
+        "query": "curid:154445372",
+        "ref": "curid:154445372",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0,
+        "match": "To see ahead"
+      },
+      {
+        "source": "commons",
+        "id": "commons:146373502",
+        "title": "Charles Lindbergh (1902-1974), Amerikaans luchtvaartpionier die als eerste piloot solo en non-stop, SFA002004479",
+        "description": "Description: Charles Lindbergh (1902-1974), American aviation pioneer who was the first pilot to fly solo and non-stop across the Atlantic Ocean, from New York to Paris (20 - 21 May 1927) in his plane, the \"Spirit of St. Louis\". Here in his plane during a test flight over New York, a few days before the crossing.",
+        "date": "1927",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_(1902-1974),_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop,_SFA002004479.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004479.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown authorUnknown author, https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA002004479&searchtype=0#ctr-thumbnails",
+        "width": 3096,
+        "height": 2316,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004479.jpg/1920px-Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004479.jpg"
+        ],
+        "file": "media/commons_146373502_5ad20b.jpg",
+        "use": true,
+        "query": "curid:146373502",
+        "ref": "curid:146373502",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
+        "id": "commons:9140283",
+        "title": "C.A.Lindberg",
+        "description": "Charles Augustus Lindbergh. L'uomo della \"leggenda aeronautica\".\nFonte :http://www.af.mil/photos/index.asp",
+        "date": "circa 1927date QS:P,+1927-00-00T00:00:00Z/9,P1480,Q5727902",
+        "page_url": "https://commons.wikimedia.org/wiki/File:C.A.Lindberg.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/C.A.Lindberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "\"Copyright by Acme News Photos, N. Y.\", https://www.newspapers.com/image-view/953163194\n\nhttp://www.af.mil/photos/index.asp",
+        "width": 1960,
+        "height": 2880,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/C.A.Lindberg.jpg/1920px-C.A.Lindberg.jpg"
+        ],
+        "file": "media/commons_9140283_59d5e5.jpg",
+        "use": true,
+        "query": "curid:9140283",
+        "ref": "curid:9140283",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
       }
     ],
     "takeoff": [
@@ -1253,7 +1277,7 @@
         "use": true,
         "query": "curid:146403383",
         "ref": "curid:146403383",
-        "colorize": true,
+        "colorize": false,
         "picked": true,
         "score": 1.0,
         "match": "Men pushed at the wing struts"
@@ -1305,6 +1329,100 @@
         "picked": true,
         "score": 1.0,
         "match": "It cleared the telephone wires"
+      },
+      {
+        "source": "commons",
+        "id": "commons:67805432",
+        "title": "Charles Lindbergh LCCN2016888584",
+        "description": "Title: Charles Lindbergh\nAbstract/medium: 1 negative : glass ; 4 x 5 in. or smaller",
+        "date": "1927",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_LCCN2016888584.jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Charles_Lindbergh_LCCN2016888584.jpg/3840px-Charles_Lindbergh_LCCN2016888584.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "credit": "Harris & Ewing, photographer, Library of Congress\n\nCatalog: https://lccn.loc.gov/2016888584\nImage download: https://cdn.loc.gov/service/pnp/hec/34600/34670v.jpg\nOriginal url: https://www.loc.gov/pictu",
+        "width": 3840,
+        "height": 2974,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Charles_Lindbergh_LCCN2016888584.jpg/1920px-Charles_Lindbergh_LCCN2016888584.jpg"
+        ],
+        "file": "media/commons_67805432_659c72.jpg",
+        "use": true,
+        "query": "curid:67805432",
+        "ref": "curid:67805432",
+        "colorize": true,
+        "picked": true,
+        "score": 1.0,
+        "match": "For a week the American teams"
+      },
+      {
+        "source": "commons",
+        "id": "commons:66614785",
+        "title": "Lindbergh LCCN2016822886",
+        "description": "Title: Lindbergh\nAbstract/medium: 1 negative : glass ; 5 x 7 in. or smaller",
+        "date": "between 1912 and 1930date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1912-00-00T00:00:00Z/9,P1326,+1930-00-00T00:00:00Z/9",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lindbergh_LCCN2016822886.jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lindbergh_LCCN2016822886.jpg/3840px-Lindbergh_LCCN2016822886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "credit": "National Photo Company Collection, Library of Congress\n\nCatalog: https://lccn.loc.gov/2016822886\nImage download: http://cdn.loc.gov/service/pnp/npcc/27500/27592v.jpg\nOriginal url: https://www.loc.gov/",
+        "width": 3840,
+        "height": 2747,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Lindbergh_LCCN2016822886.jpg/1920px-Lindbergh_LCCN2016822886.jpg"
+        ],
+        "file": "media/commons_66614785_2ed0a1.jpg",
+        "use": true,
+        "query": "curid:66614785",
+        "ref": "curid:66614785",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
+        "id": "commons:146373553",
+        "title": "Charles Lindbergh (1902-1974), Amerikaans luchtvaartpionier die als eerste piloot solo en non-stop, SFA002004485",
+        "description": "Omschrijving: Charles Lindbergh (1902-1974), Amerikaans luchtvaartpionier die als eerste piloot solo en non-stop over de Atlantische Oceaan vloog, van New York naar Parijs (20-21 mei 1927) in zijn vliegtuig, de \"Spirit of St. Louis\". Hier met Byrd (midden) en Chamberlin (rechts). 1927.",
+        "date": "1927",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_(1902-1974),_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop,_SFA002004485.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown authorUnknown author, https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA002004485&searchtype=0#ctr-thumbnails",
+        "width": 2309,
+        "height": 3092,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004485.jpg/1920px-Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004485.jpg"
+        ],
+        "file": "media/commons_146373553_791bf0.jpg",
+        "use": true,
+        "query": "curid:146373553",
+        "ref": "curid:146373553",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0
+      },
+      {
+        "source": "commons",
+        "id": "commons:146373526",
+        "title": "Charles Lindbergh (1902-1974), Amerikaans luchtvaartpionier die als eerste piloot solo en non-stop, SFA002004483",
+        "description": "Omschrijving: Charles Lindbergh (1902-1974), Amerikaans luchtvaartpionier die als eerste piloot solo en non-stop over de Atlantische Oceaan vloog, van New York naar Parijs (20 - 21 mei 1927) in zijn vliegtuig, de \"Spirit of St. Louis\". Hier zijn toestel op Curtiss Fields, New York, een paar dagen vóór de oceaanvlucht. Op de achtergrond de \"Columbia\", het vliegtuig van Chamberlin en Levine, dat net",
+        "date": "1927",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_(1902-1974),_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop,_SFA002004483.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004483.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "credit": "Unknown authorUnknown author, https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA002004483&searchtype=0#ctr-thumbnails",
+        "width": 3603,
+        "height": 1962,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004483.jpg/1920px-Charles_Lindbergh_%281902-1974%29%2C_Amerikaans_luchtvaartpionier_die_als_eerste_piloot_solo_en_non-stop%2C_SFA002004483.jpg"
+        ],
+        "file": "media/commons_146373526_14fb4d.jpg",
+        "use": true,
+        "query": "curid:146373526",
+        "ref": "curid:146373526",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0,
+        "match": "A crowd of perhaps a thousand"
       }
     ],
     "ocean": [
@@ -1462,8 +1580,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Great_Circle_Sailing_Chart_of_the_North_Atlantic_annotated_by_Lindbergh.jpg/3840px-Great_Circle_Sailing_Chart_of_the_North_Atlantic_annotated_by_Lindbergh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "United States Hydrographic Office, http://www.wdl.org/en/item/6778/ (Archive URL, Library of Congress)",
-        "width": 3840,
-        "height": 3125,
+        "width": 6162,
+        "height": 5015,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Great_Circle_Sailing_Chart_of_the_North_Atlantic_annotated_by_Lindbergh.jpg/1920px-Great_Circle_Sailing_Chart_of_the_North_Atlantic_annotated_by_Lindbergh.jpg"
         ],
@@ -1475,6 +1593,30 @@
         "picked": true,
         "score": 1.0,
         "match": "By midnight he was halfway to Paris"
+      },
+      {
+        "source": "commons",
+        "id": "commons:128350211",
+        "title": "Map showing Lindbergh's route on the Saturday, May 21, 1927 front page of the San Diego Evening Tribune",
+        "description": "Map showing Lindbergh's transatlantic route on the Saturday, May 21, 1927 front page of the San Diego Evening Tribune (predecessor paper of The San Diego Union-Tribune), by artist Wallace Hamilton. (Archived online: https://sandiegouniontribune.newsbank.com/doc/image/v2%3A136E6CB81C5E443C%40NGPA-CASD-13A2DD71148C8EAA%402425022-13A2D9A0A97B2EA6%400?pdate=1927-05-21) (See also: https://www.sandiegou",
+        "date": "1927-05-21",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Map_showing_Lindbergh%27s_route_on_the_Saturday,_May_21,_1927_front_page_of_the_San_Diego_Evening_Tribune.jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Map_showing_Lindbergh%27s_route_on_the_Saturday%2C_May_21%2C_1927_front_page_of_the_San_Diego_Evening_Tribune.jpg/3840px-Map_showing_Lindbergh%27s_route_on_the_Saturday%2C_May_21%2C_1927_front_page_of_the_San_Diego_Evening_Tribune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "credit": "Wallace Hamilton, https://sandiegouniontribune.newsbank.com/doc/image/v2%3A136E6CB81C5E443C%40NGPA-CASD-13A2DD71148C8EAA%402425022-13A2D9A0A97B2EA6%400?pdate=1927-05-21",
+        "width": 3840,
+        "height": 1932,
+        "download_fallbacks": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Map_showing_Lindbergh%27s_route_on_the_Saturday%2C_May_21%2C_1927_front_page_of_the_San_Diego_Evening_Tribune.jpg/1920px-Map_showing_Lindbergh%27s_route_on_the_Saturday%2C_May_21%2C_1927_front_page_of_the_San_Diego_Evening_Tribune.jpg"
+        ],
+        "file": "media/commons_128350211_707e97.jpg",
+        "use": true,
+        "query": "curid:128350211",
+        "ref": "curid:128350211",
+        "colorize": false,
+        "picked": true,
+        "score": 1.0,
+        "match": "By midnight he was halfway"
       }
     ],
     "ireland": [
@@ -1610,8 +1752,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_survolant_Paris%2C_1927_-_btv1b53241546k.jpg/3840px-L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_survolant_Paris%2C_1927_-_btv1b53241546k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_survolant_Paris%2C_1927_-_btv1b53241546k.jpg/1920px-L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_survolant_Paris%2C_1927_-_btv1b53241546k.jpg"
         ],
@@ -1634,8 +1776,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28en_visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b9040102k.jpg/3840px-Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28en_visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b9040102k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28en_visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b9040102k.jpg/1920px-Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28en_visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b9040102k.jpg"
         ],
@@ -1658,8 +1800,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Raid_Lindbergh_-_%28visite_%C3%A0_l%27a%C3%A9roport_du_Bourget%2C_Charles%29_Lindbergh_serrant_la_main_de_M._Pagny_-_btv1b90400576.jpg/3840px-Raid_Lindbergh_-_%28visite_%C3%A0_l%27a%C3%A9roport_du_Bourget%2C_Charles%29_Lindbergh_serrant_la_main_de_M._Pagny_-_btv1b90400576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Raid_Lindbergh_-_%28visite_%C3%A0_l%27a%C3%A9roport_du_Bourget%2C_Charles%29_Lindbergh_serrant_la_main_de_M._Pagny_-_btv1b90400576.jpg/1920px-Raid_Lindbergh_-_%28visite_%C3%A0_l%27a%C3%A9roport_du_Bourget%2C_Charles%29_Lindbergh_serrant_la_main_de_M._Pagny_-_btv1b90400576.jpg"
         ],
@@ -1682,8 +1824,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b53241622b.jpg/3840px-Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b53241622b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b53241622b.jpg/1920px-Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b53241622b.jpg"
         ],
@@ -1706,8 +1848,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Raid_Lindbergh_-_Charles_Lindbergh_au_Bourget_en_tenue_d%27aviateur_-_btv1b90400524.jpg/3840px-Raid_Lindbergh_-_Charles_Lindbergh_au_Bourget_en_tenue_d%27aviateur_-_btv1b90400524.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2891,
+        "width": 7000,
+        "height": 5270,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Raid_Lindbergh_-_Charles_Lindbergh_au_Bourget_en_tenue_d%27aviateur_-_btv1b90400524.jpg/1920px-Raid_Lindbergh_-_Charles_Lindbergh_au_Bourget_en_tenue_d%27aviateur_-_btv1b90400524.jpg"
         ],
@@ -1730,8 +1872,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Raid_Lindbergh_-_l%27avion_de_Charles_Lindbergh_le_%22Spirit_of_Saint-Louis%22_est_sortie_d%27un_hangar_de_l%27a%C3%A9roport_du_Bourget_ou_il_%C3%A9tait_entrepos%C3%A9_-_btv1b9040132q.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Raid_Lindbergh_-_l%27avion_de_Charles_Lindbergh_le_%22Spirit_of_Saint-Louis%22_est_sortie_d%27un_hangar_de_l%27a%C3%A9roport_du_Bourget_ou_il_%C3%A9tait_entrepos%C3%A9_-_btv1b9040132q.jpg/1920px-Raid_Lindbergh_-_l%27avion_de_Charles_Lindbergh_le_%22Spirit_of_Saint-Louis%22_est_sortie_d%27un_hangar_de_l%27a%C3%A9roport_du_Bourget_ou_il_%C3%A9tait_entrepos%C3%A9_-_btv1b9040132q.jpg"
         ],
@@ -1754,8 +1896,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Raid_Lindbergh_-_la_foule_attendant_-_btv1b9040081v.jpg/3840px-Raid_Lindbergh_-_la_foule_attendant_-_btv1b9040081v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2891,
+        "width": 7000,
+        "height": 5270,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Raid_Lindbergh_-_la_foule_attendant_-_btv1b9040081v.jpg/1920px-Raid_Lindbergh_-_la_foule_attendant_-_btv1b9040081v.jpg"
         ],
@@ -1778,8 +1920,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Raid_Lindbergh_-_prise_d%27armes_%C3%A0_l%27a%C3%A9roport_du_Bourget_%28Charles_Lindbergh_saluant_le_drapeau%29_-_btv1b9040054z.jpg/3840px-Raid_Lindbergh_-_prise_d%27armes_%C3%A0_l%27a%C3%A9roport_du_Bourget_%28Charles_Lindbergh_saluant_le_drapeau%29_-_btv1b9040054z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Raid_Lindbergh_-_prise_d%27armes_%C3%A0_l%27a%C3%A9roport_du_Bourget_%28Charles_Lindbergh_saluant_le_drapeau%29_-_btv1b9040054z.jpg/1920px-Raid_Lindbergh_-_prise_d%27armes_%C3%A0_l%27a%C3%A9roport_du_Bourget_%28Charles_Lindbergh_saluant_le_drapeau%29_-_btv1b9040054z.jpg"
         ],
@@ -1802,8 +1944,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Raid_Lindbergh_-_accompagant_la_visite_de_Charles_Lindbergh%2C_le_pr%C3%A9sident_de_la_R%C3%A9publique_fran%C3%A7aise_M.Gaston_Doumergue_et_le_mar%C3%A9chal_Lyautey_sur_une_terrasse_de_l%27a%C3%A9roport_du_Bourget_-_btv1b9040085h.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2889,
+        "width": 7000,
+        "height": 5267,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Raid_Lindbergh_-_accompagant_la_visite_de_Charles_Lindbergh%2C_le_pr%C3%A9sident_de_la_R%C3%A9publique_fran%C3%A7aise_M.Gaston_Doumergue_et_le_mar%C3%A9chal_Lyautey_sur_une_terrasse_de_l%27a%C3%A9roport_du_Bourget_-_btv1b9040085h.jpg/1920px-Raid_Lindbergh_-_accompagant_la_visite_de_Charles_Lindbergh%2C_le_pr%C3%A9sident_de_la_R%C3%A9publique_fran%C3%A7aise_M.Gaston_Doumergue_et_le_mar%C3%A9chal_Lyautey_sur_une_terrasse_de_l%27a%C3%A9roport_du_Bourget_-_btv1b9040085h.jpg"
         ],
@@ -1826,8 +1968,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Raid_Lindbergh%2C_arriv%C3%A9e_au_Bourget_-_btv1b90400754.jpg/3840px-Raid_Lindbergh%2C_arriv%C3%A9e_au_Bourget_-_btv1b90400754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2882,
+        "width": 5550,
+        "height": 4165,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Raid_Lindbergh%2C_arriv%C3%A9e_au_Bourget_-_btv1b90400754.jpg/1920px-Raid_Lindbergh%2C_arriv%C3%A9e_au_Bourget_-_btv1b90400754.jpg"
         ],
@@ -1838,7 +1980,7 @@
         "colorize": false,
         "picked": true,
         "score": 1.0,
-        "match": "the Spirit of St. Louis landed"
+        "match": "At twenty two minutes past ten"
       },
       {
         "source": "commons",
@@ -1850,8 +1992,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b90400828.jpg/3840px-Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b90400828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b90400828.jpg/1920px-Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28visite_%C3%A0_l%27a%C3%A9roport_du%29_Bourget_-_btv1b90400828.jpg"
         ],
@@ -1874,8 +2016,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b532415293.jpg/3840px-Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b532415293.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b532415293.jpg/1920px-Le_Bourget_avant_l%27arriv%C3%A9e_de_Lindbergh_%28la_foule%29_1927_-_btv1b532415293.jpg"
         ],
@@ -1898,8 +2040,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Raid_Lindbergh_-_dans_un_hangar_de_l%27a%C3%A9roport_du_Bourget%2C_Mr_Gaston_Doumergue_et_%C3%A0_sa_droite%2C_le_mar%C3%A9hal_Lyautey%2C_devant_l%27avion_de_Charles_Lindbergh_le_%22Spirit_of_Saint-Louis%22_-_btv1b9040128t.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Raid_Lindbergh_-_dans_un_hangar_de_l%27a%C3%A9roport_du_Bourget%2C_Mr_Gaston_Doumergue_et_%C3%A0_sa_droite%2C_le_mar%C3%A9hal_Lyautey%2C_devant_l%27avion_de_Charles_Lindbergh_le_%22Spirit_of_Saint-Louis%22_-_btv1b9040128t.jpg/1920px-Raid_Lindbergh_-_dans_un_hangar_de_l%27a%C3%A9roport_du_Bourget%2C_Mr_Gaston_Doumergue_et_%C3%A0_sa_droite%2C_le_mar%C3%A9hal_Lyautey%2C_devant_l%27avion_de_Charles_Lindbergh_le_%22Spirit_of_Saint-Louis%22_-_btv1b9040128t.jpg"
         ],
@@ -1922,8 +2064,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28et_Myron_Timothy_Herrick%2C_ambassadeur_des_%C3%89tats-Unis_en_France%29%2C_sur_le_perron_de_l%27H%C3%B4tel_de_Ville_%28Paris%29_-_btv1b90400665.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28et_Myron_Timothy_Herrick%2C_ambassadeur_des_%C3%89tats-Unis_en_France%29%2C_sur_le_perron_de_l%27H%C3%B4tel_de_Ville_%28Paris%29_-_btv1b90400665.jpg/1920px-Raid_Lindbergh_-_%28Charles%29_Lindbergh_%28et_Myron_Timothy_Herrick%2C_ambassadeur_des_%C3%89tats-Unis_en_France%29%2C_sur_le_perron_de_l%27H%C3%B4tel_de_Ville_%28Paris%29_-_btv1b90400665.jpg"
         ],
@@ -1946,8 +2088,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1927%2C_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_d%C3%A9chir%C3%A9_-_btv1b53241564h.jpg/3840px-1927%2C_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_d%C3%A9chir%C3%A9_-_btv1b53241564h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/1927%2C_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_d%C3%A9chir%C3%A9_-_btv1b53241564h.jpg/1920px-1927%2C_l%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_d%C3%A9chir%C3%A9_-_btv1b53241564h.jpg"
         ],
@@ -1970,8 +2112,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_apr%C3%A8s_son_arriv%C3%A9e_au_Bourget%2C_1927_-_btv1b532415454.jpg/3840px-L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_apr%C3%A8s_son_arriv%C3%A9e_au_Bourget%2C_1927_-_btv1b532415454.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2944,
+        "width": 6051,
+        "height": 4639,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_apr%C3%A8s_son_arriv%C3%A9e_au_Bourget%2C_1927_-_btv1b532415454.jpg/1920px-L%27avion_de_Lindbergh_%28le_Spirit_of_Saint-Louis%29_apr%C3%A8s_son_arriv%C3%A9e_au_Bourget%2C_1927_-_btv1b532415454.jpg"
         ],
@@ -1994,8 +2136,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Raid_Lindbergh_-_Charles_Lindbergh_et_Myron_Timothy_Herrick%2C_ambassadeur_des_%C3%89tats-Unis_en_France%2C_sur_le_perron_de_l%27ambassade_-_btv1b9040077z.jpg/3840px-Raid_Lindbergh_-_Charles_Lindbergh_et_Myron_Timothy_Herrick%2C_ambassadeur_des_%C3%89tats-Unis_en_France%2C_sur_le_perron_de_l%27ambassade_-_btv1b9040077z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Raid_Lindbergh_-_Charles_Lindbergh_et_Myron_Timothy_Herrick%2C_ambassadeur_des_%C3%89tats-Unis_en_France%2C_sur_le_perron_de_l%27ambassade_-_btv1b9040077z.jpg/1920px-Raid_Lindbergh_-_Charles_Lindbergh_et_Myron_Timothy_Herrick%2C_ambassadeur_des_%C3%89tats-Unis_en_France%2C_sur_le_perron_de_l%27ambassade_-_btv1b9040077z.jpg"
         ],
@@ -2018,8 +2160,8 @@
         "download_url": "file:///opt/kids_channel/history_channel/loc_exchange/inbox/other/texas-houston-post-dispatch-1927-05-22-p1-us-envoy-in-charge-of-airman-column.jpg",
         "license": "Public domain (published 1927)",
         "credit": "Houston Post-Dispatch, The Portal to Texas History (UNT Libraries / Texas State Library and Archives Commission)",
-        "width": 700,
-        "height": 900,
+        "width": null,
+        "height": null,
         "crop": [
           0.66,
           0,
@@ -2045,8 +2187,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Raid_Lindbergh_-_vue_a%C3%A9rienne_de_Paris_depuis_un_avion_pilot%C3%A9_par_Charles_Lindbergh_-_btv1b90401067.jpg/3840px-Raid_Lindbergh_-_vue_a%C3%A9rienne_de_Paris_depuis_un_avion_pilot%C3%A9_par_Charles_Lindbergh_-_btv1b90401067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2893,
+        "width": 7000,
+        "height": 5273,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Raid_Lindbergh_-_vue_a%C3%A9rienne_de_Paris_depuis_un_avion_pilot%C3%A9_par_Charles_Lindbergh_-_btv1b90401067.jpg/1920px-Raid_Lindbergh_-_vue_a%C3%A9rienne_de_Paris_depuis_un_avion_pilot%C3%A9_par_Charles_Lindbergh_-_btv1b90401067.jpg"
         ],
@@ -2069,8 +2211,8 @@
         "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Raid_Lindbergh_-_%28Charles%29_Lindbergh_sur_le_perron_de_l%27ambassade_%28des_%C3%89tats-Unis%29_-_btv1b9040058m.jpg/3840px-Raid_Lindbergh_-_%28Charles%29_Lindbergh_sur_le_perron_de_l%27ambassade_%28des_%C3%89tats-Unis%29_-_btv1b9040058m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "license": "Public domain",
         "credit": "Agence de presse Meurisse. Agence photographique (commanditaire), Bibliothèque nationale de France",
-        "width": 3840,
-        "height": 2892,
+        "width": 7000,
+        "height": 5272,
         "download_fallbacks": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Raid_Lindbergh_-_%28Charles%29_Lindbergh_sur_le_perron_de_l%27ambassade_%28des_%C3%89tats-Unis%29_-_btv1b9040058m.jpg/1920px-Raid_Lindbergh_-_%28Charles%29_Lindbergh_sur_le_perron_de_l%27ambassade_%28des_%C3%89tats-Unis%29_-_btv1b9040058m.jpg"
         ],
@@ -3116,13 +3258,13 @@
   "sig": {
     "cold-open": "38160b00a4bb",
     "prize": "37514ec9b89c",
-    "rivals": "a4320d40ab07",
-    "airmail": "4709437ca33b",
-    "plane": "310d1387d123",
-    "takeoff": "fd9bd6cd3d90",
-    "ocean": "91f418b1c0a7",
+    "rivals": "37b34e9637e5",
+    "airmail": "1c393f11797c",
+    "plane": "d7ae17b5a566",
+    "takeoff": "9d050722e16e",
+    "ocean": "a6d9c2b4696f",
     "ireland": "4f6427a31f2f",
-    "paris": "eb8ad79ad697",
+    "paris": "9007ca3ddc20",
     "fame": "61ee663e5973",
     "others": "abd1d0151c05",
     "boom": "a2b5bed60131",
