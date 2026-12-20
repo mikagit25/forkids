@@ -195,12 +195,7 @@ scenes:
     match: On the tenth of May
 - id: takeoff
   chapter: V. Roosevelt Field
-  narration: Then he waited for the weather. On the night of the nineteenth of May, with the weather over the Atlantic beginning
-    to clear, he hardly slept. It rained in the early morning of Friday the twentieth, as the Spirit of St. Louis was wheeled
-    out onto the muddy runway at Roosevelt Field. With its full load it weighed two and a half tons, a thousand pounds more
-    than it had ever lifted. Men pushed at the wing struts to help it move. At seven fifty two it rolled down the field, slowly
-    gathering speed through the mud. It cleared the telephone wires at the end of the field by about twenty feet. A crowd
-    of perhaps a thousand people watched it go.
+  narration: "Then he waited for the weather. For a week the American teams sat at the airfields of Long Island, waiting for the fog over the Atlantic to lift. The Columbia was ready, but it was held on the ground by a court order, because its owner, Charles Levine, had quarrelled with his navigator, Lloyd Bertaud, who sued to stop the flight. Byrd's America was still being tested, and Byrd let the young airmail pilot use the long runway he had prepared at Roosevelt Field. On the night of the nineteenth of May, with the weather over the Atlantic beginning to clear, he hardly slept. It rained in the early morning of Friday the twentieth, as the Spirit of St. Louis was wheeled out onto the muddy runway at Roosevelt Field. With its full load it weighed two and a half tons, a thousand pounds more than it had ever lifted. Men pushed at the wing struts to help it move. At seven fifty two it rolled down the field, slowly gathering speed through the mud. It cleared the telephone wires at the end of the field by about twenty feet. A crowd of perhaps a thousand people watched it go. He carried five sandwiches and two canteens of water. When someone asked whether that was enough, he is said to have answered that if he got to Paris he would not need any more, and if he did not get to Paris he would not need any more either."
   candidates:
   - Lindbergh takeoff Roosevelt Field
   - Roosevelt Field May 1927
@@ -225,14 +220,7 @@ scenes:
     match: It cleared the telephone wires
 - id: ocean
   chapter: VI. Night over the Atlantic
-  narration: He flew up the coast of New England, over Nova Scotia and Newfoundland. At a quarter past seven that evening
-    the people of St. John's saw him pass low over the hills and head out to sea. Then came the night. Fog covered the ocean,
-    and he climbed to ten thousand feet to stay above it. He flew into a towering storm cloud, put his hand out of the window
-    and felt the sting of ice. Ice was forming on the wings, and he turned back into clear air and found a way around. By
-    midnight he was halfway to Paris. The worst enemy was sleep. He had been awake for more than a day before he took off.
-    His eyes kept closing. He came down to ten feet above the waves to keep his mind clear. Before dawn on the second day,
-    he began to hallucinate, and kept falling asleep for seconds at a time. The plane itself, which was deliberately unstable,
-    kept twisting and dipping, and every time it did, it woke him.
+  narration: "He flew up the coast of New England, over Nova Scotia and Newfoundland. At a quarter past seven that evening the people of St. John's saw him pass low over the hills and head out to sea. He navigated by dead reckoning, with an earth inductor compass, a clock and his charts. He had left the sextant behind. Then came the night. Fog covered the ocean, and he climbed to ten thousand feet to stay above it. He flew into a towering storm cloud, put his hand out of the window and felt the sting of ice. Ice was forming on the wings, and he turned back into clear air and found a way around. By midnight he was halfway to Paris. The worst enemy was sleep. He had been awake for more than a day before he took off. His eyes kept closing. He came down to ten feet above the waves to keep his mind clear. Before dawn on the second day, he began to hallucinate, and kept falling asleep for seconds at a time. The plane itself, which was deliberately unstable, kept twisting and dipping, and every time it did, it woke him."
   candidates:
   - Newfoundland 1927 St. Johns
   - Atlantic Ocean clouds aerial 1920s
@@ -417,18 +405,13 @@ scenes:
     match: the youngest ever until 2019.
 - id: others
   chapter: X. The Others
-  narration: For the other teams, the prize was gone, but the race went on. Two weeks later, on the fourth of June, Clarence
-    Chamberlin took off in the Columbia with its owner, Charles Levine, as his passenger. They meant to fly to Berlin. After
-    forty two hours they ran out of fuel and came down in a field at Eisleben in Germany, sixty miles short. At the end of
-    June, Richard Byrd and his crew set out for Paris in the America. After forty hours, much of it in fog, they could not
-    find Le Bourget, turned back to the coast, and landed in the sea at Ver sur Mer in Normandy. That spring and summer, about
-    forty pilots tried long flights over the ocean. Twenty one of them died. In August, seven people were lost in an air race
-    from California to Hawaii. None of the others became famous the way Lindbergh did.
+  narration: "For the other teams, the prize was gone, but the race went on. Two weeks later, on the fourth of June, Clarence Chamberlin took off in the Columbia with its owner, Charles Levine, as his passenger. They meant to fly to Berlin. After forty two hours they ran out of fuel and came down in a field at Eisleben in Germany, sixty miles short. At the end of June, Richard Byrd and his crew set out for Paris in the America. After forty hours, much of it in fog, they could not find Le Bourget, turned back to the coast, and landed in the sea at Ver sur Mer in Normandy. That spring and summer, about forty pilots tried long flights over the ocean. Twenty one of them died. At the end of June two Army lieutenants, Lester Maitland and Albert Hegenberger, made the first non stop flight from California to Hawaii. In August, seven people were lost in an air race from California to Hawaii. None of the others became famous the way Lindbergh did."
   candidates:
   - Clarence Chamberlin Columbia Germany 1927
   - Byrd America Ver-sur-Mer 1927
   - Dole Air Race 1927
   images:
+  - {file: "curid:67534827", match: "At the end of June two Army lieutenants"}
   - file: curid:161952560
     match: For the other teams, the prize was gone
   - file: curid:160615471
@@ -505,7 +488,9 @@ scenes:
 - id: closing
   narration: If you enjoyed this flight through the archives, subscribe to Archive Tales.
   candidates: []
-  images: []
+  images:
+  - {file: "curid:146373535"}
+  - {file: "curid:61319786"}
 summary: On the night of 21 May 1927, a 25-year-old airmail pilot landed at Le Bourget after thirty three and a half hours
   alone over the Atlantic, and 150,000 people broke through the fences to reach him. The Orteig Prize, the rivals who crashed
   or vanished, the plane built in sixty days, the night of fog, ice and sleep over the ocean, the fishing boats off Ireland,
