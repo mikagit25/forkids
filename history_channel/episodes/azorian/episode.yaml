@@ -184,6 +184,7 @@ scenes:
     match: a missile, code machines
   - file: curid:139493402
     match: grab the submarine and pull it up
+  - {file: "curid:201998655", match: "the Deputy Secretary of Defense, David Packard"}
   cards:
   - big: ~10%
     text: the program's own first estimate of the chance of success
@@ -866,6 +867,7 @@ scenes:
     title: CIA, The Story of the Hughes Glomar Explorer, p. 32 — redacted page
     date: Studies in Intelligence, fall 1985; released 2010
   - file: curid:9796653
+  - {file: "curid:149972693", match: "the claw failed during the lift"}
 - id: burial
   chapter: XII. Six Sailors
   date: September 1974
@@ -883,7 +885,8 @@ scenes:
     rights: Public domain (US Government work, 17 USC 105); CIA FOIA Reading Room release
     title: CIA, The Story of the Hughes Glomar Explorer, p. 48
     date: Studies in Intelligence, fall 1985; released 2010
-  - {file: "curid:1473899", match: "In October 1992, after the end"}
+  - {file: "curid:82622355", match: "In October 1992, after the end"}
+  - {file: "curid:192502311"}
   - {file: "curid:178509881"}
   - {file: "curid:601856"}
   cards:
