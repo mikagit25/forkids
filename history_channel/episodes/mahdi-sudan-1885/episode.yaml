@@ -57,9 +57,15 @@ scenes:
     the Mahdi, the guided one, sent by God at the end of time. This month a famous film brings the word Mahdi to cinemas
     around the world. This is the real story behind it.
   images:
+  - {file: "curid:101140218"}
+  - {file: "curid:92869676"}
   - {file: "curid:203479463"}
   - {file: "curid:85552469"}
-  - {file: "curid:93240913"}
+  - {file: "curid:114614481"}
+  - {file: "curid:122593044"}
+  - {file: "curid:36318393", match: "At the governor's palace"}
+  - {file: "curid:138438684", match: "Two days later, two"}
+  - {file: "curid:51159398", match: "The man who had taken Khartoum"}
   candidates:
   - Khartoum 1885 engraving
   - death of General Gordon
@@ -73,10 +79,16 @@ scenes:
     His followers called themselves the Ansar, the helpers, the name of the first supporters of the Prophet Muhammad. The
     British would call them dervishes.
   images:
-  - {file: "curid:51159398"}
   - {file: "curid:51159310"}
   - {file: "curid:47906765"}
   - {file: "curid:175114749"}
+  - {file: "curid:85412256"}
+  - {file: "curid:37043477"}
+  - {file: "curid:8305452"}
+  cards:
+  - big: June 1881
+    text: Muhammad Ahmad tells his followers he is the Mahdi
+    match: In June 1881 Muhammad Ahmad
   candidates:
   - Muhammad Ahmad Mahdi portrait
   - Aba Island White Nile
@@ -91,11 +103,27 @@ scenes:
     revolt spread from village to village. In January 1883 the Ansar took El Obeid, the largest town in the west.
   images:
   - {file: "curid:139516492"}
-  - {file: "curid:395836"}
   - {file: "curid:37043471"}
   - {file: "curid:203479465"}
-  - {file: "curid:92662434"}
-  - {file: "curid:173589578"}
+  - {file: "curid:93240900"}
+  - {file: "curid:93240904"}
+  - {file: "curid:37043472"}
+  - {file: "curid:37043455"}
+  - {file: "curid:37043479"}
+  - {file: "curid:43138300"}
+  - {file: "curid:68194227"}
+  maps:
+  - match: He moved south west into the hills of Kordofan
+    sentences: 2
+    style: spread
+    title: The Mahdi's revolt, 1881-1883
+    region: [26, 9, 38, 22]
+    points:
+    - [32.5, 13.35, "Aba Island, 1881"]
+    - [30.8, 11.2, "Jebel Qadir"]
+    - [30.22, 13.18, "El Obeid, Jan 1883"]
+    - [32.53, 15.6, "Khartoum"]
+    - [30.48, 19.17, "Dongola"]
   candidates:
   - Sudan 1884 rebellion map
   - The Graphic 1884 Soudan
@@ -111,6 +139,14 @@ scenes:
   images:
   - {file: "curid:42169342"}
   - {file: "curid:42592096"}
+  - {file: "curid:32979992"}
+  - {file: "curid:5601234"}
+  - {file: "curid:54855327"}
+  - {file: "curid:116893689"}
+  cards:
+  - big: Nov 1883
+    text: Hicks Pasha's army of about 8,000 destroyed at Shaykan
+    match: At the beginning of November
   candidates:
   - Hicks Pasha 1883
   - battle of El Obeid 1883 engraving
@@ -126,9 +162,14 @@ scenes:
   images:
   - {file: "curid:10498988"}
   - {file: "curid:70053831"}
-  - {file: "curid:154595849"}
   - {file: "curid:160955905"}
-  - {file: "curid:36318393"}
+  - {file: "curid:162347806"}
+  - {file: "curid:114423945", match: "the government of William Gladstone decided"}
+  - {file: "curid:88976192"}
+  cards:
+  - big: 18 Feb 1884
+    text: Gordon arrives in Khartoum
+    match: He left London
   candidates:
   - General Gordon portrait
   - Vanity Fair Gordon 1881
@@ -142,9 +183,13 @@ scenes:
     the desert by runners, hidden in the soles of sandals or rolled into tiny tubes.
   images:
   - {file: "curid:10320149"}
-  - {file: "curid:101140218"}
   - {file: "curid:101140319"}
   - {file: "curid:16819228"}
+  - {file: "curid:93240906"}
+  - {file: "curid:66069630"}
+  - {file: "curid:114614484"}
+  - {file: "curid:114614477"}
+  - {file: "curid:114614478"}
   candidates:
   - Khartoum 1880s view
   - governor's palace Khartoum
@@ -157,12 +202,12 @@ scenes:
     Abbas ran aground on the way, and Stewart and the men with him were killed. In October the Mahdi himself arrived
     outside Khartoum with his main army. Food began to run out. People ate donkeys, dogs, and the gum of acacia trees.
   images:
-  - {file: "curid:92869676"}
   - {file: "curid:93240907"}
   - {file: "curid:170924051"}
   - {file: "curid:43965063"}
   - {file: "curid:43965069"}
   - {file: "curid:92723548"}
+  - {file: "curid:69973144"}
   candidates:
   - siege of Khartoum 1884 banknote
   - Gordon siege medal
@@ -180,9 +225,25 @@ scenes:
   - {file: "curid:85412265"}
   - {file: "curid:85412270"}
   - {file: "curid:84897999"}
-  - {file: "curid:138438684"}
   - {file: "curid:114816885"}
   - {file: "curid:93240905"}
+  - {file: "curid:92128000"}
+  - {file: "curid:85412266"}
+  - {file: "curid:43840540"}
+  - {file: "curid:85412272"}
+  - {file: "curid:85412274"}
+  maps:
+  - match: In December, to save time, a desert column
+    sentences: 2
+    style: route
+    title: The relief expedition, 1884-1885
+    region: [29, 14, 36, 23]
+    points:
+    - [31.35, 21.8, "Wadi Halfa"]
+    - [31.6, 18.12, "Korti"]
+    - [32.9, 17.1, "Abu Klea, 17 Jan 1885"]
+    - [33.37, 16.69, "Gubat"]
+    - [32.53, 15.6, "Khartoum"]
   candidates:
   - Gordon relief expedition 1885
   - battle of Abu Klea
@@ -198,7 +259,16 @@ scenes:
     back under fire. In Britain the newspapers printed two words. Too late.
   images:
   - {file: "curid:36665317"}
-  - {file: "curid:43535587"}
+  - {file: "curid:85441432", match: "The most famous version, painted many times"}
+  - {file: "curid:93240913", match: "Before dawn on the twenty sixth"}
+  - {file: "curid:85412276", match: "On the twenty eighth"}
+  cards:
+  - big: 26 Jan 1885
+    text: Khartoum falls before dawn; Gordon is killed
+    match: Before dawn on the twenty sixth
+  - big: 2 days
+    text: Wilson's steamers arrive on 28 January, too late
+    match: On the twenty eighth
   candidates:
   - General Gordon's last stand
   - fall of Khartoum 1885
@@ -215,10 +285,13 @@ scenes:
     Many of them wanted Khartoum back.
   images:
   - {file: "curid:11442044"}
-  - {file: "curid:43535528"}
   - {file: "curid:61131075", match: "schools collected money in Gordon's name"}
-  - {file: "curid:85441432", match: "In 1893 the painter George William Joy"}
   - {file: "curid:51158121"}
+  - {file: "curid:18262814", match: "Queen Victoria wrote to Gordon"}
+  - {file: "curid:225250", match: "Gladstone, whose admirers"}
+  - {file: "curid:17935479", match: "In Britain, Gordon became a martyr"}
+  - {file: "curid:148763669", match: "Churches held memorial services"}
+  - {file: "curid:154595849"}
   candidates:
   - General Gordon's last stand Joy 1893
   - Gladstone 1885 cartoon
@@ -237,6 +310,16 @@ scenes:
   - {file: "curid:116893695"}
   - {file: "curid:37043470"}
   - {file: "curid:37043473"}
+  - {file: "curid:37043454"}
+  - {file: "curid:43140605"}
+  - {file: "curid:93240946"}
+  - {file: "curid:37043458"}
+  - {file: "curid:37043459"}
+  - {file: "curid:93240912"}
+  cards:
+  - big: 22 Jun 1885
+    text: the Mahdi dies in Omdurman, five months after Khartoum
+    match: On the twenty second of June 1885
   candidates:
   - Khalifa Abdallahi
   - Slatin Pasha
@@ -252,6 +335,12 @@ scenes:
   images:
   - {file: "curid:42167630"}
   - {file: "curid:42168630"}
+  - {file: "curid:37043466"}
+  - {file: "curid:37043456"}
+  - {file: "curid:37043457"}
+  - {file: "curid:93240953"}
+  - {file: "curid:93240939"}
+  - {file: "curid:93240922"}
   candidates:
   - Omdurman Mahdi tomb 1890s
   - Sudan famine 1889
@@ -269,8 +358,19 @@ scenes:
   - {file: "curid:175386527"}
   - {file: "curid:92715513"}
   - {file: "curid:11347703"}
-  - {file: "curid:24261822"}
-  - {file: "curid:62455373"}
+  - {file: "curid:16228652"}
+  - {file: "curid:24261967"}
+  - {file: "curid:16228706"}
+  - {file: "curid:27953613"}
+  - {file: "curid:16228709"}
+  - {file: "curid:15839721"}
+  cards:
+  - big: 2 Sep 1898
+    text: Battle of Omdurman
+    match: On the second of
+  - big: ~10,000
+    text: of the Khalifa's men killed; Kitchener's army lost fewer than 50
+    match: In a few hours
   candidates:
   - battle of Omdurman 1898
   - Kitchener 1898
@@ -286,13 +386,29 @@ scenes:
     man leads them to war? In the Sudan, it was not a story. It was eighteen years of real lives.
   images:
   - {file: "curid:37043453"}
+  - {file: "curid:69414164"}
+  - {file: "curid:4842492"}
+  - {file: "curid:47867045"}
+  - {file: "curid:16228566"}
+  - {file: "curid:93240957"}
+  cards:
+  - big: 1 Jan 1956
+    text: Sudan becomes independent
+    match: The Sudan was then ruled jointly
+  - big: '1965'
+    text: Frank Herbert publishes Dune
+    match: In 1965 an American writer
   candidates:
   - Mahdi tomb Omdurman
   - Sudan independence 1956
 - id: closing
   narration: Next in this series, Lawrence of Arabia and the real desert revolt. If you enjoyed this film, subscribe to
     Archive Tales.
+  images:
+  - {file: "curid:395836"}
+  - {file: "curid:62455373"}
   candidates: []
+content_warning: true
 summary: Before Frank Herbert gave the word Mahdi to the desert people of Dune, it belonged to a real man. In 1881 Muhammad
   Ahmad, a holy man from a family of Nile boatbuilders, declared himself the Mahdi and raised the Sudan against Egyptian
   rule. Hicks Pasha's army vanished in the desert, General Gordon was sent to evacuate Khartoum and stayed, and the relief
