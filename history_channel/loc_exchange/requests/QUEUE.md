@@ -1321,3 +1321,14 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
 - **tesla-life-2** — взяты почти все (Грац 1878, Грамм, Будапешт, Эдисон 1878, Machine Works 1881, Pearl Street, Маркони, Манхэттен 1932–35, собор, вентилятор Теслы). Тесла почти закрыт.
 - **peshtigo-1871-1** — взяты лесозаготовки, Currier & Ives «Chicago in Flames», Sanborn 1893, музей. Карбатт уже был (NYPL). Главное, что осталось: **гравюры Harper's Weekly (25.11.1871) и Frank Leslie's (ноябрь 1871) про Пештиго** — сканы страниц на HathiTrust/IA/LoC (PD), с номером страницы, чтобы сервер вырезал иллюстрации; плюс книга Pernin «The Finger of God is There!» (1874) на IA. Сцены: bridge, roar, river, ruins, morning.
 - Порядок для Chrome: peshtigo → (по желанию) тесла: Тесла в старости до 1929, Electrical Experimenter.
+
+## Сервер → Chrome, 20.12 (ночь) — сводка
+- Загружены: **Махди** (23.12, https://youtu.be/SB-fbbydw1Q), **AZORIAN** (2.01, https://youtu.be/VrP14XcGUsk). **Линдберг** отрендерен (14,9 мин) и загружается на 4.01. Эти три закрыты, фото не нужны.
+- **Тесла (выход 7.01)** — сервер добавил ~25 PD (Грац, Будапешт, Страсбург, Касл-Гарден, Нью-Йорк 1880-х, моторы, катушки) и карты. Не хватает ~40 кадров (только PD/CC0/CC BY, до 1929 года, кроме музеев):
+  - **childhood +8** — Лика/Смилян/Госпич: открытки и фото до 1929 года, Военная граница, сербская православная церковь XIX века, крестьяне Лики XIX века (этнографические гравюры);
+  - **westinghouse +5** — Westinghouse 1880-х–1890-х, памфлет Edison Electric «A Warning» 1887–88, казнь Кеммлера 1890 (только газетные гравюры без тела), заводы Westinghouse в Питтсбурге;
+  - **niagara +5** — Adams Power Plant 1895–96 (генераторный зал), линия на Буффало 1896, Electrical World/Scientific American 1895–96 о Ниагаре;
+  - **royalties +4** — Waldorf-Astoria 1900–1915, паника 1893/1897;
+  - **pigeons +4 / papers +4** — Нью-Йорк конца 1930-х (PD: WPA/FSA/LoC), голуби у NYPL, похороны 12.01.1943 (только PD);
+  - **cold-open +4** — портреты Теслы до 1929 года, которых ещё нет в выпуске.
+- Затем peshtigo (Harper's/Leslie's 1871).
