@@ -1,0 +1,101 @@
+episode: azorian
+source: wikimedia-commons
+collected: 2026-12-20
+note: "Deduped against existing azorian picks. Not found as PD/CC BY on Commons: Glomar at sea 1973-76 photos beyond what repo has, moon pool photo, HMB-1 photo, Gates in Moscow Oct 1992, K-129 memorial."
+items:
+  - gap: blackout
+    file: "File:Project Azorian Released Files 01-04-2010 Page 21.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Project_Azorian_Released_Files_01-04-2010_Page_21.jpg"
+    size: 2309x1793
+    date: "CIA release 2010"
+    license: "Public domain"
+    note: "page from declassified CIA files — check content (likely ship photo/diagram)"
+  - gap: blackout
+    file: "File:3-D interactive rendering of Project AZORIAN operation (52456690589).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:3-D_interactive_rendering_of_Project_AZORIAN_operation_(52456690589).jpg"
+    size: 3598x2400
+    date: "CIA 2022"
+    license: "Public domain"
+    note: "CIA rendering: Glomar + capture vehicle under ship — good for moon pool/onsite"
+  - gap: blackout
+    file: "File:The Debrief Behind the Artifact - GLOMAR.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Debrief_Behind_the_Artifact_-_GLOMAR.jpg"
+    size: 2048x1129
+    date: "CIA 2021"
+    license: "Public domain"
+    note: "CIA 'Behind the Artifact' graphic"
+  - gap: blackout
+    file: "File:Sherman Wetmore poses next to a collection of Project AZORIAN artifacts on display.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Sherman_Wetmore_poses_next_to_a_collection_of_Project_AZORIAN_artifacts_on_display.jpg"
+    size: 800x981
+    date: "CIA 2022"
+    license: "Public domain"
+    note: "CIA Museum Azorian artifacts"
+  - gap: blackout
+    file: "File:Modified CIA Seal.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Modified_CIA_Seal.jpg"
+    size: 3377x2400
+    date: "CIA 2022"
+    license: "Public domain"
+    note: "check: Azorian commemorative seal?"
+  - gap: blackout
+    file: "File:Mothball Fleet - what's left of it (5197308411).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Mothball_Fleet_-_what's_left_of_it_(5197308411).jpg"
+    size: 2904x2092
+    date: "2010"
+    license: "CC BY 2.0"
+    note: "Suisun Bay reserve fleet; CC BY — attribution from Commons page; check Glomar visible"
+  - gap: idea
+    file: "File:David Packard circa 1962.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:David_Packard_circa_1962.jpg"
+    size: 2230x3995
+    date: "c.1962"
+    license: "Public domain"
+    note: "Packard portrait (no PD 1969 one found)"
+  - gap: idea
+    file: "File:David Packard 1958.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:David_Packard_1958.jpg"
+    size: 2629x3083
+    date: "1958"
+    license: "Public domain"
+  - gap: idea
+    file: "File:DCI Richard Helms Kudos early1970s (30768944602).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:DCI_Richard_Helms_Kudos_early1970s_(30768944602).jpg"
+    size: 1219x2117
+    date: "early 1970s"
+    license: "Public domain"
+    note: "Helms as DCI, CIA Flickr"
+  - gap: idea
+    file: "File:Meeting Oval Office President Johnson 1968.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Meeting_Oval_Office_President_Johnson_1968.jpg"
+    size: 2000x1346
+    date: "1968-10-31"
+    license: "Public domain"
+    note: "Helms in Oval Office meeting, 1968"
+  - gap: idea
+    file: "File:Image Submarine Golf II class.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Image_Submarine_Golf_II_class.jpg"
+    size: 3000x1694
+    date: ""
+    license: "Public domain"
+    note: "Golf II class submarine (US DoD)"
+  - gap: burial
+    file: "File:Gates DDCIA 1.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Gates_DDCIA_1.jpg"
+    size: 1000x1300
+    date: "1987"
+    license: "Public domain"
+    note: "Gates as Deputy DCI; no PD DCI 1991-93 portrait new on Commons"
+  - gap: burial
+    file: "File:Gates DDCIA 2.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Gates_DDCIA_2.jpg"
+    size: 1000x1300
+    date: "1987"
+    license: "Public domain"
+  - gap: burial
+    file: "File:President Ronald Reagan's remarks at the Swearing-in ceremony for William Webster as Director of the Central Intelligence Agency-CIA with William webster George bush Robert gates La - DPLA - 4f02bbc0a2f6206595f8db4d6e8f3e10.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan's_remarks_at_the_Swearing-in_ceremony_for_William_Webster_as_Director_of_the_Central_Intelligence_Agency-CIA_with_William_webster_George_bush_Robert_gates_La_-_DPLA_-_4f02bbc0a2f6206595f8db4d6e8f3e10.jpg"
+    size: 4000x2655
+    date: "1987-05-26"
+    license: "Public domain"
+    note: "Gates at CIA swearing-in"

@@ -1267,3 +1267,12 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
 - Снимки тел / морга / места преступления исключены намеренно. Два пункта помечены CHECK (Famous Crimes 1903, полицейский план Mitre Square) — проверить перед использованием.
 - leather-apron: новых PD-файлов на Commons нет (Punch-карикатуры частично закрывают). Investigation: портреты Abberline/Warren уже в репо, новых нет.
 - Дальше: azorian.
+
+## Chrome → сервер, 20.12.2026 вечер — azorian
+- (jack-the-ripper-gaps.yaml пришёл уже после закрытия выпуска — можно не использовать.)
+- `picks/chrome-2026-12-20/azorian-12.yaml` — 14 файлов Commons:
+  - blackout: CIA 3-D рендер операции AZORIAN (корабль + захват, вместо moon pool), CIA «Behind the Artifact — GLOMAR», артефакты AZORIAN в музее ЦРУ, стр. 21 рассекреченных файлов 2010, Suisun Bay (CC BY 2.0 — с атрибуцией).
+  - idea: Паккард (c.1962, 1958 — портрета 1969 в PD нет), Хелмс как DCI (нач. 1970-х) и в Овальном кабинете 1968, подлодка Golf II.
+  - burial: Гейтс 1987 (зам. DCI, 2 портрета) + церемония в ЦРУ 1987.
+- Не нашёл в PD/CC BY: Glomar в море (сверх того, что в репо), фото moon pool и HMB-1, Гейтс в Москве 10.1992, мемориал K-129.
+- Дальше Chrome: Тесла (tesla-life к 7.01).
