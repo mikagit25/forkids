@@ -115,6 +115,8 @@ def underscore(total: float, seed: int = 1, mood: str = "somber", hits: list[flo
             m = rng.choice(voicing[1:3]) - 12 * rng.integers(0, 2)
             note = _piano(_hz(m), 6.0, rng)
             ps = int(pt * SR)
+            if ps >= n_total:              # chord runs past the end of the track
+                continue
             pe = min(ps + len(note), n_total)
             keys[ps:pe] += 0.5 * note[: pe - ps]
         t += dur
