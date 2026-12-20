@@ -864,6 +864,10 @@ scenes:
     match: "to the Fordson works at Detroit"
   - file: curid:127257184
     title: "Criss-crossed conveyors at the River Rouge plant, 1927 (Charles Sheeler for the Ford Motor Company)"
+  - {file: "curid:31938458", match: "most of them built in the war"}
+  - {file: "curid:67883404", match: "from the government's surplus fleet"}
+  - {file: "curid:2538098", match: "It worked like a car factory in reverse"}
+  - {file: "curid:16080922", match: "had been part of the bridge to France"}
 - id: glozel
   chapter: VIII. An Alphabet in a Cow Field
   narration: 'In March 1924, near the hamlet of Glozel in central France, a seventeen year old farmer''s son, Emile Fradin, was ploughing with
@@ -902,12 +906,15 @@ scenes:
   - {file: "web:commons:amal-Nandrin-_de_Belgique-_au_mus-C3-A9e_de_Glozel_-1927-jpg", image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hamal-Nandrin%2C_de_Belgique%2C_au_mus%C3%A9e_de_Glozel_%281927%29.jpg", page_url: "https://commons.wikimedia.org/wiki/File:Hamal-Nandrin,_de_Belgique,_au_mus%C3%A9e_de_Glozel_(1927).jpg", rights: "Public domain - Agence de presse Meurisse", title: "The Belgian archaeologist Hamal-Nandrin in the little Glozel museum, 1927 (Agence Meurisse)", date: "circa 9 November 192", note: "Belgian archaeologist Hamal-Nandrin in the Glozel museum, 1927 (Meurisse); 4198x6070"}   # LoC via Chrome
   - file: curid:146556414
     title: "A cabinet full of the Glozel finds: urns, tablets and inscribed stones, 1927 (Spaarnestad)"
-  - file: curid:146556416
-    title: "Dr Morlet of Vichy examining an inscribed stone from Glozel, 1927 (Spaarnestad)"
   - file: curid:52079475
     title: "Finds from Glozel, plate II of Salomon Reinach's book on Glozel (1928)"
   - file: curid:52079479
     title: "Finds from Glozel, plate IV of Salomon Reinach's book on Glozel (1928)"
+  - {file: "curid:146556423"}
+  - {file: "curid:146556426"}
+  - {file: "curid:14655968", match: "In November 1927 an international commission"}
+  - {file: "curid:138613612"}
+  - {file: "curid:160598050", match: "Emile Fradin never admitted anything"}
 - id: metropolis
   chapter: IX. A City of a Hundred Years Hence
   narration: 'On the tenth of January 1927, a film opened at the Ufa-Palast am Zoo in Berlin. The Illustrated London News gave it two pages, a
@@ -947,6 +954,8 @@ scenes:
     - 0.48
     - 0.98
     - 0.97
+  - {file: "curid:146358605", match: "The workers, who are fodder"}
+  - {file: "curid:146351358", match: "An engineer, Rotwang, builds"}
   - file: web:ia:sim_illustrated-london-news_1927-01-15_170_4577-16t
     image: https://archive.org/download/sim_illustrated-london-news_1927-01-15_170_4577/page/n16.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-01-15_170_4577/page/n16/mode/1up
@@ -971,12 +980,12 @@ scenes:
     - 0.5
     - 0.98
     - 0.97
+  - {file: "curid:146322676", match: "The magazine showed how it was done"}
   - file: curid:143488535
     title: Brigitte Helm as Maria on the set of Metropolis, 1926 (Horst von Harbou)
-  - file: curid:143566395
-    title: Brigitte Helm in the robot costume, with Fritz Lang and the composer Gottfried Huppertz, 1926 (Horst von Harbou)
-  - file: curid:146285809
-    title: Set photograph from Metropolis, 1926 (Horst von Harbou)
+  - {file: "curid:143489040", match: "The director was Fritz Lang"}
+  - {file: "curid:94706700", match: "The critics admired the pictures"}
+  - {file: "curid:124738751", match: "Wells called it silly"}
   - file: curid:168897865
     title: Page from a 1927 British programme for Metropolis
 - id: science
@@ -1035,6 +1044,7 @@ scenes:
     date: '1927-03'
     crop: [0.03, 0.04, 0.97, 0.5]
     match: "television was on its way"
+  - {file: "curid:99791242", match: "In the lobby of the station hung the bell"}
 - id: ads
   chapter: XI. What Money Could Buy
   narration: 'And in the advertisements: a fountain pen guaranteed for a lifetime cost eight dollars seventy five, or one dollar for the Ingersoll
