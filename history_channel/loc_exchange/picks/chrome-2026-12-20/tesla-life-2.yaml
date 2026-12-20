@@ -1,0 +1,195 @@
+episode: tesla-life (+ later Tesla eps)
+source: wikimedia-commons
+collected: 2026-12-20
+note: "Deduped vs tesla-life manifest. NOT found in PD on Commons: Hotel New Yorker 1930s, Gospic 19th c., Graz Polytechnic 1870s building, Tesla photos 1930s (all 1930s Tesla photos are not PD/unclear), Liberty St lab, Batchelor portrait."
+items:
+  - gap: papers
+    file: "File:40th Street between Fifth and Sixth Avenues, Manhattan (NYPL b13668355-482659).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:40th_Street_between_Fifth_and_Sixth_Avenues,_Manhattan_(NYPL_b13668355-482659).jpg"
+    size: 1902x2338
+    date: "1935-12-05"
+    license: "Public domain"
+    note: "Berenice Abbott/NYPL; 40th St = Bryant Park edge, Tesla's pigeon walks"
+  - gap: papers
+    file: "File:Alfred Mainzer 31 (3A-H1289) - Public Library, 5th Avenue and 42nd Street, New York City back.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Alfred_Mainzer_31_(3A-H1289)_-_Public_Library,_5th_Avenue_and_42nd_Street,_New_York_City_back.jpg"
+    size: 6731x4300
+    date: "1930s"
+    license: "Public domain"
+    note: "check: 'back' side; look for 'front' file on Commons"
+  - gap: papers
+    file: "File:New York City, circa 1932.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:New_York_City,_circa_1932.jpg"
+    size: 5313x3536
+    date: "1932"
+    license: "Public domain"
+  - gap: papers
+    file: "File:New York City views. LOC ppmsca.05852.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:New_York_City_views._LOC_ppmsca.05852.jpg"
+    size: 5580x3988
+    date: "1933"
+    license: "Public domain"
+    note: "Manhattan 1933"
+  - gap: papers
+    file: "File:Manhattan Post Card Publishing Co. 124 (1016) - Cathedral St. John the Divine, New York City front.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Manhattan_Post_Card_Publishing_Co._124_(1016)_-_Cathedral_St._John_the_Divine,_New_York_City_front.jpg"
+    size: 6731x4292
+    date: "1930s"
+    license: "Public domain"
+    note: "funeral 12.01.1943 cathedral"
+  - gap: childhood
+    file: "File:Smilyan Church.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Smilyan_Church.jpg"
+    size: 2800x2128
+    date: ""
+    license: "Public domain"
+    note: "church where father served; check date"
+  - gap: graz
+    file: "File:Graz,-Lendplatz,-erste-Aufnahme-(1878).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Graz,-Lendplatz,-erste-Aufnahme-(1878).jpg"
+    size: 3780x2495
+    date: "1878"
+    license: "Public domain"
+    note: "Graz street, Tesla's student years 1875-78"
+  - gap: graz
+    file: "File:Andrássy (Sugár) út az Oktogonnál, a Városliget felé nézve. - Budapest, Fortepan 82281.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Andr%C3%A1ssy_(Sug%C3%A1r)_%C3%BAt_az_Oktogonn%C3%A1l,_a_V%C3%A1rosliget_fel%C3%A9_n%C3%A9zve._-_Budapest,_Fortepan_82281.jpg"
+    size: 5906x4730
+    date: "1900"
+    license: "Public domain"
+    note: "Budapest avenue toward City Park (Fortepan)"
+  - gap: graz
+    file: "File:T5- d437 - Fig. 364. — Machine dynamo-électrique Gramme, octogonale.png"
+    url: "https://commons.wikimedia.org/wiki/File:T5-_d437_-_Fig._364._%E2%80%94_Machine_dynamo-%C3%A9lectrique_Gramme,_octogonale.png"
+    size: 2025x1843
+    date: "1891"
+    license: "Public domain"
+    note: "Gramme dynamo"
+  - gap: graz
+    file: "File:T5- d449 - Fig. 382. — Machine Gramme à courants alternatifs.png"
+    url: "https://commons.wikimedia.org/wiki/File:T5-_d449_-_Fig._382._%E2%80%94_Machine_Gramme_%C3%A0_courants_alternatifs.png"
+    size: 2538x1729
+    date: "1891"
+    license: "Public domain"
+  - gap: graz
+    file: "File:The Science record; a compendium of scientific progress and discovery (1874) (14595564590).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Science_record%3B_a_compendium_of_scientific_progress_and_discovery_(1874)_(14595564590).jpg"
+    size: 2340x2220
+    date: "1874"
+    license: "No known restrictions"
+    note: "check: Gramme machine 1874"
+  - gap: edison
+    file: "File:Thomas Edison, 1878.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Thomas_Edison,_1878.jpg"
+    size: 1438x2167
+    date: "1878"
+    license: "Public domain"
+  - gap: edison
+    file: "File:Edison machine works goerck street new york 1881.png"
+    url: "https://commons.wikimedia.org/wiki/File:Edison_machine_works_goerck_street_new_york_1881.png"
+    size: 1229x1079
+    date: "1881"
+    license: "Public domain"
+    note: "where Tesla worked 1884"
+  - gap: edison
+    file: "File:Edision PowerPlant, Pearl Street NYC.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Edision_PowerPlant,_Pearl_Street_NYC.jpg"
+    size: 2560x1440
+    date: "c.1885"
+    license: "Public domain"
+  - gap: edison
+    file: "File:Laying electric lines under street Edison Pearl Street Utility June 21 1882 Harpers Weekly.png"
+    url: "https://commons.wikimedia.org/wiki/File:Laying_electric_lines_under_street_Edison_Pearl_Street_Utility_June_21_1882_Harpers_Weekly.png"
+    size: 1099x1700
+    date: "1882"
+    license: "Public domain"
+  - gap: edison
+    file: "File:(King1893NYC) pg209 EDISON ELECTRIC ILLUMINATING CO. PEARL AND ELM STREET.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg209_EDISON_ELECTRIC_ILLUMINATING_CO._PEARL_AND_ELM_STREET.jpg"
+    size: 833x1184
+    date: "1893"
+    license: "Public domain"
+  - gap: edison
+    file: "File:Light bulb Edison 2.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Light_bulb_Edison_2.jpg"
+    size: 2128x3120
+    date: "1880"
+    license: "Public domain"
+  - gap: legacy
+    file: "File:Fan with Tesla induction motor, 1892-1896 - Museum of Science and Industry (Chicago) - DSC06561.JPG"
+    url: "https://commons.wikimedia.org/wiki/File:Fan_with_Tesla_induction_motor,_1892-1896_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06561.JPG"
+    size: 3551x3937
+    date: "2014"
+    license: "CC0"
+  - gap: legacy
+    file: "File:Nikola Tesla Belgrade (48820181342).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Nikola_Tesla_Belgrade_(48820181342).jpg"
+    size: 6000x4000
+    date: "2019"
+    license: "CC BY 2.0"
+    note: "attribution from Commons page"
+  - gap: legacy
+    file: "File:Muzej Nikole Tesle u Beogradu - eksponati 02.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Muzej_Nikole_Tesle_u_Beogradu_-_eksponati_02.jpg"
+    size: 1992x1222
+    date: "2024"
+    license: "CC0"
+  - gap: legacy
+    file: "File:Muzej Nikole Tesle u Beogradu - eksponati 03.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Muzej_Nikole_Tesle_u_Beogradu_-_eksponati_03.jpg"
+    size: 1800x2865
+    date: "2024"
+    license: "CC0"
+  - gap: legacy
+    file: "File:MNT Urna.JPG"
+    url: "https://commons.wikimedia.org/wiki/File:MNT_Urna.JPG"
+    size: 900x1200
+    date: "2006"
+    license: "Public domain"
+    note: "urn with Tesla's ashes, Belgrade museum"
+  - gap: legacy
+    file: "File:MNT Maketa sistema.JPG"
+    url: "https://commons.wikimedia.org/wiki/File:MNT_Maketa_sistema.JPG"
+    size: 1200x900
+    date: "2006"
+    license: "Public domain"
+  - gap: colorado
+    file: "File:Cathedral Park, Garden of the Gods, Colorado Springs, Colorado, 1901.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Cathedral_Park,_Garden_of_the_Gods,_Colorado_Springs,_Colorado,_1901.jpg"
+    size: 7135x5557
+    date: "1901"
+    license: "CC BY 2.0"
+    note: "attribution"
+  - gap: colorado
+    file: "File:The Colorado Collegian Oct. 1896-June 1899 (1896) (14757790766).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Colorado_Collegian_Oct._1896-June_1899_(1896)_(14757790766).jpg"
+    size: 2014x1228
+    date: "1896"
+    license: "No known restrictions"
+    note: "check content: Colorado Springs views"
+  - gap: niagara
+    file: "File:Faesch Piccard Niagara Fall Turbine.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Faesch_Piccard_Niagara_Fall_Turbine.jpg"
+    size: 1473x1136
+    date: "before 1895"
+    license: "Public domain"
+    note: "Niagara turbine"
+  - gap: marconi
+    file: "File:Guglielmo Marconi 1901 wireless signal.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi_1901_wireless_signal.jpg"
+    size: 3000x1849
+    date: "1901"
+    license: "Public domain"
+  - gap: marconi
+    file: "File:Funkstation Cornwall 1901.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Funkstation_Cornwall_1901.jpg"
+    size: 1000x728
+    date: "1901"
+    license: "Public domain"
+    note: "Poldhu"
+  - gap: marconi
+    file: "File:Rx marconi.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Rx_marconi.jpg"
+    size: 963x1251
+    date: "1900"
+    license: "Public domain"

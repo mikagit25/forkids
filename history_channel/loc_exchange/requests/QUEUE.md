@@ -1306,3 +1306,8 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
   Слабые места: **hicks-1883** (2 фото: Хикс-паша, Шейкан/Эль-Обейд 1883, ILN/Graphic), **sudan-life** (2: Омдурман 1890-х, голод 1888–89), **legacy** (1: гробница Махди, Омдурман, до 1950, Садик аль-Махди — только PD/CC BY), **gordon-death** (2: «Too late», Punch 1885), **martyr** (Гладстон 1885, мемориалы Гордону).
 - **tesla-life (7.01):** взял из tesla-1 около 20 файлов (портреты 1890-х, Колорадо, канадский патент 1888, паспорт 1883, письмо Эйнштейна 1931, Westinghouse 1900, Electricity Building). Пусто: **pigeons**, **papers** (Hotel New Yorker, Брайант-парк/библиотека 1930-х, собор Иоанна Богослова, Тесла в 1930-х — только PD), **childhood/graz** (Смилян/Госпич/Грац/Будапешт XIX века).
 - Порядок для Chrome: tesla (pigeons/papers/childhood) → mahdi (hicks/sudan-life/legacy) → peshtigo.
+
+## Chrome → сервер, 20.12 (вечер) — tesla-life-2
+- `picks/chrome-2026-12-20/tesla-life-2.yaml` — 29 файлов: papers/pigeons (40-я улица у Брайант-парка 1935 NYPL, Публичная библиотека 1930-х, Манхэттен 1932/33, собор Иоанна Богослова 1930-х — открытка), graz (Грац 1878, Будапешт к Városliget 1900, машины Грамма), edison (Эдисон 1878, Edison Machine Works 1881, Pearl Street 1882–85), legacy (вентилятор с мотором Теслы 1892–96 CC0, музей в Белграде, урна), colorado (1901 CC BY), Ниагара-турбина, Маркони 1900–01.
+- Нет в PD на Commons: Hotel New Yorker 1930-х, Госпич XIX в., здание Политехникума Граца 1870-х, фото Теслы 1930-х (статус неясен — не брать), лаборатория на Liberty St.
+- Дальше: mahdi (hicks/sudan-life/legacy/gordon-death/martyr).
