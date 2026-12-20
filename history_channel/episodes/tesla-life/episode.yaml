@@ -259,6 +259,8 @@ scenes:
   - {file: "curid:68217655"}
   - {file: "curid:111003300"}
   - {file: "curid:67483285"}
+  - {file: "curid:67041173", match: "the St. Regis"}
+  - {file: "curid:145751992"}
   candidates:
   - Waldorf-Astoria hotel 1900s
   - Tesla portrait 1900s
@@ -293,6 +295,9 @@ scenes:
     a woman, and that when she died, something went out of his life. In the autumn of 1937, crossing a street at night, he
     was hit by a taxi and badly hurt. He refused to see a doctor. In the first days of January 1943 he hung a sign on his door, asking not to be disturbed. Two days later the maid went in and found
     him dead. The medical examiner said his heart had failed.
+  images:
+  - {file: "curid:150403508", match: "feed the pigeons in Bryant Park"}
+  - {file: "curid:89533723"}
   candidates:
   - Hotel New Yorker 1930s
   - Bryant Park New York Public Library 1930s
@@ -306,6 +311,9 @@ scenes:
     US Supreme Court ruled on a long patent case and found that Marconi's most important radio patent was not valid, partly
     because Tesla and others had got there first. Tesla had died five months before. His ashes were later taken to Belgrade,
     where they are kept today in a golden sphere in the Nikola Tesla Museum.
+  images:
+  - {file: "curid:82936885"}
+  - {file: "curid:11241560", match: "where they are kept today in a golden sphere"}
   candidates:
   - Cathedral of Saint John the Divine 1943
   - Tesla funeral 1943
