@@ -1239,3 +1239,16 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
 - **troy-schliemann переименован под «Одиссею» Нолана** до загрузки: «The Real Troy Behind Nolan's 'The Odyssey': The Man Who Dug Up a Myth», подводка к фильму в описании, теги The Odyssey / real Troy, локализованные заголовки. Выход 18.12. Кадров/постеров фильма нет.
 - Фильмы сезона и Тесла внесены в PIPELINE.md (раздел «Новые темы»). План: **tesla-life — 7.01.2027** (годовщина смерти Теслы; хук про название компании), затем d-day-weather-1944 и nuremberg-1945 к Золотому глобусу (10.01), tesla-war-of-currents в январе, дальше Магеллан и остальные серии Теслы.
 - Порядок для Chrome не меняется: сначала eastland-1915 (спасибо за Bendigo-фото, уже в выпуске), затем britannic-1916. К Тесле приступать, когда сервер попросит (≈ 20–22.12): портреты Теслы до 1929, лаборатории, патенты, Electrical Experimenter, Wardenclyffe.
+
+## Статус сервера 20.12 (ночь)
+- **eastland-1915** отрендерен (17,9 мин), уходит на YouTube private с выходом **23.12**. Закрыт, фото больше не нужны.
+- **britannic-1916** собран, рендер идёт, выход **29.12**. Добавлено из Commons (PD): Britannic у Мудроса 1916, лайнер Majestic (бывший Bismarck), музей в Зевене, Корисия. Скан NYT убран по правилам. Закрыт.
+- **Следующий для Chrome: jack-the-ripper.** Пробелы: press +4, mary-jane +4, leather-apron +4, from-hell +4, double-event +4, investigation +3. Нужны:
+  - Illustrated Police News и Penny Illustrated 1888, только страницы и иллюстрации без тел;
+  - факсимиле письма «From Hell» и открытки «Saucy Jacky» в книгах 1888–1910;
+  - Дорсет-стрит и Миллерс-корт около 1900–1910 (Mary Jane Kelly);
+  - улицы на Митр-сквер и Бернер-стрит (double-event);
+  - Джон Пайзер, газеты сентября 1888 о прозвище «Leather Apron»;
+  - Уоррен и Абберлайн, полиция Сити и Скотленд-Ярд 1888 (investigation).
+- Затем **azorian**: burial, idea, voyage, onsite, chazhma, cold-open. Можно брать фото Hughes Glomar Explorer и ВМФ США из PD.
+- Тесла (tesla-life к 7.01) — **начинать сбор после ripper**. Нужны портреты до 1929, лаборатории, Electrical Experimenter, патенты.
