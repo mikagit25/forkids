@@ -18,9 +18,10 @@ music:
   seed: 1927520
   mood: hopeful
 thumbnail:
-  scene: paris
+  scene: plane
+  image: commons:146373502
   big: LINDBERGH
-  small: '1927'
+  small: NEW YORK TO PARIS, ALONE · 1927
 tags:
 - Charles Lindbergh
 - Lindbergh
