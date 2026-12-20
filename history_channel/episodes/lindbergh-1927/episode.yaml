@@ -83,6 +83,11 @@ scenes:
     match: For five years nobody even
   - file: curid:157018365
     match: the French war hero Rene Fonck tried first
+  - {file: "curid:67829344", match: "a French born hotel owner in New York"}
+  - {file: "curid:522261", match: "two British airmen, John Alcock and Arthur Brown"}
+  - {file: "curid:308543", match: "landed in a bog near Clifden"}
+  - {file: "curid:67854939", match: "the French war hero Rene Fonck"}
+  - {file: "curid:166168385", match: "in a huge three engined Sikorsky"}
 - id: rivals
   chapter: II. The Race of 1927
   narration: By the spring of 1927, the race was on. The polar explorer Richard Byrd had a big Fokker trimotor called America.
@@ -103,6 +108,13 @@ scenes:
     match: The polar explorer Richard Byrd
   - file: curid:131584412
     match: Two Navy airmen, Noel Davis
+  - {file: "curid:90897206", match: "The polar explorer Richard Byrd"}
+  - {file: "curid:32327285", match: "Clarence Chamberlin and Bert Acosta"}
+  - {file: "curid:10017289", match: "two famous war pilots, Charles Nungesser"}
+  - {file: "curid:67526315", match: "Two Navy airmen, Noel Davis and Stanton Wooster"}
+  - {file: "curid:67799548"}
+  - {file: "curid:32997600", match: "On the eighth of May, Nungesser and Coli"}
+  - {file: "curid:10017245", match: "No trace of them was ever found"}
 - id: airmail
   chapter: III. The Airmail Pilot
   narration: And then there was a young airmail pilot from the Middle West whom almost nobody had heard of. Charles Lindbergh
@@ -134,6 +146,10 @@ scenes:
     match: Lindbergh decided he would try
   - file: curid:146373492
     match: What kind of man would live
+  - {file: "curid:146403126", match: "the son of a congressman"}
+  - {file: "curid:67310387", match: "He left college to learn to fly"}
+  - {file: "curid:146403154", match: "wing walking and parachuting"}
+  - {file: "curid:50077502", match: "Then he flew the mail between St. Louis and Chicago"}
 - id: plane
   chapter: IV. Built in Sixty Days
   narration: Businessmen in St. Louis backed him, with a bank loan of fifteen thousand dollars. Lindbergh added two thousand
@@ -222,6 +238,20 @@ scenes:
   - Atlantic Ocean clouds aerial 1920s
   - Spirit of St. Louis in flight
   - fog over ocean
+  maps:
+  - match: He flew up the coast of New England
+    sentences: 2
+    style: route
+    title: New York to Paris, 20-21 May 1927
+    region: [-78, 36, 8, 56]
+    points:
+    - [-73.6, 40.73, "Roosevelt Field"]
+    - [-63.6, 44.7, "Nova Scotia"]
+    - [-52.7, 47.56, "St. John's, 7.15 pm"]
+    - [-30.0, 51.5, ""]
+    - [-10.2, 52.1, "Dingle Bay"]
+    - [-4.5, 50.2, ""]
+    - [2.44, 48.97, "Le Bourget"]
   images:
   - file: curid:161934847
     match: He flew up the coast of New England
@@ -235,6 +265,7 @@ scenes:
     match: The worst enemy was sleep
   - file: curid:162050522
     match: Before dawn on the second day
+  - {file: "curid:127047618", match: "By midnight he was halfway to Paris"}
 - id: ireland
   chapter: VII. Fishing Boats
   narration: 'After about twenty seven hours, he saw porpoises in the water, and then a few small fishing boats. He circled
@@ -412,6 +443,8 @@ scenes:
     match: turned back to the coast,
   - file: curid:146403365
     match: about forty pilots tried long
+  - {file: "curid:87627318", match: "In August, seven people were lost"}
+  - {file: "curid:87627323"}
 - id: boom
   chapter: XI. The Lindbergh Boom
   narration: That summer Lindbergh flew the Spirit of St. Louis to every one of the forty eight states, eighty two cities
