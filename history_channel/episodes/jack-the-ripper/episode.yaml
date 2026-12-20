@@ -21,9 +21,8 @@ scenes:
 - id: cold-open
   montage: true
   speed: 1.0
-  narration: 'In the autumn of 1888, in the poorest streets of London, five women were murdered in ten weeks. Newspapers sold
-    a million copies a day. A letter signed with a strange name arrived at a news agency. The killer was never caught, and
-    that name has never been forgotten.
+  narration: 'In the autumn of 1888, in the poorest streets of London, five women were murdered in ten weeks. Newspapers sold a million copies a day. A
+    letter signed with a strange name arrived at a news agency. The killer was never caught, and that name has never been forgotten.
 
     '
   candidates:
@@ -37,11 +36,10 @@ scenes:
 - id: east-end
   chapter: I. The East End in 1888
   title: The Other London
-  narration: 'In 1888, London was the largest and richest city in the world, the capital of an empire. But a short walk east
-    of the banks of the City lay another London. Whitechapel and Spitalfields were packed with the poorest people in England:
-    dock workers, market porters, Irish families, and from 1882, thousands of Jewish refugees fleeing persecution in the Russian
-    Empire. About eighty thousand people lived in Whitechapel alone. More than half the children born in the East End died
-    before the age of five. Drink, violence and hunger were everyday things.
+  narration: 'In 1888, London was the largest and richest city in the world, the capital of an empire. But a short walk east of the banks of the City lay
+    another London. Whitechapel and Spitalfields were packed with the poorest people in England: dock workers, market porters, Irish families, and from
+    1882, thousands of Jewish refugees fleeing persecution in the Russian Empire. About eighty thousand people lived in Whitechapel alone. More than half
+    the children born in the East End died before the age of five. Drink, violence and hunger were everyday things.
 
     '
   candidates:
@@ -71,21 +69,16 @@ scenes:
     title: The People of the Abyss plate - caption 'Under the Arches'
     date: '1903'
     note: plate on leaf $149 or $150 - if this one is blank use the other; caption 'Under the Arches'
-  - file: web:ia:peopleofabyss00londiala-p260
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$260/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n259
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate - caption 'Devonshire Place, Lisson Grove'
-    date: '1903'
-    note: plate on leaf $259 or $260 - if this one is blank use the other; caption 'Devonshire Place, Lisson Grove'
-  - file: curid:74734890
+  cards:
+  - big: 80,000
+    text: people lived in Whitechapel alone
+    match: About eighty thousand people
 - id: doss
   title: Fourpence a Night
-  narration: 'Thousands of people had no home at all. Every night, about eight thousand five hundred of them slept in the
-    two hundred and thirty three common lodging houses of Whitechapel. A bed in a shared dormitory cost fourpence. For twopence,
-    you could sleep sitting on a bench, leaning over a rope stretched across the room. Many women who had lost husbands, homes
-    or work survived any way they could: cleaning, selling small things on the street, hop picking in Kent in the summer,
-    and sometimes selling themselves. If they could not find the fourpence, they walked the streets until morning.
+  narration: 'Thousands of people had no home at all. Every night, about eight thousand five hundred of them slept in the two hundred and thirty three common
+    lodging houses of Whitechapel. A bed in a shared dormitory cost fourpence. For twopence, you could sleep sitting on a bench, leaning over a rope stretched
+    across the room. Many women who had lost husbands, homes or work survived any way they could: cleaning, selling small things on the street, hop picking
+    in Kent in the summer, and sometimes selling themselves. If they could not find the fourpence, they walked the streets until morning.
 
     '
   candidates:
@@ -117,16 +110,14 @@ scenes:
     date: '1903'
     note: plate on leaf $293 or $294 - if this one is blank use the other; caption 'A small doss-house'
   - file: curid:74734891
-  - file: curid:74734899
 - id: police
   title: The Police of 1888
-  narration: 'The streets were watched by the Metropolitan Police, a force less than sixty years old. Its commissioner was
-    Sir Charles Warren, a former army officer, unpopular after police had broken up a demonstration in Trafalgar Square the
-    year before, on a day remembered as Bloody Sunday. There were no fingerprints, no photographs of suspects at the scene,
-    and no way of telling one person''s blood from another''s. Detectives relied on witnesses, informers and shoe leather.
-    The City of London, the old square mile next to Whitechapel, had its own separate police force, and before the autumn
-    was over both forces would be hunting the same man. Warren himself would not see the end of it: his resignation was announced
-    on the ninth of November, the same day the last of the five women was found.
+  narration: 'The streets were watched by the Metropolitan Police, a force less than sixty years old. Its commissioner was Sir Charles Warren, a former
+    army officer, unpopular after police had broken up a demonstration in Trafalgar Square the year before, on a day remembered as Bloody Sunday. There
+    were no fingerprints, no photographs of suspects at the scene, and no way of telling one person''s blood from another''s. Detectives relied on witnesses,
+    informers and shoe leather. The City of London, the old square mile next to Whitechapel, had its own separate police force, and before the autumn was
+    over both forces would be hunting the same man. Warren himself would not see the end of it: his resignation was announced on the ninth of November,
+    the same day the last of the five women was found.
 
     '
   candidates:
@@ -151,8 +142,8 @@ scenes:
     image: https://iiif.archive.org/iiif/sim_punch_1888-09-22_95_2463$8/full/full/0/default.jpg
     page_url: https://archive.org/details/sim_punch_1888-09-22_95_2463/page/n7
     rights: Public domain (Punch, 1888)
-    title: Punch cartoon 'Blind-Man's Buff (as played by the Police)' - a blindfolded constable among Whitechapel roughs;
-      'Turn round three times, and catch whom you may!'
+    title: Punch cartoon 'Blind-Man's Buff (as played by the Police)' - a blindfolded constable among Whitechapel roughs; 'Turn round three times, and catch
+      whom you may!'
     date: '1888-09-22'
     crop:
     - 0.06
@@ -163,8 +154,7 @@ scenes:
     image: https://iiif.archive.org/iiif/sim_punch_1888-10-13_95_2466$8/full/full/0/default.jpg
     page_url: https://archive.org/details/sim_punch_1888-10-13_95_2466/page/n7
     rights: Public domain (Punch, 1888)
-    title: Punch cartoon 'Whitechapel, 1888' - two East End roughs mock the absent police ('It's lucky for us as there's such
-      a bloomin' few on 'em!')
+    title: Punch cartoon 'Whitechapel, 1888' - two East End roughs mock the absent police ('It's lucky for us as there's such a bloomin' few on 'em!')
     date: '1888-10-13'
     crop:
     - 0.06
@@ -177,12 +167,11 @@ scenes:
   - file: curid:98891012
 - id: before
   title: Before the Autumn
-  narration: 'Violence against women in the East End was not new. In April 1888, Emma Smith was attacked by a gang of two
-    or three men in Osborn Street and died the next day in the London Hospital. In August, Martha Tabram was found dead on
-    a staircase in George Yard. Police later put these cases, and others up to 1891, into a single file known as the Whitechapel
-    murders: eleven women in all. Whether one man was responsible for any of them has been argued about ever since. But five
-    deaths in the autumn of 1888 came to be seen as the work of a single killer, and the women who died are now known as the
-    canonical five.
+  narration: 'Violence against women in the East End was not new. In April 1888, Emma Smith was attacked by a gang of two or three men in Osborn Street
+    and died the next day in the London Hospital. In August, Martha Tabram was found dead on a staircase in George Yard. Police later put these cases, and
+    others up to 1891, into a single file known as the Whitechapel murders: eleven women in all. Whether one man was responsible for any of them has been
+    argued about ever since. But five deaths in the autumn of 1888 came to be seen as the work of a single killer, and the women who died are now known
+    as the canonical five.
 
     '
   candidates:
@@ -215,11 +204,10 @@ scenes:
 - id: polly
   chapter: II. Polly Nichols, Annie Chapman and 'Leather Apron'
   title: Polly
-  narration: 'Mary Ann Nichols, known as Polly, was born in London in 1845, the daughter of a locksmith. At eighteen she married
-    a printer''s machinist, and they had five children. The marriage broke down, and Polly drifted between workhouses, lodging
-    houses and jobs as a servant. In the summer of 1888 she was sharing a bed in a lodging house in Thrawl Street. On the
-    night of the thirtieth of August, she was turned away because she did not have fourpence. She was in good spirits. Look
-    what a jolly bonnet I''ve got now, she said, and went out to earn the money. In the early hours of the thirty first of
+  narration: 'Mary Ann Nichols, known as Polly, was born in London in 1845, the daughter of a locksmith. At eighteen she married a printer''s machinist,
+    and they had five children. The marriage broke down, and Polly drifted between workhouses, lodging houses and jobs as a servant. In the summer of 1888
+    she was sharing a bed in a lodging house in Thrawl Street. On the night of the thirtieth of August, she was turned away because she did not have fourpence.
+    She was in good spirits. Look what a jolly bonnet I''ve got now, she said, and went out to earn the money. In the early hours of the thirty first of
     August, she was found dead in Buck''s Row. She was forty three.
 
     '
@@ -237,35 +225,30 @@ scenes:
   - file: curid:134038880
   - file: curid:74734894
   - file: curid:74734889
-  - file: web:ia:peopleofabyss00londiala-p103
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$103/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n102
+  - file: web:ia:peopleofabyss00londiala-p260
+    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$260/full/full/0/default.jpg
+    page_url: https://archive.org/details/peopleofabyss00londiala/page/n259
     rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
+    title: The People of the Abyss plate - caption 'Devonshire Place, Lisson Grove'
     date: '1903'
-    note: plate on leaf $103 or $104 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p119
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$119/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n118
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $119 or $120 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p145
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$145/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n144
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $145 or $146 - if this one is blank use the other; caption on plate
+    note: plate on leaf $259 or $260 - if this one is blank use the other; caption 'Devonshire Place, Lisson Grove'
+    match: lodging house in Thrawl Street
+  - file: curid:74734890
+    match: Polly drifted between workhouses
+  cards:
+  - big: 4d
+    text: the price of a bed for the night in a lodging house
+    match: she did not have fourpence
+  - big: 31 Aug 1888
+    text: Buck's Row, Whitechapel
+    match: In the early hours of the thirty first
 - id: annie
   title: Annie
-  narration: 'Annie Chapman was the daughter of a soldier. She had married a coachman and lived for a time in Windsor, near
-    the royal castle, where her husband worked on a country estate. They had three children; their eldest daughter died at
-    twelve. Annie drank, and in 1884 she and her husband separated. When he died at Christmas 1886, the weekly ten shillings
-    he had sent her stopped. She sold crochet work and flowers, and lived in a lodging house on Dorset Street. Early on the
-    eighth of September, she was found in the back yard of 29 Hanbury Street. A witness had seen her outside a short time
-    before, talking to a man in a dark coat and a deerstalker hat.
+  narration: 'Annie Chapman was the daughter of a soldier. She had married a coachman and lived for a time in Windsor, near the royal castle, where her
+    husband worked on a country estate. They had three children; their eldest daughter died at twelve. Annie drank, and in 1884 she and her husband separated.
+    When he died at Christmas 1886, the weekly ten shillings he had sent her stopped. She sold crochet work and flowers, and lived in a lodging house on
+    Dorset Street. Early on the eighth of September, she was found in the back yard of 29 Hanbury Street. A witness had seen her outside a short time before,
+    talking to a man in a dark coat and a deerstalker hat.
 
     '
   candidates:
@@ -277,34 +260,23 @@ scenes:
   - file: curid:92694971
   - file: curid:74724872
   - file: curid:204014414
-  - file: web:ia:peopleofabyss00londiala-p153
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$153/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n152
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $153 or $154 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p157
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$157/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n156
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $157 or $158 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p161
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$161/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n160
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $161 or $162 - if this one is blank use the other; caption on plate
+  - file: curid:83589420
+    match: the back yard of 29 Hanbury Street
+  - file: curid:74734899
+    match: She sold crochet work and flowers
+  cards:
+  - big: 10 shillings
+    text: a week from her husband, until his death at Christmas 1886
+    match: When he died at Christmas 1886
+  - big: 8 Sep 1888
+    text: 29 Hanbury Street, Spitalfields
+    match: Early on the eighth of September
 - id: leather-apron
   title: Leather Apron
-  narration: 'Panic swept the East End. Newspapers wrote about a mysterious figure the locals called Leather Apron. The stories
-    were full of invention, and many hinted that the killer must be a foreigner or a Jew. A Jewish bootmaker named John Pizer,
-    who really was known by that nickname, was arrested, though the inspector reported that there was no evidence against
-    him. He was released when his alibis were confirmed. Local businessmen formed a Whitechapel Vigilance Committee to patrol
-    the streets at night and offered their own reward.
+  narration: 'Panic swept the East End. Newspapers wrote about a mysterious figure the locals called Leather Apron. The stories were full of invention,
+    and many hinted that the killer must be a foreigner or a Jew. A Jewish bootmaker named John Pizer, who really was known by that nickname, was arrested,
+    though the inspector reported that there was no evidence against him. He was released when his alibis were confirmed. Local businessmen formed a Whitechapel
+    Vigilance Committee to patrol the streets at night and offered their own reward.
 
     '
   candidates:
@@ -315,16 +287,23 @@ scenes:
   images:
   - file: curid:8468653
   - file: curid:1436309
+  - file: curid:79437511
+    match: Panic swept the East End
+  - file: curid:79462170
+    match: A Jewish bootmaker named John Pizer
+  cards:
+  - big: Leather Apron
+    text: the nickname in the September 1888 papers
+    match: Newspapers wrote about a mysterious figure
 - id: dear-boss
   chapter: III. 'Dear Boss', the Double Event and 'From Hell'
   title: Dear Boss
-  narration: 'On the twenty seventh of September, the Central News Agency in London received a letter written in red ink.
-    It began Dear Boss, and boasted about the murders in a mocking, cheerful tone. It was signed: yours truly, Jack the Ripper.
-    Most police officers believed it was a hoax, probably written by a journalist to sell newspapers. Years later, a senior
-    police officer named the journalist he believed had written it. But once the letter was published, the name spread across
-    the world. Hundreds of copycat letters followed. The name Jack was already familiar to Londoners from an older legend,
-    Spring-heeled Jack, a phantom said to leap over walls. After 1888, newspapers would give nicknames to murderers all over
-    the world, and many of them would be called rippers.
+  narration: 'On the twenty seventh of September, the Central News Agency in London received a letter written in red ink. It began Dear Boss, and boasted
+    about the murders in a mocking, cheerful tone. It was signed: yours truly, Jack the Ripper. Most police officers believed it was a hoax, probably written
+    by a journalist to sell newspapers. Years later, a senior police officer named the journalist he believed had written it. But once the letter was published,
+    the name spread across the world. Hundreds of copycat letters followed. The name Jack was already familiar to Londoners from an older legend, Spring-heeled
+    Jack, a phantom said to leap over walls. After 1888, newspapers would give nicknames to murderers all over the world, and many of them would be called
+    rippers.
 
     '
   candidates:
@@ -358,14 +337,17 @@ scenes:
     note: v.jpg checked
   - file: curid:1466358
   - file: curid:157066505
+  cards:
+  - big: 27 Sep 1888
+    text: a letter in red ink reaches the Central News Agency
+    match: On the twenty seventh of September
 - id: double-event
   title: The Double Event
-  narration: 'Three nights later, on the thirtieth of September, two women were killed within an hour of each other. Elizabeth
-    Stride was born on a farm near Gothenburg in Sweden. She had come to London in 1866, married a ship''s carpenter, and
-    spoke English, a friend said, as well as an Englishwoman. Friends called her Long Liz. She was found at one in the morning
-    in a yard off Berner Street. Three quarters of an hour later, Catherine Eddowes was found in Mitre Square, inside the
-    City of London. She came from Wolverhampton, had been orphaned at fifteen, and spent summers picking hops in Kent with
-    her partner. Shortly before, they had split their last sixpence: fourpence for his bed, twopence for hers.
+  narration: 'Three nights later, on the thirtieth of September, two women were killed within an hour of each other. Elizabeth Stride was born on a farm
+    near Gothenburg in Sweden. She had come to London in 1866, married a ship''s carpenter, and spoke English, a friend said, as well as an Englishwoman.
+    Friends called her Long Liz. She was found at one in the morning in a yard off Berner Street. Three quarters of an hour later, Catherine Eddowes was
+    found in Mitre Square, inside the City of London. She came from Wolverhampton, had been orphaned at fifteen, and spent summers picking hops in Kent
+    with her partner. Shortly before, they had split their last sixpence: fourpence for his bed, twopence for hers.
 
     '
   candidates:
@@ -385,6 +367,7 @@ scenes:
     title: The People of the Abyss plate
     date: '1903'
     note: plate on leaf $331 or $332 - if this one is blank use the other; caption on plate
+    rotate: 90
   - file: web:ia:peopleofabyss00londiala-p87
     image: https://iiif.archive.org/iiif/peopleofabyss00londiala$87/full/full/0/default.jpg
     page_url: https://archive.org/details/peopleofabyss00londiala/page/n86
@@ -392,13 +375,17 @@ scenes:
     title: The People of the Abyss plate - verified photo
     date: '1903'
     note: plate on leaf $87 or $88 - if this one is blank use the other; verified photo
+    rotate: 90
+  - file: curid:79451813
+    match: yard off Berner Street
+  - file: curid:79440319
+    match: Catherine Eddowes was found
 - id: chalk
   title: Writing on the Wall
-  narration: 'That same night, a policeman found a piece of Eddowes''s apron in a doorway in Goulston Street. Above it, on
-    the wall, someone had written in chalk a strange sentence about the Jews. Nobody knows if the killer wrote it. Sir Charles
-    Warren, afraid that it might start riots against the Jewish community, ordered it washed away before dawn, before it could
-    be photographed. Officers of the City Police protested that it was evidence. The newspapers called that night the double
-    event, a phrase that appeared in a postcard signed Saucy Jacky, received the next day.
+  narration: 'That same night, a policeman found a piece of Eddowes''s apron in a doorway in Goulston Street. Above it, on the wall, someone had written
+    in chalk a strange sentence about the Jews. Nobody knows if the killer wrote it. Sir Charles Warren, afraid that it might start riots against the Jewish
+    community, ordered it washed away before dawn, before it could be photographed. Officers of the City Police protested that it was evidence. The newspapers
+    called that night the double event, a phrase that appeared in a postcard signed Saucy Jacky, received the next day.
 
     '
   candidates:
@@ -409,34 +396,22 @@ scenes:
   images:
   - file: curid:74734901
   - file: curid:74734900
-  - file: web:ia:peopleofabyss00londiala-p187
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$187/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n186
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $187 or $188 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p273
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$273/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n272
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $273 or $274 - if this one is blank use the other; caption on plate
-  - file: web:ia:peopleofabyss00londiala-p299
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$299/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n298
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate
-    date: '1903'
-    note: plate on leaf $299 or $300 - if this one is blank use the other; caption on plate
+  - file: curid:8222645
+    match: in a doorway in Goulston Street
+  - file: curid:10112570
+    match: Sir Charles Warren, afraid
+  - file: curid:1466376
+    match: a postcard signed Saucy Jacky
+  cards:
+  - big: 30 Sep 1888
+    text: 'Goulston Street: a piece of apron and a message in chalk'
+    match: That same night
 - id: from-hell
   title: From Hell
-  narration: 'On the sixteenth of October, George Lusk, the head of the Vigilance Committee, received a small box in the post.
-    Inside was half of a human kidney, preserved in spirits, and a letter in crude handwriting that began: From hell. It was
-    not signed Jack the Ripper, and it was very different from the other letters. A doctor at the London Hospital said the
-    kidney was human. Whether it really came from Catherine Eddowes, or was a medical student''s grim joke, has been argued
-    about ever since.
+  narration: 'On the sixteenth of October, George Lusk, the head of the Vigilance Committee, received a small box in the post. Inside was half of a human
+    kidney, preserved in spirits, and a letter in crude handwriting that began: From hell. It was not signed Jack the Ripper, and it was very different
+    from the other letters. A doctor at the London Hospital said the kidney was human. Whether it really came from Catherine Eddowes, or was a medical student''s
+    grim joke, has been argued about ever since.
 
     '
   candidates:
@@ -451,8 +426,7 @@ scenes:
     rights: Public domain (Jack London, The People of the Abyss, New York 1903)
     title: The People of the Abyss plate - caption 'The municipal dwellings not far from Lemon Street'
     date: '1903'
-    note: plate on leaf $201 or $202 - if this one is blank use the other; caption 'The municipal dwellings not far from Lemon
-      Street'
+    note: plate on leaf $201 or $202 - if this one is blank use the other; caption 'The municipal dwellings not far from Lemon Street'
   - file: web:ia:peopleofabyss00londiala-p283
     image: https://iiif.archive.org/iiif/peopleofabyss00londiala$283/full/full/0/default.jpg
     page_url: https://archive.org/details/peopleofabyss00londiala/page/n282
@@ -460,14 +434,21 @@ scenes:
     title: The People of the Abyss plate - caption 'View in Wapping'
     date: '1903'
     note: plate on leaf $283 or $284 - if this one is blank use the other; caption 'View in Wapping'
+  - file: curid:79386957
+    match: It was not signed Jack the Ripper
+  - file: curid:3584732
+    match: received a small box in the post
+  cards:
+  - big: 16 Oct 1888
+    text: George Lusk, Whitechapel Vigilance Committee, receives a parcel
+    match: On the sixteenth of October
 - id: mary-jane
   chapter: IV. Mary Jane Kelly, the Manhunt and the Suspects
   title: Mary Jane
-  narration: 'Mary Jane Kelly was the youngest, about twenty five. She told friends she had been born in Ireland, around 1863,
-    and later lived in Wales, where she married a young miner who was killed in an explosion. In London she lived with a fish
-    porter from Billingsgate market, Joseph Barnett, in a single small room at 13 Miller''s Court, off Dorset Street. They
-    had quarrelled because she had let a homeless woman sleep in their room. On the morning of the ninth of November, the
-    day of the Lord Mayor''s Show, the landlord''s man went to collect her rent. She had been killed in her room. It was the
+  narration: 'Mary Jane Kelly was the youngest, about twenty five. She told friends she had been born in Ireland, around 1863, and later lived in Wales,
+    where she married a young miner who was killed in an explosion. In London she lived with a fish porter from Billingsgate market, Joseph Barnett, in
+    a single small room at 13 Miller''s Court, off Dorset Street. They had quarrelled because she had let a homeless woman sleep in their room. On the morning
+    of the ninth of November, the day of the Lord Mayor''s Show, the landlord''s man went to collect her rent. She had been killed in her room. It was the
     last of the five.
 
     '
@@ -480,20 +461,20 @@ scenes:
   - file: curid:32926255
   - file: curid:134038106
   - file: curid:202056510
-  - file: web:ia:peopleofabyss00londiala-p33
-    image: https://iiif.archive.org/iiif/peopleofabyss00londiala$33/full/full/0/default.jpg
-    page_url: https://archive.org/details/peopleofabyss00londiala/page/n32
-    rights: Public domain (Jack London, The People of the Abyss, New York 1903)
-    title: The People of the Abyss plate - verified photo (street scene)
-    date: '1903'
-    note: plate on leaf $33 or $34 - if this one is blank use the other; verified photo (street scene)
+  - file: curid:3985248
+    match: 13 Miller's Court
+  - file: curid:79405776
+    match: the landlord's man went to collect
+  cards:
+  - big: 9 Nov 1888
+    text: 13 Miller's Court, Dorset Street, Spitalfields
+    match: On the morning of the ninth of November
 - id: investigation
   title: The Hunt
-  narration: 'The police carried out the largest manhunt London had ever seen. Detective Inspector Frederick Abberline was
-    sent from Scotland Yard to lead the work on the ground. Officers went from house to house. More than two thousand people
-    were questioned, more than three hundred investigated, and eighty detained. Seventy six butchers and slaughtermen were
-    checked. A police surgeon, Thomas Bond, wrote what is now considered the earliest surviving offender profile: a man of
-    solitary habits, with no real anatomical skill. The killer was never found.
+  narration: 'The police carried out the largest manhunt London had ever seen. Detective Inspector Frederick Abberline was sent from Scotland Yard to lead
+    the work on the ground. Officers went from house to house. More than two thousand people were questioned, more than three hundred investigated, and
+    eighty detained. Seventy six butchers and slaughtermen were checked. A police surgeon, Thomas Bond, wrote what is now considered the earliest surviving
+    offender profile: a man of solitary habits, with no real anatomical skill. The killer was never found.
 
     '
   candidates:
@@ -505,13 +486,21 @@ scenes:
   - file: curid:79386850
   - file: curid:79438283
   - file: curid:69259531
+  - file: curid:8177765
+    match: The killer was never found
+  cards:
+  - big: 2,000+
+    text: people questioned · 300 investigated · 80 detained
+    match: More than two thousand people
+  - big: '76'
+    text: butchers and slaughtermen checked by the police
+    match: Seventy six butchers and slaughtermen
 - id: press
   title: The Newspaper Murders
-  narration: 'Jack the Ripper was not the first serial killer, but he was the first to become a worldwide media sensation.
-    By 1888, school was compulsory, more working people could read, and cheap newspapers cost as little as halfpenny. At the
-    height of the panic, more than a million copies of papers covering the murders were sold every day. The Illustrated Police
-    News printed dramatic drawings on every front page. Much of what they printed was invented, and many stories blamed foreigners
-    and Jews. But the coverage also forced readers to see the poverty that left these women with nowhere to sleep.
+  narration: 'Jack the Ripper was not the first serial killer, but he was the first to become a worldwide media sensation. By 1888, school was compulsory,
+    more working people could read, and cheap newspapers cost as little as halfpenny. At the height of the panic, more than a million copies of papers covering
+    the murders were sold every day. The Illustrated Police News printed dramatic drawings on every front page. Much of what they printed was invented,
+    and many stories blamed foreigners and Jews. But the coverage also forced readers to see the poverty that left these women with nowhere to sleep.
 
     '
   candidates:
@@ -521,15 +510,23 @@ scenes:
   - newspaper boys London 1888
   images:
   - file: curid:146006243
-  - file: curid:31453370
   - file: curid:114237738
+  - file: curid:79384376
+    match: The Illustrated Police News printed
+  - file: curid:79385128
+    match: Much of what they printed
+  - file: curid:79462294
+    match: nowhere to sleep
+  cards:
+  - big: 1,000,000+
+    text: copies a day of papers covering the murders
+    match: more than a million copies
 - id: suspects
   title: Over a Hundred Suspects
-  narration: 'In 1894, a senior police officer, Melville Macnaghten, wrote a memorandum naming three suspects, but the evidence
-    against each of them was thin. Since then, writers have accused more than a hundred people, from a Whitechapel barber
-    named Aaron Kosminski to the painter Walter Sickert and even the author of Alice in Wonderland. DNA tests have been claimed,
-    and criticised, and none has been accepted. The truth is simple and uncomfortable: nobody knows who he was, and almost
-    certainly nobody ever will.
+  narration: 'In 1894, a senior police officer, Melville Macnaghten, wrote a memorandum naming three suspects, but the evidence against each of them was
+    thin. Since then, writers have accused more than a hundred people, from a Whitechapel barber named Aaron Kosminski to the painter Walter Sickert and
+    even the author of Alice in Wonderland. DNA tests have been claimed, and criticised, and none has been accepted. The truth is simple and uncomfortable:
+    nobody knows who he was, and almost certainly nobody ever will.
 
     '
   candidates:
@@ -552,11 +549,10 @@ scenes:
 - id: slums
   chapter: V. The Slums, the Legend and the Five Women
   title: What Changed
-  narration: 'The murders did something that years of reports had not. They made respectable London look at the East End.
-    The shipowner Charles Booth was already mapping London''s poverty, colouring every street from bright colours for the
-    comfortable to dark ones for the poorest. The streets where the five women had lived were among the darkest. In the two
-    decades after the murders, the worst of these slums were cleared and demolished. Some of the streets survive, under new
-    names.
+  narration: 'The murders did something that years of reports had not. They made respectable London look at the East End. The shipowner Charles Booth was
+    already mapping London''s poverty, colouring every street from bright colours for the comfortable to dark ones for the poorest. The streets where the
+    five women had lived were among the darkest. In the two decades after the murders, the worst of these slums were cleared and demolished. Some of the
+    streets survive, under new names.
 
     '
   candidates:
@@ -571,13 +567,14 @@ scenes:
   - file: curid:110791230
   - file: curid:110791235
   - file: curid:110791207
-  - file: curid:159884137
+  - file: curid:8668833
+    match: the worst of these slums were cleared
 - id: legend
   title: The Legend
-  narration: 'The Ripper became a children''s bogeyman, then a character in films, plays, operas, songs and hundreds of books.
-    In the twentieth century he was often pictured in a top hat and cape, as a gentleman preying on the poor, an image that
-    has no basis in the evidence. Guided tours still walk the streets of Spitalfields every night. When a Jack the Ripper
-    Museum opened in east London in 2015, it was met with protests and criticism from the local mayor.
+  narration: 'The Ripper became a children''s bogeyman, then a character in films, plays, operas, songs and hundreds of books. In the twentieth century
+    he was often pictured in a top hat and cape, as a gentleman preying on the poor, an image that has no basis in the evidence. Guided tours still walk
+    the streets of Spitalfields every night. When a Jack the Ripper Museum opened in east London in 2015, it was met with protests and criticism from the
+    local mayor.
 
     '
   candidates:
@@ -593,26 +590,13 @@ scenes:
     page_url: https://wellcomecollection.org/works/mtjtuxwm
     rights: Public Domain Mark
     title: 'A man covering his mouth with a handkerchief, walking through a smoggy London '
-  - file: web:ia:sim_punch_1888-09-29_95_2464-p8
-    image: https://iiif.archive.org/iiif/sim_punch_1888-09-29_95_2464$8/full/full/0/default.jpg
-    page_url: https://archive.org/details/sim_punch_1888-09-29_95_2464/page/n7
-    rights: Public domain (Punch, 1888)
-    title: Punch cartoon 'The Nemesis of Neglect' - a phantom drifting through a Whitechapel slum (no victims shown; dark
-      - server may prefer for legend/press)
-    date: '1888-09-29'
-    crop:
-    - 0.06
-    - 0.08
-    - 0.84
-    - 0.91
   - file: curid:36152706
 - id: women
   title: The Women
-  narration: 'Their names were Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly. They
-    were daughters, wives and mothers. One sold crochet work. One had come from a Swedish farm. One went hop picking every
-    summer. They lived in a city that had no room for them, and for more than a century they were remembered mostly as the
-    victims of a man without a name. Perhaps the best way to tell their story is to remember them first. If you enjoyed this
-    journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
+  narration: 'Their names were Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly. They were daughters, wives and
+    mothers. One sold crochet work. One had come from a Swedish farm. One went hop picking every summer. They lived in a city that had no room for them,
+    and for more than a century they were remembered mostly as the victims of a man without a name. Perhaps the best way to tell their story is to remember
+    them first. If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
 
     '
   candidates:
@@ -648,7 +632,63 @@ tags:
 - history documentary
 - archive photos
 references:
-- 'Wikipedia: Jack the Ripper; Whitechapel murders; Mary Ann Nichols; Annie Chapman; Elizabeth Stride; Catherine Eddowes;
-  Mary Jane Kelly; Frederick Abberline; Charles Warren; Dear Boss letter; From Hell letter; Whitechapel Vigilance Committee;
-  Goulston Street graffito'
+- 'Wikipedia: Jack the Ripper; Whitechapel murders; Mary Ann Nichols; Annie Chapman; Elizabeth Stride; Catherine Eddowes; Mary Jane Kelly; Frederick Abberline;
+  Charles Warren; Dear Boss letter; From Hell letter; Whitechapel Vigilance Committee; Goulston Street graffito'
 - Charles Booth, Descriptive Map of London Poverty (1889); Punch, 29 September 1888
+summary: Between August and November 1888, five women were murdered in Whitechapel and Spitalfields, the poorest square mile of London. Who were Polly Nichols,
+  Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly? The East End of 1888, the lodging houses, 'Leather Apron', the 'Dear Boss' letter,
+  the double event, the 'From Hell' parcel, the largest manhunt London had seen, and the cheap newspapers that turned an unknown killer into a worldwide
+  legend. Told with 1888 newspapers, Punch cartoons, Booth's poverty maps and photographs of the East End.
+localizations:
+  es:
+    title: 'Jack el Destripador: el otoño del terror en el Londres victoriano'
+    subtitle: Cinco mujeres, una milla cuadrada de pobreza y los periódicos que convirtieron a un asesino desconocido en leyenda
+    summary: Entre agosto y noviembre de 1888 cinco mujeres fueron asesinadas en Whitechapel y Spitalfields, la milla cuadrada más pobre de Londres. Quiénes
+      eran Polly Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes y Mary Jane Kelly; las pensiones del East End, la carta «Dear Boss», el paquete
+      «From Hell», la mayor búsqueda policial de Londres y la prensa barata que creó la leyenda.
+    chapters:
+    - Cinco asesinatos en diez semanas
+    - I. El East End en 1888
+    - II. Polly Nichols, Annie Chapman y 'Leather Apron'
+    - III. 'Dear Boss', el doble crimen y 'From Hell'
+    - IV. Mary Jane Kelly, la persecución y los sospechosos
+    - V. Los barrios bajos, la leyenda y las cinco mujeres
+  pt:
+    title: 'Jack, o Estripador: o outono do terror na Londres vitoriana'
+    subtitle: Cinco mulheres, uma milha quadrada de pobreza e os jornais que transformaram um assassino desconhecido em lenda
+    summary: Entre agosto e novembro de 1888 cinco mulheres foram assassinadas em Whitechapel e Spitalfields, a milha quadrada mais pobre de Londres. Quem
+      eram Polly Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes e Mary Jane Kelly; as pensões do East End, a carta «Dear Boss», o pacote «From
+      Hell», a maior caçada policial de Londres e a imprensa barata que criou a lenda.
+    chapters:
+    - Cinco assassinatos em dez semanas
+    - I. O East End em 1888
+    - II. Polly Nichols, Annie Chapman e 'Leather Apron'
+    - III. 'Dear Boss', o duplo crime e 'From Hell'
+    - IV. Mary Jane Kelly, a caçada e os suspeitos
+    - V. Os cortiços, a lenda e as cinco mulheres
+  fr:
+    title: 'Jack l''Éventreur : l''automne de la terreur dans le Londres victorien'
+    subtitle: Cinq femmes, un mile carré de misère et les journaux qui ont fait d'un tueur inconnu une légende
+    summary: Entre août et novembre 1888, cinq femmes sont assassinées à Whitechapel et Spitalfields, le quartier le plus pauvre de Londres. Qui étaient
+      Polly Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes et Mary Jane Kelly ; les asiles de nuit de l'East End, la lettre « Dear Boss »,
+      le colis « From Hell », la plus grande traque policière de Londres et la presse bon marché qui a créé la légende.
+    chapters:
+    - Cinq meurtres en dix semaines
+    - I. L'East End en 1888
+    - II. Polly Nichols, Annie Chapman et « Leather Apron »
+    - III. « Dear Boss », le double meurtre et « From Hell »
+    - IV. Mary Jane Kelly, la traque et les suspects
+    - V. Les taudis, la légende et les cinq femmes
+  de:
+    title: 'Jack the Ripper: Der Herbst des Schreckens im viktorianischen London'
+    subtitle: Fünf Frauen, eine Quadratmeile Armut und die Zeitungen, die einen unbekannten Mörder zur Legende machten
+    summary: Zwischen August und November 1888 wurden in Whitechapel und Spitalfields, der ärmsten Quadratmeile Londons, fünf Frauen ermordet. Wer waren
+      Polly Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes und Mary Jane Kelly; die Nachtasyle des East End, der „Dear Boss“-Brief, das „From
+      Hell“-Päckchen, die größte Fahndung Londons und die billige Presse, die die Legende schuf.
+    chapters:
+    - Fünf Morde in zehn Wochen
+    - I. Das East End 1888
+    - II. Polly Nichols, Annie Chapman und „Leather Apron“
+    - III. „Dear Boss“, der Doppelmord und „From Hell“
+    - IV. Mary Jane Kelly, die Fahndung und die Verdächtigen
+    - V. Die Slums, die Legende und die fünf Frauen
