@@ -60,6 +60,8 @@ scenes:
   - {file: "curid:66877474"}
   - {file: "curid:36711162"}
   - {file: "curid:3123892"}
+  - {file: "curid:26187019"}
+  - {file: "curid:24414834"}
   candidates:
   - Nikola Tesla portrait
   - Hotel New Yorker
@@ -93,6 +95,8 @@ scenes:
     text: The idea came like a flash of lightning and in an instant the truth was revealed.
     source: Nikola Tesla, My Inventions (1919)
     match: Then, he wrote, the idea came
+  images:
+  - {file: "curid:12368775"}
   candidates:
   - Graz Polytechnic 1870s
   - Budapest city park 1880s
@@ -109,6 +113,7 @@ scenes:
     worked together again.
   images:
   - {file: "curid:22625956"}
+  - {file: "curid:3441610"}
   candidates:
   - Thomas Edison 1880s
   - Edison Machine Works
@@ -125,6 +130,9 @@ scenes:
     explained his system to the American Institute of Electrical Engineers, and the lecture made his name.
   images:
   - {file: "curid:1766084"}
+  - {file: "curid:202714942"}
+  - {file: "curid:8929110"}
+  - {file: "curid:79938391"}
   candidates:
   - Tesla AC motor 1888
   - Tesla patent 1888 electro-magnetic motor
@@ -142,6 +150,7 @@ scenes:
   - {file: "curid:76148477"}
   - {file: "curid:146404110"}
   - {file: "curid:67877260"}
+  - {file: "curid:68151747"}
   candidates:
   - George Westinghouse portrait
   - War of the currents
@@ -162,6 +171,11 @@ scenes:
   - {file: "curid:88642780"}
   - {file: "curid:88994427"}
   - {file: "curid:157013088"}
+  - {file: "curid:157733477"}
+  - {file: "curid:39698524"}
+  - {file: "curid:90320131"}
+  - {file: "curid:43291620"}
+  - {file: "curid:19761331"}
   candidates:
   - World's Columbian Exposition 1893 night illumination
   - Westinghouse exhibit 1893
@@ -201,6 +215,10 @@ scenes:
   - {file: "curid:1628840"}
   - {file: "curid:50272842"}
   - {file: "curid:36951536"}
+  - {file: "curid:44868179"}
+  - {file: "curid:42626189"}
+  - {file: "curid:56610557"}
+  - {file: "curid:106002533"}
   candidates:
   - Tesla Colorado Springs laboratory 1899
   - Tesla magnifying transmitter
@@ -221,6 +239,7 @@ scenes:
   - {file: "curid:50454657"}
   - {file: "curid:45475286"}
   - {file: "curid:34217723"}
+  - {file: "curid:50469747"}
   candidates:
   - Wardenclyffe Tower
   - J. P. Morgan portrait
@@ -239,6 +258,7 @@ scenes:
   - {file: "curid:146604647"}
   - {file: "curid:68217655"}
   - {file: "curid:111003300"}
+  - {file: "curid:67483285"}
   candidates:
   - Waldorf-Astoria hotel 1900s
   - Tesla portrait 1900s
@@ -258,6 +278,8 @@ scenes:
   - {file: "curid:65057383"}
   - {file: "curid:31263783"}
   - {file: "curid:33958875"}
+  - {file: "curid:256980"}
+  - {file: "curid:3441582"}
   candidates:
   - Guglielmo Marconi 1909
   - Tesla radio patent
@@ -298,6 +320,7 @@ scenes:
     still runs on it.
   images:
   - {file: "curid:120192787"}
+  - {file: "curid:182103802"}
   candidates:
   - Tesla induction motor
   - Tesla statue

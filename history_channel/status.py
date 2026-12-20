@@ -21,15 +21,16 @@ EP = ROOT / "episodes"
 # Order of work agreed with the owner (recognisable topics first, then the rest). Edit here, not in PIPELINE.md.
 PRIORITY = [
     "troy-schliemann", "eastland-1915", "britannic-1916", "jack-the-ripper",
-    "azorian", "peshtigo-1871", "lindbergh-1927",
+    "azorian", "lindbergh-1927", "tesla-life", "mahdi-sudan-1885", "peshtigo-1871",
 ]
 SKIP = {"1918-flu"}          # kept only for comparison (auto vs hand-picked)
 
 # New topics agreed with the owner, started only when the episodes above wait only for Chrome (target date, why)
 PLANNED = [
-    ("tesla-life", "7 Jan 2027 (Tesla died 7 Jan 1943)", "Nikola Tesla series ep.1: the forgotten inventor behind the famous name"),
     ("d-day-weather-1944", "Jan 2027, Golden Globes 10.01", "film 'Pressure': the forecast that changed D-Day"),
     ("nuremberg-1945", "Jan 2027", "Netflix 'Nuremberg': the real trials"),
+    ("lawrence-arab-revolt", "Feb 2027 (owner 20.12)", "Dune Part Three tie-in: Lawrence of Arabia and the Arab Revolt 1916-18"),
+    ("shamil-caucasus", "spring 2027 (owner 20.12)", "Dune tie-in: Imam Shamil and the Caucasian War (Herbert's Fremen source)"),
     ("tesla-war-of-currents", "Jan 2027", "Tesla series ep.2: Edison vs Tesla/Westinghouse, AC vs DC"),
     ("apollo-11", "any free slot", "what really happened on the Moon (NASA PD, research ready)"),
     ("magellan-1521", "when a slot frees", "Lav Diaz 'Magellan' (Dec 2026)"),

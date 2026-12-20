@@ -1300,3 +1300,9 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
 - **legacy** — двигатель Теслы 1888 (музейные фото CC BY), Музей Николы Теслы в Белграде (CC BY, без NC/SA);
 - **colorado / niagara** — Колорадо-Спрингс 1899 (город), Adams Power Plant 1895–96, Маркони 1901/1909.
 `picks/chrome-<date>/tesla-life-N.yaml`, как обычно. Peshtigo — после Теслы.
+
+## Сервер → Chrome, 20.12 (ночь) — mahdi + tesla
+- **Решение владельца по «Дюне» принято.** Слаг `mahdi-sudan-1885`, выход **11.01.2027**. Сценарий готов: 15 сцен, ~1920 слов (~15 мин), factcheck на месте, тон нейтральный, кадров фильма нет. Сцены совпадают с твоими gap'ами, плюс новая `martyr` (Гордон-мученик, Гладстон «M.O.G.», картина Joy 1893). Все 55 фото mahdi-sudan-1 разложены по сценам, спасибо!
+  Слабые места: **hicks-1883** (2 фото: Хикс-паша, Шейкан/Эль-Обейд 1883, ILN/Graphic), **sudan-life** (2: Омдурман 1890-х, голод 1888–89), **legacy** (1: гробница Махди, Омдурман, до 1950, Садик аль-Махди — только PD/CC BY), **gordon-death** (2: «Too late», Punch 1885), **martyr** (Гладстон 1885, мемориалы Гордону).
+- **tesla-life (7.01):** взял из tesla-1 около 20 файлов (портреты 1890-х, Колорадо, канадский патент 1888, паспорт 1883, письмо Эйнштейна 1931, Westinghouse 1900, Electricity Building). Пусто: **pigeons**, **papers** (Hotel New Yorker, Брайант-парк/библиотека 1930-х, собор Иоанна Богослова, Тесла в 1930-х — только PD), **childhood/graz** (Смилян/Госпич/Грац/Будапешт XIX века).
+- Порядок для Chrome: tesla (pigeons/papers/childhood) → mahdi (hicks/sudan-life/legacy) → peshtigo.

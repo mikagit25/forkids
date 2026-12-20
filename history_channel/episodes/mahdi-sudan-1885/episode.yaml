@@ -1,0 +1,301 @@
+title: 'The Real Mahdi Behind Dune: The Prophet Who Conquered Sudan (1881-1898)'
+intro_chapter: Khartoum, 26 January 1885
+subtitle: 'Before Frank Herbert wrote Dune, a holy man from the Nile took a whole country, and a British general died on the palace steps'
+slug: mahdi-sudan-1885
+language: en
+era:
+- 1880
+- 1900
+visual_context: Sudan 1884 1885 Mahdist war Khartoum General Gordon Nile engravings Illustrated London News The Graphic Omdurman 1898
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1885
+  mood: tense
+thumbnail:
+  scene: gordon
+  big: THE REAL MAHDI
+  small: SUDAN 1881-1898
+tags:
+- Mahdi
+- Muhammad Ahmad
+- Mahdist War
+- Sudan history
+- Khartoum
+- siege of Khartoum
+- General Gordon
+- Charles Gordon
+- Hicks Pasha
+- Battle of Omdurman
+- Kitchener
+- Khalifa Abdallahi
+- Rudolf Slatin
+- Dune history
+- Frank Herbert
+- Victorian history
+- history documentary
+- Archive Tales
+references:
+- 'Rudolf C. Slatin, Fire and Sword in the Sudan (1896)'
+- 'F. R. Wingate, Mahdiism and the Egyptian Sudan (1891)'
+- 'Charles Royle, The Egyptian Campaigns 1882-1885 (1886)'
+- 'Winston S. Churchill, The River War (1899)'
+- 'P. M. Holt, The Mahdist State in the Sudan 1881-1898 (Oxford, 1958)'
+- 'Wikipedia: Muhammad Ahmad; Mahdist War; Siege of Khartoum; Battle of Shaykan; Battle of Omdurman; Abdallahi ibn Muhammad'
+scenes:
+- id: cold-open
+  narration: Before dawn on the twenty sixth of January 1885, thousands of men crossed the low water of the White Nile and
+    poured into Khartoum, the capital of the Sudan. The city had been under siege for ten months. Its people were starving.
+    At the governor's palace, the British general who had held the city, Charles Gordon, was killed. Two days later, two
+    British steamers came up the river with a relief force, saw the flag over the palace was gone, and turned back. The
+    man who had taken Khartoum was a religious teacher from a family of Nile boatbuilders. His followers believed he was
+    the Mahdi, the guided one, sent by God at the end of time. This month a famous film brings the word Mahdi to cinemas
+    around the world. This is the real story behind it.
+  images:
+  - {file: "curid:10320149"}
+  - {file: "curid:51159310"}
+  - {file: "curid:36665317"}
+  candidates:
+  - Khartoum 1885 engraving
+  - death of General Gordon
+- id: mahdi
+  chapter: I. The Guided One
+  narration: Muhammad Ahmad was born in 1844, on an island in the Nile near Dongola, in the northern Sudan. His father built
+    boats. As a young man he joined a Sufi order, studied the Quran, and became known for living very simply. He settled on
+    Aba Island, on the White Nile, and people came from far away to hear him. In Muslim tradition, many believed that before
+    the end of the world a leader would come, the Mahdi, who would restore justice. In June 1881 Muhammad Ahmad told his
+    closest followers that he was that man, and he began to write letters calling the people of the Sudan to join him.
+    His followers called themselves the Ansar, the helpers, the name of the first supporters of the Prophet Muhammad. The
+    British would call them dervishes.
+  images:
+  - {file: "curid:51159398"}
+  - {file: "curid:51159310"}
+  - {file: "curid:47906765"}
+  - {file: "curid:175114749"}
+  candidates:
+  - Muhammad Ahmad Mahdi portrait
+  - Aba Island White Nile
+- id: war
+  chapter: II. The Turkiyya
+  narration: Why did so many listen? For sixty years the Sudan had been ruled from Egypt, by an administration the Sudanese
+    called the Turkiyya, the rule of the Turks. Taxes were heavy and often collected by force. In the 1870s Egypt brought
+    in European and American officers as governors, and they began to suppress the slave trade, on which many merchants
+    and tribes in the Sudan depended. And Egypt itself was weak. It was deep in debt, and in 1882 British troops occupied
+    it. In August 1881 the government sent soldiers to Aba Island to arrest the Mahdi. His followers, armed mostly with
+    spears and sticks, defeated them. To many, that was a sign. He moved south west into the hills of Kordofan, and the
+    revolt spread from village to village. In January 1883 the Ansar took El Obeid, the largest town in the west.
+  images:
+  - {file: "curid:139516492"}
+  - {file: "curid:395836"}
+  - {file: "curid:37043471"}
+  - {file: "curid:203479463"}
+  - {file: "curid:203479465"}
+  - {file: "curid:92662434"}
+  - {file: "curid:173589578"}
+  candidates:
+  - Sudan 1884 rebellion map
+  - The Graphic 1884 Soudan
+- id: hicks-1883
+  chapter: III. The Army in the Desert
+  narration: Egypt sent a new army to crush the revolt, led by a retired British officer, William Hicks, now Hicks Pasha.
+    He had about eight thousand men, many of them conscripts, some sent in chains. In September 1883 they marched west into
+    Kordofan, without good guides, through dry scrub where the wells had been filled in or held by the enemy. The Mahdi's
+    forces followed them for weeks, cutting off stragglers. At the beginning of November, at a place called Shaykan, near
+    El Obeid, the column was surrounded in thick forest and destroyed. Hicks and almost all his men were killed. The news
+    took weeks to reach Cairo and London. After Shaykan, the Mahdi controlled most of the Sudan, and the captured rifles
+    and cannon now belonged to his army.
+  images:
+  - {file: "curid:42169342"}
+  - {file: "curid:42592096"}
+  candidates:
+  - Hicks Pasha 1883
+  - battle of El Obeid 1883 engraving
+- id: gordon
+  chapter: IV. Chinese Gordon
+  narration: In London, the government of William Gladstone decided that the Sudan could not be held. Egypt would pull its
+    garrisons and civilians out, and someone had to organise it. The newspapers demanded one man, Major General Charles
+    George Gordon. He was famous as Chinese Gordon, for leading an army in China in the 1860s, and he had already governed
+    the Sudan for Egypt, from 1877 to 1880. He was deeply religious, brave, stubborn and difficult to control. He left London
+    in January 1884, and on the eighteenth of February he arrived in Khartoum, where crowds welcomed him. He burned the old
+    tax records in public. But Gordon did not want to simply leave. He believed that abandoning the city would hand the whole
+    Nile valley to the Mahdi, and he began to prepare its defence.
+  images:
+  - {file: "curid:10498988"}
+  - {file: "curid:70053831"}
+  - {file: "curid:85552469"}
+  - {file: "curid:154595849"}
+  - {file: "curid:160955905"}
+  - {file: "curid:36318393"}
+  candidates:
+  - General Gordon portrait
+  - Vanity Fair Gordon 1881
+- id: khartoum-city
+  chapter: V. The City Between Two Niles
+  narration: Khartoum stood where the Blue Nile and the White Nile meet, with water on two sides and the desert on the third.
+    It had a governor's palace on the river, a mission, a hospital, markets, and a population of some thirty to forty thousand,
+    Sudanese, Egyptians, Greeks and others. Gordon dug a line of earthworks across the open side, from river to river, laid
+    mines, and armed small paddle steamers with guns and iron plates to patrol the Nile. By March 1884 the tribes around
+    the city had gone over to the Mahdi, and the telegraph line to the north was cut. Messages now had to be smuggled through
+    the desert by runners, hidden in the soles of sandals or rolled into tiny tubes.
+  images:
+  - {file: "curid:10320149"}
+  - {file: "curid:101140218"}
+  - {file: "curid:101140319"}
+  - {file: "curid:16819228"}
+  candidates:
+  - Khartoum 1880s view
+  - governor's palace Khartoum
+- id: khartoum-siege
+  chapter: VI. The Siege
+  narration: Through the summer and autumn of 1884 the siege tightened. Gordon ran out of coins, so he printed his own money,
+    notes signed in his own hand, and promised that the government would pay them later. He had medals made for the defenders
+    of the city. His steamers raided along the river for grain. He kept a journal, full of sharp comments about the politicians
+    in London. In September he sent his second in command, Colonel Stewart, north on the steamer Abbas with his reports. The
+    Abbas ran aground on the way, and Stewart and the men with him were killed. In October the Mahdi himself arrived
+    outside Khartoum with his main army. Food began to run out. People ate donkeys, dogs, and the gum of acacia trees.
+  images:
+  - {file: "curid:92869676"}
+  - {file: "curid:93240907"}
+  - {file: "curid:93240913"}
+  - {file: "curid:170924051"}
+  - {file: "curid:43965063"}
+  - {file: "curid:43965069"}
+  - {file: "curid:92723548"}
+  candidates:
+  - siege of Khartoum 1884 banknote
+  - Gordon siege medal
+  - plan of Khartoum
+- id: relief
+  chapter: VII. Too Late
+  narration: In Britain the public was furious that Gordon had been left alone. Queen Victoria pressed the government. In
+    August 1884, Gladstone agreed to send a relief expedition, under General Garnet Wolseley. It was slow. Wolseley chose
+    the Nile route, and hundreds of boats were built and rowed up the river, with experienced boatmen brought from Canada.
+    In December, to save time, a desert column of soldiers on camels set off across the Bayuda desert. On the seventeenth
+    of January 1885 at Abu Klea, the Ansar broke into a British square before they were driven off. Two days later the
+    column reached the Nile at Gubat. There they found four of Gordon's steamers waiting. After three more days of preparation,
+    Sir Charles Wilson went up the river with two of them, and a few soldiers in red coats on board.
+  images:
+  - {file: "curid:85412265"}
+  - {file: "curid:85412270"}
+  - {file: "curid:84897999"}
+  - {file: "curid:138438684"}
+  - {file: "curid:114816885"}
+  - {file: "curid:93240905"}
+  candidates:
+  - Gordon relief expedition 1885
+  - battle of Abu Klea
+  - Nile boats Wolseley
+- id: gordon-death
+  chapter: VIII. The Twenty Sixth of January
+  narration: The Mahdi knew help was coming. In the last days the river fell, and left a gap at the end of the earthworks
+    where the water had been. Before dawn on the twenty sixth of January, the attack came through it. The defenders were
+    too weak from hunger to hold. Accounts disagree about how Gordon died. The most famous version, painted many times,
+    shows him standing calmly at the top of the palace stairs. Others say he was shot in the street. It is said that the
+    Mahdi had wanted him taken alive. His head was cut off and brought to the Mahdi's camp. Thousands of the city's people
+    were killed. On the twenty eighth, Wilson's steamers came within sight of Khartoum, saw that it had fallen, and turned
+    back under fire. In Britain the newspapers printed two words. Too late.
+  images:
+  - {file: "curid:36665317"}
+  - {file: "curid:43535587"}
+  candidates:
+  - General Gordon's last stand
+  - fall of Khartoum 1885
+  - Too late Punch 1885
+- id: martyr
+  chapter: IX. A Hero for the Empire
+  narration: In Britain, Gordon became a martyr almost overnight. Queen Victoria wrote to Gordon's sister of the stain left
+    upon England, and she blamed her own government. Gladstone, whose admirers had called him the G O M, the Grand Old Man, now
+    heard himself called the M O G, the Murderer of Gordon. Within months his government fell, though over a budget vote
+    rather than the Sudan. Churches held memorial services, schools collected money in Gordon's name, and books about his
+    last days sold in huge numbers. In 1893 the painter George William Joy showed Gordon alone at the top of the palace
+    stairs, facing the spears, and that picture became the way most people imagined the end. It also hid how complicated
+    the story had been, and how many Sudanese had died on both sides. For the British public the account was not closed.
+    Many of them wanted Khartoum back.
+  images:
+  - {file: "curid:11442044"}
+  - {file: "curid:70001025"}
+  - {file: "curid:69959393"}
+  - {file: "curid:43535528"}
+  candidates:
+  - General Gordon's last stand Joy 1893
+  - Gladstone 1885 cartoon
+  - Gordon memorial 1885
+- id: khalifa
+  chapter: X. The Khalifa
+  narration: The Mahdi did not live to enjoy his victory. On the twenty second of June 1885, less than five months after
+    Khartoum fell, he died in Omdurman, across the river, probably of typhus. He was about forty. His chosen successor, the
+    Khalifa Abdallahi ibn Muhammad, ruled the new Mahdist state for thirteen years. He built it into a strict religious state
+    with its capital at Omdurman, and its army fought wars on every border, against Ethiopia, against Egypt in the north, and
+    against rebels inside the country. One of his prisoners was an Austrian officer, Rudolf Slatin, the former governor of
+    Darfur, who had surrendered in 1883. Slatin lived for eleven years in the Khalifa's court. In 1895 he escaped, and his
+    book, Fire and Sword in the Sudan, became the main source for how the Mahdist state looked from inside.
+  images:
+  - {file: "curid:37043467"}
+  - {file: "curid:116893695"}
+  - {file: "curid:37043470"}
+  - {file: "curid:37043473"}
+  candidates:
+  - Khalifa Abdallahi
+  - Slatin Pasha
+  - Omdurman 1890s
+- id: sudan-life
+  chapter: XI. The Years of Hunger
+  narration: For ordinary people the Mahdist years were hard. Wars and forced movements of whole tribes to Omdurman left
+    fields unplanted. In 1888 the rains failed, and the famine that followed is remembered in the Sudan as the famine of
+    the year six, after the year in the Islamic calendar. Locusts and disease followed. Nobody knows how many died. Some
+    historians estimate that the population of the Sudan fell by millions between 1881 and 1898, from war, famine and disease
+    together, but the numbers are uncertain and still argued about. In Omdurman, meanwhile, the Mahdi's tomb with its dome
+    became the centre of the state, and pilgrims came to it from all over the country.
+  images:
+  - {file: "curid:42167630"}
+  - {file: "curid:42168630"}
+  candidates:
+  - Omdurman Mahdi tomb 1890s
+  - Sudan famine 1889
+- id: omdurman-1898
+  chapter: XII. Omdurman
+  narration: In 1896 Britain and Egypt decided to take the Sudan back. The army was led by Herbert Kitchener. He moved
+    slowly and methodically, and built a railway straight across the Nubian desert to carry his supplies. On the second of
+    September 1898, outside Omdurman, about fifty thousand men of the Khalifa's army attacked his force of some twenty five
+    thousand across open ground. Kitchener had modern rifles, artillery, gunboats on the river and Maxim machine guns. In
+    a few hours about ten thousand of the Khalifa's men were killed, and many more wounded. Kitchener's army lost fewer than
+    fifty men killed. A young cavalry officer and war correspondent, Winston Churchill, rode in the charge of the twenty
+    first Lancers that day. The Khalifa escaped, and was killed a year later. Kitchener had the Mahdi's tomb destroyed.
+  images:
+  - {file: "curid:92715510"}
+  - {file: "curid:175386527"}
+  - {file: "curid:92715513"}
+  - {file: "curid:11347703"}
+  - {file: "curid:24261822"}
+  - {file: "curid:62455373"}
+  candidates:
+  - battle of Omdurman 1898
+  - Kitchener 1898
+  - 21st Lancers Omdurman
+- id: legacy
+  chapter: XIII. From the Nile to Arrakis
+  narration: The Sudan was then ruled jointly by Britain and Egypt until it became independent, on the first of January
+    1956. The Mahdi's family remained a powerful force in Sudanese politics. His son rebuilt the tomb in Omdurman in the
+    1940s, and his great grandson, Sadiq al-Mahdi, was twice prime minister. In 1965 an American writer, Frank Herbert,
+    published a novel about a desert planet. In it, the desert people wait for a promised leader, and they call him the
+    Mahdi. Herbert had read deeply about religion, the desert, and the British Empire in the Middle East, and he used the
+    word to ask a question that the real story also asks. What happens when a people's hope is placed in one man, and that
+    man leads them to war? In the Sudan, it was not a story. It was eighteen years of real lives.
+  images:
+  - {file: "curid:37043453"}
+  candidates:
+  - Mahdi tomb Omdurman
+  - Sudan independence 1956
+- id: closing
+  narration: Next in this series, Lawrence of Arabia and the real desert revolt. If you enjoyed this film, subscribe to
+    Archive Tales.
+  candidates: []
+summary: Before Frank Herbert gave the word Mahdi to the desert people of Dune, it belonged to a real man. In 1881 Muhammad
+  Ahmad, a holy man from a family of Nile boatbuilders, declared himself the Mahdi and raised the Sudan against Egyptian
+  rule. Hicks Pasha's army vanished in the desert, General Gordon was sent to evacuate Khartoum and stayed, and the relief
+  expedition arrived two days too late. The Mahdist state, the Khalifa, the famine years and the battle of Omdurman in 1898,
+  told neutrally with period engravings, maps and photographs from 1884-1898.
