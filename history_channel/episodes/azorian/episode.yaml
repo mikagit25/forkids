@@ -25,6 +25,7 @@ summary: 'Sources: declassified CIA documents (IDs and links below). This video 
   and information from other public accounts is labelled as such.
 
   '
+intro_chapter: Pacific Ocean, 18 July 1974
 scenes:
 - id: cold-open
   montage: true
@@ -1093,3 +1094,100 @@ thumbnail:
   scene: glomar
   big: PROJECT AZORIAN
   small: 1974 · THE CIA'S SECRET SUBMARINE HEIST
+localizations:
+  es:
+    title: 'Proyecto AZORIAN: el plan secreto de la CIA para robar un submarino soviético del fondo del Pacífico'
+    subtitle: 'Desclasificado: Howard Hughes, un falso barco minero y un submarino soviético perdido, con las palabras de
+      la propia CIA'
+    summary: En 1968 el submarino soviético K-129 se hundió en el Pacífico con 98 hombres. La CIA construyó en secreto el
+      Hughes Glomar Explorer, disfrazado de barco minero de Howard Hughes, para sacarlo del fondo a cinco kilómetros de profundidad.
+      Contado con documentos desclasificados de la CIA; donde los documentos están tachados, lo decimos.
+    chapters:
+    - Océano Pacífico, 18 de julio de 1974
+    - I. El submarino que desapareció
+    - II. Una idea imposible
+    - III. Howard Hughes se dedica a la minería
+    - IV. Casi cancelado
+    - V. Alrededor de Sudamérica
+    - VI. Al otro lado del canal de los soviéticos
+    - VII. El presidente da luz verde
+    - VIII. En posición
+    - IX. ¿Qué hacen aquí?
+    - X. Los espectadores
+    - XI. Tachado
+    - XII. Seis marineros
+    - XIII. El robo
+    - XIV. Ni confirmar ni desmentir
+    - XV. ¿Valió la pena?
+  pt:
+    title: 'Projeto AZORIAN: o plano secreto da CIA para roubar um submarino soviético do fundo do Pacífico'
+    subtitle: 'Desclassificado: Howard Hughes, um falso navio de mineração e um submarino soviético perdido, nas palavras
+      da própria CIA'
+    summary: Em 1968 o submarino soviético K-129 afundou no Pacífico com 98 homens. A CIA construiu em segredo o Hughes Glomar
+      Explorer, disfarçado de navio de mineração de Howard Hughes, para o tirar do fundo a cinco quilômetros de profundidade.
+      Contado com documentos desclassificados da CIA; onde os documentos estão riscados, dizemos isso.
+    chapters:
+    - Oceano Pacífico, 18 de julho de 1974
+    - I. O submarino que desapareceu
+    - II. Uma ideia impossível
+    - III. Howard Hughes vai minerar
+    - IV. Quase cancelado
+    - V. À volta da América do Sul
+    - VI. Do outro lado do canal dos soviéticos
+    - VII. O presidente autoriza
+    - VIII. Em posição
+    - IX. O que fazem aqui?
+    - X. A plateia
+    - XI. Riscado
+    - XII. Seis marinheiros
+    - XIII. O assalto
+    - XIV. Nem confirmar nem negar
+    - XV. Valeu a pena?
+  fr:
+    title: 'Projet AZORIAN : le plan secret de la CIA pour voler un sous-marin soviétique au fond du Pacifique'
+    subtitle: 'Déclassifié : Howard Hughes, un faux navire minier et un sous-marin soviétique disparu, dans les mots de la
+      CIA elle-même'
+    summary: En 1968, le sous-marin soviétique K-129 coule dans le Pacifique avec 98 hommes. La CIA construit en secret le
+      Hughes Glomar Explorer, déguisé en navire minier de Howard Hughes, pour le remonter de cinq kilomètres de fond. Raconté
+      avec les documents déclassifiés de la CIA ; là où ils sont caviardés, nous le disons.
+    chapters:
+    - Océan Pacifique, 18 juillet 1974
+    - I. Le sous-marin disparu
+    - II. Une idée impossible
+    - III. Howard Hughes se lance dans les mines
+    - IV. Presque annulé
+    - V. Autour de l'Amérique du Sud
+    - VI. En face des Soviétiques
+    - VII. Le président dit oui
+    - VIII. En position
+    - IX. Que faites-vous ici ?
+    - X. Les spectateurs
+    - XI. Caviardé
+    - XII. Six marins
+    - XIII. Le cambriolage
+    - XIV. Ni confirmer ni démentir
+    - XV. Cela valait-il le coup ?
+  de:
+    title: 'Projekt AZORIAN: Der geheime Plan der CIA, ein sowjetisches U-Boot vom Grund des Pazifiks zu stehlen'
+    subtitle: 'Freigegeben: Howard Hughes, ein falsches Bergbauschiff und ein verlorenes sowjetisches U-Boot, in den Worten
+      der CIA selbst'
+    summary: 1968 sank das sowjetische U-Boot K-129 mit 98 Mann im Pazifik. Die CIA baute heimlich die Hughes Glomar Explorer,
+      getarnt als Bergbauschiff von Howard Hughes, um es aus fünf Kilometern Tiefe zu heben. Erzählt mit freigegebenen CIA-Dokumenten;
+      wo sie geschwärzt sind, sagen wir es.
+    chapters:
+    - Pazifik, 18. Juli 1974
+    - I. Das verschwundene U-Boot
+    - II. Eine unmögliche Idee
+    - III. Howard Hughes geht in den Bergbau
+    - IV. Fast abgesagt
+    - V. Rund um Südamerika
+    - VI. Gegenüber den Sowjets
+    - VII. Der Präsident sagt ja
+    - VIII. Auf Position
+    - IX. Was machen Sie hier?
+    - X. Die Zuschauer
+    - XI. Geschwärzt
+    - XII. Sechs Seeleute
+    - XIII. Der Einbruch
+    - XIV. Weder bestätigen noch dementieren
+    - XV. War es das wert?

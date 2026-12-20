@@ -506,3 +506,97 @@ scenes:
   narration: If you enjoyed this flight through the archives, subscribe to Archive Tales.
   candidates: []
   images: []
+summary: On the night of 21 May 1927, a 25-year-old airmail pilot landed at Le Bourget after thirty three and a half hours
+  alone over the Atlantic, and 150,000 people broke through the fences to reach him. The Orteig Prize, the rivals who crashed
+  or vanished, the plane built in sixty days, the night of fog, ice and sleep over the ocean, the fishing boats off Ireland,
+  the Lindbergh boom, and the darker later life of the most famous man in the world. Told with 1927 newspapers and archive
+  photographs.
+localizations:
+  es:
+    title: 'Lindbergh 1927: el vuelo solitario de Nueva York a París'
+    subtitle: 'Sin radio, sin paracaídas, sin ventana delantera: treinta y tres horas y media solo sobre el Atlántico y 150.000
+      personas esperando en Le Bourget'
+    summary: La noche del 21 de mayo de 1927 un piloto de correo aéreo de 25 años aterrizó en Le Bourget tras treinta y tres
+      horas y media solo sobre el Atlántico, y 150.000 personas rompieron las vallas para llegar hasta él. El premio Orteig,
+      los rivales que se estrellaron o desaparecieron, el avión construido en sesenta días, la noche de niebla, hielo y sueño
+      sobre el océano y la vida posterior del hombre más famoso del mundo.
+    chapters:
+    - París, 21 de mayo de 1927
+    - I. Veinticinco mil dólares
+    - II. La carrera de 1927
+    - III. El piloto de correo
+    - IV. Construido en sesenta días
+    - V. Roosevelt Field
+    - VI. Noche sobre el Atlántico
+    - VII. Barcos de pesca
+    - VIII. Le Bourget
+    - IX. Lucky Lindy
+    - X. Los demás
+    - XI. La fiebre Lindbergh
+    - XII. Después del vuelo
+  pt:
+    title: 'Lindbergh 1927: o voo solitário de Nova York a Paris'
+    subtitle: 'Sem rádio, sem paraquedas, sem janela da frente: trinta e três horas e meia sozinho sobre o Atlântico e 150
+      mil pessoas à espera em Le Bourget'
+    summary: Na noite de 21 de maio de 1927 um piloto do correio aéreo de 25 anos pousou em Le Bourget depois de trinta e
+      três horas e meia sozinho sobre o Atlântico, e 150 mil pessoas romperam as cercas para chegar até ele. O prêmio Orteig,
+      os rivais que caíram ou desapareceram, o avião construído em sessenta dias, a noite de nevoeiro, gelo e sono sobre o
+      oceano e a vida posterior do homem mais famoso do mundo.
+    chapters:
+    - Paris, 21 de maio de 1927
+    - I. Vinte e cinco mil dólares
+    - II. A corrida de 1927
+    - III. O piloto do correio
+    - IV. Construído em sessenta dias
+    - V. Roosevelt Field
+    - VI. Noite sobre o Atlântico
+    - VII. Barcos de pesca
+    - VIII. Le Bourget
+    - IX. Lucky Lindy
+    - X. Os outros
+    - XI. A febre Lindbergh
+    - XII. Depois do voo
+  fr:
+    title: 'Lindbergh 1927 : le vol en solitaire de New York à Paris'
+    subtitle: 'Sans radio, sans parachute, sans vitre avant : trente-trois heures et demie seul au-dessus de l''Atlantique
+      et 150 000 personnes au Bourget'
+    summary: Le soir du 21 mai 1927, un pilote postal de 25 ans se pose au Bourget après trente-trois heures et demie seul
+      au-dessus de l'Atlantique, et 150 000 personnes renversent les barrières pour l'atteindre. Le prix Orteig, les rivaux
+      écrasés ou disparus, dont Nungesser et Coli, l'avion construit en soixante jours, la nuit de brouillard, de givre et
+      de sommeil, et la vie ultérieure de l'homme le plus célèbre du monde.
+    chapters:
+    - Paris, 21 mai 1927
+    - I. Vingt-cinq mille dollars
+    - II. La course de 1927
+    - III. Le pilote postal
+    - IV. Construit en soixante jours
+    - V. Roosevelt Field
+    - VI. La nuit sur l'Atlantique
+    - VII. Les bateaux de pêche
+    - VIII. Le Bourget
+    - IX. Lucky Lindy
+    - X. Les autres
+    - XI. La fièvre Lindbergh
+    - XII. Après le vol
+  de:
+    title: 'Lindbergh 1927: Der Alleinflug von New York nach Paris'
+    subtitle: 'Kein Funk, kein Fallschirm, kein Frontfenster: dreiunddreißigeinhalb Stunden allein über dem Atlantik und 150.000
+      Menschen in Le Bourget'
+    summary: In der Nacht zum 22. Mai 1927 landete ein 25-jähriger Luftpostpilot nach dreiunddreißigeinhalb Stunden allein
+      über dem Atlantik in Le Bourget, und 150.000 Menschen durchbrachen die Zäune. Der Orteig-Preis, die Rivalen, die abstürzten
+      oder verschwanden, das in sechzig Tagen gebaute Flugzeug, die Nacht aus Nebel, Eis und Müdigkeit über dem Ozean und
+      das spätere Leben des berühmtesten Mannes der Welt.
+    chapters:
+    - Paris, 21. Mai 1927
+    - I. Fünfundzwanzigtausend Dollar
+    - II. Das Rennen von 1927
+    - III. Der Luftpostpilot
+    - IV. In sechzig Tagen gebaut
+    - V. Roosevelt Field
+    - VI. Nacht über dem Atlantik
+    - VII. Fischerboote
+    - VIII. Le Bourget
+    - IX. Lucky Lindy
+    - X. Die anderen
+    - XI. Der Lindbergh-Boom
+    - XII. Nach dem Flug

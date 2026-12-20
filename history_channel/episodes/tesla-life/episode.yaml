@@ -334,3 +334,84 @@ summary: Nikola Tesla gave the world the alternating current motor and the AC po
   idea drawn in the sand of a Budapest park, to Edison's workshop, Westinghouse and the war of the currents, Niagara Falls,
   the man-made lightning of Colorado Springs, the abandoned Wardenclyffe tower, the pigeons and the seized trunks. The real
   story of the man behind the famous name, told with period photographs, patents and magazines.
+localizations:
+  es:
+    title: 'Nikola Tesla: la verdadera historia del hombre detrás del famoso nombre (1856-1943)'
+    subtitle: 'Dio al mundo la corriente alterna, murió solo en un hotel y hoy se le conoce sobre todo por una marca de coches'
+    summary: 'Nikola Tesla dio al mundo el motor de corriente alterna y el sistema eléctrico que todavía alimenta casi todas las casas de la Tierra, pero murió solo y endeudado en un hotel de Nueva York en enero de 1943. Del hijo de un sacerdote de Lika y la idea dibujada en la arena de un parque de Budapest, al taller de Edison, Westinghouse y la guerra de las corrientes, el Niágara, los rayos artificiales de Colorado Springs, la torre abandonada de Wardenclyffe, las palomas y los baúles confiscados.'
+    chapters:
+    - Nueva York, 7 de enero de 1943
+    - I. El hijo de un sacerdote de Lika
+    - II. La idea en el parque
+    - III. Trabajando para Edison
+    - IV. Cavando zanjas
+    - V. La guerra de las corrientes
+    - VI. Una ciudad de luz
+    - VII. Niágara
+    - VIII. Rayos en Colorado
+    - IX. La torre
+    - X. El dinero
+    - XI. ¿Quién inventó la radio?
+    - XII. Las palomas
+    - XIII. Los baúles confiscados
+    - XIV. El nombre
+  pt:
+    title: 'Nikola Tesla: a verdadeira história do homem por trás do nome famoso (1856-1943)'
+    subtitle: 'Deu ao mundo a corrente alternada, morreu sozinho num quarto de hotel e hoje é mais conhecido como nome de uma marca de carros'
+    summary: 'Nikola Tesla deu ao mundo o motor de corrente alternada e o sistema elétrico que ainda abastece quase todas as casas da Terra, mas morreu sozinho e endividado num hotel de Nova York em janeiro de 1943. Do filho de um padre de Lika e da ideia desenhada na areia de um parque de Budapeste, à oficina de Edison, Westinghouse e a guerra das correntes, Niágara, os raios artificiais de Colorado Springs, a torre abandonada de Wardenclyffe, os pombos e os baús confiscados.'
+    chapters:
+    - Nova York, 7 de janeiro de 1943
+    - I. O filho de um padre de Lika
+    - II. A ideia no parque
+    - III. Trabalhando para Edison
+    - IV. Cavando valas
+    - V. A guerra das correntes
+    - VI. Uma cidade de luz
+    - VII. Niágara
+    - VIII. Raios no Colorado
+    - IX. A torre
+    - X. Dinheiro
+    - XI. Quem inventou o rádio?
+    - XII. Os pombos
+    - XIII. Os baús confiscados
+    - XIV. O nome
+  fr:
+    title: 'Nikola Tesla : la vraie histoire de l''homme derrière le nom célèbre (1856-1943)'
+    subtitle: 'Il a donné au monde le courant alternatif, est mort seul dans une chambre d''hôtel et n''est plus connu aujourd''hui que comme une marque de voitures'
+    summary: 'Nikola Tesla a donné au monde le moteur à courant alternatif et le réseau électrique qui alimente encore presque toutes les maisons de la Terre, mais il est mort seul et endetté dans un hôtel de New York en janvier 1943. Du fils de prêtre de la Lika et de l''idée tracée dans le sable d''un parc de Budapest, à l''atelier d''Edison, Westinghouse et la guerre des courants, le Niagara, la foudre artificielle de Colorado Springs, la tour abandonnée de Wardenclyffe, les pigeons et les malles saisies.'
+    chapters:
+    - New York, 7 janvier 1943
+    - I. Un fils de prêtre de la Lika
+    - II. L'idée dans le parc
+    - III. Chez Edison
+    - IV. Creuser des fossés
+    - V. La guerre des courants
+    - VI. Une ville de lumière
+    - VII. Niagara
+    - VIII. La foudre au Colorado
+    - IX. La tour
+    - X. L'argent
+    - XI. Qui a inventé la radio ?
+    - XII. Les pigeons
+    - XIII. Les malles saisies
+    - XIV. Le nom
+  de:
+    title: 'Nikola Tesla: Die wahre Geschichte des Mannes hinter dem berühmten Namen (1856-1943)'
+    subtitle: 'Er schenkte der Welt den Wechselstrom, starb allein in einem Hotelzimmer und ist heute vor allem als Automarke bekannt'
+    summary: 'Nikola Tesla gab der Welt den Wechselstrommotor und das Stromnetz, das bis heute fast jedes Haus der Erde versorgt, doch er starb im Januar 1943 allein und verschuldet in einem New Yorker Hotel. Vom Priestersohn aus der Lika und der Idee, die er in den Sand eines Budapester Parks zeichnete, über Edisons Werkstatt, Westinghouse und den Stromkrieg, die Niagarafälle, die künstlichen Blitze von Colorado Springs, den verlassenen Wardenclyffe-Turm bis zu den Tauben und den beschlagnahmten Koffern.'
+    chapters:
+    - New York, 7. Januar 1943
+    - I. Ein Priestersohn aus der Lika
+    - II. Die Idee im Park
+    - III. Bei Edison
+    - IV. Gräben ausheben
+    - V. Der Stromkrieg
+    - VI. Eine Stadt aus Licht
+    - VII. Niagara
+    - VIII. Blitze in Colorado
+    - IX. Der Turm
+    - X. Geld
+    - XI. Wer erfand das Radio?
+    - XII. Die Tauben
+    - XIII. Die beschlagnahmten Koffer
+    - XIV. Der Name
