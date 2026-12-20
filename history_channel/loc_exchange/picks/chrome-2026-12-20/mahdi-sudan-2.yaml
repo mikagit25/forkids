@@ -1,0 +1,115 @@
+episode: mahdi-sudan-1885
+source: wikimedia-commons
+collected: 2026-12-20
+note: "Gap fill for hicks/sudan-life/legacy/martyr. Joy painting 'General Gordon's Last Stand' and Punch 1885 'Too Late' not found as separate PD files on Commons. Excluded Gordon head scene."
+items:
+  - gap: hicks-1883
+    file: "File:Route of Hicks' Army.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Route_of_Hicks'_Army.jpg"
+    size: 1862x1904
+    date: "1900"
+    license: "Public domain"
+    note: "map of Hicks' march to Shaykan"
+  - gap: hicks-1883
+    file: "File:Cassell's history of the war in the Soudan (1885) (14597431449).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Cassell's_history_of_the_war_in_the_Soudan_(1885)_(14597431449).jpg"
+    size: 2168x1892
+    date: "1885"
+    license: "No known restrictions"
+    note: "check content (El Obeid/Hicks)"
+  - gap: hicks-1883
+    file: "File:Sr-teresa-grigolini.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Sr-teresa-grigolini.jpg"
+    size: 1518x1151
+    date: "1883"
+    license: "Public domain"
+    note: "Sister Teresa Grigolini, captured at El Obeid 1883 (check fit)"
+  - gap: hicks-1883
+    file: "File:Tod des Generals Hicks (cropped).png"
+    url: "https://commons.wikimedia.org/wiki/File:Tod_des_Generals_Hicks_(cropped).png"
+    size: 1847x1216
+    date: "1896"
+    license: "Public domain"
+    note: "CHECK: 'Death of Hicks' battle illustration — use only if not graphic"
+  - gap: hicks-1883
+    file: "File:The Nile Basin.png"
+    url: "https://commons.wikimedia.org/wiki/File:The_Nile_Basin.png"
+    size: 1186x2816
+    date: "1892"
+    license: "Public domain"
+    note: "map"
+  - gap: sudan-life
+    file: "File:SLATIN(1896) p633 OMDURMAN, COMING FROM MARKET.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:SLATIN(1896)_p633_OMDURMAN,_COMING_FROM_MARKET.jpg"
+    size: 1847x1472
+    date: "1896"
+    license: "Public domain"
+    note: "Omdurman street life 1890s"
+  - gap: sudan-life
+    file: "File:SLATIN(1896) p619 OMDURMAN, IN THE SLAVE MARKET.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:SLATIN(1896)_p619_OMDURMAN,_IN_THE_SLAVE_MARKET.jpg"
+    size: 1291x1921
+    date: "1896"
+    license: "Public domain"
+    note: "sensitive — neutral context only"
+  - gap: legacy
+    file: "File:Mahdi Grave in Omdurman.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Mahdi_Grave_in_Omdurman.jpg"
+    size: 1200x1600
+    date: "2004"
+    license: "Public domain"
+    note: "Mahdi's tomb today"
+  - gap: legacy
+    file: "File:Tomb of The Mahdi (8626640228).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Tomb_of_The_Mahdi_(8626640228).jpg"
+    size: 1024x768
+    date: "2013"
+    license: "CC BY 2.0"
+    note: "attribution from Commons page"
+  - gap: legacy
+    file: "File:Omdurmanmosque.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Omdurmanmosque.jpg"
+    size: 2231x1662
+    date: "2004"
+    license: "CC BY 3.0"
+    note: "check: tomb/mosque; attribution"
+  - gap: martyr
+    file: "File:Acgladstone2.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Acgladstone2.jpg"
+    size: 1133x1536
+    date: "1879"
+    license: "Public domain"
+    note: "Gladstone"
+  - gap: martyr
+    file: "File:William Ewart Gladstone, 1892 (cropped).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:William_Ewart_Gladstone,_1892_(cropped).jpg"
+    size: 2176x2932
+    date: "1892"
+    license: "Public domain"
+  - gap: martyr
+    file: "File:William Ewart Gladstone - Harper's Weekly 1894-03-17.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:William_Ewart_Gladstone_-_Harper's_Weekly_1894-03-17.jpg"
+    size: 4155x6221
+    date: "1894"
+    license: "Public domain"
+  - gap: martyr
+    file: "File:Gordon Memorial, New Brompton, England-LCCN2002708002.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Gordon_Memorial,_New_Brompton,_England-LCCN2002708002.jpg"
+    size: 3691x2770
+    date: "1890-1900"
+    license: "Public domain"
+    note: "LOC photochrom"
+  - gap: martyr
+    file: "File:Gordon's Statue (1906) - TIMEA.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Gordon's_Statue_(1906)_-_TIMEA.jpg"
+    size: 757x1024
+    date: "1906"
+    license: "Public domain"
+    note: "Gordon on camel statue"
+  - gap: martyr
+    file: "File:Sudan Khartoum Profile Gordon Statue 1936.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Sudan_Khartoum_Profile_Gordon_Statue_1936.jpg"
+    size: 3424x4433
+    date: "1936"
+    license: "Public domain"
+    note: "statue in Khartoum (removed 1958)"
