@@ -416,6 +416,10 @@ scenes:
   - {file: "curid:395836"}
   - {file: "curid:62455373"}
   candidates: []
+shorts:
+- {from: 182, to: 189, hook: "Where Dune got the word Mahdi", title: "The Real Mahdi Behind Dune"}
+- {from: 79, to: 90, hook: "A besieged general prints his own money", title: "Gordon's Khartoum Banknotes, 1884"}
+- {from: 44, to: 55, hook: "An army of 8,000 vanished in the desert", title: "Hicks Pasha's Lost Army, Sudan 1883"}
 content_warning: true
 summary: Before Frank Herbert gave the word Mahdi to the desert people of Dune, it belonged to a real man. In 1881 Muhammad
   Ahmad, a holy man from a family of Nile boatbuilders, declared himself the Mahdi and raised the Sudan against Egyptian
