@@ -58,6 +58,9 @@ scenes:
       - {file: "curid:69970203", match: "Peshtigo stood on a river of the same name"}
       - {file: "curid:49646456", match: "It ran sawmills"}
       - {file: "curid:49646472"}
+      - {file: "curid:11538955"}
+      - {file: "curid:11539784"}
+      - {file: "curid:97072197"}
   - id: drought
     chapter: "II. A Dry Year"
     date: "September 1871"
@@ -200,6 +203,9 @@ scenes:
       - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95-n24", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n24.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95/page/n24", rights: "Public domain (published 1871)", title: "Every Saturday: map of Chicago showing the burned district, Oct 1871", date: "1871-10-21"}   # LoC via Chrome
       - {file: "web:ia:sim_harpers-weekly_1871-11-04_15_775-p12", image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n11.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-04_15_775/page/n11", rights: "Public domain (published 1871)", title: "Harper's Weekly 'The Burning of Chicago - fugitives through the Potter's Field toward Lincoln Park' (printed sideways - rotate 90)", date: "1871-11-04", note: "suggested: chicago (same night)", rotate: 90}   # LoC via Chrome
       - {file: "web:ia:sim_harpers-weekly_1871-10-28_15_774-p1", image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n0.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n0", rights: "Public domain (published 1871)", title: "Harper's Weekly cover, 28 Oct 1871 - crowds fleeing the Chicago fire", date: "1871-10-28", note: "suggested: chicago (same night)"}   # LoC via Chrome
+      - {file: "curid:47210127"}
+      - {file: "curid:66402090"}
+      - {file: "curid:43273197"}
 
   - id: morning
     chapter: "X. Morning"
@@ -284,6 +290,8 @@ scenes:
       - {file: "loc:2017668325", image: "https://tile.loc.gov/storage-services/service/pnp/anrc/02300/02340v.jpg", rights: "American National Red Cross - no known restrictions", title: "Bringing in Burned Refugees from Duluth District. American Red Cross Headquarters established at Duluth, Minnesota to fight the disaster wrought by th", date: "November 1918 [date received]", note: "suggested: firestorm / aftermath atmosphere (later Midwest/Northwest forest fires 1910-1923 - label the year honestly if used); v.jpg checked"}   # LoC via Chrome
       - {file: "loc:2024687203", image: "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d00000/1d00800/1d00873v.jpg", rights: "published 1910 - public domain", title: "Forest fires, Aug. 1910. Here fire traveled thirty mi. per hour. Falcon, Idaho (Great Fire of 1910, burned forest)", date: "1910.", note: "the Big Burn 1910; v.jpg checked"}   # LoC via Chrome
       - {file: "curid:150950404"}
+      - {file: "curid:69263584"}
+      - {file: "curid:133186237"}
 
   - id: closing
     narration: >
