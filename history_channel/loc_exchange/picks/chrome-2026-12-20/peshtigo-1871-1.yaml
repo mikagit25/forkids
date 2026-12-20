@@ -1,0 +1,156 @@
+episode: peshtigo-1871
+source: wikimedia-commons
+collected: 2026-12-20
+note: "Deduped vs peshtigo manifest. Harper's/Leslie's Peshtigo engravings 1871 not on Commons as separate PD files beyond the river refuge one — next: Wisconsin Historical Society / LOC newspapers."
+items:
+  - gap: forest
+    file: "File:Bird's eye view of Peshtigo, Wisconsin Sept. 1871. LOC 93681235.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Bird's_eye_view_of_Peshtigo,_Wisconsin_Sept._1871._LOC_93681235.jpg"
+    size: 5208x4248
+    date: "1871-09"
+    license: "Public domain"
+    note: "town one month before the fire"
+  - gap: forest
+    file: "File:Peshtigo Harbor, Wisconsin, 1871.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Peshtigo_Harbor,_Wisconsin,_1871.jpg"
+    size: 1201x899
+    date: "1871"
+    license: "Public domain"
+  - gap: forest
+    file: "File:The excursion party at Peshtigo saw mills, Wis, by Carbutt, John, 1832-1905.png"
+    url: "https://commons.wikimedia.org/wiki/File:The_excursion_party_at_Peshtigo_saw_mills,_Wis,_by_Carbutt,_John,_1832-1905.png"
+    size: 2737x1401
+    date: "1867"
+    license: "Public domain"
+    note: "photo, Peshtigo mills"
+  - gap: forest
+    file: "File:Mill dam and sash factory, Peshtigo, Wis, by Carbutt, John, 1832-1905.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Mill_dam_and_sash_factory,_Peshtigo,_Wis,_by_Carbutt,_John,_1832-1905.jpg"
+    size: 2737x1377
+    date: "1867"
+    license: "Public domain"
+    note: "dam on Peshtigo River"
+  - gap: river
+    file: "File:Peshtigo Cor. dock on Green Bay, by Carbutt, John, 1832-1905.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Peshtigo_Cor._dock_on_Green_Bay,_by_Carbutt,_John,_1832-1905.jpg"
+    size: 2737x1397
+    date: "1867"
+    license: "Public domain"
+  - gap: river
+    file: "File:Peshtigo Cor. dock on Green Bay, by Carbutt, John, 1832-1905 2.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Peshtigo_Cor._dock_on_Green_Bay,_by_Carbutt,_John,_1832-1905_2.jpg"
+    size: 2737x1402
+    date: "1867"
+    license: "Public domain"
+  - gap: river
+    file: "File:The Peshtigo Fire showing people seeking refuge in the Peshtigo River.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Peshtigo_Fire_showing_people_seeking_refuge_in_the_Peshtigo_River.jpg"
+    size: 1024x768
+    date: "1871"
+    license: "Public domain"
+    note: "engraving of people in the river — no bodies"
+  - gap: drought
+    file: "File:Reconstructed weather map, October 8, 1871.png"
+    url: "https://commons.wikimedia.org/wiki/File:Reconstructed_weather_map,_October_8,_1871.png"
+    size: 986x800
+    date: "1871-10-08"
+    license: "Public domain"
+  - gap: drought
+    file: "File:PSM V22 D740 Increase Allen Lapham.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:PSM_V22_D740_Increase_Allen_Lapham.jpg"
+    size: 1800x2128
+    date: "1882"
+    license: "Public domain"
+    note: "Lapham, father of US weather service (check fit)"
+  - gap: forest
+    file: "File:Chicago & North Western Logging Oconto, WI.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Chicago_&_North_Western_Logging_Oconto,_WI.jpg"
+    size: 2024x3280
+    date: "c.1900"
+    license: "Public domain"
+    note: "logging near Peshtigo"
+  - gap: forest
+    file: "File:Lumber Transport by Horse.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Lumber_Transport_by_Horse.jpg"
+    size: 3232x2008
+    date: "c.1900"
+    license: "Public domain"
+  - gap: forest
+    file: "File:Logging- Transportation- Log Drive - Wisconsin - DPLA - 5124dbb30ef43badc46ff126ad3e012b.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Logging-_Transportation-_Log_Drive_-_Wisconsin_-_DPLA_-_5124dbb30ef43badc46ff126ad3e012b.jpg"
+    size: 3644x2909
+    date: ""
+    license: "Public domain"
+    note: "check date"
+  - gap: firestorm
+    file: "File:Dmachauskas-skogsbrand.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Dmachauskas-skogsbrand.jpg"
+    size: 5257x3359
+    date: "1860"
+    license: "Public domain"
+    note: "forest fire painting"
+  - gap: firestorm
+    file: "File:Pożarlasu.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Po%C5%BCarlasu.jpg"
+    size: 3764x2382
+    date: "1860"
+    license: "Public domain"
+    note: "forest fire painting"
+  - gap: chicago
+    file: "File:Chicago in Flames by Currier & Ives, 1871.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_&_Ives,_1871.jpg"
+    size: 4320x3284
+    date: "1871"
+    license: "Public domain"
+  - gap: chicago
+    file: "File:Chicago in flames- Scene at Randolph Street Bridge LCCN90715935.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Chicago_in_flames-_Scene_at_Randolph_Street_Bridge_LCCN90715935.jpg"
+    size: 6207x4989
+    date: "1871-72"
+    license: "Public domain"
+  - gap: chicago
+    file: "File:The doomed city! Chicago during an appalling ordeal! - the fire demon's carnival - the conflagrations in the West, South and North divisions - graphic sketches from the scene of the disaster (1871) (14592349470).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_doomed_city%21_Chicago_during_an_appalling_ordeal%21_-_the_fire_demon's_carnival_-_the_conflagrations_in_the_West,_South_and_North_divisions_-_graphic_sketches_from_the_scene_of_the_disaster_(1871)_(14592349470).jpg"
+    size: 3068x1954
+    date: "1871"
+    license: "No known restrictions"
+  - gap: ruins
+    file: "File:Chicago Fire of 1871, Ruins of the Drake Block (NBY 1288).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Ruins_of_the_Drake_Block_(NBY_1288).jpg"
+    size: 3199x3600
+    date: "1871"
+    license: "Public domain"
+    note: "Chicago ruins (comparison)"
+  - gap: ruins
+    file: "File:Chicago Fire of 1871, Tremont House (NBY 1547).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Tremont_House_(NBY_1547).jpg"
+    size: 3407x3600
+    date: "1871"
+    license: "Public domain"
+  - gap: ruins
+    file: "File:Chicago Fire of 1871, Wabash Ave. (NBY 1331).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Wabash_Ave._(NBY_1331).jpg"
+    size: 2535x3600
+    date: "1871"
+    license: "Public domain"
+  - gap: legacy
+    file: "File:Sanborn Fire Insurance Map from Peshtigo, Marinette County, Wisconsin. LOC sanborn09660 002-1.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Peshtigo,_Marinette_County,_Wisconsin._LOC_sanborn09660_002-1.jpg"
+    size: 6450x7650
+    date: "1893"
+    license: "Public domain"
+    note: "rebuilt town 1893"
+  - gap: legacy
+    file: "File:19970719 19 Peshtigo Fire Museum, Peshtigo, WI (5875222508).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:19970719_19_Peshtigo_Fire_Museum,_Peshtigo,_WI_(5875222508).jpg"
+    size: 1799x1206
+    date: "1997"
+    license: "CC BY 2.0"
+    note: "attribution"
+  - gap: legacy
+    file: "File:Who'll stand by him? - Keppler. LCCN2011647504.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Who'll_stand_by_him%3F_-_Keppler._LCCN2011647504.jpg"
+    size: 4248x5635
+    date: "1909"
+    license: "Public domain"
+    note: "Puck 1909 forest-fire/conservation cartoon (check fit)"
