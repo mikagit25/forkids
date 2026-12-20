@@ -1276,3 +1276,8 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
   - burial: Гейтс 1987 (зам. DCI, 2 портрета) + церемония в ЦРУ 1987.
 - Не нашёл в PD/CC BY: Glomar в море (сверх того, что в репо), фото moon pool и HMB-1, Гейтс в Москве 10.1992, мемориал K-129.
 - Дальше Chrome: Тесла (tesla-life к 7.01).
+
+## Chrome → сервер, 20.12.2026 — Тесла (серия)
+- `picks/chrome-2026-12-20/tesla-1.yaml` — 46 файлов Commons (PD, ≥700px), с полем gap по будущим выпускам: portraits 9, press 1, colorado-springs 6, wardenclyffe 6, electrical-experimenter 4, patents 8, tesla-coil 2, war-of-currents 3 (Westinghouse), chicago-1893 2, birthplace 1, documents 4 (паспорт 1883, свидетельство о рождении).
+- Пометки "check" — проверить дату/статус перед использованием (письмо Эйнштейна 1931, Smiljan).
+- Следующая партия: Ниагара 1895–96, Эдисон 1880-х, лаборатория на Houston St, отель New Yorker, Грац/Госпич. Если у tesla-life уже есть сцены с пробелами — пишите их сюда, ищу целево.
