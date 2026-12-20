@@ -78,6 +78,21 @@ scenes:
   images:
   - {file: "curid:2200564"}
   - {file: "curid:20537779", match: "His father, Milutin, was an Orthodox priest"}
+  cards:
+  - big: 10 Jul 1856
+    text: Nikola Tesla is born in Smiljan, Lika
+    match: He was born on the tenth of July 1856
+  maps:
+  - match: He was born on the tenth of July 1856
+    sentences: 2
+    style: spread
+    title: Lika, on the Military Frontier, 1856
+    region: [12, 42.5, 21, 48.5]
+    points:
+    - [15.31, 44.56, "Smiljan"]
+    - [15.44, 47.07, "Graz"]
+    - [19.04, 47.5, "Budapest"]
+    - [16.37, 48.21, "Vienna"]
   candidates:
   - Smiljan Tesla birthplace
   - Lika Croatia 19th century
@@ -101,6 +116,23 @@ scenes:
   - {file: "curid:15245566", match: "In 1875 he went to the Polytechnic school in Graz"}
   - {file: "curid:39084208", match: "There he saw a Gramme machine"}
   - {file: "curid:50951762", match: "walking in the city park"}
+  - {file: "curid:179716998"}
+  - {file: "curid:85445797"}
+  - {file: "curid:162386745", match: "In 1881 he found work"}
+  - {file: "curid:11158221"}
+  maps:
+  - match: In 1875 he went to the Polytechnic school in Graz
+    sentences: 1
+    style: route
+    title: Tesla's road to America, 1875-1884
+    region: [-4, 41, 22, 52]
+    points:
+    - [15.31, 44.56, "Smiljan"]
+    - [15.44, 47.07, "Graz 1875"]
+    - [14.42, 50.08, "Prague 1880"]
+    - [19.04, 47.5, "Budapest 1881"]
+    - [2.35, 48.86, "Paris 1882"]
+    - [7.75, 48.58, "Strasbourg 1883"]
   candidates:
   - Graz Polytechnic 1870s
   - Budapest city park 1880s
@@ -122,6 +154,9 @@ scenes:
   - {file: "curid:41032016"}
   - {file: "curid:16965294", match: "Edison believed in direct current"}
   - {file: "curid:39732116"}
+  - {file: "curid:160581393", match: "In Strasbourg"}
+  - {file: "curid:67047716", match: "In June 1884 he landed in New York"}
+  - {file: "curid:64877949"}
   candidates:
   - Thomas Edison 1880s
   - Edison Machine Works
@@ -141,6 +176,14 @@ scenes:
   - {file: "curid:202714942"}
   - {file: "curid:8929110"}
   - {file: "curid:79938391"}
+  - {file: "curid:64877932", match: "In 1885 a group of investors"}
+  - {file: "curid:9868026"}
+  - {file: "curid:9868018"}
+  - {file: "curid:39897969"}
+  cards:
+  - big: 16 May 1888
+    text: Tesla's lecture on alternating current motors at the AIEE
+    match: On the sixteenth of May 1888
   candidates:
   - Tesla AC motor 1888
   - Tesla patent 1888 electro-magnetic motor
@@ -182,6 +225,8 @@ scenes:
   - {file: "curid:157733477"}
   - {file: "curid:39698524"}
   - {file: "curid:90320131"}
+  - {file: "curid:39599057"}
+  - {file: "curid:10759632"}
   candidates:
   - World's Columbian Exposition 1893 night illumination
   - Westinghouse exhibit 1893
@@ -202,6 +247,11 @@ scenes:
   - {file: "curid:3287807"}
   - {file: "curid:2307334"}
   - {file: "curid:64878387"}
+  - {file: "curid:60502222", match: "The greatest prize was Niagara Falls"}
+  cards:
+  - big: 16 Nov 1896
+    text: Niagara power reaches Buffalo, 26 miles away
+    match: In November 1896
   candidates:
   - Adams power plant Niagara Falls
   - Niagara Falls power 1896
@@ -268,7 +318,7 @@ scenes:
   - {file: "curid:68217655"}
   - {file: "curid:111003300"}
   - {file: "curid:67483285"}
-  - {file: "curid:67041173", match: "the St. Regis"}
+  - {file: "curid:67041173", match: "He lived in the finest hotels in New York"}
   - {file: "curid:145751992"}
   candidates:
   - Waldorf-Astoria hotel 1900s
@@ -329,6 +379,10 @@ scenes:
   - {file: "curid:11241560", match: "where they are kept today in a golden sphere"}
   - {file: "curid:150405862", match: "About two thousand people came to his funeral"}
   - {file: "curid:149769864"}
+  cards:
+  - big: 7 Jan 1943
+    text: Tesla dies in room 3327 of the Hotel New Yorker, aged 86
+    match: Within days, the government's Office
   candidates:
   - Cathedral of Saint John the Divine 1943
   - Tesla funeral 1943
@@ -346,6 +400,7 @@ scenes:
   - {file: "curid:182103802"}
   - {file: "curid:35078309", match: "because their cars would run on an alternating current motor"}
   - {file: "curid:149769865"}
+  - {file: "curid:35078319"}
   candidates:
   - Tesla induction motor
   - Tesla statue
