@@ -1,0 +1,313 @@
+title: 'Nikola Tesla: The Real Story of the Man Behind the Famous Name (1856-1943)'
+intro_chapter: New York, 7 January 1943
+subtitle: 'He gave the world alternating current, died alone in a hotel room, and is now best known as the name of a car company'
+slug: tesla-life
+series: tesla
+language: en
+era:
+- 1856
+- 1943
+visual_context: Nikola Tesla inventor 1890s laboratory New York alternating current Westinghouse Niagara Colorado Springs Wardenclyffe
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1856
+  mood: hopeful
+thumbnail:
+  scene: colorado
+  big: NIKOLA TESLA
+  small: THE MAN BEHIND THE NAME
+tags:
+- Nikola Tesla
+- Tesla
+- Tesla inventor
+- Thomas Edison
+- George Westinghouse
+- War of the Currents
+- alternating current
+- AC motor
+- Niagara Falls power plant
+- Colorado Springs
+- Wardenclyffe Tower
+- Tesla coil
+- Marconi
+- invention of radio
+- J. P. Morgan
+- history of electricity
+- inventors
+- history documentary
+- Archive Tales
+references:
+- 'Nikola Tesla, "My Inventions", Electrical Experimenter, February-October 1919 (autobiography, public domain)'
+- 'T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla (1894)'
+- 'Tesla, "A New System of Alternate Current Motors and Transformers", AIEE lecture, 16 May 1888'
+- 'Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1 (21 June 1943)'
+- 'Wikipedia: Nikola Tesla; War of the currents; Wardenclyffe Tower; Adams Power Plant; Tesla (unit)'
+scenes:
+- id: cold-open
+  narration: On the morning of the eighth of January 1943, a maid at the Hotel New Yorker in Manhattan ignored the sign on
+    the door of room three thousand three hundred and twenty seven, and went in. The old man in the bed was dead. He was
+    eighty six. He had lived alone, in hotel rooms, for more than forty years, and spent much of what money he had on feeding the pigeons
+    of New York. Fifty years earlier he had been one of the most famous men in America. The electricity in your wall, the
+    alternating current that runs almost every house on Earth, works on the system he helped to create. Today most people know his
+    name from something else. It is painted on the back of millions of cars. This is the story of the man behind the name.
+    Nikola Tesla.
+  images:
+  - {file: "curid:66877474"}
+  - {file: "curid:36711162"}
+  - {file: "curid:3123892"}
+  candidates:
+  - Nikola Tesla portrait
+  - Hotel New Yorker
+- id: childhood
+  chapter: I. A Priest's Son from Lika
+  narration: He was born on the tenth of July 1856, in the village of Smiljan, in Lika, then on the military frontier of the
+    Austrian Empire and today in Croatia. His family were Serbs. His father, Milutin, was an Orthodox priest, and wanted his
+    son to become one too. His mother, Djuka, never went to school, but Tesla later wrote that she invented and made tools and
+    devices for the house, and he believed he had his gift from her. As a boy, he said, he saw vivid pictures in front of
+    his eyes, so real that he could not always tell them from the world around him. Later he learned to use them. He said
+    he could build a machine in his head, run it, and see where it wore out, before he ever touched a piece of metal. When
+    he fell ill with cholera as a teenager, he made his father promise that if he lived, he could study engineering instead
+    of the church. He lived.
+  images:
+  - {file: "curid:2200564"}
+  candidates:
+  - Smiljan Tesla birthplace
+  - Lika Croatia 19th century
+  - Gospic
+- id: graz
+  chapter: II. The Idea in the Park
+  narration: In 1875 he went to the Polytechnic school in Graz, in Austria. In his first year he worked from three in the
+    morning until eleven at night, and passed every exam. There he saw a Gramme machine, a direct current dynamo, sparking
+    at its brushes, and he told his professor that it should be possible to run a motor without them. The professor said
+    it was impossible. In the second year Tesla lost his scholarship, took to gambling, and left Graz without a degree. In
+    1881 he found work at the new telephone exchange in Budapest. One evening in February 1882, walking in the city park
+    with a friend at sunset, he was reciting lines from Goethe's Faust. Then, he wrote, the idea came like a flash of
+    lightning. He drew it with a stick in the sand. It was a magnetic field that turned by itself, made by two or more
+    alternating currents out of step with each other. It meant a motor with no brushes and no sparks.
+  quote:
+    text: The idea came like a flash of lightning and in an instant the truth was revealed.
+    source: Nikola Tesla, My Inventions (1919)
+    match: Then, he wrote, the idea came
+  candidates:
+  - Graz Polytechnic 1870s
+  - Budapest city park 1880s
+  - Gramme dynamo
+- id: edison
+  chapter: III. Working for Edison
+  narration: In 1882 he went to Paris to work for the Continental Edison Company, fixing lighting plants. In Strasbourg,
+    in his spare time, he built his first small induction motor, and it worked. Nobody in Europe wanted to pay for it. In
+    June 1884 he landed in New York with a letter of recommendation from Charles Batchelor, one of Edison's closest men,
+    and little else. Thomas Edison gave him a job at the Edison Machine Works. Edison believed in direct current, and had
+    built his whole business on it. Tesla redesigned dynamos and worked long hours. After about six months he left. He
+    later said he had been promised fifty thousand dollars for improving the machines, and that when he asked for it he
+    was told, Tesla, you don't understand our American humour. The story comes only from Tesla, but the two men never
+    worked together again.
+  images:
+  - {file: "curid:22625956"}
+  candidates:
+  - Thomas Edison 1880s
+  - Edison Machine Works
+  - New York 1884 Castle Garden
+  - Charles Batchelor
+- id: ditch
+  chapter: IV. Digging Ditches
+  narration: In 1885 a group of investors set him up with his own company, in Rahway, New Jersey, to make arc lamps for
+    street lighting. The lamps worked, but the investors were not interested in his motor. They took the business and
+    pushed him out, and he was left, he said, with worthless shares. For a hard winter he dug ditches for two dollars a
+    day. He later remembered it as the hardest time of his life. Through one of the foremen, he met new backers who
+    listened to his ideas. In April 1887 the Tesla Electric Company opened a laboratory in Manhattan, and within
+    months his alternating current motor was running. He filed patent after patent. On the sixteenth of May 1888 he
+    explained his system to the American Institute of Electrical Engineers, and the lecture made his name.
+  images:
+  - {file: "curid:1766084"}
+  candidates:
+  - Tesla AC motor 1888
+  - Tesla patent 1888 electro-magnetic motor
+  - American Institute of Electrical Engineers 1888
+- id: westinghouse
+  chapter: V. The War of the Currents
+  narration: Among those who read it closely was George Westinghouse of Pittsburgh, who had bet his company on
+    alternating current. That July he bought Tesla's motor patents, for about sixty thousand dollars in cash and stock,
+    and a royalty for every horsepower. Now the fight with Edison was open. Direct current could not travel far, so Edison's
+    system needed a power station every mile or so. Alternating current could be sent for many miles at high voltage and
+    stepped down for the home. Edison's side answered with fear. They warned that alternating current was deadly, and
+    newspapers reported public demonstrations in which animals were killed with it. In 1890 New York used alternating current
+    for the first execution in the electric chair. Westinghouse fought on, and so did Tesla.
+  images:
+  - {file: "curid:76148477"}
+  - {file: "curid:146404110"}
+  - {file: "curid:67877260"}
+  candidates:
+  - George Westinghouse portrait
+  - War of the currents
+  - Westinghouse alternating current 1890
+- id: fair
+  chapter: VI. A City of Light
+  narration: The turning point came in 1893, at the World's Columbian Exposition in Chicago. Westinghouse won the contract
+    to light the fair, and he lit it with alternating current. Millions of visitors walked through the White City at night.
+    In the Westinghouse hall Tesla showed his motors and his famous egg of Columbus, a copper egg that stood up and spun in
+    a turning magnetic field. In his own lectures he held lamps that glowed in his hand without wires, and let high voltage
+    currents pass over his body, to show that they could be safe. He had become an American citizen in 1891, and in that
+    same year he invented the Tesla coil, a transformer that made enormous voltages at very high frequency. It is still used
+    today, in radio, and in every science museum that wants to show lightning.
+  images:
+  - {file: "curid:24703342"}
+  - {file: "curid:68111751"}
+  - {file: "curid:11159180"}
+  - {file: "curid:88642780"}
+  - {file: "curid:88994427"}
+  - {file: "curid:157013088"}
+  candidates:
+  - World's Columbian Exposition 1893 night illumination
+  - Westinghouse exhibit 1893
+  - Tesla coil
+  - Tesla lecture
+- id: niagara
+  chapter: VII. Niagara
+  narration: The greatest prize was Niagara Falls. An international commission had studied how to turn the falls into power,
+    and in the end chose alternating current, with Westinghouse generators built on Tesla's system. The Adams power station
+    began working in August 1895. In November 1896, power was sent twenty six miles to the city of Buffalo, and soon after
+    it ran factories, streetcars and lights. Tesla was on the front pages. Reporters called him a wizard. But in March 1895
+    a fire had destroyed his laboratory on South Fifth Avenue, with years of notes and machines. He was not insured. He started
+    again. In 1898, at Madison Square Garden, he showed a small boat that he steered by radio from across the hall. Some
+    in the audience thought there must be a trained monkey hidden inside.
+  images:
+  - {file: "curid:73332409"}
+  - {file: "curid:31360493"}
+  - {file: "curid:3287807"}
+  - {file: "curid:2307334"}
+  - {file: "curid:64878387"}
+  candidates:
+  - Adams power plant Niagara Falls
+  - Niagara Falls power 1896
+  - Tesla radio controlled boat 1898
+  - Tesla laboratory fire 1895
+- id: colorado
+  chapter: VIII. Lightning in Colorado
+  narration: In May 1899 he went to Colorado Springs, high in the Rocky Mountains, and built a wooden laboratory with a
+    tall mast on its roof. There he made man-made lightning, sparks many feet long, with a crack that could be heard far
+    away. He wanted to show that electrical energy could be sent through the Earth itself, without wires. One story says
+    that he once overloaded the town's power station and blacked out Colorado Springs. One night his instruments picked
+    up regular signals that he could not explain, and he came to believe they might come from another planet. Today it is
+    thought he heard natural radio noise, or perhaps Marconi's experiments. The most famous picture of Tesla comes from here.
+    He sits calmly reading, while giant sparks fly around him. It is a double exposure. He was not sitting there when the
+    machine was on.
+  images:
+  - {file: "curid:1628840"}
+  - {file: "curid:50272842"}
+  - {file: "curid:36951536"}
+  candidates:
+  - Tesla Colorado Springs laboratory 1899
+  - Tesla magnifying transmitter
+  - Colorado Springs 1899
+- id: wardenclyffe
+  chapter: IX. The Tower
+  narration: Back in New York, he persuaded the banker J. P. Morgan to put one hundred and fifty thousand dollars into his
+    greatest project. At Shoreham, on Long Island, the architect Stanford White designed a laboratory, and next to it rose
+    a tower almost two hundred feet high, called Wardenclyffe. Tesla told Morgan it would send messages across the ocean.
+    Privately he dreamed of something much bigger, power sent through the Earth to anyone, anywhere, for free. In December
+    1901 the young Italian Guglielmo Marconi sent the letter S across the Atlantic by radio, with simpler equipment and a
+    fraction of the money. Morgan would not give more. Tesla wrote him letter after letter. By 1906 the work had stopped.
+    In 1917 the tower was blown up and sold for scrap, to pay Tesla's bill at the Waldorf-Astoria hotel.
+  images:
+  - {file: "curid:2192463"}
+  - {file: "curid:20867860"}
+  - {file: "curid:2467443"}
+  - {file: "curid:50454657"}
+  - {file: "curid:45475286"}
+  - {file: "curid:34217723"}
+  candidates:
+  - Wardenclyffe Tower
+  - J. P. Morgan portrait
+  - Marconi 1901
+  - Stanford White
+- id: royalties
+  chapter: X. Money
+  narration: Tesla had never been good with money. Some of the patents that should have made him rich had already been sold.
+    In 1897 the Westinghouse company, deep in debt after a financial panic, paid him a lump sum of two hundred and sixteen
+    thousand dollars for his patents, and the royalties ended. Later writers told a moving story, that Tesla tore up his
+    royalty contract to save his friend's company. The real papers show a buyout. Either way, the money ran out. He lived
+    in the finest hotels in New York, the Waldorf-Astoria, the St. Regis, the Pennsylvania, and moved from one to the next
+    as the unpaid bills grew. He dined alone, wiped every piece of silverware with a pile of napkins, and was known for
+    his fear of germs and his love of the number three.
+  images:
+  - {file: "curid:146604647"}
+  - {file: "curid:68217655"}
+  - {file: "curid:111003300"}
+  candidates:
+  - Waldorf-Astoria hotel 1900s
+  - Tesla portrait 1900s
+  - Westinghouse company
+- id: radio
+  chapter: XI. Who Invented Radio?
+  narration: In 1909 Marconi shared the Nobel Prize in physics for wireless telegraphy. Tesla was furious. He had patented
+    key parts of radio tuning in 1897 and 1900, and he called Marconi's work his own. He is said to have told a friend that Marconi
+    was a good fellow, but that he was using seventeen of Tesla's patents. In 1917 the American engineers gave Tesla their highest
+    honour, the Edison Medal. He was the most famous inventor who was no longer inventing anything that worked. Every year
+    on his birthday he invited reporters and announced new wonders, a beam that could bring down planes, engines without
+    fuel, messages to other worlds. In 1931, at seventy five, he was on the cover of Time magazine. None of his late wonders
+    was ever built.
+  images:
+  - {file: "curid:45402553"}
+  - {file: "curid:46583129"}
+  - {file: "curid:65057383"}
+  - {file: "curid:31263783"}
+  - {file: "curid:33958875"}
+  candidates:
+  - Guglielmo Marconi 1909
+  - Tesla radio patent
+  - Edison Medal 1917
+  - Tesla 1931 Time magazine
+- id: pigeons
+  chapter: XII. The Pigeons
+  narration: In his last years he lived at the Hotel New Yorker. Westinghouse, out of respect, paid him a small monthly
+    fee as a consultant, and his rent. Every day he went out to feed the pigeons in Bryant Park and at the New York Public
+    Library, and took sick birds back to his room to nurse them. He wrote that he had loved one white pigeon as a man loves
+    a woman, and that when she died, something went out of his life. In the autumn of 1937, crossing a street at night, he
+    was hit by a taxi and badly hurt. He refused to see a doctor. In the first days of January 1943 he hung a sign on his door, asking not to be disturbed. Two days later the maid went in and found
+    him dead. The medical examiner said his heart had failed.
+  candidates:
+  - Hotel New Yorker 1930s
+  - Bryant Park New York Public Library 1930s
+  - Tesla old age portrait
+- id: papers
+  chapter: XIII. The Seized Trunks
+  narration: Within days, the government's Office of Alien Property took his papers and belongings. It was the middle of
+    the Second World War, and he had talked for years about a death ray. An engineer from MIT, John Trump, went through the
+    trunks and wrote that the papers were mostly speculative and philosophical, and contained nothing that would be dangerous
+    in enemy hands. About two thousand people came to his funeral at the Cathedral of Saint John the Divine. In June 1943 the
+    US Supreme Court ruled on a long patent case and found that Marconi's most important radio patent was not valid, partly
+    because Tesla and others had got there first. Tesla had died five months before. His ashes were later taken to Belgrade,
+    where they are kept today in a golden sphere in the Nikola Tesla Museum.
+  candidates:
+  - Cathedral of Saint John the Divine 1943
+  - Tesla funeral 1943
+  - Nikola Tesla Museum Belgrade
+- id: legacy
+  chapter: XIV. The Name
+  narration: For years after his death he was half forgotten, a footnote to Edison. Then the name came back. In 1960 the
+    world's scientists named the unit of magnetic flux density the tesla. In 2003 two engineers in California started an
+    electric car company and named it after him, because their cars would run on an alternating current motor, a descendant
+    of the one he drew in the sand in Budapest. Today he is a hero of the internet, sometimes credited with things he never
+    did. The real story is strange enough. A priest's son from Lika saw a turning magnetic field in his head, and the world
+    still runs on it.
+  images:
+  - {file: "curid:120192787"}
+  candidates:
+  - Tesla induction motor
+  - Tesla statue
+  - Nikola Tesla 1890s
+- id: closing
+  narration: In the next episodes we follow Tesla's story more closely, starting with the war of the currents. If you enjoyed
+    this film, subscribe to Archive Tales.
+  candidates: []
+summary: Nikola Tesla gave the world the alternating current motor and the AC power system that still runs almost every
+  house on Earth, yet he died alone and in debt in a New York hotel room in January 1943. From a priest's son in Lika and the
+  idea drawn in the sand of a Budapest park, to Edison's workshop, Westinghouse and the war of the currents, Niagara Falls,
+  the man-made lightning of Colorado Springs, the abandoned Wardenclyffe tower, the pigeons and the seized trunks. The real
+  story of the man behind the famous name, told with period photographs, patents and magazines.
