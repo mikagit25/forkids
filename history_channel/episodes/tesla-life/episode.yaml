@@ -77,6 +77,7 @@ scenes:
     of the church. He lived.
   images:
   - {file: "curid:2200564"}
+  - {file: "curid:20537779", match: "His father, Milutin, was an Orthodox priest"}
   candidates:
   - Smiljan Tesla birthplace
   - Lika Croatia 19th century
@@ -97,6 +98,9 @@ scenes:
     match: Then, he wrote, the idea came
   images:
   - {file: "curid:12368775"}
+  - {file: "curid:15245566", match: "In 1875 he went to the Polytechnic school in Graz"}
+  - {file: "curid:39084208", match: "There he saw a Gramme machine"}
+  - {file: "curid:50951762", match: "walking in the city park"}
   candidates:
   - Graz Polytechnic 1870s
   - Budapest city park 1880s
@@ -114,6 +118,10 @@ scenes:
   images:
   - {file: "curid:22625956"}
   - {file: "curid:3441610"}
+  - {file: "curid:130362", match: "Thomas Edison gave him a job"}
+  - {file: "curid:41032016"}
+  - {file: "curid:16965294", match: "Edison believed in direct current"}
+  - {file: "curid:39732116"}
   candidates:
   - Thomas Edison 1880s
   - Edison Machine Works
@@ -174,8 +182,6 @@ scenes:
   - {file: "curid:157733477"}
   - {file: "curid:39698524"}
   - {file: "curid:90320131"}
-  - {file: "curid:43291620"}
-  - {file: "curid:19761331"}
   candidates:
   - World's Columbian Exposition 1893 night illumination
   - Westinghouse exhibit 1893
@@ -219,6 +225,7 @@ scenes:
   - {file: "curid:42626189"}
   - {file: "curid:56610557"}
   - {file: "curid:106002533"}
+  - {file: "curid:11159538", match: "In May 1899 he went to Colorado Springs"}
   candidates:
   - Tesla Colorado Springs laboratory 1899
   - Tesla magnifying transmitter
@@ -240,6 +247,8 @@ scenes:
   - {file: "curid:45475286"}
   - {file: "curid:34217723"}
   - {file: "curid:50469747"}
+  - {file: "curid:6859297", match: "In December 1901 the young Italian"}
+  - {file: "curid:9640485"}
   candidates:
   - Wardenclyffe Tower
   - J. P. Morgan portrait
@@ -282,6 +291,7 @@ scenes:
   - {file: "curid:33958875"}
   - {file: "curid:256980"}
   - {file: "curid:3441582"}
+  - {file: "curid:11366171", match: "In 1909 Marconi shared"}
   candidates:
   - Guglielmo Marconi 1909
   - Tesla radio patent
@@ -298,6 +308,9 @@ scenes:
   images:
   - {file: "curid:150403508", match: "feed the pigeons in Bryant Park"}
   - {file: "curid:89533723"}
+  - {file: "curid:52629500"}
+  - {file: "curid:68319994", match: "In his last years he lived at the Hotel New Yorker"}
+  - {file: "curid:5955784"}
   candidates:
   - Hotel New Yorker 1930s
   - Bryant Park New York Public Library 1930s
@@ -314,6 +327,8 @@ scenes:
   images:
   - {file: "curid:82936885"}
   - {file: "curid:11241560", match: "where they are kept today in a golden sphere"}
+  - {file: "curid:150405862", match: "About two thousand people came to his funeral"}
+  - {file: "curid:149769864"}
   candidates:
   - Cathedral of Saint John the Divine 1943
   - Tesla funeral 1943
@@ -329,6 +344,8 @@ scenes:
   images:
   - {file: "curid:120192787"}
   - {file: "curid:182103802"}
+  - {file: "curid:35078309", match: "because their cars would run on an alternating current motor"}
+  - {file: "curid:149769865"}
   candidates:
   - Tesla induction motor
   - Tesla statue
@@ -336,6 +353,9 @@ scenes:
 - id: closing
   narration: In the next episodes we follow Tesla's story more closely, starting with the war of the currents. If you enjoyed
     this film, subscribe to Archive Tales.
+  images:
+  - {file: "curid:19761331"}
+  - {file: "curid:43291620"}
   candidates: []
 summary: Nikola Tesla gave the world the alternating current motor and the AC power system that still runs almost every
   house on Earth, yet he died alone and in debt in a New York hotel room in January 1943. From a priest's son in Lika and the
