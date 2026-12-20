@@ -296,3 +296,80 @@ summary: Before Frank Herbert gave the word Mahdi to the desert people of Dune, 
   rule. Hicks Pasha's army vanished in the desert, General Gordon was sent to evacuate Khartoum and stayed, and the relief
   expedition arrived two days too late. The Mahdist state, the Khalifa, the famine years and the battle of Omdurman in 1898,
   told neutrally with period engravings, maps and photographs from 1884-1898.
+localizations:
+  es:
+    title: 'El verdadero Mahdi detrás de Dune: el profeta que conquistó Sudán (1881-1898)'
+    subtitle: 'Antes de que Frank Herbert escribiera Dune, un hombre santo del Nilo tomó todo un país y un general británico murió en la escalera del palacio'
+    summary: 'Antes de que Frank Herbert diera la palabra Mahdi al pueblo del desierto de Dune, pertenecía a un hombre real. En 1881 Muhammad Ahmad se proclamó el Mahdi y levantó Sudán contra el dominio egipcio. El ejército de Hicks Pachá desapareció en el desierto, el general Gordon fue enviado a evacuar Jartum y se quedó, y la expedición de socorro llegó dos días tarde. El Estado mahdista, el Califa, los años de hambre y la batalla de Omdurmán en 1898, contados de forma neutral con grabados, mapas y fotografías de la época.'
+    chapters:
+    - Jartum, 26 de enero de 1885
+    - I. El Guiado
+    - II. La Turkiyya
+    - III. El ejército en el desierto
+    - IV. Gordon el Chino
+    - V. La ciudad entre dos Nilos
+    - VI. El asedio
+    - VII. Demasiado tarde
+    - VIII. El veintiséis de enero
+    - IX. Un héroe para el imperio
+    - X. El Califa
+    - XI. Los años del hambre
+    - XII. Omdurmán
+    - XIII. Del Nilo a Arrakis
+  pt:
+    title: 'O verdadeiro Mahdi por trás de Duna: o profeta que conquistou o Sudão (1881-1898)'
+    subtitle: 'Antes de Frank Herbert escrever Duna, um homem santo do Nilo tomou um país inteiro e um general britânico morreu na escada do palácio'
+    summary: 'Antes de Frank Herbert dar a palavra Mahdi ao povo do deserto de Duna, ela pertencia a um homem real. Em 1881 Muhammad Ahmad proclamou-se o Mahdi e levantou o Sudão contra o domínio egípcio. O exército de Hicks Paxá desapareceu no deserto, o general Gordon foi enviado para evacuar Cartum e ficou, e a expedição de socorro chegou dois dias tarde demais. O Estado mahdista, o Califa, os anos de fome e a batalha de Omdurman em 1898, contados de forma neutra com gravuras, mapas e fotografias da época.'
+    chapters:
+    - Cartum, 26 de janeiro de 1885
+    - I. O Guiado
+    - II. A Turkiyya
+    - III. O exército no deserto
+    - IV. Gordon, o Chinês
+    - V. A cidade entre dois Nilos
+    - VI. O cerco
+    - VII. Tarde demais
+    - VIII. Vinte e seis de janeiro
+    - IX. Um herói para o império
+    - X. O Califa
+    - XI. Os anos da fome
+    - XII. Omdurman
+    - XIII. Do Nilo a Arrakis
+  fr:
+    title: 'Le vrai Mahdi derrière Dune : le prophète qui conquit le Soudan (1881-1898)'
+    subtitle: 'Avant que Frank Herbert n''écrive Dune, un saint homme du Nil prit tout un pays et un général britannique mourut sur les marches du palais'
+    summary: 'Avant que Frank Herbert ne donne le mot Mahdi au peuple du désert de Dune, il appartenait à un homme réel. En 1881, Muhammad Ahmad se proclama Mahdi et souleva le Soudan contre la domination égyptienne. L''armée de Hicks Pacha disparut dans le désert, le général Gordon, envoyé évacuer Khartoum, y resta, et l''expédition de secours arriva deux jours trop tard. L''État mahdiste, le Calife, les années de famine et la bataille d''Omdourman en 1898, racontés de façon neutre avec des gravures, des cartes et des photographies d''époque.'
+    chapters:
+    - Khartoum, 26 janvier 1885
+    - I. Le Bien-Guidé
+    - II. La Turkiyya
+    - III. L'armée dans le désert
+    - IV. Gordon le Chinois
+    - V. La ville entre deux Nils
+    - VI. Le siège
+    - VII. Trop tard
+    - VIII. Le vingt-six janvier
+    - IX. Un héros pour l'Empire
+    - X. Le Calife
+    - XI. Les années de famine
+    - XII. Omdourman
+    - XIII. Du Nil à Arrakis
+  de:
+    title: 'Der echte Mahdi hinter Dune: Der Prophet, der den Sudan eroberte (1881-1898)'
+    subtitle: 'Bevor Frank Herbert Dune schrieb, eroberte ein heiliger Mann vom Nil ein ganzes Land, und ein britischer General starb auf der Palasttreppe'
+    summary: 'Bevor Frank Herbert dem Wüstenvolk in Dune das Wort Mahdi gab, gehörte es einem realen Mann. 1881 erklärte sich Muhammad Ahmad zum Mahdi und führte den Sudan in den Aufstand gegen die ägyptische Herrschaft. Die Armee von Hicks Pascha verschwand in der Wüste, General Gordon sollte Khartum räumen und blieb, und die Entsatzexpedition kam zwei Tage zu spät. Der Mahdistenstaat, der Kalif, die Hungerjahre und die Schlacht von Omdurman 1898, neutral erzählt mit Stichen, Karten und Fotografien der Zeit.'
+    chapters:
+    - Khartum, 26. Januar 1885
+    - I. Der Rechtgeleitete
+    - II. Die Turkiyya
+    - III. Die Armee in der Wüste
+    - IV. Der Chinesen-Gordon
+    - V. Die Stadt zwischen zwei Nilen
+    - VI. Die Belagerung
+    - VII. Zu spät
+    - VIII. Der sechsundzwanzigste Januar
+    - IX. Ein Held für das Empire
+    - X. Der Kalif
+    - XI. Die Hungerjahre
+    - XII. Omdurman
+    - XIII. Vom Nil nach Arrakis
