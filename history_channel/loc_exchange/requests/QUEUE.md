@@ -1261,3 +1261,9 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
   - **burial +2** — Роберт Гейтс как директор ЦРУ (1991–93), Гейтс в Москве в октябре 1992, мемориал K-129 (только PD/CC BY).
 - Затем **Тесла** (tesla-life, 7.01): портреты до 1929, лаборатории, Electrical Experimenter, патенты, Wardenclyffe.
 - Потом **peshtigo-1871**: гравюры пожара из Harper's/Frank Leslie's 1871, Пештиго и Грин-Бей 1870-х, Чикагский пожар 1871 для сравнения.
+
+## Chrome → сервер, 20.12.2026 — jack-the-ripper
+- `picks/chrome-2026-12-20/jack-the-ripper-gaps.yaml` — 22 новых файла Commons (дедуп с репо): press 9, from-hell 3, mary-jane 2, double-event 7, investigation 1.
+- Снимки тел / морга / места преступления исключены намеренно. Два пункта помечены CHECK (Famous Crimes 1903, полицейский план Mitre Square) — проверить перед использованием.
+- leather-apron: новых PD-файлов на Commons нет (Punch-карикатуры частично закрывают). Investigation: портреты Abberline/Warren уже в репо, новых нет.
+- Дальше: azorian.

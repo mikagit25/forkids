@@ -1,0 +1,153 @@
+episode: jack-the-ripper
+source: wikimedia-commons
+collected: 2026-12-20
+note: "Mortuary, crime-scene and body photos deliberately excluded. Deduped against existing ripper files in repo. Still thin: leather-apron (John Pizer), investigation (Abberline/Warren portraits already in repo or none new)."
+items:
+  - gap: press
+    file: "File:Drawing of the Whitechapel bloodhouse trial.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Drawing_of_the_Whitechapel_bloodhouse_trial.jpg"
+    size: 1500x1117
+    date: "1888"
+    license: "Public domain"
+    note: "check relevance"
+  - gap: press
+    file: "File:The Penny Illustrated Paper - September 8, 1888 - Jack the Ripper.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Penny_Illustrated_Paper_-_September_8,_1888_-_Jack_the_Ripper.jpg"
+    size: 1962x3000
+    date: "1888-09-08"
+    license: "Public domain"
+  - gap: press
+    file: "File:The Penny Illustrated Paper - Scenes of the Aldgate and Whitechapel murders.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Penny_Illustrated_Paper_-_Scenes_of_the_Aldgate_and_Whitechapel_murders.jpg"
+    size: 735x1024
+    date: "1888-10-06"
+    license: "Public domain"
+    note: "also fits double-event"
+  - gap: press
+    file: "File:The Penny Illustrated Paper - October 13, 1888 - Jack the Ripper.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Penny_Illustrated_Paper_-_October_13,_1888_-_Jack_the_Ripper.jpg"
+    size: 2858x2138
+    date: "1888-10-13"
+    license: "Public domain"
+  - gap: press
+    file: "File:The Penny Illustrated Paper - October 13, 1888 (Catherine Eddowes).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Penny_Illustrated_Paper_-_October_13,_1888_(Catherine_Eddowes).jpg"
+    size: 836x1024
+    date: "1888-10-13"
+    license: "Public domain"
+    note: "portrait sketch, check not graphic"
+  - gap: press
+    file: "File:Francis Tumblety in The New York Times (November 1888).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Francis_Tumblety_in_The_New_York_Times_(November_1888).jpg"
+    size: 801x816
+    date: "1888-11-23"
+    license: "Public domain"
+    note: "suspect coverage, US press"
+  - gap: press
+    file: "File:Jack-the-Ripper-The-Nemesis-of-Neglect-Punch-London-Charivari-cartoon-poem-1888-09-29.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Jack-the-Ripper-The-Nemesis-of-Neglect-Punch-London-Charivari-cartoon-poem-1888-09-29.jpg"
+    size: 1117x1400
+    date: "1888-09-29"
+    license: "Public domain"
+    note: "Punch cartoon"
+  - gap: press
+    file: "File:John Tenniel - Punch - Ripper cartoon.png"
+    url: "https://commons.wikimedia.org/wiki/File:John_Tenniel_-_Punch_-_Ripper_cartoon.png"
+    size: 700x1001
+    date: "1888"
+    license: "Public domain"
+    note: "Punch, Tenniel"
+  - gap: press
+    file: "File:L'Univers Illustré - 20 octobre 1888 - Les meurtres de Londres - Le quartier de Whitechapel.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:L'Univers_Illustr%C3%A9_-_20_octobre_1888_-_Les_meurtres_de_Londres_-_Le_quartier_de_Whitechapel.jpg"
+    size: 2951x4055
+    date: "1888-10-20"
+    license: "Public domain"
+    note: "French press, Whitechapel streets"
+  - gap: from-hell
+    file: "File:A TELEGRAPH AND LETTER FROM JACK THE RIPPER.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:A_TELEGRAPH_AND_LETTER_FROM_JACK_THE_RIPPER.jpg"
+    size: 819x1352
+    date: "1888-10-08"
+    license: "Public domain"
+  - gap: from-hell
+    file: "File:Derivative of the letters from hell 1888 - (from hull).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Derivative_of_the_letters_from_hell_1888_-_(from_hull).jpg"
+    size: 960x960
+    date: "1888"
+    license: "Public domain"
+    note: "derivative/redrawn — check"
+  - gap: from-hell
+    file: "File:Dear Boss pt2.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Dear_Boss_pt2.jpg"
+    size: 708x978
+    date: "1888-09-25"
+    license: "Public domain"
+  - gap: mary-jane
+    file: "File:Miller's Court No.13.JPG"
+    url: "https://commons.wikimedia.org/wiki/File:Miller's_Court_No.13.JPG"
+    size: 832x976
+    date: "1888"
+    license: "Public domain"
+    note: "exterior sketch"
+  - gap: mary-jane
+    file: "File:Famous Crimes, Past and Present - vol. II n° 18 - The Discovery of the Sixth Ripper Murder.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Famous_Crimes,_Past_and_Present_-_vol._II_n%C2%B0_18_-_The_Discovery_of_the_Sixth_Ripper_Murder.jpg"
+    size: 894x1302
+    date: "1903"
+    license: "Public domain"
+    note: "CHECK: may show victim — skip if graphic"
+  - gap: double-event
+    file: "File:Rippers-corner.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Rippers-corner.jpg"
+    size: 1570x1074
+    date: "2008 photo"
+    license: "Public domain"
+    note: "Mitre Square modern"
+  - gap: double-event
+    file: "File:Cc&j-fig6--mitre square.png"
+    url: "https://commons.wikimedia.org/wiki/File:Cc&j-fig6--mitre_square.png"
+    size: 970x1432
+    date: "1907"
+    license: "Public domain"
+  - gap: double-event
+    file: "File:Cc&j-fig5--try and mitre square.png"
+    url: "https://commons.wikimedia.org/wiki/File:Cc&j-fig5--try_and_mitre_square.png"
+    size: 1274x786
+    date: "1907"
+    license: "Public domain"
+  - gap: double-event
+    file: "File:The Curse Upon Mitre Square - Title Page.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_Curse_Upon_Mitre_Square_-_Title_Page.jpg"
+    size: 2777x4321
+    date: "1889"
+    license: "Public domain"
+    note: "1889 book"
+  - gap: double-event
+    file: "File:Goulston Street.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Goulston_Street.jpg"
+    size: 1863x1269
+    date: "1894"
+    license: "Public domain"
+    note: "graffito location"
+  - gap: double-event
+    file: "File:Catherine Eddowes - Plan of Mitre Square.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Catherine_Eddowes_-_Plan_of_Mitre_Square.jpg"
+    size: 3961x2742
+    date: "1888"
+    license: "Public domain"
+    note: "police plan (check no body outline detail)"
+  - gap: double-event
+    file: "File:Catherine Eddowes - Plan of Mitre Square 2.jpg"
+    url: "https://commons.wikimedia.org/wiki/File:Catherine_Eddowes_-_Plan_of_Mitre_Square_2.jpg"
+    size: 3985x2773
+    date: "1888"
+    license: "Public domain"
+    note: "police plan"
+  - gap: investigation
+    file: "File:The passenger from Scotland Yard (electronic resource) (1888) (14580205900).jpg"
+    url: "https://commons.wikimedia.org/wiki/File:The_passenger_from_Scotland_Yard_(electronic_resource)_(1888)_(14580205900).jpg"
+    size: 1424x1276
+    date: "1888"
+    license: "No known restrictions"
+    note: "1888 detective novel illustration"
