@@ -1,7 +1,6 @@
 title: 'Britannic: Titanic''s Sister, the Safest Ship of All, Sank in 55 Minutes'
 intro_chapter: The Kea Channel, 21 November 1916
-subtitle: Built after the Titanic to be unsinkable, she became a hospital ship, struck a mine in the Aegean, and carried a
-  nurse who survived both
+subtitle: Built after the Titanic to be unsinkable, she became a hospital ship, struck a mine in the Aegean, and carried a nurse who survived both
 slug: britannic-1916
 language: en
 era:
@@ -45,12 +44,10 @@ references:
 scenes:
 - id: cold-open
   chapter: ''
-  narration: On the morning of the twenty first of November 1916, a giant hospital ship, painted white with great red crosses,
-    was steaming through a narrow channel in the Aegean Sea. She was the younger sister of the Titanic, built to be the safest
-    of them all. At twelve minutes past eight she struck a mine. Fifty five minutes later she was gone. On board was a nurse
-    who had already survived the Titanic.
+  narration: On the morning of the twenty first of November 1916, a giant hospital ship, painted white with great red crosses, was steaming through a narrow
+    channel in the Aegean Sea. She was the younger sister of the Titanic, built to be the safest of them all. At twelve minutes past eight she struck a
+    mine. Fifty five minutes later she was gone. On board was a nurse who had already survived the Titanic.
   images:
-  - file: curid:94967009
   - file: web:trove:trove-1916-12-02-observer-adelaide-britannic-in-gantry
     image: https://trove.nla.gov.au/
     page_url: https://trove.nla.gov.au/
@@ -58,16 +55,18 @@ scenes:
     credit: Observer (Adelaide) 2 Dec 1916 p25 (Trove art 164177103) via Trove (NLA)
     title: SINKING OF THE MAMMOTH WHITE STAR LINER BRITANNIC, full-width photo before launch
     date: '1916'
+  - file: curid:41968419
+    match: a giant hospital ship
+  - file: curid:158392723
+    match: She was the younger sister
 - id: three
   chapter: I. Three Giants
-  narration: 'In 1907, two men sat down to plan the future of the White Star Line: its chairman, J. Bruce Ismay, and Lord
-    Pirrie, the head of the Harland and Wolff shipyard in Belfast. Their rival, Cunard, was about to launch the Lusitania
-    and the Mauretania, the fastest ships in the world. White Star would not try to beat them for speed. Instead it would
-    build three ships of unmatched size and luxury. Even their names announced their size: Olympic, Titanic, and the third,
-    Britannic. They were so big that the shipyard had to build a new steel framework over its slipways, the Arrol Gantry,
-    wide enough to build two of the giants side by side. Work on the Olympic began in 1908, and on the Titanic in 1909. Their
-    designed speed was about twenty two knots: slower than the Cunard greyhounds, but fast enough to cross the Atlantic in
-    under a week.'
+  narration: 'In 1907, two men sat down to plan the future of the White Star Line: its chairman, J. Bruce Ismay, and Lord Pirrie, the head of the Harland
+    and Wolff shipyard in Belfast. Their rival, Cunard, was about to launch the Lusitania and the Mauretania, the fastest ships in the world. White Star
+    would not try to beat them for speed. Instead it would build three ships of unmatched size and luxury. Even their names announced their size: Olympic,
+    Titanic, and the third, Britannic. They were so big that the shipyard had to build a new steel framework over its slipways, the Arrol Gantry, wide enough
+    to build two of the giants side by side. Work on the Olympic began in 1908, and on the Titanic in 1909. Their designed speed was about twenty two knots:
+    slower than the Cunard greyhounds, but fast enough to cross the Atlantic in under a week.'
   images:
   - file: curid:41950279
     match: two men sat down to
@@ -80,7 +79,6 @@ scenes:
   - file: curid:83268472
     match: Instead it would build three
   - file: curid:19181970
-    match: each about two hundred and
   - file: curid:10433990
     match: and the third
   - file: curid:66689181
@@ -93,11 +91,10 @@ scenes:
     match: Their designed speed was about
 - id: name
   chapter: II. Gigantic?
-  narration: For more than a century, people have argued about the third ship's name. Some newspapers in November 1911 reported
-    that White Star had ordered a ship called Gigantic, and a poster exists with that name at the top. The story goes that
-    after the Titanic sank, the company quietly chose a less boastful name. White Star and Harland and Wolff always denied
-    it. The shipyard's own archive manager and historian, Tom McCluskie, said he had never seen any official reference to
-    the name Gigantic. Whatever she was first meant to be called, she was launched as Britannic.
+  narration: For more than a century, people have argued about the third ship's name. Some newspapers in November 1911 reported that White Star had ordered
+    a ship called Gigantic, and a poster exists with that name at the top. The story goes that after the Titanic sank, the company quietly chose a less
+    boastful name. White Star and Harland and Wolff always denied it. The shipyard's own archive manager and historian, Tom McCluskie, said he had never
+    seen any official reference to the name Gigantic. Whatever she was first meant to be called, she was launched as Britannic.
   images:
   - file: curid:3554500
     match: For more than a century
@@ -113,13 +110,12 @@ scenes:
     match: Whatever she was first meant
 - id: after
   chapter: III. After the Titanic
-  narration: Her keel was laid on the thirtieth of November 1911, on the slip where the Olympic had been built. Five months
-    later, the Titanic sank, and the work on her sister changed. The inquiries had shown what went wrong, and the Britannic
-    was redesigned. She was given a double hull along her engine and boiler rooms. Six of her fifteen watertight bulkheads
-    were raised all the way up to B Deck, and she was made to stay afloat with six compartments flooded. The Titanic could
-    survive only four. She was made wider, and given a bigger turbine. And on her boat deck appeared huge new gantry davits,
-    like cranes, each able to launch six lifeboats, even on the far side of the ship. She would carry forty eight lifeboats,
-    room for more than everyone on board. No ship would ever again run out of boats, they said.
+  narration: Her keel was laid on the thirtieth of November 1911, on the slip where the Olympic had been built. Five months later, the Titanic sank, and
+    the work on her sister changed. The inquiries had shown what went wrong, and the Britannic was redesigned. She was given a double hull along her engine
+    and boiler rooms. Six of her fifteen watertight bulkheads were raised all the way up to B Deck, and she was made to stay afloat with six compartments
+    flooded. The Titanic could survive only four. She was made wider, and given a bigger turbine. And on her boat deck appeared huge new gantry davits,
+    like cranes, each able to launch six lifeboats, even on the far side of the ship. She would carry forty eight lifeboats, room for more than everyone
+    on board. No ship would ever again run out of boats, they said.
   images:
   - file: curid:5882723
     match: Her keel was laid on
@@ -135,20 +131,12 @@ scenes:
     match: and the Britannic was redesigned
   - file: curid:99222278
     match: Six of her fifteen watertight
-  - file: curid:99222279
-    match: and she was made to
   - file: curid:41879929
     match: The Titanic could survive only
-  - file: curid:97861652
-    match: and given a bigger turbine
   - file: curid:7416860
     match: And on her boat deck
-  - file: curid:83268464
-    match: each able to launch six
   - file: curid:36404853
     match: She would carry forty eight
-  - file: curid:19014205
-    match: room for more than everyone
   - file: web:trove:trove-1916-11-29-sydneymail-britannic-1-funnel-davits
     image: https://trove.nla.gov.au/
     page_url: https://trove.nla.gov.au/
@@ -158,16 +146,17 @@ scenes:
     date: '1916'
 - id: launch
   chapter: IV. Launched into a War
-  narration: 'All these changes took time. The Britannic was not launched until the twenty sixth of February 1914, and the
-    launch was filmed. There were speeches for the press, and White Star gave a dinner in her honour. Fitting out began, and
-    in September she went into dry dock to receive her propellers. Her first class rooms were planned to be even grander than
-    her sisters'': a grand staircase, a children''s playroom on the boat deck, private bathrooms in almost every first class
-    cabin, and a pipe organ ordered from Germany. But in August 1914, the First World War began. Shipyards were ordered to
-    put warships first, and work on the Britannic slowed almost to a stop. In May 1915 she was made ready to enter service
-    at four weeks'' notice. That same month, the Lusitania was sunk off Ireland.'
+  narration: 'All these changes took time. The Britannic was not launched until the twenty sixth of February 1914, and the launch was filmed. There were
+    speeches for the press, and White Star gave a dinner in her honour. Fitting out began, and in September she went into dry dock to receive her propellers.
+    Her first class rooms were planned to be even grander than her sisters'': a grand staircase, a children''s playroom on the boat deck, private bathrooms
+    in almost every first class cabin, and a pipe organ ordered from Germany. But in August 1914, the First World War began. Shipyards were ordered to put
+    warships first, and work on the Britannic slowed almost to a stop. In May 1915 she was made ready to enter service at four weeks'' notice. That same
+    month, the Lusitania was sunk off Ireland.'
   images:
   - file: curid:97861200
     match: All these changes took time
+  - file: curid:5318828
+    match: and the launch was filmed
   - file: curid:99222275
     match: There were speeches for the
   - file: curid:99222280
@@ -186,17 +175,19 @@ scenes:
     credit: Sydney Mail 29 Nov 1916 p11 via Trove (NLA)
     title: hull in the Arrol gantry, Belfast
     date: '1916'
+  cards:
+  - big: 26 Feb 1914
+    text: the Britannic is launched at Harland and Wolff, Belfast
+    match: The Britannic was not launched
 - id: hospital
   chapter: V. The Hospital Ship
-  narration: 'In 1915 the Allies landed at Gallipoli, and the wounded came in thousands. Large hospital ships were needed.
-    On the thirteenth of November 1915, the Britannic was requisitioned. She was painted white, with a green stripe along
-    her hull and great red crosses on her sides, and she became His Majesty''s Hospital Ship Britannic, under Captain Charles
-    Bartlett. Inside, three thousand three hundred and nine beds were installed. The first class dining room and reception
-    room became operating theatres. She sailed with a hundred and one nurses, three hundred and thirty six orderlies, fifty
-    two medical officers and a crew of six hundred and seventy five. On the twenty third of December she left Liverpool for
-    Mudros, on the Greek island of Lemnos, the base for the Dardanelles, calling at Naples on the way for coal. Her days followed
-    a strict routine: patients woken at six, breakfast at half past, the captain''s inspection, lunch at half past twelve,
-    tea at half past four, and lights out at half past eight.'
+  narration: 'In 1915 the Allies landed at Gallipoli, and the wounded came in thousands. Large hospital ships were needed. On the thirteenth of November
+    1915, the Britannic was requisitioned. She was painted white, with a green stripe along her hull and great red crosses on her sides, and she became
+    His Majesty''s Hospital Ship Britannic, under Captain Charles Bartlett. Inside, three thousand three hundred and nine beds were installed. The first
+    class dining room and reception room became operating theatres. She sailed with a hundred and one nurses, three hundred and thirty six orderlies, fifty
+    two medical officers and a crew of six hundred and seventy five. On the twenty third of December she left Liverpool for Mudros, on the Greek island
+    of Lemnos, the base for the Dardanelles, calling at Naples on the way for coal. Her days followed a strict routine: patients woken at six, breakfast
+    at half past, the captain''s inspection, lunch at half past twelve, tea at half past four, and lights out at half past eight.'
   images:
   - file: curid:9599974
     match: In 1915 the Allies landed
@@ -221,22 +212,14 @@ scenes:
   - file: curid:30947287
   - file: curid:30958328
   - file: curid:30950290
-  - file: curid:36496227
-  - file: curid:36496240
-  - file: curid:36038988
-  - file: curid:30945261
-  - file: curid:45245547
-  - file: curid:36055201
 - id: recall
   chapter: VI. Back to War
-  narration: After several voyages, in June 1916 she came home to Belfast to be turned back into a passenger liner. The government
-    paid White Star seventy five thousand pounds for the work. It did not last. On the twenty sixth of August 1916 the Admiralty
-    recalled her. She went back to the Mediterranean, came through a violent storm on the way to Naples, and on another voyage
-    her crew were quarantined at Mudros after an outbreak of food poisoning. On the twelfth of November 1916 she left Southampton
-    on her sixth voyage.
+  narration: After several voyages, in June 1916 she came home to Belfast to be turned back into a passenger liner. The government paid White Star seventy
+    five thousand pounds for the work. It did not last. On the twenty sixth of August 1916 the Admiralty recalled her. She went back to the Mediterranean,
+    came through a violent storm on the way to Naples, and on another voyage her crew were quarantined at Mudros after an outbreak of food poisoning. On
+    the twelfth of November 1916 she left Southampton on her sixth voyage.
   images:
   - file: curid:97872407
-    match: She made three voyages
   - file: curid:97872959
     match: On the twenty sixth of
   - file: curid:30946176
@@ -244,12 +227,11 @@ scenes:
   - file: curid:157578442
 - id: violet
   chapter: VII. Miss Unsinkable
-  narration: Among those on board was a twenty nine year old nurse of the Voluntary Aid Detachment, Violet Jessop. She had
-    been born in Argentina to Irish parents, and had gone to sea as a stewardess, like her mother. In 1911 she was a stewardess
-    on the Olympic when it collided with the British cruiser Hawke, off the Isle of Wight. In April 1912 she was transferred
-    to the Olympic's new sister, the Titanic. On the night of the iceberg, she was ordered into lifeboat sixteen, and as it
-    was lowered, an officer handed her a baby to look after. In the morning she was picked up by the Carpathia. Now she was
-    on the third sister.
+  narration: Among those on board was a twenty nine year old nurse of the Voluntary Aid Detachment, Violet Jessop. She had been born in Argentina to Irish
+    parents, and had gone to sea as a stewardess, like her mother. In 1911 she was a stewardess on the Olympic when it collided with the British cruiser
+    Hawke, off the Isle of Wight. In April 1912 she was transferred to the Olympic's new sister, the Titanic. On the night of the iceberg, she was ordered
+    into lifeboat sixteen, and as it was lowered, an officer handed her a baby to look after. In the morning she was picked up by the Carpathia. Now she
+    was on the third sister.
   images:
   - file: curid:103255377
     match: Among those on board was
@@ -262,22 +244,21 @@ scenes:
   - file: curid:191782633
     match: In the morning she was
   - file: curid:92029276
-  - file: curid:36216967
-  - file: curid:120362348
 - id: kea
   chapter: VIII. The Kea Channel
-  narration: 'A storm kept the Britannic at Naples, and Captain Bartlett sailed in a break in the weather. Early on the twenty
-    first of November she rounded Cape Matapan, and by morning she was steaming at full speed into the Kea Channel, between
-    Cape Sounion and the island of Kea. There were one thousand and sixty six people on board: six hundred and seventy three
-    crew, three hundred and fifteen men of the Royal Army Medical Corps, seventy seven nurses and the captain. She was on
-    her way out to collect the wounded, so there were no patients yet. A month before, on the twenty first of October, the
-    German submarine U-73, commanded by Gustav Sieß, had laid mines in that channel.'
+  narration: 'A storm kept the Britannic at Naples, and Captain Bartlett sailed in a break in the weather. Early on the twenty first of November she rounded
+    Cape Matapan, and by morning she was steaming at full speed into the Kea Channel, between Cape Sounion and the island of Kea. There were one thousand
+    and sixty six people on board: six hundred and seventy three crew, three hundred and fifteen men of the Royal Army Medical Corps, seventy seven nurses
+    and the captain. She was on her way out to collect the wounded, so there were no patients yet. A month before, on the twenty first of October, the German
+    submarine U-73, commanded by Gustav Sieß, had laid mines in that channel.'
   images:
   - file: curid:41991990
     match: A storm kept the Britannic
   - file: curid:97873166
   - file: curid:14798847
   - file: curid:978183
+  - file: curid:45245547
+    match: on her way out to collect
   maps:
   - match: Early on the twenty first of November she rounded Cape Matapan
     sentences: 2
@@ -303,23 +284,33 @@ scenes:
       - Mudros (destination)
 - id: mine
   chapter: IX. Fifty Five Minutes
-  narration: 'At twelve minutes past eight there was an explosion on the starboard side, near the bow. Doctors and nurses
-    ran to their posts. Captain Bartlett ordered the watertight doors closed and an SOS sent. Ships heard it, but the Britannic
-    heard nothing back: the blast had snapped her radio aerial. The damage was worse than it should have been. A watertight
-    door between two boiler rooms failed to close. And along the lower decks, nurses had opened the portholes to air the wards.
-    Within minutes the ship had listed, the open portholes went under, and the water poured in. With more than six compartments
-    flooding, the safest of the sisters could not stay afloat. Bartlett turned her towards Kea, hoping to beach her. Without
-    his order, two lifeboats were lowered on the port side. The ship was still moving, and they were drawn into her turning
-    propellers and smashed. Violet Jessop was in one of them. She jumped into the sea and suffered a serious head injury,
-    but she survived. By ten to nine, thirty five lifeboats were away. At nine o''clock, with the water at D Deck, the captain
-    sounded two long blasts on the whistle, the signal to abandon ship. Violet Jessop watched the end. She dipped her head
-    a little, she wrote, then a little lower and still lower. All the deck machinery fell into the sea like a child''s toys.
-    Then she took a fearful plunge, her stern rearing hundreds of feet into the air, until with a final roar she disappeared
-    into the depths. It was seven minutes past nine.'
+  narration: 'At twelve minutes past eight there was an explosion on the starboard side, near the bow. Doctors and nurses ran to their posts. Captain Bartlett
+    ordered the watertight doors closed and an SOS sent. Ships heard it, but the Britannic heard nothing back: the blast had snapped her radio aerial. The
+    damage was worse than it should have been. A watertight door between two boiler rooms failed to close. And along the lower decks, nurses had opened
+    the portholes to air the wards. Within minutes the ship had listed, the open portholes went under, and the water poured in. With more than six compartments
+    flooding, the safest of the sisters could not stay afloat. Bartlett turned her towards Kea, hoping to beach her. Without his order, two lifeboats were
+    lowered on the port side. The ship was still moving, and they were drawn into her turning propellers and smashed. Violet Jessop was in one of them.
+    She jumped into the sea and suffered a serious head injury, but she survived. By ten to nine, thirty five lifeboats were away. At nine o''clock, with
+    the water at D Deck, the captain sounded two long blasts on the whistle, the signal to abandon ship. Violet Jessop watched the end. She dipped her head
+    a little, she wrote, then a little lower and still lower. All the deck machinery fell into the sea like a child''s toys. Then she took a fearful plunge,
+    her stern rearing hundreds of feet into the air, until with a final roar she disappeared into the depths. It was seven minutes past nine.'
   images:
   - file: curid:160425150
   - file: curid:153788084
   - file: curid:52529080
+  - file: curid:120362348
+    match: Captain Bartlett ordered
+  - file: curid:36216967
+    match: Doctors and nurses ran
+  - file: curid:97861652
+    match: A watertight door between
+  - file: curid:36496227
+    match: nurses had opened the portholes
+  - file: curid:36496240
+    match: Within minutes the ship
+  - file: curid:98907352
+  - file: curid:97094899
+  - file: curid:178139430
   cards:
   - big: 08:12
     text: 21 November 1916 — explosion on the starboard side
@@ -328,25 +319,30 @@ scenes:
     text: the Britannic disappears, fifty five minutes after the mine
     match: It was seven minutes past nine
   quote:
-    text: She dipped her head a little, then a little lower and still lower. All the deck machinery fell into the sea like
-      a child's toys.
+    text: She dipped her head a little, then a little lower and still lower. All the deck machinery fell into the sea like a child's toys.
     source: Violet Jessop, memoir
     match: She dipped her head a little
 - id: rescue
   chapter: X. Fishermen of Kea
-  narration: Compared with the Titanic, the people of the Britannic were lucky. The water was about twenty degrees, not below
-    freezing. Thirty five boats had got away, and there were far fewer people. And help was close. The first to arrive were
-    fishermen from Kea in their caique, who pulled people from the water. At ten o'clock the destroyer Scourge found the first
-    boats and took on three hundred and thirty nine survivors; the armed boarding steamer Heroic took four hundred and ninety
-    four. About a hundred and fifty reached the little port of Korissia on Kea, where the surviving doctors and nurses treated
-    the injured on the quayside, using aprons and pieces of lifebelt as bandages. Of the one thousand and sixty six people
-    on board, one thousand and thirty six survived. Thirty died. The Britannic was the largest ship lost in the First World
-    War.
+  narration: Compared with the Titanic, the people of the Britannic were lucky. The water was about twenty degrees, not below freezing. Thirty five boats
+    had got away, and there were far fewer people. And help was close. The first to arrive were fishermen from Kea in their caique, who pulled people from
+    the water. At ten o'clock the destroyer Scourge found the first boats and took on three hundred and thirty nine survivors; the armed boarding steamer
+    Heroic took four hundred and ninety four. About a hundred and fifty reached the little port of Korissia on Kea, where the surviving doctors and nurses
+    treated the injured on the quayside, using aprons and pieces of lifebelt as bandages. Of the one thousand and sixty six people on board, one thousand
+    and thirty six survived. Thirty died. The Britannic was the largest ship lost in the First World War.
   images:
   - file: curid:5252166
     match: Compared with the Titanic
   - file: curid:6950284
   - file: curid:53198402
+  - file: curid:36038988
+    match: using aprons and pieces of lifebelt
+  - file: curid:56715491
+    match: About a hundred and fifty reached
+  - file: curid:30945261
+    match: took on three hundred and thirty nine
+  - file: curid:36055201
+    match: surviving doctors and nurses
   cards:
   - big: 1,036
     text: survived of 1,066 on board; thirty died
@@ -356,11 +352,10 @@ scenes:
     match: The water was about twenty degrees
 - id: organ
   chapter: XI. The Lost Organ
-  narration: 'Many of the treasures meant for the Britannic never reached her. The pipe organ ordered from the Welte company
-    in Germany was still there when the war began, and afterwards nobody claimed it. It was sold, moved, and forgotten. In
-    2007, restorers of a Welte organ at the Museum of Music Automatons in Seewen, in Switzerland, found a word written on
-    its main parts by the German organ builders: Britanik. The organ that was built for the Titanic''s sister still plays,
-    in a Swiss museum. After the war, Germany handed over ships as reparations, and White Star received the giant liner Bismarck
+  narration: 'Many of the treasures meant for the Britannic never reached her. The pipe organ ordered from the Welte company in Germany was still there
+    when the war began, and afterwards nobody claimed it. It was sold, moved, and forgotten. In 2007, restorers of a Welte organ at the Museum of Music
+    Automatons in Seewen, in Switzerland, found a word written on its main parts by the German organ builders: Britanik. The organ that was built for the
+    Titanic''s sister still plays, in a Swiss museum. After the war, Germany handed over ships as reparations, and White Star received the giant liner Bismarck
     to replace the Britannic. She sailed as the Majestic.'
   images:
   - file: curid:30177011
@@ -370,17 +365,23 @@ scenes:
   - file: curid:7472632
   - file: curid:12012083
   - file: curid:7494651
+  - file: curid:77408479
+    match: Museum of Music Automatons
+  - file: curid:77408480
+    match: still plays, in a Swiss museum
+  - file: curid:162104584
+    match: the giant liner Bismarck
+  - file: curid:161408917
+    match: She sailed as the Majestic
 - id: wreck
   chapter: XII. Cousteau Finds Her
-  narration: 'On the thirteenth of November 1975, the French explorer Jacques Cousteau found the wreck with sonar, about a
-    hundred and twenty metres down in the Kea Channel. On camera, he talked with survivors, among them a former nurse, Sheila
-    Macbeth Mitchell, then eighty six. The Britannic lies on her starboard side, hiding the hole made by the mine. Her bow
-    is badly bent, because she was longer than the sea was deep: her bow hit the bottom while her stern was still above the
-    surface. In 1995 Robert Ballard, who found the Titanic, visited her. In 1996 the wreck was bought by the historian Simon
-    Mills. In 2003 divers found mine anchors near the wreck, confirming the German records of U-73. In 2025 Greece announced
-    that her lookout bell had been raised. The last survivor of the Britannic, George Perman, who had been a fifteen year
-    old Scout on board, died in the year 2000. Violet Jessop went back to sea after the war, and retired to a village in Suffolk.
-    She died in 1971, at the age of eighty three.'
+  narration: 'On the thirteenth of November 1975, the French explorer Jacques Cousteau found the wreck with sonar, about a hundred and twenty metres down
+    in the Kea Channel. On camera, he talked with survivors, among them a former nurse, Sheila Macbeth Mitchell, then eighty six. The Britannic lies on
+    her starboard side, hiding the hole made by the mine. Her bow is badly bent, because she was longer than the sea was deep: her bow hit the bottom while
+    her stern was still above the surface. In 1995 Robert Ballard, who found the Titanic, visited her. In 1996 the wreck was bought by the historian Simon
+    Mills. In 2003 divers found mine anchors near the wreck, confirming the German records of U-73. In 2025 Greece announced that her lookout bell had been
+    raised. The last survivor of the Britannic, George Perman, who had been a fifteen year old Scout on board, died in the year 2000. Violet Jessop went
+    back to sea after the war, and retired to a village in Suffolk. She died in 1971, at the age of eighty three.'
   images:
   - file: curid:67582754
     match: On the thirteenth of November
@@ -388,10 +389,26 @@ scenes:
     match: Her bow is badly bent
   - file: curid:141158716
     match: In 2025 Greece announced that
+  - file: curid:98907589
+    match: The last survivor of the Britannic
+  - file: curid:97861837
+    match: Violet Jessop went back to sea
   cards:
   - big: 122 m
     text: depth of the wreck in the Kea Channel, found by Cousteau in 1975
     match: On the thirteenth of November 1975
+  - big: '2003'
+    text: divers find German mine anchors near the wreck, matching U-73's records
+    match: In 2003 divers found
+  - big: '1995'
+    text: Robert Ballard, who found the Titanic, dives to the Britannic
+    match: In 1995 Robert Ballard
+  - big: '2000'
+    text: George Perman, the last survivor, a Scout of 15 in 1916, dies
+    match: The last survivor of the Britannic
+  - big: '1971'
+    text: Violet Jessop dies in Suffolk, aged 83
+    match: She died in 1971
   maps:
   - match: The Britannic lies on her starboard side
     sentences: 1
@@ -414,6 +431,96 @@ scenes:
       - Cape Sounion
 - id: closing
   chapter: ''
-  narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic
-    next.
-  images: []
+  narration: If you want more true stories from the archives, subscribe to Archive Tales, and watch our film about the Titanic next.
+  images:
+  - file: curid:99222279
+summary: On 21 November 1916 the hospital ship Britannic, the youngest sister of the Titanic and the largest of the three, struck a mine laid by the German
+  submarine U-73 in the Kea Channel and sank in 55 minutes. 1,036 of the 1,066 people on board survived. The story of the ships Ismay and Pirrie planned
+  in 1907, the changes made after the Titanic, the war that turned a luxury liner into a hospital ship, nurse Violet Jessop who survived both disasters,
+  the fishermen of Kea, the pipe organ found in a Swiss museum, and the wreck Jacques Cousteau found in 1975. Told with 1916 photographs, Australian newspaper
+  pictures and wartime sketches.
+localizations:
+  es:
+    title: 'Britannic: la hermana del Titanic, el barco más seguro de todos, se hundió en 55 minutos'
+    subtitle: Construido tras el Titanic para ser insumergible, fue buque hospital, chocó con una mina en el Egeo y llevaba a una enfermera que sobrevivió
+      a ambos
+    summary: El 21 de noviembre de 1916 el buque hospital Britannic, la hermana menor del Titanic, chocó con una mina del submarino alemán U-73 en el canal
+      de Kea y se hundió en 55 minutos. Sobrevivieron 1.036 de las 1.066 personas a bordo. Los cambios tras el Titanic, la guerra, la enfermera Violet Jessop,
+      los pescadores de Kea, el órgano hallado en un museo suizo y el pecio que encontró Jacques Cousteau en 1975.
+    chapters:
+    - El canal de Kea, 21 de noviembre de 1916
+    - I. Tres gigantes
+    - II. ¿Gigantic?
+    - III. Después del Titanic
+    - IV. Botado en plena guerra
+    - V. El buque hospital
+    - VI. De vuelta a la guerra
+    - VII. Miss Insumergible
+    - VIII. El canal de Kea
+    - IX. Cincuenta y cinco minutos
+    - X. Los pescadores de Kea
+    - XI. El órgano perdido
+    - XII. Cousteau la encuentra
+  pt:
+    title: 'Britannic: a irmã do Titanic, o navio mais seguro de todos, afundou em 55 minutos'
+    subtitle: Construído depois do Titanic para ser inafundável, virou navio-hospital, bateu numa mina no Egeu e levava uma enfermeira que sobreviveu aos
+      dois
+    summary: Em 21 de novembro de 1916 o navio-hospital Britannic, a irmã mais nova do Titanic, bateu numa mina do submarino alemão U-73 no canal de Kea
+      e afundou em 55 minutos. Sobreviveram 1.036 das 1.066 pessoas a bordo. As mudanças depois do Titanic, a guerra, a enfermeira Violet Jessop, os pescadores
+      de Kea, o órgão encontrado num museu suíço e o naufrágio que Jacques Cousteau encontrou em 1975.
+    chapters:
+    - O canal de Kea, 21 de novembro de 1916
+    - I. Três gigantes
+    - II. Gigantic?
+    - III. Depois do Titanic
+    - IV. Lançado numa guerra
+    - V. O navio-hospital
+    - VI. De volta à guerra
+    - VII. Miss Inafundável
+    - VIII. O canal de Kea
+    - IX. Cinquenta e cinco minutos
+    - X. Os pescadores de Kea
+    - XI. O órgão perdido
+    - XII. Cousteau a encontra
+  fr:
+    title: 'Britannic : la sœur du Titanic, le navire le plus sûr de tous, a coulé en 55 minutes'
+    subtitle: Construit après le Titanic pour être insubmersible, devenu navire-hôpital, il a heurté une mine en mer Égée avec à bord une infirmière rescapée
+      des deux naufrages
+    summary: Le 21 novembre 1916, le navire-hôpital Britannic, la plus jeune sœur du Titanic, heurte une mine posée par le sous-marin allemand U-73 dans
+      le canal de Kéa et coule en 55 minutes. 1 036 des 1 066 personnes à bord survivent. Les changements après le Titanic, la guerre, l'infirmière Violet
+      Jessop, les pêcheurs de Kéa, l'orgue retrouvé dans un musée suisse et l'épave découverte par Jacques Cousteau en 1975.
+    chapters:
+    - Le canal de Kéa, 21 novembre 1916
+    - I. Trois géants
+    - II. Gigantic ?
+    - III. Après le Titanic
+    - IV. Lancé dans la guerre
+    - V. Le navire-hôpital
+    - VI. Retour à la guerre
+    - VII. Miss Insubmersible
+    - VIII. Le canal de Kéa
+    - IX. Cinquante-cinq minutes
+    - X. Les pêcheurs de Kéa
+    - XI. L'orgue perdu
+    - XII. Cousteau la retrouve
+  de:
+    title: 'Britannic: Die Schwester der Titanic, das sicherste Schiff von allen, sank in 55 Minuten'
+    subtitle: Nach der Titanic als unsinkbar gebaut, wurde sie Lazarettschiff, lief in der Ägäis auf eine Mine und trug eine Krankenschwester, die beide
+      Unglücke überlebte
+    summary: Am 21. November 1916 lief das Lazarettschiff Britannic, die jüngste Schwester der Titanic, im Kanal von Kea auf eine Mine des deutschen U-Boots
+      U 73 und sank in 55 Minuten. 1.036 der 1.066 Menschen an Bord überlebten. Die Änderungen nach der Titanic, der Krieg, die Krankenschwester Violet
+      Jessop, die Fischer von Kea, die Orgel in einem Schweizer Museum und das Wrack, das Jacques Cousteau 1975 fand.
+    chapters:
+    - Der Kanal von Kea, 21. November 1916
+    - I. Drei Giganten
+    - II. Gigantic?
+    - III. Nach der Titanic
+    - IV. Stapellauf in den Krieg
+    - V. Das Lazarettschiff
+    - VI. Zurück in den Krieg
+    - VII. Miss Unsinkbar
+    - VIII. Der Kanal von Kea
+    - IX. Fünfundfünfzig Minuten
+    - X. Die Fischer von Kea
+    - XI. Die verlorene Orgel
+    - XII. Cousteau findet sie

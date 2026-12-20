@@ -6,8 +6,8 @@
 
 | # | Выпуск | Состояние | Слот | Не хватает фото (оценка) | Главные пробелы |
 |---|---|---|---|---|---|
-| 1 | `eastland-1915` The Eastland Disaster: The Ship That Capsized at the Do | voiced | 2026-12-23 | 21 | capsize +5, boarding +5, ship +4, mourning +2, armory +2, lakes +1 |
-| 2 | `britannic-1916` Britannic: Titanic's Sister, the Safest Ship of All, Sa | voiced |  | 41 | mine +13, wreck +8, rescue +5, kea +4, organ +3, cold-open +3 |
+| 1 | `eastland-1915` The Eastland Disaster: The Ship That Capsized at the Do | rendered | 2026-12-23 | 21 | capsize +5, boarding +5, ship +4, mourning +2, armory +2, lakes +1 |
+| 2 | `britannic-1916` Britannic: Titanic's Sister, the Safest Ship of All, Sa | voiced | 2026-12-29 | 17 | mine +5, kea +3, wreck +2, violet +2, cold-open +2, rescue +1 |
 | 3 | `jack-the-ripper` Jack the Ripper: The Autumn of Terror in Victorian Lond | voiced |  | 40 | press +4, mary-jane +4, leather-apron +4, from-hell +4, double-event +4, investigation +3 |
 | 4 | `azorian` Project AZORIAN: The CIA's Secret Plan to Steal a Sovie | voiced |  | 57 | burial +8, idea +7, voyage +6, onsite +6, chazhma +6, cold-open +5 |
 | 5 | `peshtigo-1871` Peshtigo 1871: The Forgotten Firestorm That Outburned C | voiced |  | 104 | river +14, roar +13, bridge +13, ruins +10, firestorm +10, drought +10 |
