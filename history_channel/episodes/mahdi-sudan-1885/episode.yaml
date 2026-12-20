@@ -112,6 +112,7 @@ scenes:
   - {file: "curid:37043479"}
   - {file: "curid:43138300"}
   - {file: "curid:68194227"}
+  - {file: "curid:69364514", match: "In January 1883 the Ansar took El Obeid"}
   maps:
   - match: He moved south west into the hills of Kordofan
     sentences: 2
@@ -143,6 +144,7 @@ scenes:
   - {file: "curid:5601234"}
   - {file: "curid:54855327"}
   - {file: "curid:116893689"}
+  - {file: "curid:44719923"}
   cards:
   - big: Nov 1883
     text: Hicks Pasha's army of about 8,000 destroyed at Shaykan
@@ -292,6 +294,8 @@ scenes:
   - {file: "curid:17935479", match: "In Britain, Gordon became a martyr"}
   - {file: "curid:148763669", match: "Churches held memorial services"}
   - {file: "curid:154595849"}
+  - {file: "curid:33246198"}
+  - {file: "curid:11510863"}
   candidates:
   - General Gordon's last stand Joy 1893
   - Gladstone 1885 cartoon
@@ -391,6 +395,10 @@ scenes:
   - {file: "curid:47867045"}
   - {file: "curid:16228566"}
   - {file: "curid:93240957"}
+  - {file: "curid:1375288", match: "The Sudan was then ruled jointly"}
+  - {file: "curid:336444", match: "His son rebuilt the tomb"}
+  - {file: "curid:29128070"}
+  - {file: "curid:5729822"}
   cards:
   - big: 1 Jan 1956
     text: Sudan becomes independent
