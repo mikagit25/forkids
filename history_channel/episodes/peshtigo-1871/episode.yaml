@@ -92,6 +92,7 @@ scenes:
       - {file: "loc:2016797804", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04232v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "[Green Lake, Wis., from Pleasant Point]", date: "c1898.", note: "Green Lake, Wisconsin, from Pleasant Point, c1890s; v.jpg 1024x800"}   # LoC via Chrome
       - {file: "loc:2016797812", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04242v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "[Green Lake, Wis., old mill at railway station]", date: "[between 1880 and 1899]", note: "Green Lake, Wisconsin - old mill at the railway station, c1890s; v.jpg 1024x800"}   # LoC via Chrome
       - {file: "curid:49646503", match: "Pernin waited for hours at the wharf"}
+      - {file: "curid:73317673", match: "The smoke over the bay was so thick"}
 
   - id: roar
     chapter: "IV. The Roar"
