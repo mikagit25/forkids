@@ -17,7 +17,8 @@ music:
   seed: 1885
   mood: tense
 thumbnail:
-  scene: gordon
+  scene: mahdi
+  image: commons:51159310
   big: THE REAL MAHDI
   small: SUDAN 1881-1898
 tags:
@@ -214,9 +215,10 @@ scenes:
     Many of them wanted Khartoum back.
   images:
   - {file: "curid:11442044"}
-  - {file: "curid:70001025"}
-  - {file: "curid:69959393"}
   - {file: "curid:43535528"}
+  - {file: "curid:61131075", match: "schools collected money in Gordon's name"}
+  - {file: "curid:85441432", match: "In 1893 the painter George William Joy"}
+  - {file: "curid:51158121"}
   candidates:
   - General Gordon's last stand Joy 1893
   - Gladstone 1885 cartoon
