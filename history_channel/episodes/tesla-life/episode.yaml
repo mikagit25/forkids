@@ -62,10 +62,7 @@ scenes:
   - {file: "curid:3123892"}
   - {file: "curid:26187019"}
   - {file: "curid:24414834"}
-  - {file: "curid:8459782"}
   - {file: "curid:161551317", match: "spent much of what money he had on feeding the pigeons"}
-  - {file: "curid:7231469", match: "Fifty years earlier he had been one of the most famous men in America"}
-  - {file: "curid:39749289"}
   candidates:
   - Nikola Tesla portrait
   - Hotel New Yorker
@@ -82,9 +79,12 @@ scenes:
   images:
   - {file: "curid:2200564"}
   - {file: "curid:20537779", match: "His father, Milutin, was an Orthodox priest"}
-  - {file: "curid:2592261", match: "He was born on the tenth of July 1856"}
+  - {file: "curid:2592261"}
   - {file: "curid:64995539"}
-  - {file: "curid:23511983", match: "His family were Serbs"}
+  - {file: "curid:4862664"}
+  - {file: "curid:27923723"}
+  - {file: "curid:27923805"}
+  - {file: "curid:27839427"}
   cards:
   - big: 10 Jul 1856
     text: Nikola Tesla is born in Smiljan, Lika
@@ -232,7 +232,6 @@ scenes:
   - {file: "curid:11159180"}
   - {file: "curid:88642780"}
   - {file: "curid:88994427"}
-  - {file: "curid:157013088"}
   - {file: "curid:157733477"}
   - {file: "curid:39698524"}
   - {file: "curid:90320131"}
@@ -259,11 +258,8 @@ scenes:
   - {file: "curid:2307334"}
   - {file: "curid:64878387"}
   - {file: "curid:60502222", match: "The greatest prize was Niagara Falls"}
-  - {file: "curid:30494203"}
   - {file: "curid:34445143"}
   - {file: "curid:34551086"}
-  - {file: "curid:1221079", match: "But in March 1895 a fire had destroyed his laboratory"}
-  - {file: "curid:64878486", match: "In 1898, at Madison Square Garden"}
   - {file: "curid:7156797"}
   cards:
   - big: 16 Nov 1896
@@ -428,7 +424,6 @@ scenes:
   - {file: "curid:35078309", match: "because their cars would run on an alternating current motor"}
   - {file: "curid:149769865"}
   - {file: "curid:35078319"}
-  - {file: "curid:15225297"}
   - {file: "curid:12842797"}
   candidates:
   - Tesla induction motor
