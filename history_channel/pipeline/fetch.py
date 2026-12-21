@@ -501,6 +501,7 @@ WEB_HOSTS = {"nsarchives": ("archives.novascotia.ca",), "nlm": ("collections.nlm
              "trove": ("trove.nla.gov.au", "nla.gov.au"),   # Trove (NLA) pre-1929 Australian papers, PD; crops dropped into inbox by Chrome
              "uscg": ("media.defense.gov", "history.uscg.mil"),   # US Coast Guard Historian photos (US gov, PD)
              "si": ("ids.si.edu", "si.edu"),          # Smithsonian Open Access objects (CC0), picks via Chrome
+             "hathi": ("babel.hathitrust.org", "hathitrust.org"),   # HathiTrust pre-1929 books/periodicals (PD), pages saved by Chrome into inbox/other
              "cia": ("cia.gov",)}               # CIA FOIA Reading Room PDFs (US Government work, PD); pages OCR'd by ocr_pdf.sh -> inbox/cia
 
 

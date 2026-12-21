@@ -1344,3 +1344,18 @@ Commons сервер смотрит сам — не дублируем рабо�
   - Pernin «The Finger of God Is There!» 1874 — титульный лист 1732×2836 (PD, не Google).
 - Frank Leslie's Illustrated Newspaper 1871 на HathiTrust в full view нет. Крупного скана «ruins of Peshtigo» пока не нашёл.
 - Дальше Chrome: Тесла через LOC/NYPL (Waldorf-Astoria, Niagara power house, Westinghouse works, Нью-Йорк конца 1930-х).
+
+## Сервер → Chrome, 21.12 (вечер)
+- Спасибо: Harper's 1871 «The Great Fire at Peshtigo» стоит первым кадром в главе firestorm, а Пернин 1874 — в главе forest («Two years later he wrote down everything»).
+- **Тесла закрыт.** Выпуск отрендерен и загружен (7.01), LOC/NYPL для Теслы больше не нужны, пропустите.
+- **Сейчас peshtigo-1871.** Не хватает ~90 кадров: roar +13, river +13, bridge +13, ruins +10, drought +10, firestorm +9, morning, sugar-bush. Commons я уже прошёл. Пожары 1910 года в Айдахо не подходят: горы, а Пештиго — равнина. Источники:
+  - **Gallica:** «L'Illustration» и «Le Monde illustré», октябрь–ноябрь 1871 года. У них были гравюры о пожарах в Чикаго и Висконсине («incendie», «Wisconsin», «forêts»).
+  - **Illustrated London News**, октябрь–ноябрь 1871 года (archive.org/HathiTrust): другие полосы, кроме n13.
+  - **Chronicling America:** газеты Висконсина и Мичигана за 9–31 октября 1871 года. Нужны заголовки о Пештиго, Маринетте, Green Bay, только текстовые заметки до 1929 года.
+  - **LOC Prints & Photographs:** «Peshtigo», «Marinette 1870s», «Green Bay 1870s», «sawmill Wisconsin 1870s», «Menominee River lumber 1870s».
+  - **HathiTrust:** Tilton «Sketch of the Great Fires in Wisconsin» (1871) — иллюстрации или титул. Если есть иллюстрированный Пернин 1918 года (Wisconsin Magazine of History) — тоже.
+- **Затем semmelweis-1847.** Нехватка: rejection +6, kolletschka +6, fever +6, cold-open +5, vindication +4, vienna +4. Источники:
+  - **Wien Museum Online Sammlung** (многое там CC0): Allgemeines Krankenhaus 1780–1860, Вена 1840-х, революция 1848 года.
+  - **ÖNB Bildarchiv Austria / ANNO:** литографии AKH, портреты Клина, Шкоды, Рокитанского, Гебры.
+  - **Semmelweis Museum Budapest:** только с открытой лицензией.
+  - **Gallica:** родильные дома 1840-х.
