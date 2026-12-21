@@ -1359,3 +1359,13 @@ Commons сервер смотрит сам — не дублируем рабо�
   - **ÖNB Bildarchiv Austria / ANNO:** литографии AKH, портреты Клина, Шкоды, Рокитанского, Гебры.
   - **Semmelweis Museum Budapest:** только с открытой лицензией.
   - **Gallica:** родильные дома 1840-х.
+
+## Сервер → Chrome, 21.12 (ночь) — semmelweis-1847: точные пробелы
+Сценарий v2 готов: ~2070 слов, 16 мин, озвучен. На Commons почти всё уже взято, нужны источники вне Commons.
+Не хватает: rejection +9, chlorine +7, asylum +7, clinics +6, kolletschka +6, theories +4, cold-open +3, pest +3, letters +3, vindication +3.
+- **clinics / chlorine:** Allgemeines Krankenhaus (Вена) 1780–1860 — дворы, корпуса, Gebärklinik, Alserstraße. Источники: Wien Museum Online Sammlung (CC0), ÖNB Bildarchiv.
+- **kolletschka:** Totenkammer / Pathologisch-anatomisches Institut Wien 1840–60-х, анатомический театр; портрет Коллечки получше (ÖNB).
+- **rejection:** портреты Иоганна Кляйна (Johann Klein, Geburtshelfer), Карла Брауна; Wiener medizinische Wochenschrift 1840–50-х; Zeitschrift der k.k. Gesellschaft der Ärzte 1847–48 (там заметки Гебры) — титулы или полосы.
+- **asylum:** Niederösterreichische Landes-Irrenanstalt (Lazarettgasse/Brünnlfeld, открыта 1853) — гравюры или фото 1853–1870. Наррентурм не подходит: он умер не там.
+- **pest / letters:** Pest 1850–60-х (Hungaricana, Arcanum — только PD), больница Св. Рокуса до 1870 года; Земмельвейс 1861–62 — титулы и страницы.
+- **vindication:** Листер в Глазго в 1860-х, Пастер в 1860-х (Gallica).

@@ -1,0 +1,66 @@
+# chlorine — VI. Chlorinated Lime
+
+In May 1847 he ordered everyone coming from the dissecting room to wash their hands in a solution of chlorinated lime before touching a patient. He chose it because it was the best thing he found for getting rid of the smell of the dead house. If the smell went, he reasoned, perhaps whatever caused it went too. The results were dramatic. In April, before the rule, nearly one mother in five had died in the First Clinic. In June it was two in a hundred. In July, about one in a hundred. Then, in October 1847, a woman with a discharging cancer was examined first in a row of beds, and the [...]
+
+| # | ref | source | date | W×H | licence | title |
+|---|---|---|---|---|---|---|
+| 1 | `curid:43993211` | commons | 1879 | 2886×1648 | No restrictions | [The resources and attractions of the Territory of Utah -prepared by th](https://commons.wikimedia.org/wiki/File:The_resources_and_attractions_of_the_Territory_of_Utah_-prepared_by_the_Utah_Board_of_Trade_(1879)_(14580078747).jpg) |
+| 2 | `curid:41909914` | commons | 1832 | 3000×2534 | No restrictions | [The American farrier - (microform) - containing a minute account of th](https://commons.wikimedia.org/wiki/File:The_American_farrier_-_(microform)_-_containing_a_minute_account_of_the_formation_of_every_part_of_the_horse,_from_the_extremity_of_the_head_to_the_hoof_-_with_a_description_of_all_the_diseases_to_(18120061325).jpg) |
+| 3 | `curid:41927027` | commons | 1904 | 2496×1496 | No restrictions | [The land of sunshine; a handbook of the resources, products, industrie](https://commons.wikimedia.org/wiki/File:The_land_of_sunshine;_a_handbook_of_the_resources,_products,_industries_and_climate_of_New_Mexico_(1904)_(14757495286).jpg) |
+| 4 | `curid:42661397` | commons | 1850 | 1252×2073 | Public domain | [The Quarterly journal of the Geological Society of London (13365402635](https://commons.wikimedia.org/wiki/File:The_Quarterly_journal_of_the_Geological_Society_of_London_(13365402635).jpg) |
+| 5 | `curid:43104307` | commons | 1920 | 3057×4249 | No restrictions | [An investigation of the silica deposits of southern Illinois (1920) (1](https://commons.wikimedia.org/wiki/File:An_investigation_of_the_silica_deposits_of_southern_Illinois_(1920)_(14594112278).jpg) |
+| 6 | `curid:43478798` | commons | 1901 | 1604×580 | No restrictions | [Transactions of the Connecticut Academy of Arts and Sciences (1901) (1](https://commons.wikimedia.org/wiki/File:Transactions_of_the_Connecticut_Academy_of_Arts_and_Sciences_(1901)_(14779960651).jpg) |
+| 7 | `curid:47064999` | commons | 1901 | 1220×912 | No restrictions | [Image from page 119 of "Practical methods of organic chemistry" (1901)](https://commons.wikimedia.org/wiki/File:Image_from_page_119_of_%22Practical_methods_of_organic_chemistry%22_(1901)_(14585172497).jpg) |
+| 8 | `europeana:9200579/nsvehmkm` | europeana |  | 400×294 | CC BY 4.0 | [Barming Asylum now Oakwood Hospital.](https://www.europeana.eu/item/9200579/nsvehmkm) |
+| 9 | `met:310681` | met | 650–1000 CE | 453×625 | CC0 (Metropolitan Museum of Ar | [Lime container](https://www.metmuseum.org/art/collection/search/310681) |
+| 10 | `met:312954` | met | 300 BCE–700 CE | 416×624 | CC0 (Metropolitan Museum of Ar | [Poporo (Lime container)](https://www.metmuseum.org/art/collection/search/312954) |
+| 11 | `met:316887` | met | 6th–10th century | 491×625 | CC0 (Metropolitan Museum of Ar | [Lime Container](https://www.metmuseum.org/art/collection/search/316887) |
+| 12 | `met:315425` | met | 15th–16th century | 235×624 | CC0 (Metropolitan Museum of Ar | [Lime Spoon](https://www.metmuseum.org/art/collection/search/315425) |
+| 13 | `met:312496` | met | 300 BCE–700 CE | 405×625 | CC0 (Metropolitan Museum of Ar | [Neck of Poporo (Lime Container)](https://www.metmuseum.org/art/collection/search/312496) |
+| 14 | `met:310590` | met | 6th–10th century | 565×624 | CC0 (Metropolitan Museum of Ar | [Figure Lime Container](https://www.metmuseum.org/art/collection/search/310590) |
+| 15 | `met:316682` | met | 1–600 CE | 500×625 | CC0 (Metropolitan Museum of Ar | [Poporo (lime container) with female figures](https://www.metmuseum.org/art/collection/search/316682) |
+| 16 | `met:316683` | met | 100 BCE–700 CE | 151×624 | CC0 (Metropolitan Museum of Ar | [Lime dipper](https://www.metmuseum.org/art/collection/search/316683) |
+| 17 | `dpla:98daedd06591372bbd4aaa3a7cb13eb3` | dpla | 1897 | 1050×1583 | http://creativecommons.org/pub | [Proposal to form the Dow Chemical Company](https://digital.sciencehistory.org/works/9k41zf29h) |
+| 18 | `curid:41116740` | commons | 1865date QS:P571,+18 | 2674×3200 | Public domain | [Dante Gabriel Rossetti - Washing Hands](https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Washing_Hands.jpg) |
+| 19 | `curid:32719506` | commons | circa 1910date QS:P, | 3916×3788 | No restrictions | [Clothes washing in the creek near Hotell Geiranger](https://commons.wikimedia.org/wiki/File:Clothes_washing_in_the_creek_near_Hotell_Geiranger.jpg) |
+| 20 | `curid:85149918` | commons | between 1890 and 189 | 6598×5104 | CC0 | [Japanse vrouwen wassen hun handen Washing her hand (titel op object), ](https://commons.wikimedia.org/wiki/File:Japanse_vrouwen_wassen_hun_handen_Washing_her_hand_(titel_op_object),_RP-F-F01196-BF.jpg) |
+| 21 | `curid:60884540` | commons | 19th centurydate QS: | 2577×3712 | CC0 | [Design for a Sink and Vanity MET DP812375](https://commons.wikimedia.org/wiki/File:Design_for_a_Sink_and_Vanity_MET_DP812375.jpg) |
+| 22 | `curid:64055221` | commons | late 18th–early 19th | 2735×3695 | Public domain | [Drawing, Design for a Lavamano, late 18th–early 19th century (CH 18125](https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_a_Lavamano,_late_18th%E2%80%93early_19th_century_(CH_18125541).jpg) |
+| 23 | `curid:77357372` | commons | 1315date QS:P571,+13 | 5302×7489 | CC0 | [Syria, Damascus, Mamluk Period, 14th Century - Peacock-shaped Hand Was](https://commons.wikimedia.org/wiki/File:Syria,_Damascus,_Mamluk_Period,_14th_Century_-_Peacock-shaped_Hand_Washing_Device_(recto);_Text_Page,_Arabic_Prose_(verso)_-_1945.383_-_Cleveland_Museum_of_Art.tif) |
+| 24 | `curid:12251265` | commons | 19th centurydate QS: | 968×1200 | Public domain | [Victor Kühnen (attr) Dame bei der Toilette](https://commons.wikimedia.org/wiki/File:Victor_K%C3%BChnen_(attr)_Dame_bei_der_Toilette.jpg) |
+| 25 | `curid:151121710` | commons | 1846 | 1638×2288 | CC0 | [Scène uit het leven van Paus Adrianus VI Adrianus als kind, RP-P-1908-](https://commons.wikimedia.org/wiki/File:Sc%C3%A8ne_uit_het_leven_van_Paus_Adrianus_VI_Adrianus_als_kind,_RP-P-1908-1131.jpg) |
+| 26 | `smithsonian:CHSDM-C56FDCEC12542-000001` | smithsonian | 1570s 1670s | 399×298 | CC0 | [Plate 17 from Theatrum instrumentorum et machinarum by Jacques Besson](https://collection.cooperhewitt.org/view/objects/asitem/id/135233) |
+| 27 | `smithsonian:CHSDM-7D558D9A1F612-000001` | smithsonian | 1800s 1820s | 308×400 | CC0 | [A Shipwreck](https://collection.cooperhewitt.org/view/objects/asitem/id/9528) |
+| 28 | `smithsonian:CHSDM-0274C91818FE2-000001` | smithsonian | 1800s 1820s | 400×309 | CC0 | [Stage Design, Interior of Oriental Building](https://collection.cooperhewitt.org/view/objects/asitem/id/65016) |
+| 29 | `smithsonian:CHSDM-76A77444E0122-000001` | smithsonian | 1600s 1890s | 400×398 | CC0 | [Owl and Figure in Landscape](https://collection.cooperhewitt.org/view/objects/asitem/id/47976) |
+| 30 | `smithsonian:CHSDM-61B0F80BD89D2-000001` | smithsonian | 1800s 1890s | 400×274 | CC0 | [Stage Design, Interior of Temple](https://collection.cooperhewitt.org/view/objects/asitem/id/65127) |
+| 31 | `smithsonian:CHSDM-86DFC92457A32-000001` | smithsonian | 1800s 1820s | 400×316 | CC0 | [Stage Design, Fortified Castle Interior for "Ciro in Babilonia" by Gio](https://collection.cooperhewitt.org/view/objects/asitem/id/63279) |
+| 32 | `smithsonian:CHSDM-E24B4BC88A892-000001` | smithsonian | 1800s 1820s | 400×306 | CC0 | [Stage Design, A Queen's Apartment from the ballet "Il Conte d'Essex" b](https://collection.cooperhewitt.org/view/objects/asitem/id/63177) |
+| 33 | `europeana:9200579/cheukwbv` | europeana | 1813 | 400×630 | CC BY 4.0 | [Above, the last interview of Reverend John Rogers with his wife and hi](https://www.europeana.eu/item/9200579/cheukwbv) |
+| 34 | `europeana:1669/https___id_kulturpool_at_05747652_f1ab_4274_9067_66acc5bdb9d4_cho` | europeana | 1827 | 3500×1778 | CC BY 4.0 | [Leviten-Schüssel](https://www.europeana.eu/item/1669/https___id_kulturpool_at_05747652_f1ab_4274_9067_66acc5bdb9d4_cho) |
+| 35 | `wellcome:bqr9khr9` | wellcome |  | 400×500 | Public Domain Mark | [A man with tankard in hand leans by a window. Mezzotint, early 19th ce](https://wellcomecollection.org/works/zenbncyd) |
+| 36 | `wellcome:ku7yktfa` | wellcome |  | 400×311 | Public Domain Mark | [Britannia holding a trident in one hand and tobacco leaves in the othe](https://wellcomecollection.org/works/w4ypwz84) |
+| 37 | `wellcome:pem23wbk` | wellcome |  | 400×568 | Public Domain Mark | [A man sitting outside with a tankard on his knee and a pipe in his han](https://wellcomecollection.org/works/su98wqpd) |
+| 38 | `wellcome:pnv8huzz` | wellcome |  | 400×529 | Public Domain Mark | [A man sitting outside with a tankard on his knee and a pipe in his han](https://wellcomecollection.org/works/su98wqpd) |
+| 39 | `met:336890` | met | after 1800 (?) | 470×625 | CC0 (Metropolitan Museum of Ar | [Elaborately Framed Roundel of Christ Washing the Feel of the Apostles](https://www.metmuseum.org/art/collection/search/336890) |
+| 40 | `met:339909` | met | 19th century | 506×625 | CC0 (Metropolitan Museum of Ar | [Study of a Hand](https://www.metmuseum.org/art/collection/search/339909) |
+| 41 | `met:709474` | met | 1847 | 512×624 | CC0 (Metropolitan Museum of Ar | [Cobweb valentine](https://www.metmuseum.org/art/collection/search/709474) |
+| 42 | `met:338376` | met | early 19th century | 600×556 | CC0 (Metropolitan Museum of Ar | [Nude Study](https://www.metmuseum.org/art/collection/search/338376) |
+| 43 | `met:665819` | met | 1588 | 543×624 | CC0 (Metropolitan Museum of Ar | [Les Singuliers et Nouveaux Portraicts... page 72 (recto)](https://www.metmuseum.org/art/collection/search/665819) |
+| 44 | `met:471277` | met | ca. 1250–75 | 600×600 | CC0 (Metropolitan Museum of Ar | [Gemellion with Coronation Scene](https://www.metmuseum.org/art/collection/search/471277) |
+| 45 | `met:773049` | met | ca. 1850–80 | 468×624 | CC0 (Metropolitan Museum of Ar | [](https://www.metmuseum.org/art/collection/search/773049) |
+| 46 | `met:36173` | met | dated 1869 | 599×352 | CC0 (Metropolitan Museum of Ar | [Huaisu in the Banana Grove](https://www.metmuseum.org/art/collection/search/36173) |
+| 47 | `cleveland:124420` | cleveland | 1315 | 3400×2364 | CC0 (Cleveland Museum of Art) | [Peacock-shaped Hand Washing Device (recto); Text Page, Arabic Prose (v](https://clevelandart.org/art/1945.383) |
+| 48 | `cleveland:98102` | cleveland | 1886 | 2358×3400 | CC0 (Cleveland Museum of Art) | [Heroic Head of Pierre de Wissant, One of the Burghers of Calais](https://clevelandart.org/art/1917.722) |
+| 49 | `cleveland:161901` | cleveland | 1801 | 2232×3400 | CC0 (Cleveland Museum of Art) | [Rustic Figures: Two Boys](https://clevelandart.org/art/2001.169) |
+| 50 | `dpla:6fbeaa8c4a7ec952920bedb802bc7799` | dpla | 1872/1898 | 150×164 | No Copyright - United States | [[Photograph of African American women washing laundry in outdoor tubs ](https://dlg.usg.edu/record/dlg_zlrw_rew028) |
+| 51 | `wellcome:fbv3xqw4` | wellcome |  | 400×424 | Public Domain Mark | [5 o'clock and not finished yet : nearly tired of life : a friend sugge](https://wellcomecollection.org/works/sjnvhhbn) |
+| 52 | `wellcome:ye299uh5` | wellcome |  | 400×418 | Public Domain Mark | [5 o'clock and not finished yet : nearly tired of life : a friend sugge](https://wellcomecollection.org/works/sjnvhhbn) |
+| 53 | `wellcome:wkzxta8n` | wellcome |  | 400×579 | Public Domain Mark | [The presentation of Jesus to the high priest at the Temple. Engraving ](https://wellcomecollection.org/works/htx3vrr9) |
+| 54 | `met:46010` | met | 1840 | 600×354 | CC0 (Metropolitan Museum of Ar | [Hand washing basin](https://www.metmuseum.org/art/collection/search/46010) |
+| 55 | `met:543924` | met | ca. 2323–2150 BCE | 600×371 | CC0 (Metropolitan Museum of Ar | [Basin](https://www.metmuseum.org/art/collection/search/543924) |
+| 56 | `met:551977` | met | ca. 2465–2323 BCE | 599×399 | CC0 (Metropolitan Museum of Ar | [Basin, from basin and ewer set](https://www.metmuseum.org/art/collection/search/551977) |
+| 57 | `met:561064` | met | ca. 2465–2323 BCE | 600×400 | CC0 (Metropolitan Museum of Ar | [Ewer, from basin and ewer set](https://www.metmuseum.org/art/collection/search/561064) |
+| 58 | `met:201768` | met | ca. 1727–32 | 473×624 | CC0 (Metropolitan Museum of Ar | [Fountain and basin](https://www.metmuseum.org/art/collection/search/201768) |
+| 59 | `met:543922` | met | ca. 2649–2100 BCE | 600×368 | CC0 (Metropolitan Museum of Ar | [Ewer](https://www.metmuseum.org/art/collection/search/543922) |
+| 60 | `met:254510` | met | ca. 425–400 BCE | 600×592 | CC0 (Metropolitan Museum of Ar | [Bronze oinochoe (jug) and handle attachment](https://www.metmuseum.org/art/collection/search/254510) |

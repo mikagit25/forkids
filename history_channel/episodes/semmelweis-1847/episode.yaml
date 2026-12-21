@@ -45,7 +45,6 @@ scenes:
       On the first of July 1846, his twenty eighth birthday, he became assistant to Professor Johann Klein in the First Obstetrical Clinic of the Vienna General Hospital.
     images:
       - {file: "curid:51046176"}
-      - {file: "curid:51046338"}
       - {file: "curid:37577931"}
       - {file: "curid:48643802"}
       - {file: "curid:65833336", match: "among his teachers were Carl von Rokitansky"}
@@ -53,6 +52,9 @@ scenes:
       - {file: "curid:86263482"}
       - {file: "curid:4551579", match: "He took his doctorate in 1844"}
       - {file: "curid:718550", match: "On the first of July 1846"}
+      - {file: "curid:51046441"}
+      - {file: "curid:74435556", match: "In 1837 he went to Vienna to study law"}
+      - {file: "curid:4216419"}
 
   - id: clinics
     chapter: "II. The Two Clinics"
@@ -62,13 +64,13 @@ scenes:
       Since 1841, the First Clinic had been used to train medical students. The Second Clinic was used to train midwives.
       Every morning the students and their teachers began the day in the dead house, the hospital's dissecting rooms, where the professors of pathology taught by opening bodies.
       The midwives never went there. And between the two clinics there was one enormous difference.
+    candidates: ["Vienna General Hospital Allgemeines Krankenhaus 1850", "lying-in hospital 19th century engraving", "midwife 1840s"]
     images:
       - {file: "curid:98956048", match: "The Vienna General Hospital had been opened"}
       - {file: "curid:7514963"}
       - {file: "curid:88949663"}
       - {file: "curid:97077847", match: "The Second Clinic was used to train midwives"}
       - {file: "curid:4545042", match: "Every morning the students and their teachers"}
-      - {query: "Vienna General Hospital 19th century", count: 2}
 
   - id: fever
     chapter: "III. Childbed Fever"
@@ -80,12 +82,15 @@ scenes:
       Whatever was killing the women, it was happening inside his clinic.
     cards:
       - {big: "10% vs 4%", text: "childbed fever deaths 1841–1846: doctors' clinic vs midwives' clinic", match: "In the six years from 1841 to 1846"}
+    candidates: ["puerperal fever", "woman in childbed 19th century", "sick bed woman 1840s lithograph"]
     images:
       - {file: "curid:4765159", match: "In the six years from 1841 to 1846"}
       - {file: "curid:46599222"}
       - {file: "curid:17246166"}
-      - {query: "childbed puerperal fever 19th century", count: 2}
-      - {query: "lying-in hospital ward 19th century", count: 2}
+      - {file: "curid:47096520", match: "Some made sure they gave birth on the way"}
+      - {file: "curid:161936607"}
+      - {file: "wellcome:sny3c92v", match: "Very often, she died within days"}
+      - {file: "wellcome:ff3m45j2"}
 
   - id: theories
     chapter: "IV. Every Theory But One"
@@ -95,11 +100,12 @@ scenes:
       Was it the way the women lay during birth? He had them deliver lying on their side, as the midwives did. Nothing changed.
       Was it fear? A priest bringing the last rites to a dying woman walked through the First Clinic behind an attendant ringing a bell. Semmelweis thought the sound might be terrifying the new mothers, and persuaded the priest to come by another way, in silence. Nothing changed.
       He was close to despair.
+    candidates: ["Vienna 1840s lithograph street", "priest viaticum procession 19th century", "miasma bad air 19th century"]
     images:
       - {file: "curid:180955591"}
       - {file: "curid:41566881"}
-      - {query: "Vienna 1840s street", count: 2}
-      - {query: "priest last rites 19th century engraving", count: 1}
+      - {file: "curid:148065442"}
+      - {file: "curid:17142940"}
 
   - id: kolletschka
     chapter: "V. A Scalpel Cut"
@@ -110,12 +116,11 @@ scenes:
       Semmelweis read the report of his friend's autopsy. The inflamed tissue, the pus, the damage to the organs, were the same as in the women dying of childbed fever.
       And then he saw the difference between the two clinics. The students and doctors of the First Clinic came to the women in labour straight from the dissecting room, with their hands unwashed or rinsed only with soap and water. The midwives of the Second Clinic never touched a corpse.
       Semmelweis concluded that the doctors were carrying what he called cadaverous particles from the dead to the living, on their own hands.
+    candidates: ["dissecting room 19th century", "anatomy lesson 1840s", "autopsy 19th century engraving", "scalpel 19th century"]
     images:
       - {file: "curid:17657751", match: "His friend Jakob Kolletschka"}
       - {file: "curid:4274106"}
       - {file: "curid:54075108"}
-      - {query: "anatomy dissection room 19th century", count: 2}
-      - {query: "pathological anatomy Vienna Rokitansky", count: 1}
 
   - id: chlorine
     chapter: "VI. Chlorinated Lime"
@@ -129,11 +134,12 @@ scenes:
       In two months of 1848, not one mother in the First Clinic died of childbed fever. Nothing like it had been seen there in decades.
     cards:
       - {big: "18.3% → 1.2%", text: "deaths in the First Clinic, April to July 1847", match: "In April, before the rule"}
+    candidates: ["chloride of lime", "washing hands 19th century", "hand washing basin 1840s"]
     images:
       - {file: "curid:4765094", match: "In April, before the rule"}
       - {file: "curid:4769885"}
-      - {query: "chloride of lime 19th century", count: 1}
-      - {query: "washing hands basin 19th century", count: 2}
+      - {file: "curid:41116740"}
+      - {file: "curid:12251265"}
 
   - id: rejection
     chapter: "VII. Gentlemen's Hands"
@@ -143,10 +149,13 @@ scenes:
       It also did not fit the medicine of the day, which blamed each disease on many causes at once, on the air, the weather, the mind and the body. Semmelweis insisted that childbed fever had one main cause, and that cause was dirt from decaying matter.
       In Britain, James Young Simpson wrote that there was nothing new in it. In Boston, Oliver Wendell Holmes had argued in 1843 that doctors could carry the fever from one mother to the next, and had met the same hostility.
       And Semmelweis made things harder for himself. For years he hardly published a word, and left others to explain his work, often badly.
+    candidates: ["obstetrician portrait 1850s", "James Young Simpson", "Oliver Wendell Holmes 1843", "Vienna medical faculty 1850"]
     images:
       - {file: "curid:56442610", match: "Hebra, who edited"}
       - {file: "curid:67541513", match: "In Boston, Oliver Wendell Holmes"}
-      - {query: "physicians portrait 1850s lithograph", count: 2}
+      - {file: "europeana:9200579/fyffdt2b", match: "In Britain, James Young Simpson"}
+      - {file: "europeana:9200579/aaz2vr5p"}
+      - {file: "wellcome:cztarq6r"}
 
   - id: revolution
     chapter: "VIII. 1848"
@@ -163,7 +172,10 @@ scenes:
       - {file: "curid:54534542"}
       - {file: "curid:4647890", match: "Klein chose another young doctor, Carl Braun"}
       - {file: "curid:67846103"}
-      - {query: "Vienna revolution 1848", count: 2}
+      - {file: "europeana:1669/https___id_kulturpool_at_f7f69b3c_cd4f_4aff_8022_920dfd31db07_cho"}
+      - {file: "europeana:1669/https___id_kulturpool_at_b47e7634_a37e_471c_aee8_816699efabbb_cho"}
+      - {file: "europeana:1669/https___id_kulturpool_at_94fb49f4_4c5c_4591_b25e_de701d6e33ba_cho"}
+      - {file: "curid:175432734"}
 
   - id: pest
     chapter: "IX. Saint Rochus"
@@ -183,7 +195,7 @@ scenes:
       - {file: "curid:52564443"}
       - {file: "curid:90975771", match: "In 1855 he became professor"}
       - {file: "curid:123825211", match: "In 1857 he married Maria Weidenhofer"}
-      - {query: "Pest Budapest 1850s", count: 2}
+      - {file: "curid:11053689"}
 
   - id: letters
     chapter: "X. The Book and the Letters"
@@ -197,7 +209,8 @@ scenes:
       - {file: "curid:4550375", match: "he at last published his book"}
       - {file: "curid:123232658"}
       - {file: "curid:4550387", match: "Semmelweis answered with a series of open letters"}
-      - {query: "Prague 1860s", count: 1}
+      - {file: "curid:68165258", match: "An obstetrician in Prague"}
+      - {file: "curid:45739137"}
 
   - id: asylum
     chapter: "XI. The Asylum"
@@ -208,11 +221,13 @@ scenes:
       When Semmelweis understood where he was and tried to leave, several guards beat him, put him in a straitjacket, and locked him in a dark cell.
       Two weeks later, on the thirteenth of August 1865, he was dead, at the age of forty seven. He died of a gangrenous wound on his right hand, an infection of the blood, perhaps from the beating. It was the kind of infection he had spent his life fighting.
       Only a few medical journals in Vienna and Pest printed short notices of his death. In his old clinic in Pest, deaths rose sixfold under the doctor who took his place, and no one protested.
+    candidates: ["Vienna lunatic asylum 1860s", "Irrenanstalt Wien", "straitjacket 19th century", "Döbling Vienna 1860s"]
     images:
-      - {file: "curid:4550928", match: "By 1865 his behaviour"}
-      - {file: "curid:4550851"}
+      - {file: "curid:4550851", match: "By 1865 his behaviour"}
       - {file: "curid:121653593", match: "On the thirtieth of July his old friend Hebra"}
-      - {query: "Vienna 1860s street", count: 1}
+      - {file: "curid:195816224", match: "It was a public asylum"}
+      - {file: "curid:85239975"}
+      - {file: "curid:153273341"}
 
   - id: vindication
     chapter: "XII. Vindicated"
@@ -227,8 +242,9 @@ scenes:
       - {file: "curid:41169703"}
       - {file: "curid:36316995"}
       - {file: "curid:36198497"}
-      - {query: "Louis Pasteur portrait", count: 1}
-      - {query: "Robert Koch portrait", count: 1}
+      - {file: "dpla:cf562a067828965f91bb71ee340cc921", match: "In France, Louis Pasteur"}
+      - {file: "dpla:474503d2a9d3fa03cbebe89aca2e9e55"}
+      - {file: "europeana:9200579/mbcqb84p", match: "Robert Koch and others found the bacteria"}
 
   - id: closing
     chapter: "Epilogue"
@@ -241,6 +257,10 @@ scenes:
       - {file: "curid:20724976", match: "That house is now the Semmelweis Museum"}
       - {file: "curid:204369250"}
       - {file: "curid:51046155", match: "in the house where he was born, in the Tabán"}
+      - {file: "curid:35863715", match: "That house is now the Semmelweis Museum"}
+      - {file: "curid:51046602"}
+      - {file: "europeana:440/item_K553BQBBE246OEFDKSB6Y4VWNRZM4ZSF"}
+      - {file: "europeana:437/item_I4YOH346XLAZUTTXNKB6TMYU3H2PEJAG", match: "The medical university of Budapest carries his name"}
 
 thumbnail:
   scene: cold-open
