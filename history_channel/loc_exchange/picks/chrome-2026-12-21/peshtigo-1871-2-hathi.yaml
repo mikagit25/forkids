@@ -1,0 +1,23 @@
+episode: peshtigo-1871
+source: HathiTrust (files committed to inbox/other)
+collected: 2026-12-21
+items:
+  - gap: firestorm
+    file: inbox/other/hathi-1871-harpers-weekly-v15-p1037-great-fire-at-peshtigo.jpg
+    size: 3023x2486
+    source_url: "https://babel.hathitrust.org/cgi/pt?id=iau.31858029244450&seq=309"
+    caption: "The Great Fire at Peshtigo — Harper's Weekly, 1871, p.1037 (drawing by G. J. Tisdale? check caption on full page)"
+    license: "Public Domain (HathiTrust: 'Public Domain, Google-digitized' — Google asks non-commercial use of its scans; the 1871 engraving itself is PD)"
+    note: "crop of the engraving; also usable for roar/river/bridge scenes"
+  - gap: firestorm
+    file: inbox/other/hathi-1871-harpers-weekly-v15-p1037-full-page.jpg
+    size: 3216x4972
+    source_url: "https://babel.hathitrust.org/cgi/pt?id=iau.31858029244450&seq=309"
+    license: "same as above"
+    note: "full page incl. caption, for your own crop. Accompanying text p.1034 (seq 306): bridge collapse, ~100 dead in village, Sugar Bush 250+"
+  - gap: legacy
+    file: inbox/other/hathi-1874-pernin-finger-of-god-title-page.jpg
+    size: 1732x2836
+    source_url: "https://babel.hathitrust.org/cgi/pt?id=aeu.ark:/13960/t7cr6485n&seq=2"
+    caption: "Rev. P. Pernin, The Finger of God Is There! (Montreal, 1874), title page"
+    license: "Public Domain (HathiTrust, not Google-digitized)"

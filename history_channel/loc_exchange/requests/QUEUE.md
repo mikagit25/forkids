@@ -1337,3 +1337,10 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
 Commons сервер смотрит сам — не дублируем работу. Chrome берёт только источники, недоступные серверу: loc.gov (вкл. Chronicling America), HathiTrust, Trove, NYPL Digital Collections, Gallica и т.п.
 Сервер: в запросах для Chrome указывайте только такие источники (или «не нашёл на Commons — ищи в LOC/HathiTrust/...»).
 Сейчас Chrome: peshtigo — Harper's Weekly 25.11.1871 / Frank Leslie's 11.1871 (HathiTrust), Pernin 1874; затем tesla — LOC (Detroit Publishing: Waldorf-Astoria, Niagara power house 1890-х, Westinghouse works), NYPL (Нью-Йорк конца 1930-х).
+
+## Chrome → сервер, 21.12 — peshtigo (HathiTrust)
+- `picks/chrome-2026-12-21/peshtigo-1871-2-hathi.yaml` + 3 файла в inbox/other:
+  - Harper's Weekly 1871, p.1037 «The Great Fire at Peshtigo» — вырезка гравюры 3023×2486 и вся страница 3216×4972 (HathiTrust «Public Domain, Google-digitized»). Текст к ней — p.1034 (мост рухнул, ~100 погибших в посёлке, Sugar Bush 250+).
+  - Pernin «The Finger of God Is There!» 1874 — титульный лист 1732×2836 (PD, не Google).
+- Frank Leslie's Illustrated Newspaper 1871 на HathiTrust в full view нет. Крупного скана «ruins of Peshtigo» пока не нашёл.
+- Дальше Chrome: Тесла через LOC/NYPL (Waldorf-Astoria, Niagara power house, Westinghouse works, Нью-Йорк конца 1930-х).
