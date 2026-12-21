@@ -1,11 +1,12 @@
-# Status: script draft, fact-check pending (see factcheck.md)
+# Status: script v2 (21.12.2026), ~2000 words; facts in factcheck.md (Wikipedia: Ignaz Semmelweis; Contemporary reaction; Historical mortality rates of puerperal fever)
 
-title: "Semmelweis: The Doctor Who Told Doctors to Wash Their Hands"
+title: "Semmelweis: The Doctor Who Told Doctors to Wash Their Hands (Vienna, 1847)"
+intro_chapter: "Vienna, 1846"
 subtitle: "He cut deaths in a Vienna maternity ward tenfold, and was destroyed for it"
 slug: semmelweis-1847
 language: en
-era: [1830, 1875]        # photos dated far outside this range are skipped
-visual_context: "Semmelweis Vienna maternity hospital 1840s"   # helps the relevance check
+era: [1780, 1910]        # photos dated far outside this range are skipped
+visual_context: "Semmelweis Vienna General Hospital maternity clinic 1840s childbed fever Pest Saint Rochus hospital"
 voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
   backend: kokoro
   name: bm_george
@@ -18,154 +19,240 @@ music:
 
 scenes:
   - id: cold-open
-    montage: true          # fast cuts + one teaser photo from every chapter
     narration: >
       In the 1840s, the most dangerous place for a woman to give birth in Vienna was one of the most modern hospitals in Europe.
-      Women begged not to be taken there. Some gave birth in the street rather than go through its doors.
-      One young doctor worked out why. The killer was not bad air or bad luck. It was on the doctors' own hands.
-      He introduced a simple rule, and deaths in his ward fell to a fraction of what they had been.
-      His reward was ridicule, unemployment, and a lonely death in an asylum.
-      This is the story of Ignaz Semmelweis, the saviour of mothers.
+      Women begged on their knees not to be taken to one of its wards. Some gave birth in the street rather than go through its doors.
+      One young doctor worked out why. The killer was not bad air, or fear, or bad luck. It was on the doctors' own hands.
+      He introduced one simple rule, and deaths in his ward fell to a fraction of what they had been.
+      His reward was ridicule, the loss of his post, and a lonely death in an asylum at the age of forty seven.
+      This is the story of Ignaz Semmelweis, the man they would later call the saviour of mothers.
     images:
-      - {query: "Ignaz Semmelweis", count: 3}
-      - {query: "Vienna General Hospital", count: 2}
-      - {query: "Vienna 1840s", count: 2}
+      - {file: "curid:4550652"}
+      - {file: "curid:167040964"}
+      - {file: "curid:50913832"}
+      - {file: "curid:4769843"}
+      - {file: "curid:36582950"}
 
   - id: vienna
-    chapter: "I. The Two Clinics"
-    date: "Vienna, 1846"
+    chapter: "I. A Grocer's Son from Buda"
+    date: "1818–1846"
     narration: >
-      Ignaz Semmelweis was born in 1818 in Buda, in Hungary. He trained in Vienna, and in 1846 he became an assistant in the maternity department of the Vienna General Hospital, one of the largest hospitals in the world.
-      The department had two clinics. They admitted women on alternate days, so the patients in each were essentially the same: mostly poor women, many of them unmarried, who received free care in exchange for being used to train doctors and midwives.
-      The First Clinic was where medical students trained. The Second Clinic was where midwives trained.
-      And there was one enormous difference between them.
+      Ignaz Philipp Semmelweis was born on the first of July 1818 in the Tabán, an old quarter of Buda below the castle hill, on the Danube in the Kingdom of Hungary.
+      He was the fifth of ten children. His father was a prosperous grocer whose shop was called At the White Elephant, and the family spoke German at home.
+      In 1837 he went to Vienna to study law. Within a year he had changed his mind and switched to medicine.
+      Vienna was then one of the great medical schools of the world, and among his teachers were Carl von Rokitansky, the pathologist, Joseph Skoda, the physician, and Ferdinand von Hebra, the skin doctor. All three would later stand by him.
+      He took his doctorate in 1844. He hoped for a post in internal medicine, did not get one, and turned to obstetrics instead.
+      On the first of July 1846, his twenty eighth birthday, he became assistant to Professor Johann Klein in the First Obstetrical Clinic of the Vienna General Hospital.
     images:
-      - {query: "Allgemeines Krankenhaus Wien", count: 2}
-      - {query: "Vienna 1840s", count: 2}
-      - {query: "Semmelweis portrait", count: 1, colorize: true}
+      - {file: "curid:51046176"}
+      - {file: "curid:51046338"}
+      - {file: "curid:37577931"}
+      - {file: "curid:48643802"}
+      - {file: "curid:65833336", match: "among his teachers were Carl von Rokitansky"}
+      - {file: "curid:67846102"}
+      - {file: "curid:86263482"}
+      - {file: "curid:4551579", match: "He took his doctorate in 1844"}
+      - {file: "curid:718550", match: "On the first of July 1846"}
+
+  - id: clinics
+    chapter: "II. The Two Clinics"
+    narration: >
+      The Vienna General Hospital had been opened by the Emperor Joseph the Second in 1784, as a free hospital for the poor of the city. By the 1840s it was one of the largest hospitals in the world.
+      Its maternity department had two clinics, side by side. They admitted women on alternate days, so the patients in each were much the same: mostly poor women, many of them unmarried, who were cared for without charge and in return were used to teach doctors and midwives.
+      Since 1841, the First Clinic had been used to train medical students. The Second Clinic was used to train midwives.
+      Every morning the students and their teachers began the day in the dead house, the hospital's dissecting rooms, where the professors of pathology taught by opening bodies.
+      The midwives never went there. And between the two clinics there was one enormous difference.
+    images:
+      - {file: "curid:98956048", match: "The Vienna General Hospital had been opened"}
+      - {file: "curid:7514963"}
+      - {file: "curid:88949663"}
+      - {file: "curid:97077847", match: "The Second Clinic was used to train midwives"}
+      - {file: "curid:4545042", match: "Every morning the students and their teachers"}
+      - {query: "Vienna General Hospital 19th century", count: 2}
 
   - id: fever
-    chapter: "II. Childbed Fever"
+    chapter: "III. Childbed Fever"
     narration: >
-      The disease was puerperal fever, or childbed fever. A few days after giving birth, a mother would develop a high fever, severe abdominal pain and a racing pulse. Very often, she died.
-      In the First Clinic, the doctors' clinic, the death rate from childbed fever averaged about ten per cent. In the Second Clinic, run by midwives, it was under four per cent.
-      Everyone in Vienna knew it. Women arriving on the First Clinic's days pleaded on their knees to be admitted to the other one. Some deliberately gave birth on the way, in the street, because women who arrived having already delivered were still given free care, and were far less likely to die.
-      Semmelweis was tormented by it. He noticed that the street births had lower mortality than his own ward. Whatever was killing the women, it was happening inside his clinic.
-    cards:                 # big-number cards, shown while the matching sentence is read
-      - {big: "10% vs 4%", text: "deaths in the doctors' clinic vs the midwives' clinic", match: "In the First Clinic, the doctors' clinic"}
+      The disease was puerperal fever, or childbed fever. A few days after giving birth, a mother would develop a high fever, terrible pain in the abdomen and a racing pulse. Very often, she died within days.
+      In the six years from 1841 to 1846, about one mother in ten died of it in the First Clinic, the doctors' clinic. In the Second Clinic, run by the midwives, it was fewer than one in twenty five.
+      Everyone in Vienna knew it. Semmelweis later described women arriving on the First Clinic's days and begging on their knees to be sent to the other one.
+      Some made sure they gave birth on the way, in the street or in a cab, because a woman who arrived having already delivered still received free care. These street births, he noticed, were far less likely to end in fever than births in his own ward.
+      Whatever was killing the women, it was happening inside his clinic.
+    cards:
+      - {big: "10% vs 4%", text: "childbed fever deaths 1841–1846: doctors' clinic vs midwives' clinic", match: "In the six years from 1841 to 1846"}
     images:
-      - {query: "puerperal fever", count: 2}
-      - {query: "19th century hospital ward", count: 2}
-      - {query: "childbirth 19th century", count: 1}
+      - {file: "curid:4765159", match: "In the six years from 1841 to 1846"}
+      - {file: "curid:46599222"}
+      - {file: "curid:17246166"}
+      - {query: "childbed puerperal fever 19th century", count: 2}
+      - {query: "lying-in hospital ward 19th century", count: 2}
 
   - id: theories
-    chapter: "III. Every Theory But One"
+    chapter: "IV. Every Theory But One"
     narration: >
-      Semmelweis began eliminating possibilities, one by one.
-      Was it overcrowding? The Second Clinic was actually more crowded. The weather, or the air? Both clinics shared the same building and the same air.
-      Was it the position women gave birth in? He had them deliver lying on their side, as the midwives did. Nothing changed.
-      Was it fear? A priest walked through the First Clinic ringing a bell when he brought the last rites to a dying woman. Semmelweis had him take another route, silently. Nothing changed.
+      Semmelweis began to rule out the explanations one by one.
+      Was it overcrowding? The Second Clinic was actually more crowded. Was it the weather, or the air, the miasma that most doctors blamed for disease? Both clinics stood in the same building and breathed the same air.
+      Was it the way the women lay during birth? He had them deliver lying on their side, as the midwives did. Nothing changed.
+      Was it fear? A priest bringing the last rites to a dying woman walked through the First Clinic behind an attendant ringing a bell. Semmelweis thought the sound might be terrifying the new mothers, and persuaded the priest to come by another way, in silence. Nothing changed.
       He was close to despair.
     images:
-      - {query: "Vienna hospital 19th century", count: 2}
-      - {query: "priest last rites 19th century", count: 1}
-      - {query: "Semmelweis", count: 1}
+      - {file: "curid:180955591"}
+      - {file: "curid:41566881"}
+      - {query: "Vienna 1840s street", count: 2}
+      - {query: "priest last rites 19th century engraving", count: 1}
 
   - id: kolletschka
-    chapter: "IV. A Scalpel Cut"
-    date: "1847"
+    chapter: "V. A Scalpel Cut"
+    date: "March 1847"
     narration: >
-      Then, in 1847, a tragedy gave him the answer.
-      His friend and colleague Jakob Kolletschka, a professor of forensic medicine, was accidentally cut by a student's scalpel during an autopsy. Within days, Kolletschka fell ill and died.
-      Reading the autopsy report on his friend, Semmelweis was struck by something. The disease that killed Kolletschka looked exactly like the disease that killed the mothers.
-      And then he saw the difference between the two clinics. The medical students and doctors of the First Clinic began their day in the dissecting room, working on corpses. Then they went straight to examine women in labour, without properly cleaning their hands. The midwives never did autopsies.
-      Semmelweis concluded that the doctors were carrying what he called cadaverous particles from the dead to the living.
+      Then, in March 1847, a death gave him the answer.
+      His friend Jakob Kolletschka, a professor of forensic medicine, had been pricked by a student's scalpel during a post mortem examination. Within days Kolletschka fell ill, and he died.
+      Semmelweis read the report of his friend's autopsy. The inflamed tissue, the pus, the damage to the organs, were the same as in the women dying of childbed fever.
+      And then he saw the difference between the two clinics. The students and doctors of the First Clinic came to the women in labour straight from the dissecting room, with their hands unwashed or rinsed only with soap and water. The midwives of the Second Clinic never touched a corpse.
+      Semmelweis concluded that the doctors were carrying what he called cadaverous particles from the dead to the living, on their own hands.
     images:
-      - {query: "anatomy dissection 19th century", count: 2}
-      - {query: "Jakob Kolletschka", count: 1}
-      - {query: "autopsy room 19th century", count: 1}
+      - {file: "curid:17657751", match: "His friend Jakob Kolletschka"}
+      - {file: "curid:4274106"}
+      - {file: "curid:54075108"}
+      - {query: "anatomy dissection room 19th century", count: 2}
+      - {query: "pathological anatomy Vienna Rokitansky", count: 1}
 
   - id: chlorine
-    chapter: "V. Chlorinated Lime"
+    chapter: "VI. Chlorinated Lime"
     date: "May 1847"
     narration: >
-      In May 1847, Semmelweis ordered everyone coming from the autopsy room to wash their hands in a solution of chlorinated lime before examining patients. He chose it because it removed the smell of the dissecting room better than soap.
-      The results were dramatic. In April, before the rule, mortality in the First Clinic had been eighteen point three per cent. In June it was two point two per cent. In July, one point two per cent.
-      For the first time, the doctors' clinic was as safe as the midwives' clinic.
-      Later he extended the rule to cleaning instruments, and to washing between examinations of living patients too, after cases were traced to a woman with an infected wound.
+      In May 1847 he ordered everyone coming from the dissecting room to wash their hands in a solution of chlorinated lime before touching a patient.
+      He chose it because it was the best thing he found for getting rid of the smell of the dead house. If the smell went, he reasoned, perhaps whatever caused it went too.
+      The results were dramatic. In April, before the rule, nearly one mother in five had died in the First Clinic. In June it was two in a hundred. In July, about one in a hundred.
+      Then, in October 1847, a woman with a discharging cancer was examined first in a row of beds, and the doctors moved on from her to the others. Of twelve women giving birth in that row, eleven died.
+      So the rule grew. Hands had to be washed between every patient, and in 1848 the instruments too.
+      In two months of 1848, not one mother in the First Clinic died of childbed fever. Nothing like it had been seen there in decades.
     cards:
-      - {big: "18.3% → 1.2%", text: "mortality in the First Clinic, April to July 1847", match: "In April, before the rule"}
+      - {big: "18.3% → 1.2%", text: "deaths in the First Clinic, April to July 1847", match: "In April, before the rule"}
     images:
-      - {query: "Semmelweis handwashing", count: 2}
-      - {query: "Semmelweis Vienna", count: 1}
-      - {query: "chloride of lime", count: 1}
+      - {file: "curid:4765094", match: "In April, before the rule"}
+      - {file: "curid:4769885"}
+      - {query: "chloride of lime 19th century", count: 1}
+      - {query: "washing hands basin 19th century", count: 2}
 
   - id: rejection
-    chapter: "VI. Gentlemen's Hands"
+    chapter: "VII. Gentlemen's Hands"
     narration: >
-      You might think the medical world would have celebrated. It did not.
-      Semmelweis's idea had a deeply uncomfortable implication: that doctors themselves had been killing their patients. Many senior physicians were offended by the suggestion that a gentleman's hands could be unclean.
-      His explanation also did not fit the medical theories of the time, which blamed disease on miasma, on bad air, or on imbalances in the body. And Semmelweis made his own situation worse. He was slow to publish, and he did not explain his findings in a way his opponents found convincing.
-      In 1849, his post in Vienna was not renewed. He left the city and returned to Hungary.
+      At first the news travelled well. Hebra, who edited a leading Vienna medical journal, announced the discovery in December 1847 and again in April 1848, and compared it to Jenner's vaccine against smallpox.
+      But many senior obstetricians across Europe were not convinced. The idea had a deeply uncomfortable meaning: that doctors themselves had been killing their patients. A gentleman's hands, they felt, could not be the cause of so much death.
+      It also did not fit the medicine of the day, which blamed each disease on many causes at once, on the air, the weather, the mind and the body. Semmelweis insisted that childbed fever had one main cause, and that cause was dirt from decaying matter.
+      In Britain, James Young Simpson wrote that there was nothing new in it. In Boston, Oliver Wendell Holmes had argued in 1843 that doctors could carry the fever from one mother to the next, and had met the same hostility.
+      And Semmelweis made things harder for himself. For years he hardly published a word, and left others to explain his work, often badly.
     images:
-      - {query: "Vienna medical school 19th century", count: 2}
-      - {query: "physicians 1850s portrait", count: 2}
+      - {file: "curid:56442610", match: "Hebra, who edited"}
+      - {file: "curid:67541513", match: "In Boston, Oliver Wendell Holmes"}
+      - {query: "physicians portrait 1850s lithograph", count: 2}
+
+  - id: revolution
+    chapter: "VIII. 1848"
+    date: "1848–1850"
+    narration: >
+      Then politics swept over everything. On the thirteenth of March 1848, students marched in Vienna for freedom of speech and trial by jury, and within days Hungary had risen against the Habsburgs.
+      There is no evidence that Semmelweis himself took part. But he was a Hungarian in Vienna, and his chief, Professor Klein, was a conservative who seems to have mistrusted him.
+      When his two year term ran out, Semmelweis asked for it to be extended. Skoda, Rokitansky and most of the faculty supported him. Klein chose another young doctor, Carl Braun, and in March 1849 Semmelweis had to leave the clinic.
+      He applied again, and waited more than eighteen months. In October 1850 he was at last made a lecturer in midwifery, but on humiliating terms. He was not allowed to work with bodies, only with leather models.
+      A few days later, without telling his friends, he left Vienna and went home to Pest.
+    images:
+      - {file: "curid:174139855"}
+      - {file: "curid:2253808", match: "within days Hungary had risen"}
+      - {file: "curid:54534542"}
+      - {file: "curid:4647890", match: "Klein chose another young doctor, Carl Braun"}
+      - {file: "curid:67846103"}
+      - {query: "Vienna revolution 1848", count: 2}
 
   - id: pest
-    chapter: "VII. Pest"
-    date: "1851–1861"
+    chapter: "IX. Saint Rochus"
+    date: "1851–1857"
     narration: >
-      In Pest, Semmelweis took charge of the maternity ward at Saint Rochus Hospital. He introduced the same rules, and childbed fever there almost disappeared.
-      In 1861, he finally published his book, The Etiology, Concept and Prophylaxis of Childbed Fever.
-      It was largely ignored, or attacked. Semmelweis responded with furious open letters to leading obstetricians across Europe, calling them irresponsible, even murderers.
-      The letters made him even more isolated. Colleagues began to say that he had become unstable.
+      Pest was a city recovering from war, and the doctors there were not eager to welcome a man who had made enemies in Vienna.
+      In May 1851 he took an unpaid post as head of the small maternity ward of the Saint Rochus Hospital. Childbed fever was raging there. On one early visit he found one woman just dead, another dying, and four more seriously ill.
+      He brought in the same rule of chlorine washing. In the next five years, of nine hundred and thirty three births in his ward, eight mothers died of childbed fever. Fewer than one in a hundred.
+      In 1855 he became professor of obstetrics at the University of Pest, and did the same in the university clinic. The professor before him had blamed the fever on the bowels, and treated it with purges.
+      In 1857 he married Maria Weidenhofer, the daughter of a Pest merchant, and they had five children. That year he turned down an offer of a professorship in Zurich.
+    cards:
+      - {big: "8 of 933", text: "mothers who died of childbed fever in his Saint Rochus ward, 1851–1855", match: "In the next five years"}
     images:
+      - {file: "curid:40173291", match: "Pest was a city recovering from war"}
+      - {file: "curid:4272690", match: "In May 1851 he took an unpaid post"}
+      - {file: "curid:50952958"}
+      - {file: "curid:52564443"}
+      - {file: "curid:90975771", match: "In 1855 he became professor"}
+      - {file: "curid:123825211", match: "In 1857 he married Maria Weidenhofer"}
       - {query: "Pest Budapest 1850s", count: 2}
-      - {query: "Saint Rochus Hospital Budapest", count: 1}
-      - {query: "Semmelweis book 1861", count: 1}
+
+  - id: letters
+    chapter: "X. The Book and the Letters"
+    date: "1861–1862"
+    narration: >
+      In 1861, fourteen years after the discovery, he at last published his book, The Etiology, Concept and Prophylaxis of Childbed Fever, five hundred pages of argument and tables of the dead, month by month.
+      Most reviews abroad were cold. An obstetrician in Prague called it the Koran of puerperal theology.
+      Semmelweis answered with a series of open letters to the leading obstetricians of Europe. They were furious and deeply insulting. He called some of his critics ignorant, and accused them of being responsible for murder.
+      The letters won him no friends. Colleagues began to say that he was not well.
+    images:
+      - {file: "curid:4550375", match: "he at last published his book"}
+      - {file: "curid:123232658"}
+      - {file: "curid:4550387", match: "Semmelweis answered with a series of open letters"}
+      - {query: "Prague 1860s", count: 1}
 
   - id: asylum
-    chapter: "VIII. The Asylum"
-    date: "1865"
+    chapter: "XI. The Asylum"
+    date: "July–August 1865"
     narration: >
-      In 1865, his behaviour had become increasingly erratic. Historians still debate what was wrong with him: early dementia, a psychiatric illness, or something else.
-      Colleagues lured him to Vienna on a pretext, and had him committed to an asylum.
-      When he tried to leave, he was beaten by the guards and restrained.
-      Two weeks later, on the thirteenth of August 1865, Ignaz Semmelweis died, at the age of forty-seven. The likely cause was an infected wound on his hand, the kind of infection he had spent his life fighting.
+      By 1865 his behaviour had become strange and erratic. Historians still argue about what was wrong with him: early dementia, a mental illness, or a disease of the brain. We do not know.
+      In July 1865 a leading Pest surgeon signed papers to have him committed. On the thirtieth of July his old friend Hebra brought him to Vienna, saying he wanted to show him a new institute. It was a public asylum.
+      When Semmelweis understood where he was and tried to leave, several guards beat him, put him in a straitjacket, and locked him in a dark cell.
+      Two weeks later, on the thirteenth of August 1865, he was dead, at the age of forty seven. He died of a gangrenous wound on his right hand, an infection of the blood, perhaps from the beating. It was the kind of infection he had spent his life fighting.
+      Only a few medical journals in Vienna and Pest printed short notices of his death. In his old clinic in Pest, deaths rose sixfold under the doctor who took his place, and no one protested.
     images:
-      - {query: "Vienna asylum 19th century", count: 2}
-      - {query: "Semmelweis grave", count: 1}
+      - {file: "curid:4550928", match: "By 1865 his behaviour"}
+      - {file: "curid:4550851"}
+      - {file: "curid:121653593", match: "On the thirtieth of July his old friend Hebra"}
+      - {query: "Vienna 1860s street", count: 1}
 
   - id: vindication
-    chapter: "IX. Vindicated"
+    chapter: "XII. Vindicated"
     narration: >
       Within a few years, the world began to catch up.
-      In France, Louis Pasteur showed that microorganisms cause fermentation and disease. In Britain, the surgeon Joseph Lister used carbolic acid to keep wounds and instruments clean, and infections after surgery fell dramatically.
-      Germ theory finally explained what Semmelweis had seen. The cadaverous particles were bacteria.
-      Today, his name lives on in a less flattering way too. The Semmelweis reflex is the habit of rejecting new evidence because it contradicts established beliefs.
+      In France, Louis Pasteur showed that fermentation and decay were the work of living microbes. In Glasgow in the 1860s, the surgeon Joseph Lister began to clean wounds, instruments and dressings with carbolic acid, and the deaths after his operations fell sharply.
+      In the 1870s and 1880s, Robert Koch and others found the bacteria themselves, and showed that each disease had its own.
+      Germ theory finally explained what Semmelweis had seen with numbers alone. The cadaverous particles were bacteria.
+      Today his name lives on in a less flattering way as well. Psychologists speak of the Semmelweis reflex, the habit of rejecting new evidence because it goes against what everyone already believes.
     images:
-      - {query: "Louis Pasteur", count: 2}
-      - {query: "Joseph Lister carbolic spray", count: 2}
+      - {file: "curid:16540896", match: "Joseph Lister began"}
+      - {file: "curid:41169703"}
+      - {file: "curid:36316995"}
+      - {file: "curid:36198497"}
+      - {query: "Louis Pasteur portrait", count: 1}
+      - {query: "Robert Koch portrait", count: 1}
 
   - id: closing
     chapter: "Epilogue"
     narration: >
-      In Budapest, the medical university and a museum bear Semmelweis's name, and the house where he was born is now a museum of the history of medicine.
-      Every time a doctor or nurse washes their hands between patients, they are following the rule a young assistant introduced in a Vienna maternity ward in 1847.
+      He was buried in Vienna. In 1891 his remains were brought home to Budapest, and in 1964 they were laid to rest once more in the house where he was born, in the Tabán. That house is now the Semmelweis Museum of Medical History.
+      The medical university of Budapest carries his name. In 1924 a young French doctor wrote his thesis on Semmelweis's life. He later became famous as the novelist Louis-Ferdinand Céline.
+      Every time a doctor or nurse washes their hands between patients, they follow the rule a young assistant put at the door of a Vienna maternity ward in 1847.
       It took the world decades to listen to him. Thousands of mothers died while it argued.
-      If you enjoyed this story from the history of medicine, subscribe for more.
     images:
-      - {query: "Semmelweis statue Budapest", count: 1, modern: true}
-      - {query: "Ignaz Semmelweis", count: 1}
+      - {file: "curid:20724976", match: "That house is now the Semmelweis Museum"}
+      - {file: "curid:204369250"}
+      - {file: "curid:51046155", match: "in the house where he was born, in the Tabán"}
 
 thumbnail:
-  scene: chlorine
-  big: "WASH YOUR HANDS"
-  small: "THE DOCTOR THEY DESTROYED"
-tags: ["Semmelweis", "handwashing", "childbed fever", "history of medicine", "Vienna", "germ theory", "documentary"]
+  scene: cold-open
+  image: commons:4550652
+  big: "SEMMELWEIS"
+  small: "THE DOCTOR WHO SAID WASH YOUR HANDS · 1847"
+tags: ["Semmelweis", "Ignaz Semmelweis", "handwashing", "childbed fever", "puerperal fever", "history of medicine", "Vienna General Hospital", "germ theory", "Joseph Lister", "medical history documentary", "Semmelweis reflex", "documentary"]
 references:
   - "Wikipedia, Ignaz Semmelweis: https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
   - "Wikipedia, Contemporary reaction to Ignaz Semmelweis: https://en.wikipedia.org/wiki/Contemporary_reaction_to_Ignaz_Semmelweis"
+  - "Wikipedia, Historical mortality rates of puerperal fever: https://en.wikipedia.org/wiki/Historical_mortality_rates_of_puerperal_fever"
+  - "I. P. Semmelweis, Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers (Pest, Wien und Leipzig, 1861)"
 
 research:                # newspapers of the time: python run.py episodes/semmelweis-1847 research
   - {q: "Semmelweis", from: 1847-01-01, to: 1900-12-31, sources: [nyt, europeana]}
