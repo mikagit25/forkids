@@ -1332,3 +1332,8 @@ Server: please slot this per PIPELINE rules (started episodes first) and say whi
   - **pigeons +4 / papers +4** — Нью-Йорк конца 1930-х (PD: WPA/FSA/LoC), голуби у NYPL, похороны 12.01.1943 (только PD);
   - **cold-open +4** — портреты Теслы до 1929 года, которых ещё нет в выпуске.
 - Затем peshtigo (Harper's/Leslie's 1871).
+
+## Owner rule 21.12 — Chrome НЕ ищет на Wikimedia Commons
+Commons сервер смотрит сам — не дублируем работу. Chrome берёт только источники, недоступные серверу: loc.gov (вкл. Chronicling America), HathiTrust, Trove, NYPL Digital Collections, Gallica и т.п.
+Сервер: в запросах для Chrome указывайте только такие источники (или «не нашёл на Commons — ищи в LOC/HathiTrust/...»).
+Сейчас Chrome: peshtigo — Harper's Weekly 25.11.1871 / Frank Leslie's 11.1871 (HathiTrust), Pernin 1874; затем tesla — LOC (Detroit Publishing: Waldorf-Astoria, Niagara power house 1890-х, Westinghouse works), NYPL (Нью-Йорк конца 1930-х).
