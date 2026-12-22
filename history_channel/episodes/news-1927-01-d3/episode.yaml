@@ -234,7 +234,6 @@ scenes:
     title: A. W. Mellon and Ogden Mills, 4 February 1927 (Library of Congress)
     match: Members of Congress let it be known
   - file: curid:190945633
-  - file: curid:160413389
   - file: curid:133580983
   - file: curid:146482403
   - file: curid:146614041
@@ -427,7 +426,6 @@ scenes:
   - file: curid:154844320
   - file: curid:154844287
   - file: curid:146416507
-  - file: curid:161251017
   - file: curid:52001432
   - file: curid:160227384
   - file: curid:161036877
@@ -702,8 +700,6 @@ scenes:
   - file: curid:161475322
     title: Poincaré leaving a cabinet meeting at the Elysée (Agence Meurisse, BnF Gallica)
     match: until further notice
-  - file: curid:36707006
-  - file: curid:191513966
 - id: baseball
   chapter: VI. The Man Who Built a League
   narration: The baseball scandal of the winter ended, as Time put it, with a head bigger than Ty Cobb's or Tris Speaker's being chopped off. Byron Bancroft Johnson,
