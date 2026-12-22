@@ -1,0 +1,356 @@
+title: 'Nuremberg 1945: The Real Story of the Psychiatrist, Göring and the Trial of the Century'
+intro_chapter: Nuremberg, 20 November 1945
+subtitle: How the Allies decided to put Nazi leaders on trial, what an American psychiatrist found in their cells, and how
+  the world first judged a war of aggression
+slug: nuremberg-1945
+language: en
+era: [1943, 1950]
+visual_context: Nuremberg trials 1945 1946 International Military Tribunal Palace of Justice courtroom defendants Göring Jackson
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1945, mood: tense}
+thumbnail: {scene: cold-open, big: NUREMBERG, small: 1945 · THE REAL STORY OF THE TRIAL}
+tags: [Nuremberg trials, Nuremberg, International Military Tribunal, Hermann Göring, Douglas Kelley, Gustave Gilbert, Robert
+    H. Jackson, Palace of Justice Nuremberg, crimes against humanity, war crimes, World War II, WW2 history, Nuremberg film,
+  Rudolf Hess, Albert Speer, Burton Andrus, international law, history documentary, Archive Tales]
+references: ['Wikipedia: Nuremberg trials; Douglas Kelley; Hermann Göring; Robert H. Jackson; Gustave Gilbert; Burton C. Andrus;
+    Palace of Justice, Nuremberg; Simultaneous interpretation', 'D. M. Kelley, 22 Cells in Nuremberg (1947); G. M. Gilbert,
+    Nuremberg Diary (1947)']
+scenes:
+- id: cold-open
+  narration: 'On the twentieth of November 1945, in a courtroom in the German city of Nuremberg, twenty one men sat in two
+    rows behind a wooden rail. A few months earlier they had been among the most powerful people in Europe. Ministers, generals,
+    admirals, the men who had run Hitler''s Germany. Now they sat before judges from four countries, listening, and to a list
+    of charges that no court had ever heard before. The most famous of them was Hermann Göring, once the second man in the
+    Reich. In the months before, an American army psychiatrist had spent many hours with him and with the others in their
+    cells, trying to answer a question that still troubles us. What kind of men could do what they had done? This is the real
+    story of Nuremberg.
+
+    '
+  images:
+  - {file: 'curid:90944817'}
+  - {file: 'curid:13279423'}
+  - {file: 'curid:10102661'}
+- id: question
+  chapter: I. What To Do With Them
+  date: 1942–1945
+  narration: 'Between 1939 and 1945, Nazi Germany had invaded country after country across Europe. In the Soviet Union alone,
+    the war cost around twenty seven million lives, most of them civilians. Millions of Jews had been murdered. Long before
+    the war ended, the Allies argued about what to do with the men responsible. In November 1943, in the Moscow Declaration,
+    the Soviet Union, Britain and the United States warned that they would pursue the guilty to the uttermost ends of the
+    earth, in order that justice may be done. But they did not agree on how. The Soviet Union wanted a trial with a fixed
+    outcome, like Stalin''s own show trials of the 1930s. The British government preferred to shoot the top Nazi leaders without
+    a trial. The Americans insisted on a real trial, one that the world, and the Germans, would see as fair. On the second
+    of May 1945, President Harry Truman announced that there would be an international military tribunal. Six days later,
+    Germany surrendered.
+
+    '
+  quote: {text: '...pursue them to the uttermost ends of the earth ... in order that justice may be done.', source: 'Moscow
+      Declaration, 1 November 1943', match: pursue the guilty to the uttermost ends of the earth}
+  images:
+  - {file: 'curid:78111964'}
+  - {file: 'curid:24455049'}
+  - {file: 'curid:64703014'}
+- id: charter
+  chapter: II. New Crimes
+  date: Summer 1945
+  narration: 'From June to August 1945, lawyers from France, the Soviet Union, Britain and the United States met in London
+    to decide what the trial would be. Until the very end, it was not clear that there would be a trial at all. They agreed
+    on three kinds of crime. War crimes, the breaking of the laws of war, which already existed. Crimes against humanity,
+    murder, extermination, enslavement and deportation of civilians. And crimes against peace: planning and waging a war of
+    aggression. The American negotiator, Supreme Court Justice Robert Jackson, threatened to walk out if aggression was not
+    included. Two more rules changed international law. For the first time, individual men, not only states, would be held
+    responsible. And obeying orders from above would not be accepted as a defence. The trial would be held in Nuremberg, the
+    city of the great Nazi party rallies.
+
+    '
+  images:
+  - {file: 'curid:185880707'}
+  - {file: 'curid:90940880'}
+  - {file: 'curid:64701650'}
+  - {file: 'curid:64701678'}
+- id: ashcan
+  chapter: III. Ashcan
+  date: May–August 1945
+  narration: 'In the last days of the war, Hermann Göring had made his way to the American lines, hoping to surrender to them
+    rather than to the Soviets. He weighed about two hundred and seventy pounds. The first small plane sent to fly him out
+    could not carry him. He was taken to a prisoner of war camp in Luxembourg, housed in the Palace Hotel at Mondorf les Bains.
+    Its code name was Ashcan. It held the most senior Nazi prisoners. The commandant was an American cavalry officer, Colonel
+    Burton Andrus, a strict disciplinarian in a polished helmet, who treated every prisoner, general or minister, simply as
+    an accused war criminal. Under his diet, Göring lost about eighty pounds. Later, the prisoners were moved to the prison
+    behind the Palace of Justice in Nuremberg.
+
+    '
+  images:
+  - {file: 'curid:153950822'}
+  - {file: 'curid:129268669'}
+  - {file: 'curid:19739925'}
+  - {file: 'curid:2542368'}
+  maps:
+  - match: He was taken to a prisoner of war camp in Luxembourg
+    sentences: 1
+    style: route
+    title: Mondorf to Nuremberg, 1945
+    region: [3, 47.5, 14, 51.5]
+    points:
+    - [6.28, 49.5, Mondorf-les-Bains]
+    - [11.08, 49.45, Nuremberg]
+- id: kelley
+  chapter: IV. The Psychiatrist
+  narration: 'In August 1945, the army assigned a young major to be chief psychiatrist for the prisoners. His name was Douglas
+    Kelley. Kelley was thirty three, born in Truckee, California, the son of a dentist. Before the war he had run a psychiatric
+    hospital in San Francisco. He was also an accomplished amateur magician, and had taught his patients magic tricks as therapy.
+    His task at Nuremberg was to decide whether the prisoners were sane enough to stand trial, and whether any of them might
+    break down during it. He was to observe them, not to treat them. For five months he examined twenty two of them, including
+    Göring and Hitler''s former deputy, Rudolf Hess. He spent around eighty or ninety hours with them in their cells.
+
+    '
+  images:
+  - {file: 'curid:13280035'}
+  - {file: 'curid:128109743'}
+  - {file: 'curid:64705077'}
+  - {file: 'curid:64705084'}
+- id: tests
+  chapter: V. Ink Blots
+  narration: 'Kelley worked with an American psychologist, Gustave Gilbert, who had studied German and had come to Nuremberg
+    as an interpreter. Together they gave the prisoners intelligence tests, and Rorschach tests, in which a person describes
+    what he sees in a series of ink blots. They asked each man to write a short account of his life. Göring''s intelligence
+    score was a hundred and thirty eight. Kelley concluded that only one of the prisoners, Robert Ley, was insane. Before
+    the trial began, Ley killed himself in his cell. Kelley''s wider conclusion disturbed many people. These men, he wrote,
+    did not suffer from some special Nazi madness. They were creatures of their environment, as all humans are, and in some
+    circumstances, he believed, many people would act in the same way.
+
+    '
+  images:
+  - {file: 'curid:64702047'}
+  - {file: 'curid:145415171'}
+  - {file: 'curid:64705096'}
+  - {file: 'curid:64705113'}
+  - {file: 'curid:64705124'}
+- id: palace
+  chapter: VI. The Palace of Justice
+  date: Autumn 1945
+  narration: 'Nuremberg had been badly bombed, but the Palace of Justice was still largely standing, and it had a prison attached
+    to it. It was repaired for the trial. By early 1946, about a thousand people from the four delegations were working there,
+    two thirds of them Americans. Lawyers, researchers, psychologists, translators, and graphic designers who drew the charts
+    that would be shown in court. There were four languages: English, French, Russian and German. For the first time at a
+    great trial, interpreters translated every word as it was spoken, and the judges, lawyers and defendants listened through
+    telephone equipment. The American, British, French and Soviet judges sat side by side. The British judge, Sir Geoffrey
+    Lawrence, presided.
+
+    '
+  images:
+  - {file: 'curid:77382235'}
+  - {file: 'curid:90944341'}
+  - {file: 'curid:90944846'}
+  - {file: 'curid:90944364'}
+  - {file: 'curid:90939710'}
+  - {file: 'curid:143694215'}
+  - {file: 'curid:90939260'}
+  - {file: 'curid:299787'}
+- id: dock
+  chapter: VII. The Men in the Dock
+  narration: 'Some of the most prominent Nazis could not be tried. Hitler, Himmler and Goebbels had killed themselves. Twenty
+    four men were indicted. Martin Bormann was tried in his absence, because the Allies did not know he was already dead.
+    The industrialist Gustav Krupp was too ill to stand trial, and Robert Ley was dead. So twenty one men sat in the dock.
+    Among them were Göring, the foreign minister Joachim von Ribbentrop, the generals Wilhelm Keitel and Alfred Jodl, the
+    admirals Erich Raeder and Karl Dönitz, Rudolf Hess, the armaments minister Albert Speer, Hans Frank, who had ruled occupied
+    Poland, and the propagandist Julius Streicher. Six organizations were also on trial, among them the SS, the Gestapo and
+    the leadership of the Nazi party. All of the defendants pleaded not guilty.
+
+    '
+  images:
+  - {file: 'curid:182386'}
+  - {file: 'curid:17161089'}
+  - {file: 'curid:13279659'}
+  - {file: 'curid:90942401'}
+  - {file: 'curid:64704295'}
+  - {file: 'curid:64703637'}
+  - {file: 'curid:64704811'}
+- id: opening
+  chapter: VIII. Power and Reason
+  date: 21 November 1945
+  narration: 'On the second day, the twenty first of November, Robert Jackson rose to give the opening speech for the prosecution.
+    He began not with the defendants, but with the court itself. That four great nations, he said, flushed with victory and
+    stung with injury, stay the hand of vengeance and voluntarily submit their captive enemies to the judgment of the law,
+    is one of the most significant tributes that Power has ever paid to Reason. Jackson insisted that the Allies did not seek
+    to convict the whole German people. But neither, he said, would the trial serve to absolve the whole German people except
+    the men in the dock. On the fourth of December, the British chief prosecutor, Sir Hartley Shawcross, gave his opening
+    speech. Much of it had been written by a Cambridge professor of international law, Hersch Lauterpacht.
+
+    '
+  quote: {text: 'That four great nations, flushed with victory and stung with injury stay the hand of vengeance and voluntarily
+      submit their captive enemies to the judgment of the law is one of the most significant tributes that Power has ever
+      paid to Reason.', source: 'Robert H. Jackson, opening statement, Nuremberg, 21 November 1945', match: 'That four great
+      nations, he said, flushed with victory'}
+  images:
+  - {file: 'curid:90940990'}
+  - {file: 'curid:90942975'}
+  - {file: 'curid:1192318'}
+  - {file: 'curid:10101982'}
+  - {file: 'curid:64702905'}
+  - {file: 'curid:64703071'}
+- id: evidence
+  chapter: IX. Their Own Documents
+  narration: 'The American and British prosecutors decided to build their case mainly on the Germans'' own paperwork. They
+    examined a hundred and ten thousand captured German documents, and entered four thousand six hundred of them into evidence,
+    along with thirty kilometres of film and twenty five thousand photographs. On the twenty ninth of November, the prosecution
+    showed a film made from footage of the liberation of the concentration camps. It shocked both the defendants and the judges,
+    and the court adjourned. The Soviet prosecutors described the deaths by starvation of about three million Soviet prisoners
+    of war, and of hundreds of thousands of people in besieged Leningrad. They called survivors as witnesses, among them Samuel
+    Rajzman, who had survived Treblinka, and the poet Abraham Sutzkever, who told of the murder of the Jews of Vilna.
+
+    '
+  cards:
+  - {big: '4,600', text: captured German documents entered into evidence, match: entered four thousand six hundred of them
+      into evidence}
+  images:
+  - {file: 'curid:90938493'}
+  - {file: 'curid:90940776'}
+  - {file: 'curid:90930573'}
+  - {file: 'curid:90939512'}
+- id: goering
+  chapter: X. Göring on the Stand
+  narration: 'Göring was the main target of the trial, and he knew it. In the dock and in the prison, he tried to lead the
+    other defendants, and in court he spoke at length and with confidence. When Robert Jackson cross-examined him, the American
+    prosecutor lost his temper more than once, and was rebuked by the tribunal. Many observers felt that Göring had got the
+    better of him. It was the British deputy prosecutor, David Maxwell Fyfe, who did better against Göring in cross-examination.
+    Albert Speer took a different line. He gave the impression of apologizing, without naming his own guilt or any victims
+    other than the German people.
+
+    '
+  images:
+  - {file: 'curid:13279275'}
+  - {file: 'curid:91947438'}
+  - {file: 'curid:90939603'}
+  - {file: 'curid:64705370'}
+  - {file: 'curid:64705392'}
+- id: hess
+  chapter: XI. The Man Who Flew to Scotland
+  narration: 'The strangest defendant was Rudolf Hess. He had been Hitler''s deputy until the tenth of May 1941, when he flew
+    alone to Scotland in a small aircraft, hoping to arrange peace talks with Britain. He was taken prisoner, and spent the
+    rest of the war in British hands. At Nuremberg he seemed confused and distant. For much of the trial he claimed that he
+    had lost his memory. Kelley and the other doctors examined him again and again. Then, in court, Hess announced that the
+    amnesia had been a ruse. The tribunal convicted him of crimes against peace and of conspiracy.
+
+    '
+  images:
+  - {file: 'curid:66115492'}
+  - {file: 'curid:13279482'}
+  - {file: 'curid:64705339'}
+  - {file: 'curid:64705356'}
+- id: verdict
+  chapter: XII. The Verdicts
+  date: 1 October 1946
+  narration: 'The trial lasted almost a year. The verdicts were given on the first of October 1946. Twelve defendants were
+    sentenced to death, among them Göring, Ribbentrop, Keitel, Jodl, Frank, Streicher and, in his absence, Bormann. Seven
+    were sent to Spandau Prison in Berlin, among them Hess, Speer and Dönitz. Hess would remain in prison until his death
+    in 1987. Three were acquitted: Franz von Papen, Hjalmar Schacht and Hans Fritzsche. The acquittals surprised many observers.
+    The Soviet judge published a dissent against all three. The tribunal declared that planning and waging a war of aggression
+    was the supreme international crime, because it contained within itself the accumulated evil of the whole.
+
+    '
+  quote: {text: '...the supreme international crime differing only from other war crimes in that it contains within itself
+      the accumulated evil of the whole.', source: 'Judgment of the International Military Tribunal, 1 October 1946', match: the
+      supreme international crime}
+  cards:
+  - {big: 12 · 7 · 3, text: sentenced to death · prison · acquitted, match: Twelve defendants were sentenced to death}
+  images:
+  - {file: 'curid:64837375'}
+  - {file: 'curid:90940834'}
+  - {file: 'curid:65406400'}
+- id: night
+  chapter: XIII. The Night Before
+  date: 15–16 October 1946
+  narration: 'Göring asked to be shot as a soldier, rather than hanged as a common criminal. The court refused. On the night
+    of the fifteenth of October 1946, the night before he was due to be hanged, Göring killed himself in his cell with a cyanide
+    capsule. On the sixteenth of October, ten of the condemned men were hanged. He had been in American custody since May
+    1945. Even so, the most important prisoner of Nuremberg had escaped the sentence of the court.
+
+    '
+  images:
+  - {file: 'curid:90939686'}
+  - {file: 'curid:64705409'}
+  - {file: 'curid:64705430'}
+- id: after
+  chapter: XIV. After Nuremberg
+  narration: 'In 1947, both men who had studied the prisoners published books. Douglas Kelley''s was called Twenty Two Cells
+    in Nuremberg. Gustave Gilbert''s was Nuremberg Diary. They did not agree. Kelley held that the defendants were ordinary
+    men, shaped by their circumstances. Gilbert went on to write about the psychology of dictatorship. Kelley returned to
+    California and became a professor of criminology at Berkeley. He died on New Year''s Day 1958, by suicide, at the age
+    of forty five. In the same courtroom, the United States held twelve further trials of doctors, lawyers, industrialists,
+    generals and SS officers. Of a hundred and seventy seven defendants, a hundred and forty two were convicted.
+
+    '
+  images:
+  - {file: 'curid:146470463'}
+  - {file: 'curid:127326641'}
+  - {file: 'curid:402692'}
+- id: closing
+  narration: 'Nuremberg was controversial from the start. Critics said that it punished acts, like waging aggressive war,
+    that had not been crimes when they were committed. As time went on, more Germans called it victor''s justice. But it changed
+    the world. For the first time, leaders of a state were tried before an international court, as individuals, for what they
+    had done. The ideas written down in London in 1945, crimes against humanity, and the rule that following orders is no
+    excuse, have been called the true beginning of international criminal law. And the question that Douglas Kelley carried
+    home from those twenty two cells, what kind of men could do this, has never quite gone away.
+
+    '
+  images:
+  - {file: 'curid:157867724'}
+  - {file: 'curid:90942220'}
+  - {file: 'curid:64703340'}
+  - {file: 'curid:64703350'}
+summary: 'In November 1945, twenty one leaders of Nazi Germany went on trial in Nuremberg before judges from four nations.
+  The real story behind the trial: how the Allies argued over shooting the Nazi leaders or trying them, the new crimes written
+  in London, Göring''s surrender and the prison camp called Ashcan, the American psychiatrist Douglas Kelley and his ink-blot
+  tests in the cells, Robert Jackson''s opening speech, the evidence, the verdicts, and the night before the executions. Told
+  with photographs of the time; no images of victims.'
+localizations:
+  es:
+    title: 'Núremberg 1945: la historia real del psiquiatra, Göring y el juicio del siglo'
+    subtitle: Cómo decidieron los Aliados juzgar a los líderes nazis, qué encontró un psiquiatra estadounidense en sus celdas
+      y cómo el mundo juzgó por primera vez una guerra de agresión
+    summary: 'En noviembre de 1945, veintiún dirigentes de la Alemania nazi fueron juzgados en Núremberg por jueces de cuatro
+      naciones. La historia real: el debate entre fusilar o juzgar, los nuevos crímenes definidos en Londres, la rendición
+      de Göring y el campo Ashcan, el psiquiatra Douglas Kelley y sus pruebas de manchas de tinta, el discurso de apertura
+      de Robert Jackson, las pruebas, los veredictos y la noche anterior a las ejecuciones. Con fotografías de la época, sin
+      imágenes de víctimas.'
+    chapters: ['Núremberg, 20 de noviembre de 1945', I. Qué hacer con ellos, II. Crímenes nuevos, III. Ashcan, IV. El psiquiatra,
+      V. Manchas de tinta, VI. El Palacio de Justicia, VII. Los hombres del banquillo, VIII. El poder y la razón, IX. Sus
+        propios documentos, X. Göring en el estrado, XI. El hombre que voló a Escocia, XII. Los veredictos, XIII. La noche
+        anterior, XIV. Después de Núremberg]
+  pt:
+    title: 'Nuremberg 1945: a história real do psiquiatra, de Göring e do julgamento do século'
+    subtitle: Como os Aliados decidiram julgar os líderes nazistas, o que um psiquiatra americano encontrou em suas celas
+      e como o mundo julgou pela primeira vez uma guerra de agressão
+    summary: 'Em novembro de 1945, vinte e um líderes da Alemanha nazista foram julgados em Nuremberg por juízes de quatro
+      nações. A história real: o debate entre fuzilar ou julgar, os novos crimes definidos em Londres, a rendição de Göring
+      e o campo Ashcan, o psiquiatra Douglas Kelley e seus testes de manchas de tinta, o discurso de abertura de Robert Jackson,
+      as provas, os veredictos e a noite anterior às execuções. Com fotografias da época, sem imagens de vítimas.'
+    chapters: ['Nuremberg, 20 de novembro de 1945', I. O que fazer com eles, II. Crimes novos, III. Ashcan, IV. O psiquiatra,
+      V. Manchas de tinta, VI. O Palácio da Justiça, VII. Os homens no banco dos réus, VIII. O poder e a razão, IX. Seus próprios
+        documentos, X. Göring no banco, XI. O homem que voou para a Escócia, XII. Os veredictos, XIII. A noite anterior, XIV.
+        Depois de Nuremberg]
+  fr:
+    title: 'Nuremberg 1945 : la vraie histoire du psychiatre, de Göring et du procès du siècle'
+    subtitle: Comment les Alliés décidèrent de juger les dirigeants nazis, ce qu'un psychiatre américain découvrit dans leurs
+      cellules et comment le monde jugea pour la première fois une guerre d'agression
+    summary: 'En novembre 1945, vingt et un dirigeants de l''Allemagne nazie comparurent à Nuremberg devant des juges de quatre
+      nations. La vraie histoire : fusiller ou juger, les nouveaux crimes définis à Londres, la reddition de Göring et le
+      camp Ashcan, le psychiatre Douglas Kelley et ses tests de taches d''encre, le discours d''ouverture de Robert Jackson,
+      les preuves, les verdicts et la nuit précédant les exécutions. Avec des photographies d''époque, sans images de victimes.'
+    chapters: ['Nuremberg, 20 novembre 1945', I. Que faire d’eux, II. Des crimes nouveaux, III. Ashcan, IV. Le psychiatre,
+      V. Les taches d’encre, VI. Le palais de justice, VII. Les hommes du banc des accusés, VIII. La puissance et la raison,
+      IX. Leurs propres documents, X. Göring à la barre, XI. L’homme qui s’envola pour l’Écosse, XII. Les verdicts, XIII.
+        La nuit d’avant, XIV. Après Nuremberg]
+  de:
+    title: 'Nürnberg 1945: Die wahre Geschichte des Psychiaters, Görings und des Prozesses des Jahrhunderts'
+    subtitle: Wie die Alliierten beschlossen, die NS-Führer vor Gericht zu stellen, was ein amerikanischer Psychiater in ihren
+      Zellen fand und wie die Welt erstmals einen Angriffskrieg verurteilte
+    summary: 'Im November 1945 standen einundzwanzig Führer des nationalsozialistischen Deutschlands in Nürnberg vor Richtern
+      aus vier Nationen. Die wahre Geschichte: erschießen oder vor Gericht stellen, die in London festgelegten neuen Verbrechen,
+      Görings Kapitulation und das Lager Ashcan, der Psychiater Douglas Kelley und seine Tintenkleckstests, Robert Jacksons
+      Eröffnungsrede, die Beweise, die Urteile und die Nacht vor den Hinrichtungen. Mit Fotos der Zeit, ohne Bilder von Opfern.'
+    chapters: ['Nürnberg, 20. November 1945', I. Was tun mit ihnen, II. Neue Verbrechen, III. Ashcan, IV. Der Psychiater,
+      V. Tintenkleckse, VI. Der Justizpalast, VII. Die Männer auf der Anklagebank, VIII. Macht und Vernunft, IX. Ihre eigenen
+        Dokumente, X. Göring im Zeugenstand, 'XI. Der Mann, der nach Schottland flog', XII. Die Urteile, XIII. Die Nacht davor,
+      XIV. Nach Nürnberg]
