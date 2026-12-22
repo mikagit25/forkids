@@ -226,6 +226,10 @@ scenes:
     the department had lost track of her.
   candidates: ["New York laundry 1910", "laundress 1910s", "New York street 1910", "Ernst Lederle"]
   images:
+    - {file: "curid:67043240"}
+    - {file: "curid:67210335"}
+    - {file: "curid:66972639"}
+    - {file: "curid:11156646"}
 - id: mary-brown
   title: Mary Brown
   narration: >

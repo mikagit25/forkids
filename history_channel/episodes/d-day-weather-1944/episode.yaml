@@ -30,10 +30,14 @@ scenes:
   - {file: 'curid:32676876'}
   - {file: 'curid:47935494'}
   - {file: 'curid:110011629'}
+  - {file: 'curid:25084644'}
+  - {file: 'curid:25117681'}
   - {file: 'curid:25330208'}
   - {file: 'curid:18004996'}
   - {file: 'curid:39649365'}
   - {file: 'curid:30849104'}
+  - {file: 'curid:25117736'}
+  - {file: 'curid:24488690'}
 - id: window
   chapter: I. Only Three Days a Month
   narration: The plan was called Operation Overlord, the landing of Allied armies on the coast of Normandy, in German occupied
@@ -83,7 +87,10 @@ scenes:
     was given the uniform and rank of a group captain in the Royal Air Force. His deputy was an American, Colonel Donald Yates
     of the US Army Air Forces.
   images:
+  - {file: 'curid:147523670'}
   - {file: 'curid:88936338'}
+  - {file: 'curid:151925582'}
+  - {file: 'curid:151925604'}
   - {file: 'curid:151925613'}
   - {file: 'curid:151925607'}
   - {file: 'curid:151925573'}
@@ -173,7 +180,6 @@ scenes:
   images:
   - {file: 'curid:17971117'}
   - {file: 'curid:55136177'}
-  - {file: 'curid:22973518'}
   - {file: 'curid:73429321'}
   - {file: 'curid:80389972'}
   - {file: 'curid:24396849'}
@@ -195,6 +201,22 @@ scenes:
   - {file: 'curid:100255916'}
   - {file: 'curid:140350165'}
   - {file: 'curid:255139'}
+  - {file: 'curid:35061749'}
+  - {file: 'curid:15236455'}
+  - {file: 'curid:96911499'}
+  - {file: 'curid:6793458'}
+  - {file: 'curid:34936919'}
+  - {file: 'curid:12809896'}
+  maps:
+  - match: On Blacksod Point, in County Mayo
+    sentences: 2
+    style: spread
+    title: Blacksod Point, County Mayo
+    region: [-12.5, 51.0, -4.0, 56.0]
+    points:
+    - [-10.06, 54.1, Blacksod Point]
+    - [-6.26, 53.35, Dublin]
+    - [-9.95, 54.23, Belmullet]
 - id: postpone
   chapter: VII. The First Postponement
   narration: By the evening of Saturday the third of June, the charts were clear enough. A deep depression was coming in from
