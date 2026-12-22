@@ -52,7 +52,6 @@ scenes:
   - {file: 'curid:44091205'}
   - {file: 'curid:44631681'}
   - {file: 'curid:178228890'}
-  - {file: 'curid:30824117'}
   maps:
   - match: Porfirio Díaz was baptised in the city of Oaxaca
     sentences: 1
@@ -145,7 +144,6 @@ scenes:
   - {file: 'curid:1493874'}
   - {file: 'curid:6044767'}
   - {file: 'curid:44019723'}
-  - {file: 'curid:66962177'}
   - {file: 'curid:30830733'}
 - id: escape
   chapter: VI. The Escape
@@ -233,7 +231,6 @@ scenes:
   - {file: 'curid:68111918'}
   - {file: 'curid:67643605'}
   - {file: 'curid:67883260'}
-  - {file: 'curid:53634728'}
 - id: rebellions
   chapter: IX. Rebellions
   date: 1911–1912
@@ -256,7 +253,6 @@ scenes:
   - {file: 'curid:66923812'}
   - {file: 'curid:67062702'}
   - {file: 'curid:8707039'}
-  - {file: 'curid:6044807'}
   - {file: 'curid:8729380'}
 - id: ambassador
   chapter: X. The Ambassador
