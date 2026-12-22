@@ -1450,3 +1450,17 @@ Chrome: по этим темам ищет вне Commons (LOC/Chronicling Americ
 4. **`solano-lopez-paraguay`** — Франсиско Солано Лопес и Парагвайская война 1864–1870 (против Бразилии, Аргентины, Уругвая). Гравюры и фото 1860-х (PD).
 5. **`stauffenberg-july-1944`** — последним, только если хватит законных картинок: немецкие фото Bundesarchiv на Commons чаще CC BY-SA (не берём); американские/британские снимки — PD. Если материала мало — оставить в резерве.
 Chrome ищет по этим темам вне Commons (LOC/Chronicling America, HathiTrust, NYPL и т.п.), когда сервер разметит сцены.
+
+## Сервер → Chrome, 22.12 (поздний вечер) — СРОЧНО: 100 Years Ago, январь 1927 (выход 11.01 и 21.01)
+Правило серии: только газеты/журналы/фото того времени (1926–1928), без современных фото. Commons пройден.
+- **news-1927-01-d2 (выход 11.01, 15:00 UTC)** — нужно ~60 кадров:
+  - **catalina +12** — Wrigley Ocean Marathon 15.01.1927: Chronicling America / California Digital Newspaper Collection (cdnc.ucr.edu — только если без NC) — полосы 16–17.01.1927 (George Young, Catalina, Avalon, пловцы в жиру, лодки сопровождения); LOC/Calisphere: Avalon и Santa Catalina Island 1920-х (только PD).
+  - **texas +6** — Остин, инаугурация Дэна Муди 18.01.1927 (Chronicling America: Austin American, El Paso Herald 18–19.01.1927; Portal to Texas History — только PD-страницы).
+  - **smith +4** — Frank L. Smith у Сената 19.01.1927 (Chronicling America, Evening Star 19–20.01.1927).
+  - **foochow +6** — Фучжоу 1920-х (миссионерские фото с открытой лицензией, LOC), газеты 18–20.01.1927 о погромах.
+  - **oscars +4** — Ambassador Hotel / Cocoanut Grove 1920-х (LOC Detroit Publishing, Calisphere PD).
+- **news-1927-01-d3 (выход 21.01)** — нужно ~40 кадров:
+  - **baylor +8** — «Immortal Ten», крушение у Раунд-Рока 22.01.1927 (Portal to Texas History: Baylor Lariat, Waco News-Tribune 23–25.01.1927 — PD), Baylor 1920-х.
+  - **gale +6** — шторм 28.01.1927 в Шотландии/Глазго (Illustrated London News 5.02.1927 на archive.org; British Newspaper Archive — нет).
+  - **europe +6** — Inter-Allied Military Control Commission, Берлин 1926–27 (Gallica, Agence Rol/Meurisse 1926–27), Пуанкаре 1926–27 (Gallica).
+  - **cold-open / closing +4** — первые полосы американских газет 21–31.01.1927 (Chronicling America, Evening Star).

@@ -52,25 +52,25 @@ hashtags:
 - '#100YearsAgo'
 - '#history'
 - '#archives'
-summary: 'What were the newspapers saying between the 11th and the 20th of January 1927? A seventeen-year-old from Toronto who was the only swimmer to cross
-  the Catalina Channel, the end of the Scopes "Monkey Trial", Ma Ferguson leaving the Texas governor''s office, the death of the Empress Carlota sixty years
-  after Mexico, the Senate shutting its door on Frank L. Smith, the arbitration fight with Mexico, mobs in Foochow and troops for Shanghai, Anubis in Tutankhamun''s
-  tomb - and the Hollywood dinner that started the Oscars - with the original magazine and newspaper pages.
+summary: 'What were the newspapers saying between the 11th and the 20th of January 1927? A seventeen-year-old from Toronto who was the only swimmer to cross the Catalina
+  Channel, the end of the Scopes "Monkey Trial", Ma Ferguson leaving the Texas governor''s office, the death of the Empress Carlota sixty years after Mexico, the
+  Senate shutting its door on Frank L. Smith, the arbitration fight with Mexico, mobs in Foochow and troops for Shanghai, Anubis in Tutankhamun''s tomb - and the
+  Hollywood dinner that started the Oscars - with the original magazine and newspaper pages.
 
   '
 references:
-- The Literary Digest, 29 January, 5 and 12 February 1927; Time, 24 and 31 January 1927; The Illustrated London News, 22 and 29 January 1927 (Internet Archive);
-  South Bend News-Times, 16-21 January 1927 (Library of Congress, Chronicling America)
-- 'Wikipedia: Scopes Trial; Butler Act; Wrigley Ocean Marathon; George Young (swimmer); Miriam A. Ferguson; Dan Moody; Carlota of Mexico; Frank L. Smith;
-  Academy of Motion Picture Arts and Sciences'
+- The Literary Digest, 29 January, 5 and 12 February 1927; Time, 24 and 31 January 1927; The Illustrated London News, 22 and 29 January 1927 (Internet Archive); South
+  Bend News-Times, 16-21 January 1927 (Library of Congress, Chronicling America)
+- 'Wikipedia: Scopes Trial; Butler Act; Wrigley Ocean Marathon; George Young (swimmer); Miriam A. Ferguson; Dan Moody; Carlota of Mexico; Frank L. Smith; Academy
+  of Motion Picture Arts and Sciences'
 scenes:
 - id: cold-open
   montage: true
-  narration: 'January 1927. Off the coast of California, about a hundred swimmers go into the cold Pacific to race across a channel no one has ever swum,
-    and only one of them reaches the other side: a seventeen year old boy who arrived with sixty cents in his pocket. In Tennessee, the state''s highest
-    court rules on the Monkey Trial, and somehow both sides lose. In Belgium, an empress dies sixty years after her empire. And in Washington, the Senate
-    shuts its door in the face of a man with a hundred and twenty five thousand dollars of campaign money. This is what the papers told their readers between
-    the eleventh and the twentieth of January 1927, one hundred years ago.'
+  narration: 'January 1927. Off the coast of California, about a hundred swimmers go into the cold Pacific to race across a channel no one has ever swum, and only
+    one of them reaches the other side: a seventeen year old boy who arrived with sixty cents in his pocket. In Tennessee, the state''s highest court rules on the
+    Monkey Trial, and somehow both sides lose. In Belgium, an empress dies sixty years after her empire. And in Washington, the Senate shuts its door in the face
+    of a man with a hundred and twenty five thousand dollars of campaign money. This is what the papers told their readers between the eleventh and the twentieth
+    of January 1927, one hundred years ago.'
   images:
   - file: web:ia:literary-digest_1927-02-05_92_6-39y
     image: https://archive.org/download/literary-digest_1927-02-05_92_6/page/n39.jpg
@@ -146,17 +146,17 @@ scenes:
     - 0.63
 - id: catalina
   chapter: I. The Boy Who Swam the Catalina Channel
-  narration: 'On the fifteenth of January, at Santa Catalina Island, about a hundred swimmers, men and women, many of them covered in grease against the
-    cold, walked into the Pacific. Ahead of them lay the San Pedro Channel, twenty two miles to the California mainland, a course the papers called harder
-    than the English Channel. No one had ever swum it. The chewing gum millionaire William Wrigley Junior, who was advertising his real estate on the island,
-    had put up twenty five thousand dollars for the first to finish. Night fell. Out on the water, Time reported, a trainer would light a red flare on the
-    bow of his tug whenever his swimmer gave up. One by one the flares went up. At six minutes past three in the morning, by the light of bonfires on the
-    shore at Point Vicente, a seventeen year old from Toronto named George Young stood up on the rocks. He had been in the water for fifteen hours and forty
-    five minutes, and had probably covered thirty miles. He was the only one to finish. Then the reporters found the story behind him. His father was dead.
-    His mother, who had worked as a cook in tourist camps, had just come out of hospital, and she had given him her last savings, a hundred and thirty five
-    dollars, with the words: whatever you start, finish. He had come to California on a wheezy old motorcycle because he could not afford the train fare,
-    and, the Digest said, he had sixty cents left when he swam. Part of the prize, he said, would bring his mother to California for her health. Two women
-    who were still swimming when Young came ashore were given two thousand five hundred dollars each. In Canada, they called him the Catalina Kid.'
+  narration: 'On the fifteenth of January, at Santa Catalina Island, about a hundred swimmers, men and women, many of them covered in grease against the cold, walked
+    into the Pacific. Ahead of them lay the San Pedro Channel, twenty two miles to the California mainland, a course the papers called harder than the English Channel.
+    No one had ever swum it. The chewing gum millionaire William Wrigley Junior, who was advertising his real estate on the island, had put up twenty five thousand
+    dollars for the first to finish. Night fell. Out on the water, Time reported, a trainer would light a red flare on the bow of his tug whenever his swimmer gave
+    up. One by one the flares went up. At six minutes past three in the morning, by the light of bonfires on the shore at Point Vicente, a seventeen year old from
+    Toronto named George Young stood up on the rocks. He had been in the water for fifteen hours and forty five minutes, and had probably covered thirty miles. He
+    was the only one to finish. Then the reporters found the story behind him. His father was dead. His mother, who had worked as a cook in tourist camps, had just
+    come out of hospital, and she had given him her last savings, a hundred and thirty five dollars, with the words: whatever you start, finish. He had come to California
+    on a wheezy old motorcycle because he could not afford the train fare, and, the Digest said, he had sixty cents left when he swam. Part of the prize, he said,
+    would bring his mother to California for her health. Two women who were still swimming when Young came ashore were given two thousand five hundred dollars each.
+    In Canada, they called him the Catalina Kid.'
   images:
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011701:0484/full/pct:100/0/default.jpg
     date: '1927-01-17'
@@ -202,19 +202,21 @@ scenes:
     date: '1927-02-05'
     crop: *id001
     match: His father was dead
+  - file: curid:146426691
+  - file: curid:67235431
+  - file: curid:43689256
 - id: scopes
   chapter: II. The Monkey Trial Ends
-  narration: 'On the fifteenth of January, Chief Justice Grafton Green of the Tennessee Supreme Court read the decision in the case that had made the little
-    town of Dayton famous eighteen months before. In the summer of 1925, John Scopes, a young high school teacher, had been convicted of teaching that man
-    descended from a lower order of animals, and fined one hundred dollars. William Jennings Bryan had argued for the prosecution, and Clarence Darrow for
-    the defence. Now, by three votes to one, the court upheld the law. In the same decision, all four judges threw out the verdict against Scopes, on a
-    technicality: the fine should have been set by the jury, not by the judge. And the court advised the state''s attorney general to drop the case altogether.
-    Nothing is to be gained, the judges wrote, by prolonging the life of this bizarre case. With no conviction, there was nothing left to appeal, and the
-    road to the Supreme Court of the United States was closed. A victory for both sides, with everybody dissatisfied, was how the Literary Digest summed
-    up the press. The Nashville Tennessean called it the most baffling legal wet blanket that could have been contrived. The author of the law, John Butler,
-    was in the courtroom, and the Tennessean reported that he paused to wipe away a tear. If biology teachers found the law too much of a hindrance, the
-    court added, the subject could simply be left out of the curriculum. The Butler Act stayed on the books for forty more years. Tennessee repealed it
-    in 1967.'
+  narration: 'On the fifteenth of January, Chief Justice Grafton Green of the Tennessee Supreme Court read the decision in the case that had made the little town
+    of Dayton famous eighteen months before. In the summer of 1925, John Scopes, a young high school teacher, had been convicted of teaching that man descended from
+    a lower order of animals, and fined one hundred dollars. William Jennings Bryan had argued for the prosecution, and Clarence Darrow for the defence. Now, by three
+    votes to one, the court upheld the law. In the same decision, all four judges threw out the verdict against Scopes, on a technicality: the fine should have been
+    set by the jury, not by the judge. And the court advised the state''s attorney general to drop the case altogether. Nothing is to be gained, the judges wrote,
+    by prolonging the life of this bizarre case. With no conviction, there was nothing left to appeal, and the road to the Supreme Court of the United States was
+    closed. A victory for both sides, with everybody dissatisfied, was how the Literary Digest summed up the press. The Nashville Tennessean called it the most baffling
+    legal wet blanket that could have been contrived. The author of the law, John Butler, was in the courtroom, and the Tennessean reported that he paused to wipe
+    away a tear. If biology teachers found the law too much of a hindrance, the court added, the subject could simply be left out of the curriculum. The Butler Act
+    stayed on the books for forty more years. Tennessee repealed it in 1967.'
   images:
   - file: curid:51392883
     title: The Rhea County Courthouse, Dayton, Tennessee, June 1925 (Smithsonian Institution Archives)
@@ -264,18 +266,26 @@ scenes:
   - file: curid:16578472
     title: Dr. John R. Neal and John T. Scopes, 1925 (Bain News Service)
     match: With no conviction, there was nothing left
+  - file: curid:45178053
+  - file: curid:112444652
+  - file: curid:67828069
+  - file: curid:166159631
+  - file: curid:51392931
+  - file: curid:51392048
+  - file: curid:145585553
+  - file: curid:108073876
 - id: texas
   chapter: III. Ma Ferguson Steps Down
-  narration: 'On the eighteenth of January, Texas changed governors. Miriam Ferguson, Ma to her voters, had taken office two years before, the second woman
-    ever to govern an American state, sworn in about two weeks after Nellie Tayloe Ross of Wyoming. Everyone knew who really ran things: her husband Jim,
-    a former governor who had been impeached and barred from office in 1917. Her campaign had promised two governors for the price of one. Time magazine
-    described the farewell. The new governor walked beside the outgoing one, who did not take his arm. When the band played The Old Grey Mare, she ain''t
-    what she used to be, some of the crowd tittered, because Mrs Ferguson was wearing an old grey coat. My record speaks for itself, she said, and the crowd
-    laughed. If I am condemned and criticized, I shall not murmur, because I remember that Sam Houston, the father of Texas, paid the same penalty. Then
-    she presented her successor, Dan Moody, the attorney general, thirty three years old, the youngest governor in the history of the state. Frankly, she
-    said, he was not my choice. The quarrel between them was about the highways, and about pardons. In two years Ma Ferguson had granted clemency to more
-    than three thousand prisoners, and she was still signing them in her last week. Moody did not even go to the governor''s mansion, where by Texas tradition
-    a hot meal was waiting for him. I was long enough in the army, he said, to learn not to sign for anything I wasn''t sure I had.'
+  narration: 'On the eighteenth of January, Texas changed governors. Miriam Ferguson, Ma to her voters, had taken office two years before, the second woman ever to
+    govern an American state, sworn in about two weeks after Nellie Tayloe Ross of Wyoming. Everyone knew who really ran things: her husband Jim, a former governor
+    who had been impeached and barred from office in 1917. Her campaign had promised two governors for the price of one. Time magazine described the farewell. The
+    new governor walked beside the outgoing one, who did not take his arm. When the band played The Old Grey Mare, she ain''t what she used to be, some of the crowd
+    tittered, because Mrs Ferguson was wearing an old grey coat. My record speaks for itself, she said, and the crowd laughed. If I am condemned and criticized, I
+    shall not murmur, because I remember that Sam Houston, the father of Texas, paid the same penalty. Then she presented her successor, Dan Moody, the attorney general,
+    thirty three years old, the youngest governor in the history of the state. Frankly, she said, he was not my choice. The quarrel between them was about the highways,
+    and about pardons. In two years Ma Ferguson had granted clemency to more than three thousand prisoners, and she was still signing them in her last week. Moody
+    did not even go to the governor''s mansion, where by Texas tradition a hot meal was waiting for him. I was long enough in the army, he said, to learn not to sign
+    for anything I wasn''t sure I had.'
   images:
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011601:0442/full/pct:100/0/default.jpg
     date: '1927-01-16'
@@ -288,19 +298,26 @@ scenes:
     - 0.727
     match: more than three thousand prisoners
     note: Front page MA PUTS DOWN PARDON PEN AS TERM NEARS END
+  - file: curid:162452913
+  - file: curid:150080197
+  - file: curid:67808888
+  - file: curid:190296941
+  - file: curid:189042649
+  - file: curid:67390028
+  - file: curid:3874511
+  - file: curid:43647901
 - id: carlota
   chapter: IV. The Mad Empress
-  narration: 'On the nineteenth of January, at the Chateau of Bouchout outside Brussels, the former Empress Charlotte of Mexico died, in her eighty seventh
-    year. American papers called her Carlotta. She was the daughter of King Leopold the First of Belgium. At seventeen she married the Archduke Maximilian
-    of Austria, the brother of the Emperor Franz Joseph, and in 1864 Napoleon the Third of France put the young couple on a throne in Mexico, held up, as
-    the New York Herald Tribune wrote, by French bayonets. The United States protested, and when its Civil War was over, General Sheridan went to the border
-    with fifty thousand men. Napoleon began to pull his soldiers out. Charlotte sailed to Europe to beg for help. At Saint Cloud, Napoleon refused her,
-    and she fainted at his feet. In Rome she went to the Pope, and there her mind gave way. In June 1867 Maximilian was shot by a Republican firing squad
-    at Queretaro. For the next sixty years she lived behind the walls of Bouchout, and, the Digest wrote, the name of Maximilian never passed her lips,
-    nor might the word death be spoken in her presence. The Illustrated London News printed her twice: as she was a year before her husband''s execution,
-    and as she was in 1926, an old woman driving in the park. The Herald Tribune could not resist a moral. It was a dramatic accident, the paper wrote,
-    that brought her long tragedy to an end in the middle of yet another storm over American policy in Latin America. There is still a Mexico, still a Monroe
-    Doctrine, still bondholders, and armies, and revolutions, and a troubled State Department.'
+  narration: 'On the nineteenth of January, at the Chateau of Bouchout outside Brussels, the former Empress Charlotte of Mexico died, in her eighty seventh year.
+    American papers called her Carlotta. She was the daughter of King Leopold the First of Belgium. At seventeen she married the Archduke Maximilian of Austria, the
+    brother of the Emperor Franz Joseph, and in 1864 Napoleon the Third of France put the young couple on a throne in Mexico, held up, as the New York Herald Tribune
+    wrote, by French bayonets. The United States protested, and when its Civil War was over, General Sheridan went to the border with fifty thousand men. Napoleon
+    began to pull his soldiers out. Charlotte sailed to Europe to beg for help. At Saint Cloud, Napoleon refused her, and she fainted at his feet. In Rome she went
+    to the Pope, and there her mind gave way. In June 1867 Maximilian was shot by a Republican firing squad at Queretaro. For the next sixty years she lived behind
+    the walls of Bouchout, and, the Digest wrote, the name of Maximilian never passed her lips, nor might the word death be spoken in her presence. The Illustrated
+    London News printed her twice: as she was a year before her husband''s execution, and as she was in 1926, an old woman driving in the park. The Herald Tribune
+    could not resist a moral. It was a dramatic accident, the paper wrote, that brought her long tragedy to an end in the middle of yet another storm over American
+    policy in Latin America. There is still a Mexico, still a Monroe Doctrine, still bondholders, and armies, and revolutions, and a troubled State Department.'
   images:
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
     date: '1927-01-20'
@@ -399,18 +416,19 @@ scenes:
   - file: curid:85346153
     title: The Empress Charlotte in her carriage in the park at Bouchout, about 1914
     match: the name of Maximilian never passed
+  - file: curid:67546042
+  - file: curid:67533240
 - id: smith
   chapter: V. The Senator at the Door
-  narration: On the nineteenth of January, the Senate galleries were full long before eleven in the morning. People sat on the floor in the aisles. Frank
-    L. Smith of Illinois had come to take his seat. Smith had won the Republican primary in 1926 while he was chairman of the Illinois Commerce Commission,
-    which regulated the public utilities. A Senate committee under James Reed of Missouri had found that his campaign took a hundred and twenty five thousand
-    dollars from Samuel Insull, the utilities king of Chicago, whose companies Smith was supposed to be regulating. Smith won the election anyway, and when
-    the sitting senator died in December, the governor of Illinois appointed him to fill the seat early. His friends said the Senate had no right to turn
-    away a man a state had chosen. Senator Bingham of Connecticut said the Senate had no divine right to keep itself holy and unspotted from the world.
-    Reed answered that if the Senate did not guard its own portals, no power outside it would protect its integrity. The debate lasted eleven hours, over
-    two days. On the twentieth, by forty eight votes to thirty three, the Senate refused to swear him in and sent his credentials to a committee. Illinois
-    man finds door of Senate closed, said the headline in South Bend. A year later the Senate declared that Smith was not entitled to the seat. He never
-    sat in it.
+  narration: On the nineteenth of January, the Senate galleries were full long before eleven in the morning. People sat on the floor in the aisles. Frank L. Smith
+    of Illinois had come to take his seat. Smith had won the Republican primary in 1926 while he was chairman of the Illinois Commerce Commission, which regulated
+    the public utilities. A Senate committee under James Reed of Missouri had found that his campaign took a hundred and twenty five thousand dollars from Samuel
+    Insull, the utilities king of Chicago, whose companies Smith was supposed to be regulating. Smith won the election anyway, and when the sitting senator died in
+    December, the governor of Illinois appointed him to fill the seat early. His friends said the Senate had no right to turn away a man a state had chosen. Senator
+    Bingham of Connecticut said the Senate had no divine right to keep itself holy and unspotted from the world. Reed answered that if the Senate did not guard its
+    own portals, no power outside it would protect its integrity. The debate lasted eleven hours, over two days. On the twentieth, by forty eight votes to thirty
+    three, the Senate refused to swear him in and sent his credentials to a committee. Illinois man finds door of Senate closed, said the headline in South Bend.
+    A year later the Senate declared that Smith was not entitled to the seat. He never sat in it.
   images:
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012001:0530/full/pct:100/0/default.jpg
     date: '1927-01-20'
@@ -468,22 +486,24 @@ scenes:
     crop: *id004
     match: A year later the Senate declared
   - file: curid:67793201
-    title: Frank L. Smith (left) with Allen F. Moore at the White House after defeating Senator McKinley in the Illinois primary, 1926 (Harris & Ewing,
-      Library of Congress)
+    title: Frank L. Smith (left) with Allen F. Moore at the White House after defeating Senator McKinley in the Illinois primary, 1926 (Harris & Ewing, Library of
+      Congress)
     match: Smith had won the Republican primary
+  - file: curid:131160012
+  - file: curid:131456178
+  - file: curid:40004153
 - id: mexico
   chapter: VI. Arbitrate With Mexico?
-  narration: 'All through these ten days the quarrel with Mexico went on. On the twelfth of January, Secretary of State Kellogg told the Senate Foreign
-    Relations Committee that Bolshevik leaders were using Mexico and Latin America as bases for activity against the United States. Senator La Follette
-    called it a fishy piece of propaganda, and Moscow denied it. Newspapers from Buenos Aires to Santiago answered with cartoons of their own. In one, from
-    Chile, Uncle Sam offers his services to Latin America. What do you mean by services? Well, if you must know, it means making money at your expense.
-    On the sixteenth, four American oil companies asked the Mexican courts for an injunction against the new oil law. On the eighteenth, Senator Robinson
-    of Arkansas proposed that the whole dispute be sent to arbitration, and Kellogg let it be known that he approved. On the nineteenth, President Calles
-    answered that Mexico would not arbitrate its own laws, only the way they were applied. A cartoon on the front page in South Bend showed Uncle Sam and
-    Mexico walking arm in arm toward a signpost marked To The Hague. Others were darker: a field of crosses, and the question, is there anything in Mexico
-    worth this? On the twenty first the period of grace for foreigners under the alien land law ran out. Inside Mexico the government was still at war with
-    the Church, and more than a hundred rebels were reported killed in the state of Jalisco. A few days later, the Senate passed the Robinson resolution
-    without a single vote against it.'
+  narration: 'All through these ten days the quarrel with Mexico went on. On the twelfth of January, Secretary of State Kellogg told the Senate Foreign Relations
+    Committee that Bolshevik leaders were using Mexico and Latin America as bases for activity against the United States. Senator La Follette called it a fishy piece
+    of propaganda, and Moscow denied it. Newspapers from Buenos Aires to Santiago answered with cartoons of their own. In one, from Chile, Uncle Sam offers his services
+    to Latin America. What do you mean by services? Well, if you must know, it means making money at your expense. On the sixteenth, four American oil companies asked
+    the Mexican courts for an injunction against the new oil law. On the eighteenth, Senator Robinson of Arkansas proposed that the whole dispute be sent to arbitration,
+    and Kellogg let it be known that he approved. On the nineteenth, President Calles answered that Mexico would not arbitrate its own laws, only the way they were
+    applied. A cartoon on the front page in South Bend showed Uncle Sam and Mexico walking arm in arm toward a signpost marked To The Hague. Others were darker: a
+    field of crosses, and the question, is there anything in Mexico worth this? On the twenty first the period of grace for foreigners under the alien land law ran
+    out. Inside Mexico the government was still at war with the Church, and more than a hundred rebels were reported killed in the state of Jalisco. A few days later,
+    the Senate passed the Robinson resolution without a single vote against it.'
   images:
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927011701:0478/full/pct:100/0/default.jpg
     date: '1927-01-17'
@@ -581,17 +601,21 @@ scenes:
     - 0.47
     - 0.95
     match: passed the Robinson resolution
+  - file: curid:154406431
+  - file: curid:154415093
+  - file: curid:67378393
+  - file: curid:67787585
 - id: foochow
   chapter: VII. Mobs in Foochow
-  narration: 'In China, the trouble spread down the coast. On the twelfth, the American authorities ordered missionaries to leave parts of Fukien province.
-    On the seventeenth, anti-Christian mobs filled the streets of its capital, Foochow, beat foreign missionaries, and sacked churches and missions. Nationalist
-    soldiers looted the mission quarter, Time reported, and the Spanish bishop fled by sea to Hong Kong. The old rumour went round the crowds: that the
-    foreigners killed Chinese babies. An American destroyer, the Pillsbury, took some sixty American refugees off to Manila. By the twentieth, Spanish priests
-    and nuns had been driven out, and a hundred and twenty women had left for safer places. Up the Yangtze at Hankow, the British concession stormed at
-    the start of the month was now in Chinese hands, and its trade had stopped. In Shanghai, the foreign settlements were put in a state of defence, with
-    barbed wire barricades and steel gates. On the seventeenth, the Admiralty in London ordered the First Cruiser Squadron to be ready to sail for China.
-    Before the month was out, Royal Marines under orders for China were drilling in a new type of gas mask, and volunteers of the Coldstream Guards were
-    marching into Wellington Barracks, as part of what the War Office called the Shanghai Defence Force.'
+  narration: 'In China, the trouble spread down the coast. On the twelfth, the American authorities ordered missionaries to leave parts of Fukien province. On the
+    seventeenth, anti-Christian mobs filled the streets of its capital, Foochow, beat foreign missionaries, and sacked churches and missions. Nationalist soldiers
+    looted the mission quarter, Time reported, and the Spanish bishop fled by sea to Hong Kong. The old rumour went round the crowds: that the foreigners killed Chinese
+    babies. An American destroyer, the Pillsbury, took some sixty American refugees off to Manila. By the twentieth, Spanish priests and nuns had been driven out,
+    and a hundred and twenty women had left for safer places. Up the Yangtze at Hankow, the British concession stormed at the start of the month was now in Chinese
+    hands, and its trade had stopped. In Shanghai, the foreign settlements were put in a state of defence, with barbed wire barricades and steel gates. On the seventeenth,
+    the Admiralty in London ordered the First Cruiser Squadron to be ready to sail for China. Before the month was out, Royal Marines under orders for China were
+    drilling in a new type of gas mask, and volunteers of the Coldstream Guards were marching into Wellington Barracks, as part of what the War Office called the
+    Shanghai Defence Force.'
   images:
   - file: web:ia:sim_illustrated-london-news_1927-01-29_170_4579-0
     image: https://archive.org/download/sim_illustrated-london-news_1927-01-29_170_4579/page/n0.jpg
@@ -668,15 +692,15 @@ scenes:
     match: Coldstream Guards were marching
 - id: tut
   chapter: VIII. Anubis on Guard
-  narration: Not all the news was grim. In Egypt, Howard Carter had spent the season in the last room of Tutankhamun's tomb, the small chamber beyond the
-    burial room, which the Illustrated London News called the Store Chamber, or the inmost recess. On the twenty second of January the paper gave six pages
-    to the photographs of Harry Burton of the Metropolitan Museum. At the entrance, on a gilded shrine with carrying poles, lay a black jackal, the god
-    Anubis, draped in a fringed shawl, found, the paper wrote, after an undisturbed vigil of three thousand years, still on guard. Behind him stood a golden
-    shrine of indescribable beauty, holding the jars with the king's organs, guarded on its four sides by small gilded goddesses with outstretched arms.
-    The cover showed one of them, Isis. In black chests stood gilded statuettes of the young king, and there were model ships for his voyage after death,
-    his ostrich feather fan, and his crooks and flails. The objects looked perfect at first, the paper said, but the wood had cracked and shrunk, the threads
-    of the necklaces had perished, and the chemicals used to save them filled the little room with fumes. The tomb was open to visitors from the first of
-    January until the fifteenth of March, when the work would begin again. Today that room is called the Treasury.
+  narration: Not all the news was grim. In Egypt, Howard Carter had spent the season in the last room of Tutankhamun's tomb, the small chamber beyond the burial room,
+    which the Illustrated London News called the Store Chamber, or the inmost recess. On the twenty second of January the paper gave six pages to the photographs
+    of Harry Burton of the Metropolitan Museum. At the entrance, on a gilded shrine with carrying poles, lay a black jackal, the god Anubis, draped in a fringed shawl,
+    found, the paper wrote, after an undisturbed vigil of three thousand years, still on guard. Behind him stood a golden shrine of indescribable beauty, holding
+    the jars with the king's organs, guarded on its four sides by small gilded goddesses with outstretched arms. The cover showed one of them, Isis. In black chests
+    stood gilded statuettes of the young king, and there were model ships for his voyage after death, his ostrich feather fan, and his crooks and flails. The objects
+    looked perfect at first, the paper said, but the wood had cracked and shrunk, the threads of the necklaces had perished, and the chemicals used to save them filled
+    the little room with fumes. The tomb was open to visitors from the first of January until the fifteenth of March, when the work would begin again. Today that
+    room is called the Treasury.
   images:
   - file: web:ia:sim_illustrated-london-news_1927-01-22_170_4578-2
     image: https://archive.org/download/sim_illustrated-london-news_1927-01-22_170_4578/page/n2.jpg
@@ -765,13 +789,18 @@ scenes:
     - 0.92
     - 0.84
     match: crooks and flails
+  - file: curid:185487829
+  - file: curid:2948137
+  - file: curid:2948071
+  - file: curid:6712589
+  - file: curid:77996445
 - id: oscars
   chapter: IX. A Dinner in Hollywood
-  narration: 'And one piece of news that no paper carried. On the evening of the eleventh of January, at the Ambassador Hotel in Los Angeles, Louis B. Mayer,
-    the head of Metro-Goldwyn-Mayer, gave a dinner for thirty six people from the film business: producers, directors, actors, writers and technicians.
-    He proposed an organisation that would speak for the whole industry, settle its labour disputes, and look after its reputation. They called it the International
-    Academy of Motion Picture Arts and Sciences. It was incorporated in May. Two years later, in May 1929, it handed out its first awards of merit, at a
-    dinner at the Hollywood Roosevelt Hotel. The ceremony took about fifteen minutes. The little gold statuettes would later be nicknamed Oscar.'
+  narration: 'And one piece of news that no paper carried. On the evening of the eleventh of January, at the Ambassador Hotel in Los Angeles, Louis B. Mayer, the
+    head of Metro-Goldwyn-Mayer, gave a dinner for thirty six people from the film business: producers, directors, actors, writers and technicians. He proposed an
+    organisation that would speak for the whole industry, settle its labour disputes, and look after its reputation. They called it the International Academy of Motion
+    Picture Arts and Sciences. It was incorporated in May. Two years later, in May 1929, it handed out its first awards of merit, at a dinner at the Hollywood Roosevelt
+    Hotel. The ceremony took about fifteen minutes. The little gold statuettes would later be nicknamed Oscar.'
   candidates:
   - Ambassador Hotel Los Angeles 1920s
   - Louis B. Mayer 1920s
@@ -786,9 +815,14 @@ scenes:
   - file: curid:46086378
     title: The lobby of the Ambassador Hotel, Los Angeles, postcard, 1920s
     match: He proposed an organisation
+  - file: curid:45920436
+  - file: curid:45920481
+  - file: curid:98332133
+  - file: curid:25579586
+  - file: curid:67524078
 - id: closing
-  narration: 'Next time: the twenty first to the thirty first of January 1927. British soldiers sail for Shanghai, France saves the franc, and the Senate
-    votes on Mexico. If you enjoyed this look through the old papers, subscribe, and come back in ten days for the next one hundred years ago.'
+  narration: 'Next time: the twenty first to the thirty first of January 1927. British soldiers sail for Shanghai, France saves the franc, and the Senate votes on
+    Mexico. If you enjoyed this look through the old papers, subscribe, and come back in ten days for the next one hundred years ago.'
   images:
   - file: web:ia:literary-digest_1927-01-29_92_5-0
     image: https://archive.org/download/literary-digest_1927-01-29_92_5/page/n0.jpg
