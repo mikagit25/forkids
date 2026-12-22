@@ -1485,3 +1485,12 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **hard-winter +6** — снегоочистители и занесённые поезда 1880-х (LOC, Minnesota Historical Society только PD), Де-Смет 1880-х.
 - **fuel +5** — сбор бизоньих «лепёшек», печи в дерновых домах (LOC Butcher: «buffalo chips», «Ena Chrisman», «stove»).
 - **die-up / school +8** — скот в снегу 1880-х (LOC/Montana Historical Society PD), однокомнатные школы 1880–1900 (LOC Butcher «sod schoolhouse»).
+
+## Сервер → Chrome, 22.12 (ночь) — nuremberg-1945 и tesla-war-of-currents
+- **nuremberg-1945** (январь): сценарий и 70 фото с Commons (US Army/NARA, Nationaal Archief CC0) — почти хватает. Нужно немного: Дуглас Келли и Густав Гилберт в Нюрнберге 1945–46 (только фото US Army/NARA — PD), Палас-отель Мондорф 1945 (US Army), спортзал/тюрьма Дворца юстиции 1946 (без снимков казнённых). Нет — пропустить.
+- **tesla-war-of-currents** (серия Тесла, январь–февраль): Commons дал выставку 1893, метель 1888, Pearl Street, Вестингауза. Пусты главы:
+  - **warning** — брошюра «A Warning from the Edison Electric Light Company» (1888): титул и страницы (HathiTrust/archive.org).
+  - **brown / chair / kemmler** — газеты 1888–1890 (Chronicling America: The Sun, New-York Tribune, Evening World): письмо Брауна 5.06.1888, «the battle of the currents», закон об электрической казни, приговор Кеммлеру — **только заголовки и текст, без иллюстраций казни и опытов на животных**; Harold Brown — портрет; брошюра Брауна 1889 «The Comparative Danger to Life…» (титул).
+  - **exposed** — The Sun, 25.08.1889, «For Shame, Brown!» (Chronicling America, полоса и вырезка заголовка).
+  - **panic** — газеты 12–15.10.1889 о гибели Джона Фикса (только текст/заголовки), гравюры Harper's Weekly/Frank Leslie's 1889 о проводах над Нью-Йорком и их срезке в декабре 1889, North American Review ноябрь–декабрь 1889 (статьи Эдисона и Вестингауза — титулы, HathiTrust).
+  - **tesla** — чертежи патентов Теслы 1888 (Google Patents/USPTO — PD), Electrical World 1888 о моторе Теслы.

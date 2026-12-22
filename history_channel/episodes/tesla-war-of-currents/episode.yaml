@@ -1,0 +1,303 @@
+title: 'The War of the Currents: Edison vs Westinghouse, and the Fight That Lit America (1886-1893)'
+intro_chapter: New York, 11 October 1889
+subtitle: 'Direct current against alternating current: pamphlets, public demonstrations, the electric chair and the merger
+  that ended the war'
+slug: tesla-war-of-currents
+series: tesla
+language: en
+era: [1878, 1910]
+visual_context: war of the currents 1888 Edison Westinghouse alternating current direct current New York overhead wires 1880s
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1888, mood: tense}
+thumbnail: {scene: white-city, image: 'commons:68111751', big: THE WAR OF THE CURRENTS, small: EDISON VS WESTINGHOUSE · 1888}
+tags: [War of the currents, Edison vs Westinghouse, Edison vs Tesla, alternating current, direct current, AC vs DC, George
+    Westinghouse, Thomas Edison, Nikola Tesla, Harold P. Brown, William Stanley, Great Barrington, electric chair, General
+    Electric, World's Columbian Exposition, history of electricity, Gilded Age, history documentary, Archive Tales]
+references: ['Wikipedia: War of the currents; George Westinghouse; Harold P. Brown; William Kemmler; William Stanley Jr.;
+    World''s Columbian Exposition; Topsy (elephant)', 'Edison Electric Light Co., A Warning from the Edison Electric Light
+    Company (1888); H. P. Brown, The Comparative Danger to Life of the Alternating and Continuous Electrical Current (1889)',
+  'T. A. Edison, ''The Dangers of Electric Lighting'', North American Review, November 1889; G. Westinghouse, reply, North
+    American Review, December 1889']
+scenes:
+- id: cold-open
+  narration: 'At lunchtime on the eleventh of October 1889, a telegraph lineman named John Feeks climbed a pole in lower Manhattan,
+    into a tangle of wires above the street. He was working on telegraph lines, which carried almost no current. But many
+    blocks away, one of them had touched a high voltage line carrying alternating current, from an electric lighting company.
+    Feeks took hold of the wire, and was killed almost instantly, high above a crowd of horrified people. New York was already
+    afraid of the wires over its heads. Now the city panicked. And two of the most famous businessmen in America, Thomas Edison
+    and George Westinghouse, were at the centre of the storm. This is the real story of the war of the currents.
+
+    '
+  images:
+  - {file: 'curid:31931735'}
+  - {file: 'curid:184770412'}
+  - {file: 'curid:31867816'}
+- id: two-lights
+  chapter: I. Two Kinds of Light
+  date: 1878–1886
+  narration: 'In the eighteen eighties, electric light was replacing gas, and there were two very different ways of making
+    it. For the streets there were arc lamps, blinding, buzzing lights run on high voltages, often more than three thousand
+    volts, and some of them on alternating current. In December 1880, the Brush company lit two miles of Broadway this way.
+    For homes and offices, Thomas Edison had another system. In 1882 his company opened a power station in New York, supplying
+    direct current at a low hundred and ten volts to the electric lamp he had invented. Edison''s system was safe and reliable.
+    But low voltage direct current could not travel far. Each power station could serve only a small area around it, and the
+    copper wires had to be thick and expensive.
+
+    '
+  images:
+  - {file: 'curid:16965294'}
+  - {file: 'curid:39732116'}
+  - {file: 'curid:39730026'}
+  - {file: 'curid:22625956'}
+- id: westinghouse
+  chapter: II. The Man from Pittsburgh
+  date: 1884–1886
+  narration: 'George Westinghouse of Pittsburgh had made his fortune with the railway air brake. In 1884 he went into electric
+    lighting. In 1885 he read an article in a British engineering journal about alternating current systems in Europe. The
+    key was a new device, the transformer, which could step the voltage up for long distance transmission and then down again
+    for use in a home. Westinghouse bought the American rights to a transformer designed by the Frenchman Lucien Gaulard and
+    the Englishman John Gibbs. His engineer, William Stanley, used it to build the first practical transformer. In March 1886,
+    in the small town of Great Barrington, Massachusetts, Stanley lit up twenty three businesses along Main Street, sending
+    five hundred volts along the street and stepping it down to a hundred volts in each building. That autumn, Westinghouse
+    opened the first commercial alternating current system in the United States, in Buffalo, New York.
+
+    '
+  cards:
+  - {big: March 1886, text: 'Great Barrington, Massachusetts: the first AC lighting system with transformers', match: 'In
+      March 1886, in the small town of Great Barrington'}
+  images:
+  - {file: 'curid:76148477'}
+  - {file: 'curid:2829458'}
+  - {file: 'curid:67877260'}
+- id: spread
+  chapter: III. Just as Certain as Death
+  date: 1886–1887
+  narration: 'Alternating current spread fast. It was cheaper. A single large power station could supply a whole town. By
+    the end of 1887, Westinghouse had sixty eight alternating current stations, against Edison''s hundred and twenty one direct
+    current ones. Inside Edison''s own company, some people saw the future. In 1886 the engineer Frank Sprague recommended
+    in a confidential report that the company should take up alternating current. The company''s president warned that with
+    direct current alone, it would not be able to sell to small towns. Thomas Edison would not hear of it. He believed the
+    high voltages were too dangerous, and that a single death could hold back electricity everywhere. In November 1886 he
+    wrote privately: Just as certain as death, Westinghouse will kill a customer within six months after he puts in a system
+    of any size.
+
+    '
+  quote: {text: Just as certain as death Westinghouse will kill a customer within six months after he puts in a system of
+      any size., source: 'Thomas Edison, private letter to Edward H. Johnson, November 1886', match: 'Just as certain as death,
+      Westinghouse will kill a customer'}
+  images:
+  - {file: 'curid:2440463'}
+  - {file: 'curid:33742290'}
+- id: warning
+  chapter: IV. A Warning
+  date: February 1888
+  narration: 'In February 1888, the Edison Electric Light Company published an eighty four page pamphlet. Its title was simply,
+    A Warning. It was sent to newspapers, and to every company that had bought, or was thinking of buying, electrical equipment
+    from Edison''s competitors. It warned them that the competitors were infringing Edison''s patents, and that they might
+    find themselves on the losing side in court. And it argued that direct current was safe, that it had never killed anyone,
+    and it reprinted newspaper stories of people killed by alternating current.
+
+    '
+  images: []
+- id: wires
+  chapter: V. Death by Wire
+  date: '1888'
+  narration: 'New York had almost no rules about wires. By the end of 1887, the streets of Manhattan were strung with telephone,
+    telegraph and alarm lines, tangled together with the cables of lighting companies carrying up to six thousand volts. The
+    insulation was poor. A third of the wires had been abandoned by companies that no longer existed. In March 1888, the Great
+    Blizzard brought many of them crashing down into the streets. That spring, alternating current lines killed several people
+    in New York. A fifteen year old boy touched a broken telegraph wire that had become live. Two weeks later a clerk died.
+    In May, a lineman was killed by the line he was cutting. Almost overnight, the city''s newspapers turned from stories
+    about electric light to stories about death by wire.
+
+    '
+  images:
+  - {file: 'curid:31931738'}
+  - {file: 'curid:10515400'}
+  - {file: 'curid:27885523'}
+  - {file: 'curid:23810022'}
+- id: brown
+  chapter: VI. Mr Brown
+  date: Summer 1888
+  narration: 'On the fifth of June 1888, an electrical engineer named Harold Brown wrote a letter to the New York Evening
+    Post. The trouble, he said, was alternating current itself. It was damnable, and the public must not be put in constant
+    danger of sudden death so that companies could save money. Brown demanded that alternating current be limited to three
+    hundred volts, which would make it almost useless for sending power any distance. Westinghouse wrote to Edison and invited
+    him to Pittsburgh, to talk. Edison replied that his laboratory work consumed the whole of his time. Brown wanted to prove
+    that alternating current was the more deadly. Edison lent him space and equipment at his laboratory in West Orange, New
+    Jersey, and an assistant. In the summer of 1888 Brown gave public demonstrations in which he killed animals with electricity,
+    and many in the audience walked out. The debate was so loud that an electrical journal wrote: the battle of the currents
+    is being fought this week in New York.
+
+    '
+  images: []
+- id: tesla
+  chapter: VII. The Missing Piece
+  date: '1888'
+  narration: 'While the newspapers argued, Westinghouse was building something. Alternating current had one great weakness.
+    It could light lamps, but there was no practical alternating current motor to drive machines in factories. In July 1888,
+    Westinghouse paid a substantial sum to license the American patents of a young Serbian inventor in New York, Nikola Tesla,
+    for a polyphase induction motor. That year another Westinghouse engineer, Oliver Shallenberger, invented a meter that
+    could measure how much alternating current a customer had used. Piece by piece, Westinghouse was putting together a complete
+    system. But his company was spending money fast.
+
+    '
+  images: []
+- id: chair
+  chapter: VIII. The Chair
+  date: 1887–1889
+  narration: 'Meanwhile, the State of New York was looking for a new way to execute criminals, after a series of badly botched
+    hangings. A dentist from Buffalo, Alfred Southwick, had suggested electricity. In late 1887, Southwick wrote to Edison
+    for advice. Edison first replied that he was against the death penalty. Then, in a second letter, he suggested that the
+    best current to use would be from alternating machines, manufactured principally in this country by George Westinghouse.
+    In June 1888, New York passed a law for execution by electricity. In December, at Edison''s laboratory, Brown gave another
+    demonstration before reporters and officials, using alternating current on large animals. A committee of doctors and lawyers
+    then recommended alternating current for the electric chair. Westinghouse protested in the New York Times that the tests
+    were rigged against his system. Brown answered by challenging him to a duel by electricity. Westinghouse declined.
+
+    '
+  images: []
+- id: kemmler
+  chapter: IX. Westinghoused
+  date: 1889–1890
+  narration: 'In May 1889, a street merchant named William Kemmler, convicted of murdering the woman he lived with, became
+    the first man sentenced to die in the electric chair. The newspapers argued about what to call the new punishment. One
+    suggestion was to say that a man had been Westinghoused. The word that won was electrocution. An expensive lawyer, William
+    Bourke Cockran, appealed on Kemmler''s behalf, arguing that it was cruel and unusual punishment. Everyone assumed that
+    Westinghouse was paying him. The appeal failed. The generators for the chair were Westinghouse machines. They had been
+    obtained quietly, through his rival Thomson-Houston, with Brown arranging the deal. On the sixth of August 1890, the execution
+    went badly wrong, and the current had to be applied a second time. A reporter called it far worse than hanging. Westinghouse
+    said: they would have done better using an axe.
+
+    '
+  cards:
+  - {big: 6 Aug 1890, text: 'First execution by electric chair, Auburn Prison, New York', match: On the sixth of August 1890}
+  images: []
+- id: exposed
+  chapter: X. For Shame, Brown
+  date: August 1889
+  narration: 'A year before the execution, on the twenty fifth of August 1889, the New York Sun printed a story under the
+    headline: For Shame, Brown! Disgraceful facts about the electric killing scheme. It was based on forty five letters stolen
+    from Brown''s office. They showed that Brown had been working with Edison Electric and with Thomson-Houston to get the
+    Westinghouse generators for the prison. Brown had received five thousand dollars from Edison Electric to buy them. And
+    Edison and his assistant Arthur Kennelly had coached Brown for his testimony in the Kemmler appeal. Brown was not embarrassed.
+    Exposing Westinghouse, he said, was like going after a grocer who sold poison and called it sugar.
+
+    '
+  images: []
+- id: panic
+  chapter: XI. The Electric Wire Panic
+  date: Autumn 1889
+  narration: 'Then came the death of John Feeks, in front of the lunchtime crowd, close to the city''s government offices.
+    New Yorkers called for the managers of the alternating current companies to be charged with manslaughter. Because Westinghouse
+    owned many of the lighting companies, much of the blame fell on him. Edison now joined the public argument himself. In
+    November 1889 he wrote in the North American Review that alternating current could only be made safe by limiting its voltage,
+    and promised that his company would never adopt it while he was in charge. Westinghouse replied in the same magazine.
+    In one year, he wrote, street cars and gas had caused eighty seven deaths, against five accidental deaths from electricity,
+    and none in homes from his system. In December, the courts ordered the overhead lines cut down. Many New York streets
+    stayed dark for the rest of the winter.
+
+    '
+  images: []
+- id: merger
+  chapter: XII. The War Ends in a Boardroom
+  date: 1889–1892
+  narration: 'In the end, the war was not decided by the newspapers. It was decided by money. In 1889, a series of mergers
+    created Edison General Electric, and Thomas Edison lost majority control of his own company. In 1890 he told its president,
+    Henry Villard, that he wanted to retire from the lighting business, and turned to a project for refining iron ore. Without
+    him, the company''s own engineers began to build alternating current equipment. In 1892, Edison General Electric merged
+    with its biggest rival, Thomson-Houston, the company that held many alternating current patents. The new company was called
+    General Electric. Edison''s name was gone from it. Fifteen electric companies had become two: General Electric and Westinghouse.
+    And both of them now sold alternating current. In public Edison put on a brave face. In private, he was bitter.
+
+    '
+  images:
+  - {file: 'curid:10551422'}
+  - {file: 'curid:68151747'}
+- id: white-city
+  chapter: XIII. The White City
+  date: 1892–1896
+  narration: 'In May 1892, Westinghouse underbid General Electric for the contract to light the World''s Columbian Exposition
+    in Chicago, the great world''s fair of 1893. He made no profit on it. When the fair opened on the first of May 1893, its
+    white palaces glowed with more than two hundred thousand lamps, all of it powered by a single alternating current system
+    built on Tesla''s polyphase design. Visitors called it the White City. At the end of 1892, Westinghouse won the contract
+    to build an alternating current power station at Niagara Falls, sharing the later work with General Electric. In 1896,
+    the banker J. P. Morgan arranged an agreement between the two companies to share their patents. The war of the currents
+    was over.
+
+    '
+  images:
+  - {file: 'curid:68111751'}
+  - {file: 'curid:24703342'}
+  - {file: 'curid:11159180'}
+  - {file: 'curid:49374611'}
+  - {file: 'curid:19761376'}
+  - {file: 'curid:125107461'}
+  - {file: 'curid:7302576'}
+  - {file: 'curid:118367822'}
+- id: closing
+  narration: 'Long afterwards, in 1908, Edison met the son of William Stanley, the engineer who had lit Great Barrington,
+    and gave him a message. Tell your father I was wrong. Direct current did not disappear at once. In New York, Consolidated
+    Edison kept supplying it to a few old buildings, mostly for elevators, until the fourteenth of November 2007. One of the
+    last big direct current plants in the city stood in the Hotel New Yorker, where Nikola Tesla spent his last years. There
+    is one popular story about the war that is not true. In 1903, an elephant called Topsy was killed with electricity at
+    Coney Island, and Edison''s film company filmed it. It is often said to have been Edison''s demonstration against alternating
+    current. It was not. It was organised by the owners of a new amusement park, thirteen years after the war had ended.
+
+    '
+  images:
+  - {file: 'curid:146404110'}
+summary: 'In the late 1880s, Thomas Edison''s direct current and George Westinghouse''s alternating current fought for the
+  future of electricity. The real story of the war of the currents: the transformer lit in Great Barrington in 1886, Edison''s
+  ''Warning'' pamphlet, the deadly tangle of wires over New York, Harold Brown''s campaign, Tesla''s motor, the electric chair
+  and the word ''Westinghoused'', the stolen letters, the Electric Wire Panic of 1889, the merger that created General Electric,
+  and the White City of 1893. Told with photographs and engravings of the time.'
+localizations:
+  es:
+    title: 'La guerra de las corrientes: Edison contra Westinghouse y la lucha que iluminó Estados Unidos (1886-1893)'
+    subtitle: 'Corriente continua contra corriente alterna: panfletos, demostraciones públicas, la silla eléctrica y la fusión
+      que terminó la guerra'
+    summary: 'A finales de la década de 1880, la corriente continua de Thomas Edison y la corriente alterna de George Westinghouse
+      lucharon por el futuro de la electricidad. La historia real: el transformador de Great Barrington en 1886, el panfleto
+      «Una advertencia» de Edison, la maraña mortal de cables de Nueva York, la campaña de Harold Brown, el motor de Tesla,
+      la silla eléctrica, las cartas robadas, el pánico de los cables de 1889, la fusión que creó General Electric y la Ciudad
+      Blanca de 1893.'
+    chapters: ['Nueva York, 11 de octubre de 1889', I. Dos tipos de luz, II. El hombre de Pittsburgh, III. Tan seguro como
+        la muerte, IV. Una advertencia, V. Muerte por cable, VI. El señor Brown, VII. La pieza que faltaba, VIII. La silla,
+      IX. «Westinghouseado», 'X. ¡Qué vergüenza, Brown!', XI. El pánico de los cables, XII. La guerra termina en un consejo,
+      XIII. La Ciudad Blanca]
+  pt:
+    title: 'A guerra das correntes: Edison contra Westinghouse e a luta que iluminou os Estados Unidos (1886-1893)'
+    subtitle: 'Corrente contínua contra corrente alternada: panfletos, demonstrações públicas, a cadeira elétrica e a fusão
+      que encerrou a guerra'
+    summary: 'No fim da década de 1880, a corrente contínua de Thomas Edison e a corrente alternada de George Westinghouse
+      disputaram o futuro da eletricidade. A história real: o transformador de Great Barrington em 1886, o panfleto «Um aviso»
+      de Edison, o emaranhado mortal de fios de Nova York, a campanha de Harold Brown, o motor de Tesla, a cadeira elétrica,
+      as cartas roubadas, o pânico dos fios de 1889, a fusão que criou a General Electric e a Cidade Branca de 1893.'
+    chapters: ['Nova York, 11 de outubro de 1889', I. Dois tipos de luz, II. O homem de Pittsburgh, III. Tão certo quanto
+        a morte, IV. Um aviso, V. Morte pelo fio, VI. O senhor Brown, VII. A peça que faltava, VIII. A cadeira, IX. «Westinghouseado»,
+      'X. Que vergonha, Brown!', XI. O pânico dos fios, XII. A guerra acaba numa sala de reuniões, XIII. A Cidade Branca]
+  fr:
+    title: 'La guerre des courants : Edison contre Westinghouse, le combat qui a éclairé l’Amérique (1886-1893)'
+    subtitle: 'Courant continu contre courant alternatif : brochures, démonstrations publiques, la chaise électrique et la
+      fusion qui mit fin à la guerre'
+    summary: 'À la fin des années 1880, le courant continu de Thomas Edison et le courant alternatif de George Westinghouse
+      se disputèrent l''avenir de l''électricité. La vraie histoire : le transformateur de Great Barrington en 1886, la brochure
+      « Un avertissement » d''Edison, l''enchevêtrement mortel des fils de New York, la campagne de Harold Brown, le moteur
+      de Tesla, la chaise électrique, les lettres volées, la panique des fils de 1889, la fusion qui créa General Electric
+      et la Ville blanche de 1893.'
+    chapters: ['New York, 11 octobre 1889', I. Deux sortes de lumière, II. L’homme de Pittsburgh, III. Aussi sûr que la mort,
+      IV. Un avertissement, V. La mort par le fil, VI. Monsieur Brown, VII. La pièce manquante, VIII. La chaise, IX. « Westinghousé
+        », 'X. Honte à vous, Brown !', XI. La panique des fils, XII. La guerre finit dans un conseil d’administration, XIII.
+        La Ville blanche]
+  de:
+    title: 'Der Stromkrieg: Edison gegen Westinghouse und der Kampf, der Amerika erleuchtete (1886-1893)'
+    subtitle: 'Gleichstrom gegen Wechselstrom: Flugschriften, öffentliche Vorführungen, der elektrische Stuhl und die Fusion,
+      die den Krieg beendete'
+    summary: 'Ende der 1880er Jahre kämpften Thomas Edisons Gleichstrom und George Westinghouses Wechselstrom um die Zukunft
+      der Elektrizität. Die wahre Geschichte: der Transformator von Great Barrington 1886, Edisons Flugschrift „Eine Warnung“,
+      das tödliche Drahtgewirr über New York, Harold Browns Kampagne, Teslas Motor, der elektrische Stuhl, die gestohlenen
+      Briefe, die Draht-Panik von 1889, die Fusion zu General Electric und die Weiße Stadt von 1893.'
+    chapters: ['New York, 11. Oktober 1889', I. Zwei Arten von Licht, II. Der Mann aus Pittsburgh, III. So sicher wie der
+        Tod, IV. Eine Warnung, V. Tod durch den Draht, VI. Mr. Brown, VII. Das fehlende Teil, VIII. Der Stuhl, IX. „Westinghoused“,
+      'X. Schämen Sie sich, Brown!', XI. Die Draht-Panik, XII. Der Krieg endet im Sitzungssaal, XIII. Die Weiße Stadt]
