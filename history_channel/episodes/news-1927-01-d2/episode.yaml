@@ -268,7 +268,6 @@ scenes:
     match: With no conviction, there was nothing left
   - file: curid:45178053
   - file: curid:112444652
-  - file: curid:67828069
   - file: curid:166159631
   - file: curid:51392931
   - file: curid:51392048
@@ -413,9 +412,6 @@ scenes:
   - file: curid:15637345
     title: Charlotte, Empress of Mexico, portrait by Disdéri
     match: Charlotte sailed to Europe to beg
-  - file: curid:85346153
-    title: The Empress Charlotte in her carriage in the park at Bouchout, about 1914
-    match: the name of Maximilian never passed
   - file: curid:67546042
   - file: curid:67533240
 - id: smith
@@ -819,7 +815,6 @@ scenes:
   - file: curid:45920481
   - file: curid:98332133
   - file: curid:25579586
-  - file: curid:67524078
 - id: closing
   narration: 'Next time: the twenty first to the thirty first of January 1927. British soldiers sail for Shanghai, France saves the franc, and the Senate votes on
     Mexico. If you enjoyed this look through the old papers, subscribe, and come back in ten days for the next one hundred years ago.'
