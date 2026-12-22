@@ -30,6 +30,11 @@ scenes:
     next became one of the most famous races in history. This is the story of the serum run to Nome.
   candidates: ["Nome Alaska 1925", "dog sled team Alaska 1920s", "Leonhard Seppala dogs", "Balto dog 1925"]
   images:
+    - {file: "curid:113892652"}
+    - {file: "curid:3752342"}
+    - {file: "curid:12446842"}
+    - {file: "curid:77813189"}
+    - {file: "curid:49836784"}
     - {file: "loc:99614955", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02230v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Mid-winter sun, Nome", date: "1916-01", note: "Arctic winter light: why planes could not fly"}   # LoC via Chrome
 - id: strangler
   title: The Strangling Angel
@@ -120,6 +125,8 @@ scenes:
     - {file: "loc:99614624", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01800/01899v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "View of Nome with snow on ground", date: "1916", note: "Nome"}   # LoC via Chrome
     - {file: "loc:99614706", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01900/01981v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Public school, Nome", date: "1912", note: "the children at risk"}   # LoC via Chrome
     # dropped 3.12 (download failed, no large scan): - {file: "loc:99615029", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02200/02282v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Child in fur outfit, Nome", date: "1900s-1910s", note: "children"}   # LoC via Chrome
+    - {file: "curid:12436543"}
+    - {file: "curid:77550443"}
 - id: telegram
   title: A Million Units
   narration: >
@@ -200,6 +207,7 @@ scenes:
     - {file: "loc:2023636017", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s49000/1s49500/1s49520v.jpg", rights: "No known restrictions on publication", title: "Scene at Nulato, Yukon River, Alaska", date: "1899.", note: "v.jpg checked"}   # LoC via Chrome
     - file: "curid:42092215"
     - {file: "loc:99614321", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01596v.jpg", rights: "No known restrictions on publication", title: "Eskimo dog team", date: "[between ca. 1900 and ca. 1930]", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "curid:96253314"}
 - id: seppala
   title: Seppala and Togo
   narration: >
@@ -230,6 +238,11 @@ scenes:
   images:
     - {file: "loc:91732318", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c03000/3c03500/3c03517v.jpg", rights: "published before 1929 - public domain", title: "Dog sleds of the Stefansson-Anderson Canadian-Arctic expedition.  Built in Nome, Alaska, 1913", date: "c1913.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:99614301", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01576v.jpg", rights: "No known restrictions on publication", title: "Dog sled team barking", date: "1920.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "curid:79948231"}
+    - {file: "curid:79948238"}
+    - {file: "curid:79948241"}
+    - {file: "curid:71789870"}
+    - {file: "curid:77791052"}
 - id: kaasen
   title: Balto
   narration: >
@@ -243,6 +256,12 @@ scenes:
   images:
     - {file: "loc:99614287", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01562v.jpg", rights: "No known restrictions on publication", title: "McDeuitts road house", date: "1916.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:99614402", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01600/01677v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Front Street covered with snow, Nome", date: "1900s-1910s", note: "Nome winter street"}   # LoC via Chrome
+    - {file: "curid:77791038"}
+    - {file: "curid:77727250"}
+    - {file: "curid:77673168"}
+    - {file: "curid:77791081"}
+    - {file: "curid:77791092"}
+    - {file: "curid:77675652"}
 - id: saved
   title: The Town Was Saved
   narration: >
@@ -255,6 +274,10 @@ scenes:
   images:
     - {file: "loc:99615051", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/02300/02303v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Three Eskimo children seated side by side", date: "1900s-1910s", note: "Native children - most diphtheria victims in 1925 were Alaska Native children"}   # LoC via Chrome
     - {file: "web:nlm:101447047", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447047-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447047-img", rights: "NLM believes this item to be in the public domain", title: "[Turn-of-the-century packaging for antitetanic serum]"}   # LoC via Chrome
+    - {file: "curid:45978598"}
+    - {file: "curid:46000927"}
+    - {file: "curid:77778545"}
+    - {file: "curid:49837008"}
 - id: fame
   title: The Most Famous Dog in America
   narration: >
@@ -270,6 +293,8 @@ scenes:
     - file: "curid:3599555"
     - file: "curid:59197901"
     - file: "curid:11673902"
+    - {file: "curid:113898299"}
+    - {file: "curid:151765891"}
 - id: togo
   title: The Forgotten Hero
   narration: >
@@ -283,6 +308,9 @@ scenes:
     - {file: "loc:98519202", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c22000/3c22000/3c22067v.jpg", rights: "published before 1929 - public domain", title: "[Deck of Capt. Amundsen's ship \"GJA,\" Nome, Sep. 1st, 1906]", date: "c1906.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:99614298", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsc/01500/01573v.jpg", rights: "No known restrictions on publication", title: "Puppies which will some day pull dog sleds", date: "[between ca. 1900 and 1923]", note: "v.jpg checked"}   # LoC via Chrome
     # dropped 3.12 (download failed, no large scan): - {file: "loc:98515890", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21500/3c21517v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Roald Amundsen arriving in Nome", date: "c1926", note: "Nome 1926 - the Norwegian connection (Seppala was Norwegian)"}   # LoC via Chrome
+    - {file: "curid:77792834"}
+    - {file: "curid:96268259"}
+    - {file: "curid:79948244"}
 - id: vaccine
   title: The End of the Strangler
   narration: >
@@ -296,6 +324,12 @@ scenes:
   images:
     - {file: "web:nlm:101444154", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101444154-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101444154-img", rights: "NLM believes this item to be in the public domain", title: "Prevent Diphtheria: Give Toxoid To Your Child (Baltimore City Health Dept. poster)"}   # LoC via Chrome
     - {file: "web:nlm:101443658", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101443658-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101443658-img", rights: "NLM believes this item to be in the public domain", title: "[School Immunization]", date: "[Georgia: Department of Public"}   # LoC via Chrome
+    - {file: "curid:162577967"}
+    - {file: "curid:35860756"}
+    - {file: "curid:1638145"}
+    - {file: "curid:36206216"}
+    - {file: "curid:39933207"}
+    - {file: "curid:2939606"}
 - id: today
   title: The Trail Today
   narration: >
