@@ -1,0 +1,42 @@
+episode: semmelweis-1847
+source: Wien Museum Online Sammlung (sammlung.wienmuseum.at) — files in inbox/other
+collected: 2026-12-22
+license: "CC0 (checked on object pages for 111148, 525188, 481316, 22298; 662 and 3835 = same collection, verify on page)"
+items:
+  - gap: clinics / chlorine
+    file: inbox/other/wienmuseum-c1835-vasquez-alservorstadt-plan-with-akh-vignette-111148.jpg
+    size: 3500x2660
+    source_url: "https://sammlung.wienmuseum.at/objekt/111148/"
+    caption: "Carl Graf Vasquez, plan of the Alservorstadt police district with 14 vignettes, c.1835 — vignette no.6 = K.K. Allgemeines Krankenhaus, Alser Hauptstrasse 195"
+    note: "crop the AKH vignette (bottom row) + use the map"
+  - gap: asylum
+    file: inbox/other/wienmuseum-1823-bruennlfeld-asylum-project-birdseye-525188.jpg
+    size: 3500x2644
+    source_url: "https://sammlung.wienmuseum.at/objekt/525188/"
+    caption: "Cajetan Schiefer, project for the lunatic asylum on the Brünnlfeld, bird's-eye view, 1823"
+    note: "PROJECT drawing 1823, not the building as opened in 1853 — say 'planned' in narration or skip"
+  - gap: asylum
+    file: inbox/other/wienmuseum-c1855-dr-riedel-asylum-director-prinzhofer-481316.jpg
+    size: 3500x4642
+    source_url: "https://sammlung.wienmuseum.at/objekt/481316/"
+    caption: "'Medicinalrath Dr. Riedel', lithograph by August Prinzhofer, c.1855 (Josef Riedel, director of the Lower Austrian asylum from 1853)"
+  - gap: cold-open / vindication
+    file: inbox/other/wienmuseum-pre1866-semmelweis-albumen-photo-22298.jpg
+    size: 3500x2333
+    source_url: "https://sammlung.wienmuseum.at/objekt/22298/"
+    caption: "Ignaz Philipp Semmelweis, albumen photograph, before 1866"
+  - gap: rejection (1848)
+    file: inbox/other/wienmuseum-1848-academic-legion-medical-corps-card-662.jpg
+    size: 3500x2252
+    source_url: "https://sammlung.wienmuseum.at/objekt/662/"
+    caption: "Enrolment card, National Guard, Academic Legion, Medical Corps, 1848"
+    note: "Semmelweis's 1848 sympathies — use carefully per factcheck"
+  - gap: rejection (1848)
+    file: inbox/other/wienmuseum-1848-10-academic-student-legion-3835.jpg
+    size: 3500x4924
+    source_url: "https://sammlung.wienmuseum.at/objekt/3835/"
+    caption: "'Die Wiener Akademische Studenten Legion im October 1848'"
+more_candidates_not_downloaded:
+  - "Barricades 26 May 1848: objekt/505 (Heidenschuss), objekt/2581 (Lugeck)"
+  - "Semmelweis monument postcard: objekt/1040674 (after 1906, check date)"
+not_found: "Johann Klein portrait, Totenkammer/pathology institute views — not in Wien Museum search; next ÖNB"

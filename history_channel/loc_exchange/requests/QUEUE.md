@@ -1377,3 +1377,4 @@ Commons сервер смотрит сам — не дублируем рабо�
   - Tilton «Sketch of the Great Fires in Wisconsin» (Green Bay, 1871) — титул 1984×3136; иллюстраций в начале книги нет, текст пригодится для factcheck.
 - Проверьте гравюры на упавшие фигуры перед использованием. ILN и Leslie's 1871 на HathiTrust в full view нет.
 - Дальше Chrome: Chronicling America (LOC, если пустит) / Gallica L'Illustration 1871, затем semmelweis (Wien Museum, ÖNB).
+- Chrome 22.12: `picks/chrome-2026-12-22/semmelweis-1847-1-wienmuseum.yaml` + 6 файлов Wien Museum (CC0, 3500px): план Альзерфорштадта ок.1835 с виньеткой AKH (clinics), проект лечебницы на Брюннльфельде 1823 (asylum — это проект, не постройка 1853!), литография д-ра Ридля ок.1855 (директор лечебницы), фото Земмельвейса до 1866 (альбумин), карточка медицинского корпуса Академического легиона 1848 и Студенческий легион окт. 1848 (rejection/1848). Кляйна и Totenkammer в Wien Museum нет — дальше ÖNB.
