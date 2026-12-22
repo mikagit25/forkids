@@ -56,10 +56,9 @@ hashtags:
 - '#100YearsAgo'
 - '#history'
 - '#archives'
-summary: 'What were the newspapers saying between the 21st and the 31st of January 1927? Prohibition agents caught running their own club for smugglers,
-  the Coldstream Guards marching off to Shanghai, the Baylor basketball bus hit by the Sunshine Special at Round Rock, a 102-mile-an-hour gale in Glasgow,
-  the end of Allied arms control in Germany and the saving of the franc, the fall of Ban Johnson, and the fight over the Boulder Dam - with the original
-  magazine pages.
+summary: 'What were the newspapers saying between the 21st and the 31st of January 1927? Prohibition agents caught running their own club for smugglers, the Coldstream
+  Guards marching off to Shanghai, the Baylor basketball bus hit by the Sunshine Special at Round Rock, a 102-mile-an-hour gale in Glasgow, the end of Allied arms
+  control in Germany and the saving of the franc, the fall of Ban Johnson, and the fight over the Boulder Dam - with the original magazine pages.
 
   '
 references:
@@ -68,11 +67,11 @@ references:
 scenes:
 - id: cold-open
   montage: true
-  narration: January 1927. In Washington, the Treasury admits that the men hired to enforce Prohibition have been running a club of their own in New York,
-    to make friends with smugglers. In London, wives and sweethearts carry the soldiers' rifles across Westminster Bridge, as the Guards march off to China.
-    In Texas, a fast train called the Sunshine Special meets a bus full of college basketball players. A gale of a hundred miles an hour tears the chimneys
-    off Glasgow. And the last Allied officers who had been counting Germany's guns since the war pack up and leave. This is what the papers told their readers
-    between the twenty first and the thirty first of January 1927, one hundred years ago.
+  narration: January 1927. In Washington, the Treasury admits that the men hired to enforce Prohibition have been running a club of their own in New York, to make
+    friends with smugglers. In London, wives and sweethearts carry the soldiers' rifles across Westminster Bridge, as the Guards march off to China. In Texas, a fast
+    train called the Sunshine Special meets a bus full of college basketball players. A gale of a hundred miles an hour tears the chimneys off Glasgow. And the last
+    Allied officers who had been counting Germany's guns since the war pack up and leave. This is what the papers told their readers between the twenty first and
+    the thirty first of January 1927, one hundred years ago.
   images:
   - file: web:ia:literary-digest_1927-02-12_92_7-7c
     image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n7.jpg
@@ -91,8 +90,7 @@ scenes:
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n0/mode/1up
     rights: Public domain in the US (published 1927)
     credit: The Illustrated London News, via Internet Archive
-    title: The 2nd Battalion Coldstream Guards leaving London for Shanghai, crossing Westminster Bridge, cover of The Illustrated London News, 5 February
-      1927
+    title: The 2nd Battalion Coldstream Guards leaving London for Shanghai, crossing Westminster Bridge, cover of The Illustrated London News, 5 February 1927
     date: '1927-02-05'
     crop: &id002
     - 0.135
@@ -128,8 +126,7 @@ scenes:
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
     rights: Public domain in the US (published 1927)
     credit: The Illustrated London News, via Internet Archive
-    title: Nurses of Queen Alexandra's Imperial Military Nursing Service embarking in the Assaye at Southampton, The Illustrated London News, 5 February
-      1927
+    title: Nurses of Queen Alexandra's Imperial Military Nursing Service embarking in the Assaye at Southampton, The Illustrated London News, 5 February 1927
     date: '1927-02-05'
     crop: &id003
     - 0.065
@@ -150,19 +147,18 @@ scenes:
     - 0.625
 - id: undercover
   chapter: I. Uncle Sam, Bartender
-  narration: 'At the end of January, the Treasury had to answer a question from the Senate: what exactly were its undercover Prohibition agents doing? The
-    report came from General Lincoln Andrews, the assistant secretary in charge of Prohibition, and David Blair, the Commissioner of Internal Revenue, and
-    it read, the papers felt, like a confession. Government agents had run liquor between Canada and New York, buying and selling beer, whisky and wine,
-    to get evidence against the men at the top. In Norfolk, Virginia, other agents had operated a pool room and a still. A man known as Lone Wolf Asher
-    had posed as a liquor dealer in Peoria, Illinois. And in New York City, federal officers had run a bridge whist club, in the words of the report, to
-    establish intimate relations with smugglers. In other words, said the New York World, these government agents broke the law right and left, by rum running,
-    by rum selling, by liquor distilling. They played the part of spies and agents provocateurs. Would the Department of Justice commit theft, arson and
-    murder, asked the Newark News, in order to convict other criminals? The Charleston Mail pointed out that the Eighteenth Amendment forbids the manufacture,
-    sale and transportation of liquor, and that the agents had done all three. In the Newark News, the cartoonist Pease drew something new in barkeepers.
-    On the twenty seventh of January, the Secretary of the Treasury, Andrew Mellon, announced that there would be no more authorised law breaking by enforcement
-    agents, and said the whist club had been run without the knowledge of his senior officials. Andrews and Blair did not give in. Undercover men, they
-    wrote to the Senate on the twenty ninth, were as necessary as spies in war. Members of Congress let it be known that the money for them would not be
-    granted that session. The first necessity of the government, wrote the Washington Post, is to keep its own hands clean.'
+  narration: 'At the end of January, the Treasury had to answer a question from the Senate: what exactly were its undercover Prohibition agents doing? The report
+    came from General Lincoln Andrews, the assistant secretary in charge of Prohibition, and David Blair, the Commissioner of Internal Revenue, and it read, the papers
+    felt, like a confession. Government agents had run liquor between Canada and New York, buying and selling beer, whisky and wine, to get evidence against the men
+    at the top. In Norfolk, Virginia, other agents had operated a pool room and a still. A man known as Lone Wolf Asher had posed as a liquor dealer in Peoria, Illinois.
+    And in New York City, federal officers had run a bridge whist club, in the words of the report, to establish intimate relations with smugglers. In other words,
+    said the New York World, these government agents broke the law right and left, by rum running, by rum selling, by liquor distilling. They played the part of spies
+    and agents provocateurs. Would the Department of Justice commit theft, arson and murder, asked the Newark News, in order to convict other criminals? The Charleston
+    Mail pointed out that the Eighteenth Amendment forbids the manufacture, sale and transportation of liquor, and that the agents had done all three. In the Newark
+    News, the cartoonist Pease drew something new in barkeepers. On the twenty seventh of January, the Secretary of the Treasury, Andrew Mellon, announced that there
+    would be no more authorised law breaking by enforcement agents, and said the whist club had been run without the knowledge of his senior officials. Andrews and
+    Blair did not give in. Undercover men, they wrote to the Senate on the twenty ninth, were as necessary as spies in war. Members of Congress let it be known that
+    the money for them would not be granted that session. The first necessity of the government, wrote the Washington Post, is to keep its own hands clean.'
   images:
   - file: web:ia:literary-digest_1927-02-12_92_7-7h
     image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n7.jpg
@@ -237,31 +233,37 @@ scenes:
   - file: curid:67519054
     title: A. W. Mellon and Ogden Mills, 4 February 1927 (Library of Congress)
     match: Members of Congress let it be known
+  - file: curid:190945633
+  - file: curid:160413389
+  - file: curid:133580983
+  - file: curid:146482403
+  - file: curid:146614041
+  - file: curid:146576016
+  - file: curid:204204486
+  - file: curid:67800030
 - id: shanghai
   chapter: II. The Guards Go to China
-  narration: On the twenty ninth of January, the Second Battalion of the Coldstream Guards marched out of Wellington Barracks in London. They were, the
-    Illustrated London News wrote, the first Guards battalion in history ever ordered to the Far East, bound for Shanghai as part of the Shanghai Defence
-    Force. A great crowd went with them. The men were marching easy, and wives and sweethearts stepped into the ranks and walked beside them, carrying their
-    kit bags and their rifles, past the Houses of Parliament and over Westminster Bridge, while the band of the Scots Guards played Tipperary. At Waterloo
-    station, Colonel John Campbell, known as the Tally Ho V C, saw them off on the train for Southampton and the liner Kinfauns Castle. The day before,
-    the Green Howards had sailed in the Assaye, with fifteen army nursing sisters. From the Royal Albert Docks in London went Scottish riflemen behind their
-    pipers, howitzers, and the armoured cars of the Royal Tank Corps. At Shanghai, the first reinforcements were already ashore. On the twenty seventh,
-    Punjabi soldiers of the Indian Army began to land from Hong Kong, and were quartered in the grandstand of the racecourse. British refugees from Hankow
-    were landing too. The Chinese protested. The Nationalist general Chiang Kai-shek proposed that the British keep their troops off the shore, that the
-    northern armies leave the city, and that his own forces help the foreigners run it in peace. In Peking, the northern government's Foreign Minister,
-    Wellington Koo, called the landings contrary to the spirit of the League of Nations. And at the same time London changed its tone. On the twenty ninth
-    the Foreign Secretary, Sir Austen Chamberlain, offered to give up the British concessions in China, to give up the right of British subjects to be tried
-    only in British courts, and to let them pay Chinese taxes. In Washington, Secretary Kellogg said the United States wished to deal with China in the
-    most liberal spirit. The Westminster Gazette noted, a little sadly, that Britain had lost its old Far Eastern ally, Japan, and gained in return only
-    the passive benevolence of the United States.
+  narration: On the twenty ninth of January, the Second Battalion of the Coldstream Guards marched out of Wellington Barracks in London. They were, the Illustrated
+    London News wrote, the first Guards battalion in history ever ordered to the Far East, bound for Shanghai as part of the Shanghai Defence Force. A great crowd
+    went with them. The men were marching easy, and wives and sweethearts stepped into the ranks and walked beside them, carrying their kit bags and their rifles,
+    past the Houses of Parliament and over Westminster Bridge, while the band of the Scots Guards played Tipperary. At Waterloo station, Colonel John Campbell, known
+    as the Tally Ho V C, saw them off on the train for Southampton and the liner Kinfauns Castle. The day before, the Green Howards had sailed in the Assaye, with
+    fifteen army nursing sisters. From the Royal Albert Docks in London went Scottish riflemen behind their pipers, howitzers, and the armoured cars of the Royal
+    Tank Corps. At Shanghai, the first reinforcements were already ashore. On the twenty seventh, Punjabi soldiers of the Indian Army began to land from Hong Kong,
+    and were quartered in the grandstand of the racecourse. British refugees from Hankow were landing too. The Chinese protested. The Nationalist general Chiang Kai-shek
+    proposed that the British keep their troops off the shore, that the northern armies leave the city, and that his own forces help the foreigners run it in peace.
+    In Peking, the northern government's Foreign Minister, Wellington Koo, called the landings contrary to the spirit of the League of Nations. And at the same time
+    London changed its tone. On the twenty ninth the Foreign Secretary, Sir Austen Chamberlain, offered to give up the British concessions in China, to give up the
+    right of British subjects to be tried only in British courts, and to let them pay Chinese taxes. In Washington, Secretary Kellogg said the United States wished
+    to deal with China in the most liberal spirit. The Westminster Gazette noted, a little sadly, that Britain had lost its old Far Eastern ally, Japan, and gained
+    in return only the passive benevolence of the United States.
   images:
   - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-0
     image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n0.jpg
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n0/mode/1up
     rights: Public domain in the US (published 1927)
     credit: The Illustrated London News, via Internet Archive
-    title: The 2nd Battalion Coldstream Guards leaving London for Shanghai, crossing Westminster Bridge, cover of The Illustrated London News, 5 February
-      1927
+    title: The 2nd Battalion Coldstream Guards leaving London for Shanghai, crossing Westminster Bridge, cover of The Illustrated London News, 5 February 1927
     date: '1927-02-05'
     crop: *id002
     match: marched out of Wellington Barracks
@@ -296,8 +298,7 @@ scenes:
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
     rights: Public domain in the US (published 1927)
     credit: The Illustrated London News, via Internet Archive
-    title: The 2nd Battalion Coldstream Guards embarking with their colours in the Kinfauns Castle at Southampton, The Illustrated London News, 5 February
-      1927
+    title: The 2nd Battalion Coldstream Guards embarking with their colours in the Kinfauns Castle at Southampton, The Illustrated London News, 5 February 1927
     date: '1927-02-05'
     crop:
     - 0.415
@@ -323,8 +324,7 @@ scenes:
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
     rights: Public domain in the US (published 1927)
     credit: The Illustrated London News, via Internet Archive
-    title: Nurses of Queen Alexandra's Imperial Military Nursing Service embarking in the Assaye at Southampton, The Illustrated London News, 5 February
-      1927
+    title: Nurses of Queen Alexandra's Imperial Military Nursing Service embarking in the Assaye at Southampton, The Illustrated London News, 5 February 1927
     date: '1927-02-05'
     crop: *id003
     match: fifteen army nursing sisters
@@ -333,8 +333,7 @@ scenes:
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n2/mode/1up
     rights: Public domain in the US (published 1927)
     credit: The Illustrated London News, via Internet Archive
-    title: The 1st Cameronians, headed by their pipers, marching to the Royal Albert Docks to embark for Shanghai, The Illustrated London News, 5 February
-      1927
+    title: The 1st Cameronians, headed by their pipers, marching to the Royal Albert Docks to embark for Shanghai, The Illustrated London News, 5 February 1927
     date: '1927-02-05'
     crop:
     - 0.065
@@ -373,8 +372,8 @@ scenes:
     page_url: https://archive.org/details/sim_illustrated-london-news_1927-02-05_170_4580/page/n23/mode/1up
     rights: Public domain in the US (published 1927)
     credit: The Illustrated London News, via Internet Archive
-    title: The racecourse at Shanghai, where the 650 Punjabis who arrived from Hong Kong are quartered in the grandstand, The Illustrated London News, 5
-      February 1927
+    title: The racecourse at Shanghai, where the 650 Punjabis who arrived from Hong Kong are quartered in the grandstand, The Illustrated London News, 5 February
+      1927
     date: '1927-02-05'
     crop:
     - 0.085
@@ -421,17 +420,28 @@ scenes:
     - 0.77
     - 0.5
     match: And at the same time London changed its tone
+  - file: curid:161937036
+  - file: curid:154844323
+  - file: curid:154844270
+  - file: curid:154844279
+  - file: curid:154844320
+  - file: curid:154844287
+  - file: curid:146416507
+  - file: curid:161251017
+  - file: curid:52001432
+  - file: curid:160227384
+  - file: curid:67787585
+  - file: curid:161036877
 - id: baylor
   chapter: III. The Sunshine Special
-  narration: On Saturday the twenty second of January, a bus was carrying the basketball team of Baylor University, in Waco, Texas, to a game against the
-    University of Texas in Austin. It was a grey, drizzly day. On the south side of the little town of Round Rock, the road crossed the tracks of the International
-    Great Northern railroad. No one on the bus heard the whistle or the bell. Coming down the line at nearly sixty miles an hour was the Sunshine Special,
-    a fast passenger train. The driver, a nineteen year old student, saw it at the last moment and swerved, and the engine tore away the roof and the right
-    side of the bus. Ten of the twenty two people on board were killed, all of them Baylor students, and many of the others were injured. The Literary Digest
-    gave the news a single line among the events of the week. Baylor cancelled the rest of its season. Out of the grief came changes. Buses were later required
-    to come to a full stop at railroad crossings and open their doors to listen for a train. Round Rock got the first railroad overpass in Texas, finished
-    in 1935 and called the Immortal Ten Bridge. And every year since 1927, at Baylor, new students hear the names of the ten read aloud, the story of the
-    Immortal Ten.
+  narration: On Saturday the twenty second of January, a bus was carrying the basketball team of Baylor University, in Waco, Texas, to a game against the University
+    of Texas in Austin. It was a grey, drizzly day. On the south side of the little town of Round Rock, the road crossed the tracks of the International Great Northern
+    railroad. No one on the bus heard the whistle or the bell. Coming down the line at nearly sixty miles an hour was the Sunshine Special, a fast passenger train.
+    The driver, a nineteen year old student, saw it at the last moment and swerved, and the engine tore away the roof and the right side of the bus. Ten of the twenty
+    two people on board were killed, all of them Baylor students, and many of the others were injured. The Literary Digest gave the news a single line among the events
+    of the week. Baylor cancelled the rest of its season. Out of the grief came changes. Buses were later required to come to a full stop at railroad crossings and
+    open their doors to listen for a train. Round Rock got the first railroad overpass in Texas, finished in 1935 and called the Immortal Ten Bridge. And every year
+    since 1927, at Baylor, new students hear the names of the ten read aloud, the story of the Immortal Ten.
   images:
   - newspaper: https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_fontaine_ver01:data:sn87055779:00517016652:1927012301:0610/full/pct:100/0/default.jpg
     date: '1927-01-23'
@@ -493,17 +503,16 @@ scenes:
     match: The Literary Digest gave the news a single line
 - id: gale
   chapter: IV. A Hundred and Two Miles an Hour
-  narration: 'On Friday the twenty eighth of January, a gale swept over the British Isles, one of the worst, the Illustrated London News said, that the
-    country had known for many years. It went on through the weekend. The wind averaged about sixty miles an hour, but at Renfrew, near Glasgow, the instruments
-    recorded a hundred and two, a record for an inland station. Chimney stacks came down through roofs all over the country. In Dundee, four tons of brickwork
-    from the chimney of the South Dudhope works fell through a roof, killing a girl and injuring many others. In Londonderry, a chimney crashed through
-    the roof of a professor''s house at Magee College, and no one was hurt. In Glasgow, a tram was blown right over at the Moss Park terminus. Luckily it
-    was empty. But Glasgow suffered most: nine dead and more than a hundred injured. The worst was a four storey tenement at 26 Marlow Street, Kinning Park,
-    where a chimney stack fell from the roof to the basement and buried the people inside; five were killed and ten hurt. In Wilson Street another chimney
-    crashed through a building full of business offices, and one man was killed. In a single day the St Andrew''s Ambulance Association in Glasgow answered
-    ninety two calls for help. In the village of Elburton, near Plymouth, houses lost their roofs, and in one bedroom a huge mass of brickwork landed on
-    the end of a bed. Mrs Full, who was in it, escaped. The Literary Digest, counting from across the Atlantic, put the toll at twenty dead and three hundred
-    injured.'
+  narration: 'On Friday the twenty eighth of January, a gale swept over the British Isles, one of the worst, the Illustrated London News said, that the country had
+    known for many years. It went on through the weekend. The wind averaged about sixty miles an hour, but at Renfrew, near Glasgow, the instruments recorded a hundred
+    and two, a record for an inland station. Chimney stacks came down through roofs all over the country. In Dundee, four tons of brickwork from the chimney of the
+    South Dudhope works fell through a roof, killing a girl and injuring many others. In Londonderry, a chimney crashed through the roof of a professor''s house at
+    Magee College, and no one was hurt. In Glasgow, a tram was blown right over at the Moss Park terminus. Luckily it was empty. But Glasgow suffered most: nine dead
+    and more than a hundred injured. The worst was a four storey tenement at 26 Marlow Street, Kinning Park, where a chimney stack fell from the roof to the basement
+    and buried the people inside; five were killed and ten hurt. In Wilson Street another chimney crashed through a building full of business offices, and one man
+    was killed. In a single day the St Andrew''s Ambulance Association in Glasgow answered ninety two calls for help. In the village of Elburton, near Plymouth, houses
+    lost their roofs, and in one bedroom a huge mass of brickwork landed on the end of a bed. Mrs Full, who was in it, escaped. The Literary Digest, counting from
+    across the Atlantic, put the toll at twenty dead and three hundred injured.'
   images:
   - file: web:ia:sim_illustrated-london-news_1927-02-05_170_4580-4h
     image: https://archive.org/download/sim_illustrated-london-news_1927-02-05_170_4580/page/n4.jpg
@@ -620,19 +629,19 @@ scenes:
     match: a huge mass of brickwork landed
 - id: europe
   chapter: V. The Watch on Germany Ends
-  narration: 'On the thirty first of January, the papers reported, the Inter-Allied Commission of Military Control left Berlin, unwept, unhonoured and unsung.
-    For seven years, as the Boston Herald described it, a body of a hundred and fifty officers from the armies of Germany''s former enemies had travelled
-    from place to place, examining her forces, her munitions works and her fortresses, to make sure she kept the disarmament terms of the Treaty of Versailles.
-    They had made thirty three thousand inspection trips, and ordered the destruction of fifty four thousand guns, a hundred thousand machine guns, fourteen
-    thousand aeroplanes and five hundred and eighty eight million rounds of small arms ammunition. From now on the League of Nations would keep watch instead,
-    and Germany would not be troubled unless a member of the League complained. The Brooklyn Eagle called it another step toward peace, and the cartoonist
-    Knott drew Allied Military Control as a soldier striding away across the Rhine. Not everyone was so sure. Germany today is an armed state, a Berlin
-    correspondent of the New York Sun wrote, possessing the means to acquire within a brief period practically everything for making war except battleships.
-    The New York Times listed what was still in dispute: a security police a hundred and fifty thousand strong, military training under the guise of athletics,
-    hidden stores of arms, and German factories in Russia said to be making poison gas. In Paris, meanwhile, the news was about money. The franc had collapsed
-    the summer before. On the twenty fifth of January the French government announced that it would hold it where it now stood, about twenty five to the
-    dollar and a hundred and twenty three to the pound. Premier Raymond Poincare sent eight million two hundred thousand dollars in gold to New York, to
-    the account of the Bank of France, and said the government would buy and sell francs at that rate until further notice.'
+  narration: 'On the thirty first of January, the papers reported, the Inter-Allied Commission of Military Control left Berlin, unwept, unhonoured and unsung. For
+    seven years, as the Boston Herald described it, a body of a hundred and fifty officers from the armies of Germany''s former enemies had travelled from place to
+    place, examining her forces, her munitions works and her fortresses, to make sure she kept the disarmament terms of the Treaty of Versailles. They had made thirty
+    three thousand inspection trips, and ordered the destruction of fifty four thousand guns, a hundred thousand machine guns, fourteen thousand aeroplanes and five
+    hundred and eighty eight million rounds of small arms ammunition. From now on the League of Nations would keep watch instead, and Germany would not be troubled
+    unless a member of the League complained. The Brooklyn Eagle called it another step toward peace, and the cartoonist Knott drew Allied Military Control as a soldier
+    striding away across the Rhine. Not everyone was so sure. Germany today is an armed state, a Berlin correspondent of the New York Sun wrote, possessing the means
+    to acquire within a brief period practically everything for making war except battleships. The New York Times listed what was still in dispute: a security police
+    a hundred and fifty thousand strong, military training under the guise of athletics, hidden stores of arms, and German factories in Russia said to be making poison
+    gas. In Paris, meanwhile, the news was about money. The franc had collapsed the summer before. On the twenty fifth of January the French government announced
+    that it would hold it where it now stood, about twenty five to the dollar and a hundred and twenty three to the pound. Premier Raymond Poincare sent eight million
+    two hundred thousand dollars in gold to New York, to the account of the Bank of France, and said the government would buy and sell francs at that rate until further
+    notice.'
   images:
   - file: web:ia:literary-digest_1927-02-12_92_7-6h
     image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n6.jpg
@@ -694,18 +703,19 @@ scenes:
   - file: curid:161475322
     title: Poincaré leaving a cabinet meeting at the Elysée (Agence Meurisse, BnF Gallica)
     match: until further notice
+  - file: curid:36707006
+  - file: curid:191513966
 - id: baseball
   chapter: VI. The Man Who Built a League
-  narration: The baseball scandal of the winter ended, as Time put it, with a head bigger than Ty Cobb's or Tris Speaker's being chopped off. Byron Bancroft
-    Johnson, Ban Johnson to everyone, had founded the American League in 1900 and run it ever since. He had never accepted the authority of Judge Kenesaw
-    Mountain Landis, the commissioner brought in after the Black Sox scandal of 1919, and had challenged him twice before. This time he accused Landis of
-    wilfully and improperly making public the evidence against Cobb and Speaker, which the American League had handled quietly, by letting the two men go
-    at the end of the season. On the twenty third of January the eight American League club owners met in Chicago, at Landis's request, and relieved Johnson
-    of his duties. They also disowned every criticism of Landis in the press that had come from Johnson. His health, Time reported, was pitiable. Four days
-    later, on the twenty seventh, Landis cleared Cobb and Speaker of fixing a game in 1919. As the head of a great business enterprise, wrote the New York
-    Herald Tribune, Judge Landis took the only step that could save professional baseball from financial disaster. Then the clubs began to bid. Speaker
-    signed with the Washington Senators. Cobb went to Connie Mack's Philadelphia Athletics. Ban Johnson was sent on leave, and at the end of the season
-    he resigned.
+  narration: The baseball scandal of the winter ended, as Time put it, with a head bigger than Ty Cobb's or Tris Speaker's being chopped off. Byron Bancroft Johnson,
+    Ban Johnson to everyone, had founded the American League in 1900 and run it ever since. He had never accepted the authority of Judge Kenesaw Mountain Landis,
+    the commissioner brought in after the Black Sox scandal of 1919, and had challenged him twice before. This time he accused Landis of wilfully and improperly making
+    public the evidence against Cobb and Speaker, which the American League had handled quietly, by letting the two men go at the end of the season. On the twenty
+    third of January the eight American League club owners met in Chicago, at Landis's request, and relieved Johnson of his duties. They also disowned every criticism
+    of Landis in the press that had come from Johnson. His health, Time reported, was pitiable. Four days later, on the twenty seventh, Landis cleared Cobb and Speaker
+    of fixing a game in 1919. As the head of a great business enterprise, wrote the New York Herald Tribune, Judge Landis took the only step that could save professional
+    baseball from financial disaster. Then the clubs began to bid. Speaker signed with the Washington Senators. Cobb went to Connie Mack's Philadelphia Athletics.
+    Ban Johnson was sent on leave, and at the end of the season he resigned.
   candidates:
   - Ban Johnson baseball
   - Kenesaw Mountain Landis 1920s
@@ -810,20 +820,31 @@ scenes:
     - 0.98
     - 0.2
     match: As the head of a great business enterprise
+  - file: curid:67527929
+  - file: curid:67527838
+  - file: curid:149080337
+  - file: curid:6473069
+  - file: curid:91222041
+  - file: curid:67452786
+  - file: curid:67764636
+  - file: curid:15355365
+  - file: curid:67674860
 - id: boulder
   chapter: VII. The Biggest Dam in the World
-  narration: 'In Washington, the argument of the winter was about a river. The Swing-Johnson bill, sponsored by members from California, proposed to dam
-    the Colorado River at Boulder Canyon, on the line between Arizona and Nevada, below the Grand Canyon. The dam would be five hundred and fifty feet high,
-    the highest in the world, with a lake big enough to cover twenty six million acres a foot deep, and a power plant three times as big as the government''s
-    works at Muscle Shoals. A new All American canal would water the Imperial Valley. The Buffalo Courier Express put the whole cost at a hundred and twenty
-    five million dollars. Herbert Hoover, the Secretary of Commerce, insisted it was needed: to stop the floods in southern California and Arizona, to give
-    water to Los Angeles, and to settle the water rights on the Mexican border. We want the Boulder Dam built, said the San Francisco Chronicle. But seven
-    states shared the river, and Arizona and Utah suspected California of taking the lion''s share. The bankers objected that it would put the government
-    into the electric power business, and the New York Sun pointed out that the canyon was three hundred miles from the nearest market for its power. Surely,
-    the Buffalo paper concluded, Congress has too many pressing matters on its mind for so mammoth a proposition. It took two more years. Congress authorised
-    the dam in December 1928. It was built between 1931 and 1936, a little downstream in Black Canyon, and given the name of the Secretary of Commerce who
-    had pushed for it: Hoover Dam.'
+  narration: 'In Washington, the argument of the winter was about a river. The Swing-Johnson bill, sponsored by members from California, proposed to dam the Colorado
+    River at Boulder Canyon, on the line between Arizona and Nevada, below the Grand Canyon. The dam would be five hundred and fifty feet high, the highest in the
+    world, with a lake big enough to cover twenty six million acres a foot deep, and a power plant three times as big as the government''s works at Muscle Shoals.
+    A new All American canal would water the Imperial Valley. The Buffalo Courier Express put the whole cost at a hundred and twenty five million dollars. Herbert
+    Hoover, the Secretary of Commerce, insisted it was needed: to stop the floods in southern California and Arizona, to give water to Los Angeles, and to settle
+    the water rights on the Mexican border. We want the Boulder Dam built, said the San Francisco Chronicle. But seven states shared the river, and Arizona and Utah
+    suspected California of taking the lion''s share. The bankers objected that it would put the government into the electric power business, and the New York Sun
+    pointed out that the canyon was three hundred miles from the nearest market for its power. Surely, the Buffalo paper concluded, Congress has too many pressing
+    matters on its mind for so mammoth a proposition. It took two more years. Congress authorised the dam in December 1928. It was built between 1931 and 1936, a
+    little downstream in Black Canyon, and given the name of the Secretary of Commerce who had pushed for it: Hoover Dam.'
   images:
+  - file: curid:19893157
+  - file: curid:124807722
+  - file: curid:28186660
   - file: web:ia:literary-digest_1927-02-12_92_7-5h
     image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n5.jpg
     page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n5/mode/1up
@@ -846,6 +867,10 @@ scenes:
     date: '1927-02-12'
     crop: *id006
     match: to dam the Colorado River at Boulder Canyon
+  - file: curid:191835323
+  - file: curid:67803245
+  - file: curid:67925009
+  - file: curid:96870329
   - file: web:ia:literary-digest_1927-02-12_92_7-5t
     image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n5.jpg
     page_url: https://archive.org/details/literary-digest_1927-02-12_92_7/page/n5/mode/1up
@@ -866,8 +891,8 @@ scenes:
     title: Representative Phil D. Swing of California (National Photo Company, Library of Congress)
     match: sponsored by members from California
 - id: closing
-  narration: 'Next time: the first ten days of February 1927. The Shanghai Defence Force at sea, Ty Cobb in a new uniform, and more from the old papers.
-    If you enjoyed this look through the magazines of a hundred years ago, subscribe, and come back in ten days for the next one.'
+  narration: 'Next time: the first ten days of February 1927. The Shanghai Defence Force at sea, Ty Cobb in a new uniform, and more from the old papers. If you enjoyed
+    this look through the magazines of a hundred years ago, subscribe, and come back in ten days for the next one.'
   images:
   - file: web:ia:literary-digest_1927-02-12_92_7-0
     image: https://archive.org/download/literary-digest_1927-02-12_92_7/page/n0.jpg
