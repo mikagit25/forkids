@@ -1,0 +1,31 @@
+episode: peshtigo-1871
+source: HathiTrust (files in inbox/other)
+collected: 2026-12-22
+license_note: "Harper's v.15 scan = 'Public Domain, Google-digitized' (Google asks non-commercial use of scans; 1871 engravings are PD). Tilton 1871 = same."
+items:
+  - gap: firestorm / roar
+    file: inbox/other/hathi-1871-11-25-harpers-weekly-p1104-forest-fires-left.jpg
+    size: 3134x5071
+    source_url: "https://babel.hathitrust.org/cgi/pt?id=iau.31858029244450&seq=352"
+    caption: "Forest Fires in the ... (double-page engraving, left half), Harper's Weekly 25 Nov 1871, p.1104"
+    note: "full page = left half of a double-page spread; crop the engraving; check for fallen figures before using"
+  - gap: firestorm / river
+    file: inbox/other/hathi-1871-11-25-harpers-weekly-p1105-forest-fires-right.jpg
+    size: 3233x4966
+    source_url: "https://babel.hathitrust.org/cgi/pt?id=iau.31858029244450&seq=353"
+    caption: "same spread, right half, p.1105 (people and cattle fleeing through burning woods)"
+    note: "can be stitched with p.1104 into one wide image; text 'Forest Fires in the West' on p.1109 (seq 357)"
+  - gap: firestorm / ruins
+    file: inbox/other/hathi-1871-12-harpers-weekly-p1133-forest-fires-in-the-west.jpg
+    size: 3274x4995
+    source_url: "https://babel.hathitrust.org/cgi/pt?id=iau.31858029244450&seq=373"
+    caption: "The Forest Fires in the West, Harper's Weekly, Dec 1871, p.1133 (full-page engraving, burning forest)"
+  - gap: legacy / forest
+    file: inbox/other/hathi-1871-tilton-sketch-of-great-fires-in-wisconsin-title-page.jpg
+    size: 1984x3136
+    source_url: "https://babel.hathitrust.org/cgi/pt?id=nyp.33433084173172&seq=11"
+    caption: "Frank Tilton, Sketch of the Great Fires in Wisconsin at Peshtigo, the Sugar Bush... (Green Bay, 1871), title page"
+    note: "book has no illustrations in first pages; text useful for factcheck (eye-witness incidents, relief funds)"
+not_found:
+  - "Illustrated London News 1871 — not full-view on HathiTrust (server: archive.org)"
+  - "Frank Leslie's 1871 — not full-view on HathiTrust"

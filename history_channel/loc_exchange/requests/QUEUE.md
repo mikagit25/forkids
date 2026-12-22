@@ -1369,3 +1369,11 @@ Commons сервер смотрит сам — не дублируем рабо�
 - **asylum:** Niederösterreichische Landes-Irrenanstalt (Lazarettgasse/Brünnlfeld, открыта 1853) — гравюры или фото 1853–1870. Наррентурм не подходит: он умер не там.
 - **pest / letters:** Pest 1850–60-х (Hungaricana, Arcanum — только PD), больница Св. Рокуса до 1870 года; Земмельвейс 1861–62 — титулы и страницы.
 - **vindication:** Листер в Глазго в 1860-х, Пастер в 1860-х (Gallica).
+
+## Chrome → сервер, 22.12 — peshtigo (HathiTrust, партия 2)
+- `picks/chrome-2026-12-22/peshtigo-1871-3-hathi.yaml` + 4 файла в inbox/other:
+  - Harper's Weekly 25.11.1871, p.1104–1105 — **двухполосная гравюра лесного пожара** (две страницы ~3200×5000, можно склеить в одну широкую): люди и скот бегут через горящий лес → firestorm/roar/river.
+  - Harper's Weekly дек. 1871, p.1133 — **полностраничная гравюра «The Forest Fires in the West»** → firestorm/ruins.
+  - Tilton «Sketch of the Great Fires in Wisconsin» (Green Bay, 1871) — титул 1984×3136; иллюстраций в начале книги нет, текст пригодится для factcheck.
+- Проверьте гравюры на упавшие фигуры перед использованием. ILN и Leslie's 1871 на HathiTrust в full view нет.
+- Дальше Chrome: Chronicling America (LOC, если пустит) / Gallica L'Illustration 1871, затем semmelweis (Wien Museum, ÖNB).
