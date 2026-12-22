@@ -1,0 +1,305 @@
+title: 'The Children''s Blizzard: How Settler Families Survived Winter on the Prairie (1888)'
+intro_chapter: Nebraska, 12 January 1888
+subtitle: Sod houses, buffalo chips, the Hard Winter of 1880 and the warm morning that turned into the deadliest storm on
+  the plains
+slug: prairie-winter
+language: en
+era: [1860, 1910]
+visual_context: prairie homesteaders 1880s sod house Nebraska Dakota winter blizzard 1888 one-room school
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1888, mood: tense}
+thumbnail: {scene: cold-open, big: THE CHILDREN'S BLIZZARD, small: 12 JANUARY 1888 · WINTER ON THE PRAIRIE}
+tags: [Children's Blizzard, Schoolhouse Blizzard, blizzard of 1888, prairie winter, homesteaders, pioneers, sod house, Homestead
+    Act, Great Plains, Nebraska history, Dakota Territory, The Long Winter, Hard Winter 1880-81, Laura Ingalls Wilder, Minnie
+    Freeman, one-room school, Solomon Butcher, Great Die-Up, history documentary, Archive Tales]
+references: ['Wikipedia: Schoolhouse Blizzard; Hard Winter of 1880–81; Great Die-Up; Homestead Acts; Sod house; Solomon D.
+    Butcher; One-room school; Cow chip; Great Plains; The Long Winter (novel); Laura Ingalls Wilder', 'W. H. O''Gara, In All
+    Its Fury: A History of the Blizzard of January 12, 1888 (1947)']
+scenes:
+- id: cold-open
+  narration: 'On the morning of the twelfth of January 1888, the snow on the prairie began to melt. After weeks of bitter
+    cold, the air was mild. In Nebraska and Dakota, children walked to school without their heavy coats. Farmers went out
+    to their fields and their animals. Some people drove to town. In the early afternoon, a dark wall of cloud appeared in
+    the northwest. Within minutes, the temperature fell by dozens of degrees, and the snow came so thick that people could
+    not see three steps in front of them. By the next day, more than two hundred people were dead, many of them children on
+    their way home from school. This is the story of winter on the American prairie, and of the storm that people remembered
+    as the Children''s Blizzard.
+
+    '
+  images:
+  - {file: 'curid:4158096'}
+  - {file: 'curid:26584494'}
+  - {file: 'curid:17063276'}
+- id: land
+  chapter: I. Free Land
+  date: 1862–1880s
+  narration: 'The story of those families began with a law. On the twentieth of May 1862, President Abraham Lincoln signed
+    the Homestead Act. It offered a settler a hundred and sixty acres of federal land. To own it, a family had to live on
+    it and improve it for five years. Over the following decades, the government granted about one point six million homesteads,
+    around ten percent of all the land in the United States, most of it west of the Mississippi River. They came from the
+    eastern states, and from across the ocean: people like Carl Saltee, a Norwegian boy in Minnesota, and James Jackson, a
+    farmer from Scotland, whom we will meet later in this story. Most had never seen anything like the place they were going
+    to.
+
+    '
+  cards:
+  - {big: 160 acres, text: 'Homestead Act, 20 May 1862: free land after five years of living on it', match: It offered a settler
+      a hundred and sixty acres of federal land}
+  images:
+  - {file: 'curid:67562224'}
+  - {file: 'curid:67562329'}
+  - {file: 'curid:44209445'}
+  maps:
+  - match: most of it west of the Mississippi River
+    sentences: 1
+    style: spread
+    title: The northern plains, 1880s
+    region: [-106, 38, -88, 50]
+    points:
+    - [-97.55, 44.39, De Smet]
+    - [-99.64, 41.4, Broken Bow]
+    - [-95.94, 41.26, Omaha]
+    - [-96.7, 40.81, Lincoln]
+    - [-96.79, 46.88, Fargo]
+    - [-93.09, 44.95, St. Paul]
+- id: journey
+  chapter: II. The Dakota Boom
+  date: 1870s–1880s
+  narration: 'In the eighteen seventies, the railroads pushed west across the plains, and the settlers followed them. In Dakota
+    Territory, the population grew slowly at first, and then very fast. People called it the Dakota Boom. The Northern Pacific
+    Railroad carried them in, and among them came large numbers of Norwegians, Germans, Swedes and Canadians. Others still
+    came the old way, in covered wagons, the canvas stretched over wooden hoops, pulled by horses or by oxen, with everything
+    the family owned packed inside. By the census of 1880, the southern half of Dakota Territory had nearly a hundred thousand
+    people. Wheat became its main crop. One family who arrived at the end of that decade were the Ingalls. In the winter of
+    1879, Charles Ingalls filed for a homestead near the new railroad town of De Smet. His daughter Laura was twelve.
+
+    '
+  images:
+  - {file: 'curid:159083232'}
+  - {file: 'curid:43661002'}
+  - {file: 'curid:4116144'}
+  - {file: 'curid:54379133'}
+  - {file: 'curid:194510988'}
+- id: plains
+  chapter: III. A Sea of Grass
+  narration: 'West of the Missouri River, the land opened out into the Great Plains. Mile after mile of grass, under an enormous
+    sky. There was little rain. Roughly west of the hundredth meridian, the plains get less than twenty inches a year, too
+    little for the kind of farming the settlers knew. And there were very few trees, except along the rivers. That meant no
+    timber to build with, and no wood to burn. This land had not been empty. It was the country of the Lakota, the Cheyenne,
+    the Comanche and other nations, and of the great herds of buffalo they hunted. After the Civil War, hunters drove the
+    buffalo almost to extinction, and after years of war the tribes were defeated and forced onto reservations. Their land
+    was opened to ranchers and farmers. In summer the plains could be beautiful, and dangerous, with prairie fires. In winter,
+    there was nothing between the families and the wind that came down from Canada.
+
+    '
+  images:
+  - {file: 'curid:17068970'}
+  - {file: 'curid:21908699'}
+  - {file: 'curid:36573757'}
+  - {file: 'curid:11595499'}
+- id: soddy
+  chapter: IV. Houses Made of Earth
+  narration: 'Without timber, the settlers built with the ground itself. The roots of prairie grass were thick and tough.
+    With a plough, a family could cut long strips of sod, chop them into bricks, and pile them up into walls. They called
+    it a sod house, or a soddy. It was cheaper and quicker to build than a wooden house. But it needed constant repair, and
+    rain could damage it badly, especially when the roof was made of sod too. Some families covered the walls with plaster,
+    or lined the inside with canvas. In Custer County, Nebraska, a homesteader named Solomon Butcher began in 1886 to photograph
+    his neighbours in front of their homes. More than three thousand of his negatives survive, and more than a thousand of
+    them show sod houses.
+
+    '
+  images:
+  - {file: 'curid:4107336'}
+  - {file: 'curid:4115898'}
+  - {file: 'curid:26584758'}
+  - {file: 'curid:26584757'}
+  - {file: 'curid:26584493'}
+  - {file: 'curid:67562401'}
+  - {file: 'curid:25611199'}
+- id: fuel
+  chapter: V. Something to Burn
+  narration: 'Keeping warm was the hardest part of winter. On the treeless plains, wood was scarce and coal had to come by
+    railroad, and cost money. So the settlers burned what they could find. The great buffalo herds had left their dried dung
+    all over the prairie, and settlers, like the Plains Indians before them, gathered these buffalo chips for cooking and
+    for heat.      A family''s survival could depend on how much fuel and food they had stored before the first snow.
+
+    '
+  images: []
+- id: hard-winter
+  chapter: VI. The Hard Winter
+  date: 1880–1881
+  narration: 'In some years, the winter seemed never to end. The worst that the settlers remembered came in 1880. It began
+    on the fifteenth of October 1880, with a blizzard in the southeast of Dakota Territory, and it lasted until April 1881.
+    People called it the Hard Winter, the Long Winter, or the Snow Winter. The railroads were buried. Some lines were covered
+    with so much snow that it could not be cleared, and trains could not pass. Towns that depended on the railroad were cut
+    off from food and coal. One of the families caught in it lived in the new town of De Smet, in Dakota Territory. Their
+    daughter was thirteen. Sixty years later, as Laura Ingalls Wilder, she described that winter in a novel, The Long Winter,
+    in which her family twists hay for fuel and grinds wheat in a coffee mill to make bread.
+
+    '
+  cards:
+  - {big: Oct 1880 – Apr 1881, text: The Hard Winter on the northern plains, match: It began on the fifteenth of October 1880}
+  images: []
+- id: die-up
+  chapter: VII. The Great Die-Up
+  date: 1886–1887
+  narration: 'Winter could ruin the rich as well as the poor. In the early eighteen eighties, cattle ranching on the open
+    plains seemed the safest business in America. Investors poured money into great herds that roamed unfenced all year. One
+    of them was a young New Yorker named Theodore Roosevelt, who started two ranches in what is now North Dakota. Then came
+    the winters of 1885 and 1886, and above all the winter of 1886 to 1887. Hundreds of thousands of cattle died in the snow
+    and the cold. Many ranchers went bankrupt. It was the beginning of the end of the open range. People on the plains called
+    it the Big Die-Up.
+
+    '
+  images:
+  - {file: 'curid:49631398'}
+- id: school
+  chapter: VIII. The One-Room School
+  narration: 'Wherever enough families settled, they built a school. Usually it was a single room, with one teacher for children
+    of every age, and a stove in the middle. Many teachers were very young. Laura Ingalls taught three terms in one-room schools
+    while she was still a schoolgirl herself. In winter she would arrive early to light the stove so that the room would be
+    warm. The older children carried in water, and coal or wood for the fire. Children walked to school across the open prairie,
+    sometimes for miles. On the twelfth of January 1888, thousands of them were sitting in schoolrooms like these.
+
+    '
+  images:
+  - {file: 'curid:17066251'}
+- id: warm
+  chapter: IX. A Warm Morning
+  date: 12 January 1888
+  narration: 'The days before had been bitterly cold. In Omaha, Nebraska, the thermometer stood at six below zero Fahrenheit
+    at seven in the morning on the eleventh of January. By seven the next morning, it was twenty eight degrees, almost thawing.
+    Far to the north, a mass of Arctic air had been gathering for days over the Canadian prairies. Now a storm system was
+    moving down from Alberta, and the cold air was coming behind it. Carl Saltee, a teenage Norwegian immigrant in Minnesota,
+    remembered that around noon it was so warm that the snow and ice melted from the window. The weather bureau in St. Paul
+    had warned of a cold wave and drifting snow. But on the farms and in the schools, the morning looked safe.
+
+    '
+  images: []
+- id: wall
+  chapter: X. The Wall
+  narration: 'The storm struck Montana in the early hours, swept across Dakota Territory from mid morning to early afternoon,
+    and reached Lincoln, Nebraska, at three in the afternoon. Carl Saltee saw it come at half past three. A dark and heavy
+    wall built up in the northwest, he said, coming fast, like those heavy thunderstorms, like a shot. In a few moments we
+    had the severest snowstorm I ever saw in my life, with a terrible hard wind, like a hurricane. Within a few hours, the
+    temperature dropped from just above freezing to twenty below zero, and in some places forty below. The snow was fine and
+    powdery, and the wind drove it so hard that on the open plains people could not see at all. A Boston newspaper later printed
+    a report under the headline, Midnight at Noon.
+
+    '
+  quote: {text: 'A dark and heavy wall built up around the northwest coming fast, coming like those heavy thunderstorms, like
+      a shot.', source: 'Carl Saltee, Fortier, Minnesota, recalling 12 January 1888', match: A dark and heavy wall built up
+      in the northwest}
+  images: []
+  maps:
+  - match: The storm struck Montana in the early hours
+    sentences: 1
+    style: route
+    title: The blizzard of 12 January 1888
+    region: [-116, 38, -88, 50]
+    points:
+    - [-110.0, 47.0, Montana]
+    - [-100.3, 44.4, Dakota Territory]
+    - [-96.7, 40.8, Lincoln]
+    - [-93.1, 44.95, St. Paul]
+- id: teachers
+  chapter: XI. The Teachers
+  narration: 'In most schools, the teachers kept the children inside, burned whatever they had, and waited. Almost always,
+    those children lived. Where people left, it often ended in disaster. In Plainview, Nebraska, a teacher named Lois Royce
+    was trapped with three pupils. By three o''clock they had run out of fuel. Her boarding house was only eighty two yards
+    away, so she tried to lead the children there. In the storm they lost their way. The three children died. She survived,
+    but lost both her feet to frostbite. Near Zeona, in Dakota Territory, two men tied a rope to the nearest house, followed
+    it to the school, and led the children home along it. And in Mira Valley, Nebraska, a young teacher named Minnie Freeman
+    led thirteen children from her schoolhouse to her home, a mile and a half away, through the storm. All of them survived.
+    A song was written about her that same year: Thirteen Were Saved.
+
+    '
+  images: []
+- id: kampen
+  chapter: XII. Three Days on the Prairie
+  narration: 'Out on the farms, families had their own stories. In a small sod house at Marion, in Dakota Territory, Kate
+    Kampen, nineteen years old, had given birth to her first son on the eighth of January. They had run out of coal, so her
+    husband William had gone to the town of Parker, twenty three miles away, for fuel and supplies. When the blizzard hit,
+    friends begged him to stay in town. He set out for home anyway. His horses died in the storm. William found a barn with
+    pigs in it, and crawled in among them to keep warm. Kate stayed in bed with the baby to keep them both alive. After three
+    days and nights on the prairie, William reached home, and met his son for the first time.
+
+    '
+  images: []
+- id: toll
+  chapter: XIII. Two Hundred and Thirty Five
+  narration: 'When the snow stopped, people began to search. The official death toll was two hundred and thirty five, though
+    some estimates were as high as a thousand. It is still counted among the deadliest winter storms on record. Some died
+    very close to shelter. A Scottish farmer near Woodstock, Minnesota, found his cattle frozen to death along a stretch of
+    ten miles. A young teacher in Seward County, Nebraska, Etta Shattuck, spent seventy eight hours in a haystack before she
+    was found. She died weeks later. What had made the storm so deadly was its timing, in the middle of a school day, its
+    speed, and the warm morning that had drawn so many people outside. Two months later, another great blizzard struck the
+    east coast, burying New York. But on the plains, the twelfth of January would always be the Children''s Blizzard.
+
+    '
+  cards:
+  - {big: '235', text: 'people killed by the blizzard of 12 January 1888 (some estimates up to 1,000)', match: The official
+      death toll was two hundred and thirty five}
+  images: []
+- id: closing
+  narration: 'The settlers stayed. Nearly sixty years after the storm, a group of Nebraskans who remembered it collected the
+    stories of survivors in a book called In All Its Fury. In 1967, for Nebraska''s hundredth birthday, a glass mosaic was
+    set into the wall of the State Capitol in Lincoln. It shows a young teacher, Minnie Freeman, leading her children through
+    the snow. And every January, somewhere on the plains, families still tell the story of a warm morning, a dark wall in
+    the northwest, and the teachers who kept the children inside.
+
+    '
+  images:
+  - {file: 'curid:4100764'}
+  - {file: 'curid:4100750'}
+  - {file: 'curid:4101760'}
+summary: 'On 12 January 1888 a warm morning on the Great Plains turned in minutes into one of the deadliest blizzards on record.
+  Hundreds died, many of them children on their way home from one-room schools. The story of how settler families lived through
+  prairie winters: the Homestead Act and the Dakota Boom, sod houses and buffalo chips, the Hard Winter of 1880-81 that Laura
+  Ingalls Wilder lived through, the Great Die-Up of 1886-87, and the teachers of the Children''s Blizzard. Told with photographs
+  by Solomon Butcher and other images of the time.'
+localizations:
+  es:
+    title: 'La ventisca de los niños: cómo sobrevivían el invierno los colonos de la pradera (1888)'
+    subtitle: Casas de tierra, estiércol de bisonte como combustible, el duro invierno de 1880 y la mañana templada que se
+      convirtió en la tormenta más mortífera de las llanuras
+    summary: 'El 12 de enero de 1888, una mañana templada en las Grandes Llanuras se convirtió en minutos en una de las ventiscas
+      más mortíferas registradas. Cientos de personas murieron, muchas de ellas niños que volvían de escuelas de un aula.
+      Cómo vivían las familias de colonos los inviernos de la pradera: la Ley de Asentamientos Rurales, las casas de tierra,
+      el duro invierno de 1880-81, la gran mortandad del ganado de 1886-87 y las maestras de la Ventisca de los Niños.'
+    chapters: ['Nebraska, 12 de enero de 1888', I. Tierra gratis, II. El auge de Dakota, III. Un mar de hierba, IV. Casas
+        de tierra, V. Algo que quemar, VI. El invierno duro, VII. La gran mortandad, VIII. La escuela de un aula, IX. Una
+        mañana templada, X. El muro, XI. Las maestras, XII. Tres días en la pradera, XIII. Doscientos treinta y cinco]
+  pt:
+    title: 'A nevasca das crianças: como os colonos sobreviviam ao inverno na pradaria (1888)'
+    subtitle: Casas de terra, esterco de bisão como combustível, o inverno duro de 1880 e a manhã amena que virou a tempestade
+      mais mortal das planícies
+    summary: 'Em 12 de janeiro de 1888, uma manhã amena nas Grandes Planícies virou em minutos uma das nevascas mais mortais
+      já registradas. Centenas morreram, muitas delas crianças voltando de escolas de uma sala. Como as famílias de colonos
+      viviam os invernos da pradaria: a Lei de Propriedade Rural, as casas de terra, o inverno duro de 1880-81, a grande mortandade
+      do gado em 1886-87 e as professoras da Nevasca das Crianças.'
+    chapters: ['Nebraska, 12 de janeiro de 1888', I. Terra de graça, II. O boom de Dakota, III. Um mar de capim, IV. Casas
+        de terra, V. Algo para queimar, VI. O inverno duro, VII. A grande mortandade, VIII. A escola de uma sala, IX. Uma
+        manhã amena, X. A muralha, XI. As professoras, XII. Três dias na pradaria, XIII. Duzentos e trinta e cinco]
+  fr:
+    title: 'Le blizzard des enfants : comment les colons survivaient à l''hiver dans la prairie (1888)'
+    subtitle: Maisons de terre, bouses de bison pour se chauffer, le dur hiver de 1880 et le matin doux qui devint la tempête
+      la plus meurtrière des plaines
+    summary: 'Le 12 janvier 1888, un matin doux sur les Grandes Plaines se transforma en quelques minutes en l''un des blizzards
+      les plus meurtriers jamais enregistrés. Des centaines de personnes moururent, dont beaucoup d''enfants rentrant d''écoles
+      à classe unique. Comment les familles de colons vivaient l''hiver dans la prairie : le Homestead Act, les maisons de
+      terre, le dur hiver de 1880-81, l''hécatombe du bétail de 1886-87 et les institutrices du blizzard des enfants.'
+    chapters: ['Nebraska, 12 janvier 1888', I. La terre gratuite, II. Le boom du Dakota, III. Une mer d’herbe, IV. Des maisons
+        de terre, V. De quoi se chauffer, VI. Le dur hiver, VII. La grande hécatombe, VIII. L’école à classe unique, IX. Un
+        matin doux, X. Le mur, XI. Les institutrices, XII. Trois jours dans la prairie, XIII. Deux cent trente-cinq]
+  de:
+    title: 'Der Kinder-Blizzard: Wie Siedlerfamilien den Winter in der Prärie überlebten (1888)'
+    subtitle: Häuser aus Grassoden, Büffeldung als Brennstoff, der harte Winter 1880 und der milde Morgen, der zum tödlichsten
+      Sturm der Plains wurde
+    summary: 'Am 12. Januar 1888 verwandelte sich ein milder Morgen in den Great Plains binnen Minuten in einen der tödlichsten
+      Blizzards der Geschichte. Hunderte starben, viele davon Kinder auf dem Heimweg von Einraumschulen. Wie Siedlerfamilien
+      die Präriewinter erlebten: der Homestead Act, Sodenhäuser, der harte Winter 1880/81, das große Viehsterben 1886/87 und
+      die Lehrerinnen des Kinder-Blizzards.'
+    chapters: ['Nebraska, 12. Januar 1888', I. Freies Land, II. Der Dakota-Boom, III. Ein Meer aus Gras, IV. Häuser aus Erde,
+      V. Etwas zum Heizen, VI. Der harte Winter, VII. Das große Sterben, VIII. Die Einraumschule, IX. Ein milder Morgen, X.
+        Die Wand, XI. Die Lehrerinnen, XII. Drei Tage in der Prärie, XIII. Zweihundertfünfunddreißig]

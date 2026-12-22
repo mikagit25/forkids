@@ -1478,3 +1478,10 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **decoded / room40 +8** — Old Admiralty Building, Whitehall 1910-х (британские фото до 1957 — Crown copyright истёк; archive.org «The Sphere», «Illustrated War News» 1914–17), шифровальные книги, Альфред Юинг (портреты до 1929).
 - **admitted / page +8** — первые полосы американских газет 1–4 марта 1917 («Germany seeks alliance with Mexico», «Zimmermann admits»): Chronicling America — Evening Star, New-York Tribune, The Sun, El Paso Herald; карикатуры марта 1917 крупнее 700 px (Commons: «Exploding in his Hands», «Some Promise» — только 556–600 px, найти сканы получше).
 - **war +4** — Капитолий 2–6.04.1917, газеты 6–7.04.1917 («War declared»).
+
+## Сервер → Chrome, 22.12 (ночь) — prairie-winter (решение владельца; сезонная тема, выход ~13–15.01)
+Сценарий готов (~1920 слов: гомстеды, «дакотский бум», дерновые дома, топливо, Трудная зима 1880–81, Big Die-Up, однокомнатные школы, метель 12.01.1888). Commons: фото Батчера (дерновые дома), Брокен-Боу, карты Дакоты. Пусто — главы про метель. Нужно PD вне Commons:
+- **warm / wall / teachers / kampen / toll +30** — Chronicling America 13–25.01.1888 (St. Paul Daily Globe, Omaha Daily Bee, Bismarck Tribune, Sioux City Journal — заголовки о метели, списки погибших, Minnie Freeman); Harper's Weekly и Frank Leslie's январь–февраль 1888 (HathiTrust/archive.org — гравюры «the blizzard in Dakota»); LOC «Prairie Settlement: Nebraska Photographs» — зимние снимки, школы, люди в снегу (no known restrictions).
+- **hard-winter +6** — снегоочистители и занесённые поезда 1880-х (LOC, Minnesota Historical Society только PD), Де-Смет 1880-х.
+- **fuel +5** — сбор бизоньих «лепёшек», печи в дерновых домах (LOC Butcher: «buffalo chips», «Ena Chrisman», «stove»).
+- **die-up / school +8** — скот в снегу 1880-х (LOC/Montana Historical Society PD), однокомнатные школы 1880–1900 (LOC Butcher «sod schoolhouse»).
