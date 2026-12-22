@@ -82,7 +82,6 @@ scenes:
     '
   images:
   - {file: 'curid:153950822'}
-  - {file: 'curid:129268669'}
   - {file: 'curid:19739925'}
   - {file: 'curid:2542368'}
   maps:
@@ -125,7 +124,6 @@ scenes:
   - {file: 'curid:145415171'}
   - {file: 'curid:64705096'}
   - {file: 'curid:64705113'}
-  - {file: 'curid:64705124'}
 - id: palace
   chapter: VI. The Palace of Justice
   date: Autumn 1945
@@ -223,7 +221,6 @@ scenes:
   - {file: 'curid:91947438'}
   - {file: 'curid:90939603'}
   - {file: 'curid:64705370'}
-  - {file: 'curid:64705392'}
 - id: hess
   chapter: XI. The Man Who Flew to Scotland
   narration: 'The strangest defendant was Rudolf Hess. He had been Hitler''s deputy until the tenth of May 1941, when he flew
