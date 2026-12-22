@@ -1,0 +1,14 @@
+episode: peshtigo-1871
+source: Gallica (BnF) — file in inbox/other
+collected: 2026-12-22
+items:
+  - gap: drought / firestorm
+    file: inbox/other/gallica-1871-11-11-monde-illustre-p304-incendie-des-prairies-pres-chicago.jpg
+    size: 4177x5845
+    source_url: "https://gallica.bnf.fr/ark:/12148/bpt6k6372392r/f8.item"
+    caption: "AMÉRIQUE. — Incendie des prairies. — La Grande-Ravine près de Chicago (drawing by M. Ferrat after a sketch by our correspondent), Le Monde illustré, 11 Nov 1871"
+    license: "Engraving 1871 = public domain. Gallica terms ask a fee for COMMERCIAL reuse of its scans; under EU DSM Directive art.14 reproductions of PD visual works are not protected — owner decides."
+    note: "flat prairie fire, fits Peshtigo better than mountain fires; crop the engraving"
+checked_no_result:
+  - "Le Monde illustré Oct-Nov 1871: only this issue matches 'incendies + Wisconsin'"
+  - "loc.gov / Chronicling America: 503 'servers are down' twice today"
