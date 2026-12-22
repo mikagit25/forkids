@@ -1,0 +1,347 @@
+title: 'The Zimmermann Telegram: The Secret Message That Brought America into World War I (1917)'
+intro_chapter: London, January 1917
+subtitle: A coded offer to Mexico, a room full of codebreakers at the Admiralty, and the message that changed America's mind
+slug: zimmermann-telegram-1917
+series: wwi-110
+language: en
+era: [1910, 1920]
+visual_context: Zimmermann telegram 1917 World War I Room 40 Admiralty codebreakers Wilson Mexico Carranza
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1917, mood: tense}
+thumbnail: {scene: telegram, big: THE ZIMMERMANN TELEGRAM, small: 1917 · THE MESSAGE THAT BROUGHT AMERICA INTO THE WAR}
+tags: [Zimmermann Telegram, Zimmermann note, World War I, WW1, '1917', Room 40, codebreaking, cryptography history, Blinker
+    Hall, Nigel de Grey, Arthur Zimmermann, Woodrow Wilson, Mexico, Venustiano Carranza, unrestricted submarine warfare, US
+    entry into World War I, Walter Hines Page, intelligence history, history documentary, Archive Tales]
+references: ['Wikipedia: Zimmermann Telegram; Room 40; Arthur Zimmermann; William Reginald Hall; Alfred Ewing; Johann Heinrich
+    von Bernstorff', 'Wikipedia: United States declaration of war on Germany (1917); Unrestricted submarine warfare; Sinking
+    of the RMS Lusitania; 1916 United States presidential election', 'US National Archives: Zimmermann Telegram, decoded message
+    (RG 59)']
+scenes:
+- id: cold-open
+  narration: 'In January 1917, in an old building in the heart of London, a few men bent over a sheet of numbers. It was a
+    coded telegram from the German Foreign Office, on its way to the German ambassador in Mexico. Word by word, the meaning
+    came out of the numbers. If the United States entered the war, Germany proposed an alliance with Mexico. And Mexico would
+    be promised Texas, New Mexico and Arizona. The men who read it knew it could change the war. But they also knew that if
+    they showed it to anyone, they might give away their greatest secret. This is the story of the Zimmermann telegram.
+
+    '
+  images:
+  - {file: 'curid:48443191'}
+  - {file: 'curid:18752169'}
+  - {file: 'curid:11116144'}
+- id: cables
+  chapter: I. The Cables Are Cut
+  date: August 1914
+  narration: 'The story begins on the first night of Britain''s war with Germany. In the early hours of the fifth of August
+    1914, a British cable ship called Alert cut Germany''s five telegraph cables across the Atlantic, which ran down the English
+    Channel. Soon afterwards, the cables between Britain and Germany were cut too. From that night on, Germany could only
+    speak to the rest of the world in two ways: by radio, which anyone could hear, or through cables belonging to other countries,
+    which often passed through British hands. Every message would have to be put into code. And in London, someone would have
+    to learn to read those codes.
+
+    '
+  images: []
+- id: room40
+  chapter: II. Room 40
+  date: 1914–1916
+  narration: 'The work began in October 1914. The Director of Naval Intelligence handed intercepted German radio messages
+    to Sir Alfred Ewing, a Scottish engineer and professor who ran the Royal Navy''s education department, and who made up
+    ciphers as a hobby. Ewing recruited civilians: schoolmasters, linguists, scholars. Among them were William Montgomery,
+    who translated works of theology from German, and Nigel de Grey, a publisher. In November 1914 they moved into Room 40
+    of the Admiralty Old Building, off Whitehall, and the room gave them their name. They had help from luck and from their
+    allies. The Russians had seized German naval code books from the cruiser Magdeburg, which ran aground off the Estonian
+    coast in August 1914, and passed them to the British. Another codebook was taken from a German steamer in Australia. Room
+    40 began to read the German navy''s signals.
+
+    '
+  cards:
+  - {big: Room 40, text: 'Admiralty Old Building, London — from November 1914', match: they moved into Room 40 of the Admiralty
+      Old Building}
+  images:
+  - {file: 'curid:98665622'}
+  - {file: 'curid:153875935'}
+- id: hall
+  chapter: III. Blinker Hall
+  narration: 'In October 1914, a new Director of Naval Intelligence took over: William Reginald Hall. His seagoing career
+    had been cut short by ill health. Everyone called him Blinker, because of a nervous twitch that made one of his eyes flash,
+    it was said, like a navy signal lamp. Hall understood that what Room 40 knew was only useful as long as the Germans did
+    not know that it knew. Over the next two years Room 40 worked not only on naval signals but on diplomatic codes, the messages
+    between Berlin and its embassies around the world. One of those codes, number thirteen thousand and forty, had been in
+    use for years. By 1917 Room 40 could read it to a fair degree.
+
+    '
+  images:
+  - {file: 'curid:67441079'}
+  - {file: 'curid:17028929'}
+- id: neutral
+  chapter: IV. He Kept Us Out of War
+  date: 1915–1916
+  narration: 'Across the Atlantic, the United States was neutral. Most Americans wanted to stay out of Europe''s war. In May
+    1915 a German submarine sank the British liner Lusitania off Ireland. About a hundred and twenty eight of the dead were
+    American citizens. Americans were furious, but the country did not go to war. In 1916, President Woodrow Wilson ran for
+    a second term. His supporters used a simple slogan: He kept us out of war. They warned that a Republican victory would
+    mean war with both Mexico and Germany. Wilson won. Mexico was already a sore point. That year, American troops under General
+    John Pershing had crossed the border to chase the revolutionary Pancho Villa after his men raided an American town. They
+    never caught him.
+
+    '
+  images:
+  - {file: 'curid:42209468'}
+  - {file: 'curid:42209466'}
+  - {file: 'curid:203670615'}
+  maps:
+  - match: American troops under General John Pershing had crossed the border
+    sentences: 1
+    style: spread
+    title: The Mexican border, 1916
+    region: [-112, 25, -96, 36]
+    points:
+    - [-107.64, 31.83, 'Columbus, N.M.']
+    - [-106.49, 31.76, El Paso]
+    - [-106.07, 28.64, Chihuahua]
+- id: gamble
+  chapter: V. The Gamble
+  date: January 1917
+  narration: 'In Germany, the army and navy had come to a decision. They would start unrestricted submarine warfare: from
+    the first of February 1917, their U-boats would sink ships in the Atlantic without warning, including ships flying the
+    American flag. The German government knew this would almost certainly bring the United States into the war. The High Command
+    believed it did not matter. They thought submarines could force Britain to make peace within months, long before an American
+    army could be trained and shipped to Europe. But it would help, they thought, if the Americans were kept busy closer to
+    home. The idea was put into a telegram by the State Secretary for Foreign Affairs, Arthur Zimmermann.
+
+    '
+  images:
+  - {file: 'curid:5975834'}
+  - {file: 'curid:114353978'}
+- id: telegram
+  chapter: VI. The Telegram
+  narration: 'The message was addressed to the German ambassador in Mexico, Heinrich von Eckardt. In English, it began like
+    this. On February the first we intend to begin submarine warfare without restriction. In spite of this it is our intention
+    to endeavour to keep the United States neutral. If this attempt is not successful, we propose an alliance on the following
+    basis with Mexico. That we shall make war together and together make peace. We shall give ample financial support, and
+    it is understood that Mexico is to reconquer her lost territory of New Mexico, Texas and Arizona. The ambassador was to
+    tell the President of Mexico in the greatest confidence, as soon as war with the United States was certain, and to suggest
+    that Mexico should invite Japan to join. It was signed Zimmerman, with one n, to save on the telegraph.
+
+    '
+  quote: {text: 'It is understood that Mexico is to reconquer her lost territory of New Mexico, Texas and Arizona.', source: 'Zimmermann
+      telegram, January 1917 (English translation)', match: Mexico is to reconquer her lost territory}
+  images:
+  - {file: 'curid:27222069'}
+  maps:
+  - match: The ambassador was to tell the President of Mexico in the greatest confidence
+    sentences: 1
+    style: spread
+    title: '''Lost territory'': Texas, New Mexico, Arizona'
+    region: [-118, 24, -92, 38]
+    points:
+    - [-99.9, 31.5, Texas]
+    - [-106.0, 34.5, New Mexico]
+    - [-111.7, 34.3, Arizona]
+    - [-99.13, 19.43, Mexico City]
+- id: routes
+  chapter: VII. Through American Hands
+  narration: 'The telegram had to cross the ocean, and Germany had no cables of its own. So it was sent along several routes
+    at once. One of them was astonishing. Earlier in the war, President Wilson had agreed to let Germany send diplomatic messages
+    over American cables, because he hoped it would help him to negotiate peace. German messages were handed in at the American
+    embassy in Berlin and passed on by American operators. At first the Americans had insisted that the messages be sent in
+    plain words. Later they allowed codes. And so, on the sixteenth of January 1917, the American embassy in Berlin sent Zimmermann''s
+    coded offer of war against the United States over its own diplomatic line. Another copy travelled inside a Swedish diplomatic
+    message, by way of Buenos Aires. Both routes passed through British cables.
+
+    '
+  cards:
+  - {big: 16 Jan 1917, text: The telegram is sent from Berlin over the US diplomatic line, match: on the sixteenth of January
+      1917}
+  images: []
+  maps:
+  - match: So it was sent along several routes at once
+    sentences: 3
+    style: spread
+    title: How the telegram travelled, January 1917
+    region: [-110, -40, 30, 62]
+    points:
+    - [13.4, 52.52, Berlin]
+    - [12.57, 55.68, Copenhagen]
+    - [18.07, 59.33, Stockholm]
+    - [-0.13, 51.51, London]
+    - [-77.04, 38.9, Washington]
+    - [-99.13, 19.43, Mexico City]
+    - [-58.38, -34.6, Buenos Aires]
+- id: decoded
+  chapter: VIII. Room 40 Reads It
+  narration: 'All traffic that passed through British hands went to Room 40. Within a day, Nigel de Grey had partly decoded
+    the telegram. Even incomplete, the meaning was clear: Germany was proposing to turn Mexico against the United States.
+    Over the next three weeks, de Grey and William Montgomery worked to fill in the gaps. But Hall now had a problem. If he
+    gave the telegram to the Americans, he would show the Germans that their codes were broken. And he would show the Americans
+    that Britain was reading their diplomatic cables too. So Hall did something difficult. He waited.
+
+    '
+  images: []
+- id: break
+  chapter: IX. The First of February
+  date: February 1917
+  narration: 'On the first of February 1917, Germany began its unrestricted submarine campaign, just as the telegram said.
+    Two days later, on the third of February, President Wilson broke off diplomatic relations with Germany. The German ambassador
+    in Washington, Count Johann von Bernstorff, was sent home. But breaking relations was not war. Wilson still hoped to stay
+    out. Most American shipping companies simply kept their ships in port. In London, Hall passed the telegram to the Foreign
+    Office on the fifth of February, and still warned against releasing it. First, he needed a cover story.
+
+    '
+  cards:
+  - {big: 3 Feb 1917, text: The United States breaks off relations with Germany, match: 'on the third of February, President
+      Wilson broke off'}
+  images:
+  - {file: 'curid:67203346'}
+  - {file: 'curid:67203541'}
+  - {file: 'curid:67203550'}
+- id: mexico-copy
+  chapter: X. Mr H in Mexico City
+  narration: 'The answer lay in Mexico. The German embassy in Washington had passed the message on to Mexico City by commercial
+    telegraph, and it had re-encoded it in the older code, thirteen thousand and forty, which Room 40 could read completely.
+    A British agent in Mexico, known only as Mr H, bribed an employee of the telegraph company and obtained a copy of the
+    coded text. Now Britain could tell the world that the telegram had been obtained in Mexico. Nothing would be said about
+    Room 40, or about reading American cables. Privately, the British would give the Americans the code, so that they could
+    check the message against their own telegraph company''s records. In Berlin, the Foreign Office refused to believe that
+    its codes could be broken. It ordered von Eckardt to hunt for a traitor in his own embassy in Mexico.
+
+    '
+  images:
+  - {file: 'curid:6044694'}
+  - {file: 'curid:66481254'}
+  - {file: 'curid:66803017'}
+- id: page
+  chapter: XI. Handed to Dr Page
+  date: 19 February – 1 March 1917
+  narration: 'On the nineteenth of February, Hall showed the telegram to Edward Bell, the secretary of the American embassy
+    in London. At first Bell thought it was a forgery. When he was convinced, he was enraged. On the twenty third, the Foreign
+    Secretary, Arthur Balfour, gave the American ambassador, Walter Hines Page, the code text, the German text and the English
+    translation. Page cabled the whole story to President Wilson on the twenty fourth. Wilson felt much indignation. He waited
+    only a few days. On the first of March 1917, the telegram was given to the press. It appeared in newspapers across America.
+
+    '
+  cards:
+  - {big: 1 Mar 1917, text: The Zimmermann telegram is published in American newspapers, match: 'On the first of March 1917,
+      the telegram was given to the press'}
+  images:
+  - {file: 'curid:44362515'}
+  - {file: 'curid:85430392'}
+  - {file: 'curid:67456706'}
+  - {file: 'curid:196708994'}
+  - {file: 'curid:67745200'}
+- id: admitted
+  chapter: XII. I Cannot Deny It
+  narration: 'Many Americans did not believe it. Those of German or Irish descent especially wanted no part of the war, and
+    some newspapers, above all those of William Randolph Hearst, called the telegram a forgery, made up by British intelligence.
+    Wilson knew it was genuine, but he could not prove it in public without exposing the British codebreakers. Then Zimmermann
+    solved the problem for him. At a press conference in Berlin on the third of March, an American journalist asked him about
+    the telegram. He answered: I cannot deny it. It is true. On the twenty ninth of March he said it again, in a speech to
+    the Reichstag, and complained only that the Americans had obtained the instructions in a way that was not unobjectionable.
+
+    '
+  quote: {text: I cannot deny it. It is true., source: 'Arthur Zimmermann to an American journalist, Berlin, 3 March 1917',
+    match: I cannot deny it. It is true}
+  images: []
+- id: carranza
+  chapter: XIII. Mexico Says No
+  narration: 'In Mexico City, President Venustiano Carranza took the offer seriously enough to ask his generals to study it.
+    Their answer was clear. Mexico was still in the middle of a civil war. The United States was far stronger. German promises
+    of money were unreliable, and even with money, Mexico would have to buy its weapons from its neighbours. And even if it
+    won, how could it hold Texas, New Mexico and Arizona, full of armed English speaking citizens? On the fourteenth of April
+    1917, Carranza declined Zimmermann''s proposal. Japan, already fighting on the Allied side, also said it had no interest
+    in changing sides.
+
+    '
+  images:
+  - {file: 'curid:57150328'}
+  - {file: 'curid:57153093'}
+  - {file: 'curid:66481383'}
+- id: war
+  chapter: XIV. A War to Make the World Safe
+  date: April 1917
+  narration: 'By then, the decision in Washington had been made. German submarines were sinking ships, American ones among
+    them, and the telegram had turned public anger against Germany. On the second of April 1917, President Wilson went before
+    a special joint session of Congress and asked for a declaration of war. The world, he said, must be made safe for democracy.
+    The Senate voted for war on the fourth of April, by eighty two votes to six. In the early hours of the sixth of April,
+    the House of Representatives followed, by three hundred and seventy three to fifty. The United States was at war with
+    Germany.
+
+    '
+  cards:
+  - {big: 6 Apr 1917, text: Congress declares war on Germany, match: In the early hours of the sixth of April}
+  images:
+  - {file: 'curid:11224343'}
+  - {file: 'curid:11224175'}
+  - {file: 'curid:67193611'}
+  - {file: 'curid:67231196'}
+- id: closing
+  narration: 'The Zimmermann telegram did not make America go to war on its own. The submarines did much of that. But it gave
+    a divided country a reason it could understand: Germany had offered to help Mexico take back part of the United States.
+    It has been called Britain''s greatest intelligence triumph of the war, and one of the first times that codebreaking changed
+    the course of world events. In 2005, a historian found the original typed decode among old British papers. At the top,
+    in Admiral Hall''s handwriting, were the words: This is the one handed to Dr Page and exposed by the President. After
+    the war, Room 40 became part of a new organisation, the Government Code and Cypher School. In the Second World War it
+    worked at a country house called Bletchley Park, and Nigel de Grey worked there too, on the Enigma machine.
+
+    '
+  images:
+  - {file: 'curid:67745236'}
+summary: 'In January 1917 Germany''s foreign secretary, Arthur Zimmermann, sent a coded telegram to Mexico: if America entered
+  the war, Mexico should join Germany and take back Texas, New Mexico and Arizona. The message travelled over American diplomatic
+  cables, and in London the codebreakers of Room 40 read it. The real story of the cut cables, Blinker Hall''s dilemma, the
+  cover story from Mexico City, ''I cannot deny it. It is true'', Mexico''s refusal and the American declaration of war in
+  April 1917. Told with documents, photographs and cartoons of the time.'
+localizations:
+  es:
+    title: 'El telegrama Zimmermann: el mensaje secreto que llevó a Estados Unidos a la Primera Guerra Mundial (1917)'
+    subtitle: Una oferta cifrada a México, una sala llena de criptógrafos en el Almirantazgo y el mensaje que cambió la opinión
+      de Estados Unidos
+    summary: 'En enero de 1917, el ministro de Exteriores alemán Arthur Zimmermann envió un telegrama cifrado a México: si
+      Estados Unidos entraba en la guerra, México debía aliarse con Alemania y recuperar Texas, Nuevo México y Arizona. El
+      mensaje viajó por cables diplomáticos estadounidenses, y en Londres los criptógrafos de la Sala 40 lo leyeron. Los cables
+      cortados, el dilema del almirante Hall, la tapadera de Ciudad de México, «No puedo negarlo. Es cierto», la negativa
+      de México y la declaración de guerra de abril de 1917.'
+    chapters: ['Londres, enero de 1917', I. Los cables cortados, II. La Sala 40, III. «Blinker» Hall, IV. Nos mantuvo fuera
+        de la guerra, V. La apuesta, VI. El telegrama, VII. Por manos estadounidenses, VIII. La Sala 40 lo lee, IX. El 1 de
+        febrero, X. El señor H en Ciudad de México, XI. Entregado al doctor Page, XII. No puedo negarlo, XIII. México dice
+        que no, XIV. Hacer el mundo seguro]
+  pt:
+    title: 'O telegrama Zimmermann: a mensagem secreta que levou os Estados Unidos à Primeira Guerra Mundial (1917)'
+    subtitle: Uma oferta cifrada ao México, uma sala cheia de decifradores no Almirantado e a mensagem que mudou a opinião
+      dos Estados Unidos
+    summary: 'Em janeiro de 1917, o chanceler alemão Arthur Zimmermann enviou um telegrama cifrado ao México: se os Estados
+      Unidos entrassem na guerra, o México deveria aliar-se à Alemanha e retomar o Texas, o Novo México e o Arizona. A mensagem
+      passou por cabos diplomáticos americanos, e em Londres os decifradores da Sala 40 a leram. Os cabos cortados, o dilema
+      do almirante Hall, a história de cobertura da Cidade do México, «Não posso negar. É verdade», a recusa do México e a
+      declaração de guerra de abril de 1917.'
+    chapters: ['Londres, janeiro de 1917', I. Os cabos cortados, II. A Sala 40, III. «Blinker» Hall, IV. Ele nos manteve fora
+        da guerra, V. A aposta, VI. O telegrama, VII. Por mãos americanas, VIII. A Sala 40 o lê, IX. O 1º de fevereiro, X.
+        O senhor H na Cidade do México, XI. Entregue ao doutor Page, XII. Não posso negar, XIII. O México diz não, XIV. Um
+        mundo seguro]
+  fr:
+    title: 'Le télégramme Zimmermann : le message secret qui a fait entrer les États-Unis dans la Première Guerre mondiale
+      (1917)'
+    subtitle: Une offre chiffrée au Mexique, une salle de décrypteurs à l'Amirauté et le message qui a fait basculer l'opinion
+      américaine
+    summary: 'En janvier 1917, le ministre allemand des Affaires étrangères Arthur Zimmermann envoya un télégramme chiffré
+      au Mexique : si les États-Unis entraient en guerre, le Mexique devait s''allier à l''Allemagne et reprendre le Texas,
+      le Nouveau-Mexique et l''Arizona. Le message passa par des câbles diplomatiques américains, et à Londres les décrypteurs
+      de la Room 40 le lurent. Les câbles coupés, le dilemme de l''amiral Hall, la couverture de Mexico, « Je ne peux pas
+      le nier. C''est vrai », le refus du Mexique et la déclaration de guerre d''avril 1917.'
+    chapters: ['Londres, janvier 1917', I. Les câbles coupés, II. La Room 40, III. « Blinker » Hall, IV. Il nous a tenus hors
+        de la guerre, V. Le pari, VI. Le télégramme, VII. Entre des mains américaines, VIII. La Room 40 le déchiffre, IX.
+        Le 1er février, X. Monsieur H à Mexico, XI. Remis au docteur Page, XII. Je ne peux pas le nier, XIII. Le Mexique dit
+        non, XIV. Un monde sûr]
+  de:
+    title: 'Das Zimmermann-Telegramm: Die geheime Nachricht, die Amerika in den Ersten Weltkrieg brachte (1917)'
+    subtitle: Ein verschlüsseltes Angebot an Mexiko, ein Raum voller Codeknacker in der Admiralität und die Nachricht, die
+      Amerikas Meinung änderte
+    summary: 'Im Januar 1917 schickte Staatssekretär Arthur Zimmermann ein verschlüsseltes Telegramm nach Mexiko: Falls Amerika
+      in den Krieg eintrete, solle Mexiko sich mit Deutschland verbünden und Texas, New Mexico und Arizona zurückerobern.
+      Die Nachricht lief über amerikanische Diplomatenkabel, und in London lasen die Codeknacker von Room 40 mit. Die gekappten
+      Kabel, Admiral Halls Dilemma, die Tarngeschichte aus Mexiko-Stadt, „Ich kann es nicht leugnen. Es ist wahr“, Mexikos
+      Absage und die Kriegserklärung vom April 1917.'
+    chapters: ['London, Januar 1917', I. Die Kabel werden gekappt, II. Room 40, III. „Blinker“ Hall, IV. Er hielt uns aus
+        dem Krieg, V. Das Wagnis, VI. Das Telegramm, VII. Durch amerikanische Hände, VIII. Room 40 liest mit, IX. Der 1. Februar,
+      X. Mr. H in Mexiko-Stadt, XI. An Dr. Page übergeben, XII. Ich kann es nicht leugnen, XIII. Mexiko sagt nein, XIV. Eine
+        sichere Welt]

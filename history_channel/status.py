@@ -27,17 +27,35 @@ SKIP = {"1918-flu"}          # kept only for comparison (auto vs hand-picked)
 
 # New topics agreed with the owner, started only when the episodes above wait only for Chrome (target date, why)
 PLANNED = [
-    ("d-day-weather-1944", "Jan 2027, Golden Globes 10.01", "film 'Pressure': the forecast that changed D-Day"),
+    ("zimmermann-telegram-1917", "Jan 2027 (telegram 16.01.1917; owner 22.12)", "WWI 110 years: Room 40, the offer to Mexico, US papers"),
+    ("prairie-winter", "Jan 2027 (Children's Blizzard 12.01.1888; owner 22.12)", "how settler families survived the prairie winter 1870-1900"),
     ("nuremberg-1945", "Jan 2027", "Netflix 'Nuremberg': the real trials"),
+    ("tesla-war-of-currents", "Jan-Feb 2027", "Tesla series ep.2: Edison vs Tesla/Westinghouse, AC vs DC"),
     ("lawrence-arab-revolt", "Feb 2027 (owner 20.12)", "Dune Part Three tie-in: Lawrence of Arabia and the Arab Revolt 1916-18"),
+    ("diaz-madero-mexico", "owner 22.12, dictators series #1", "Porfirio Diaz and Francisco Madero 1910-1913"),
+    ("tehlirian-trial-1921", "owner 22.12, accountability series", "Talaat Pasha's assassination and the Tehlirian acquittal 1921"),
+    ("us-enters-wwi-1917", "by 6.04.2027 (110 years; owner 22.12)", "Wilson's speech, Congress vote, posters, the draft"),
+    ("sultana-1865", "by 27.04.2027 (owner 22.12)", "the Sultana explosion on the Mississippi"),
+    ("gilded-age", "owner 22.12", "Gilded Age New York: mansions, Jacob Riis, robber barons"),
+    ("leopold-congo-morel", "owner 22.12, dictators series #2", "Leopold II, Morel, Casement, Twain (no mutilation photos)"),
+    ("lemkin-genocide-word", "owner 22.12, accountability series", "Raphael Lemkin: from 1921 to the 1948 Convention"),
+    ("lincoln-coffin-1901", "owner 22.12", "the 1876 body-snatching plot and the last opening of Lincoln's coffin"),
+    ("paris-expo-1900", "owner 22.12", "Paris World's Fair 1900 (LOC/Commons, no Gallica scans)"),
+    ("sweeney-todd-penny-dreadfuls", "owner 22.12", "Sweeney Todd and Victorian penny dreadfuls (no gore)"),
+    ("mussolini-matteotti-1924", "owner 22.12, dictators series #3", "Matteotti's speech, murder and the Aventine crisis"),
+    ("streicher-nuremberg", "owner 22.12, accountability series", "Streicher convicted for incitement 1946 (courtroom photos only)"),
     ("shamil-caucasus", "spring 2027 (owner 20.12)", "Dune tie-in: Imam Shamil and the Caucasian War (Herbert's Fremen source)"),
-    ("tesla-war-of-currents", "Jan 2027", "Tesla series ep.2: Edison vs Tesla/Westinghouse, AC vs DC"),
+    ("solano-lopez-paraguay", "owner 22.12, dictators series #4", "Paraguayan War 1864-1870"),
+    ("herero-nama-1904", "owner 22.12, accountability series", "Herero and Nama 1904-08, German recognition 2021 (no prisoner photos)"),
+    ("lost-battalion-1918", "autumn 2027 (owner 22.12)", "Argonne 1918, Cher Ami"),
+    ("rtlm-media-trial", "owner 22.12, accountability series", "RTLM and the ICTR media trial (short if few legal images)"),
     ("apollo-11", "any free slot", "what really happened on the Moon (NASA PD, research ready)"),
     ("magellan-1521", "when a slot frees", "Lav Diaz 'Magellan' (Dec 2026)"),
     ("tesla-wardenclyffe", "Feb 2027", "Tesla series: the tower and J.P. Morgan"),
     ("tesla-niagara-1896", "Feb 2027", "Tesla series: Niagara Falls power"),
     ("tesla-colorado-springs-1899", "Feb-Mar 2027", "Tesla series: artificial lightning"),
     ("tesla-radio-marconi", "Mar 2027", "Tesla series: who invented radio"),
+    ("stauffenberg-july-1944", "reserve (owner 22.12): only if enough PD/CC BY images", "dictators series #5"),
 ]
 
 

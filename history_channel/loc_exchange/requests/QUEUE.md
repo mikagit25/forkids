@@ -1471,3 +1471,10 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **vanavara / morning +12** — эвенки и Ванавара начала XX века (Kunstkamera — нет; archive.org: «Тунгусы» этнографические издания до 1929 года), Подкаменная Тунгуска, фактории, Енисейск и Канск 1900–1910-х (LOC Prokudin-Gorsky — Енисей нет, но Сибирь 1910-х есть).
 - **world +4** — газеты 1–4 июля 1908 о «светлых ночах» (Chronicling America: New-York Tribune, The Sun 2–5.07.1908; Trove; Papers Past — только без NC).
 - **theories +5** — газеты 1928–1930 о «сибирском метеорите» (Chronicling America до 1929 года).
+
+## Сервер → Chrome, 22.12 (ночь) — zimmermann-telegram-1917 (решение владельца; выход ~17.01, годовщина 16.01)
+Сценарий готов (~1900 слов, 14 глав), фактчек по Wikipedia, ставлю озвучку. Commons есть: документ NARA, карикатуры 1917, Холл, Бернсторф, Пейдж, Бальфур, Вильсон 2.04.1917. Нужно PD вне Commons:
+- **cables +5** — кабельные суда 1910-х, прокладка/рубка кабеля (LOC, archive.org: «Telegraph and Telephone Age» 1914), карта германских кабелей 1914 (HathiTrust).
+- **decoded / room40 +8** — Old Admiralty Building, Whitehall 1910-х (британские фото до 1957 — Crown copyright истёк; archive.org «The Sphere», «Illustrated War News» 1914–17), шифровальные книги, Альфред Юинг (портреты до 1929).
+- **admitted / page +8** — первые полосы американских газет 1–4 марта 1917 («Germany seeks alliance with Mexico», «Zimmermann admits»): Chronicling America — Evening Star, New-York Tribune, The Sun, El Paso Herald; карикатуры марта 1917 крупнее 700 px (Commons: «Exploding in his Hands», «Some Promise» — только 556–600 px, найти сканы получше).
+- **war +4** — Капитолий 2–6.04.1917, газеты 6–7.04.1917 («War declared»).
