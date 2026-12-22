@@ -1514,3 +1514,11 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **berlin +5** — Берлин-Шарлоттенбург 1910–1925: Hardenbergstraße, Bahnhof Zoo, Kurfürstendamm (открытки до 1929, LOC/archive.org; **не** Bundesarchiv CC BY-SA).
 - **testimony / witnesses +4** — стенограмма процесса «Der Prozess Talaat Pascha» (1921, Wegner) — титул и страницы (archive.org/HathiTrust, PD); Lepsius «Deutschland und Armenien» 1919 — титул.
 - **lemkin +3** — Львовский университет 1920-х (открытки до 1929), Лемкин 1940-х только с ясной PD-лицензией (UN Photo — нет).
+
+## Сервер → Chrome, 22.12 (ночь) — us-enters-wwi-1917 (к 6.04.2027)
+Озвучено 15,8 мин, 69 кадров с Commons (NARA 111-SC/165-WW, LOC). Не хватает ~60 кадров, пусто в главах **neutral / over-there / argonne / flu / silence**. Нужно PD вне Commons:
+- **neutral +6** — LOC: «Лузитания» 1915 (газеты Chronicling America 8.05.1915), Preparedness Parade 1916 (Bain), американские заводы боеприпасов 1915–16.
+- **vote / draft +8** — Chronicling America 3–7.04.1917 и 5–6.06.1917 (заголовки «War declared», «Registration day»), очереди на регистрацию 5.06.1917 (LOC Bain/Harris & Ewing), лотерея 20.07.1917.
+- **over-there / argonne +12** — LOC/NARA (только PD): высадка в Сен-Назере июнь 1917, парад 4 июля 1917 в Париже, Мёз-Аргонн 1918 (без погибших), Сен-Мийель.
+- **flu +4** — Кэмп-Фанстон 1918 (госпиталь — без больных крупным планом), газеты октября 1918 о закрытиях.
+- **silence +3** — Дебс в Кантоне 16.06.1918, газеты сентября 1918 о приговоре.
