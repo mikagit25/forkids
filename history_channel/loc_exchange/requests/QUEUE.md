@@ -1494,3 +1494,16 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
   - **exposed** — The Sun, 25.08.1889, «For Shame, Brown!» (Chronicling America, полоса и вырезка заголовка).
   - **panic** — газеты 12–15.10.1889 о гибели Джона Фикса (только текст/заголовки), гравюры Harper's Weekly/Frank Leslie's 1889 о проводах над Нью-Йорком и их срезке в декабре 1889, North American Review ноябрь–декабрь 1889 (статьи Эдисона и Вестингауза — титулы, HathiTrust).
   - **tesla** — чертежи патентов Теслы 1888 (Google Patents/USPTO — PD), Electrical World 1888 о моторе Теслы.
+
+## Сервер → Chrome, 22.12 (ночь) — lawrence-arab-revolt (февраль 2027, к «Дюне 3»; без кадров фильмов)
+Сценарий (~1990 слов, 14 глав) и 66 фото с Commons (IWM 1916–18, Каркемиш 1913, письма Сайкса–Пико, Хиджазская дорога, Ауда, Дамаск 1918, делегация Фейсала 1919). Нужно немного PD вне Commons:
+- **oxford +4** — Оксфорд 1900-х: Jesus College, Ashmolean, Polstead Road (фото до 1929; британские фото до 1957 с неизвестным автором — проверить), замки крестоносцев 1900–1914 (LOC: American Colony «Kalaat el-Hosn», Matson Collection — no known restrictions).
+- **cairo / revolt +6** — LOC American Colony: Каир 1914–18 (Savoy Hotel), Мекка/Джидда 1910-х, паломники; Lowell Thomas Collection (Marist College — только если PD).
+- **pillars / legend +4** — «Revolt in the Desert» 1927 (титул, иллюстрации Кеннингтона — только если PD в США: издание 1927 без продления), газеты 1919–1920 о шоу Лоуэлла Томаса (Chronicling America до 1929), Clouds Hill 1935 — нет (после 1929, пропустить).
+
+## Сервер → Chrome, 22.12 (ночь) — diaz-madero-mexico (следующая по PLANNED)
+Сценарий (~2600 слов, 13 глав), фактчек 39 пунктов, 79 фото с Commons/LOC (Диас, Мадеро, Ороско, Хуарес 1911, Уэрта, альбом Мануэля Рамоса 1913). **Без фото тел погибших** (их много в архивах 1913 — не брать). Нужно PD вне Commons:
+- **rebellions +3** — портрет Эмилиано Сапаты до 1919 (LOC Bain/G. G. Bain — no known restrictions; не Casasola/INAH, у них лицензия неясна).
+- **centennial +5** — празднование Столетия, сентябрь 1910: Ангел Независимости, Hemiciclo a Juárez, парады (LOC, archive.org «Crónica oficial de las fiestas del primer centenario» 1911 — PD).
+- **ten-days / embassy +8** — Chronicling America 10–25.02.1913: первые полосы (El Paso Herald, Evening Star, New-York Tribune, The Sun) — «Madero arrested», «Huerta president», «Madero and Suarez killed»; LOC Bain: Мехико февраль 1913 (Сьюдадела, разрушенные улицы, без тел), американское посольство в Мехико.
+- **aftermath +3** — газеты 1914–1916 об отставке Уэрты и смерти Диаса (июль 1915, до 1929).

@@ -1,0 +1,412 @@
+title: 'Porfirio Díaz and Francisco Madero: The Mexican Revolution and the Ten Tragic Days (1910-1913)'
+intro_chapter: Mexico City, 22 February 1913
+subtitle: An old general who ruled for thirty-five years, a rich young idealist who challenged him, and the coup that ended
+  Mexico’s first democratic experiment
+slug: diaz-madero-mexico
+language: en
+era: [1876, 1916]
+visual_context: Mexico 1910 1913 Porfirio Díaz Francisco Madero Mexican Revolution Mexico City Decena Trágica Ciudadela Villa
+  Orozco Zapata
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1913, mood: tense}
+thumbnail: {scene: cold-open, big: THE TEN TRAGIC DAYS, small: MEXICO · 1913}
+tags: [Mexican Revolution, Porfirio Díaz, Francisco Madero, Ten Tragic Days, Decena Trágica, Victoriano Huerta, Pancho Villa,
+  Emiliano Zapata, Pascual Orozco, Plan of San Luis Potosí, Creelman interview, Henry Lane Wilson, Pact of the Embassy, Mexico
+    1913, Mexico history, Porfiriato, Ciudad Juárez 1911, history documentary, Archive Tales]
+references: ['Wikipedia: Porfirio Díaz; Francisco I. Madero; Porfiriato; Mexican Revolution; 1910 Mexican general election;
+    Plan of San Luis Potosí; Treaty of Ciudad Juárez; Ten Tragic Days; Victoriano Huerta; Henry Lane Wilson; Pact of the Embassy;
+    Emiliano Zapata; Pancho Villa']
+scenes:
+- id: cold-open
+  narration: 'Just before midnight on the twenty-second of February 1913, two cars left the National Palace in Mexico City.
+    In one sat Francisco Madero, the elected president of Mexico. In the other sat his vice president, José María Pino Suárez.
+    Both had signed their resignations a few days earlier, and they had been told they were being moved to another prison.
+    The cars did not stop at the prison door. They drove on to an empty space behind the walls of the Lecumberri penitentiary.
+    Reporters following on foot heard shots. Fifteen months earlier, Madero had become president after a revolution that ended
+    thirty-five years of rule by one man, Porfirio Díaz. This is the story of the old general, the rich young idealist who
+    challenged him, and how the first democratic experiment of the Mexican Revolution ended in ten tragic days.
+
+    '
+  images:
+  - {file: 'curid:66481254'}
+  - {file: 'curid:51420436'}
+  - {file: 'curid:53445680'}
+  - {file: 'curid:187933390'}
+  - {file: 'curid:44631509'}
+- id: oaxaca
+  chapter: I. The General from Oaxaca
+  date: 1830–1884
+  narration: 'Porfirio Díaz was baptised in the city of Oaxaca, in southern Mexico, on the fifteenth of September 1830. His
+    exact date of birth is unknown. He was the sixth of seven children of a family of modest means. At fifteen he entered
+    a seminary to study for the priesthood, but in 1846, when war broke out with the United States, he joined a battalion
+    from Oaxaca, and his life turned towards soldiering and politics. During the French intervention he fought at the Battle
+    of Puebla in 1862, when the invaders were driven back for a time. A year later he was captured when the French besieged
+    the city again, escaped, and became the military commander of the whole south. After the French were gone, he rebelled
+    against presidents Benito Juárez and Sebastián Lerdo de Tejada on one principle: no re-election. In 1876 he took power
+    in a coup, and was elected the next year. In 1880 he stepped down, and his ally Manuel González served one term. In 1884
+    Díaz came back, abandoned the idea of no re-election, and held office continuously until 1911.
+
+    '
+  images:
+  - {file: 'curid:241960'}
+  - {file: 'curid:44091205'}
+  - {file: 'curid:44631681'}
+  - {file: 'curid:178228890'}
+  - {file: 'curid:30824117'}
+  maps:
+  - match: Porfirio Díaz was baptised in the city of Oaxaca
+    sentences: 1
+    style: spread
+    title: Mexico, 1876–1911
+    region: [-118, 14, -86, 33]
+    points:
+    - [-96.73, 17.06, Oaxaca]
+    - [-99.13, 19.43, Mexico City]
+    - [-98.2, 19.04, Puebla]
+    - [-96.13, 19.17, Veracruz]
+    - [-101.98, 25.43, Parras]
+    - [-106.49, 31.74, Ciudad Juárez]
+- id: order
+  chapter: II. Order and Progress
+  date: 1884–1910
+  narration: 'The slogan of his era was order and progress: without political order, there could be no growth. Díaz invited
+    foreign investment, and the money built railways. Mexico had no navigable rivers, and its roads were often impassable
+    in the rainy season, so the railways transformed the economy. Telegraph lines ran beside the tracks. Orders from Mexico
+    City now reached every region instantly, and the rural police, the Rurales, could be loaded onto trains with their horses
+    and sent to crush any revolt. Díaz''s policy towards opponents was called pan o palo, bread or the bludgeon. His advisers,
+    the Científicos, the men of science, believed in progress directed from above. But the progress was unequal. In central
+    Mexico, village and indigenous lands were taken over as the great estates, the haciendas, expanded, often in the hands
+    of foreign investors. The census of 1910 found that only a third of men and about a quarter of women could read. Mexico
+    had peace, and a measure of growth, but one man had held power for a generation.
+
+    '
+  images:
+  - {file: 'curid:66960962'}
+  - {file: 'curid:35426247'}
+  - {file: 'curid:66481383'}
+  - {file: 'curid:66803017'}
+  - {file: 'curid:66481405'}
+  - {file: 'curid:30834536'}
+  - {file: 'curid:30838500'}
+  - {file: 'curid:30855544'}
+- id: madero
+  chapter: III. The Rich Man's Son
+  date: 1873–1903
+  narration: 'Francisco Ignacio Madero was born on the thirtieth of October 1873 at the hacienda of El Rosario, near Parras
+    in the northern state of Coahuila. His grandfather Evaristo had built a huge fortune in transport, cotton, textiles, mining
+    and banking, and by 1910 the family was one of the richest in Mexico. Francisco was a sickly child and grew into a small
+    man. He was educated in France, at the Lycée Hoche in Versailles and the business school HEC in Paris, and then studied
+    agriculture at the University of California, Berkeley. In Paris he became a devoted follower of Spiritism, and came to
+    believe that he was a medium. In 1893 he returned to manage a family hacienda at San Pedro, Coahuila. He brought in irrigation
+    and new cotton machinery, paid his workers well, gave them medical examinations, and built schools and community kitchens.
+    He became a vegetarian and gave up alcohol and tobacco. In 1903 he married Sara Pérez. That same year, the governor of
+    Nuevo León violently broke up a political demonstration, and Madero decided to go into politics.
+
+    '
+  images:
+  - {file: 'curid:53937348'}
+  - {file: 'curid:51417305'}
+  - {file: 'curid:30854043'}
+- id: interview
+  chapter: IV. The Interview
+  date: 1908–1909
+  narration: 'In February 1908, the American magazine Pearson''s published an interview with Díaz by the journalist James
+    Creelman. The president said that Mexico was ready for democracy, and that the election of 1910 would be free. Madero
+    took him at his word. He spent 1908 writing a book, which he believed was guided by spirits, among them Benito Juárez
+    himself. The Presidential Succession in 1910 was published in January 1909 and became a bestseller. It said that the concentration
+    of power in one man for so long had made Mexico sick, and reminded readers that Díaz''s own slogan in 1871 had been No
+    Re-election. Madero admitted that Díaz had brought peace and growth, but listed what it had cost: the brutal treatment
+    of the Yaqui people, the repression of the miners of Cananea, and too many concessions to the United States. People began
+    to call Madero the Apostle of Democracy. He sold much of his property, often at a loss, to pay for the anti-re-election
+    movement. Díaz decided to run again anyway. In October 1909 he met President William Howard Taft at El Paso and Ciudad
+    Juárez, the first meeting ever between a Mexican and an American president.
+
+    '
+  images:
+  - {file: 'curid:11851419'}
+  - {file: 'curid:72828203'}
+  - {file: 'curid:6044727'}
+  - {file: 'curid:44090962'}
+- id: centennial
+  chapter: V. The Centennial
+  date: '1910'
+  narration: 'In April 1910 the Anti-Re-electionist Party chose Madero as its candidate. On the sixteenth of April he met
+    Díaz alone at the president''s residence. The only account is Madero''s own. He left convinced that the old man was out
+    of touch and would never give up power. He campaigned across the country, and everywhere crowds of thousands came to hear
+    him. On the sixth of June 1910 he was arrested in Monterrey and sent to prison in San Luis Potosí. About five thousand
+    other members of his movement were jailed too. On the twenty-first of June, while Madero sat in prison, an election was
+    held that gave Díaz an unbelievably large victory. Then the country celebrated. 1910 was the hundredth anniversary of
+    the revolt of Miguel Hidalgo, the beginning of the war of independence. The official programme for the centennial showed
+    three figures: Hidalgo, Benito Juárez labelled Law, and Porfirio Díaz labelled Peace. In September Díaz inaugurated the
+    Monument to Independence with its golden angel, and a great monument to Juárez by the Alameda park.
+
+    '
+  images:
+  - {file: 'curid:1493874'}
+  - {file: 'curid:6044767'}
+  - {file: 'curid:44019723'}
+  - {file: 'curid:66962177'}
+  - {file: 'curid:30830733'}
+- id: escape
+  chapter: VI. The Escape
+  date: October–November 1910
+  narration: 'Madero''s father used his influence and posted bond, so Madero was allowed to ride around San Luis Potosí on
+    horseback during the day. On the fourth of October 1910 he galloped away from his guards and hid with sympathisers in
+    a nearby village. Three days later railway workers smuggled him across the border to the United States, hidden in a baggage
+    car. In San Antonio, Texas, he issued the Plan of San Luis Potosí, dated as if written in Mexico. It declared the election
+    null and void, named Madero provisional president, promised to return land to villages and freedom to political prisoners,
+    and called for an armed uprising to begin at six in the evening on the twentieth of November 1910. On that day Madero
+    came to the border expecting four hundred men raised by his uncle. His uncle arrived late, with ten. Madero postponed
+    the revolution and travelled incognito to New Orleans. It looked like a failure. But in the northern state of Chihuahua,
+    his ally Abraham González had recruited two men who knew how to fight: Pancho Villa and Pascual Orozco.
+
+    '
+  images:
+  - {file: 'curid:53634740'}
+  - {file: 'curid:2292120'}
+  - {file: 'curid:67071609'}
+  - {file: 'curid:6044735'}
+  - {file: 'curid:6044800'}
+  maps:
+  - match: Three days later railway workers smuggled him across the border
+    sentences: 1
+    style: route
+    title: Escape, October 1910
+    region: [-104, 21, -96, 31]
+    points:
+    - [-100.98, 22.15, San Luis Potosí]
+    - [-100.32, 25.67, Monterrey]
+    - [-99.51, 27.5, Laredo]
+    - [-98.49, 29.42, San Antonio]
+- id: juarez
+  chapter: VII. Ciudad Juárez
+  date: '1911'
+  narration: 'Madero crossed into Chihuahua on the fourteenth of February 1911. On the sixth of March he led one hundred and
+    thirty men against the town of Casas Grandes. The attack ended in heavy losses, and Madero was slightly wounded in the
+    right arm. He learned that he was not a military leader. But the revolt was spreading. By April it had reached eighteen
+    states, including Morelos in the south, where the peasant leader was Emiliano Zapata. In early May Madero wanted to extend
+    a ceasefire, but Villa and Orozco attacked the border city of Ciudad Juárez without orders on the eighth of May. After
+    two days of bloody fighting the city surrendered, and it was clear that Díaz could no longer hold power. On the twenty-first
+    of May the Treaty of Ciudad Juárez was signed. Díaz resigned and at the end of May left for exile in Europe. He was escorted
+    to the port of Veracruz by General Victoriano Huerta. On the seventh of June 1911 Madero entered Mexico City in triumph,
+    greeted by huge crowds shouting Viva Madero.
+
+    '
+  images:
+  - {file: 'curid:6044813'}
+  - {file: 'curid:67170942'}
+  - {file: 'curid:73384811'}
+  - {file: 'curid:53631449'}
+  - {file: 'curid:11795448'}
+  - {file: 'curid:9528363'}
+  - {file: 'curid:53243286'}
+  - {file: 'curid:68066458'}
+  - {file: 'curid:67051104'}
+  - {file: 'curid:8643100'}
+  maps:
+  - match: Madero crossed into Chihuahua on the fourteenth of February 1911
+    sentences: 1
+    style: spread
+    title: The revolt in the north, 1911
+    region: [-112, 24, -96, 33]
+    points:
+    - [-106.49, 31.74, Ciudad Juárez]
+    - [-107.95, 30.37, Casas Grandes]
+    - [-106.09, 28.63, Chihuahua]
+    - [-98.49, 29.42, San Antonio]
+- id: apostle
+  chapter: VIII. The Apostle in Power
+  date: 1911–1912
+  narration: 'But Madero did not want to come to power by force of arms. Under the treaty, a diplomat of the old regime, Francisco
+    León de la Barra, became interim president until new elections. The Congress chosen in 1910 stayed in place, and so did
+    the Federal Army that the revolution had just defeated. Madero called on his own revolutionary fighters to disband. Some
+    of his allies warned him that the treaty gave away everything the revolution had won. In the autumn he was elected by
+    a landslide, and on the sixth of November 1911 he was sworn in as president. He freed political prisoners and abolished
+    the death penalty. Elections in the states were free and fair. A department of labour was created, and unions were allowed
+    to organise freely. After decades of censorship, the newspapers attacked him without mercy. His brother Gustavo said that
+    the newspapers bit the hand that had taken off their muzzle, but Madero refused to bring back censorship. Soon after taking
+    office he became the first head of state in the world to fly in an aeroplane, and the press mocked that too.
+
+    '
+  images:
+  - {file: 'curid:67169951'}
+  - {file: 'curid:68111918'}
+  - {file: 'curid:67643605'}
+  - {file: 'curid:67883260'}
+  - {file: 'curid:53634728'}
+- id: rebellions
+  chapter: IX. Rebellions
+  date: 1911–1912
+  narration: 'Many who had fought for him expected land, and land reform did not come quickly. On the twenty-fifth of November
+    1911, less than three weeks into the new presidency, Emiliano Zapata proclaimed the Plan of Ayala in Morelos, demanded
+    the land be given back to the villages, and declared himself in rebellion. The Federal Army failed to crush him. In December
+    General Bernardo Reyes rose in the north and surrendered after eleven days. In March 1912 Pascual Orozco, the man who
+    had taken Ciudad Juárez, turned against Madero with the backing of the great landowners of Chihuahua and an army of up
+    to eight thousand men. He crushed the first force sent against him, and its commander, the Secretary of War, took his
+    own life. General Victoriano Huerta took command, defeated Orozco in three battles, and drove him into the United States.
+    During that campaign Huerta ordered Pancho Villa shot for disobedience. Madero commuted the sentence, and Villa was sent
+    to prison in Mexico City, from which he escaped on Christmas Day 1912. In October 1912 Félix Díaz, the nephew of the old
+    president, rebelled in Veracruz. He was captured, and the courts spared his life. He was sent to the same prison as Bernardo
+    Reyes, and the two of them plotted.
+
+    '
+  images:
+  - {file: 'curid:143002123'}
+  - {file: 'curid:30737166'}
+  - {file: 'curid:66923812'}
+  - {file: 'curid:67062702'}
+  - {file: 'curid:8707039'}
+  - {file: 'curid:6044807'}
+  - {file: 'curid:8729380'}
+- id: ambassador
+  chapter: X. The Ambassador
+  date: 1912–1913
+  narration: 'The United States had been cautiously hopeful about Madero. He had kept the army and the bureaucracy, and he
+    moved slowly on land. But he resisted American pressure on a series of issues. He did not hand over the oil industry to
+    Standard Oil, as some had expected. He refused to pay American claims for damages outside a joint commission. And the
+    new freedom to organise brought strikes at American companies. The American ambassador, Henry Lane Wilson, turned against
+    him. He ran a campaign of propaganda and disinformation, alarming American residents and feeding hostile stories to newspapers
+    in the United States. Rebellions against Madero increasingly found support among American business interests.
+
+    '
+  images:
+  - {file: 'curid:67129388'}
+  - {file: 'curid:66695704'}
+  - {file: 'curid:53246157'}
+- id: ten-days
+  chapter: XI. The Ten Tragic Days
+  date: 9–19 February 1913
+  narration: 'In the early morning of the ninth of February 1913, military cadets and soldiers freed Félix Díaz and Bernardo
+    Reyes from prison. Reyes rode at the head of a column to the National Palace, expecting it to be handed over to him. The
+    palace guard had been warned, and opened fire. Reyes fell from his horse mortally wounded. When the shooting stopped,
+    about four hundred people lay dead and more than a thousand were wounded, many of them spectators. The rebels retreated
+    to the city arsenal, the Ciudadela, and began shelling the centre of the capital. The commander of the palace, General
+    Lauro Villar, was among the wounded. Victoriano Huerta, then without a command because of an eye condition, offered his
+    services, and Madero made him commander of the army in the capital. For ten days the artillery duel went on over the streets
+    of Mexico City, killing and wounding civilians and wrecking the downtown. Ambassador Wilson told Madero''s foreign minister
+    that the president ought to resign. The diplomats sent the Spanish minister to tell Madero to resign. Madero replied that
+    diplomats had no right to interfere, and that he was the constitutional president. But Huerta had secretly joined the
+    plot.
+
+    '
+  images:
+  - {file: 'curid:45599090'}
+  - {file: 'curid:27103928'}
+  - {file: 'curid:53445670'}
+  - {file: 'curid:53445719'}
+  - {file: 'curid:53445701'}
+  - {file: 'curid:67146625'}
+- id: embassy
+  chapter: XII. The Pact of the Embassy
+  date: 18–22 February 1913
+  narration: 'On the eighteenth of February, Gustavo Madero ate with Huerta and other men at the Gambrinus restaurant. At
+    the end of the meal they seized him. Soon afterwards General Aureliano Blanquet arrested the president and the vice president
+    in the National Palace. At two in the afternoon Ambassador Wilson telegraphed Washington that Madero had been arrested.
+    The next day the two rebel generals, Huerta and Félix Díaz, met at the American embassy, with Wilson mediating, to agree
+    who would lead the new government. The agreement became known as the Pact of the Embassy. Huerta would be president. That
+    night, within an hour of the meeting, Gustavo Madero was killed at the Ciudadela. Madero and Pino Suárez signed their
+    resignations, expecting to be allowed to go into exile. Instead, on the night of the twenty-second, they were driven out
+    of the palace under the command of Major Francisco Cárdenas of the Rurales and shot behind the penitentiary. Cárdenas
+    told an American correspondent that armed men had attacked the cars. Historians still debate exactly who gave the order,
+    but there is strong evidence that it came from Huerta, and that Wilson knew.
+
+    '
+  images:
+  - {file: 'curid:201825462'}
+  - {file: 'curid:67132557'}
+  - {file: 'curid:66927185'}
+  - {file: 'curid:53242984'}
+- id: aftermath
+  chapter: XIII. What Came After
+  date: 1913–1916
+  narration: 'The plotters had expected the country to accept them. It did not. In the north, Venustiano Carranza, the governor
+    of Coahuila, refused to recognise Huerta and raised the Constitutionalist Army. Pancho Villa crossed back from El Paso
+    into Mexico, and Zapata kept fighting in the south. In Washington, Woodrow Wilson became president in March 1913. He was
+    appalled to learn of the American ambassador''s role, refused to recognise Huerta''s government, and recalled Henry Lane
+    Wilson. After seventeen months, in July 1914, Huerta''s Federal Army collapsed, and he fled to Spain. In June 1915 he
+    came to the United States and was arrested in New Mexico, near the border, on his way to meet Pascual Orozco. He died
+    in American custody on the thirteenth of January 1916. Porfirio Díaz never returned to Mexico. He died in exile in Paris
+    on the second of July 1915, and was buried in the cemetery of Montparnasse. Félix Díaz, the nephew who had claimed his
+    name, was forced into exile several times. The revolutionary factions that had united against Huerta turned on one another,
+    and Mexico entered a new stage of civil war.
+
+    '
+  images:
+  - {file: 'curid:67148290'}
+  - {file: 'curid:179269281'}
+  - {file: 'curid:66475781'}
+  - {file: 'curid:27104533'}
+  - {file: 'curid:100041886'}
+  - {file: 'curid:197035042'}
+- id: closing
+  narration: 'The Mexican Revolution went on until 1920, and hundreds of thousands of people died. Madero''s own presidency
+    had disappointed many of those who hoped for change. He had kept the old army, moved slowly on land, and trusted the wrong
+    men. But his murder made him something else. As one historian put it, Madero the martyr meant more to the soul of Mexico
+    than Madero the president. The man who had asked only for a free election and no re-election became the symbol that united
+    the revolution against the generals who killed him. In Mexico City today, a street in the historic centre is named Avenida
+    Madero. The story began with an old general promising a journalist that his country was ready for democracy. Mexico would
+    spend the next ten years finding out what that promise would cost.
+
+    '
+  images:
+  - {file: 'curid:89026018'}
+  - {file: 'curid:84527666'}
+  - {file: 'curid:53242929'}
+summary: Porfirio Díaz ruled Mexico for thirty-five years under the slogan order and progress. In 1908 he told an American
+  journalist that Mexico was ready for democracy. Francisco Madero, the idealistic son of one of the richest families in Mexico,
+  took him at his word. The real story of the 1910 election, Madero's arrest and escape, the Plan of San Luis Potosí, Pancho
+  Villa and Pascual Orozco at Ciudad Juárez, the fall of Díaz, Madero's presidency, the rebellions of Zapata, Reyes, Orozco
+  and Félix Díaz, the role of the American ambassador Henry Lane Wilson, the Ten Tragic Days of February 1913, the Pact of
+  the Embassy and the murder of Madero and Pino Suárez. Told with photographs, newspapers and maps of the time.
+localizations:
+  es:
+    title: 'Porfirio Díaz y Francisco Madero: la Revolución mexicana y la Decena Trágica (1910-1913)'
+    subtitle: Un viejo general que gobernó treinta y cinco años, un joven idealista rico que lo desafió y el golpe que acabó
+      con el primer experimento democrático de México
+    summary: Porfirio Díaz gobernó México durante treinta y cinco años bajo el lema orden y progreso. En 1908 dijo a un periodista
+      estadounidense que México estaba listo para la democracia. Francisco Madero, hijo idealista de una de las familias más
+      ricas del país, lo tomó al pie de la letra. La historia real de la elección de 1910, el arresto y la fuga de Madero,
+      el Plan de San Luis, Villa y Orozco en Ciudad Juárez, la caída de Díaz, la presidencia de Madero, las rebeliones, el
+      papel del embajador Henry Lane Wilson, la Decena Trágica, el Pacto de la Embajada y el asesinato de Madero y Pino Suárez.
+    chapters: ['Ciudad de México, 22 de febrero de 1913', I. El general de Oaxaca, II. Orden y progreso, III. El hijo del
+        rico, IV. La entrevista, V. El Centenario, VI. La fuga, VII. Ciudad Juárez, VIII. El Apóstol en el poder, IX. Rebeliones,
+      X. El embajador, XI. La Decena Trágica, XII. El Pacto de la Embajada, XIII. Lo que vino después]
+  pt:
+    title: 'Porfirio Díaz e Francisco Madero: a Revolução Mexicana e os Dez Dias Trágicos (1910-1913)'
+    subtitle: Um velho general que governou por trinta e cinco anos, um jovem idealista rico que o desafiou e o golpe que
+      encerrou a primeira experiência democrática do México
+    summary: Porfirio Díaz governou o México por trinta e cinco anos sob o lema ordem e progresso. Em 1908 disse a um jornalista
+      americano que o México estava pronto para a democracia. Francisco Madero, filho idealista de uma das famílias mais ricas
+      do país, levou-o a sério. A história real da eleição de 1910, a prisão e a fuga de Madero, o Plano de San Luis Potosí,
+      Villa e Orozco em Ciudad Juárez, a queda de Díaz, a presidência de Madero, as rebeliões, o papel do embaixador Henry
+      Lane Wilson, os Dez Dias Trágicos, o Pacto da Embaixada e o assassinato de Madero e Pino Suárez.
+    chapters: ['Cidade do México, 22 de fevereiro de 1913', I. O general de Oaxaca, II. Ordem e progresso, III. O filho do
+        homem rico, IV. A entrevista, V. O Centenário, VI. A fuga, VII. Ciudad Juárez, VIII. O Apóstolo no poder, IX. Rebeliões,
+      X. O embaixador, XI. Os Dez Dias Trágicos, XII. O Pacto da Embaixada, XIII. O que veio depois]
+  fr:
+    title: 'Porfirio Díaz et Francisco Madero : la révolution mexicaine et la Décade tragique (1910-1913)'
+    subtitle: Un vieux général au pouvoir pendant trente-cinq ans, un jeune idéaliste fortuné qui l'a défié, et le coup d'État
+      qui mit fin à la première expérience démocratique du Mexique
+    summary: Porfirio Díaz a gouverné le Mexique pendant trente-cinq ans sous la devise ordre et progrès. En 1908, il déclara
+      à un journaliste américain que le Mexique était prêt pour la démocratie. Francisco Madero, fils idéaliste de l'une des
+      familles les plus riches du pays, le prit au mot. La vraie histoire de l'élection de 1910, de l'arrestation et de l'évasion
+      de Madero, du plan de San Luis Potosí, de Villa et Orozco à Ciudad Juárez, de la chute de Díaz, de la présidence de
+      Madero, des rébellions, du rôle de l'ambassadeur Henry Lane Wilson, de la Décade tragique, du pacte de l'ambassade et
+      de l'assassinat de Madero et Pino Suárez.
+    chapters: ['Mexico, 22 février 1913', I. Le général d’Oaxaca, II. Ordre et progrès, III. Le fils de riche, IV. L’entretien,
+      V. Le Centenaire, VI. L’évasion, VII. Ciudad Juárez, VIII. L’Apôtre au pouvoir, IX. Rébellions, X. L’ambassadeur, XI.
+        La Décade tragique, XII. Le pacte de l’ambassade, XIII. Ce qui suivit]
+  de:
+    title: 'Porfirio Díaz und Francisco Madero: Die Mexikanische Revolution und die Zehn tragischen Tage (1910-1913)'
+    subtitle: Ein alter General, der fünfunddreißig Jahre regierte, ein reicher junger Idealist, der ihn herausforderte, und
+      der Putsch, der Mexikos erstes demokratisches Experiment beendete
+    summary: Porfirio Díaz regierte Mexiko fünfunddreißig Jahre lang unter dem Motto Ordnung und Fortschritt. 1908 sagte er
+      einem amerikanischen Journalisten, Mexiko sei bereit für die Demokratie. Francisco Madero, idealistischer Sohn einer
+      der reichsten Familien des Landes, nahm ihn beim Wort. Die wahre Geschichte der Wahl von 1910, Maderos Verhaftung und
+      Flucht, des Plans von San Luis Potosí, Villa und Orozco in Ciudad Juárez, des Sturzes von Díaz, Maderos Präsidentschaft,
+      der Aufstände, der Rolle des Botschafters Henry Lane Wilson, der Zehn tragischen Tage, des Botschaftspakts und der Ermordung
+      Maderos und Pino Suárez’.
+    chapters: ['Mexiko-Stadt, 22. Februar 1913', I. Der General aus Oaxaca, II. Ordnung und Fortschritt, III. Der Sohn des
+        reichen Mannes, IV. Das Interview, V. Die Hundertjahrfeier, VI. Die Flucht, VII. Ciudad Juárez, VIII. Der Apostel
+        an der Macht, IX. Aufstände, X. Der Botschafter, XI. Die Zehn tragischen Tage, XII. Der Botschaftspakt, XIII. Was
+        danach kam]
