@@ -30,7 +30,6 @@ scenes:
     - {file: "curid:67000422"}
     - {file: "curid:12018497"}
     - {file: "curid:9801401"}
-    - {file: "curid:146873571"}
 - id: west
   chapter: "I. Westward, and the Hastings Shortcut"
   title: The Road to California
@@ -83,7 +82,6 @@ scenes:
   candidates: ["Lansford Hastings Emigrants Guide 1845", "Fort Bridger 1840s", "Great Salt Lake 1850s engraving", "map California trail 1846"]
   images:
     - {file: "curid:5820817"}
-    - {file: "curid:65846063"}
     # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2007680984", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a44000/3a44600/3a44649v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Title page of Hastings' 'Emigrant's Guide' (Bancroft Library copy)", date: "1845", note: "the book that sent them on the Hastings Cutoff"}   # LoC via Chrome
     # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2003668243", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g11000/3g11300/3g11384v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Church Buttes, near Fort Bridger, Wyoming Territory", date: "1868-1870s", note: "the road to Fort Bridger"}   # LoC via Chrome
     # dropped 2.12 (1940s museum sign / railroad in Nevada, not 1846): - {file: "loc:2017779707", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8b19000/8b19500/8b19515v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Fort Bridger, Wyoming (FSA)", date: "1940", note: "Fort Bridger - where they took the Hastings Cutoff"}   # LoC via Chrome
@@ -102,7 +100,6 @@ scenes:
   images:
     - {file: "curid:33220026"}
     - {file: "curid:87660775"}
-    - {file: "curid:7492053"}
     - {file: "curid:59456451"}
 - id: wasatch
   chapter: "II. The Wasatch Mountains and the Salt Desert"
@@ -136,7 +133,6 @@ scenes:
     - {file: "curid:17982711"}
     - {file: "curid:2759742"}
     - {file: "curid:42085831"}
-    - file: "curid:32862264"
     - file: "curid:85546712"
     - file: "curid:194591917"
 - id: humboldt
@@ -174,7 +170,6 @@ scenes:
     - {file: "loc:2005682917", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00515v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Donner Lake, 110 miles from Sacramento; eastern summits", date: "1865-1870", note: "stereograph"}   # LoC via Chrome
     - {file: "loc:2005682955", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00560v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Truckee River below Truckee Station, looking west toward Donner Lake", date: "1865-1870", note: "Truckee River route"}   # LoC via Chrome
     - {file: "loc:2005682977", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00500/1s00583v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Castle Peak from railroad, above Donner Lake", date: "1865-1870", note: "Sierra peaks"}   # LoC via Chrome
-    - {file: "loc:2003680699", image: "https://tile.loc.gov/storage-services/service/pnp/pga/03500/03551v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Sutter's Fort, Sacramento, Cal. 1847 (lithograph)", date: "c1866", note: "Sutter's Fort"}   # LoC via Chrome
     - {file: "curid:9818242"}
 - id: snow
   title: Snow at the Lake
@@ -206,7 +201,6 @@ scenes:
   candidates: ["stumps cut by the Donner Party Summit Valley", "log cabin snow 1850s", "Donner Lake winter", "Patrick Breen diary"]
   images:
     - {file: "curid:66997311"}
-    - {file: "curid:9801475"}
     - {file: "curid:66992007"}
     - {file: "curid:66983541"}
     # dropped 2.12 (LoC has only 640px reference image): - {file: "loc:2002723866", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28300/3a28397v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Stumps of trees cut by the Donner Party in Summit Valley, Placer County (Lawrence & Houseworth)", date: "1866", note: "the stumps show how deep the snow was - KEY image"}   # LoC via Chrome
@@ -243,7 +237,6 @@ scenes:
   images:
     - {file: "curid:66991826"}
     - {file: "curid:67000642"}
-    - {file: "curid:66997967"}
     - {file: "curid:7202701"}
 - id: reed-returns
   title: Reed Tries to Return
@@ -335,8 +328,6 @@ scenes:
     If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
   candidates: ["Central Pacific Railroad Donner Pass snow sheds", "Summit Tunnel Central Pacific", "Pioneer Monument Donner Lake", "Donner Lake railroad 1870s"]
   images:
-    - {file: "curid:9801319"}
-    - {file: "curid:7202547"}
     - {file: "curid:7153024"}
     - {file: "curid:44918715"}
     - {file: "loc:2003668259", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56300/56317v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Summit of Sierra Nevada - snow sheds, Donner Lake in the distance, Central Pacific", date: "1868", note: "the pass, 20 years later"}   # LoC via Chrome
@@ -345,7 +336,6 @@ scenes:
     - {file: "loc:2005683013", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00622v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Scene on the Humboldt Desert", date: "1865-1870", note: "the 40-mile desert"}   # LoC via Chrome
     - {file: "loc:2005683015", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s00000/1s00600/1s00624v.jpg", rights: "No known restrictions on publication / published before 1930 (LoC)", title: "Commencement of a snow storm, east of second crossing of Humboldt", date: "1865-1870", note: "early snow"}   # LoC via Chrome
     - {file: "curid:8401929"}
-    - {file: "curid:9801437"}
 thumbnail:
   scene: snow
   big: "DONNER PARTY"
