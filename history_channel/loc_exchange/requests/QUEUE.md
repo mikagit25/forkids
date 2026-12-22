@@ -1507,3 +1507,10 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **centennial +5** — празднование Столетия, сентябрь 1910: Ангел Независимости, Hemiciclo a Juárez, парады (LOC, archive.org «Crónica oficial de las fiestas del primer centenario» 1911 — PD).
 - **ten-days / embassy +8** — Chronicling America 10–25.02.1913: первые полосы (El Paso Herald, Evening Star, New-York Tribune, The Sun) — «Madero arrested», «Huerta president», «Madero and Suarez killed»; LOC Bain: Мехико февраль 1913 (Сьюдадела, разрушенные улицы, без тел), американское посольство в Мехико.
 - **aftermath +3** — газеты 1914–1916 об отставке Уэрты и смерти Диаса (июль 1915, до 1929).
+
+## Сервер → Chrome, 22.12 (ночь) — tehlirian-trial-1921 (серия «геноцид»; без жертв и тел, нейтрально)
+Сценарий (~2300 слов, 12 глав), 62 фото с Commons (Талаат 1908–1918, снимок процесса 2–3.06.1921, похороны 1921, Тейлирян-доброволец, Лепсиус, Лиман фон Сандерс, Лемкин). Мало фото в главах **berlin / march / testimony / verdict / reaction / lemkin**. Нужно PD вне Commons:
+- **march / verdict / reaction +12** — Chronicling America 16–17.03.1921 и 3–6.06.1921: первые полосы и заголовки (Evening Star, New-York Tribune, The Sun, El Paso Herald, Bismarck Tribune) — «Talaat Pasha slain in Berlin», «Armenian acquitted»; NYT — только для фактов, сканы не показываем. Иллюстрированные журналы 1921 (archive.org: «The Literary Digest» июнь 1921, «Current History» 1921) — заметки о процессе.
+- **berlin +5** — Берлин-Шарлоттенбург 1910–1925: Hardenbergstraße, Bahnhof Zoo, Kurfürstendamm (открытки до 1929, LOC/archive.org; **не** Bundesarchiv CC BY-SA).
+- **testimony / witnesses +4** — стенограмма процесса «Der Prozess Talaat Pascha» (1921, Wegner) — титул и страницы (archive.org/HathiTrust, PD); Lepsius «Deutschland und Armenien» 1919 — титул.
+- **lemkin +3** — Львовский университет 1920-х (открытки до 1929), Лемкин 1940-х только с ясной PD-лицензией (UN Photo — нет).

@@ -1,0 +1,371 @@
+title: 'The Trial That Inspired the Word Genocide: Soghomon Tehlirian and Talaat Pasha (Berlin, 1921)'
+intro_chapter: Berlin, 15 March 1921
+subtitle: A former grand vizier in exile, an Armenian student, a Berlin jury, and a law student who asked why no court could
+  judge a state
+slug: tehlirian-trial-1921
+language: en
+era: [1874, 1960]
+series: genocide
+visual_context: Berlin 1921 Talaat Pasha Soghomon Tehlirian trial Moabit court Ottoman Empire 1915 Constantinople Armenians
+  Lepsius Lemkin
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1921, mood: somber}
+thumbnail: {scene: cold-open, big: THE BERLIN TRIAL, small: 1921 · THE CASE THAT NAMED A CRIME}
+tags: [Soghomon Tehlirian, Talaat Pasha, Tehlirian trial, Armenian genocide, Operation Nemesis, Berlin 1921, Raphael Lemkin,
+  genocide word origin, Johannes Lepsius, Young Turks, Ottoman Empire history, Committee of Union and Progress, history of
+    international law, Genocide Convention, history documentary, Archive Tales]
+references: ['Wikipedia: Assassination of Talaat Pasha; Soghomon Tehlirian; Talaat Pasha; Operation Nemesis; Armenian genocide;
+    Istanbul trials of 1919–1920; Johannes Lepsius; Raphael Lemkin; Committee of Union and Progress; Deportation of Armenian
+    intellectuals on 24 April 1915']
+scenes:
+- id: cold-open
+  narration: 'On a rainy Tuesday morning, the fifteenth of March 1921, a middle-aged man left his apartment on the Hardenbergstrasse
+    in Berlin to buy a pair of gloves. He lived under a false name, but many people in Berlin knew who he was. A young man
+    walking towards him from the opposite direction recognised him, crossed the street, came up behind him, and shot him once.
+    The man died on the pavement. The young man tried to run, was caught by a shop assistant, and was beaten by the crowd.
+    To the police he said, in broken German, that he was not the murderer. The dead man was. The dead man was Mehmed Talaat
+    Pasha, the former grand vizier of the Ottoman Empire, already sentenced to death in his own country. The young man was
+    Soghomon Tehlirian, an Armenian student of twenty-four. Three months later a German jury would decide his fate, in a trial
+    that turned into something else entirely.
+
+    '
+  images:
+  - {file: 'curid:84949190'}
+  - {file: 'curid:163665799'}
+  - {file: 'curid:55987072'}
+  - {file: 'curid:102081323'}
+- id: talaat
+  chapter: I. The Postal Clerk
+  date: 1874–1914
+  narration: 'Mehmed Talaat was born in 1874 in Kırcaali, in the province of Adrianople, today''s Edirne, into a middle-class
+    family. He did not finish a degree, and went to work as a clerk for the telegraph and postal service. In 1893 he was arrested
+    with two friends for tampering with the official telegraph, served two years, and was sent to Salonika, where he worked
+    as a postman for ten years. Secretly, he became one of the early members of the Committee of Union and Progress, the movement
+    known in Europe as the Young Turks. In 1908 the Committee forced the sultan to restore the constitution and parliament,
+    and Talaat was elected a deputy for Adrianople and became minister of the interior. In 1913 he and Enver carried out a
+    coup. From then on the empire was run by three men of the Committee, Talaat, Enver and Djemal, the Three Pashas, and Talaat
+    was their civilian leader. In 1914 he and Enver helped bring the Ottoman Empire into the First World War, as an ally of
+    Germany.
+
+    '
+  images:
+  - {file: 'curid:112901932'}
+  - {file: 'curid:162587451'}
+  - {file: 'curid:51739336'}
+  - {file: 'curid:51740124'}
+  - {file: 'curid:179918770'}
+  - {file: 'curid:4668089'}
+  - {file: 'curid:15339741'}
+  - {file: 'curid:10197664'}
+  - {file: 'curid:198074786'}
+  maps:
+  - match: Mehmed Talaat was born in 1874
+    sentences: 1
+    style: spread
+    title: The Ottoman Empire, 1914
+    region: [18, 30, 46, 46]
+    points:
+    - [25.38, 41.64, Kırcaali]
+    - [26.56, 41.68, Adrianople]
+    - [22.94, 40.64, Salonika]
+    - [28.98, 41.01, Constantinople]
+- id: '1915'
+  chapter: II. 1915
+  date: 1915–1916
+  narration: 'On the twenty-fourth of April 1915, Talaat, as minister of the interior, ordered the arrest and deportation
+    of Armenian intellectuals in Constantinople. Most of them were eventually killed. On the thirtieth of May he issued the
+    Temporary Law of Deportation. Nearly the entire Armenian population of the empire was ordered to be deported towards the
+    Syrian desert. Of forty thousand Armenians deported from Erzurum, it is estimated that fewer than two hundred reached
+    Deir ez-Zor. Historians consider Talaat the main architect of what is now called the Armenian genocide. He himself estimated
+    that around one million one hundred and fifty thousand Armenians disappeared. The American ambassador, Henry Morgenthau,
+    tried to persuade him to stop. Talaat refused. Germany, the Ottoman ally, issued occasional diplomatic protests, censored
+    news of the killings, and ran propaganda denying them. In 1917 Talaat became grand vizier. In 1918 he told a journalist
+    that he assumed full responsibility, and did not regret it.
+
+    '
+  images:
+  - {file: 'curid:9869402'}
+  - {file: 'curid:39767902'}
+  - {file: 'curid:67376556'}
+  - {file: 'curid:99217260'}
+  - {file: 'curid:10271512'}
+  - {file: 'curid:142656712'}
+  - {file: 'curid:24465023'}
+  - {file: 'curid:92760631'}
+  maps:
+  - match: Nearly the entire Armenian population
+    sentences: 1
+    style: spread
+    title: Deportations, 1915
+    region: [26, 32, 46, 43]
+    points:
+    - [28.98, 41.01, Constantinople]
+    - [41.27, 39.9, Erzurum]
+    - [39.49, 39.75, Erzindjan]
+    - [37.16, 36.2, Aleppo]
+    - [40.14, 35.34, Deir ez-Zor]
+- id: escape
+  chapter: III. Exile in Berlin
+  date: 1918–1920
+  narration: 'In the autumn of 1918 the empire was defeated. After the armistice of Mudros, at the beginning of November,
+    Talaat fled Constantinople by night on a German torpedo boat, with Enver, Djemal and other leaders of the Committee. Most
+    of them were major organisers of the deportations. The new Ottoman government asked Germany to hand him over. The German
+    foreign minister refused, saying Talaat had been loyal to Germany, and the country remained open to him. Talaat arrived
+    in Berlin on the tenth of November, the day before the war ended. He settled in a nine-room apartment at Hardenbergstrasse
+    number four, and founded an Oriental Club next door. With a false passport in the name of Ali Saly Bey he travelled freely
+    around Europe, although Britain and the Ottoman government wanted him for his crimes. On the fifth of July 1919 an Ottoman
+    military tribunal in Constantinople convicted him and other exiled leaders, in their absence, of the massacre and annihilation
+    of the Armenian population of the empire, and sentenced them to death. The sentence could not be carried out. In Berlin
+    he wrote memoirs defending his decisions.
+
+    '
+  images:
+  - {file: 'curid:146349171'}
+  - {file: 'curid:54096088'}
+  - {file: 'curid:130120743'}
+  - {file: 'curid:174818569'}
+  - {file: 'curid:174818240'}
+  - {file: 'curid:106989655'}
+  - {file: 'curid:164375587'}
+- id: nemesis
+  chapter: IV. Operation Nemesis
+  date: 1919–1920
+  narration: 'When it became clear that nobody else would bring the organisers to justice, the Armenian Revolutionary Federation,
+    the Dashnaktsutyun, set up a secret operation called Nemesis, led by Armen Garo, Shahan Natalie and Aaron Sachaklian.
+    They drew up a list of the people they held responsible, and Talaat was at the top. There was no shortage of volunteers,
+    mostly young men who had survived or lost their families. One of them was Soghomon Tehlirian, born in 1896 in Erzindjan,
+    a town that had about twenty thousand Armenian residents before the war, and none after it. When the war broke out he
+    was in Serbia. He joined the Armenian volunteer units of the Russian army, and as they advanced, he learned that his family
+    had been killed. His memoirs list eighty-five relatives who died. He suffered from fainting spells and nervous disorders
+    for the rest of his life. After the war, in Constantinople, he killed an Armenian who had helped the Ottoman secret police
+    compile the list of intellectuals arrested in April 1915. Nemesis then chose him for Talaat.
+
+    '
+  images:
+  - {file: 'curid:104650378'}
+  - {file: 'curid:181293138'}
+  - {file: 'curid:60156451'}
+  - {file: 'curid:3437550'}
+  - {file: 'curid:102081324'}
+  - {file: 'curid:165009809'}
+- id: berlin
+  chapter: V. Hardenbergstrasse
+  date: December 1920 – March 1921
+  narration: 'In 1920 Nemesis paid for Tehlirian to travel to the United States, where Armen Garo briefed him and gave him
+    photographs of seven leaders of the Committee. He went on to Paris, and in Geneva obtained a visa for Berlin as a student
+    of mechanical engineering, leaving on the second of December. In Berlin the conspirators met at the home of the vice-consul
+    of the Republic of Armenia. In mid-December Tehlirian fell ill with typhoid, and once collapsed while following another
+    target. At the end of February 1921 the group spotted Talaat at the Zoologischer Garten railway station, and one of them,
+    posing as a man looking for lodgings, discovered his address. Tehlirian rented a room in a guest house across the street,
+    at number thirty-seven, to watch who came and went. His orders from Shahan Natalie were explicit: kill the man, do not
+    run, and wait for the police.
+
+    '
+  images:
+  - {file: 'curid:33232612'}
+  - {file: 'curid:55987060'}
+  - {file: 'curid:74337100'}
+  maps:
+  - match: He went on to Paris, and in Geneva obtained a visa
+    sentences: 1
+    style: route
+    title: To Berlin, 1920
+    region: [-2, 44, 16, 55]
+    points:
+    - [2.35, 48.86, Paris]
+    - [6.14, 46.2, Geneva]
+    - [13.4, 52.52, Berlin]
+- id: march
+  chapter: VI. The Fifteenth of March
+  date: 15–19 March 1921
+  narration: 'At about a quarter to eleven on the fifteenth of March, Tehlirian shot Talaat on a busy street corner outside
+    Hardenbergstrasse number seventeen. Talaat died instantly. Tehlirian forgot his instructions and ran, throwing away his
+    pistol, until a shop assistant caught him in the Fasanenstrasse. The crowd beat him badly. At the police station he refused
+    a Turkish interpreter and would not speak Turkish. He told the police he had killed Talaat out of revenge, and that he
+    had acted alone. On the nineteenth of March Talaat was buried in the old Saint Matthew''s cemetery in Berlin. Many prominent
+    Germans came, among them two former foreign ministers, one of them Arthur Zimmermann, a former head of the Deutsche Bank,
+    officers who had served in the Ottoman Empire, and a representative of the exiled Kaiser. The German Foreign Office sent
+    a wreath with a ribbon that read: to a great statesman and a faithful friend.
+
+    '
+  images:
+  - {file: 'curid:162328172'}
+  - {file: 'curid:56139300'}
+- id: moabit
+  chapter: VII. Moabit
+  date: 2 June 1921
+  narration: 'The trial opened on the second of June 1921 at the criminal court in Moabit, in Berlin. The courtroom was full.
+    Armenians living in Germany came, and so did some Turks, among them Talaat''s widow. Reporters came from German and foreign
+    newspapers. The Dashnaktsutyun raised between one hundred and three hundred thousand marks for the defence, mostly from
+    Armenian Americans, and hired three well-known German lawyers, Adolf von Gordon, Johannes Werthauer and Theodor Niemeyer.
+    Twelve jurors would decide. The defence had a simple strategy: to put Talaat on trial instead. They presented Tehlirian
+    as a lone avenger, traumatised by what he had lived through. The prosecution, for its part, wanted to keep politics out
+    of the courtroom, and to avoid any discussion of Germany''s own role in the events of 1915. The trial was given only a
+    day and a half, instead of the three days the defence had asked for, and six of the fifteen witnesses the defence called
+    were never heard.
+
+    '
+  images:
+  - {file: 'curid:12284644'}
+  - {file: 'curid:36806243'}
+  - {file: 'curid:64836641'}
+  - {file: 'curid:69122443'}
+  - {file: 'curid:198479349'}
+- id: testimony
+  chapter: VIII. I Am Not a Murderer
+  date: 2 June 1921
+  narration: 'The judge began by asking Tehlirian what he had seen in 1915. Tehlirian described the deportation from Erzindjan
+    in June 1915, and said that he had seen his mother and brother killed, and woken up beneath his brother''s body. He never
+    saw his sister again. Asked whether he was guilty, he answered no. I do not consider myself guilty, he said, because my
+    conscience is clear. I have killed a man, but I am not a murderer. He denied that he had planned the killing, and described
+    a vision of his mother, two weeks earlier, that made him decide. The account was moving and believable. It was also not
+    true. At the time his family died, Tehlirian was serving with the Armenian volunteers in the Russian army, far away. The
+    court was never told about Nemesis, and the truth only came out decades later. Historians note that, although his own
+    story was invented, it contained the typical elements of what had happened to so many of his people.
+
+    '
+  images:
+  - {file: 'curid:102079065'}
+  - {file: 'curid:102081323'}
+- id: witnesses
+  chapter: IX. The Destination Is Nothingness
+  date: 2 June 1921
+  narration: 'Then came witnesses who had lost their families in 1915, and the court heard what the deportations had meant.
+    The Protestant missionary Johannes Lepsius, who had spoken out about the killing of Armenians since 1896, testified that
+    the deportations had been ordered by the Young Turk committee, including Talaat, and quoted a document from Talaat: the
+    destination of the deportations is nothingness. He estimated that one million Armenians had been killed. The German general
+    Otto Liman von Sanders, who had commanded Ottoman troops, said the government had ordered the deportations, but called
+    them a military necessity. The Armenian priest Grigoris Balakian, one of those arrested in April 1915, described what
+    he had seen on his own deportation, and a telegram from Talaat asking how many Armenians were already dead. The former
+    German consul in Aleppo was ready to testify that Talaat had wanted the annihilation of the Armenians, but the Foreign
+    Office would not allow him to appear. Five medical experts discussed Tehlirian''s mental state. Four of them said that
+    he was not fully responsible for his actions.
+
+    '
+  images:
+  - {file: 'curid:34042565'}
+  - {file: 'curid:67152042'}
+  - {file: 'curid:154380414'}
+  - {file: 'curid:17011431'}
+- id: verdict
+  chapter: X. One Word
+  date: 3 June 1921
+  narration: 'On the morning of the third of June the judge put three questions to the jury. Was Tehlirian guilty of killing
+    Talaat with premeditation? Had he acted with deliberation? Were there mitigating circumstances? The prosecutor, Gollnick,
+    spoke briefly, asked for the death penalty, and argued that the deportations had been a response to Armenian disloyalty.
+    Von Gordon accused him of acting as Talaat''s defence lawyer. Werthauer compared Tehlirian to William Tell, and asked
+    which jury in the world would have condemned Tell. The jury deliberated for an hour. To the first question it answered
+    with one word. No. The verdict was unanimous, and the prosecution could not appeal. The courtroom burst into applause.
+    Tehlirian was deported from Germany. He went to England with Balakian, then to the United States under a false name, and
+    later settled in Belgrade.
+
+    '
+  images:
+  - {file: 'curid:35359057'}
+  - {file: 'curid:198479352'}
+  - {file: 'curid:51678041'}
+- id: reaction
+  chapter: XI. The Dilemma
+  date: '1921'
+  narration: 'The trial was reported around the world, and for the first time a court in Europe had heard detailed evidence
+    of what had happened to the Armenians. The New York Times saw the dilemma. All assassins should be punished, it wrote;
+    this assassin should not be punished; and there you are. In Germany, newspapers across the political spectrum now accepted
+    that the killings had happened. Many quoted Lepsius and Tehlirian at length. The social democratic Vorwärts wrote that
+    the real figure on the defendant''s bench had been the blood-stained shadow of Talaat Pasha. The journalist Emil Ludwig
+    wrote that only when a society of nations protected international order would no Armenian killer would remain unpunished,
+    because no pasha would have the right to send a nation into the desert. But part of the nationalist press moved from denying
+    the killings to justifying them, and called the verdict a judicial scandal.
+
+    '
+  images:
+  - {file: 'curid:36707006'}
+  - {file: 'curid:26139332'}
+  - {file: 'curid:185684105'}
+- id: lemkin
+  chapter: XII. A Law Student in Lwów
+  date: 1921–1948
+  narration: 'In the Polish city of Lwów, a young Jewish law student named Raphael Lemkin read about the case. He asked his
+    professor why Talaat could not have been tried for his crimes in a German court. The professor answered that a state was
+    sovereign, and could do what it wanted with its own citizens. Lemkin strongly disagreed. He thought the killing of Talaat
+    was just, but he worried about justice depending on avengers with pistols. He spent the next years trying to build a law
+    that would make such crimes punishable. In 1944, in a book about Nazi rule in occupied Europe, he coined a new word from
+    the Greek genos, a people or tribe, and the Latin cide, killing. Genocide. On the ninth of December 1948 the United Nations
+    approved the Genocide Convention, with many of its clauses based on Lemkin''s proposals. Robert Kempner, who attended
+    the Tehlirian trial as a young man and later became a prosecutor at Nuremberg, believed it was the first time a court
+    had recognised that a government''s crimes against its own people were the concern of other nations.
+
+    '
+  images:
+  - {file: 'curid:42825496'}
+  - {file: 'curid:141597664'}
+  - {file: 'curid:130497201'}
+  - {file: 'curid:4936727'}
+- id: closing
+  narration: 'Talaat was buried in Berlin. In 1943, at the request of the Turkish government, his remains were taken to Istanbul
+    and given a state funeral. Tehlirian lived in Belgrade until 1950, then in Casablanca and Paris, and finally in the United
+    States. He died in 1960, and is buried in Fresno, California. On each side, one of them is remembered as a hero, and historians
+    speak of the Talaat and Tehlirian complex. The trial itself left something more lasting than either man. A few years later,
+    a man who killed a Ukrainian leader blamed for anti-Jewish pogroms was acquitted in Paris, and his defenders cited Tehlirian''s
+    case. And the question asked by a law student in Lwów, why a state could not be judged for destroying a people, became
+    part of international law. The story began with a shot on a Berlin street corner. It ended with a word that did not exist
+    in 1921.
+
+    '
+  images:
+  - {file: 'curid:134067047'}
+  - {file: 'curid:136122047'}
+summary: 'On 15 March 1921, in Berlin, an Armenian student shot Talaat Pasha, the exiled former grand vizier of the Ottoman
+  Empire, already sentenced to death in Constantinople for the destruction of the Armenians. Three months later a German jury
+  acquitted Soghomon Tehlirian in one of the most spectacular trials of the century. The real story: the Young Turks and 1915,
+  Talaat''s exile in Berlin, Operation Nemesis, the trial at Moabit and its witnesses, the false testimony that was not uncovered
+  for decades, the verdict, and the Polish law student Raphael Lemkin, who asked why no court could judge a state and later
+  coined the word genocide. Told with photographs and documents of the time; no images of victims are shown.'
+localizations:
+  es:
+    title: 'El juicio que inspiró la palabra genocidio: Soghomon Tehlirian y Talaat Pachá (Berlín, 1921)'
+    subtitle: Un ex gran visir en el exilio, un estudiante armenio, un jurado de Berlín y un estudiante de Derecho que preguntó
+      por qué ningún tribunal podía juzgar a un Estado
+    summary: 'El 15 de marzo de 1921, en Berlín, un estudiante armenio mató a tiros a Talaat Pachá, ex gran visir otomano
+      exiliado, ya condenado a muerte en Constantinopla por la destrucción de los armenios. Tres meses después, un jurado
+      alemán absolvió a Soghomon Tehlirian. La historia real: los Jóvenes Turcos y 1915, el exilio de Talaat, la Operación
+      Némesis, el juicio de Moabit y sus testigos, el falso testimonio descubierto décadas después, el veredicto y Raphael
+      Lemkin, que acuñó la palabra genocidio. Sin imágenes de víctimas.'
+    chapters: ['Berlín, 15 de marzo de 1921', I. El empleado de correos, II. 1915, III. Exilio en Berlín, IV. Operación Némesis,
+      V. Hardenbergstrasse, VI. El 15 de marzo, VII. Moabit, VIII. No soy un asesino, IX. El destino es la nada, X. Una palabra,
+      XI. El dilema, XII. Un estudiante de Derecho en Lwów]
+  pt:
+    title: 'O julgamento que inspirou a palavra genocídio: Soghomon Tehlirian e Talaat Paxá (Berlim, 1921)'
+    subtitle: Um ex-grão-vizir no exílio, um estudante armênio, um júri de Berlim e um estudante de Direito que perguntou
+      por que nenhum tribunal podia julgar um Estado
+    summary: 'Em 15 de março de 1921, em Berlim, um estudante armênio matou Talaat Paxá, ex-grão-vizir otomano no exílio,
+      já condenado à morte em Constantinopla pela destruição dos armênios. Três meses depois, um júri alemão absolveu Soghomon
+      Tehlirian. A história real: os Jovens Turcos e 1915, o exílio de Talaat, a Operação Nêmesis, o julgamento de Moabit
+      e suas testemunhas, o falso testemunho descoberto décadas depois, o veredicto e Raphael Lemkin, que cunhou a palavra
+      genocídio. Sem imagens de vítimas.'
+    chapters: ['Berlim, 15 de março de 1921', I. O funcionário dos correios, II. 1915, III. Exílio em Berlim, IV. Operação
+        Nêmesis, V. Hardenbergstrasse, VI. 15 de março, VII. Moabit, VIII. Não sou um assassino, IX. O destino é o nada, X.
+        Uma palavra, XI. O dilema, XII. Um estudante de Direito em Lwów]
+  fr:
+    title: 'Le procès qui inspira le mot génocide : Soghomon Tehlirian et Talaat Pacha (Berlin, 1921)'
+    subtitle: Un ancien grand vizir en exil, un étudiant arménien, un jury berlinois et un étudiant en droit qui demanda pourquoi
+      aucun tribunal ne pouvait juger un État
+    summary: 'Le 15 mars 1921, à Berlin, un étudiant arménien abattit Talaat Pacha, ancien grand vizir ottoman en exil, déjà
+      condamné à mort à Constantinople pour la destruction des Arméniens. Trois mois plus tard, un jury allemand acquitta
+      Soghomon Tehlirian. La vraie histoire : les Jeunes-Turcs et 1915, l''exil de Talaat, l''opération Némésis, le procès
+      de Moabit et ses témoins, le faux témoignage découvert des décennies plus tard, le verdict, et Raphael Lemkin, qui forgea
+      le mot génocide. Aucune image de victimes.'
+    chapters: ['Berlin, 15 mars 1921', I. Le postier, II. 1915, III. Exil à Berlin, IV. Opération Némésis, V. Hardenbergstrasse,
+      VI. Le 15 mars, VII. Moabit, VIII. Je ne suis pas un assassin, IX. La destination est le néant, X. Un mot, XI. Le dilemme,
+      XII. Un étudiant en droit à Lwów]
+  de:
+    title: 'Der Prozess, der das Wort Völkermord inspirierte: Soghomon Tehlirian und Talaat Pascha (Berlin, 1921)'
+    subtitle: Ein ehemaliger Großwesir im Exil, ein armenischer Student, ein Berliner Schwurgericht und ein Jurastudent, der
+      fragte, warum kein Gericht einen Staat richten konnte
+    summary: 'Am 15. März 1921 erschoss in Berlin ein armenischer Student Talaat Pascha, den im Exil lebenden ehemaligen osmanischen
+      Großwesir, der in Konstantinopel wegen der Vernichtung der Armenier bereits zum Tode verurteilt war. Drei Monate später
+      sprach ein deutsches Schwurgericht Soghomon Tehlirian frei. Die wahre Geschichte: die Jungtürken und 1915, Talaats Exil,
+      die Operation Nemesis, der Prozess in Moabit und seine Zeugen, die erst Jahrzehnte später entlarvte falsche Aussage,
+      das Urteil und Raphael Lemkin, der das Wort Genozid prägte. Ohne Bilder von Opfern.'
+    chapters: ['Berlin, 15. März 1921', I. Der Postbeamte, II. 1915, III. Exil in Berlin, IV. Operation Nemesis, V. Hardenbergstraße,
+      VI. Der 15. März, VII. Moabit, VIII. Ich bin kein Mörder, IX. Das Verschickungsziel ist das Nichts, X. Ein Wort, XI.
+        Das Dilemma, XII. Ein Jurastudent in Lemberg]
