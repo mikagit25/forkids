@@ -27,6 +27,7 @@ scenes:
       His reward was ridicule, the loss of his post, and a lonely death in an asylum at the age of forty seven.
       This is the story of Ignaz Semmelweis, the man they would later call the saviour of mothers.
     images:
+      - {file: "web:wienmuseum:pre1866-semmelweis-photo-crop-22298", image: "https://sammlung.wienmuseum.at/objekt/22298/", page_url: "https://sammlung.wienmuseum.at/objekt/22298/", rights: "CC0 (Wien Museum Online Sammlung)", title: "Ignaz Philipp Semmelweis, albumen photograph, before 1866", date: "before 1866", credit: "Wien Museum"}   # Chrome semmelweis-1
       - {file: "curid:4550652"}
       - {file: "curid:167040964"}
       - {file: "curid:50913832"}
@@ -66,6 +67,7 @@ scenes:
       The midwives never went there. And between the two clinics there was one enormous difference.
     candidates: ["Vienna General Hospital Allgemeines Krankenhaus 1850", "lying-in hospital 19th century engraving", "midwife 1840s"]
     images:
+      - {file: "web:wienmuseum:c1835-vasquez-alservorstadt-plan-with-akh-vignette-111148", image: "https://sammlung.wienmuseum.at/objekt/111148/", page_url: "https://sammlung.wienmuseum.at/objekt/111148/", rights: "CC0 (Wien Museum Online Sammlung)", title: "Carl Graf Vasquez, plan of the Alservorstadt with views incl. the K.K. Allgemeines Krankenhaus, c.1835", date: "c.1835", credit: "Wien Museum"}   # Chrome semmelweis-1
       - {file: "curid:98956048", match: "The Vienna General Hospital had been opened"}
       - {file: "curid:7514963"}
       - {file: "curid:88949663"}
@@ -167,6 +169,8 @@ scenes:
       He applied again, and waited more than eighteen months. In October 1850 he was at last made a lecturer in midwifery, but on humiliating terms. He was not allowed to work with bodies, only with leather models.
       A few days later, without telling his friends, he left Vienna and went home to Pest.
     images:
+      - {file: "web:wienmuseum:1848-10-academic-student-legion-3835", image: "https://sammlung.wienmuseum.at/objekt/3835/", page_url: "https://sammlung.wienmuseum.at/objekt/3835/", rights: "CC0 (Wien Museum Online Sammlung)", title: "Die Wiener Akademische Studenten Legion im October 1848", date: "1848", credit: "Wien Museum"}   # Chrome semmelweis-1
+      - {file: "web:wienmuseum:1848-academic-legion-medical-corps-card-662", image: "https://sammlung.wienmuseum.at/objekt/662/", page_url: "https://sammlung.wienmuseum.at/objekt/662/", rights: "CC0 (Wien Museum Online Sammlung)", title: "Enrolment card, National Guard, Academic Legion, Medical Corps, Vienna 1848", date: "1848", credit: "Wien Museum"}   # Chrome semmelweis-1
       - {file: "curid:174139855"}
       - {file: "curid:2253808", match: "within days Hungary had risen"}
       - {file: "curid:54534542"}
@@ -223,6 +227,7 @@ scenes:
       Only a few medical journals in Vienna and Pest printed short notices of his death. In his old clinic in Pest, deaths rose sixfold under the doctor who took his place, and no one protested.
     candidates: ["Vienna lunatic asylum 1860s", "Irrenanstalt Wien", "straitjacket 19th century", "Döbling Vienna 1860s"]
     images:
+      - {file: "web:wienmuseum:c1855-riedel-portrait-crop-481316", image: "https://sammlung.wienmuseum.at/objekt/481316/", page_url: "https://sammlung.wienmuseum.at/objekt/481316/", rights: "CC0 (Wien Museum Online Sammlung)", title: "Medicinalrath Dr. Josef Riedel, director of the Lower Austrian asylum from 1853, lithograph by August Prinzhofer, c.1855", date: "c.1855", credit: "Wien Museum"}   # Chrome semmelweis-1
       - {file: "curid:4550851", match: "By 1865 his behaviour"}
       - {file: "curid:121653593", match: "On the thirtieth of July his old friend Hebra"}
       - {file: "curid:195816224", match: "It was a public asylum"}

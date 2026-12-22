@@ -1,0 +1,377 @@
+title: 'D-Day: The Weather Forecast That Decided the Invasion (June 1944)'
+intro_chapter: Southwick House, 5 June 1944
+subtitle: A Scottish scientist, a lighthouse in Ireland and a gap in the storm — the forecast behind Operation Overlord
+slug: d-day-weather-1944
+language: en
+era: [1932, 1945]
+visual_context: D-Day 1944 Normandy invasion Operation Overlord Eisenhower weather forecast English Channel landing craft
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1944, mood: tense}
+thumbnail: {scene: cold-open, big: D-DAY, small: THE FORECAST THAT DECIDED IT · 1944}
+tags: [D-Day, D-Day weather forecast, Operation Overlord, Normandy landings, 6 June 1944, James Stagg, Eisenhower, Southwick
+    House, Maureen Sweeney, Blacksod Point, Blacksod lighthouse, Sverre Petterssen, Irving Krick, Rommel, Mulberry harbour,
+  Omaha Beach, weather forecasting history, meteorology, World War II, WW2 history, Pressure film, history documentary, Archive
+    Tales]
+references: ['J. M. Stagg, Forecast for Overlord, June 6, 1944 (1971)', 'Dwight D. Eisenhower, Crusade in Europe (1948)',
+  'Eisenhower, handwritten "In case of failure" note, 5 June 1944 (Eisenhower Library / National Archives)', 'Met Office:
+    "D-Day: the forecast that changed history"; Met Office archive', 'Wikipedia: James Stagg; Normandy landings; Operation
+    Overlord; Maureen Sweeney; Blacksod Lighthouse; Sverre Petterssen; Irving P. Krick; Mulberry harbour']
+scenes:
+- id: cold-open
+  narration: At a quarter past four in the morning on the fifth of June 1944, in the library of a country house near Portsmouth,
+    a tall, thin Scottish scientist stood in front of the most powerful commanders of the Western Allies. Outside, the wind
+    was shaking the trees and rain was beating on the windows. In the ports and camps of southern England, and already out
+    at sea, the greatest invasion force in history was waiting. Nearly seven thousand ships and landing craft. Thousands of
+    aircraft. More than a hundred and fifty thousand men who would land in France on the first day. The supreme commander,
+    General Dwight Eisenhower, had already postponed the invasion once. He could not wait much longer. What he needed now
+    was not more ships or more men. It was a weather forecast. The scientist's name was James Stagg. And he was about to tell
+    them something that seemed impossible. That the storm outside would stop, for just long enough.
+  images:
+  - {file: 'curid:32676876'}
+  - {file: 'curid:47935494'}
+  - {file: 'curid:110011629'}
+  - {file: 'curid:25330208'}
+  - {file: 'curid:18004996'}
+  - {file: 'curid:39649365'}
+  - {file: 'curid:30849104'}
+- id: window
+  chapter: I. Only Three Days a Month
+  narration: The plan was called Operation Overlord, the landing of Allied armies on the coast of Normandy, in German occupied
+    France. The Germans had spent years fortifying the coast with guns, concrete bunkers, mines and steel obstacles on the
+    beaches. To get ashore, the planners needed almost everything to go right at once. Paratroopers would drop in the night,
+    so they needed moonlight, a moon that rose late. The landing craft had to come in soon after dawn on a low but rising
+    tide, so the obstacles on the sand could be seen and avoided. The sea had to be calm enough for small boats, the wind
+    gentle, the cloud high enough for bombers to see their targets. Only a few days each month fitted the moon and the tides.
+    In June 1944 they were the fifth, sixth and seventh. After that, the tides would be right again around the nineteenth,
+    but without the moon. Eisenhower chose the fifth of June.
+  images:
+  - {file: 'curid:196783522'}
+  - {file: 'curid:24396547'}
+  - {file: 'curid:79564272'}
+  - {file: 'curid:79564530'}
+  - {file: 'curid:79564517'}
+  - {file: 'curid:79564528'}
+  - {file: 'curid:152275764'}
+  - {file: 'curid:96844589'}
+  - {file: 'curid:25264423'}
+  - {file: 'curid:25081929'}
+  - {file: 'curid:35970662'}
+  maps:
+  - match: The plan was called Operation Overlord
+    sentences: 2
+    style: spread
+    title: The Channel and the Normandy beaches, June 1944
+    region: [-3.2, 48.9, 1.6, 51.1]
+    points:
+    - [-1.17, 50.8, Portsmouth]
+    - [-1.24, 50.88, Southwick House]
+    - [-1.18, 49.42, Utah]
+    - [-0.88, 49.37, Omaha]
+    - [-0.58, 49.34, Gold]
+    - [-0.42, 49.34, Juno]
+    - [-0.27, 49.29, Sword]
+    - [-1.62, 49.64, Cherbourg]
+    - [0.11, 49.49, Le Havre]
+- id: stagg
+  chapter: II. A Scientist, Not a Forecaster
+  narration: The man who would have to tell him whether the weather allowed it was born in 1900 in Dalkeith, near Edinburgh,
+    the son of a plumber. James Martin Stagg studied physics at Edinburgh University and joined the British Meteorological
+    Office. In 1932 he led a British expedition to Fort Rae, in the far north of Canada, to study the upper atmosphere and
+    the earth's magnetism. By the start of the war he was in charge of the Kew Observatory near London. He was a respected
+    scientist. But he was not a working weather forecaster. In 1943 he was chosen as chief meteorological adviser to Eisenhower's
+    headquarters. Because he was a civilian, and generals did not easily take orders about their battles from civilians, he
+    was given the uniform and rank of a group captain in the Royal Air Force. His deputy was an American, Colonel Donald Yates
+    of the US Army Air Forces.
+  images:
+  - {file: 'curid:151925613'}
+  - {file: 'curid:151925573'}
+  - {file: 'curid:24465550'}
+  maps:
+  - match: In 1932 he led a British expedition to Fort Rae
+    sentences: 1
+    style: spread
+    title: 'Stagg''s road: Dalkeith, Fort Rae, Kew'
+    region: [-125, 40, 5, 68]
+    points:
+    - [-3.07, 55.89, Dalkeith]
+    - [-116.1, 62.83, Fort Rae]
+    - [-0.29, 51.47, Kew]
+- id: teams
+  chapter: III. Three Teams That Disagreed
+  narration: Stagg did not draw the forecasts himself. He collected them. Three separate teams were working on the weather.
+    The Met Office's central forecasters at Dunstable, north of London, among them the Norwegian expert Sverre Petterssen,
+    who understood the winds high in the atmosphere. The Royal Navy's forecasters at the Admiralty in London. And the American
+    Army Air Forces team at Bushy Park, west of London, led by Irving Krick, a confident forecaster from California who relied
+    on finding old weather maps that looked like the new ones. Twice a day the teams held a conference by telephone. Often
+    they disagreed, sometimes for hours. The British trusted the physics of the moving air. Krick trusted his past patterns.
+    At the end of every call, Stagg had to turn all of it into one forecast, in plain words, for men who were about to risk
+    everything on it.
+  images:
+  - {file: 'curid:181850802'}
+  - {file: 'curid:130380940'}
+  maps:
+  - match: Three separate teams were working on the weather
+    sentences: 3
+    style: spread
+    title: Who forecast D-Day, 1944
+    region: [-1.9, 50.6, 0.4, 52.2]
+    points:
+    - [-0.52, 51.89, Dunstable (Met Office)]
+    - [-0.13, 51.51, 'Admiralty, London']
+    - [-0.34, 51.41, Bushy Park (USAAF)]
+    - [-1.24, 50.88, Southwick House]
+- id: practice
+  chapter: IV. Practice Runs
+  narration: Eisenhower wanted to know how far he could trust them. So through the spring of 1944, Stagg's team gave him practice
+    forecasts, as if each week were the real thing, and afterwards they checked how well the forecasts had turned out. It
+    taught everyone a hard lesson. Forecasting one or two days ahead was possible. Five days ahead was little more than a
+    guess. In May the weather over the Channel was mostly fine, calm and sunny, day after day. Many of the soldiers waiting
+    in the camps wondered why they did not go. But the date was set by the moon and the tides, and Stagg could see what the
+    generals could not, on the charts on his desk. At the start of June, the long fine spell was breaking down. A line of
+    storms was forming far out over the Atlantic.
+  images:
+  - {file: 'curid:31655983'}
+  - {file: 'curid:61805316'}
+  - {file: 'curid:109810798'}
+- id: atlantic
+  chapter: V. A War for the Weather
+  narration: In Europe the weather comes mostly from the west, from the Atlantic Ocean. Whoever could see the Atlantic could
+    see tomorrow. Here the Allies had a great advantage. They had weather stations in Iceland and Greenland, weather ships
+    at sea, aircraft that flew long patrols far out over the ocean to measure the air, and reports from across Britain and
+    beyond. The Germans had once had weather ships and secret stations in the Arctic too. But by 1944 most of them had been
+    captured or destroyed. In 1941 the Royal Navy had seized the German weather ship München, partly to capture the secrets
+    of the Enigma code machine. The German forecasters in France now worked with far fewer observations. They could see the
+    storms coming. They could not see clearly what lay behind them.
+  maps:
+  - match: In Europe the weather comes mostly from the west
+    sentences: 3
+    style: spread
+    title: Where the weather came from
+    region: [-45, 46, 10, 68]
+    points:
+    - [-21.9, 64.1, Iceland]
+    - [-38, 62, Greenland]
+    - [-10.06, 54.1, Blacksod Point]
+    - [-0.52, 51.89, Dunstable]
+    - [-0.8, 49.35, Normandy]
+  images:
+  - {file: 'curid:17971117'}
+  - {file: 'curid:55136177'}
+  - {file: 'curid:22973518'}
+- id: blacksod
+  chapter: VI. The Lighthouse in Mayo
+  narration: Some of the most important reports came from a country that was not in the war at all. Ireland was neutral. But
+    it quietly went on sending its weather observations to Britain. On Blacksod Point, in County Mayo, at the far western
+    edge of Europe, stood a small lighthouse and weather station. It was one of the first places on land to feel each new
+    Atlantic storm. The keeper was Ted Sweeney. The readings were often taken by a young woman who worked at the post office
+    there, Maureen Flavin. On the third of June 1944, her twenty first birthday, she saw the barometer falling fast, and sent
+    the report as usual. Soon the telephone rang. A woman with an English accent asked her to check the reading, and repeat
+    it. Then it happened again. Maureen had no idea why. She would not learn for many years what her readings had been used
+    for.
+  images:
+  - {file: 'curid:133008223'}
+  - {file: 'curid:100255916'}
+- id: postpone
+  chapter: VII. The First Postponement
+  narration: By the evening of Saturday the third of June, the charts were clear enough. A deep depression was coming in from
+    the Atlantic, bringing strong winds, rough seas and low cloud to the Channel just when the invasion was meant to land.
+    At the meeting at half past four on Sunday morning, the fourth of June, Stagg told Eisenhower that the fifth would be
+    stormy. Eisenhower postponed the invasion by twenty four hours. Some convoys had already sailed from ports in the west
+    of England and had to turn back in the rising sea. One large convoy, carrying troops for Utah Beach, did not receive the
+    signal and kept on towards France, until an aircraft found it and turned it around. That Sunday, the wind blew hard and
+    the waves broke white across the Channel. On the fifth, it would have been a disaster.
+  images:
+  - {file: 'curid:25117729'}
+  - {file: 'curid:30971099'}
+  - {file: 'curid:25081027'}
+- id: gap
+  chapter: VIII. The Gap
+  narration: But on the charts, something else was appearing. The cold front bringing the storm was moving faster than expected.
+    Behind it, the forecasters saw the chance of a short break, a ridge of calmer air, with the wind easing and the cloud
+    breaking from the afternoon of Monday the fifth into Tuesday the sixth. Then the bad weather would return. At half past
+    nine on the Sunday evening, with rain lashing the windows of Southwick House, Stagg told the commanders what the teams
+    now thought. The weather on the sixth would not be good. But it might be just good enough. General Bernard Montgomery,
+    who would command the troops on the ground, said he would go. The air commanders were worried about the cloud. Admiral
+    Ramsay warned that the ships needed a decision soon. Eisenhower gave the order to prepare, to be confirmed early the next
+    morning.
+  images:
+  - {file: 'curid:319734'}
+  - {file: 'curid:24396552'}
+  - {file: 'curid:24465187'}
+  - {file: 'curid:24397494'}
+  - {file: 'curid:8811177'}
+  - {file: 'curid:188546125'}
+  - {file: 'curid:24396101'}
+- id: decision
+  chapter: IX. OK, Let's Go
+  narration: At four in the morning on Monday the fifth, Eisenhower drove from his camp to the house through a wind he later
+    called almost of hurricane strength, with rain that seemed to travel in horizontal streaks. In the library, Stagg confirmed
+    the forecast. The break was coming. The commanders talked briefly. Then Eisenhower sat in silence, thinking. The words
+    remembered most often are simple. OK, let's go. There was no turning back now. Later that day he sat down and wrote a
+    short note in pencil, to be released if the landings failed. Our landings in the Cherbourg Havre area have failed to gain
+    a satisfactory foothold, it said, and I have withdrawn the troops. If any blame or fault attaches to the attempt it is
+    mine alone. He was so tired that he dated it July the fifth. That evening he went to visit American paratroopers before
+    they took off for France.
+  quote: {text: If any blame or fault attaches to the attempt it is mine alone., source: 'Dwight D. Eisenhower, note written
+      5 June 1944'}
+  images:
+  - {file: 'curid:17103130'}
+  - {file: 'curid:62410313'}
+  - {file: 'curid:1412237'}
+  - {file: 'curid:6694542'}
+  - {file: 'curid:23265349'}
+  - {file: 'curid:167126490'}
+  - {file: 'curid:16031180'}
+  - {file: 'curid:43722723'}
+  - {file: 'curid:120119590'}
+  - {file: 'curid:78485'}
+- id: germans
+  chapter: X. The Other Side's Forecast
+  narration: On the other side of the Channel, the German forecasters saw the same storm. Without the reports from the far
+    Atlantic, they did not see the gap behind it. Their forecasts said the bad weather would go on, and that no invasion was
+    possible for days. Patrols at sea were called off. Field Marshal Erwin Rommel, who commanded the defences on the coast,
+    left France on the fourth of June and drove home to Germany. His wife Lucie's birthday was on the sixth, and he also hoped
+    to see Hitler to ask for more tanks. Several German commanders in Normandy left their posts for a map exercise in the
+    city of Rennes. In the early hours of the sixth of June, many of the men who should have been directing the defence were
+    not there.
+  images:
+  - {file: 'curid:79564594'}
+  - {file: 'curid:79564479'}
+  - {file: 'curid:79564475'}
+  - {file: 'curid:83649401'}
+  - {file: 'curid:79564589'}
+  - {file: 'curid:79564619'}
+  - {file: 'curid:57394107'}
+  maps:
+  - match: Field Marshal Erwin Rommel
+    sentences: 2
+    style: route
+    title: Rommel leaves the front, 4 June 1944
+    region: [-2.5, 47, 11, 50.5]
+    points:
+    - [1.63, 49.08, La Roche-Guyon]
+    - [9.89, 48.42, Herrlingen]
+- id: dday
+  chapter: XI. The Sixth of June
+  narration: In the night, more than twenty thousand American and British paratroopers and glider troops landed behind the
+    beaches. Then, at dawn, the landing craft came in on five beaches, codenamed Utah, Omaha, Gold, Juno and Sword. The weather
+    was exactly what Stagg had said. Not good. The wind was still strong and the waves high. Many soldiers were seasick after
+    hours in small boats. At Omaha, low cloud made the bombers drop their bombs too far inland, and most of the swimming tanks
+    sent ashore there sank in the rough water. The fighting at Omaha was the hardest of the day. But the Germans had been
+    taken by surprise. By nightfall about a hundred and fifty six thousand Allied soldiers were ashore in France. More than
+    four thousand of them had been killed.
+  cards:
+  - {big: 6 June 1944, text: 'About 156,000 Allied troops land in Normandy on the first day', match: By nightfall about a
+      hundred and fifty six thousand}
+  images:
+  - {file: 'curid:765569'}
+  - {file: 'curid:2063575'}
+  - {file: 'curid:167313'}
+  - {file: 'curid:174797'}
+  - {file: 'curid:113186143'}
+  - {file: 'curid:30050804'}
+  - {file: 'curid:30049025'}
+  - {file: 'curid:167309'}
+  - {file: 'curid:319279'}
+  - {file: 'curid:24497152'}
+  - {file: 'curid:448474'}
+  - {file: 'curid:81630189'}
+  - {file: 'curid:30971168'}
+  - {file: 'curid:70730196'}
+- id: storm
+  chapter: XII. The Storm That Missed D-Day
+  narration: If Eisenhower had waited for the next good tides, around the nineteenth of June, he would have sailed into something
+    much worse. On the nineteenth, a powerful summer storm swept the Channel and blew for three days, the worst June storm
+    there in decades. It wrecked hundreds of ships and landing craft on the beaches, and destroyed the huge artificial harbour
+    the Americans had built off Omaha Beach, the Mulberry. The British harbour at Arromanches was damaged but survived. When
+    it was over, Stagg sent Eisenhower the forecast that would have applied to that second date. Eisenhower wrote on it, thanks,
+    and thank the gods of war we went when we did.
+  images:
+  - {file: 'curid:43662'}
+  - {file: 'curid:18090277'}
+  - {file: 'curid:99843450'}
+  - {file: 'curid:30051026'}
+  - {file: 'curid:96610170'}
+  - {file: 'curid:171698'}
+  - {file: 'curid:70730279'}
+  - {file: 'curid:36347888'}
+- id: after
+  chapter: XIII. After the Storm
+  narration: The forecasters argued for the rest of their lives about who had seen the gap first. Irving Krick claimed much
+    of the credit. Petterssen and the British said Krick's team had been ready to go on the fifth, into the storm. Stagg stayed
+    quiet for many years. After the war he returned to the Met Office, and in 1971 he finally published his own account, Forecast
+    for Overlord. He died in 1975. In Mayo, Maureen Flavin married Ted Sweeney, and lived for decades near the lighthouse.
+    Only long after the war did she learn that her birthday reading had helped to decide the date of D-Day. In 2021 the United
+    States House of Representatives honoured her. She died in December 2023, at the age of one hundred.
+  images:
+  - {file: 'curid:130380769'}
+- id: closing
+  narration: We remember D-Day for the soldiers who went ashore, and that is right. But the date of the sixth of June was
+    not chosen by a general. It was found, in the end, by a handful of forecasters reading lines on a chart, and by the people
+    who sent them numbers from lighthouses, ships and islands across the Atlantic. One day earlier, the landing craft would
+    have been sunk by the storm. Two weeks later, by another. In between there was a narrow gap of better weather, about a
+    day and a half long. A quiet scientist saw it, and told the most powerful man in the army that he could go. Then he had
+    to wait, like everyone else, to find out whether he had been right.
+  images:
+  - {file: 'curid:24494355'}
+  - {file: 'curid:338632'}
+  - {file: 'curid:113186353'}
+summary: 'D-Day was set for the fifth of June 1944, and a storm almost wrecked it. This is the story of the weather forecast
+  behind Operation Overlord: James Stagg, the Scottish scientist who had to give Eisenhower one answer from three quarrelling
+  teams of forecasters; Maureen Flavin, who read the barometer at Blacksod Point lighthouse in neutral Ireland on her 21st
+  birthday; the first postponement, the narrow gap in the storm, ''OK, let''s go'', the German forecasters who saw no chance
+  of an invasion, and the great Channel storm of 19 June that would have struck the second date. Told with period photographs
+  from 1944.'
+localizations:
+  es:
+    title: 'El Día D: el pronóstico del tiempo que decidió la invasión (junio de 1944)'
+    subtitle: 'Un científico escocés, un faro en Irlanda y una pausa en la tormenta: el pronóstico detrás de la Operación
+      Overlord'
+    summary: 'El Día D estaba fijado para el 5 de junio de 1944, y una tormenta estuvo a punto de arruinarlo. Esta es la historia
+      del pronóstico del tiempo detrás de la Operación Overlord: James Stagg, el científico escocés que debía dar a Eisenhower
+      una sola respuesta a partir de tres equipos de meteorólogos enfrentados; Maureen Flavin, que leyó el barómetro del faro
+      de Blacksod en la Irlanda neutral el día de su 21 cumpleaños; el primer aplazamiento, la estrecha pausa en la tormenta,
+      «OK, let''s go», los meteorólogos alemanes que no vieron ninguna posibilidad de invasión y la gran tormenta del Canal
+      del 19 de junio.'
+    chapters: ['Southwick House, 5 de junio de 1944', I. Solo tres días al mes, 'II. Un científico, no un meteorólogo', III.
+        Tres equipos en desacuerdo, IV. Ensayos, V. Una guerra por el tiempo, VI. El faro de Mayo, VII. El primer aplazamiento,
+      VIII. La pausa, 'IX. OK, let''s go', X. El pronóstico del otro bando, XI. El 6 de junio, XII. La tormenta que no tocó
+        el Día D, XIII. Después de la tormenta]
+  pt:
+    title: 'Dia D: a previsão do tempo que decidiu a invasão (junho de 1944)'
+    subtitle: 'Um cientista escocês, um farol na Irlanda e uma brecha na tempestade: a previsão por trás da Operação Overlord'
+    summary: 'O Dia D estava marcado para 5 de junho de 1944, e uma tempestade quase o arruinou. Esta é a história da previsão
+      do tempo por trás da Operação Overlord: James Stagg, o cientista escocês que precisava dar a Eisenhower uma única resposta
+      a partir de três equipes de meteorologistas em desacordo; Maureen Flavin, que leu o barômetro do farol de Blacksod,
+      na Irlanda neutra, no dia do seu 21º aniversário; o primeiro adiamento, a estreita brecha na tempestade, «OK, let''s
+      go», os meteorologistas alemães que não viram chance de invasão e a grande tempestade do Canal de 19 de junho.'
+    chapters: ['Southwick House, 5 de junho de 1944', I. Só três dias por mês, 'II. Um cientista, não um meteorologista',
+      III. Três equipes em desacordo, IV. Ensaios, V. Uma guerra pelo tempo, VI. O farol de Mayo, VII. O primeiro adiamento,
+      VIII. A brecha, 'IX. OK, let''s go', X. A previsão do outro lado, XI. O 6 de junho, XII. A tempestade que poupou o Dia
+        D, XIII. Depois da tempestade]
+  fr:
+    title: 'Le Jour J : la prévision météo qui a décidé du Débarquement (juin 1944)'
+    subtitle: 'Un scientifique écossais, un phare en Irlande et une accalmie dans la tempête : la prévision derrière l''opération
+      Overlord'
+    summary: 'Le Jour J était fixé au 5 juin 1944, et une tempête a failli tout faire échouer. Voici l''histoire de la prévision
+      météo derrière l''opération Overlord : James Stagg, le scientifique écossais qui devait donner à Eisenhower une seule
+      réponse à partir de trois équipes de prévisionnistes en désaccord ; Maureen Flavin, qui relevait le baromètre du phare
+      de Blacksod, en Irlande neutre, le jour de ses 21 ans ; le premier report, l''étroite accalmie, « OK, let''s go », les
+      météorologues allemands qui ne voyaient aucune invasion possible, et la grande tempête de la Manche du 19 juin.'
+    chapters: ['Southwick House, 5 juin 1944', I. Trois jours par mois seulement, 'II. Un scientifique, pas un prévisionniste',
+      III. Trois équipes en désaccord, IV. Des prévisions d'essai, V. La guerre de la météo, VI. Le phare du Mayo, VII. Le
+        premier report, VIII. L'accalmie, 'IX. OK, let''s go', X. La prévision de l'autre camp, XI. Le 6 juin, XII. La tempête
+        qui a épargné le Jour J, XIII. Après la tempête]
+  de:
+    title: 'D-Day: Die Wettervorhersage, die über die Invasion entschied (Juni 1944)'
+    subtitle: Ein schottischer Wissenschaftler, ein Leuchtturm in Irland und eine Lücke im Sturm – die Vorhersage hinter Operation
+      Overlord
+    summary: 'Der D-Day war für den 5. Juni 1944 angesetzt, und ein Sturm hätte ihn beinahe vereitelt. Dies ist die Geschichte
+      der Wettervorhersage hinter Operation Overlord: James Stagg, der schottische Wissenschaftler, der Eisenhower aus drei
+      zerstrittenen Meteorologenteams eine einzige Antwort geben musste; Maureen Flavin, die an ihrem 21. Geburtstag das Barometer
+      am Leuchtturm Blacksod im neutralen Irland ablas; der erste Aufschub, die schmale Wetterlücke, „OK, let''s go“, die
+      deutschen Meteorologen, die keine Invasion für möglich hielten, und der große Kanalsturm vom 19. Juni.'
+    chapters: ['Southwick House, 5. Juni 1944', I. Nur drei Tage im Monat, 'II. Ein Wissenschaftler, kein Meteorologe', III.
+        Drei zerstrittene Teams, IV. Probevorhersagen, V. Ein Krieg um das Wetter, VI. Der Leuchtturm in Mayo, VII. Der erste
+        Aufschub, VIII. Die Lücke, 'IX. OK, let''s go', X. Die Vorhersage der anderen Seite, XI. Der 6. Juni, 'XII. Der Sturm,
+        der den D-Day verfehlte', XIII. Nach dem Sturm]
