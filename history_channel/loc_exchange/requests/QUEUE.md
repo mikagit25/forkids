@@ -1399,3 +1399,9 @@ Commons прошёл: портрет Гейджа 2010 года (PD), газет
 - **chile +6** — дилижансы Вальпараисо — Сантьяго 1850–60-х, Cuesta de Zapata / Casablanca, гравюры Чили 1850-х (Gallica, HathiTrust: Gilliss «U.S. Naval Astronomical Expedition to the Southern Hemisphere» 1855 — иллюстрации).
 - **photograph +3** — Bigelow 1850, American Journal of the Medical Sciences, фронтиспис с черепом и ломом (полоса целиком, HathiTrust).
 - Chrome 22.12: `picks/chrome-2026-12-22/peshtigo-1871-4-gallica.yaml` — Le Monde illustré 11.11.1871 «Incendie des prairies — près de Chicago», 4177×5845 (полная страница, вырезать гравюру; равнинный пожар). Лицензия: гравюра PD, у Gallica условие платы за коммерческое использование сканов — решение владельца. Chronicling America сегодня лежит (503).
+
+## Owner rule 22.12 — лицензии сканов «по закону»
+- **HathiTrust «Public Domain, Google-digitized»** (Harper's 1871, Tilton 1871): использовать можно. Работы PD; просьба Google о некоммерческом использовании — не юридическое требование (в США точная копия PD-работы прав не создаёт; в ЕС — ст.14 Директивы 2019/790).
+- **Gallica (BnF)**: НЕ использовать в выпусках без лицензии. Французское право (закон о повторном использовании информации госучреждений, Loi Valter 2015) прямо разрешает BnF брать плату за коммерческое использование оцифровок. Файл `gallica-1871-11-11-monde-illustre-...jpg` — не брать; Chrome поищет ту же гравюру в другом источнике (HathiTrust/IA/Commons-копия с другим происхождением).
+- Wien Museum (CC0), NYPL (Public domain), LOC — без ограничений.
+- Chrome дальше Gallica не использует (только чтобы найти, где опубликована гравюра).
