@@ -1,176 +1,336 @@
-# Status: script draft, fact-check pending (see factcheck.md)
-
-title: "Phineas Gage: The Iron Rod That Changed Brain Science"
-subtitle: "A railway foreman, a thirteen-pound iron bar through his skull, and the man he became"
+title: 'Phineas Gage: The Iron Rod Through His Head and the Real Story Behind the Legend (1848)'
+intro_chapter: Cavendish, Vermont, 1848
+subtitle: A railway foreman, a thirteen-pound iron bar through his skull, and the man he became
 slug: gage-1848
 language: en
-era: [1840, 1870]        # photos dated far outside this range are skipped
-visual_context: "Phineas Gage 1848 brain injury"   # helps the relevance check
-voice:                    # channel voice is locked in pipeline/tts.py (CHANNEL_VOICE); kept for reference
-  backend: kokoro
-  name: bm_george
-  lang: en-gb
-  speed: 0.90
-music:
-  generate: true
-  seed: 1848
-  mood: tense
-
+era: [1840, 1870]
+visual_context: Phineas Gage 1848 brain injury Vermont railroad tamping iron
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1848, mood: tense}
+thumbnail: {scene: cold-open, big: PHINEAS GAGE, small: 1848 · AN IRON BAR THROUGH HIS HEAD}
+tags: [Phineas Gage, Phineas Gage story, tamping iron, brain injury, frontal lobe, neuroscience history, psychology, history
+    of psychology, history of medicine, John Martyn Harlow, Henry Jacob Bigelow, Warren Anatomical Museum, Cavendish Vermont,
+  Rutland and Burlington Railroad, Barnum's American Museum, Valparaiso, phrenology, Malcolm Macmillan, history documentary,
+  Archive Tales]
+references: ['J. M. Harlow, ''Passage of an iron rod through the head'', Boston Medical and Surgical Journal, 13 Dec 1848',
+  'H. J. Bigelow, ''Dr. Harlow''s case of recovery from the passage of an iron bar through the head'', American Journal of
+    the Medical Sciences, July 1850', 'J. M. Harlow, ''Recovery from the passage of an iron bar through the head'', Publications
+    of the Massachusetts Medical Society, 1868', 'M. Macmillan, An Odd Kind of Fame: Stories of Phineas Gage (2000); Macmillan
+    & Lena, ''Rehabilitating Phineas Gage'' (2010)', 'Wikipedia: Phineas Gage']
 scenes:
-  - id: cold-open
-    montage: true          # fast cuts + one teaser photo from every chapter
-    narration: >
-      In 1848, an iron bar more than a metre long shot straight through a man's head.
-      It went in under his left cheekbone, passed behind his eye, and flew out through the top of his skull. It landed many metres away.
-      A few minutes later, he was sitting up and talking.
-      He survived. But the people who knew him said he was no longer the same man.
-      His skull is still on display today, next to the iron that pierced it, and his story is still taught in almost every psychology course in the world.
-      This is the strange and often misunderstood story of Phineas Gage.
-    images:
-      - {query: "Phineas Gage", count: 3}
-      - {query: "Phineas Gage skull", count: 2}
-      - {query: "Vermont railroad 1840s", count: 1}
+- id: cold-open
+  narration: 'In September 1848, an iron bar more than a metre long shot straight through a man''s head. It went in under
+    his left cheekbone, passed behind his eye, and flew out through the top of his skull. A few minutes later, he was sitting
+    up and talking. He lived for almost twelve more years. But the people who knew him said that the man who got up was not
+    quite the man who had fallen. Today his skull is kept in a museum at Harvard, next to the iron that went through it, and
+    his name is in almost every psychology textbook in the world. Most of those textbooks tell his story wrong. This is the
+    real story of Phineas Gage.
 
-  - id: railway
-    chapter: "I. The Foreman"
-    date: "Vermont, 1848"
-    narration: >
-      In the 1840s, railways were spreading across New England, and building them meant blasting through solid rock.
-      Phineas Gage was a construction foreman for the Rutland and Burlington Railroad, near the town of Cavendish, in Vermont. He was twenty-five years old, and his employers considered him one of their most capable and efficient men.
-      His job was dangerous and precise. A hole was drilled into the rock and filled with blasting powder and a fuse. Then sand or clay was packed on top, and the charge was pressed down with a long iron rod called a tamping iron.
-      Gage's tamping iron had been made specially for him. It was about three feet seven inches long, an inch and a quarter across at its widest, and it weighed thirteen and a quarter pounds.
-    images:
-      - {query: "Rutland and Burlington Railroad", count: 2}
-      - {query: "railroad construction 1840s", count: 2}
-      - {query: "Cavendish Vermont", count: 1}
+    '
+  images:
+  - {file: 'curid:9497382'}
+  - {file: 'curid:150578688'}
+  - {file: 'curid:25217193'}
+- id: railway
+  chapter: I. The Foreman
+  date: Vermont, 1848
+  narration: 'Phineas Gage was born in July 1823, in New Hampshire, the eldest of five children of a farming family. We know
+    almost nothing of his childhood. By the age of twenty five he was a foreman on the railways, which in the 1840s were spreading
+    across New England as fast as men could build them. In the summer of 1848 he was working for contractors on the Rutland
+    and Burlington Railroad, near the village of Cavendish, in Vermont. The line had to pass through hills of hard rock, and
+    the only way through rock was to blast it. Gage''s employers later called him the most efficient and capable foreman in
+    their employ. Dr Harlow, who would come to know him well, described him as shrewd and smart, energetic and persistent,
+    with a well balanced mind.
 
-  - id: accident
-    chapter: "II. Half Past Four"
-    date: "13 September 1848"
-    narration: >
-      Late in the afternoon of the thirteenth of September 1848, Gage was preparing a blast hole.
-      Accounts suggest that he was distracted for a moment, and began tamping the powder before the sand had been poured in. The iron struck a spark against the rock.
-      The powder exploded. The tamping iron shot upwards like a missile. It entered Gage's head below his left cheekbone, passed behind his left eye, through the front of his brain, and burst out of the top of his skull.
-      It landed, smeared with blood and brain, about twenty-five metres away.
-      Gage was thrown onto his back. His limbs twitched. And then, within a few minutes, he spoke.
-    cards:                 # big-number cards, shown while the matching sentence is read
-      - {big: "13¼ lb", text: "of iron, 3 ft 7 in long", match: "The powder exploded"}
-    images:
-      - {query: "Phineas Gage tamping iron", count: 2}
-      - {query: "Phineas Gage skull", count: 2}
-      - {query: "blasting rock 1840s", count: 1}
+    '
+  images:
+  - {file: 'curid:27844501'}
+  - {file: 'curid:27346357'}
+  - {file: 'curid:70998070'}
+  maps:
+  - match: near the village of Cavendish, in Vermont
+    sentences: 1
+    style: spread
+    title: Vermont and New Hampshire, 1848
+    region: [-74, 42.0, -70.5, 45.2]
+    points:
+    - [-72.6, 43.38, Cavendish]
+    - [-72.25, 43.64, Lebanon]
+    - [-72.29, 43.7, Hanover]
+    - [-71.06, 42.36, Boston]
+    - [-72.97, 43.61, Rutland]
+- id: iron
+  chapter: II. The Tamping Iron
+  narration: 'The work was dangerous and precise. A hole was drilled deep into the rock. Blasting powder was poured in, with
+    a fuse. Then a layer of sand or clay was packed on top, and pressed down with a long iron rod called a tamping iron, so
+    that the force of the explosion would go into the rock and not out of the hole. Gage''s tamping iron was about three feet
+    seven inches long, an inch and a quarter across, and it weighed thirteen and a quarter pounds. One end was blunt, for
+    tamping. The other end tapered to a point, over about a foot of its length. The iron was smooth from long use. That smoothness,
+    and that point, are part of the reason Phineas Gage survived.
 
-  - id: doctor
-    chapter: "III. Business Enough"
-    narration: >
-      His men put him in an ox cart and drove him to his lodgings in town, nearly a mile away. Gage sat upright for the journey, and then climbed the steps of the hotel porch with only a little help.
-      About half an hour after the accident, a local doctor, Edward Williams, arrived. Gage greeted him from his chair with one of the most famous understatements in medical history.
-      Doctor, here is business enough for you.
-      Williams at first did not believe the story. Then Gage stood up and vomited, and the effort pushed about half a teacupful of brain out through the hole in the top of his head.
-    quote:
-      text: "Doctor, here is business enough for you."
-      source: "Phineas Gage to Dr Edward H. Williams, 13 September 1848"
-      match: "Doctor, here is business enough for you"
-    images:
-      - {query: "ox cart 1840s", count: 1}
-      - {query: "Vermont village 1840s", count: 2}
-      - {query: "country doctor 1840s", count: 1}
+    '
+  cards:
+  - {big: 13¼ lb, text: 'Gage''s tamping iron: 3 ft 7 in long, 1¼ in across', match: weighed thirteen and a quarter pounds}
+  images:
+  - {file: 'curid:44048347'}
+- id: accident
+  chapter: III. Half Past Four
+  date: 13 September 1848
+  narration: 'At about half past four in the afternoon of the thirteenth of September 1848, Gage was preparing a blast hole.
+    Accounts suggest that his attention was drawn away by the men working behind him. He began to tamp the powder before his
+    assistant had poured in the sand. The iron struck a spark from the rock. The powder exploded. The tamping iron shot upwards,
+    point first. It entered Gage''s head just below his left cheekbone, passed behind his left eye, through the front of his
+    brain, and burst out through the top of his skull. It landed some twenty five metres away, and his men later found it,
+    smeared with blood, in the dirt. Gage was thrown onto his back. His arms and legs twitched for a few moments. Then, within
+    a few minutes, he was speaking.
 
-  - id: harlow
-    chapter: "IV. Dr Harlow"
-    narration: >
-      That evening, another doctor took charge of the case. His name was John Martyn Harlow, and his notes are the main reason we know Gage's story at all.
-      Harlow cleaned the wound, removed fragments of bone, and pressed the larger pieces of skull back into place. He covered the hole and left Gage's head propped up.
-      Over the following weeks, Gage nearly died. A severe infection set in. He drifted in and out of consciousness, and at one point a coffin was made ready.
-      Harlow drained an abscess, and Gage slowly recovered. He lost the sight of his left eye, but within ten weeks he was well enough to travel home to his parents in New Hampshire.
-    images:
-      - {query: "John Martyn Harlow", count: 1}
-      - {query: "1840s surgical instruments", count: 2}
-      - {query: "New Hampshire 1840s", count: 1}
+    '
+  images:
+  - {file: 'curid:27345829'}
+- id: doctor
+  chapter: IV. Business Enough
+  narration: 'His men lifted him into an ox cart, and drove him almost a mile into Cavendish, to the inn where he was lodging.
+    He sat upright for the whole journey. When they arrived, he got out, and with a little help from his men, he walked up
+    the steps to the porch and sat down in a chair. About half an hour after the accident, the first doctor arrived, Edward
+    Williams. Gage greeted him from his chair with one of the most famous understatements in medical history. Doctor, here
+    is business enough for you. Williams could see the pulsing of the brain through the open wound in the top of his head.
+    At first he did not believe Gage''s story of how it had happened. Then the workmen told him the same.
 
-  - id: changed
-    chapter: "V. No Longer Gage"
-    narration: >
-      Physically, Gage seemed to have recovered. But Harlow described a change in his character.
-      The careful, well-liked foreman had become impatient and restless, and given to profanity. He made plans and then abandoned them. His employers, Harlow wrote, would not give him his old job back.
-      His friends and acquaintances put it simply. He was no longer Gage.
-      Harlow did not publish these observations until 1868, years after Gage's death. And they are much shorter and vaguer than most people assume.
-    quote:
-      text: "No longer Gage."
-      source: "Dr John M. Harlow, recording what Gage's friends said, 1868"
-      match: "He was no longer Gage"
-    images:
-      - {query: "Phineas Gage daguerreotype", count: 2, colorize: true}
-      - {query: "1850s portrait daguerreotype man", count: 1}
+    '
+  quote: {text: 'Doctor, here is business enough for you.', source: 'Phineas Gage to Dr Edward H. Williams, 13 September 1848',
+    match: 'Doctor, here is business enough for you'}
+  images: []
+- id: harlow
+  chapter: V. Dr Harlow
+  narration: 'At around six o''clock in the evening, another doctor took charge. His name was John Martyn Harlow. He was twenty
+    nine years old, a village physician in Cavendish, and his notes are the main reason we know Gage''s story at all. Harlow
+    shaved the scalp, removed loose fragments of bone, and pressed the larger pieces of skull back into place. He closed the
+    wound as far as he could, left the opening on top to drain, and covered it with a wet cloth. Through all of it, Gage was
+    conscious. He told Harlow he did not want to see his friends, because he would be back at work in a day or two. That night,
+    Harlow wrote in his notes that Gage''s mind was clear, and that he knew everyone around him.
 
-  - id: legend
-    chapter: "VI. The Legend Grows"
-    narration: >
-      Over the next century, Gage's story grew in the telling.
-      Textbooks described him as a drunk, a brawler, a liar who drifted from job to job and showed himself off in circus side-shows. Some said he became cruel, or violent. Almost none of this comes from anyone who actually knew him.
-      What is true is that Gage did appear in public for a time, with his tamping iron, and Harlow mentions an appearance at Barnum's American Museum in New York.
-      His case became a weapon in a scientific argument. Some doctors used it to show that a person could lose part of the brain and be fine. Others used it to argue that particular parts of the brain controlled particular parts of the personality.
-    images:
-      - {query: "Barnum's American Museum", count: 2}
-      - {query: "phrenology head 19th century", count: 2}
+    '
+  images: []
+- id: coffin
+  chapter: VI. The Coffin Was Ready
+  narration: 'The next days were worse. An infection set in. Gage''s head swelled, and his left eye bulged from its socket.
+    By the end of September he was sinking. He drifted in and out of consciousness, and talked wildly. His friends and the
+    people looking after him expected him to die at any hour, and had his coffin and his clothes made ready. Harlow found
+    a large abscess under the scalp, and drained it. In the weeks that followed, the fever slowly went down. Gage lost the
+    sight of his left eye. But by the middle of November he was walking about the village, and on the twenty fifth of November
+    1848, ten weeks after the accident, he was taken home to his parents in Lebanon, New Hampshire. That December, Harlow
+    published a short report in the Boston Medical and Surgical Journal. Many doctors did not believe it.
 
-  - id: chile
-    chapter: "VII. The Stagecoach Driver"
-    date: "1852–1859"
-    narration: >
-      The real story of Gage's later life is far more interesting than the legend.
-      After working for about eighteen months at a stable and coach service in New Hampshire, Gage went to South America. From 1852 he worked in Chile as a long-distance stagecoach driver, on the route between Valparaíso and Santiago.
-      It was demanding work. He had to rise before dawn, care for the horses, handle the reins of a team on mountain roads, collect fares and deal with passengers, day after day, for years.
-      Modern researchers, notably the psychologist Malcolm Macmillan, argue that this structured routine may have helped Gage recover many of the social skills he had lost. If so, Phineas Gage is not only a story about what brain damage can take away, but also about what a person can rebuild.
-    images:
-      - {query: "Valparaiso 1850s", count: 2}
-      - {query: "stagecoach 19th century", count: 2}
-      - {query: "Santiago Chile 1850s", count: 1}
+    '
+  cards:
+  - {big: 10 weeks, text: 'after the accident, Gage goes home to New Hampshire', match: ten weeks after the accident}
+  images: []
+- id: changed
+  chapter: VII. No Longer Gage
+  narration: 'Physically, Gage seemed to have recovered. In the spring of 1849 he came back to Cavendish, and asked for his
+    old job. The contractors would not give it to him. Something had changed. Harlow described it, years later. The careful,
+    well liked foreman had become fitful and irreverent, sometimes using the grossest profanity. He was impatient of restraint
+    or advice when it conflicted with his wishes. He made plans for the future, and dropped them as soon as he had made them.
+    Harlow wrote that the balance between his intellect and his animal instincts seemed to have been destroyed. His friends
+    and acquaintances put it more simply. He was no longer Gage. It is the most famous sentence in his story. But Harlow did
+    not publish it until 1868, twenty years after the accident, and his whole description of the change is only a few lines
+    long.
 
-  - id: death
-    chapter: "VIII. San Francisco"
-    date: "1860"
-    narration: >
-      In 1859, with his health failing, Gage left Chile and joined his mother and sister in San Francisco. He recovered enough to take work on a farm.
-      But in February 1860, he began to have epileptic seizures, very probably caused by his old brain injury.
-      On the twenty-first of May 1860, after a series of severe seizures, Phineas Gage died. He was thirty-six years old, almost twelve years after the accident.
-    cards:
-      - {big: "12 years", text: "Gage lived after the accident", match: "Phineas Gage died"}
-    images:
-      - {query: "San Francisco 1860", count: 2}
-      - {query: "San Francisco 1850s", count: 1}
+    '
+  quote: {text: 'His mind was radically changed, so decidedly that his friends and acquaintances said he was no longer Gage.',
+    source: 'Dr John M. Harlow, 1868', match: He was no longer Gage}
+  images: []
+- id: boston
+  chapter: VIII. Boston and Barnum
+  date: 1849–1851
+  narration: 'In late 1849, Gage went to Boston, to be examined by Henry Jacob Bigelow, professor of surgery at Harvard. Bigelow
+    had doubted the story too. He examined Gage for weeks, showed him to the medical students, and had a plaster cast made
+    of his head. Bigelow concluded that the story was true, and in 1850 he published the case. He wrote that Gage was quite
+    recovered in his faculties of body and mind. Gage carried his tamping iron with him wherever he went. It was engraved
+    with an inscription that is still on it today, recording that this was the bar that had been shot through the head of
+    Mr Phinehas P. Gage, at Cavendish, Vermont, and that he had fully recovered. For a while he showed himself and his iron
+    to paying audiences, in New England towns and in New York, and Harlow mentions that he spent some time at Barnum''s American
+    Museum. Then he went back to work, at a livery stable in Hanover, New Hampshire, looking after horses and driving coaches.
 
-  - id: skull
-    chapter: "IX. The Skull and the Iron"
-    narration: >
-      Harlow had lost touch with his famous patient. When he learned of Gage's death, he wrote to the family.
-      In 1866, with their permission, Gage's body was exhumed. His skull, and the tamping iron he had kept with him for the rest of his life, were sent to Harlow.
-      Harlow later gave them to Harvard's Warren Anatomical Museum, in Boston, where they can still be seen today.
-      In 2009, a collector identified an old photograph that had been labelled as a whaler holding a harpoon. It was actually a portrait of Phineas Gage, holding his iron. He looks well dressed, confident, and calm. His left eye is closed, and the scars are visible.
-    images:
-      - {query: "Phineas Gage skull Warren Museum", count: 2}
-      - {query: "Warren Anatomical Museum", count: 1}
-      - {query: "Phineas Gage portrait", count: 1, colorize: true}
+    '
+  images:
+  - {file: 'curid:11153847'}
+  - {file: 'curid:148783468'}
+  - {file: 'curid:60865286'}
+  - {file: 'curid:86184894'}
+  - {file: 'curid:11193362'}
+  - {file: 'curid:25855270'}
+  - {file: 'curid:69548740'}
+- id: chile
+  chapter: IX. Six Horses to Santiago
+  date: Chile, 1852–1859
+  narration: 'In August 1852, Gage did something that does not fit the legend at all. He sailed for South America, to work
+    for a man who was setting up a coach line in Chile. For almost seven years he drove stagecoaches on the road between the
+    port of Valparaíso and the capital, Santiago, more than seventy miles over the coastal mountains. It was hard, skilled
+    work. He had to rise before dawn, prepare and harness the horses, drive a team of six on steep and dusty roads, keep to
+    a timetable, take the fares, and deal with the passengers, in a foreign country and a foreign language. The psychologist
+    Malcolm Macmillan, who spent decades studying the case, believes that this daily routine helped Gage to rebuild much of
+    what he had lost. He calls it a social recovery. If he is right, Gage''s story is not only about what an injured brain
+    can lose, but also about what it can learn again.
 
-  - id: science
-    chapter: "Epilogue"
-    narration: >
-      Today, scientists have used Gage's skull and modern computer models to reconstruct the path of the iron through his brain. It destroyed much of the left frontal lobe, a region we now know is involved in planning, decision making and controlling our behaviour.
-      Phineas Gage did not prove everything the textbooks claimed. But his case helped convince the world that who we are is tied to the physical structure of the brain.
-      And behind the legend was a man who survived the impossible, and then quietly went on with his life.
-      If you enjoyed this story from the history of medicine, subscribe for more.
-    images:
-      - {query: "frontal lobe brain illustration", count: 1, modern: true}
-      - {query: "Phineas Gage", count: 1}
+    '
+  images:
+  - {file: 'curid:130538259'}
+  - {file: 'curid:90374269'}
+  - {file: 'curid:18363421'}
+  - {file: 'curid:31318534'}
+  - {file: 'curid:882624'}
+  - {file: 'curid:42196636'}
+  - {file: 'curid:39779947'}
+  maps:
+  - match: he drove stagecoaches on the road between the port of Valparaíso
+    sentences: 1
+    style: route
+    title: Valparaíso to Santiago, 1852-1859
+    region: [-72.5, -34.2, -69.8, -32.4]
+    points:
+    - [-71.62, -33.05, Valparaíso]
+    - [-71.22, -33.04, '']
+    - [-70.65, -33.45, Santiago]
+- id: death
+  chapter: X. San Francisco
+  date: 1859–1860
+  narration: 'In 1859 Gage fell seriously ill, and left Chile to join his mother and his sister, who had moved to San Francisco.
+    He recovered enough to work on a farm south of the city. But in February 1860 he had his first epileptic seizure. More
+    followed. On the twentieth of May 1860 he had a series of severe convulsions. The next day, the twenty first of May, Phineas
+    Gage died. He was thirty six years old, almost twelve years after the accident. He was buried in San Francisco, and his
+    family kept his iron. Nobody in Boston knew that he was dead.
 
-thumbnail:
-  scene: skull
-  big: "PHINEAS GAGE"
-  small: "1848 · AN IRON BAR THROUGH HIS BRAIN"
-tags: ["Phineas Gage", "brain injury", "neuroscience history", "psychology", "history of medicine", "frontal lobe", "documentary"]
-references:
-  - "Wikipedia, Phineas Gage: https://en.wikipedia.org/wiki/Phineas_Gage"
-  - "University of Akron, The Phineas Gage Information Page: https://www.uakron.edu/gage/story.dot"
+    '
+  cards:
+  - {big: 21 May 1860, text: 'Phineas Gage dies in San Francisco, aged 36', match: Phineas Gage died}
+  images:
+  - {file: 'curid:7223180'}
+  - {file: 'curid:152013769'}
+  - {file: 'curid:140331779'}
+  - {file: 'curid:64738743'}
+  - {file: 'curid:124201397'}
+  maps:
+  - match: left Chile to join his mother and his sister
+    sentences: 1
+    style: route
+    title: From Chile to San Francisco, 1859
+    region: [-130, -40, -60, 42]
+    points:
+    - [-71.62, -33.05, Valparaíso]
+    - [-122.42, 37.77, San Francisco]
+- id: skull
+  chapter: XI. The Skull and the Iron
+  date: 1866–1868
+  narration: 'Harlow had lost touch with his patient. Only in 1866 did he find out where the family was, and learn that Gage
+    had died. He wrote to Gage''s mother and asked for something unusual. With the family''s permission, Gage''s body was
+    exhumed, and his skull, together with the tamping iron, was brought across the continent to Harlow. In 1868 Harlow presented
+    the case again, to the Massachusetts Medical Society, with the skull itself as evidence. It is in this paper that he wrote
+    about the change in Gage''s character. Then he gave the skull and the iron to the Warren Anatomical Museum at Harvard
+    Medical School, in Boston. They are still there today, side by side, together with the plaster cast of Gage''s head made
+    in 1849.
 
-research:                # newspapers of the time: python run.py episodes/gage-1848 research
-  - {q: "iron bar head Cavendish", from: 1848-09-13, to: 1849-06-30, sources: [chronam, nyt]}
+    '
+  images:
+  - {file: 'curid:71392913'}
+  - {file: 'curid:8674333'}
+- id: legend
+  chapter: XII. The Legend
+  narration: 'After that, Gage''s story was told again and again, and it grew with every telling. In the eighteen seventies,
+    scientists were arguing about whether different parts of the brain had different jobs. The British neurologist David Ferrier
+    used Gage as evidence that damage to the front of the brain changes a person''s character. Later writers added much more.
+    In the textbooks, Gage became a drunkard and a brawler, a liar who beat his wife and children, who drifted from job to
+    job and showed himself in circus side shows until he died. Gage had no wife and no children. There is no evidence that
+    he drank. And he held a demanding job in Chile for years. When Macmillan collected every published account, he found that
+    almost none of these details came from anyone who had actually known him.
+
+    '
+  images:
+  - {file: 'curid:8432534'}
+  - {file: 'curid:35973088'}
+- id: photograph
+  chapter: XIII. The Photograph
+  narration: 'For a century and a half, nobody knew what Phineas Gage looked like. Then, in 2009, two collectors in Maryland,
+    Jack and Beverly Wilgus, published a small daguerreotype they had owned for thirty years. They had always thought it showed
+    a whaler with his harpoon. Researchers compared it with the life mask and the skull. The man in the picture was Phineas
+    Gage. And the harpoon was his tamping iron, with the inscription on it. He is young, well dressed and handsome. His left
+    eye is closed, and there is a scar on his forehead. He looks straight at the camera, calm and steady. In 2010 a second
+    portrait was found, in the possession of a distant relative. Both show the same man, holding the iron that nearly killed
+    him.
+
+    '
+  images:
+  - {file: 'curid:35397161'}
+- id: science
+  narration: 'Modern scientists have used the skull and computer models to trace the path of the iron. A study published in
+    2012 estimated that it destroyed about four percent of the outer layer of his brain, and around eleven percent of the
+    connecting fibres on the left side, mostly in the frontal lobe. Today we know that this region helps us to plan, to make
+    decisions, and to hold back our impulses. Less than seventy years after Harlow''s paper, surgeons would begin to cut into
+    the frontal lobes on purpose, in an operation called the lobotomy. Phineas Gage did not prove everything that the textbooks
+    claimed. But he showed the world that who we are is tied to the physical matter of the brain. And behind the legend there
+    was a man who survived the impossible, lost something of himself, and then, on a mountain road in Chile, with six horses
+    in his hands, quietly found a way to live again.
+
+    '
+  images:
+  - {file: 'curid:78548712'}
+  - {file: 'curid:78550436'}
+  - {file: 'curid:32781787'}
+  - {file: 'curid:27808136'}
+  - {file: 'curid:20811239'}
+research:
+- q: iron bar head Cavendish
+  from: 1848-09-13
+  to: 1849-06-30
+  sources: [chronam, nyt]
+summary: 'On 13 September 1848 an iron bar more than a metre long was blasted through the head of Phineas Gage, a railway
+  foreman in Vermont. He sat up within minutes, said ''Doctor, here is business enough for you'', and lived almost twelve
+  more years. The real story behind the textbook legend: Dr Harlow and the coffin that was made ready, ''no longer Gage'',
+  Harvard and Barnum''s Museum, seven years driving six-horse stagecoaches in Chile, his death in San Francisco, the skull
+  and the iron at Harvard, the myths, and the photograph found in 2009. Told with period newspapers, photographs and engravings.'
+localizations:
+  es:
+    title: 'Phineas Gage: la barra de hierro que le atravesó la cabeza y la verdadera historia detrás de la leyenda (1848)'
+    subtitle: Un capataz del ferrocarril, una barra de seis kilos a través del cráneo y el hombre en que se convirtió
+    summary: 'El 13 de septiembre de 1848, una barra de hierro de más de un metro atravesó la cabeza de Phineas Gage, capataz
+      de ferrocarril en Vermont. A los pocos minutos estaba sentado y hablando, y vivió casi doce años más. La verdadera historia
+      detrás de la leyenda de los libros de texto: el doctor Harlow, el ataúd preparado, «ya no era Gage», Harvard y el museo
+      de Barnum, siete años conduciendo diligencias en Chile, su muerte en San Francisco, el cráneo en Harvard, los mitos
+      y la fotografía hallada en 2009.'
+    chapters: ['Cavendish, Vermont, 1848', I. El capataz, II. La barra de apisonar, III. Las cuatro y media, IV. Trabajo de
+        sobra, V. El doctor Harlow, VI. El ataúd estaba listo, VII. Ya no era Gage, VIII. Boston y Barnum, IX. Seis caballos
+        hasta Santiago, X. San Francisco, XI. El cráneo y la barra, XII. La leyenda, XIII. La fotografía]
+  pt:
+    title: 'Phineas Gage: a barra de ferro que atravessou sua cabeça e a verdadeira história por trás da lenda (1848)'
+    subtitle: Um capataz de ferrovia, uma barra de seis quilos através do crânio e o homem em que ele se tornou
+    summary: 'Em 13 de setembro de 1848, uma barra de ferro de mais de um metro atravessou a cabeça de Phineas Gage, capataz
+      de ferrovia em Vermont. Minutos depois ele estava sentado e falando, e viveu quase mais doze anos. A verdadeira história
+      por trás da lenda dos livros didáticos: o doutor Harlow, o caixão preparado, «já não era Gage», Harvard e o museu de
+      Barnum, sete anos conduzindo diligências no Chile, sua morte em São Francisco, o crânio em Harvard, os mitos e a fotografia
+      encontrada em 2009.'
+    chapters: ['Cavendish, Vermont, 1848', I. O capataz, II. A barra de socar, III. Quatro e meia, IV. Trabalho de sobra,
+      V. O doutor Harlow, VI. O caixão estava pronto, VII. Já não era Gage, VIII. Boston e Barnum, IX. Seis cavalos até Santiago,
+      X. São Francisco, XI. O crânio e a barra, XII. A lenda, XIII. A fotografia]
+  fr:
+    title: 'Phineas Gage : la barre de fer qui lui a traversé la tête et la véritable histoire derrière la légende (1848)'
+    subtitle: Un contremaître des chemins de fer, une barre de six kilos à travers le crâne, et l'homme qu'il est devenu
+    summary: 'Le 13 septembre 1848, une barre de fer de plus d''un mètre traversa la tête de Phineas Gage, contremaître sur
+      un chantier de chemin de fer du Vermont. Quelques minutes plus tard, il était assis et parlait, et il vécut encore près
+      de douze ans. La véritable histoire derrière la légende des manuels : le docteur Harlow, le cercueil préparé, « ce n''était
+      plus Gage », Harvard et le musée de Barnum, sept ans à conduire des diligences au Chili, sa mort à San Francisco, le
+      crâne à Harvard, les mythes et la photographie retrouvée en 2009.'
+    chapters: ['Cavendish, Vermont, 1848', I. Le contremaître, II. La barre à bourrer, III. Seize heures trente, IV. Assez
+        de travail pour vous, V. Le docteur Harlow, VI. Le cercueil était prêt, VII. Ce n'était plus Gage, VIII. Boston et
+        Barnum, IX. Six chevaux jusqu'à Santiago, X. San Francisco, XI. Le crâne et la barre, XII. La légende, XIII. La photographie]
+  de:
+    title: 'Phineas Gage: Die Eisenstange durch seinen Kopf und die wahre Geschichte hinter der Legende (1848)'
+    subtitle: Ein Vorarbeiter beim Eisenbahnbau, eine sechs Kilo schwere Stange durch den Schädel und der Mann, der er danach
+      wurde
+    summary: 'Am 13. September 1848 durchschlug eine über einen Meter lange Eisenstange den Kopf von Phineas Gage, Vorarbeiter
+      beim Eisenbahnbau in Vermont. Wenige Minuten später saß er aufrecht und sprach, und er lebte noch fast zwölf Jahre.
+      Die wahre Geschichte hinter der Lehrbuchlegende: Dr. Harlow, der bereitgestellte Sarg, „nicht mehr Gage“, Harvard und
+      Barnums Museum, sieben Jahre als Postkutscher in Chile, sein Tod in San Francisco, der Schädel in Harvard, die Mythen
+      und das 2009 gefundene Foto.'
+    chapters: ['Cavendish, Vermont, 1848', I. Der Vorarbeiter, II. Die Stopfstange, III. Halb fünf, IV. Arbeit genug, V. Dr.
+        Harlow, VI. Der Sarg stand bereit, VII. Nicht mehr Gage, VIII. Boston und Barnum, IX. Sechs Pferde bis Santiago, X.
+        San Francisco, XI. Der Schädel und die Stange, XII. Die Legende, XIII. Das Foto]

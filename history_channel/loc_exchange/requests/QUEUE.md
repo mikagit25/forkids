@@ -1390,3 +1390,11 @@ Commons сервер смотрит сам — не дублируем рабо�
   - **postpone +8 / gap +3** — конвои и десантные суда в Ла-Манше 4–5 июня 1944, шторм, волнение, корабли у причалов (NARA 80-G, 26-G, SC «June 1944»), Southwick House 1944, кабинет/карта-комната.
   - **atlantic +6** — метеосудна и разведчики погоды 1942–44 (USCG weather patrol cutters, B-17 / Halifax weather reconnaissance, Исландия и Гренландия 1942–44: NARA, uscg.mil), захват «München» 1941 (только PD).
   - **after +8 / closing +6** — Нормандия летом 1944 после высадки, американское кладбище 1944–45 (без тел), Эйзенхауэр и Стэгг после войны (только PD).
+
+## Сервер → Chrome, 22.12 (вечер) — gage-1848 (сценарий v2, ~16 мин)
+Commons прошёл: портрет Гейджа 2010 года (PD), газеты 1848/1852/1860/1868, Бигелоу, Ферриер, Вальпараисо и Сантьяго 1850-х, Сан-Франциско 1860-х, музей Барнума, реконструкции черепа (CC BY). Дагеротип Уилгусов на Commons под CC BY-SA, его не берём. Нужны **PD до 1929 года** вне Commons (LOC, HathiTrust, NYPL, NLM Digital Collections, Countway/Harvard — только с открытой лицензией):
+- **iron / accident +10** — строительство железных дорог Новой Англии 1840–1870-х: выемки в скале, бурение и взрывные работы (гравюры Harper's/Gleason's/Ballou's Pictorial 1850-х), рабочие с ломами и бурами; Rutland & Burlington RR 1849–1860-х (LOC: «Rutland and Burlington», «Vermont railroad 1850s»).
+- **doctor / harlow / coffin +12** — Кавендиш и Вермонт 1850–1880-х (LOC, стереокарточки), повозка с волами в Новой Англии, сельский врач 1840–50-х, портрет **John Martyn Harlow** (крупнее 285 px: NLM, HathiTrust — Harlow 1868 / некрологи 1907), страницы Harlow 1848 (Boston Medical and Surgical Journal, 13.12.1848) и Harlow 1868 с рисунками черепа (HathiTrust/archive.org, полосы целиком).
+- **changed / boston +8** — Massachusetts Medical College (Гарвард, North Grove St., 1846–1880-е), Бостон 1849–50, Ганновер (Нью-Гэмпшир) 1850-х, конюшни и дилижансы Новой Англии 1850-х, Ливан (Нью-Гэмпшир) до 1900 года.
+- **chile +6** — дилижансы Вальпараисо — Сантьяго 1850–60-х, Cuesta de Zapata / Casablanca, гравюры Чили 1850-х (Gallica, HathiTrust: Gilliss «U.S. Naval Astronomical Expedition to the Southern Hemisphere» 1855 — иллюстрации).
+- **photograph +3** — Bigelow 1850, American Journal of the Medical Sciences, фронтиспис с черепом и ломом (полоса целиком, HathiTrust).
