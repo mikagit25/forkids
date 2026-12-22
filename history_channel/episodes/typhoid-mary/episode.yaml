@@ -31,6 +31,7 @@ scenes:
     Typhoid Mary.
   candidates: ["New York 1907 street", "Park Avenue 1900s", "North Brother Island", "Mary Mallon"]
   images:
+    - {file: "curid:181058448"}
     - file: "curid:97903642"
     - {file: "web:wellcome:L0031123", image: "https://iiif.wellcomecollection.org/image/L0031123/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/xavsxsmp", rights: "Public Domain Mark", title: "Bellevue Hospital, New York City: a wharf on the East River with buildings. Phot", date: "[ca. 1885/18"}   # LoC via Chrome
     - {file: "web:wellcome:L0031125", image: "https://iiif.wellcomecollection.org/image/L0031125/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/v5azvfwr", rights: "Public Domain Mark", title: "Bellevue Hospital, New York City: hospital buildings seen from above with the Ea", date: "[ca. 1885/18"}   # LoC via Chrome
@@ -73,6 +74,11 @@ scenes:
   images:
     - {file: "loc:2023631214", image: "https://tile.loc.gov/storage-services/service/pnp/ds/16100/16193v.jpg", rights: "No known restrictions on publication (NY World-Telegram & Sun)", title: "Immigrants landing at Castle Garden", date: "May 29, 1880.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:90709503", image: "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00000/3c00020v.jpg", rights: "published 1868 - public domain", title: "The labor exchange--emigrants on the Battery in front of Castle Garden, New York The labor exchange--interior", date: "1868 August 15.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "curid:67047716"}
+    - {file: "curid:67047734"}
+    - {file: "curid:48934392"}
+    - {file: "curid:67375764"}
+    - {file: "curid:7159936"}
 - id: first-jobs
   title: Bad Luck
   narration: >
@@ -87,6 +93,7 @@ scenes:
     - {file: "loc:2016812664", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a20000/4a20900/4a20948v.jpg", rights: "Detroit Publishing - no known restrictions", title: "[Calloway residence, stable, Mamaroneck, N.Y.]", date: "[between 1900 and 19", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2016812667", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a20000/4a20900/4a20951v.jpg", rights: "Detroit Publishing - no known restrictions", title: "[Calloway residence, back & side with tree & flower bed, Mamaroneck, N.Y.]", date: "[between 1900 and 19", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2016812669", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a20000/4a20900/4a20953v.jpg", rights: "Detroit Publishing - no known restrictions", title: "[Calloway residence, interior, round table, Mamaroneck, N.Y.]", date: "[between 1900 and 19", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "curid:32649835"}
 - id: kitchens
   title: Summer Houses
   narration: >
@@ -97,6 +104,11 @@ scenes:
     Point, four servants fell ill. An official from the city blamed the laundress. No one suspected the cook.
   candidates: ["Maine summer cottage 1900s", "Long Island mansion 1900s", "servants kitchen 1900s", "Sands Point"]
   images:
+    - {file: "curid:66387560"}
+    - {file: "curid:136295877"}
+    - {file: "curid:47086405"}
+    - {file: "curid:66642519"}
+    - {file: "curid:44131834"}
 - id: oyster-bay
   title: Oyster Bay, 1906
   narration: >
@@ -110,6 +122,10 @@ scenes:
     - {file: "loc:2016813094", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a21000/4a21400/4a21499v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Soub [sic], Oyster Bay June races", date: "1898 July 12.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2016813420", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a21000/4a21800/4a21856v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Seawanhaka, trial races, Oyster Bay", date: "1898 July 12, c1898", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2016813421", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a21000/4a21800/4a21857v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Seawanhaka, trial races, Oyster Bay", date: "1898 July 12, c1898", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "curid:14574743"}
+    - {file: "curid:62690453"}
+    - {file: "curid:66798705"}
+    - {file: "curid:11161281"}
 - id: soper
   title: The Epidemic Fighter
   narration: >
@@ -120,6 +136,12 @@ scenes:
     cream with fresh peaches, a dish served cold, with nothing to kill the germs on the cook's hands.
   candidates: ["George Soper", "Galveston 1900 sanitation", "Ithaca typhoid 1903", "sanitary engineer 1900s"]
   images:
+    - {file: "curid:67335077"}
+    - {file: "curid:67335103"}
+    - {file: "curid:67335110"}
+    - {file: "curid:1823466"}
+    - {file: "curid:75263160"}
+    - {file: "curid:65649903"}
 - id: trail
   title: The Trail of a Cook
   narration: >
@@ -178,6 +200,7 @@ scenes:
     - file: "curid:183921376"
     - file: "curid:69467752"
     - file: "curid:67736542"
+    - {file: "curid:689801"}
 - id: court
   title: The Most Dangerous Woman in America
   narration: >
@@ -192,6 +215,8 @@ scenes:
     - {file: "loc:2016805344", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12600/4a12682v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Hall of Records, New York, N.Y.", date: "c1905.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2016815550", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23900/4a23904v.jpg", rights: "Detroit Publishing - no known restrictions", title: "Hall of Records, New York, N.Y.", date: "c[between 1910 and 1920]", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2011647630", image: "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27600/27675v.jpg", rights: "published before 1929 - public domain", title: "The yellow press", date: "1910 October 12.", note: "v.jpg checked"}   # LoC via Chrome
+    - {file: "curid:181860691"}
+    - {file: "curid:126189430"}
 - id: release
   title: A Promise
   narration: >
@@ -320,6 +345,7 @@ scenes:
   images:
     - file: "curid:133189787"
     - file: "curid:96235362"
+    - {file: "curid:96235541"}
 tags: [Typhoid Mary, Mary Mallon, typhoid fever, asymptomatic carrier, North Brother Island, George Soper, Sara Josephine Baker,
   New York history, public health history, quarantine, history documentary, Archive Tales, epidemics, Irish immigrants]
 references:
