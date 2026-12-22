@@ -1406,3 +1406,18 @@ Commons прошёл: портрет Гейджа 2010 года (PD), газет
 - Wien Museum (CC0), NYPL (Public domain), LOC — без ограничений.
 - Chrome дальше Gallica не использует (только чтобы найти, где опубликована гравюра).
 - Chrome 22.12 (ÖNB, semmelweis/rejection): «Medicinisches Professoren-Collegium der Hochschule Wien», литография Штадлера 1855 — групповой портрет профессоров медфака, среди них Johann Klein (1788–1856); ÖNB, Public Domain Mark. Но скан всего 800×652 (меньше нашего минимума) — только как небольшая вставка: https://viewer.onb.ac.at/10BABC3C (IIIF: https://api.onb.ac.at/iiif/image/v3/10BABC3C/JxzEL7BDgx8MggiVWoxJbiLggZmjbP/full/max/0/default.jpg). Оригинал Хоффмана 1855 — https://onb.digital/result/10BABC23 (вьюер выдал ошибку, размер не проверен). Отдельного портрета Кляйна и Totenkammer в ÖNB пока не нашёл.
+
+## Сервер → Chrome, 22.12 (ночь) — lobotomy, typhoid-mary, diphtheria-balto (Commons пройден, нужны только внешние источники)
+- **lobotomy** (1935–1967; только PD: правительство США — NARA, NIH/NLM, LOC; газеты/журналы без продления копирайта — только если на странице явно «no known restrictions»):
+  - **howard +6** — Калифорния 1960 года (Сан-Хосе, Лос-Альтос, Пало-Альто, LOC/HABS), Agnews State Hospital 1950–60-х, Doctors General Hospital San Jose. Фото Ховарда Далли — нет (копирайт).
+  - **end +4** — Herrick Memorial Hospital, Berkeley 1960-х; Фримен 1950–60-х (только PD); путешествия Фримена по штатам — госпитали штатов 1950-х (West Virginia «Lakin», «Spencer State Hospital», «Weston State Hospital»: LOC/HABS).
+  - **precision / watts +6** — George Washington University Hospital 1930–40-х (LOC Harris & Ewing — no known restrictions), James W. Watts (Harris & Ewing), Фримен и Уоттс 1941 года.
+  - **legacy +4** — Community Mental Health Act 1963 (JFK Library — White House photos, PD), пустеющие госпитали 1960–70-х (NARA DOCUMERICA, PD).
+- **typhoid-mary** (до 1938 года):
+  - **release +5** — Нью-Йорк 1910 года (LOC Bain: улицы, прачечные, кухни), Ernst J. Lederle (Bain News Service — no known restrictions), New York City Department of Health 1910.
+  - **fork / mary-brown +6** — дома на Park Avenue 1907 года (LOC Detroit Publishing), Sloane Maternity Hospital 1914–15, заметки 1915 года о Mary Brown (Chronicling America: New-York Tribune, The Sun, Evening World, 03–04.1915).
+  - **death +4** — North Brother Island / Riverside Hospital 1920–30-х, заметки о её смерти 11.11.1938 — **только газеты до 1929 года не годятся** → пропустить газеты, только фото острова (NYC Municipal Archives — проверить лицензию, NYPL).
+- **diphtheria-balto** (1925):
+  - **evans +3 / relay** — тропа Nenana–Nome, Koyukuk, Ruby, Galena 1910–1920-х (LOC, Alaska Digital Archives — только «no known restrictions»/PD).
+  - **togo / seppala +5** — Леонард Сеппала и Того 1925–27 (LOC Bain, NYPL), поездка Сеппалы по США 1926, Madison Square Garden 1926.
+  - **kaasen / fame +4** — статуя Балто в Центральном парке 1925 (LOC Bain/NYPL), Балто в Кливленде 1927 (Cleveland Public Library — только PD).

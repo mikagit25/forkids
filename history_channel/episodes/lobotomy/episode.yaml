@@ -135,6 +135,9 @@ scenes:
     - file: "curid:67525032"
     - file: "curid:65504329"
     - file: "curid:84680411"
+    - {file: "curid:44072893"}
+    - {file: "curid:44072802"}
+    - {file: "curid:36096407"}
 - id: first
   title: Lisbon, November 1935
   narration: >
@@ -152,6 +155,8 @@ scenes:
     - file: "curid:109301134"
     - file: "curid:74075204"
     - file: "curid:140150868"
+    - {file: "curid:133943615"}
+    - {file: "curid:130398191"}
 - id: freeman
   chapter: "III. Walter Freeman and Rosemary Kennedy"
   title: Walter Freeman
@@ -294,6 +299,7 @@ scenes:
     - file: "curid:36580128"
     - {file: "web:wellcome:L0002313", image: "https://iiif.wellcomecollection.org/image/L0002313/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/hjvbu2f7", rights: "CC BY 4.0 (Wellcome Collection)", title: "King of Sweden presents Nobel prizes in Stockholm", note: "Nobel ceremony (check date - generic ceremony image)"}   # LoC via Chrome
     - {file: "web:wellcome:L0002373", image: "https://iiif.wellcomecollection.org/image/L0002373/full/max/0/default.jpg", page_url: "https://wellcomecollection.org/works/cq2eavdm", rights: "CC BY 4.0 (Wellcome Collection)", title: "Henry Dale: Nobel prize awarded in 1936 (diploma)", date: "1936", note: "what a Nobel diploma looks like (1930s)"}   # LoC via Chrome
+    - {file: "curid:6230654"}
 - id: doubts
   title: Voices Against
   narration: >
