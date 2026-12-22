@@ -1,0 +1,363 @@
+title: 'America Goes to War, 1917: The Draft, the Posters and the Doughboys of World War I'
+intro_chapter: Washington, 2 April 1917
+subtitle: How a country with a small army raised four million men, sold the war to its own people, and sent two million soldiers
+  to France in nineteen months
+slug: us-enters-wwi-1917
+language: en
+era: [1914, 1920]
+series: wwi-110
+visual_context: United States World War I 1917 1918 Wilson Congress draft posters Uncle Sam Liberty Bonds doughboys Pershing
+  France AEF Belleau Wood 369th Meuse Argonne armistice
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1917, mood: tense}
+thumbnail: {scene: cold-open, big: AMERICA GOES TO WAR, small: APRIL 1917}
+tags: [United States World War I, America enters World War I, April 6 1917, Woodrow Wilson war speech, Selective Service Act
+    1917, World War I draft, Uncle Sam I Want You poster, Committee on Public Information, Four Minute Men, Liberty Bonds,
+  Espionage Act, Eugene Debs, John J. Pershing, doughboys, Belleau Wood, Harlem Hellfighters, Meuse-Argonne, Alvin York, Hello
+    Girls, 1918 influenza, Armistice 1918, WW1 history, history documentary, Archive Tales]
+references: ['Wikipedia: United States in World War I; American entry into World War I; Selective Service Act of 1917; Committee
+    on Public Information; Four Minute Men; Liberty bond; Espionage Act of 1917; American Expeditionary Forces; John J. Pershing;
+    Hello Girls; Women in World War I; Battle of Belleau Wood; 369th Infantry Regiment; Meuse–Argonne offensive; Alvin York;
+    Spanish flu; Armistice of 11 November 1918']
+scenes:
+- id: cold-open
+  narration: 'On the second of April 1917, President Woodrow Wilson went before Congress and asked for a declaration of war
+    on Germany. The world, he said, must be made safe for democracy. Four days later the United States was at war. At that
+    moment its army was smaller than the armies of most European countries. Nineteen months later, more than two million American
+    soldiers had served in France, the country had built a new government machine to draft, feed, finance and persuade a nation,
+    and more than one hundred and sixteen thousand American servicemen were dead. This is the story of how the United States
+    went to war in 1917, and what the war did to the country, from the first draft registration to the eleventh hour of the
+    eleventh day.
+
+    '
+  images:
+  - {file: 'curid:11224126'}
+  - {file: 'curid:68149322'}
+  - {file: 'curid:62425897'}
+  - {file: 'curid:62711336'}
+- id: neutral
+  chapter: I. Neutral
+  date: 1914–1917
+  narration: 'When the war began in Europe in 1914, the United States stayed out. Support for neutrality was strong, especially
+    among Irish, German and Scandinavian Americans, among many clergy, and among women. But American banks made huge loans
+    to Britain and France, and much of that money came back across the Atlantic to buy American munitions, raw materials and
+    food. Opinion turned slowly against Germany, after reports of German atrocities in Belgium in 1914, and after a German
+    submarine sank the liner Lusitania in May 1915. Wilson expanded the navy, but kept the army on a small peacetime footing.
+    As late as 1917 the regular army had only about one hundred and twenty one thousand men, and the National Guard about
+    one hundred and eighty one thousand.
+
+    '
+  images:
+  - {file: 'curid:44098174'}
+  - {file: 'curid:67881501'}
+- id: vote
+  chapter: II. The Vote
+  date: February–April 1917
+  narration: 'In 1917 Germany decided to resume unrestricted submarine warfare against any ship approaching British waters,
+    knowing that it would almost certainly bring the United States into the war. It gambled that it could starve Britain into
+    surrender first. Then came the Zimmermann telegram, Germany''s secret offer to help Mexico win back the territory it had
+    lost to the United States, intercepted by British intelligence and published at the beginning of March. American merchant
+    ships were being sunk in the North Atlantic. On the second of April Wilson asked Congress for war. The Senate voted eighty
+    two to six. In the House the declaration passed three hundred and seventy three to fifty, in the early hours of the sixth
+    of April. Among those who voted no were the senior Democrat Claude Kitchin of North Carolina, and Jeannette Rankin of
+    Montana, the first woman ever elected to Congress. In December the United States also declared war on Austria-Hungary.
+
+    '
+  images:
+  - {file: 'curid:11224343'}
+  - {file: 'curid:11224175'}
+  - {file: 'curid:67193611'}
+  - {file: 'curid:88502666'}
+  - {file: 'curid:24700936'}
+  - {file: 'curid:22988027'}
+- id: draft
+  chapter: III. The Draft
+  date: 1917–1918
+  narration: 'Wilson asked for an army of one million men. About seventy three thousand volunteered on the first day of the
+    war, but within six weeks it was clear that volunteers alone would be far too slow. On the eighteenth of May 1917 Congress
+    passed the Selective Service Act. On the fifth of June 1917 every man in the country between twenty one and thirty had
+    to register. Two more registrations followed in 1918, and on the twelfth of September 1918 the draft was extended to all
+    men from eighteen to forty five. By the end of the war about two million men had volunteered, and about two million eight
+    hundred thousand had been drafted. More than two million Black Americans registered. One of the men drafted was a young
+    farmer from the mountains of Tennessee named Alvin York, who at first asked to be excused as a conscientious objector,
+    because his church forbade violence.
+
+    '
+  images:
+  - {file: 'curid:54634581'}
+  - {file: 'curid:113579591'}
+  - {file: 'curid:62420612'}
+  - {file: 'curid:62420613'}
+  - {file: 'curid:62264166'}
+  - {file: 'curid:96412311'}
+- id: selling
+  chapter: IV. Selling the War
+  date: 1917–1918
+  narration: 'One week after the declaration, on the thirteenth of April 1917, Wilson created the Committee on Public Information,
+    run by the journalist George Creel. Creel said he wanted propaganda not in the German sense, but in the true sense of
+    the word, the propagation of faith. The committee''s division of pictorial publicity produced thousands of posters, among
+    them James Montgomery Flagg''s Uncle Sam pointing out of the picture and saying that he wanted you. It produced films
+    and weekly newsreels. And it organised the Four Minute Men, volunteers who stood up in cinemas during the four minutes
+    it took to change the reel and gave a short speech on a subject chosen in Washington. In 1917 and 1918 more than seventy
+    five thousand of them gave over seven hundred and fifty thousand speeches in more than five thousand communities, to an
+    audience estimated at four hundred million.
+
+    '
+  images:
+  - {file: 'curid:342578'}
+  - {file: 'curid:62710511'}
+  - {file: 'curid:16080846'}
+  - {file: 'curid:31942328'}
+  - {file: 'curid:62703042'}
+  - {file: 'curid:62641030'}
+- id: paying
+  chapter: V. Paying for It
+  date: 1917–1918
+  narration: 'The war had to be paid for, and much of the money came from ordinary Americans. The government sold war bonds
+    called Liberty Bonds, in four great campaigns. The first, authorised on the twenty fourth of April 1917, offered one point
+    nine billion dollars of bonds. The second, in October 1917, offered three point eight billion. The third, in April 1918,
+    offered four point one billion, and the fourth, in September 1918, six point nine billion. Buying a bond became a symbol
+    of patriotic duty, and for many Americans it was the first financial security they had ever owned. Food was organised
+    too. The United States Food Administration, run by Herbert Hoover, managed the distribution and prices of food, and taught
+    households to cook with less waste, so that more could be sent to the armies and to the Allies.
+
+    '
+  images:
+  - {file: 'curid:31795942'}
+  - {file: 'curid:31736758'}
+  - {file: 'curid:31481324'}
+  - {file: 'curid:66431128'}
+  - {file: 'curid:67237231'}
+  - {file: 'curid:67718690'}
+  - {file: 'curid:84008614'}
+  - {file: 'curid:31841037'}
+  - {file: 'curid:17080001'}
+- id: silence
+  chapter: VI. Dissent
+  date: 1917–1918
+  narration: 'Not everyone was persuaded. On the fifteenth of June 1917 Wilson signed the Espionage Act, which made it a crime
+    to interfere with the war effort and with recruitment. In May 1918 it was extended by a set of amendments known as the
+    Sedition Act, which made it a crime to use disloyal, profane, scurrilous or abusive language about the American form of
+    government. The socialist Kate Richards O''Hare was sentenced to five years for a speech she gave in North Dakota. The
+    most famous of those convicted was Eugene Debs, who had run for president as the Socialist candidate in 1904, 1908 and
+    1912. He was sentenced to ten years in prison for a speech that, the court decided, had obstructed recruiting. The Sedition
+    Act amendments were repealed in December 1920. The Espionage Act itself is still law.
+
+    '
+  images:
+  - {file: 'curid:400807'}
+  - {file: 'curid:66829391'}
+  - {file: 'curid:170160555'}
+- id: over-there
+  chapter: VII. Over There
+  date: 1917–1918
+  narration: 'General John Pershing, who had led the expedition into Mexico in pursuit of Pancho Villa, was given command
+    of the American Expeditionary Forces. He sailed secretly from New York at the end of May 1917 on the liner Baltic and
+    arrived in France in June. At the tomb of Lafayette in Paris, the famous words Lafayette, we are here were spoken, not
+    by Pershing, but by one of his officers. At first the Americans came slowly. By June 1917 only fourteen thousand had arrived,
+    and it was not until the twenty third of October 1917 that a gun of the First Division fired the first American shell
+    of the war towards the German lines. But by May 1918 more than a million American troops were in France, and by the summer
+    they were arriving at the rate of ten thousand a day. They were called doughboys.
+
+    '
+  images:
+  - {file: 'curid:62214398'}
+  - {file: 'curid:62426072'}
+  - {file: 'curid:62426075'}
+  - {file: 'curid:62417068'}
+  - {file: 'curid:53209979'}
+  maps:
+  - match: By June 1917 only fourteen thousand had arrived
+    sentences: 1
+    style: route
+    title: Over There, 1917–1918
+    region: [-76, 38, 8, 56]
+    points:
+    - [-74.0, 40.7, New York]
+    - [-2.98, 53.41, Liverpool]
+    - [-2.2, 47.27, Saint-Nazaire]
+    - [2.35, 48.86, Paris]
+- id: women
+  chapter: VIII. The Hello Girls
+  date: 1917–1918
+  narration: 'Women went to war too. More than twenty one thousand American women served as nurses in the Army Nurse Corps,
+    without official military rank, treating men wounded by gas, bullets and shells in hospitals in France. The Army Signal
+    Corps recruited women telephone operators to run its switchboards in France. The first applicants had to speak both English
+    and French, so that orders would be understood by everyone on the line. The soldiers called them the Hello Girls. They
+    wore uniforms and took the army oath, but when they came home they were told that they had only been civilian contract
+    employees. It was not until 1977 that they were recognised as veterans.
+
+    '
+  images:
+  - {file: 'curid:103469319'}
+  - {file: 'curid:45983846'}
+  - {file: 'curid:103647359'}
+  - {file: 'curid:45983550'}
+- id: belleau
+  chapter: IX. Belleau Wood
+  date: May–June 1918
+  narration: 'In March 1918 Germany, with nearly fifty divisions freed by Russia''s surrender in the east, launched a series
+    of great offensives on the Western Front, hoping to win before the Americans arrived in strength. By the end of May they
+    had reached the river Marne. On the twenty eighth of May the First Division won the first American offensive victory of
+    the war, at Cantigny. Days later, American troops under French command were thrown into the line near Château-Thierry.
+    From the first to the twenty sixth of June, the Marine brigade of the Second Division fought for a small forest called
+    Belleau Wood. On the sixth of June alone, thirty one officers and one thousand and fifty six men of the brigade were killed
+    or wounded, the highest losses the Marine Corps had ever suffered in a single day. According to Marine Corps tradition,
+    it was here that the Germans called them Teufel Hunden, devil dogs.
+
+    '
+  images:
+  - {file: 'curid:80753113'}
+  - {file: 'curid:80758893'}
+  - {file: 'curid:193205646'}
+  - {file: 'curid:62235068'}
+  - {file: 'curid:62235073'}
+  - {file: 'curid:43869239'}
+- id: hellfighters
+  chapter: X. The Harlem Hellfighters
+  date: '1918'
+  narration: 'The American army of 1918 was segregated. The 369th Infantry Regiment, from New York, was made up of Black soldiers,
+    and was one of the first American units to have Black officers as well. Its band was led by Lieutenant James Reese Europe,
+    and brought the new music of jazz to France. The regiment was placed under French command, and spent one hundred and ninety
+    one days in the front line trenches, more than any other American unit. Henry Johnson, a former railway porter from Albany,
+    became famous when, in May 1918, he and Private Needham Roberts, both badly wounded, fought off a German patrol of twenty
+    four men. He became one of the first Americans to receive the French Croix de Guerre. On the thirteenth of December 1918
+    the French government awarded the Croix de Guerre to one hundred and seventy members of the regiment, and a citation to
+    the regiment as a whole. They became known as the Harlem Hellfighters.
+
+    '
+  images:
+  - {file: 'curid:116439646'}
+  - {file: 'curid:62263807'}
+  - {file: 'curid:125604813'}
+  - {file: 'curid:1388929'}
+  - {file: 'curid:431042'}
+  - {file: 'curid:16604426'}
+  - {file: 'curid:3908981'}
+- id: argonne
+  chapter: XI. The Meuse–Argonne
+  date: September–November 1918
+  narration: 'In September 1918 Pershing finally had his own American army. After a first offensive at Saint-Mihiel, on the
+    twenty sixth of September it attacked between the river Meuse and the Argonne forest, as part of the great Allied offensive
+    along the whole Western Front. The battle lasted forty seven days, until the very end of the war. One million two hundred
+    thousand Americans took part. It remains the largest operation in American military history, and the deadliest campaign
+    the United States Army has ever fought: twenty six thousand two hundred and seventy seven Americans were killed. On the
+    eighth of October Alvin York, the farmer who had asked to be a conscientious objector, led an attack on German machine
+    gun positions and came back with one hundred and thirty two prisoners. He received the Medal of Honor.
+
+    '
+  images:
+  - {file: 'curid:156987257'}
+  - {file: 'curid:68046490'}
+  - {file: 'curid:53643964'}
+  - {file: 'curid:37404779'}
+  - {file: 'curid:128250420'}
+  maps:
+  - match: In September 1918 Pershing finally had his own American army
+    sentences: 1
+    style: spread
+    title: The American front, 1918
+    region: [0, 47.5, 7, 50.5]
+    points:
+    - [2.35, 48.86, Paris]
+    - [2.5, 49.65, Cantigny]
+    - [3.28, 49.07, Belleau Wood]
+    - [3.4, 49.04, Château-Thierry]
+    - [5.55, 48.89, Saint-Mihiel]
+    - [5.1, 49.25, Meuse–Argonne]
+    - [2.9, 49.43, Compiègne]
+- id: flu
+  chapter: XII. The Other Enemy
+  date: '1918'
+  narration: 'There was another enemy. On the fourth of March 1918 an army cook named Albert Gitchell reported sick at Camp
+    Funston in Kansas, one of the great training camps of the new army. Within days, five hundred and twenty two men at the
+    camp were ill. It is conventionally taken as the start of the influenza pandemic of 1918. The disease spread through the
+    crowded army camps and troopships, and in the autumn a far deadlier wave swept the world. Many of the American servicemen
+    who died in the war never saw a battlefield. They died of disease, above all influenza and pneumonia, in camps at home
+    and in hospitals in France.
+
+    '
+  images:
+  - {file: 'curid:62584796'}
+  - {file: 'curid:96515107'}
+  - {file: 'curid:108658119'}
+- id: armistice
+  chapter: XIII. The Eleventh Hour
+  date: 11 November 1918
+  narration: 'In the early morning of the eleventh of November 1918, in a railway carriage in the forest of Compiègne, German
+    delegates signed the armistice. It was agreed at five in the morning, but the fighting went on until eleven, and men were
+    killed in the last hours. Then the guns stopped. The United States had been at war for nineteen months. More than five
+    million Americans had been mobilised, and more than two million had served with the American Expeditionary Forces in France.
+    More than one hundred and sixteen thousand servicemen had died. For Wilson, the war was meant to be the war to end all
+    wars, and he wanted to shape the peace at the Paris Peace Conference, and to build a League of Nations.
+
+    '
+  images:
+  - {file: 'curid:62710485'}
+  - {file: 'curid:62711324'}
+  - {file: 'curid:62711365'}
+  - {file: 'curid:30061008'}
+  - {file: 'curid:27680046'}
+- id: closing
+  narration: 'The war changed the country that fought it. It created the modern draft, the first great propaganda agency,
+    mass war bonds, and laws against dissent that are still argued over a century later. It sent Black soldiers to fight for
+    democracy abroad in a segregated army, and women to serve in uniform without being called soldiers. And it turned the
+    United States, for the first time, into a power that decided the fate of Europe. The posters, the draft cards and the
+    photographs of 1917 and 1918 are still in the archives. This was the moment when America went over there.
+
+    '
+  images:
+  - {file: 'curid:17080364'}
+  - {file: 'curid:62770831'}
+  - {file: 'curid:54895218'}
+summary: 'On 2 April 1917 President Woodrow Wilson asked Congress for war, so that the world might be made safe for democracy.
+  The real story of how the United States went to war: the vote in Congress and Jeannette Rankin''s no, the Selective Service
+  Act and the draft, the Committee on Public Information, the Uncle Sam poster and the Four Minute Men, Liberty Bonds and
+  the Food Administration, the Espionage and Sedition Acts and Eugene Debs, Pershing and the doughboys, the Hello Girls and
+  Army nurses, Cantigny and Belleau Wood, the Harlem Hellfighters, the Meuse-Argonne and Sergeant York, the influenza of 1918,
+  and the armistice of 11 November 1918. Told with photographs, posters and maps of the time.'
+localizations:
+  es:
+    title: 'Estados Unidos va a la guerra, 1917: el reclutamiento, los carteles y los doughboys de la Primera Guerra Mundial'
+    subtitle: Cómo un país con un ejército pequeño reunió cuatro millones de hombres, vendió la guerra a su propio pueblo
+      y envió dos millones de soldados a Francia en diecinueve meses
+    summary: 'El 2 de abril de 1917 el presidente Woodrow Wilson pidió al Congreso la guerra para que el mundo fuera seguro
+      para la democracia. La historia real: la votación y el no de Jeannette Rankin, el reclutamiento, el Comité de Información
+      Pública y el cartel del Tío Sam, los Bonos de la Libertad, la Ley de Espionaje y Eugene Debs, Pershing, las Hello Girls,
+      Belleau Wood, los Harlem Hellfighters, Mosa-Argonne y el sargento York, la gripe de 1918 y el armisticio.'
+    chapters: ['Washington, 2 de abril de 1917', I. Neutrales, II. La votación, III. El reclutamiento, IV. Vender la guerra,
+      V. Cómo pagarla, VI. La disidencia, VII. Allá lejos, VIII. Las Hello Girls, IX. Belleau Wood, X. Los Harlem Hellfighters,
+      XI. Mosa-Argonne, XII. El otro enemigo, XIII. La hora undécima]
+  pt:
+    title: 'Os Estados Unidos vão à guerra, 1917: o alistamento, os cartazes e os doughboys da Primeira Guerra Mundial'
+    subtitle: Como um país com um exército pequeno reuniu quatro milhões de homens, vendeu a guerra ao próprio povo e enviou
+      dois milhões de soldados à França em dezenove meses
+    summary: 'Em 2 de abril de 1917 o presidente Woodrow Wilson pediu ao Congresso a guerra para tornar o mundo seguro para
+      a democracia. A história real: a votação e o não de Jeannette Rankin, o alistamento, o Comitê de Informação Pública
+      e o cartaz do Tio Sam, os Títulos da Liberdade, a Lei de Espionagem e Eugene Debs, Pershing, as Hello Girls, Belleau
+      Wood, os Harlem Hellfighters, Mosa-Argonne e o sargento York, a gripe de 1918 e o armistício.'
+    chapters: ['Washington, 2 de abril de 1917', I. Neutros, II. A votação, III. O alistamento, IV. Vendendo a guerra, V.
+        Pagando a conta, VI. A dissidência, VII. Lá do outro lado, VIII. As Hello Girls, IX. Belleau Wood, X. Os Harlem Hellfighters,
+      XI. Mosa-Argonne, XII. O outro inimigo, XIII. A décima primeira hora]
+  fr:
+    title: 'L''Amérique entre en guerre, 1917 : la conscription, les affiches et les doughboys de la Première Guerre mondiale'
+    subtitle: Comment un pays doté d'une petite armée a levé quatre millions d'hommes, vendu la guerre à son propre peuple
+      et envoyé deux millions de soldats en France en dix-neuf mois
+    summary: 'Le 2 avril 1917, le président Woodrow Wilson demanda la guerre au Congrès pour que le monde soit rendu sûr pour
+      la démocratie. La vraie histoire : le vote et le non de Jeannette Rankin, la conscription, le Committee on Public Information
+      et l''affiche de l''Oncle Sam, les Liberty Bonds, l''Espionage Act et Eugene Debs, Pershing, les Hello Girls, le bois
+      Belleau, les Harlem Hellfighters, Meuse-Argonne et le sergent York, la grippe de 1918 et l''armistice.'
+    chapters: ['Washington, 2 avril 1917', I. Neutres, II. Le vote, III. La conscription, IV. Vendre la guerre, V. Payer la
+        guerre, VI. La dissidence, VII. Là-bas, VIII. Les Hello Girls, IX. Le bois Belleau, X. Les Harlem Hellfighters, XI.
+        Meuse-Argonne, XII. L’autre ennemi, XIII. La onzième heure]
+  de:
+    title: 'Amerika zieht in den Krieg, 1917: Wehrpflicht, Plakate und die Doughboys des Ersten Weltkriegs'
+    subtitle: Wie ein Land mit kleiner Armee vier Millionen Mann aufstellte, den Krieg dem eigenen Volk verkaufte und in neunzehn
+      Monaten zwei Millionen Soldaten nach Frankreich schickte
+    summary: 'Am 2. April 1917 bat Präsident Woodrow Wilson den Kongress um die Kriegserklärung, damit die Welt sicher für
+      die Demokratie werde. Die wahre Geschichte: die Abstimmung und Jeannette Rankins Nein, die Wehrpflicht, das Committee
+      on Public Information und das Uncle-Sam-Plakat, Liberty Bonds, der Espionage Act und Eugene Debs, Pershing, die Hello
+      Girls, Belleau Wood, die Harlem Hellfighters, Maas-Argonnen und Sergeant York, die Grippe von 1918 und der Waffenstillstand.'
+    chapters: ['Washington, 2. April 1917', I. Neutral, II. Die Abstimmung, III. Die Wehrpflicht, IV. Den Krieg verkaufen,
+      V. Den Krieg bezahlen, VI. Widerspruch, VII. Drüben, VIII. Die Hello Girls, IX. Belleau Wood, X. Die Harlem Hellfighters,
+      XI. Maas-Argonnen, XII. Der andere Feind, XIII. Die elfte Stunde]
