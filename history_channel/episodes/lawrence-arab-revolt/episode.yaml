@@ -1,0 +1,375 @@
+title: 'Lawrence of Arabia and the Arab Revolt: The Real Story Behind the Legend (1916-1918)'
+intro_chapter: Damascus, 1 October 1918
+subtitle: An Oxford archaeologist, the sons of the Sharif of Mecca, a desert railway and two secret promises that could not
+  both be kept
+slug: lawrence-arab-revolt
+language: en
+era: [1908, 1935]
+visual_context: T. E. Lawrence Arab Revolt 1916 1918 Faisal Hejaz railway Aqaba Damascus Bedouin desert
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1916, mood: tense}
+thumbnail: {scene: cold-open, big: LAWRENCE OF ARABIA, small: THE REAL STORY · 1916–1918}
+tags: [Lawrence of Arabia, T. E. Lawrence, Arab Revolt, World War I, WW1 Middle East, Faisal, Sharif Hussein, Hejaz railway,
+  Aqaba 1917, Auda abu Tayi, Sykes-Picot Agreement, McMahon-Hussein correspondence, Damascus 1918, Seven Pillars of Wisdom,
+  Lowell Thomas, Dune inspiration, Frank Herbert Dune history, history documentary, Archive Tales]
+references: ['Wikipedia: T. E. Lawrence; Arab Revolt; Hussein, King of Hejaz; Faisal I; Battle of Aqaba; Hejaz railway; Capture
+    of Damascus (1918); Sykes–Picot Agreement; McMahon–Hussein correspondence; Auda Abu Tayi; Siege of Medina; Lowell Thomas;
+    Dune (novel)', 'T. E. Lawrence, Seven Pillars of Wisdom (1926/1935); Revolt in the Desert (1927)']
+scenes:
+- id: cold-open
+  narration: 'On the morning of the first of October 1918, a British officer in Arab dress entered the city of Damascus. He
+    was thirty years old. Two years earlier he had been an intelligence officer drawing maps in Cairo. Now the whole world
+    was about to know his name. Thomas Edward Lawrence had spent two years with the army of an Arab revolt against the Ottoman
+    Empire, blowing up railways in the desert, and promising that the Arabs would win their own country. But by then he almost
+    certainly knew that Britain and France had secretly agreed how to divide these lands between themselves. This is the real
+    story behind the legend of Lawrence of Arabia.
+
+    '
+  images:
+  - {file: 'curid:36668332'}
+  - {file: 'curid:45837863'}
+  - {file: 'curid:108253873'}
+- id: oxford
+  chapter: I. The Boy Who Loved Castles
+  date: 1888–1910
+  narration: 'He was born on the sixteenth of August 1888 in Tremadog, in north Wales, the second of five sons. His parents
+    were not married. His father had left his wife for the family''s governess, and the couple lived together under the name
+    Lawrence. In 1896 the family settled in Oxford. As a teenager, Lawrence cycled around the country villages studying old
+    churches, and watched building sites in Oxford with a friend, bringing everything of historical value to the Ashmolean
+    Museum. He read history at Jesus College, Oxford. In the summer of 1909 he set out alone on a walking tour of the crusader
+    castles of Ottoman Syria, a thousand miles on foot. His thesis on crusader castles earned him first class honours.
+
+    '
+  images:
+  - {file: 'curid:10895159'}
+  - {file: 'curid:5409533'}
+  - {file: 'curid:99707893'}
+  - {file: 'curid:52758886'}
+- id: carchemish
+  chapter: II. The Archaeologist
+  date: 1910–1914
+  narration: 'In December 1910 he sailed for Beirut. He learned Arabic, and went to work on the excavations of the ancient
+    city of Carchemish, on the Euphrates in northern Syria, under the archaeologist David Hogarth of the British Museum and,
+    later, Leonard Woolley. Nearby, a German-led team was building the Baghdad Railway. There was never fighting, but there
+    were constant quarrels over land and workers, and Lawrence learned how to lead and bargain with the local men. In January
+    1914, Woolley and Lawrence were sent to survey the Negev desert, officially to search for the biblical Wilderness of Zin.
+    It was really a cover for a British military map of a desert that any Ottoman army attacking Egypt would have to cross.
+
+    '
+  images:
+  - {file: 'curid:24008769'}
+  - {file: 'curid:11082183'}
+  - {file: 'curid:15779677'}
+  - {file: 'curid:24262235'}
+- id: cairo
+  chapter: III. The Arab Bureau
+  date: 1914–1916
+  narration: 'When war broke out in 1914, the Ottoman Empire joined Germany. Lawrence was commissioned as a second lieutenant,
+    and in December he arrived in Cairo, to work for British military intelligence, later in a new office called the Arab
+    Bureau. He drew maps, wrote a daily bulletin for the generals, and interviewed prisoners. At the same time, the British
+    were negotiating with Hussein bin Ali, the Sharif of Mecca, guardian of Islam''s holiest city. In return for leading an
+    Arab uprising against the Ottomans, Hussein wanted a British guarantee of an independent Arab state. In letters exchanged
+    with the British High Commissioner in Egypt, Sir Henry McMahon, Britain agreed in general terms, while keeping back the
+    Mediterranean coast and some other lands.
+
+    '
+  images:
+  - {file: 'curid:20375894'}
+  - {file: 'curid:3608956'}
+  - {file: 'curid:30885516'}
+- id: sykes-picot
+  chapter: IV. Two Promises
+  date: May 1916
+  narration: 'Unknown to the British officers in Cairo, another agreement was being made in London. In May 1916, Britain and
+    France, with Russia''s consent, secretly agreed how they would share the Arab lands of the Ottoman Empire after the war.
+    It was named after its negotiators, Mark Sykes and François Georges-Picot. Much of Syria would go to France. Mesopotamia
+    would come under Britain. An independent Arab state was possible only in some areas, and under the influence of the two
+    powers. The two promises could not both be kept. It is not known exactly when Lawrence learned the details. His biographers
+    think he knew, and earlier rather than later.
+
+    '
+  images:
+  - {file: 'curid:78634180'}
+  - {file: 'curid:78382999'}
+  - {file: 'curid:78382998'}
+  - {file: 'curid:26164456'}
+- id: revolt
+  chapter: V. The Revolt Begins
+  date: June 1916
+  narration: 'On the tenth of June 1916, Sharif Hussein ordered his followers to attack the Ottoman garrison in Mecca. It
+    was the start of the Arab Revolt. After more than a month of street fighting in Mecca, the rebels took the city. On the
+    same day the revolt began, three thousand five hundred Arabs attacked the Red Sea port of Jeddah, with British warships
+    and seaplanes in support. But Medina, with its strong Ottoman garrison and its railway to Damascus, held out. Hussein
+    had about fifty thousand men, but fewer than ten thousand had rifles. Most Arabs in the Ottoman Empire did not join him.
+    Many Arab officers stayed loyal to the Ottoman army until the end. By the autumn the revolt had stalled, and there was
+    a real danger that the Ottomans would retake Mecca.
+
+    '
+  images:
+  - {file: 'curid:142323422'}
+  - {file: 'curid:61791266'}
+  - {file: 'curid:66634376'}
+  - {file: 'curid:200512410'}
+  maps:
+  - match: On the tenth of June 1916, Sharif Hussein ordered his followers
+    sentences: 1
+    style: spread
+    title: The Hejaz, 1916
+    region: [33, 19, 42, 34]
+    points:
+    - [39.83, 21.42, Mecca]
+    - [39.61, 24.47, Medina]
+    - [39.17, 21.49, Jeddah]
+    - [36.47, 26.23, Wejh]
+    - [35.0, 29.53, Aqaba]
+    - [35.73, 30.19, Ma'an]
+    - [36.29, 33.51, Damascus]
+- id: faisal
+  chapter: VI. Faisal
+  date: October–December 1916
+  narration: 'In October 1916, Lawrence was sent to the Hejaz on an intelligence mission. He met Hussein''s sons, Ali, Abdullah
+    and Faisal, and decided that Faisal was the one to lead the revolt. He was meant to be a temporary replacement for another
+    officer. But Faisal asked for Lawrence to stay, and he stayed. Lawrence advised against trying to fight the Ottomans in
+    regular battles. The tribes, he wrote, were brave and intelligent, but too independent to fight in line. Their real strength
+    was guerrilla war. The Hejaz war is one of dervishes against regular forces, he wrote, and we are on the side of the dervishes.
+    Our text books do not apply to its conditions at all.
+
+    '
+  quote: {text: The Hejaz war is one of dervishes against regular forces — and we are on the side of the dervishes. Our text-books
+      do not apply to its conditions at all., source: 'T. E. Lawrence, report, 1917', match: The Hejaz war is one of dervishes
+      against regular forces}
+  images:
+  - {file: 'curid:183547599'}
+  - {file: 'curid:20790028'}
+  - {file: 'curid:85823055'}
+  - {file: 'curid:85822846'}
+- id: railway
+  chapter: VII. The Railway
+  narration: 'The key to the desert war was a railway. The Hejaz railway ran thirteen hundred kilometres from Damascus to
+    Medina. The Ottomans had built it to link Istanbul with the holy cities and to protect the pilgrims, and now it carried
+    supplies to the garrison of Medina. Lawrence and Faisal decided not to take Medina. Instead, they would keep attacking
+    the railway, blowing up track, bridges and trains, but never destroying it completely. That way, thousands of Ottoman
+    soldiers were tied down guarding and repairing the line, and the garrison of Medina was useless to the Ottoman war effort.
+    Medina never fell in battle. Its commander, Fakhri Pasha, refused to surrender even after the Ottoman Empire signed the
+    armistice, and gave up only in January 1919.
+
+    '
+  images:
+  - {file: 'curid:179097859'}
+  - {file: 'curid:68189514'}
+  - {file: 'curid:68019234'}
+  - {file: 'curid:67184840'}
+  - {file: 'curid:39781981'}
+  - {file: 'curid:39781990'}
+  - {file: 'curid:114778825'}
+- id: aqaba
+  chapter: VIII. Aqaba
+  date: May–July 1917
+  narration: 'In 1917 Lawrence proposed a daring plan. The small port of Aqaba, at the top of the Red Sea, was lightly defended.
+    It could have been attacked from the sea, but the mountain passes behind it would then have been very hard to take. Lawrence
+    wanted to come from the land side. The force that set out was led by Sharif Nasir of Medina, and among them was Auda abu
+    Tayi, a sheikh of the Howeitat tribe, a famous raider who had once been paid by the Ottomans. Lawrence did not tell his
+    British superiors the details, fearing that they would stop a plan that might upset the French. The column left the coast
+    at Wejh on the ninth of May. It set out with a few hundred men, and more than a thousand tribesmen joined it before the
+    final attack. On the sixth of July 1917, after a surprise attack from inland, Aqaba fell.
+
+    '
+  cards:
+  - {big: 6 July 1917, text: Aqaba falls to the Arab forces in a surprise attack from inland, match: 'On the sixth of July
+      1917, after a surprise attack from inland, Aqaba fell'}
+  images:
+  - {file: 'curid:125954888'}
+  - {file: 'curid:39781621'}
+  - {file: 'curid:39781611'}
+  - {file: 'curid:124216019'}
+  - {file: 'curid:68081231'}
+  - {file: 'curid:183683800'}
+  - {file: 'curid:582204'}
+  maps:
+  - match: The column left the coast at Wejh on the ninth of May
+    sentences: 1
+    style: route
+    title: To Aqaba, May–July 1917
+    region: [33, 24, 40, 32]
+    points:
+    - [36.47, 26.23, Wejh]
+    - [38.3, 29.0, '']
+    - [36.0, 30.5, '']
+    - [35.0, 29.53, Aqaba]
+- id: allenby
+  chapter: IX. Allenby
+  date: 1917–1918
+  narration: 'After Aqaba, the new British commander, General Edmund Allenby, agreed to support the Arab campaign, and gave
+    Lawrence a free hand. Britain and France paid for the revolt, much of it in gold. By 1918 the British were spending more
+    than two hundred thousand pounds a month. Lawrence took part in raids on the railway, and in the battle of Tafilah in
+    January 1918, for which he was promoted to lieutenant colonel. In November 1917 he went to scout the town of Deraa in
+    disguise. In his own later account, he was captured, beaten and abused there. Some historians doubt the story. Others
+    believe it marked him for life.
+
+    '
+  images:
+  - {file: 'curid:176884931'}
+  - {file: 'curid:2792364'}
+  - {file: 'curid:66985056'}
+  - {file: 'curid:183690415'}
+- id: published
+  chapter: X. The Secret Comes Out
+  date: November 1917
+  narration: 'In November 1917, two things happened that shook the Arab leaders. On the second of November, the British government
+    issued the Balfour Declaration, supporting a national home for the Jewish people in Palestine. Then, after the revolution
+    in Russia, the Bolsheviks found the secret treaties of the old government in the archives, and published them. On the
+    twenty third of November 1917, the world read the Sykes Picot agreement. The British, it was said, were embarrassed, the
+    Arabs dismayed, and the Turks delighted. Lawrence and Faisal pressed on north. If the Arabs reached Damascus first, they
+    thought, it would be hard to deny them their state.
+
+    '
+  images:
+  - {file: 'curid:78396264'}
+  - {file: 'curid:78432382'}
+- id: damascus
+  chapter: XI. Damascus
+  date: 1 October 1918
+  narration: 'In September 1918, at the battle of Megiddo, Allenby''s army broke the Ottoman front in Palestine. As the Ottoman
+    armies retreated north, Faisal''s army cut the Hejaz railway and captured Deraa on the twenty seventh of September. The
+    war was ugly at the end. Near the village of Tafas, retreating Ottoman troops massacred villagers, and the Arabs took
+    revenge by killing their prisoners, with Lawrence''s encouragement. The first troops into Damascus were Australian light
+    horsemen, who accepted the surrender of the city early on the first of October. Lawrence arrived a few hours later. He
+    helped to set up an Arab government under Faisal in the city that he hoped would be the capital of an independent Arab
+    state.
+
+    '
+  images:
+  - {file: 'curid:45837383'}
+  - {file: 'curid:32137175'}
+  - {file: 'curid:32137843'}
+  - {file: 'curid:45837801'}
+  - {file: 'curid:183682208'}
+  maps:
+  - match: As the Ottoman armies retreated north
+    sentences: 1
+    style: route
+    title: North to Damascus, September 1918
+    region: [33, 29, 39, 35]
+    points:
+    - [35.0, 29.53, Aqaba]
+    - [35.73, 30.19, Ma'an]
+    - [36.1, 32.62, Deraa]
+    - [36.29, 33.51, Damascus]
+- id: paris
+  chapter: XII. Paris and Maysalun
+  date: 1919–1921
+  narration: 'In 1919 Faisal led the Arab delegation at the Paris Peace Conference, and Lawrence went with him as a member
+    of his delegation. It made no difference. In 1920 a Syrian congress proclaimed Faisal king. A few months later, a French
+    army defeated the Arab forces at Maysalun, entered Damascus, and expelled him. The Arab lands were divided into League
+    of Nations mandates. France received Syria and Lebanon. Britain received Iraq and Palestine. In 1921, at a conference
+    in Cairo, where Lawrence worked as an adviser to Winston Churchill, Britain made Faisal king of a new state of Iraq, and
+    his brother Abdullah ruler of Transjordan.
+
+    '
+  images:
+  - {file: 'curid:16890968'}
+  - {file: 'curid:79958443'}
+  - {file: 'curid:83020321'}
+  - {file: 'curid:77328683'}
+  - {file: 'curid:59141902'}
+  - {file: 'curid:82991879'}
+- id: pillars
+  chapter: XIII. Seven Pillars of Wisdom
+  date: 1919–1927
+  narration: 'Lawrence spent years writing his own account of the revolt. By December 1919 he had a draft of most of it. Then,
+    changing trains at Reading station, he lost the briefcase that held it. National newspapers reported the loss of the hero''s
+    manuscript. It was never found. He wrote the book again. In February 1922 he finished a version of more than three hundred
+    and thirty thousand words. He called it Seven Pillars of Wisdom. It was first printed in December 1926, in a small private
+    edition for subscribers. A shorter version, Revolt in the Desert, was published in 1927, and it was the only edition sold
+    to the public while he was alive. It remains the most famous account of the revolt, and it is Lawrence''s own version
+    of events.
+
+    '
+  images:
+  - {file: 'curid:124193425'}
+  - {file: 'curid:194955469'}
+  - {file: 'curid:20638338'}
+- id: legend
+  chapter: XIV. The Legend
+  date: 1919–1935
+  narration: 'Lawrence was not famous during the war. He became famous afterwards, thanks to an American journalist, Lowell
+    Thomas, who had met him in Jerusalem and filmed and photographed him in Arab dress. Thomas''s illustrated show, With Allenby
+    in Palestine and Lawrence in Arabia, played in New York and then in London, where hundreds of audiences saw it. It turned
+    an obscure officer into a household name. Lawrence later said he regretted taking part. He tried to escape his fame. He
+    enlisted in the Royal Air Force as a private, under the name John Hume Ross, and later as T. E. Shaw. He wrote his own
+    account of the war, Seven Pillars of Wisdom. On the thirteenth of May 1935, two months after leaving the air force, he
+    swerved on his motorcycle to avoid two boys on bicycles near his cottage in Dorset, and was thrown over the handlebars.
+    He died six days later, aged forty six.
+
+    '
+  images:
+  - {file: 'curid:47241614'}
+  - {file: 'curid:7367070'}
+  - {file: 'curid:30885485'}
+- id: closing
+  narration: 'Historians still argue about the Arab Revolt. Some call it a Hashemite family enterprise rather than a revolt
+    of all the Arabs. Most agree that its main military value was to tie down tens of thousands of Ottoman troops along the
+    railway, while the British armies did most of the fighting. But its political consequences shaped the Middle East for
+    a century: the borders drawn after it, and the memory of promises that were not kept. Its story also travelled far beyond
+    the desert. Decades later, an American writer, Frank Herbert, wrote a novel about a desert planet. He was influenced by
+    the story of Lawrence and the Arab Revolt, and in an early version of the book his hero was very like Lawrence of Arabia.
+    The novel was called Dune.
+
+    '
+  images:
+  - {file: 'curid:97165126'}
+  - {file: 'curid:203775832'}
+  - {file: 'curid:74902914'}
+summary: 'T. E. Lawrence was an Oxford archaeologist who became a legend. The real story of Lawrence and the Arab Revolt of
+  1916-1918: Sharif Hussein of Mecca and the British promises, the secret Sykes-Picot agreement, Faisal, the war on the Hejaz
+  railway, the capture of Aqaba with Auda abu Tayi, Allenby, Damascus 1918, the Paris Peace Conference and Maysalun, Lowell
+  Thomas''s show, Seven Pillars of Wisdom, and why historians still argue about the revolt. Told with photographs, documents
+  and maps of the time.'
+localizations:
+  es:
+    title: 'Lawrence de Arabia y la Revuelta Árabe: la historia real detrás de la leyenda (1916-1918)'
+    subtitle: Un arqueólogo de Oxford, los hijos del jerife de La Meca, un ferrocarril en el desierto y dos promesas secretas
+      que no podían cumplirse a la vez
+    summary: 'T. E. Lawrence era un arqueólogo de Oxford que se convirtió en leyenda. La historia real de Lawrence y la Revuelta
+      Árabe de 1916-1918: el jerife Husein de La Meca y las promesas británicas, el acuerdo secreto Sykes-Picot, Faisal, la
+      guerra contra el ferrocarril del Hiyaz, la toma de Áqaba con Auda abu Tayi, Allenby, Damasco en 1918, la Conferencia
+      de Paz de París y Maysalun, el espectáculo de Lowell Thomas, Los siete pilares de la sabiduría y por qué los historiadores
+      aún discuten la revuelta.'
+    chapters: ['Damasco, 1 de octubre de 1918', I. El chico que amaba los castillos, II. El arqueólogo, III. La Oficina Árabe,
+      IV. Dos promesas, V. Comienza la revuelta, VI. Faisal, VII. El ferrocarril, VIII. Áqaba, IX. Allenby, X. El secreto
+        sale a la luz, XI. Damasco, XII. París y Maysalun, XIII. Los siete pilares de la sabiduría, XIV. La leyenda]
+  pt:
+    title: 'Lawrence da Arábia e a Revolta Árabe: a história real por trás da lenda (1916-1918)'
+    subtitle: Um arqueólogo de Oxford, os filhos do xerife de Meca, uma ferrovia no deserto e duas promessas secretas que
+      não podiam ser cumpridas ao mesmo tempo
+    summary: 'T. E. Lawrence era um arqueólogo de Oxford que virou lenda. A história real de Lawrence e da Revolta Árabe de
+      1916-1918: o xerife Hussein de Meca e as promessas britânicas, o acordo secreto Sykes-Picot, Faisal, a guerra contra
+      a ferrovia do Hejaz, a tomada de Ácaba com Auda abu Tayi, Allenby, Damasco em 1918, a Conferência de Paz de Paris e
+      Maysalun, o espetáculo de Lowell Thomas, Os sete pilares da sabedoria e por que os historiadores ainda discutem a revolta.'
+    chapters: ['Damasco, 1º de outubro de 1918', I. O menino que amava castelos, II. O arqueólogo, III. O Escritório Árabe,
+      IV. Duas promessas, V. Começa a revolta, VI. Faisal, VII. A ferrovia, VIII. Ácaba, IX. Allenby, X. O segredo é revelado,
+      XI. Damasco, XII. Paris e Maysalun, XIII. Os sete pilares da sabedoria, XIV. A lenda]
+  fr:
+    title: 'Lawrence d''Arabie et la Révolte arabe : la vraie histoire derrière la légende (1916-1918)'
+    subtitle: Un archéologue d'Oxford, les fils du chérif de La Mecque, un chemin de fer dans le désert et deux promesses
+      secrètes impossibles à tenir ensemble
+    summary: 'T. E. Lawrence était un archéologue d''Oxford devenu légende. La vraie histoire de Lawrence et de la Révolte
+      arabe de 1916-1918 : le chérif Hussein de La Mecque et les promesses britanniques, l''accord secret Sykes-Picot, Fayçal,
+      la guerre contre le chemin de fer du Hedjaz, la prise d''Aqaba avec Aouda abou Tayi, Allenby, Damas en 1918, la conférence
+      de paix de Paris et Maysaloun, le spectacle de Lowell Thomas, Les Sept Piliers de la sagesse, et pourquoi les historiens
+      débattent encore de la révolte.'
+    chapters: ['Damas, 1er octobre 1918', I. Le garçon qui aimait les châteaux, II. L’archéologue, III. Le Bureau arabe, IV.
+        Deux promesses, V. La révolte commence, VI. Fayçal, VII. Le chemin de fer, VIII. Aqaba, IX. Allenby, X. Le secret
+        révélé, XI. Damas, XII. Paris et Maysaloun, XIII. Les Sept Piliers de la sagesse, XIV. La légende]
+  de:
+    title: 'Lawrence von Arabien und der Arabische Aufstand: Die wahre Geschichte hinter der Legende (1916-1918)'
+    subtitle: Ein Archäologe aus Oxford, die Söhne des Scherifen von Mekka, eine Wüstenbahn und zwei geheime Versprechen,
+      die nicht beide gehalten werden konnten
+    summary: 'T. E. Lawrence war ein Archäologe aus Oxford, der zur Legende wurde. Die wahre Geschichte von Lawrence und dem
+      Arabischen Aufstand 1916-1918: Scherif Hussein von Mekka und die britischen Versprechen, das geheime Sykes-Picot-Abkommen,
+      Faisal, der Krieg gegen die Hedschasbahn, die Einnahme von Akaba mit Auda abu Tayi, Allenby, Damaskus 1918, die Pariser
+      Friedenskonferenz und Maysalun, Lowell Thomas’ Show, Die sieben Säulen der Weisheit und warum Historiker bis heute über
+      den Aufstand streiten.'
+    chapters: ['Damaskus, 1. Oktober 1918', 'I. Der Junge, der Burgen liebte', II. Der Archäologe, III. Das Arabische Büro,
+      IV. Zwei Versprechen, V. Der Aufstand beginnt, VI. Faisal, VII. Die Eisenbahn, VIII. Akaba, IX. Allenby, X. Das Geheimnis
+        kommt heraus, XI. Damaskus, XII. Paris und Maysalun, XIII. Die sieben Säulen der Weisheit, XIV. Die Legende]
