@@ -33,8 +33,10 @@ scenes:
   images:
   - {file: 'curid:11224126'}
   - {file: 'curid:68149322'}
-  - {file: 'curid:62425897'}
-  - {file: 'curid:62711336'}
+  - file: curid:62425897
+    crop: [0.5, 0.0, 0.97, 0.55]
+  - file: curid:62711336
+    crop: [0.27, 0, 1, 1]
 - id: neutral
   chapter: I. Neutral
   date: 1914–1917
@@ -48,7 +50,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:44098174'}
   - {file: 'curid:67881501'}
 - id: vote
   chapter: II. The Vote
@@ -64,9 +65,9 @@ scenes:
 
     '
   images:
+  - {file: 'curid:44098174'}
   - {file: 'curid:11224343'}
   - {file: 'curid:11224175'}
-  - {file: 'curid:67193611'}
   - {file: 'curid:88502666'}
   - {file: 'curid:24700936'}
   - {file: 'curid:22988027'}
@@ -86,10 +87,12 @@ scenes:
   images:
   - {file: 'curid:54634581'}
   - {file: 'curid:113579591'}
-  - {file: 'curid:62420612'}
-  - {file: 'curid:62420613'}
-  - {file: 'curid:62264166'}
-  - {file: 'curid:96412311'}
+  - file: curid:62420613
+    crop: [0.5, 0.05, 0.97, 0.58]
+  - file: curid:62264166
+    crop: [0.33, 0.18, 0.95, 0.97]
+  - file: curid:96412311
+    crop: [0.66, 0, 1, 0.78]
 - id: selling
   chapter: IV. Selling the War
   date: 1917–1918
@@ -105,11 +108,12 @@ scenes:
     '
   images:
   - {file: 'curid:342578'}
-  - {file: 'curid:62710511'}
+  - file: curid:62710511
+    crop: [0.5, 0, 1, 0.97]
   - {file: 'curid:16080846'}
   - {file: 'curid:31942328'}
-  - {file: 'curid:62703042'}
-  - {file: 'curid:62641030'}
+  - file: curid:62641030
+    crop: [0.27, 0.08, 0.98, 0.93]
 - id: paying
   chapter: V. Paying for It
   date: 1917–1918
@@ -161,10 +165,12 @@ scenes:
 
     '
   images:
-  - {file: 'curid:62214398'}
-  - {file: 'curid:62426072'}
-  - {file: 'curid:62426075'}
-  - {file: 'curid:62417068'}
+  - file: curid:62214398
+    crop: [0.6, 0.0, 0.95, 0.47]
+  - file: curid:62426072
+    crop: [0.62, 0, 0.97, 0.88]
+  - file: curid:62426075
+    crop: [0.5, 0.03, 0.93, 0.5]
   - {file: 'curid:53209979'}
   maps:
   - match: By June 1917 only fourteen thousand had arrived
@@ -210,8 +216,10 @@ scenes:
   - {file: 'curid:80753113'}
   - {file: 'curid:80758893'}
   - {file: 'curid:193205646'}
-  - {file: 'curid:62235068'}
-  - {file: 'curid:62235073'}
+  - file: curid:62235068
+    crop: [0.62, 0, 0.97, 0.48]
+  - file: curid:62235073
+    crop: [0.6, 0, 0.96, 0.46]
   - {file: 'curid:43869239'}
 - id: hellfighters
   chapter: X. The Harlem Hellfighters
@@ -228,10 +236,8 @@ scenes:
     '
   images:
   - {file: 'curid:116439646'}
-  - {file: 'curid:62263807'}
   - {file: 'curid:125604813'}
   - {file: 'curid:1388929'}
-  - {file: 'curid:431042'}
   - {file: 'curid:16604426'}
   - {file: 'curid:3908981'}
 - id: argonne
@@ -278,8 +284,10 @@ scenes:
 
     '
   images:
-  - {file: 'curid:62584796'}
-  - {file: 'curid:96515107'}
+  - file: curid:62584796
+    crop: [0.65, 0, 0.99, 0.48]
+  - file: curid:96515107
+    crop: [0.62, 0, 0.96, 0.5]
   - {file: 'curid:108658119'}
 - id: armistice
   chapter: XIII. The Eleventh Hour
@@ -294,8 +302,10 @@ scenes:
     '
   images:
   - {file: 'curid:62710485'}
-  - {file: 'curid:62711324'}
-  - {file: 'curid:62711365'}
+  - file: curid:62711324
+    crop: [0.58, 0, 1, 1]
+  - file: curid:62711365
+    crop: [0.55, 0, 0.98, 0.47]
   - {file: 'curid:30061008'}
   - {file: 'curid:27680046'}
 - id: closing
