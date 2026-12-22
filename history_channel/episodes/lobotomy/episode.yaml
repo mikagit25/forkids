@@ -88,6 +88,10 @@ scenes:
     saw pigs being stunned with electric shocks before slaughter. Each treatment came closer to the brain itself.
   candidates: ["Julius Wagner-Jauregg", "insulin coma therapy 1930s", "electroconvulsive therapy apparatus Cerletti Bini", "malaria therapy paresis", "Manfred Sakel"]
   images:
+    - {file: "curid:91997475"}
+    - {file: "curid:18172941"}
+    - {file: "curid:42365431"}
+    - {file: "curid:10503709"}
     - file: "curid:146066821"
     - file: "curid:7549098"
     - file: "curid:98220337"
@@ -162,6 +166,11 @@ scenes:
     States.
   candidates: ["Walter Freeman neurologist", "James W. Watts neurosurgeon", "George Washington University Hospital 1930s", "Washington D.C. 1936"]
   images:
+    - {file: "curid:67235030"}
+    - {file: "curid:67235063"}
+    - {file: "curid:67235114"}
+    - {file: "curid:66438251"}
+    - {file: "curid:24641584"}
     - {file: "web:nlm:101447512", image: "https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101447512-img", page_url: "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101447512-img", rights: "The National Library of Medicine believes this item to be in the public domain.", title: "A chemistry laboratory in St. Elizabeths Hospital's Blackburn Laboratory of Pathology, Washington", date: "1910?", note: "St. Elizabeths - where Walter Freeman worked as lab director"}   # LoC via Chrome
     - {file: "loc:2016878715", image: "https://tile.loc.gov/storage-services/service/pnp/hec/35700/35717v.jpg", rights: "Harris & Ewing - no known restrictions", title: "[Group outside George Washington University]", date: "1930 Jan", note: "v.jpg checked - loads (1024px)"}   # LoC via Chrome
     - {file: "loc:2017745451", image: "https://tile.loc.gov/storage-services/service/pnp/fsa/8a31000/8a31700/8a31736v.jpg", rights: "FSA/OWI - public domain", title: "Washington, D.C. An evening class at George Washington University", date: "1939", note: "v.jpg checked - loads (1024px)"}   # LoC via Chrome
@@ -241,6 +250,10 @@ scenes:
     patients. He usually wore no gloves and no mask.
   candidates: ["state mental hospital 1940s exterior", "American highway 1940s car", "mental hospital doctors 1940s group", "state hospital ward 1950"]
   images:
+    - {file: "curid:183195999"}
+    - {file: "curid:183196007"}
+    - {file: "curid:120190081"}
+    - {file: "curid:7504327"}
     # dropped 3.12 (download failed): - {file: "loc:2020720073", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61301v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "Entrance, Hitchcock Hall, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C.", date: "2019-12-04.", note: "v.jpg checked"}   # LoC via Chrome
     # dropped 3.12 (download failed): - {file: "loc:2020720084", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61312v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "Gate one, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C.", date: "2019-12-04.", note: "v.jpg checked"}   # LoC via Chrome
     - {file: "loc:2020720089", image: "https://tile.loc.gov/storage-services/service/pnp/highsm/61300/61317v.jpg", rights: "Carol M. Highsmith Archive - public domain", title: "Greenhouse ruins, St. Elizabeths Hospital is a psychiatric hospital in Southeast, Washington, D.C.", date: "2019-12-04.", note: "v.jpg checked"}   # LoC via Chrome
@@ -291,6 +304,8 @@ scenes:
     came more slowly, and it came not from a law but from a pill.
   candidates: ["Norbert Wiener", "Moscow psychiatry 1950", "psychiatric conference 1950", "Soviet hospital 1950"]
   images:
+    - {file: "curid:147923773"}
+    - {file: "curid:59410252"}
     - file: "curid:69276278"
     - file: "curid:91469026"
 - id: pill
@@ -304,6 +319,10 @@ scenes:
     symptoms of psychosis without cutting into the brain. Within a few years, the number of lobotomies fell sharply.
   candidates: ["chlorpromazine Thorazine 1950s", "pharmaceutical laboratory 1950s France", "Sainte-Anne hospital Paris", "psychiatric patients 1950s medication"]
   images:
+    - {file: "curid:1043519"}
+    - {file: "curid:130751822"}
+    - {file: "curid:156331909"}
+    - {file: "curid:4219841"}
     - file: "curid:16041923"
     - file: "curid:146015860"
 - id: howard
@@ -317,6 +336,8 @@ scenes:
     radio, and two years later he published a book called My Lobotomy.
   candidates: ["California 1960 family", "Agnews State Hospital", "San Jose California 1960", "boy 1960 portrait"]
   images:
+    - {file: "curid:33824028"}
+    - {file: "curid:33823258"}
 - id: end
   title: The Last Operation
   narration: >
@@ -342,6 +363,8 @@ scenes:
     was promised outside.
   candidates: ["John F. Kennedy signing 1963", "abandoned state hospital", "Kirkbride building abandoned", "deinstitutionalization 1960s"]
   images:
+    - {file: "curid:168961463"}
+    - {file: "curid:52185724"}
     - file: "curid:56201287"
 - id: today
   title: What Remains

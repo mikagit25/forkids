@@ -86,6 +86,7 @@ scenes:
   - {file: 'curid:151925613'}
   - {file: 'curid:151925573'}
   - {file: 'curid:24465550'}
+  - {file: 'curid:132560534'}
   maps:
   - match: In 1932 he led a British expedition to Fort Rae
     sentences: 1
@@ -133,6 +134,16 @@ scenes:
   - {file: 'curid:31655983'}
   - {file: 'curid:61805316'}
   - {file: 'curid:109810798'}
+  - {file: 'curid:24413761'}
+  - {file: 'curid:119165143'}
+  - {file: 'curid:25335381'}
+  - {file: 'curid:25338044'}
+  - {file: 'curid:30959088'}
+  - {file: 'curid:25124056'}
+  - {file: 'curid:5854615'}
+  - {file: 'curid:113184944'}
+  - {file: 'curid:113184986'}
+  - {file: 'curid:391862'}
 - id: atlantic
   chapter: V. A War for the Weather
   narration: In Europe the weather comes mostly from the west, from the Atlantic Ocean. Whoever could see the Atlantic could
@@ -158,6 +169,7 @@ scenes:
   - {file: 'curid:17971117'}
   - {file: 'curid:55136177'}
   - {file: 'curid:22973518'}
+  - {file: 'curid:73429321'}
 - id: blacksod
   chapter: VI. The Lighthouse in Mayo
   narration: Some of the most important reports came from a country that was not in the war at all. Ireland was neutral. But
@@ -184,6 +196,18 @@ scenes:
   - {file: 'curid:25117729'}
   - {file: 'curid:30971099'}
   - {file: 'curid:25081027'}
+  - {file: 'curid:31656868'}
+  - {file: 'curid:31656663'}
+  - {file: 'curid:25081874'}
+  - {file: 'curid:24497300'}
+  - {file: 'curid:25086559'}
+  - {file: 'curid:25086514'}
+  - {file: 'curid:99843162'}
+  - {file: 'curid:25298698'}
+  - {file: 'curid:50925119'}
+  - {file: 'curid:39649181'}
+  - {file: 'curid:31656958'}
+  - {file: 'curid:31656751'}
 - id: gap
   chapter: VIII. The Gap
   narration: But on the charts, something else was appearing. The cold front bringing the storm was moving faster than expected.
@@ -305,6 +329,14 @@ scenes:
     States House of Representatives honoured her. She died in December 2023, at the age of one hundred.
   images:
   - {file: 'curid:130380769'}
+  - {file: 'curid:31656558'}
+  - {file: 'curid:31656718'}
+  - {file: 'curid:167676074'}
+  - {file: 'curid:85902967'}
+  - {file: 'curid:127805858'}
+  - {file: 'curid:113186411'}
+  - {file: 'curid:18132029'}
+  - {file: 'curid:96418984'}
 - id: closing
   narration: We remember D-Day for the soldiers who went ashore, and that is right. But the date of the sixth of June was
     not chosen by a general. It was found, in the end, by a handful of forecasters reading lines on a chart, and by the people
