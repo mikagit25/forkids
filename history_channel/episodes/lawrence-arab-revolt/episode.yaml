@@ -60,7 +60,6 @@ scenes:
   - {file: 'curid:24008769'}
   - {file: 'curid:11082183'}
   - {file: 'curid:15779677'}
-  - {file: 'curid:24262235'}
 - id: cairo
   chapter: III. The Arab Bureau
   date: 1914–1916
@@ -225,7 +224,6 @@ scenes:
     '
   images:
   - {file: 'curid:78396264'}
-  - {file: 'curid:78432382'}
 - id: damascus
   chapter: XI. Damascus
   date: 1 October 1918
@@ -287,7 +285,6 @@ scenes:
     '
   images:
   - {file: 'curid:124193425'}
-  - {file: 'curid:194955469'}
   - {file: 'curid:20638338'}
 - id: legend
   chapter: XIV. The Legend
@@ -305,7 +302,6 @@ scenes:
   images:
   - {file: 'curid:47241614'}
   - {file: 'curid:7367070'}
-  - {file: 'curid:30885485'}
 - id: closing
   narration: 'Historians still argue about the Arab Revolt. Some call it a Hashemite family enterprise rather than a revolt
     of all the Arabs. Most agree that its main military value was to tie down tens of thousands of Ottoman troops along the
