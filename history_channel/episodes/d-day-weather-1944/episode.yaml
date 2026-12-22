@@ -7,7 +7,7 @@ era: [1932, 1945]
 visual_context: D-Day 1944 Normandy invasion Operation Overlord Eisenhower weather forecast English Channel landing craft
 voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
 music: {generate: true, seed: 1944, mood: tense}
-thumbnail: {scene: cold-open, big: D-DAY, small: THE FORECAST THAT DECIDED IT · 1944}
+thumbnail: {scene: dday, image: 'commons:2063575', big: D-DAY, small: THE FORECAST THAT DECIDED IT · 1944}
 tags: [D-Day, D-Day weather forecast, Operation Overlord, Normandy landings, 6 June 1944, James Stagg, Eisenhower, Southwick
     House, Maureen Sweeney, Blacksod Point, Blacksod lighthouse, Sverre Petterssen, Irving Krick, Rommel, Mulberry harbour,
   Omaha Beach, weather forecasting history, meteorology, World War II, WW2 history, Pressure film, history documentary, Archive
@@ -83,10 +83,11 @@ scenes:
     was given the uniform and rank of a group captain in the Royal Air Force. His deputy was an American, Colonel Donald Yates
     of the US Army Air Forces.
   images:
+  - {file: 'curid:88936338'}
   - {file: 'curid:151925613'}
+  - {file: 'curid:151925607'}
   - {file: 'curid:151925573'}
-  - {file: 'curid:24465550'}
-  - {file: 'curid:132560534'}
+  - {file: 'curid:24465550', match: he was given the uniform and rank of a group captain}
   maps:
   - match: In 1932 he led a British expedition to Fort Rae
     sentences: 1
@@ -110,6 +111,11 @@ scenes:
   images:
   - {file: 'curid:181850802'}
   - {file: 'curid:130380940'}
+  - {file: 'curid:30542962'}
+  - {file: 'curid:44969863'}
+  - {file: 'curid:5164146'}
+  - {file: 'curid:4978958'}
+  - {file: 'curid:107233169'}
   maps:
   - match: Three separate teams were working on the weather
     sentences: 3
@@ -140,7 +146,6 @@ scenes:
   - {file: 'curid:25338044'}
   - {file: 'curid:30959088'}
   - {file: 'curid:25124056'}
-  - {file: 'curid:5854615'}
   - {file: 'curid:113184944'}
   - {file: 'curid:113184986'}
   - {file: 'curid:391862'}
@@ -170,6 +175,11 @@ scenes:
   - {file: 'curid:55136177'}
   - {file: 'curid:22973518'}
   - {file: 'curid:73429321'}
+  - {file: 'curid:80389972'}
+  - {file: 'curid:24396849'}
+  - {file: 'curid:24396300'}
+  - {file: 'curid:17331221'}
+  - {file: 'curid:25266466'}
 - id: blacksod
   chapter: VI. The Lighthouse in Mayo
   narration: Some of the most important reports came from a country that was not in the war at all. Ireland was neutral. But
@@ -183,6 +193,8 @@ scenes:
   images:
   - {file: 'curid:133008223'}
   - {file: 'curid:100255916'}
+  - {file: 'curid:140350165'}
+  - {file: 'curid:255139'}
 - id: postpone
   chapter: VII. The First Postponement
   narration: By the evening of Saturday the third of June, the charts were clear enough. A deep depression was coming in from
@@ -200,9 +212,6 @@ scenes:
   - {file: 'curid:31656663'}
   - {file: 'curid:25081874'}
   - {file: 'curid:24497300'}
-  - {file: 'curid:25086559'}
-  - {file: 'curid:25086514'}
-  - {file: 'curid:99843162'}
   - {file: 'curid:25298698'}
   - {file: 'curid:50925119'}
   - {file: 'curid:39649181'}
@@ -244,7 +253,6 @@ scenes:
   - {file: 'curid:1412237'}
   - {file: 'curid:6694542'}
   - {file: 'curid:23265349'}
-  - {file: 'curid:167126490'}
   - {file: 'curid:16031180'}
   - {file: 'curid:43722723'}
   - {file: 'curid:120119590'}
@@ -290,12 +298,9 @@ scenes:
   images:
   - {file: 'curid:765569'}
   - {file: 'curid:2063575'}
-  - {file: 'curid:167313'}
   - {file: 'curid:174797'}
-  - {file: 'curid:113186143'}
   - {file: 'curid:30050804'}
   - {file: 'curid:30049025'}
-  - {file: 'curid:167309'}
   - {file: 'curid:319279'}
   - {file: 'curid:24497152'}
   - {file: 'curid:448474'}
@@ -313,7 +318,6 @@ scenes:
   images:
   - {file: 'curid:43662'}
   - {file: 'curid:18090277'}
-  - {file: 'curid:99843450'}
   - {file: 'curid:30051026'}
   - {file: 'curid:96610170'}
   - {file: 'curid:171698'}
@@ -345,9 +349,12 @@ scenes:
     day and a half long. A quiet scientist saw it, and told the most powerful man in the army that he could go. Then he had
     to wait, like everyone else, to find out whether he had been right.
   images:
+  - {file: 'curid:31656725'}
+  - {file: 'curid:24497037'}
   - {file: 'curid:24494355'}
   - {file: 'curid:338632'}
   - {file: 'curid:113186353'}
+  - {file: 'curid:25093757'}
 summary: 'D-Day was set for the fifth of June 1944, and a storm almost wrecked it. This is the story of the weather forecast
   behind Operation Overlord: James Stagg, the Scottish scientist who had to give Eisenhower one answer from three quarrelling
   teams of forecasters; Maureen Flavin, who read the barometer at Blacksod Point lighthouse in neutral Ireland on her 21st
