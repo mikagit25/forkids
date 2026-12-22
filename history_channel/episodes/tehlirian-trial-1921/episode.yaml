@@ -32,7 +32,6 @@ scenes:
   images:
   - {file: 'curid:84949190'}
   - {file: 'curid:163665799'}
-  - {file: 'curid:55987072'}
   - {file: 'curid:102081323'}
 - id: talaat
   chapter: I. The Postal Clerk
@@ -280,7 +279,6 @@ scenes:
   images:
   - {file: 'curid:36707006'}
   - {file: 'curid:26139332'}
-  - {file: 'curid:185684105'}
 - id: lemkin
   chapter: XII. A Law Student in Lwów
   date: 1921–1948
