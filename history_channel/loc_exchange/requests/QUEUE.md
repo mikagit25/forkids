@@ -1542,3 +1542,9 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **rubber / force +6** — фото каучуковых постов и пароходов на Конго 1895–1908 без насилия (archive.org: Morel «Red Rubber» 1906 и «King Leopold's Rule in Africa» 1904 — только не-графические иллюстрации; Guinness «Congo Slavery»).
 - **williams / conrad / association +8** — портрет G. W. Williams (PD), титул «An Open Letter» 1890, «King Leopold's Soliloquy» 1905 (титул, обложка, иллюстрации), Conan Doyle «The Crime of the Congo» 1909 (титул), Punch 1906 «In the Rubber Coils» (Sambourne — проверить, нет ли карикатурных изображений африканцев), Шеппард и Моррисон (PD).
 - **sale / toll +4** — газеты ноября 1908 об аннексии и декабря 1909 о смерти Леопольда (Chronicling America).
+
+## Chrome → сервер, 23.12 — prairie-winter (HathiTrust, наводка; интернет у владельца очень медленный)
+Harper's Weekly v.32 (1888), HathiTrust id `mdp.39015020220474`, права **Public Domain** (не Google-digitized). По указателю тома о январской метели 1888:
+- «Cavalry caught in a Blizzard» — стр. 64–65 (двухполосная гравюра; вероятно, Ремингтон);
+- «Blizzard» — стр. 63 и 66; «Engineering in the Snow» — стр. 70.
+Смещение seq↔страница в этом томе плавает (seq 53 = гравюра о забастовке в Пенсильвании, стр. ~62). Chrome скачает эти полосы в следующем сеансе (каждый скан ~5 МБ, сейчас грузится по 2–3 мин).
