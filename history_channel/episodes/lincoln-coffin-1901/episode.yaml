@@ -1,0 +1,285 @@
+title: The Plot to Steal Lincoln's Body, and the Last Time Anyone Saw His Face
+intro_chapter: Springfield, 26 September 1901
+subtitle: How a gang of counterfeiters tried to kidnap a dead president in 1876, how his coffin was hidden for years under
+  his own monument, and why it was finally sealed in concrete
+slug: lincoln-coffin-1901
+language: en
+era: [1865, 1931]
+visual_context: Abraham Lincoln funeral train 1865 Springfield Illinois Oak Ridge Cemetery Lincoln Tomb monument 1874 Robert
+  Todd Lincoln Mary Todd Lincoln John Carroll Power counterfeiters Secret Service 1876 Lincoln tomb 1901 reconstruction
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1876, mood: mysterious}
+thumbnail: {scene: cold-open, big: STEALING LINCOLN, small: 1876–1901}
+tags: [Abraham Lincoln, Lincoln Tomb, plot to steal Lincoln's body, 1876, Lincoln's coffin, Lincoln exhumation 1901, Fleetwood
+    Lindley, Robert Todd Lincoln, Mary Todd Lincoln, John Carroll Power, Lincoln Guard of Honor, Big Jim Kennally, counterfeiters,
+  Secret Service, Oak Ridge Cemetery, Springfield Illinois, Lincoln funeral train, American history, history documentary,
+  Archive Tales]
+references: ['Wikipedia: Lincoln Tomb; Funeral and burial of Abraham Lincoln; John Carroll Power; Robert Todd Lincoln; Mary
+    Todd Lincoln; United States Secret Service; Assassination of Abraham Lincoln']
+scenes:
+- id: cold-open
+  narration: 'On the twenty sixth of September 1901, twenty three people gathered in the tomb of Abraham Lincoln in Springfield,
+    Illinois, to watch his coffin being moved for the last time. Lincoln had been dead for thirty six years. In that time
+    his coffin had been moved again and again, hidden under a woodpile, buried in secret under the floor of his own monument,
+    and opened to make sure he was still inside. Twenty five years earlier, a gang of counterfeiters had tried to steal his
+    body and hold it for ransom. Now, before the coffin went into a steel cage under ten feet of concrete, some of those present
+    wanted to be sure. So they decided to open it one more time. Among them was a boy of fourteen.
+
+    '
+  images:
+  - {file: 'curid:67539107'}
+  - {file: 'curid:67313472'}
+  - {file: 'curid:68380691'}
+- id: train
+  chapter: I. The Long Way Home
+  date: April–May 1865
+  narration: 'Lincoln was shot at Ford''s Theatre on the fourteenth of April 1865, and died the next morning. After services
+    in the White House and the Capitol, a funeral train carried his body home to Illinois, almost seventeen hundred miles
+    through seven states. It never went faster than twenty miles an hour. It stopped in Baltimore, Harrisburg, Philadelphia,
+    New York, Albany, Buffalo, Cleveland, Columbus, Indianapolis and Chicago, and in many of them his body lay in state while
+    crowds filed past. Millions of people lined the route. On the train with him was a second, smaller coffin, holding his
+    son Willie, who had died of typhoid fever in the White House in 1862, aged eleven. The train reached Springfield on the
+    third of May. Two future presidents saw it pass. Theodore Roosevelt saw it in New York, and Grover Cleveland in Buffalo.
+    In every town the train went through, people stood by the tracks.
+
+    '
+  images:
+  - {file: 'curid:67744869'}
+  - {file: 'curid:49483205'}
+  - {file: 'curid:134771963'}
+  - {file: 'curid:68239679'}
+  - {file: 'curid:7165501'}
+  - {file: 'curid:68400140'}
+  - {file: 'curid:9600857'}
+- id: hill
+  chapter: II. Oak Ridge
+  date: 1865–1874
+  narration: 'On the fourth of May 1865 Lincoln was buried in a receiving vault at Oak Ridge Cemetery, the place his widow,
+    Mary, had asked for. Willie''s coffin was placed beside his. In December both were moved to a temporary vault on the hillside,
+    where his three year old son Eddie, who had died in 1850, was brought to join them. Citizens of Springfield had formed
+    the National Lincoln Monument Association two days after his death, and raised money for a great tomb. In 1871 his son
+    Tad died in Chicago, aged eighteen, and became the first Lincoln laid in the unfinished monument. Lincoln, Willie and
+    Eddie followed. In 1874 the tomb was finished, a granite base with an obelisk a hundred and seventeen feet high, and Lincoln''s
+    coffin was placed in a white marble sarcophagus, behind a steel gate locked with a padlock. Around the base of the obelisk
+    ran a chain of carved stone shields, one for each state, and at its corners stood bronze soldiers and sailors of the Civil
+    War. Above the entrance stood a statue of Lincoln himself.
+
+    '
+  images:
+  - {file: 'curid:67717524'}
+  - {file: 'curid:65441018'}
+  - {file: 'curid:75134948'}
+  - {file: 'curid:87258386'}
+  - {file: 'curid:1485431'}
+- id: custodian
+  chapter: III. The Custodian
+  date: 1874–1876
+  narration: 'The day before the tomb opened to the public, in October 1874, the Monument Association named a custodian, John
+    Carroll Power, a local historian who had written about Springfield and about Lincoln''s life. Power kept a collection
+    of Lincoln relics in the memorial hall at the front of the tomb, and gave guided tours to visitors. Behind the hall, in
+    the burial room, the president lay in his marble sarcophagus. The coffin inside was made of cedar and lead, and weighed
+    some four or five hundred pounds.
+
+    '
+  images:
+  - {file: 'curid:103310343'}
+  - {file: 'curid:92263806'}
+  - {file: 'curid:66676606'}
+- id: gang
+  chapter: IV. The Counterfeiters
+  date: 1876
+  narration: 'The Secret Service had been founded in 1865, just after Lincoln''s death, not to protect presidents but to fight
+    counterfeit money, which had spread across the country during the Civil War. In Chicago, a counterfeiter named James Kennally,
+    known as Big Jim, ran one of the gangs. Kennally had a problem. His best engraver, the man who made the plates for the
+    false notes, was serving ten years in the Illinois State Penitentiary. So in 1876 Kennally''s men came up with a plan.
+    They would steal Lincoln''s body, hide it, and return it only in exchange for a pardon for the engraver and two hundred
+    thousand dollars.
+
+    '
+  images:
+  - {file: 'curid:31784162'}
+  - {file: 'curid:9864262'}
+- id: night
+  chapter: V. The Night of the Seventh
+  date: 7 November 1876
+  narration: 'The night chosen was the seventh of November 1876, in the year the country was celebrating its centennial. But
+    two of the men the gang had recruited were paid government informants. That morning, a Secret Service detective, Patrick
+    Tyrrell, came to see John Power, told him about the plot, and asked for his help. That afternoon two of the plotters came
+    to the tomb and took Power''s guided tour. That night Power and the detectives hid in the memorial hall and waited. The
+    men sent to take the body had made no real plan for carrying a coffin of a quarter of a ton out of the cemetery. The plot
+    failed.
+
+    '
+  images:
+  - {file: 'curid:3723962'}
+  - {file: 'curid:43909032'}
+- id: woodpile
+  chapter: VI. Under the Woodpile
+  date: 1876–1878
+  narration: 'The Monument Association decided that the coffin was no longer safe in its sarcophagus. On the thirteenth of
+    November 1876 Power and a few trusted men carried it out of the burial room to a hidden place in the basement of the monument,
+    among the passages under the obelisk. They meant to bury it, but the ground was waterlogged. So they set the coffin on
+    the ground and hid it under a pile of wood. It was hard work. The coffin weighed hundreds of pounds, and the men who moved
+    it were mostly in their sixties. They checked the seals and found them intact. The coffin lay under the woodpile for two
+    years, while visitors upstairs paid their respects to an empty sarcophagus. On the eighteenth of November 1878 younger
+    men were hired to bury it in a shallow grave at the far end of the passages. After anonymous threats came in the mail,
+    it was dug up two days later to make sure it was still there.
+
+    '
+  images:
+  - {file: 'curid:87258386'}
+  - {file: 'curid:66676606'}
+- id: guard
+  chapter: VII. The Guard of Honor
+  date: 1880–1887
+  narration: 'In February 1880 Power and his friends formed a small society, the Lincoln Guard of Honor, to protect the remains.
+    Apart from its members, only one other person knew where the coffin really was, Lincoln''s eldest son, Robert. In 1882
+    Mary Todd Lincoln died, and was buried in the family crypt. A few nights later, at Robert''s request, her coffin was secretly
+    taken out and buried beside her husband''s. In 1887 both coffins were placed in a brick vault beneath the floor of the
+    burial room, and once again Lincoln''s coffin was opened to make sure he was inside. John Power wrote his own account
+    of the plot and of the Guard of Honor in 1890. He died in 1894 and was buried at Oak Ridge, near the president he had
+    guarded. His gravestone says that he was on duty the night of the seventh of November 1876, when ghouls attempted to steal
+    the body of President Lincoln.
+
+    '
+  images:
+  - {file: 'curid:66619018'}
+  - {file: 'curid:50507489'}
+  - {file: 'curid:897027'}
+- id: robert
+  chapter: VIII. Robert
+  date: 1865–1901
+  narration: 'Robert Todd Lincoln had a strange life. He was at the White House, not at the theatre, the night his father
+    was shot, and rushed to be with his parents. Not long before, on a crowded railway platform in Jersey City, he had been
+    pulled to safety by the actor Edwin Booth, the brother of the man who would kill his father. In 1875, fearing that she
+    was a danger to herself, he started proceedings that led a jury to commit his own mother to a private asylum. Three months
+    later she smuggled out letters to her lawyers and to a newspaper, and the asylum soon let her go. He became Secretary
+    of War under President Garfield, and was an eyewitness when Garfield was shot in 1881. He went on to become president
+    of the Pullman Company, In 1901 he was at the Pan-American Exposition in Buffalo, just outside the hall, when President
+    McKinley was shot.
+
+    '
+  images:
+  - {file: 'curid:67498243'}
+  - {file: 'curid:3564459'}
+  - {file: 'curid:129806828'}
+  - {file: 'curid:66908131'}
+- id: rebuild
+  chapter: IX. A Tomb on Bad Ground
+  date: 1895–1901
+  narration: 'The monument had been built on unsuitable soil, and it was always in need of repair. By 1895, when the State
+    of Illinois took it over, it was falling apart. From 1899 to 1901 it was rebuilt from the foundations. All the Lincoln
+    coffins were moved to a temporary vault nearby while the work was done, and on the twenty fourth of April 1901 they were
+    carried back inside. Lincoln''s coffin was put back into the white marble sarcophagus, where it had lain in 1874. The
+    next day Robert Lincoln came to see. He did not like what he saw. He decided that his father must have a permanent grave
+    that no one could ever reach. The coffin would be placed in a steel cage, ten feet down, and sealed in concrete in the
+    floor of the burial room. Robert had already buried one of his own children there. His son, Abraham Lincoln the second,
+    called Jack, had died in London in 1890 at the age of sixteen and was placed in the family crypt, until he too was moved,
+    in 1930, to lie with his father.
+
+    '
+  images:
+  - {file: 'curid:67539107'}
+  - {file: 'curid:67189956'}
+- id: opening
+  chapter: X. The Last Look
+  date: 26 September 1901
+  narration: 'On the twenty sixth of September 1901 the coffin was taken out again. Several of the twenty three people present
+    were worried that the body might have been stolen in the years since 1876, so they decided to open the coffin. Inside,
+    after thirty six years, Lincoln was still recognisable. His face had become discoloured, but his hair, his beard and the
+    mole on his cheek were there. On his chest lay shreds of red fabric, all that remained of the American flag he had been
+    buried with. Among those who looked was Fleetwood Lindley, a boy of fourteen. Then the coffin was closed, lowered into
+    the cage, and covered in concrete.
+
+    '
+  images:
+  - {file: 'curid:67313472'}
+  - {file: 'curid:68380691'}
+- id: witness
+  chapter: XI. The Last Witness
+  date: 1901–1963
+  narration: 'Lincoln''s coffin had been moved seventeen times, and opened five times. It would never be moved again. Fleetwood
+    Lindley lived to be seventy five. He died on the first of February 1963, and three days before his death he was interviewed
+    about what he had seen as a boy, and confirmed it. Another man, George Cashman, who looked after the tomb for many years,
+    later claimed that he was the last living person to have seen Lincoln''s face. But his own wife wrote, in a pamphlet about
+    the tomb, that when Fleetwood Lindley died in 1963 he was the last person alive who had looked upon Mr. Lincoln.
+
+    '
+  images:
+  - {file: 'curid:41075538'}
+- id: after
+  chapter: XII. Now He Belongs to the Ages
+  date: 1926–1931
+  narration: 'Robert Todd Lincoln died in 1926, and was buried not in Springfield but at Arlington National Cemetery. The
+    tomb was rebuilt again in 1930 and 1931, because the work of 1901 had been poorly done. The old white marble sarcophagus
+    was put outside during the work, and souvenir hunters broke it to pieces. In its place a block of reddish stone now stands
+    in the burial room, near the spot where Lincoln lies ten feet below. On the seventeenth of June 1931 President Herbert
+    Hoover rededicated the tomb. Above the window of the burial room are the words said to have been spoken by Secretary of
+    War Edwin Stanton at the moment Lincoln died. Now he belongs to the ages.
+
+    '
+  images:
+  - {file: 'curid:3564495'}
+  - {file: 'curid:67746903'}
+- id: closing
+  narration: 'The plot of 1876 failed because a gang of counterfeiters could not lift a coffin, and because the government
+    had men inside the gang. But it frightened the people who cared for Lincoln''s body for the next twenty five years, and
+    it is the reason his grave is the way it is today. Lincoln, who was carried home across seven states while millions watched,
+    spent much of the next quarter century hidden in a basement under his own monument, known only to a handful of old men
+    and his son. Since 1901 he has lain where no one can reach him.
+
+    '
+  images:
+  - {file: 'curid:67744869'}
+  - {file: 'curid:67313472'}
+summary: 'In 1876 a gang of Chicago counterfeiters tried to steal Abraham Lincoln''s body from his tomb in Springfield and
+  hold it for ransom. The real story: the funeral train of 1865, Oak Ridge Cemetery and the monument of 1874, custodian John
+  Carroll Power, Big Jim Kennally''s plot and the Secret Service informants, election night 1876, the coffin hidden under
+  a woodpile, the secret Lincoln Guard of Honor, Mary Todd Lincoln, Robert Todd Lincoln, the rebuilding of the tomb, and the
+  last opening of the coffin on 26 September 1901, witnessed by a fourteen year old boy. Told with photographs and engravings
+  of the time.'
+localizations:
+  es:
+    title: El plan para robar el cuerpo de Lincoln y la última vez que alguien vio su rostro
+    subtitle: Cómo una banda de falsificadores intentó secuestrar a un presidente muerto en 1876, cómo su ataúd estuvo escondido
+      años bajo su propio monumento y por qué terminó sellado en hormigón
+    summary: 'En 1876 una banda de falsificadores de Chicago intentó robar el cuerpo de Abraham Lincoln de su tumba en Springfield.
+      La historia real: el tren fúnebre de 1865, el monumento de 1874, el custodio John Carroll Power, el plan de Big Jim
+      Kennally, la noche electoral de 1876, el ataúd bajo una pila de leña, la Guardia de Honor secreta, Robert Todd Lincoln
+      y la última apertura del ataúd el 26 de septiembre de 1901.'
+    chapters: ['Springfield, 26 de septiembre de 1901', I. El largo camino a casa, II. Oak Ridge, III. El custodio, IV. Los
+        falsificadores, V. La noche del día siete, VI. Bajo la leña, VII. La Guardia de Honor, VIII. Robert, IX. Una tumba
+        en mal terreno, X. La última mirada, XI. El último testigo, XII. Ahora pertenece a la historia]
+  pt:
+    title: O plano para roubar o corpo de Lincoln e a última vez que alguém viu seu rosto
+    subtitle: Como uma quadrilha de falsificadores tentou sequestrar um presidente morto em 1876, como seu caixão ficou escondido
+      por anos sob o próprio monumento e por que acabou selado em concreto
+    summary: 'Em 1876 uma quadrilha de falsificadores de Chicago tentou roubar o corpo de Abraham Lincoln de seu túmulo em
+      Springfield. A história real: o trem fúnebre de 1865, o monumento de 1874, o zelador John Carroll Power, o plano de
+      Big Jim Kennally, a noite da eleição de 1876, o caixão sob uma pilha de lenha, a Guarda de Honra secreta, Robert Todd
+      Lincoln e a última abertura do caixão em 26 de setembro de 1901.'
+    chapters: ['Springfield, 26 de setembro de 1901', I. O longo caminho de volta, II. Oak Ridge, III. O zelador, IV. Os falsificadores,
+      V. A noite do dia sete, VI. Sob a lenha, VII. A Guarda de Honra, VIII. Robert, IX. Um túmulo em terreno ruim, X. O último
+        olhar, XI. A última testemunha, XII. Agora ele pertence à história]
+  fr:
+    title: Le complot pour voler le corps de Lincoln et la dernière fois qu'on vit son visage
+    subtitle: Comment une bande de faussaires tenta d'enlever un président mort en 1876, comment son cercueil resta caché
+      des années sous son propre monument, et pourquoi il fut scellé dans le béton
+    summary: 'En 1876, une bande de faussaires de Chicago tenta de voler le corps d''Abraham Lincoln dans son tombeau de Springfield.
+      La vraie histoire : le train funèbre de 1865, le monument de 1874, le gardien John Carroll Power, le plan de Big Jim
+      Kennally, la nuit de l''élection de 1876, le cercueil sous un tas de bois, la garde d''honneur secrète, Robert Todd
+      Lincoln et la dernière ouverture du cercueil le 26 septembre 1901.'
+    chapters: ['Springfield, 26 septembre 1901', I. Le long retour, II. Oak Ridge, III. Le gardien, IV. Les faussaires, V.
+        La nuit du 7, VI. Sous le tas de bois, VII. La garde d'honneur, VIII. Robert, IX. Un tombeau sur un mauvais sol, X.
+        Le dernier regard, XI. Le dernier témoin, XII. Il appartient désormais à l'histoire]
+  de:
+    title: Der Plan, Lincolns Leiche zu stehlen, und das letzte Mal, dass jemand sein Gesicht sah
+    subtitle: Wie eine Fälscherbande 1876 einen toten Präsidenten entführen wollte, wie sein Sarg jahrelang unter seinem eigenen
+      Denkmal versteckt lag und warum er schließlich in Beton versiegelt wurde
+    summary: 'Im Jahr 1876 versuchte eine Fälscherbande aus Chicago, Abraham Lincolns Leiche aus seinem Grab in Springfield
+      zu stehlen. Die wahre Geschichte: der Trauerzug von 1865, das Denkmal von 1874, der Verwalter John Carroll Power, Big
+      Jim Kennallys Plan, die Wahlnacht 1876, der Sarg unter einem Holzstapel, die geheime Ehrengarde, Robert Todd Lincoln
+      und die letzte Öffnung des Sarges am 26. September 1901.'
+    chapters: ['Springfield, 26. September 1901', I. Der lange Heimweg, II. Oak Ridge, III. Der Verwalter, IV. Die Fälscher,
+      V. Die Nacht des 7. November, VI. Unter dem Holzstapel, VII. Die Ehrengarde, VIII. Robert, IX. Ein Grab auf schlechtem
+        Grund, X. Der letzte Blick, XI. Der letzte Zeuge, XII. Er gehört nun der Geschichte]
