@@ -1,0 +1,35 @@
+episodes: [zimmermann-telegram-1917, news-1927-01-d2]
+source: The Portal to Texas History — files in inbox/other (US newspapers before 1929 = public domain; Portal asks credit "The Portal to Texas History")
+collected: 2026-12-23
+items:
+  - episode: zimmermann-telegram-1917
+    gap: admitted / page
+    file: inbox/other/portaltx-1917-03-01-san-antonio-light-p1-germany-plots-war-on-us.jpg
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1614324/m1/1/"
+    caption: "The San Antonio Light, 1 Mar 1917, p.1 — 'GERMANY PLOTS WAR ON UNITED STATES' / 'Opposition to President's Plan Ends' — best banner"
+  - episode: zimmermann-telegram-1917
+    gap: admitted / page
+    file: inbox/other/portaltx-1917-03-01-galveston-tribune-p1-sinister-german-plot.jpg
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1532247/m1/1/"
+    caption: "Galveston Tribune, 1 Mar 1917, p.1 — 'Sinister German Plot Bared by Washington'"
+  - episode: zimmermann-telegram-1917
+    gap: admitted / war
+    file: inbox/other/portaltx-1917-03-02-temple-daily-telegram-p1-german-plot-disclosure.jpg
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth474491/m1/1/"
+    caption: "Temple Daily Telegram, 2 Mar 1917, p.1 — 'Startling Disclosure of German Plot Speeds Up Action of Congress'"
+  - episode: zimmermann-telegram-1917
+    gap: admitted
+    file: inbox/other/portaltx-1917-03-03-austin-statesman-p1-germany-admits-planning-pact.jpg
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1498285/m1/1/"
+    caption: "The Statesman (Austin), 3 Mar 1917, p.1 — 'GERMANY ADMITS PLANNING PACT TO MAKE WAR ON U.S.'"
+  - episode: news-1927-01-d2
+    gap: catalina
+    file: inbox/other/portaltx-1927-01-16-cleburne-morning-review-p1-channel-marathon-swimmers.jpg
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1666794/m1/1/"
+    caption: "Cleburne Morning Review, Sun 16 Jan 1927, p.1 — 'Channel Marathon Swimmers Battle with Frigid Waves'"
+  - episode: news-1927-01-d2
+    gap: smith
+    file: inbox/other/portaltx-1927-01-21-cleburne-morning-review-p1-smith-denied-senate.jpg
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1666798/m1/1/"
+    caption: "Cleburne Morning Review, Fri 21 Jan 1927, p.1 — 'Smith Denied Senate Toga by Peers Pending Probe'; 'First Message from Moody Read to 40th Legislature'"
+note: "All scans ~1500 px wide (microfilm) — good for headline crops. Texas angle fits Zimmermann (Mexico promised Texas, New Mexico, Arizona)."
