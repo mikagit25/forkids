@@ -4,55 +4,20 @@ subtitle: How a Belgian king owned a country in Africa as his private property, 
   missionaries and Mark Twain forced him to give it up
 slug: leopold-congo-morel
 language: en
-era:
-- 1876
-- 1930
+era: [1876, 1930]
 visual_context: Congo Free State 1885 1908 Leopold II Belgium Stanley Berlin Conference Boma Congo River steamer rubber Force
   Publique E. D. Morel Roger Casement Congo Reform Association missionaries Brussels
-voice:
-  backend: kokoro
-  name: bm_george
-  lang: en-gb
-  speed: 0.9
-music:
-  generate: true
-  seed: 1904
-  mood: tense
-thumbnail:
-  scene: cold-open
-  big: KING LEOPOLD'S CONGO
-  small: 1885–1908
-tags:
-- Congo Free State
-- King Leopold II
-- Leopold II of Belgium
-- Belgian Congo
-- E. D. Morel
-- Roger Casement
-- Casement Report
-- Congo Reform Association
-- George Washington Williams
-- crimes against humanity
-- Henry Morton Stanley
-- Berlin Conference
-- red rubber
-- Force Publique
-- William Henry Sheppard
-- Alice Seeley Harris
-- Mark Twain
-- King Leopold's Soliloquy
-- Arthur Conan Doyle
-- The Crime of the Congo
-- Joseph Conrad
-- Heart of Darkness
-- colonial history
-- African history
-- history documentary
-- Archive Tales
-references:
-- 'Wikipedia: Congo Free State; Atrocities in the Congo Free State; Leopold II of Belgium; E. D. Morel; Roger Casement; Casement
-  Report; Congo Reform Association; King Leopold''s Soliloquy; Henry Morton Stanley; Berlin Conference; Force Publique; George
-  Washington Williams; William Henry Sheppard; Alice Seeley Harris; Heart of Darkness'
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1904, mood: tense}
+thumbnail: {scene: cold-open, big: KING LEOPOLD'S CONGO, small: 1885–1908}
+tags: [Congo Free State, King Leopold II, Leopold II of Belgium, Belgian Congo, E. D. Morel, Roger Casement, Casement Report,
+  Congo Reform Association, George Washington Williams, crimes against humanity, Henry Morton Stanley, Berlin Conference,
+  red rubber, Force Publique, William Henry Sheppard, Alice Seeley Harris, Mark Twain, King Leopold's Soliloquy, Arthur Conan
+    Doyle, The Crime of the Congo, Joseph Conrad, Heart of Darkness, colonial history, African history, history documentary,
+  Archive Tales]
+references: ['Wikipedia: Congo Free State; Atrocities in the Congo Free State; Leopold II of Belgium; E. D. Morel; Roger Casement;
+    Casement Report; Congo Reform Association; King Leopold''s Soliloquy; Henry Morton Stanley; Berlin Conference; Force Publique;
+    George Washington Williams; William Henry Sheppard; Alice Seeley Harris; Heart of Darkness']
 scenes:
 - id: cold-open
   narration: 'Around the year 1900, a young clerk at a Liverpool shipping company noticed something odd in the books. His
@@ -65,10 +30,11 @@ scenes:
 
     '
   images:
-  - file: curid:30892550
+  - {file: 'curid:30892550'}
   - file: curid:84788167
-  - file: curid:30893554
-  - file: curid:30895876
+    crop: [0.05, 0.05, 0.95, 0.88]
+  - {file: 'curid:30893554'}
+  - {file: 'curid:30895876'}
 - id: king
   chapter: I. A Colony for a King
   date: 1865–1876
@@ -81,9 +47,10 @@ scenes:
     '
   images:
   - file: curid:150183233
-  - file: curid:65149242
-  - file: curid:161553998
-  - file: curid:128357460
+    crop: [0.12, 0.1, 0.58, 0.9]
+  - {file: 'curid:65149242'}
+  - {file: 'curid:161553998'}
+  - {file: 'curid:128357460'}
 - id: stanley
   chapter: II. Stanley
   date: 1874–1884
@@ -97,41 +64,26 @@ scenes:
 
     '
   images:
-  - file: curid:3628808
+  - {file: 'curid:3628808'}
   - file: curid:70032502
-  - file: curid:120738518
-  - file: curid:9966202
-  - file: curid:1453896
-  - file: curid:125011570
+    crop: [0, 0, 1, 0.86]
+  - {file: 'curid:120738518'}
+  - {file: 'curid:9966202'}
+  - {file: 'curid:1453896'}
+  - {file: 'curid:125011570'}
   maps:
   - match: From 1879 to 1884 Stanley worked in the Congo basin
     sentences: 2
     style: route
     title: Up the Congo, 1879–1884
-    region:
-    - 10
-    - -9
-    - 28
-    - 4
+    region: [10, -9, 28, 4]
     points:
-    - - 12.3
-      - -6.0
-      - Mouth of the Congo
-    - - 13.05
-      - -5.85
-      - Boma
-    - - 13.45
-      - -5.82
-      - Matadi
-    - - 15.3
-      - -4.32
-      - Stanley Pool
-    - - 18.27
-      - 0.05
-      - Equateur
-    - - 25.19
-      - 0.52
-      - Stanley Falls
+    - [12.3, -6.0, Mouth of the Congo]
+    - [13.05, -5.85, Boma]
+    - [13.45, -5.82, Matadi]
+    - [15.3, -4.32, Stanley Pool]
+    - [18.27, 0.05, Equateur]
+    - [25.19, 0.52, Stanley Falls]
 - id: berlin
   chapter: III. Berlin
   date: 1884–1885
@@ -145,10 +97,9 @@ scenes:
 
     '
   images:
-  - file: curid:94066589
-  - file: curid:94114880
-  - file: curid:84788167
-  - file: curid:10006324
+  - {file: 'curid:94066589'}
+  - {file: 'curid:94114880'}
+  - {file: 'curid:10006324'}
 - id: rubber
   chapter: IV. Ivory and Rubber
   date: 1887–1903
@@ -164,11 +115,11 @@ scenes:
 
     '
   images:
-  - file: curid:30893866
-  - file: curid:30893334
-  - file: curid:30896007
-  - file: curid:31999401
-  - file: curid:42893294
+  - {file: 'curid:30893866'}
+  - {file: 'curid:30893334'}
+  - {file: 'curid:30896007'}
+  - {file: 'curid:31999401'}
+  - {file: 'curid:42893294'}
 - id: force
   chapter: V. The Force Publique
   date: 1890s–1900s
@@ -182,10 +133,10 @@ scenes:
 
     '
   images:
-  - file: curid:94029002
-  - file: curid:30895899
-  - file: curid:30895526
-  - file: curid:30896038
+  - {file: 'curid:94029002'}
+  - {file: 'curid:30895899'}
+  - {file: 'curid:30895526'}
+  - {file: 'curid:30896038'}
 - id: williams
   chapter: VI. The Open Letter
   date: 1890
@@ -199,9 +150,8 @@ scenes:
 
     '
   images:
-  - file: curid:139160450
-  - file: curid:47616923
-  - file: curid:30893554
+  - {file: 'curid:139160450'}
+  - {file: 'curid:47616923'}
 - id: conrad
   chapter: VII. Heart of Darkness
   date: 1890–1899
@@ -212,9 +162,9 @@ scenes:
 
     '
   images:
-  - file: curid:98259540
-  - file: curid:30896064
-  - file: curid:30895922
+  - {file: 'curid:98259540'}
+  - {file: 'curid:30896064'}
+  - {file: 'curid:30895922'}
 - id: morel
   chapter: VIII. The Clerk
   date: 1891–1903
@@ -228,27 +178,18 @@ scenes:
 
     '
   images:
-  - file: curid:52006509
-  - file: curid:30895492
-  - file: curid:30895447
-  - file: curid:30893199
+  - {file: 'curid:30895492'}
+  - {file: 'curid:30895447'}
+  - {file: 'curid:30893199'}
   maps:
   - match: the Liverpool shipping firm that held the contract
     sentences: 1
     style: route
     title: Antwerp to Boma
-    region:
-    - -22
-    - -10
-    - 16
-    - 55
+    region: [-22, -10, 16, 55]
     points:
-    - - 4.4
-      - 51.22
-      - Antwerp
-    - - 13.05
-      - -5.85
-      - Boma
+    - [4.4, 51.22, Antwerp]
+    - [13.05, -5.85, Boma]
 - id: casement
   chapter: IX. The Consul
   date: 1903–1904
@@ -261,10 +202,10 @@ scenes:
 
     '
   images:
-  - file: curid:67329980
-  - file: curid:151638248
-  - file: curid:31999863
-  - file: curid:30895829
+  - {file: 'curid:67329980'}
+  - {file: 'curid:151638248'}
+  - {file: 'curid:31999863'}
+  - {file: 'curid:30895829'}
 - id: association
   chapter: X. The Congo Reform Association
   date: 1904–1909
@@ -278,12 +219,12 @@ scenes:
 
     '
   images:
-  - file: curid:30895737
-  - file: curid:30895823
-  - file: curid:110414137
-  - file: curid:30893256
-  - file: curid:30895802
-  - file: curid:94072381
+  - {file: 'curid:30895737'}
+  - {file: 'curid:30895823'}
+  - {file: 'curid:110414137'}
+  - {file: 'curid:30893256'}
+  - {file: 'curid:30895802'}
+  - {file: 'curid:94072381'}
 - id: commission
   chapter: XI. The Commission
   date: 1904–1906
@@ -295,9 +236,8 @@ scenes:
 
     '
   images:
-  - file: curid:30895899
-  - file: curid:30893610
-  - file: curid:30895851
+  - {file: 'curid:30893610'}
+  - {file: 'curid:30895851'}
 - id: sale
   chapter: XII. The Sale
   date: 1908–1909
@@ -310,11 +250,11 @@ scenes:
 
     '
   images:
-  - file: curid:166777553
-  - file: curid:167933119
-  - file: curid:66864350
-  - file: curid:988098
-  - file: curid:166777424
+  - {file: 'curid:166777553'}
+  - {file: 'curid:167933119'}
+  - {file: 'curid:66864350'}
+  - {file: 'curid:988098'}
+  - {file: 'curid:166777424'}
 - id: toll
   chapter: XIII. How Many
   date: 1885–1924
@@ -329,9 +269,8 @@ scenes:
 
     '
   images:
-  - file: curid:30896038
-  - file: curid:30893061
-  - file: curid:30895642
+  - {file: 'curid:30893061'}
+  - {file: 'curid:30895642'}
 - id: after
   chapter: XIV. Afterwards
   date: 1910–1970
@@ -345,10 +284,8 @@ scenes:
 
     '
   images:
-  - file: curid:101443178
-  - file: curid:66975251
-  - file: curid:67772044
-  - file: curid:30893452
+  - {file: 'curid:67772044'}
+  - {file: 'curid:30893452'}
 - id: closing
   narration: 'King Leopold''s Congo had been created at an international conference in the name of humanity and free trade.
     It was brought down by a shipping clerk who read the accounts, a consul who went to look, missionaries with cameras, and
@@ -358,9 +295,8 @@ scenes:
 
     '
   images:
-  - file: curid:30893554
-  - file: curid:30892550
-  - file: curid:30893866
+  - {file: 'curid:30893554'}
+  - {file: 'curid:30893866'}
 summary: 'From 1885 to 1908 the Congo Free State, a territory more than seventy times the size of Belgium, was the private
   property of King Leopold II. The real story: the Brussels conference of 1876, Henry Morton Stanley''s treaties, the Berlin
   Conference, the rubber boom and the quotas, the Force Publique, George Washington Williams''s open letter and the phrase
@@ -377,22 +313,9 @@ localizations:
       y sus tratados, la Conferencia de Berlín, el caucho y las cuotas, la Force Publique, la carta abierta de George Washington
       Williams, Conrad y El corazón de las tinieblas, E. D. Morel, el informe Casement, la Asociación para la Reforma del
       Congo, Mark Twain y Conan Doyle, la anexión de 1908 y el debate sobre el número de muertos.'
-    chapters:
-    - Amberes, hacia 1900
-    - I. Una colonia para un rey
-    - II. Stanley
-    - III. Berlín
-    - IV. Marfil y caucho
-    - V. La Force Publique
-    - VI. La carta abierta
-    - VII. El corazón de las tinieblas
-    - VIII. El empleado
-    - IX. El cónsul
-    - X. La Asociación para la Reforma del Congo
-    - XI. La comisión
-    - XII. La venta
-    - XIII. Cuántos
-    - XIV. Después
+    chapters: ['Amberes, hacia 1900', I. Una colonia para un rey, II. Stanley, III. Berlín, IV. Marfil y caucho, V. La Force
+        Publique, VI. La carta abierta, VII. El corazón de las tinieblas, VIII. El empleado, IX. El cónsul, X. La Asociación
+        para la Reforma del Congo, XI. La comisión, XII. La venta, XIII. Cuántos, XIV. Después]
   pt:
     title: 'O Congo do rei Leopoldo: o escriturário, o cônsul e a campanha que o desmascarou'
     subtitle: Como um rei belga possuiu um país africano como propriedade particular, e como um escriturário de navegação,
@@ -401,22 +324,9 @@ localizations:
       e seus tratados, a Conferência de Berlim, a borracha e as cotas, a Force Publique, a carta aberta de George Washington
       Williams, Conrad e O Coração das Trevas, E. D. Morel, o relatório Casement, a Associação para a Reforma do Congo, Mark
       Twain e Conan Doyle, a anexação de 1908 e o debate sobre o número de mortos.'
-    chapters:
-    - Antuérpia, por volta de 1900
-    - I. Uma colônia para um rei
-    - II. Stanley
-    - III. Berlim
-    - IV. Marfim e borracha
-    - V. A Force Publique
-    - VI. A carta aberta
-    - VII. O Coração das Trevas
-    - VIII. O escriturário
-    - IX. O cônsul
-    - X. A Associação para a Reforma do Congo
-    - XI. A comissão
-    - XII. A venda
-    - XIII. Quantos
-    - XIV. Depois
+    chapters: ['Antuérpia, por volta de 1900', I. Uma colônia para um rei, II. Stanley, III. Berlim, IV. Marfim e borracha,
+      V. A Force Publique, VI. A carta aberta, VII. O Coração das Trevas, VIII. O escriturário, IX. O cônsul, X. A Associação
+        para a Reforma do Congo, XI. A comissão, XII. A venda, XIII. Quantos, XIV. Depois]
   fr:
     title: 'Le Congo du roi Léopold : le commis, le consul et la campagne qui l''ont démasqué'
     subtitle: Comment un roi belge posséda un pays africain comme propriété privée, et comment un commis d'armateur, un consul
@@ -425,22 +335,9 @@ localizations:
       Stanley et ses traités, la conférence de Berlin, le caoutchouc et les quotas, la Force publique, la lettre ouverte de
       George Washington Williams, Conrad et Au cœur des ténèbres, E. D. Morel, le rapport Casement, la Congo Reform Association,
       Mark Twain et Conan Doyle, l''annexion de 1908 et le débat sur le nombre de morts.'
-    chapters:
-    - Anvers, vers 1900
-    - I. Une colonie pour un roi
-    - II. Stanley
-    - III. Berlin
-    - IV. Ivoire et caoutchouc
-    - V. La Force publique
-    - VI. La lettre ouverte
-    - VII. Au cœur des ténèbres
-    - VIII. Le commis
-    - IX. Le consul
-    - X. La Congo Reform Association
-    - XI. La commission
-    - XII. La vente
-    - XIII. Combien
-    - XIV. Après
+    chapters: ['Anvers, vers 1900', I. Une colonie pour un roi, II. Stanley, III. Berlin, IV. Ivoire et caoutchouc, V. La
+        Force publique, VI. La lettre ouverte, VII. Au cœur des ténèbres, VIII. Le commis, IX. Le consul, X. La Congo Reform
+        Association, XI. La commission, XII. La vente, XIII. Combien, XIV. Après]
   de:
     title: 'König Leopolds Kongo: Der Angestellte, der Konsul und die Kampagne, die ihn entlarvte'
     subtitle: Wie ein belgischer König ein afrikanisches Land als Privatbesitz besaß und wie ein Reederei-Angestellter, ein
@@ -449,19 +346,6 @@ localizations:
       seine Verträge, die Berliner Konferenz, Kautschuk und Quoten, die Force Publique, der offene Brief von George Washington
       Williams, Conrad und Herz der Finsternis, E. D. Morel, der Casement-Bericht, die Congo Reform Association, Mark Twain
       und Conan Doyle, die Annexion von 1908 und der Streit um die Zahl der Toten.'
-    chapters:
-    - Antwerpen, um 1900
-    - I. Eine Kolonie für einen König
-    - II. Stanley
-    - III. Berlin
-    - IV. Elfenbein und Kautschuk
-    - V. Die Force Publique
-    - VI. Der offene Brief
-    - VII. Herz der Finsternis
-    - VIII. Der Angestellte
-    - IX. Der Konsul
-    - X. Die Congo Reform Association
-    - XI. Die Kommission
-    - XII. Der Verkauf
-    - XIII. Wie viele
-    - XIV. Danach
+    chapters: ['Antwerpen, um 1900', I. Eine Kolonie für einen König, II. Stanley, III. Berlin, IV. Elfenbein und Kautschuk,
+      V. Die Force Publique, VI. Der offene Brief, VII. Herz der Finsternis, VIII. Der Angestellte, IX. Der Konsul, X. Die
+        Congo Reform Association, XI. Die Kommission, XII. Der Verkauf, XIII. Wie viele, XIV. Danach]

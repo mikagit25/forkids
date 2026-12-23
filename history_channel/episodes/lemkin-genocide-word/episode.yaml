@@ -29,10 +29,7 @@ scenes:
 
     '
   images:
-  - {file: 'curid:41533303'}
   - {file: 'curid:141597664'}
-  - {file: 'curid:14504947'}
-  - {file: 'curid:122905944'}
 - id: boy
   chapter: I. The Farm near Wolkowysk
   date: 1900–1918
@@ -45,9 +42,7 @@ scenes:
     died of pneumonia and hunger while the family hid in the forest.
 
     '
-  images:
-  - {file: 'curid:41533310'}
-  - {file: 'curid:184858691'}
+  images: []
 - id: student
   chapter: II. The Question
   date: 1921
@@ -129,7 +124,6 @@ scenes:
     '
   images:
   - {file: 'curid:141597664'}
-  - {file: 'curid:41533312'}
 - id: loss
   chapter: VII. Forty Nine
   date: 1939–1945
@@ -140,7 +134,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:44005900'}
   - {file: 'curid:28850221'}
   - {file: 'curid:100073472'}
 - id: nuremberg
@@ -172,10 +165,7 @@ scenes:
     a number of other states would not accept it, and they were left out.
 
     '
-  images:
-  - {file: 'curid:17102513'}
-  - {file: 'curid:41533348'}
-  - {file: 'curid:44005927'}
+  images: []
 - id: convention
   chapter: X. The Convention
   date: 9 December 1948
@@ -188,11 +178,7 @@ scenes:
     The Convention came into force on the twelfth of January 1951, after the twentieth country ratified it.
 
     '
-  images:
-  - {file: 'curid:122905944'}
-  - {file: 'curid:96453017'}
-  - {file: 'curid:14504947'}
-  - {file: 'curid:44006021'}
+  images: []
 - id: last
   chapter: XI. The Last Years
   date: 1948–1959
@@ -205,7 +191,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:41533353'}
   - {file: 'curid:134067047'}
   - {file: 'curid:134067045'}
 - id: cases
@@ -219,9 +204,7 @@ scenes:
     outside Europe could be genocide. He wanted the word to be used for every people that needed it.
 
     '
-  images:
-  - {file: 'curid:41533348'}
-  - {file: 'curid:17102513'}
+  images: []
 - id: rain
   chapter: XIII. Rain on a Fallow Plain
   date: 1959–1998
@@ -236,7 +219,6 @@ scenes:
   images:
   - {file: 'curid:136122047'}
   - {file: 'curid:4936727'}
-  - {file: 'curid:94953230'}
 - id: closing
   narration: 'Today more than one hundred and fifty countries are party to the Genocide Convention, and its definition is
     used by the International Criminal Court and written into the laws of many nations. Lemkin''s broader idea, that a people
@@ -246,7 +228,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:41533303'}
   - {file: 'curid:141597664'}
   - {file: 'curid:70073388'}
 summary: 'On 9 December 1948 the United Nations unanimously adopted the Genocide Convention. The real story of Raphael Lemkin,

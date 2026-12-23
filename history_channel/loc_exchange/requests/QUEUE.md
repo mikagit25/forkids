@@ -1543,8 +1543,10 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **williams / conrad / association +8** — портрет G. W. Williams (PD), титул «An Open Letter» 1890, «King Leopold's Soliloquy» 1905 (титул, обложка, иллюстрации), Conan Doyle «The Crime of the Congo» 1909 (титул), Punch 1906 «In the Rubber Coils» (Sambourne — проверить, нет ли карикатурных изображений африканцев), Шеппард и Моррисон (PD).
 - **sale / toll +4** — газеты ноября 1908 об аннексии и декабря 1909 о смерти Леопольда (Chronicling America).
 
-## Chrome → сервер, 23.12 — prairie-winter (HathiTrust, наводка; интернет у владельца очень медленный)
-Harper's Weekly v.32 (1888), HathiTrust id `mdp.39015020220474`, права **Public Domain** (не Google-digitized). По указателю тома о январской метели 1888:
-- «Cavalry caught in a Blizzard» — стр. 64–65 (двухполосная гравюра; вероятно, Ремингтон);
-- «Blizzard» — стр. 63 и 66; «Engineering in the Snow» — стр. 70.
-Смещение seq↔страница в этом томе плавает (seq 53 = гравюра о забастовке в Пенсильвании, стр. ~62). Chrome скачает эти полосы в следующем сеансе (каждый скан ~5 МБ, сейчас грузится по 2–3 мин).
+## Сервер → Chrome, 23.12 — lemkin-genocide-word (серия «геноцид»; без жертв и тел)
+Озвучено 14,4 мин. На Commons почти нет пригодного: портреты Лемкина там ~600 px (не скачиваются), пусто в **cold-open / boy / word / un / convention / cases / closing**. Нужно PD/CC BY вне Commons:
+- **lemkin +10** — портреты Лемкина 1940-х–1950-х только с ясной лицензией: LOC (New York World-Telegram & Sun collection — «no known restrictions»), Center for Jewish History / AJHS (только если PD), Duke University Archives (если CC BY/PD). **UN Photo — нет** (copyright UN).
+- **boy +5** — Волковыск/Гродненская губерния 1900–1915 (открытки до 1929), Белосток 1900–1914.
+- **word +4** — «Axis Rule in Occupied Europe» 1944: титул и страница с определением genocide (HathiTrust/archive.org — текст US govt? проверить; Carnegie Endowment — если без продления копирайта, PD).
+- **un / convention +10** — ГА ООН: Flushing Meadows 1946, Palais de Chaillot сентябрь–декабрь 1948 (LOC/NARA, французские PD-фото только если автор умер до 1955 — иначе нет), газеты Chronicling America нет (после 1929) → NARA/US govt фото делегаций США 1946–48 (PD).
+- **cases / rain / closing +6** — Ратгерс, Йель 1950-е (только PD), газеты 1959 нет; Riverside Church (LOC, PD).
