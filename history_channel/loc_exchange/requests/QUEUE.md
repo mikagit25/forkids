@@ -1568,3 +1568,8 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - Chrome 23.12: для **tehlirian-trial-1921 (march / verdict)** — с Portal to Texas History (PD, кредит Portal), inbox/other:
   - Brownsville Herald 3.06.1921 p.1 — заметка «ACQUIT ARMENIAN OF ASSASSINATION EX-TURKISH VIZIER» (AP, Berlin, June 3): вырезка `...-acquit-armenian-crop.jpg` (510×1190) + вся полоса. ВНИМАНИЕ: на той же полосе соседние заголовки «New and frightful massacres reported» (Самсун/Трапезунд 1921) и «Tulsa race war» — в кадр не брать, только вырезку.
   - 15–16.03.1921 p.1 — заметки AP «Talaat Pasha… was assassinated in Charlottenburg» в Austin American (16.03), Galveston Tribune (15.03), Brownwood Bulletin (15.03) — заметки небольшие, ищите по OCR «Talaat» на p.1 (текст: https://texashistory.unt.edu/ark:/67531/metapth1525688/m1/1/ocr/ и т.п.).
+- Chrome 23.12: для **prairie-winter (warm / wall / teachers / toll)** — 4 полосы с Portal to Texas History (PD, кредит Portal), inbox/other:
+  - El Paso Times 14.01.1888 p.1 — «the prevailing blizzard is the worst and most extended of the season» (metapth503403);
+  - El Paso Times 15.01.1888 p.1 — «COLD WEATHER / Reports from the Northwest show great loss of life from last Thursday's blizzard» (metapth504458);
+  - El Paso Times 17.01.1888 p.1 — «The list of casualties from last week's blizzard gradually grows larger» (metapth502859);
+  - **Fort Worth Weekly Gazette 27.01.1888 p.2 — заметка о Минни Фриман** («a teacher, Miss Minnie Freeman, who is still in her teens, was at a little school house…») (metapth86130) → глава teachers. Найти заметку на полосе по OCR: https://texashistory.unt.edu/ark:/67531/metapth86130/m1/2/ocr/
