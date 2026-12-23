@@ -1,0 +1,307 @@
+title: 'Sweeney Todd: The Real Story of the Demon Barber and the Penny Dreadfuls'
+intro_chapter: London, 21 November 1846
+subtitle: How a cheap weekly serial for working class readers created a London legend, and why so many people came to believe
+  the barber of Fleet Street had been real
+slug: sweeney-todd-penny-dreadfuls
+language: en
+era: [1830, 1900]
+visual_context: Victorian London penny dreadful 1840s Fleet Street St Dunstan-in-the-West Temple Bar Edward Lloyd People's
+  Periodical String of Pearls Varney the Vampire Spring-heeled Jack Dick Turpin Black Bess Britannia Theatre Hoxton melodrama
+  Halfpenny Marvel
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1846, mood: mysterious}
+thumbnail: {scene: cold-open, big: SWEENEY TODD, small: THE REAL STORY}
+tags: [Sweeney Todd, Sweeney Todd real story, Demon Barber of Fleet Street, The String of Pearls, penny dreadful, penny dreadfuls,
+  Victorian London, Fleet Street, Mrs Lovett, Edward Lloyd, James Malcolm Rymer, Thomas Peckett Prest, Varney the Vampire,
+  Spring-heeled Jack, Dick Turpin, Black Bess, George Dibdin Pitt, Victorian melodrama, Alfred Harmsworth, history documentary,
+  Archive Tales]
+references: ['Wikipedia: Sweeney Todd; The String of Pearls; Penny dreadful; Edward Lloyd (publisher); James Malcolm Rymer;
+    Thomas Peckett Prest; Varney the Vampire; Spring-heeled Jack; Dick Turpin; George Dibdin Pitt; G. W. M. Reynolds; Fleet
+    Street; Elementary Education Act 1870']
+scenes:
+- id: cold-open
+  narration: 'On the twenty first of November 1846, a cheap weekly magazine in London began a new story. It was called The
+    String of Pearls, a Romance, and it cost a penny. Its villain was a barber on Fleet Street, next to the church of Saint
+    Dunstan, who made his customers disappear, and a woman nearby who ran a very popular pie shop. His name was Sweeney Todd.
+    Within a few months he was on the stage. Within a few years people were telling each other he had been real. He has been
+    retold ever since, on the stage, in films and in a famous musical. This is the story of where he really came from, and
+    of the penny dreadfuls, the cheap, sensational fiction that made him.
+
+    '
+  images:
+  - {file: 'curid:112981172'}
+  - {file: 'curid:551647'}
+  - {file: 'curid:60499234'}
+  - {file: 'curid:32463666'}
+- id: readers
+  chapter: I. A Penny a Week
+  date: 1830s–1840s
+  narration: 'In the early nineteenth century more and more people in Britain could read, and more of them lived in towns
+    and had a little money to spend on entertainment. Printing had become cheaper, and new railways could carry printed paper
+    across the country. Novels by writers like Charles Dickens came out in monthly parts too, but each part cost a shilling,
+    twelve pennies, far too much for a working man or a boy. So publishers began to produce stories in weekly parts of eight
+    or sixteen pages, on cheap paper, for one penny each. The first, in 1836, was a series of lives of famous highwaymen.
+    Between 1830 and 1850 there were as many as a hundred publishers of penny fiction in Britain.
+
+    '
+  images:
+  - {file: 'curid:32463741'}
+  - {file: 'curid:32463463'}
+  - {file: 'curid:32673224'}
+- id: gallows
+  chapter: II. Broadsides from the Gallows
+  date: 1700s–1840s
+  narration: 'The penny serials had an older ancestor. For generations, printers had sold crime broadsides at public hangings,
+    single sheets with a crude woodcut of the crime or of a gallows, an account of the trial, the criminal''s confession,
+    and a few verses warning readers not to follow his example. The new serials took that taste for real crime and mixed it
+    with the old Gothic novels of haunted castles and wicked monks. Some reprinted or rewrote those Gothic tales. Others told
+    new stories about famous criminals, and some claimed to be based on fact.
+
+    '
+  images:
+  - {file: 'curid:100648334'}
+  - {file: 'curid:8376460'}
+  - {file: 'curid:8359460'}
+- id: lloyd
+  chapter: III. Edward Lloyd
+  date: 1832–1850
+  narration: 'The most successful publisher of them all was Edward Lloyd. Born in 1815 into a family made poor by his father''s
+    bankruptcies, he left school at fourteen and studied printing. In 1832 he started his first penny magazine, and from 1835
+    he ran his own presses. From the mid 1830s to the early 1850s he outpublished his rivals, putting out about two hundred
+    romances, compared with fewer than fifty from his nearest competitor. He also published thinly disguised imitations of
+    Dickens, with titles like Oliver Twiss and Nickelas Nicklebery. His periodicals had names like The People''s Periodical
+    and Family Library, and it was in that magazine, in issue number seven, that Sweeney Todd first appeared.
+
+    '
+  images:
+  - {file: 'curid:114134604'}
+  - {file: 'curid:112981172'}
+- id: writers
+  chapter: IV. Paid by the Line
+  date: 1840s
+  narration: 'Lloyd''s stories were written fast, by writers who often did not sign their names. Two of the most productive
+    were James Malcolm Rymer, a civil engineer turned writer born in Clerkenwell in 1814, and Thomas Peckett Prest. Both have
+    been credited with Sweeney Todd, and with another of Lloyd''s great successes, Varney the Vampire. More recent scholarship
+    gives The String of Pearls mainly to Rymer, though the two may have shared the work. The writers were paid by the line,
+    and it showed. When Varney the Vampire was collected into a book in 1847, it ran to eight hundred and seventy six double
+    column pages and two hundred and thirty two chapters. It was the first story to give a vampire sharpened teeth.
+
+    '
+  images:
+  - {file: 'curid:46932772'}
+  - {file: 'curid:46932751'}
+- id: story
+  chapter: V. The String of Pearls
+  date: 1846–1847
+  narration: 'The String of Pearls appeared in eighteen weekly parts, from November 1846 to March 1847. It is set in London
+    in 1785. A sailor, Lieutenant Thornhill, comes to Fleet Street carrying a string of pearls for a young woman, Johanna
+    Oakley, from her lost sweetheart Mark Ingestrie. He goes into Sweeney Todd''s barber shop, and is never seen again. His
+    friend Colonel Jeffrey, alerted by Thornhill''s faithful dog, sets out to find him. Todd''s young assistant, Tobias Ragg,
+    who has begun to suspect his master, is locked away in a madhouse. Johanna disguises herself as a boy and takes his place
+    in the shop. Meanwhile Mark Ingestrie, who was not lost at sea after all, has been held prisoner in the cellar under the
+    pie shop and made to work as the cook. He escapes up the lift that carries the pies into the shop. In the story, Todd''s
+    chair could tip a customer backwards through a trapdoor into the cellar, and a passage led from there to Mrs. Lovett''s
+    pie shop in nearby Bell Yard. There he tells a room full of customers: Ladies and gentlemen, I fear that what I am going
+    to say will spoil your appetites. The secret is out, Mrs. Lovett is poisoned by her partner, and Todd is hanged.
+
+    '
+  images:
+  - {file: 'curid:132800462'}
+- id: barbers
+  chapter: VI. Barbers and Surgeons
+  date: 1700s
+  narration: 'Why a barber? For centuries, barbers in England had done more than cut hair and shave. Barber surgeons also
+    worked as medical practitioners, and treated and operated on patients. They were trained by apprenticeship rather than
+    at university, and some of them could not read. Only in 1745, under King George the second, were surgeons and barbers
+    legally separated in Britain. The String of Pearls is set in 1785, within living memory of the days when the man with
+    the razor in his hand might also have been your surgeon.
+
+    '
+  images:
+  - {file: 'curid:32463338'}
+- id: street
+  chapter: VII. Fleet Street
+  date: 1840s
+  narration: 'The author set the story in a real place. Fleet Street had been a street of printers and publishers since around
+    1500, when Wynkyn de Worde, an apprentice of William Caxton, set up a press there, and another printer, Richard Pynson,
+    worked right next to Saint Dunstan''s church. London''s first daily newspaper had been published on Fleet Street in 1702.
+    At its western end stood Temple Bar, the old gateway of the City. The story placed Todd''s shop beside Saint Dunstan''s,
+    and Mrs. Lovett''s pie shop in Bell Yard nearby, so readers could walk down Fleet Street and stand outside the very place
+    where the barber was supposed to have worked.
+
+    '
+  images:
+  - {file: 'curid:60499244'}
+  - {file: 'curid:90356821'}
+  - {file: 'curid:32463982'}
+  - {file: 'curid:52449050'}
+  - {file: 'curid:32463300'}
+  - {file: 'curid:1736635'}
+- id: stage
+  chapter: VIII. The Fiend of Fleet Street
+  date: 1847
+  narration: 'Before the serial had even finished, in February or March 1847, the playwright George Dibdin Pitt turned it
+    into a melodrama for the Britannia Theatre in Hoxton, in the east of London. Pitt''s play, The String of Pearls, or the
+    Fiend of Fleet Street, was billed as founded on fact. It was in Pitt''s version, not the original serial, that Todd got
+    his famous catchphrase, I''ll polish him off. The play was a success, the story spread by word of mouth, and versions
+    of it were staged in British theatres for the rest of the century.
+
+    '
+  images:
+  - {file: 'curid:122270782'}
+  - {file: 'curid:15456982'}
+- id: legend
+  chapter: IX. Was He Real?
+  date: 1850–today
+  narration: 'In 1850 Lloyd republished the story as a book, now seven hundred and thirty two pages long, called The String
+    of Pearls, or the Barber of Fleet Street. Its introduction claimed that Sweeney Todd had been a real person, and the claim
+    has never quite gone away. In the twentieth century the writer Peter Haining argued in two books that Todd was a real
+    barber who killed around 1800. But other researchers who tried to check his sources could not find anything in them to
+    support it. Most scholars reject the claim that Sweeney Todd ever existed.
+
+    '
+  images:
+  - {file: 'curid:132807224'}
+  - {file: 'curid:67041384'}
+- id: roots
+  chapter: X. Older Than London
+  date: 1600s–1840s
+  narration: 'The legend was much older than the serial. In the middle of the seventeenth century a Swedish traveller, Pehr
+    Lindeström, wrote down a story he had heard in Calais, with every detail of the tale except the barber''s name. Another
+    version was set in the rue de la Harpe in Paris around 1800, and was printed in a London magazine as A Terrific Story
+    of the Rue de la Harpe. Dickens joked about it too. In The Pickwick Papers, Sam Weller warns that you should only buy
+    pies when you know the lady who made them, and in Martin Chuzzlewit, published just before The String of Pearls, Dickens
+    mentions the country legends of pie makers in the capital doing a lively trade in very doubtful pastry.
+
+    '
+  images:
+  - {file: 'curid:32463962'}
+  - {file: 'curid:32463795'}
+- id: others
+  chapter: XI. Vampires, Highwaymen and Spring-heeled Jack
+  date: 1837–1880s
+  narration: 'Sweeney Todd was only one of the penny dreadful stars. There was Varney the Vampire. There was Dick Turpin,
+    a real highwayman hanged at York in 1739, who in a serial called Black Bess, or the Knight of the Road, rode on for two
+    hundred and fifty four episodes, more than two thousand pages, before he was finally executed on page two thousand two
+    hundred and seven. And there was Spring-heeled Jack, a creature with clawed hands and eyes like balls of fire who was
+    said to leap out at people in the dark. Sightings began in London in 1837. In January 1838 the Lord Mayor of London read
+    out complaints about him at the Mansion House, and the penny serials turned him into a hero of his own.
+
+    '
+  images:
+  - {file: 'curid:195312433'}
+  - {file: 'curid:66091323'}
+  - {file: 'curid:166045741'}
+  - {file: 'curid:162687519'}
+  - {file: 'curid:152248601'}
+- id: mysteries
+  chapter: XII. The Mysteries of London
+  date: 1844–1848
+  narration: 'The biggest seller of the 1840s was not a horror story but a vast tale of the city itself. G. W. M. Reynolds,
+    a former army cadet who had gone bankrupt in Paris, began The Mysteries of London in 1844, inspired by a French serial,
+    The Mysteries of Paris. It was one of the founding works of the urban mystery, a kind of Gothic tale set in the streets
+    of the modern city. In penny parts it sold about forty thousand copies a week, and more than a million in all, and it
+    was translated into French, German, Italian and Spanish. Like most of Reynolds''s work, it came out first in weekly instalments,
+    each with a lurid engraving on the front.
+
+    '
+  images:
+  - {file: 'curid:43904424'}
+  - {file: 'curid:66133400'}
+- id: boys
+  chapter: XIII. Boys of England
+  date: 1860s–1880s
+  narration: 'The penny dreadfuls were aimed above all at young working class men and boys. Those who could not afford a penny
+    a week formed clubs to share the cost and passed the flimsy booklets from hand to hand. Others collected a run of parts
+    and rented them out to their friends. In 1866 a new kind of paper appeared, Boys of England, an eight page weekly of serials
+    and articles, and many imitators followed. In the 1860s and 1870s more than a million boys'' periodicals were sold every
+    week. The pictures on the front pages were what sold them. One publisher is said to have told his illustrators, more blood,
+    much more blood.
+
+    '
+  images:
+  - {file: 'curid:90688234'}
+  - {file: 'curid:106257600'}
+  - {file: 'curid:113090142'}
+- id: panic
+  chapter: XIV. A Moral Panic
+  date: 1870s–1890s
+  narration: 'Respectable Victorians were alarmed. Critics blamed the dreadfuls for turning boys into thieves. In 1893 the
+    first issue of a rival paper, The Halfpenny Marvel, declared that magistrates almost daily saw boys who had read the dreadfuls,
+    robbed their employers, bought revolvers and run away to play at highwaymen. The paper''s publisher, Alfred Harmsworth,
+    claimed he wanted to save boys from such reading. His papers cost half a penny. But it was not long before they printed
+    the same kind of stories. The writer A. A. Milne later said that Harmsworth killed the penny dreadful by the simple process
+    of producing the ha''penny dreadfuller. In reality the serials were over dramatic and sensational, but mostly harmless,
+    and they helped produce a more literate generation of young people.
+
+    '
+  images:
+  - {file: 'curid:151929762'}
+  - {file: 'curid:99770015'}
+- id: closing
+  narration: 'Edward Lloyd moved on to newspapers, and his Lloyd''s Weekly became the first newspaper to reach a circulation
+    of a million. Who exactly wrote him is still debated, but the barber outlived them all. Sweeney Todd went on to popular
+    songs, to silent films, to ballet, and in 1979 to a famous musical. Saint Dunstan''s church still stands on Fleet Street.
+    There never was a barber''s shop beside it with a chair that tipped backwards. But a penny serial, written in a hurry
+    for readers who could barely afford it, made millions of people believe there had been.
+
+    '
+  images:
+  - {file: 'curid:84659836'}
+  - {file: 'curid:67349187'}
+  - {file: 'curid:551647'}
+summary: 'On 21 November 1846 a penny weekly in London began The String of Pearls, introducing Sweeney Todd, the barber of
+  Fleet Street. The real story: the penny dreadfuls and their readers, crime broadsides, the publisher Edward Lloyd, the writers
+  James Malcolm Rymer and Thomas Peckett Prest, the original plot, the real Fleet Street, George Dibdin Pitt''s melodrama,
+  the claim that Todd was real and why scholars reject it, the older legend, Varney the Vampire, Dick Turpin and Spring-heeled
+  Jack, The Mysteries of London, boys'' papers, and the Victorian panic over cheap fiction. Told with prints and illustrations
+  of the time.'
+localizations:
+  es:
+    title: 'Sweeney Todd: la historia real del barbero diabólico y los penny dreadfuls'
+    subtitle: Cómo un folletín barato para lectores obreros creó una leyenda de Londres y por qué tantos creyeron que el barbero
+      de Fleet Street existió
+    summary: 'El 21 de noviembre de 1846 un semanario de un penique de Londres empezó The String of Pearls, donde apareció
+      Sweeney Todd. La historia real: los penny dreadfuls, el editor Edward Lloyd, los autores Rymer y Prest, el Fleet Street
+      real, el melodrama de 1847, la afirmación de que Todd existió y por qué los historiadores la rechazan, Varney el vampiro,
+      Dick Turpin, Spring-heeled Jack y el pánico victoriano por la ficción barata.'
+    chapters: ['Londres, 21 de noviembre de 1846', I. Un penique a la semana, II. Pliegos del patíbulo, III. Edward Lloyd,
+      IV. Pagados por línea, V. The String of Pearls, VI. Barberos y cirujanos, VII. Fleet Street, VIII. El demonio de Fleet
+        Street, 'IX. ¿Existió?', X. Más antiguo que Londres, 'XI. Vampiros, bandoleros y Spring-heeled Jack', XII. Los misterios
+        de Londres, XIII. Los chicos de Inglaterra, XIV. Un pánico moral]
+  pt:
+    title: 'Sweeney Todd: a história real do barbeiro demoníaco e dos penny dreadfuls'
+    subtitle: Como um folhetim barato para leitores operários criou uma lenda de Londres e por que tantos acreditaram que
+      o barbeiro de Fleet Street existiu
+    summary: 'Em 21 de novembro de 1846 um semanário de um penny de Londres começou The String of Pearls, onde surgiu Sweeney
+      Todd. A história real: os penny dreadfuls, o editor Edward Lloyd, os autores Rymer e Prest, a Fleet Street real, o melodrama
+      de 1847, a alegação de que Todd existiu e por que os historiadores a rejeitam, Varney o vampiro, Dick Turpin, Spring-heeled
+      Jack e o pânico vitoriano com a ficção barata.'
+    chapters: ['Londres, 21 de novembro de 1846', I. Um penny por semana, II. Folhetos do patíbulo, III. Edward Lloyd, IV.
+        Pagos por linha, V. The String of Pearls, VI. Barbeiros e cirurgiões, VII. Fleet Street, VIII. O demônio de Fleet
+        Street, 'IX. Ele existiu?', X. Mais antigo que Londres, 'XI. Vampiros, salteadores e Spring-heeled Jack', XII. Os
+        mistérios de Londres, XIII. Os rapazes da Inglaterra, XIV. Um pânico moral]
+  fr:
+    title: 'Sweeney Todd : la vraie histoire du barbier démoniaque et des penny dreadfuls'
+    subtitle: Comment un feuilleton bon marché pour lecteurs ouvriers créa une légende londonienne, et pourquoi tant de gens
+      crurent que le barbier de Fleet Street avait existé
+    summary: 'Le 21 novembre 1846, un hebdomadaire à un penny commença à Londres The String of Pearls, où apparut Sweeney
+      Todd. La vraie histoire : les penny dreadfuls, l''éditeur Edward Lloyd, les auteurs Rymer et Prest, le vrai Fleet Street,
+      le mélodrame de 1847, l''idée que Todd aurait existé et pourquoi les historiens la rejettent, Varney le vampire, Dick
+      Turpin, Spring-heeled Jack et la panique victorienne face à la fiction bon marché.'
+    chapters: ['Londres, 21 novembre 1846', I. Un penny par semaine, II. Les feuilles du gibet, III. Edward Lloyd, IV. Payés
+        à la ligne, V. The String of Pearls, VI. Barbiers et chirurgiens, VII. Fleet Street, VIII. Le démon de Fleet Street,
+      'IX. A-t-il existé ?', X. Plus ancien que Londres, 'XI. Vampires, bandits de grand chemin et Spring-heeled Jack', XII.
+        Les mystères de Londres, XIII. Les garçons d'Angleterre, XIV. Une panique morale]
+  de:
+    title: 'Sweeney Todd: Die wahre Geschichte des teuflischen Barbiers und der Penny Dreadfuls'
+    subtitle: Wie ein billiger Fortsetzungsroman für Arbeiterleser eine Londoner Legende schuf und warum so viele glaubten,
+      den Barbier der Fleet Street habe es wirklich gegeben
+    summary: 'Am 21. November 1846 begann in London ein Penny-Wochenblatt mit The String of Pearls, in dem Sweeney Todd erschien.
+      Die wahre Geschichte: die Penny Dreadfuls, der Verleger Edward Lloyd, die Autoren Rymer und Prest, die echte Fleet Street,
+      das Melodram von 1847, die Behauptung, Todd habe gelebt, und warum Historiker sie ablehnen, Varney der Vampir, Dick
+      Turpin, Spring-heeled Jack und die viktorianische Panik vor billiger Literatur.'
+    chapters: ['London, 21. November 1846', I. Ein Penny pro Woche, II. Flugblätter vom Galgen, III. Edward Lloyd, IV. Bezahlt
+        pro Zeile, V. The String of Pearls, VI. Barbiere und Chirurgen, VII. Fleet Street, VIII. Der Teufel der Fleet Street,
+      'IX. Hat es ihn gegeben?', X. Älter als London, 'XI. Vampire, Straßenräuber und Spring-heeled Jack', XII. Die Geheimnisse
+        von London, XIII. Englands Jungen, XIV. Eine moralische Panik]
