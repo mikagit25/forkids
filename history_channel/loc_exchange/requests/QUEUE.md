@@ -1573,3 +1573,7 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
   - El Paso Times 15.01.1888 p.1 — «COLD WEATHER / Reports from the Northwest show great loss of life from last Thursday's blizzard» (metapth504458);
   - El Paso Times 17.01.1888 p.1 — «The list of casualties from last week's blizzard gradually grows larger» (metapth502859);
   - **Fort Worth Weekly Gazette 27.01.1888 p.2 — заметка о Минни Фриман** («a teacher, Miss Minnie Freeman, who is still in her teens, was at a little school house…») (metapth86130) → глава teachers. Найти заметку на полосе по OCR: https://texashistory.unt.edu/ark:/67531/metapth86130/m1/2/ocr/
+- Chrome 23.12: для **tesla-war-of-currents (chair / kemmler / panic)** — Portal to Texas History (PD, кредит Portal), inbox/other:
+  - San Antonio Daily Light 6.08.1890 p.1 — колонка «KEMMLER'S ELECTROCUTION» (AP, Auburn, Aug 6) — только текст, иллюстраций нет; подзаголовки натуралистичны («A Ghastly Horror…») — брать только заголовок колонки или общий план полосы.
+  - Galveston Evening Tribune 6.08.1890 p.1 — колонка «NUMBER ONE. The First Victim of New York's New Plan… The Alternating Electrical Current» — то же правило.
+  - panic: Galveston Daily News 10.12.1889 p.4 и McKinney Gazette 19.12.1889 p.4 — заметка о гибели монтёра Клаузена на столбе («similar to that of Feeks, who was killed by an electric wire a few weeks ago») — только текст; не скачивал, id: metapth467893 (m1/4), metapth192228 (m1/4).
