@@ -29,7 +29,6 @@ scenes:
   images:
   - {file: 'curid:67539107'}
   - {file: 'curid:67313472'}
-  - {file: 'curid:68380691'}
 - id: train
   chapter: I. The Long Way Home
   date: April–May 1865
@@ -69,7 +68,6 @@ scenes:
   - {file: 'curid:67717524'}
   - {file: 'curid:65441018'}
   - {file: 'curid:75134948'}
-  - {file: 'curid:87258386'}
   - {file: 'curid:1485431'}
 - id: custodian
   chapter: III. The Custodian
@@ -82,8 +80,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:103310343'}
-  - {file: 'curid:92263806'}
   - {file: 'curid:66676606'}
 - id: gang
   chapter: IV. The Counterfeiters
@@ -96,9 +92,7 @@ scenes:
     thousand dollars.
 
     '
-  images:
-  - {file: 'curid:31784162'}
-  - {file: 'curid:9864262'}
+  images: []
 - id: night
   chapter: V. The Night of the Seventh
   date: 7 November 1876
@@ -112,7 +106,6 @@ scenes:
     '
   images:
   - {file: 'curid:3723962'}
-  - {file: 'curid:43909032'}
 - id: woodpile
   chapter: VI. Under the Woodpile
   date: 1876–1878
@@ -127,7 +120,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:87258386'}
   - {file: 'curid:66676606'}
 - id: guard
   chapter: VII. The Guard of Honor
@@ -194,7 +186,6 @@ scenes:
     '
   images:
   - {file: 'curid:67313472'}
-  - {file: 'curid:68380691'}
 - id: witness
   chapter: XI. The Last Witness
   date: 1901–1963
