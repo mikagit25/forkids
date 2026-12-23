@@ -61,10 +61,14 @@ scenes:
 
     '
   images:
-  - {file: 'curid:136562448'}
-  - {file: 'curid:136562507'}
-  - {file: 'curid:136680745'}
-  - {file: 'curid:136562891'}
+  - file: curid:136562448
+    crop: [0.17, 0.22, 0.83, 0.68]
+  - file: curid:136562507
+    crop: [0.2, 0.12, 0.8, 0.82]
+  - file: curid:136680745
+    crop: [0.06, 0.1, 0.94, 0.85]
+  - file: curid:136562891
+    crop: [0.12, 0.12, 0.88, 0.84]
   - {file: 'curid:24692186'}
 - id: gate
   chapter: III. The Gate
@@ -78,11 +82,15 @@ scenes:
 
     '
   images:
-  - {file: 'curid:137319436'}
-  - {file: 'curid:136680005'}
-  - {file: 'curid:137319408'}
+  - file: curid:137319436
+    crop: [0.03, 0.05, 0.5, 0.92]
+  - file: curid:136680005
+    crop: [0.05, 0.08, 0.95, 0.86]
+  - file: curid:137319408
+    crop: [0.03, 0.05, 0.5, 0.92]
   - {file: 'curid:24727587'}
-  - {file: 'curid:137319019'}
+  - file: curid:137319019
+    crop: [0.03, 0.05, 0.5, 0.92]
 - id: bridge
   chapter: IV. The Bridge and the Palaces
   date: 1896–1900
@@ -134,10 +142,12 @@ scenes:
     '
   images:
   - {file: 'curid:24761548'}
-  - {file: 'curid:137322542'}
+  - file: curid:137322542
+    crop: [0.03, 0.05, 0.5, 0.92]
   - {file: 'curid:24761571'}
   - {file: 'curid:14545478'}
-  - {file: 'curid:137326144'}
+  - file: curid:137326144
+    crop: [0.03, 0.05, 0.5, 0.92]
 - id: wonders
   chapter: VII. Wonders
   date: 1900
@@ -153,9 +163,11 @@ scenes:
   images:
   - {file: 'curid:20269224'}
   - {file: 'curid:24643683'}
-  - {file: 'curid:137320508'}
+  - file: curid:137320508
+    crop: [0.03, 0.05, 0.5, 0.92]
   - {file: 'curid:20930052'}
-  - {file: 'curid:137321153'}
+  - file: curid:137321153
+    crop: [0.03, 0.05, 0.5, 0.92]
   - {file: 'curid:20934699'}
   - {file: 'curid:138790051'}
   - {file: 'curid:20934741'}
@@ -194,7 +206,8 @@ scenes:
   - {file: 'curid:20931997'}
   - {file: 'curid:20933190'}
   - {file: 'curid:20931995'}
-  - {file: 'curid:140034465'}
+  - file: curid:140034465
+    crop: [0.17, 0.17, 0.83, 0.82]
 - id: dubois
   chapter: X. The Exhibit of American Negroes
   date: 1900
@@ -203,11 +216,18 @@ scenes:
     scholar W. E. B. Du Bois. Its aim was to show the progress of African Americans in the generation since slavery. It included
     a statuette of Frederick Douglass, four bound volumes of almost four hundred patents by Black inventors, photographs from
     universities such as Fisk, Howard and Tuskegee, and some five hundred photographs of African American men and women, their
-    homes, churches and businesses.
-
-    '
+    homes, churches and businesses. Du Bois added two studies of his own: The Georgia Negro, thirty two handmade graphs and
+    charts, and a set of about thirty statistical graphics drawn by his students at Atlanta University. Today the whole exhibit
+    is kept at the Library of Congress.'
   images:
+  - {file: 'curid:67042744'}
+  - {file: 'curid:52723277'}
   - {file: 'curid:20929993'}
+  - {file: 'curid:56351048'}
+  - {file: 'curid:32218592'}
+  - {file: 'curid:32216124'}
+  - {file: 'curid:32217016'}
+  - {file: 'curid:32216863'}
   - {file: 'curid:20943483'}
   - {file: 'curid:20929207'}
 - id: empire
@@ -226,7 +246,8 @@ scenes:
   - {file: 'curid:20932046'}
   - {file: 'curid:20932077'}
   - {file: 'curid:7792796'}
-  - {file: 'curid:137321640'}
+  - file: curid:137321640
+    crop: [0.03, 0.05, 0.5, 0.92]
   - {file: 'curid:20904659'}
   - {file: 'curid:20933976'}
   - {file: 'curid:20933690'}
@@ -243,10 +264,13 @@ scenes:
     '
   images:
   - {file: 'curid:24701917'}
-  - {file: 'curid:151722947'}
+  - file: curid:151722947
+    crop: [0.03, 0.05, 0.5, 0.92]
   - {file: 'curid:24755595'}
   - {file: 'curid:24701891'}
   - {file: 'curid:20933993'}
+  - {file: 'curid:133998346'}
+  - {file: 'curid:133360111'}
 - id: games
   chapter: XIII. The Games
   date: May–October 1900
@@ -259,6 +283,10 @@ scenes:
 
     '
   images:
+  - {file: 'curid:1768268'}
+  - {file: 'curid:145925725'}
+  - {file: 'curid:50115549'}
+  - {file: 'curid:6897724'}
   - {file: 'curid:20930072'}
   - {file: 'curid:20904639'}
   - {file: 'curid:20930088'}
@@ -278,8 +306,11 @@ scenes:
   images:
   - {file: 'curid:131609663'}
   - {file: 'curid:131609754'}
+  - {file: 'curid:130858777'}
+  - {file: 'curid:132362372'}
+  - {file: 'curid:130858890'}
+  - {file: 'curid:130858842'}
   - {file: 'curid:80448183'}
-  - {file: 'curid:12070452'}
 - id: after
   chapter: XV. What Remained
   date: 1900–today
@@ -305,8 +336,9 @@ scenes:
 
     '
   images:
-  - {file: 'curid:18094947'}
-  - {file: 'curid:303517'}
+  - {file: 'curid:130859532'}
+  - file: curid:137326998
+    crop: [0.03, 0.05, 0.5, 0.95]
   - {file: 'curid:24385552'}
 summary: 'On 14 April 1900 President Émile Loubet opened the Universal Exposition in Paris, which more than fifty million
   people visited in seven months. The real story: a temporary city of plaster palaces, the Porte Monumentale and La Parisienne,

@@ -1,0 +1,326 @@
+title: 'Mussolini and the Murder of Matteotti: The Speech That Ended Italian Democracy'
+intro_chapter: Rome, 30 May 1924
+subtitle: How a socialist deputy challenged a rigged election, was kidnapped eleven days later, and how his death opened the
+  way to Mussolini's dictatorship
+slug: mussolini-matteotti-1924
+language: en
+era: [1885, 1947]
+visual_context: Giacomo Matteotti 1924 Mussolini Rome Chamber of Deputies Montecitorio Fascism Blackshirts March on Rome 1922
+  Aventine Secession Lungotevere Fratta Polesine Italian newspapers 1924
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1924, mood: tense}
+thumbnail: {scene: cold-open, big: MATTEOTTI, small: '1924'}
+tags: [Giacomo Matteotti, Benito Mussolini, Matteotti murder, Matteotti crisis, Aventine Secession, Italian Fascism, Fascist
+    Italy, March on Rome, Acerbo Law, 1924 Italian election, Amerigo Dumini, Ceka, Unitary Socialist Party, Filippo Turati,
+  Giovanni Amendola, Victor Emmanuel III, 3 January 1925 speech, dictatorship, history of Italy, interwar Europe, political
+    murder, history documentary, Archive Tales]
+references: ['Wikipedia: Giacomo Matteotti; Murder of Giacomo Matteotti; Aventine Secession (20th century); 1924 Italian general
+    election; Acerbo Law; March on Rome; Amerigo Dumini; Benito Mussolini; Italian fascism']
+scenes:
+- id: cold-open
+  narration: 'On the thirtieth of May 1924, a man of thirty nine stood up in the Italian Chamber of Deputies in Rome and told
+    the government to its face that the election it had just won was invalid. He was shouted down, threatened and interrupted
+    again and again by the deputies of the governing party, and he went on. When he sat down, he turned to the colleague beside
+    him and said, I have made my speech. Now you prepare the funeral speech for me. Eleven days later, on an afternoon by
+    the river Tiber, he disappeared. His name was Giacomo Matteotti, and the crisis that followed his disappearance decided
+    whether Italy would remain a parliamentary democracy, or become Benito Mussolini''s dictatorship. This is that story.
+
+    '
+  images:
+  - {file: 'curid:75221503'}
+  - {file: 'curid:168732181'}
+  - {file: 'curid:110561217'}
+- id: boy
+  chapter: I. A Boy from the Polesine
+  date: 1885–1907
+  narration: 'Matteotti was born on the twenty second of May 1885 in Fratta Polesine, a small town of about three thousand
+    people near Rovigo, in the flat farm country of the Veneto. His family was wealthy. His father ran the family shops, bought
+    land and lent money at interest. Of seven children, only three sons grew up, and both of Giacomo''s brothers died young
+    of tuberculosis, in 1909 and 1910, leaving him the only surviving son. Like his older brother Matteo, he was drawn to
+    socialism very early, joining the youth group of the Italian Socialist Party at the age of thirteen. He studied law at
+    the University of Bologna and graduated in 1907 with top marks. His thesis on repeat offenders took him to the Netherlands,
+    Belgium, Austria, Germany, France and England, and he learned French, English and German along the way.
+
+    '
+  images:
+  - {file: 'curid:49612395'}
+  - {file: 'curid:33054258'}
+- id: mayor
+  chapter: II. The Forge of Democracy
+  date: 1908–1919
+  narration: 'He chose politics over the family business. In 1908, at twenty two, he was elected to the town council of Fratta
+    Polesine, and an old law that let a man stand wherever he paid taxes put him on the councils of several nearby towns as
+    well. In 1912 he became mayor of the village of Villamarzana. Local government, he once said, is the forge of democracy.
+    That same year, on holiday in the mountains, he met Velia Titta, a young poet and the sister of a famous baritone. They
+    married in 1916 and had three children. When the Great War came, Matteotti opposed Italy''s entry into it. The army called
+    him up in 1916, and because the authorities considered him a stubborn and dangerous agitator, he was sent far from home,
+    to a mountain post near Messina in Sicily, where he stayed until March 1919.
+
+    '
+  images:
+  - {file: 'curid:145111972'}
+  - {file: 'curid:77746201'}
+- id: deputy
+  chapter: III. The Storm
+  date: 1919–1921
+  narration: 'In the election of 1919 Matteotti was elected to the Chamber of Deputies for Ferrara, and in 1921 he was elected
+    again, for Padua. His party colleagues called him Tempesta, the Storm, for his combative, uncompromising character. Yet
+    most of his work was quiet and technical. He spoke in the Chamber more than a hundred times, mostly on budgets, taxes
+    and public administration, and a colleague remembered him spending hours in the library of the Chamber, going through
+    books, reports and statistics, to find the figures he needed. He believed in reform through parliament and local government,
+    not in revolution by force, and he grew openly critical of the Bolshevik model. That made him enemies on the far left
+    as well as on the right.
+
+    '
+  images:
+  - {file: 'curid:49612507'}
+  - {file: 'curid:102889803'}
+- id: squads
+  chapter: IV. The Blackshirts
+  date: 1919–1922
+  narration: 'In March 1919, a former socialist journalist, Benito Mussolini, founded a new movement, the Fasces of Combat.
+    After the war Italy went through two years of strikes, land occupations and factory occupations, and many landowners and
+    businessmen, frightened by the left, turned to Mussolini''s armed squads, many of them war veterans, against socialist
+    organisations. In 1921 Matteotti published a socialist inquiry into the deeds of the Fascists in Italy, listing their
+    attacks one by one. He was himself attacked during that year''s election campaign. In October 1922, thousands of Blackshirts
+    converged on Rome. The prime minister asked the king to declare a state of siege, but King Victor Emmanuel the third refused
+    to sign it, and on the thirtieth of October he appointed Mussolini prime minister.
+
+    '
+  images:
+  - {file: 'curid:76218484'}
+  - {file: 'curid:76114575'}
+  - {file: 'curid:4491221'}
+  - {file: 'curid:15871438'}
+  - {file: 'curid:63677333'}
+  - {file: 'curid:146407718'}
+  - {file: 'curid:11825577'}
+  - {file: 'curid:46606457'}
+- id: warning
+  chapter: V. A Warning in Print
+  date: 1922–1924
+  narration: 'That same month, the Socialist Party expelled its reformist wing, and the reformists founded the Unitary Socialist
+    Party, with Matteotti as its secretary. He became the most persistent opponent of the new government in the Chamber. In
+    1923, Mussolini''s own newspaper, Il Popolo d''Italia, printed a warning: if Matteotti one day found himself with his
+    head broken, really broken, he would have no right to complain. Matteotti kept collecting evidence. Early in 1924 he published
+    a book, A Year of Fascist Domination, cataloguing the violence of the first year of Fascist rule, and that April he travelled
+    in secret to London, where it appeared in English as The Fascisti Exposed. He was already preparing a new, updated edition.
+
+    '
+  images:
+  - {file: 'curid:145047196'}
+  - {file: 'curid:146407391'}
+  - {file: 'curid:47198939'}
+- id: election
+  chapter: VI. Two Thirds for a Quarter
+  date: 1923–1924
+  narration: 'When he became prime minister, Mussolini had only thirty five Fascist deputies. In November 1923, parliament
+    passed a new electoral law, named after the deputy Giacomo Acerbo: whichever list won the most votes, provided it had
+    at least a quarter of them, would receive two thirds of the seats. The election was held on the sixth of April 1924. Mussolini''s
+    National List, Fascists together with some liberals, won about sixty five percent of the vote, amid intimidation and violence
+    by the squads, and every one of its three hundred and fifty six candidates was elected. Matteotti was attacked again during
+    the campaign, in Sicily. His party won about six percent. It would be Italy''s last multi party election until 1946.
+
+    '
+  images:
+  - {file: 'curid:139196750'}
+  - {file: 'curid:146347120'}
+  - {file: 'curid:146347049'}
+  - {file: 'curid:146347007'}
+  - {file: 'curid:146347074'}
+  - {file: 'curid:146407746'}
+- id: speech
+  chapter: VII. The Speech of 30 May
+  date: 30 May 1924
+  narration: 'When the new Chamber met to confirm the results, Matteotti rose to contest them. We challenge here and now,
+    he said, the validity of the elections of the majority. No Italian voter, he argued, had been free to decide by his own
+    will. There is an armed militia, composed of citizens of a single party, which has the declared task of supporting a specific
+    government by force, even if it lacks consent. Fascist deputies shouted and threatened him again and again. He addressed
+    them directly: you declare every day that you want to restore the authority of the state and of the law. Do it, if you
+    still have time. His proposal to send the elections back for review was rejected, by two hundred and eighty five votes
+    to fifty seven. Two days later, an unsigned article on the front page of Il Popolo d''Italia, written by Mussolini himself,
+    called the speech monstrously provocative and said it deserved something more tangible than the insults shouted at him.
+
+    '
+  images:
+  - {file: 'curid:146407631'}
+  - {file: 'curid:130189978'}
+- id: ceka
+  chapter: VIII. The Ceka
+  date: '1924'
+  narration: 'In Rome there was already a small group of Fascist militants who carried out secret attacks on opponents and
+    on Fascist dissidents. It was not an official police force, but it became known as the Ceka, after the Soviet secret police.
+    It had been organised by Cesare Rossi, the head of Mussolini''s press office, and its core included Amerigo Dumini, born
+    in Saint Louis in the United States, a decorated war veteran who took pride in being called the Duce''s hitman, and Albino
+    Volpi. On the first of June 1924, the police chief Emilio De Bono ordered one of the group''s men released from prison.
+    On the fifth of June, Matteotti told a parliamentary committee that the budget presented by the government hid a large
+    deficit behind an apparent balance. He was preparing another speech on the budget.
+
+    '
+  images:
+  - {file: 'curid:146407716'}
+  - {file: 'curid:125062644'}
+- id: kidnap
+  chapter: IX. The Black Lancia
+  date: 10–12 June 1924
+  narration: 'On the afternoon of the tenth of June 1924, at about four o''clock, Matteotti left his home in Rome and walked
+    along the Lungotevere Arnaldo da Brescia, the riverside avenue, on his way to the Chamber. A black Lancia was waiting.
+    Five men, Dumini, Volpi, Giuseppe Viola, Amleto Poveromo and Augusto Malacria, forced him into the car as he fought back.
+    He was killed inside it. The next morning his wife Velia, alarmed that he had not come home, told his party colleagues,
+    and that evening they reported his disappearance to the police. Within two days the car was identified. It was traced
+    to Filippo Filippelli, the editor of a Fascist newspaper in Rome, who had handed it over to Dumini. On the twelfth of
+    June, Dumini was arrested at Termini station as he was about to leave the city.
+
+    '
+  images:
+  - {file: 'curid:146357541'}
+  - {file: 'curid:146357554'}
+  - {file: 'curid:86290025'}
+- id: aventine
+  chapter: X. The Aventine
+  date: June–November 1924
+  narration: 'The news shook Italy. Some liberals who had supported Mussolini turned against him, and abroad, the French government
+    and parliament held him responsible. Within a fortnight the investigating judge, Mauro Del Giudice, had ordered the arrest
+    of members of Mussolini''s inner circle. On the twenty seventh of June, workers across Italy stopped work for about ten
+    minutes in Matteotti''s memory, and most of the opposition deputies, led by Giovanni Amendola and Filippo Turati, walked
+    out of the Chamber, refusing to return until legality was restored. They called it the Aventine Secession, after the plebeians
+    of ancient Rome who withdrew to the Aventine Hill. They hoped the king would dismiss Mussolini. But the government still
+    had its large majority, the Senate gave it a vote of confidence, and the king did not act.
+
+    '
+  images:
+  - {file: 'curid:49612658'}
+  - {file: 'curid:20643467'}
+  - {file: 'curid:152477801'}
+  - {file: 'curid:92776559'}
+- id: quartarella
+  chapter: XI. The Quartarella
+  date: August 1924
+  narration: 'For more than two months there was no trace of Matteotti. Then, on the sixteenth of August 1924, the dog of
+    a carabinieri sergeant on leave found his body hidden in a wood called the Quartarella, near Riano, about twenty three
+    kilometres north of Rome. He was taken home to Fratta Polesine and buried there on the twenty first of August, in the
+    family chapel in front of the cemetery entrance. Written statements by two men caught up in the case, Filippelli and Rossi
+    himself, accused Mussolini of responsibility. That autumn a former prime minister, Ivanoe Bonomi, put Rossi''s statement
+    before the king, hoping it would make him act. Once again, the king did not act.
+
+    '
+  images:
+  - {file: 'curid:86289991'}
+  - {file: 'curid:168720064'}
+  - {file: 'curid:145095032'}
+  - {file: 'curid:145095311'}
+- id: january
+  chapter: XII. Out with the Noose
+  date: 3 January 1925
+  narration: 'By the end of 1924, the hardliners of his own party were pressing Mussolini to crush the opposition. On the
+    third of January 1925 he spoke to the Chamber. If Fascism has been a criminal association, he said, I am the head of that
+    criminal association. I declare, I alone assume the political, moral and historical responsibility for everything that
+    has happened. If phrases, more or less distorted, are enough to hang a man, out with the noose. Over the next two years
+    his government passed the so called most Fascist laws, which made Italy a one party state. In November 1926 the deputies
+    of the Aventine were stripped of their seats. Amendola died after being beaten by squads, Antonio Gramsci died after years
+    in prison, and others, like Luigi Sturzo, went into exile.
+
+    '
+  images:
+  - {file: 'curid:98550788'}
+  - {file: 'curid:101825223'}
+  - {file: 'curid:146407635'}
+- id: trials
+  chapter: XIII. Two Trials
+  date: 1926–1947
+  narration: 'The men from the car were tried in March 1926, not in Rome but in the small city of Chieti, for reasons of public
+    security. One of the defence lawyers was Roberto Farinacci, a former secretary of the Fascist Party. The court found Dumini,
+    Volpi and Poveromo guilty of unintentional homicide, killing without intent to kill, and sentenced them to just under
+    six years. An amnesty freed them within days. The historian Gaetano Salvemini had obtained copies of more than four thousand
+    pages of the original investigation, and in January 1927 he deposited them at the London School of Economics. After the
+    fall of Fascism, the 1926 verdict was declared null, and in 1947 a court in Rome convicted Dumini, Poveromo and Viola
+    of premeditated kidnapping and murder and sentenced them to life imprisonment, later reduced to thirty years. Mussolini
+    was dead, and could not be tried.
+
+    '
+  images:
+  - {file: 'curid:159582273'}
+  - {file: 'curid:20724857'}
+- id: debate
+  chapter: XIV. Who Gave the Order?
+  date: 1924–today
+  narration: 'Whether Mussolini personally ordered the murder is still debated. Witnesses later said he had spoken angrily
+    of Matteotti after the speech, and in 1944 Cesare Rossi said Mussolini had told him that this man should no longer be
+    allowed to walk free. The biographer Renzo De Felice placed the main responsibility on Giovanni Marinelli, a senior party
+    official. Denis Mack Smith argued that Marinelli would never have acted without Mussolini. Mauro Canali, using court records
+    and archives, concluded that the murder was carefully planned and that Mussolini was responsible from the start. Some
+    have suggested that Matteotti was silenced because he was about to expose bribes connected with an oil concession granted
+    to the American Sinclair company, but neither trial found evidence for that. The 1947 court wrote that the political motive
+    was so evident that any other must be regarded as unfounded.
+
+    '
+  images:
+  - file: curid:67541885
+    crop: [0.08, 0.45, 0.92, 0.95]
+  - {file: 'curid:150593096'}
+- id: closing
+  narration: 'In Fascist Italy, Blackshirts guarded the place where Matteotti had been taken, to prevent any commemoration.
+    Abroad, his name was not forgotten. In 1926 the Labour and Socialist International set up a Matteotti fund to help workers''
+    movements under dictatorships, and in 1927 the city of Vienna named a new housing estate the Matteotti-Hof. After the
+    war, streets and squares all over Italy took his name, and a monument now stands on the riverside avenue where the black
+    Lancia waited. A deputy who had read out figures in a parliament had been killed for it, and his death showed Italy, and
+    the world, what Mussolini''s government was.
+
+    '
+  images:
+  - {file: 'curid:144990888'}
+  - {file: 'curid:169340330'}
+  - {file: 'curid:121770717'}
+summary: 'On 30 May 1924 the socialist deputy Giacomo Matteotti told the Italian Chamber of Deputies that the election Mussolini
+  had just won was invalid. Eleven days later he was kidnapped in Rome and killed. The real story: his life in the Polesine,
+  the Blackshirts and the March on Rome, the Acerbo Law and the 1924 election, the speech of 30 May, the Fascist Ceka, the
+  black Lancia, the Aventine Secession, the king who did not act, Mussolini''s speech of 3 January 1925, the trials of 1926
+  and 1947, and the debate over who gave the order. Told with photographs and newspapers of the time.'
+localizations:
+  es:
+    title: 'Mussolini y el asesinato de Matteotti: el discurso que acabó con la democracia italiana'
+    subtitle: Cómo un diputado socialista denunció unas elecciones amañadas, fue secuestrado once días después y cómo su muerte
+      abrió el camino a la dictadura
+    summary: 'El 30 de mayo de 1924 el diputado socialista Giacomo Matteotti declaró inválidas las elecciones ganadas por
+      Mussolini. Once días después fue secuestrado en Roma y asesinado. La historia real: los camisas negras, la ley Acerbo,
+      el discurso del 30 de mayo, la Ceka fascista, la secesión del Aventino, el discurso del 3 de enero de 1925, los juicios
+      de 1926 y 1947 y el debate sobre quién dio la orden.'
+    chapters: ['Roma, 30 de mayo de 1924', I. Un chico del Polesine, II. La forja de la democracia, III. La Tormenta, IV.
+        Los camisas negras, V. Una advertencia impresa, VI. Dos tercios por un cuarto, VII. El discurso del 30 de mayo, VIII.
+        La Ceka, IX. El Lancia negro, X. El Aventino, XI. La Quartarella, XII. Fuera la soga, XIII. Dos juicios, 'XIV. ¿Quién
+        dio la orden?']
+  pt:
+    title: 'Mussolini e o assassinato de Matteotti: o discurso que acabou com a democracia italiana'
+    subtitle: Como um deputado socialista denunciou uma eleição fraudada, foi sequestrado onze dias depois e como sua morte
+      abriu caminho para a ditadura
+    summary: 'Em 30 de maio de 1924 o deputado socialista Giacomo Matteotti declarou inválida a eleição vencida por Mussolini.
+      Onze dias depois foi sequestrado em Roma e morto. A história real: os camisas-negras, a lei Acerbo, o discurso de 30
+      de maio, a Ceka fascista, a secessão do Aventino, o discurso de 3 de janeiro de 1925, os julgamentos de 1926 e 1947
+      e o debate sobre quem deu a ordem.'
+    chapters: ['Roma, 30 de maio de 1924', I. Um rapaz do Polesine, II. A forja da democracia, III. A Tempestade, IV. Os camisas-negras,
+      V. Um aviso impresso, VI. Dois terços por um quarto, VII. O discurso de 30 de maio, VIII. A Ceka, IX. O Lancia preto,
+      X. O Aventino, XI. A Quartarella, XII. Fora a forca, XIII. Dois julgamentos, 'XIV. Quem deu a ordem?']
+  fr:
+    title: 'Mussolini et l''assassinat de Matteotti : le discours qui mit fin à la démocratie italienne'
+    subtitle: Comment un député socialiste dénonça une élection truquée, fut enlevé onze jours plus tard, et comment sa mort
+      ouvrit la voie à la dictature
+    summary: 'Le 30 mai 1924, le député socialiste Giacomo Matteotti déclara invalide l''élection remportée par Mussolini.
+      Onze jours plus tard, il fut enlevé à Rome et tué. La véritable histoire : les Chemises noires, la loi Acerbo, le discours
+      du 30 mai, la Tchéka fasciste, la sécession de l''Aventin, le discours du 3 janvier 1925, les procès de 1926 et 1947
+      et le débat sur l''auteur de l''ordre.'
+    chapters: ['Rome, 30 mai 1924', I. Un garçon du Polesine, II. La forge de la démocratie, III. La Tempête, IV. Les Chemises
+        noires, V. Un avertissement imprimé, VI. Deux tiers pour un quart, VII. Le discours du 30 mai, VIII. La Tchéka, IX.
+        La Lancia noire, X. L'Aventin, XI. La Quartarella, XII. La corde !, XIII. Deux procès, 'XIV. Qui a donné l''ordre
+        ?']
+  de:
+    title: 'Mussolini und der Mord an Matteotti: Die Rede, die Italiens Demokratie beendete'
+    subtitle: Wie ein sozialistischer Abgeordneter eine manipulierte Wahl anprangerte, elf Tage später entführt wurde und
+      wie sein Tod den Weg zur Diktatur öffnete
+    summary: 'Am 30. Mai 1924 erklärte der sozialistische Abgeordnete Giacomo Matteotti die von Mussolini gewonnene Wahl für
+      ungültig. Elf Tage später wurde er in Rom entführt und getötet. Die wahre Geschichte: die Schwarzhemden, das Acerbo-Gesetz,
+      die Rede vom 30. Mai, die faschistische Tscheka, die Aventin-Sezession, Mussolinis Rede vom 3. Januar 1925, die Prozesse
+      von 1926 und 1947 und die Debatte darüber, wer den Befehl gab.'
+    chapters: ['Rom, 30. Mai 1924', I. Ein Junge aus dem Polesine, II. Die Schmiede der Demokratie, III. Der Sturm, IV. Die
+        Schwarzhemden, V. Eine gedruckte Warnung, VI. Zwei Drittel für ein Viertel, VII. Die Rede vom 30. Mai, VIII. Die Tscheka,
+      IX. Der schwarze Lancia, X. Der Aventin, XI. Die Quartarella, XII. Her mit dem Strick, XIII. Zwei Prozesse, 'XIV. Wer
+        gab den Befehl?']

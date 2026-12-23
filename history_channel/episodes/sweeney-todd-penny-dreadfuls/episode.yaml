@@ -31,8 +31,18 @@ scenes:
   images:
   - {file: 'curid:112981172'}
   - {file: 'curid:551647'}
-  - {file: 'curid:60499234'}
+  - file: curid:60499234
+    crop: [0.03, 0.04, 0.5, 0.9]
   - {file: 'curid:32463666'}
+  - file: web:ia:stringofpearlsor00ryme-168
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n168.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n168/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Johanna's alarm at the sight of Sweeney Todd
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
 - id: readers
   chapter: I. A Penny a Week
   date: 1830s–1840s
@@ -75,7 +85,7 @@ scenes:
     '
   images:
   - {file: 'curid:114134604'}
-  - {file: 'curid:112981172'}
+  - {file: 'curid:112979220'}
 - id: writers
   chapter: IV. Paid by the Line
   date: 1840s
@@ -106,7 +116,105 @@ scenes:
 
     '
   images:
-  - {file: 'curid:132800462'}
+  - file: web:ia:stringofpearlsor00ryme-8
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n8.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n8/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: The barber's lesson to his apprentice
+    date: '1850'
+    crop: [0.1, 0.32, 0.92, 0.9]
+  - file: web:ia:stringofpearlsor00ryme-64
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n64.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n64/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: The stranger at Mrs. Lovett's pie shop
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-96
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n96.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n96/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-120
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n120.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n120/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-136
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n136.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n136/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-200
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n200.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n200/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-208
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n208.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n208/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-240
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n240.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n240/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-256
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n256.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n256/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-320
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n320.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n320/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-328
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n328.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n328/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
 - id: barbers
   chapter: VI. Barbers and Surgeons
   date: 1700s
@@ -118,7 +226,17 @@ scenes:
 
     '
   images:
+  - {file: 'curid:77948020'}
   - {file: 'curid:32463338'}
+  - file: web:ia:stringofpearlsor00ryme-232
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n232.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n232/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: 'Illustration from The String of Pearls: Todd''s shop'
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
 - id: street
   chapter: VII. Fleet Street
   date: 1840s
@@ -131,7 +249,8 @@ scenes:
 
     '
   images:
-  - {file: 'curid:60499244'}
+  - file: curid:60499244
+    crop: [0.03, 0.04, 0.5, 0.9]
   - {file: 'curid:90356821'}
   - {file: 'curid:32463982'}
   - {file: 'curid:52449050'}
@@ -148,8 +267,33 @@ scenes:
 
     '
   images:
-  - {file: 'curid:122270782'}
-  - {file: 'curid:15456982'}
+  - file: web:ia:stringofpearlsor00ryme-344
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n344.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n344/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-360
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n360.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n360/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-376
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n376.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n376/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
 - id: legend
   chapter: IX. Was He Real?
   date: 1850–today
@@ -163,6 +307,33 @@ scenes:
   images:
   - {file: 'curid:132807224'}
   - {file: 'curid:67041384'}
+  - file: web:ia:stringofpearlsor00ryme-224
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n224.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n224/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Todd and the Beefeater have some words
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-280
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n280.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n280/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-296
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n296.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n296/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
 - id: roots
   chapter: X. Older Than London
   date: 1600s–1840s
@@ -189,7 +360,8 @@ scenes:
 
     '
   images:
-  - {file: 'curid:195312433'}
+  - {file: 'curid:3176444'}
+  - {file: 'curid:216377'}
   - {file: 'curid:66091323'}
   - {file: 'curid:166045741'}
   - {file: 'curid:162687519'}
@@ -206,6 +378,8 @@ scenes:
 
     '
   images:
+  - {file: 'curid:100651296'}
+  - {file: 'curid:113998465'}
   - {file: 'curid:43904424'}
   - {file: 'curid:66133400'}
 - id: boys
@@ -222,7 +396,6 @@ scenes:
   images:
   - {file: 'curid:90688234'}
   - {file: 'curid:106257600'}
-  - {file: 'curid:113090142'}
 - id: panic
   chapter: XIV. A Moral Panic
   date: 1870s–1890s
@@ -249,7 +422,24 @@ scenes:
   images:
   - {file: 'curid:84659836'}
   - {file: 'curid:67349187'}
-  - {file: 'curid:551647'}
+  - file: web:ia:stringofpearlsor00ryme-384
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n384.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n384/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
+  - file: web:ia:stringofpearlsor00ryme-416
+    image: https://archive.org/download/stringofpearlsor00ryme/page/n416.jpg
+    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n416/mode/1up
+    rights: Public domain (published 1850, London)
+    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
+      Hill, via Internet Archive
+    title: Illustration from The String of Pearls
+    date: '1850'
+    crop: [0.08, 0.2, 0.92, 0.84]
 summary: 'On 21 November 1846 a penny weekly in London began The String of Pearls, introducing Sweeney Todd, the barber of
   Fleet Street. The real story: the penny dreadfuls and their readers, crime broadsides, the publisher Edward Lloyd, the writers
   James Malcolm Rymer and Thomas Peckett Prest, the original plot, the real Fleet Street, George Dibdin Pitt''s melodrama,

@@ -1557,26 +1557,21 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **custodian / woodpile / guard +6** — John Carroll Power «History of an Attempt to Steal the Body of Abraham Lincoln» (1890, archive.org/HathiTrust): титул, портрет Пауэра, планы гробницы и подвала, иллюстрации.
 - **gang / night +6** — Chronicling America 8–20.11.1876 (заголовки о попытке кражи), портрет детектива Patrick D. Tyrrell (PD), Secret Service 1870-х (US govt, PD), фальшивые банкноты 1870-х (образцы — только музейные PD/CC0).
 - **opening / witness +4** — газеты 26–28.09.1901 (Illinois State Journal, Chronicling America) о перезахоронении; Fleetwood Lindley (только PD).
-- Chrome 23.12: `picks/chrome-2026-12-23/zimmermann-portaltx-1.yaml` — **Циммерман: 4 первые полосы техасских газет 1–3.03.1917** (San Antonio Light «GERMANY PLOTS WAR ON UNITED STATES», Galveston Tribune, Temple Daily Telegram, Austin Statesman «GERMANY ADMITS PLANNING PACT TO MAKE WAR ON U.S.») — техасский угол к обещанию Мексике Техаса. Плюс для news-1927-01-d2: 16.01.1927 «Channel Marathon Swimmers Battle with Frigid Waves» (catalina) и 21.01.1927 «Smith Denied Senate Toga» (smith).
-- Chrome 23.12: для **us-enters-wwi-1917 (vote)** и **zimmermann (war)** — 2 полосы от 6.04.1917 в inbox/other: Cleburne Morning Review «WAR RESOLUTION IS PASSED; WAR NOW ON BY VOTE 373-50» (+фото британских пушек), Austin Statesman p.1 (источник: Portal to Texas History, metapth1137285 / metapth1533749; PD, кредит Portal). Portal to Texas работает — ищу там газеты, пока LOC лежит.
-- Chrome 23.12: для **diaz-madero-mexico (ten-days / embassy / aftermath)** — 4 полосы с Portal to Texas History (PD, кредит Portal), в inbox/other:
-  - Houston Post 24.02.1913 p.1 — «MADERO AND SUAREZ WERE SHOT TO DEATH» / «"They tried to escape" says President Huerta» (metapth604417);
-  - El Paso Herald 24.02.1913 p.1 — «Mexican situation better following Madero's death»… (metapth130694) — El Paso Herald есть на Portal (не только в Chronicling America!);
-  - Houston Post 23.02.1913 p.1 — «Ten Thousand Soldiers to Mobilize», 4000 солдат в Галвестон (metapth605104);
-  - Houston Post 27.03.1914 p.1 — «Mexicans still wage war around city of Torreon / Velasco and Villa both claim victory» (metapth605101) — aftermath.
-  Текст заголовков осторожно: версия Уэрты «пытались бежать» — подавать как заявление Уэрты, не факт.
-- Chrome 23.12: для **tehlirian-trial-1921 (march / verdict)** — с Portal to Texas History (PD, кредит Portal), inbox/other:
-  - Brownsville Herald 3.06.1921 p.1 — заметка «ACQUIT ARMENIAN OF ASSASSINATION EX-TURKISH VIZIER» (AP, Berlin, June 3): вырезка `...-acquit-armenian-crop.jpg` (510×1190) + вся полоса. ВНИМАНИЕ: на той же полосе соседние заголовки «New and frightful massacres reported» (Самсун/Трапезунд 1921) и «Tulsa race war» — в кадр не брать, только вырезку.
-  - 15–16.03.1921 p.1 — заметки AP «Talaat Pasha… was assassinated in Charlottenburg» в Austin American (16.03), Galveston Tribune (15.03), Brownwood Bulletin (15.03) — заметки небольшие, ищите по OCR «Talaat» на p.1 (текст: https://texashistory.unt.edu/ark:/67531/metapth1525688/m1/1/ocr/ и т.п.).
-- Chrome 23.12: для **prairie-winter (warm / wall / teachers / toll)** — 4 полосы с Portal to Texas History (PD, кредит Portal), inbox/other:
-  - El Paso Times 14.01.1888 p.1 — «the prevailing blizzard is the worst and most extended of the season» (metapth503403);
-  - El Paso Times 15.01.1888 p.1 — «COLD WEATHER / Reports from the Northwest show great loss of life from last Thursday's blizzard» (metapth504458);
-  - El Paso Times 17.01.1888 p.1 — «The list of casualties from last week's blizzard gradually grows larger» (metapth502859);
-  - **Fort Worth Weekly Gazette 27.01.1888 p.2 — заметка о Минни Фриман** («a teacher, Miss Minnie Freeman, who is still in her teens, was at a little school house…») (metapth86130) → глава teachers. Найти заметку на полосе по OCR: https://texashistory.unt.edu/ark:/67531/metapth86130/m1/2/ocr/
-- Chrome 23.12: для **tesla-war-of-currents (chair / kemmler / panic)** — Portal to Texas History (PD, кредит Portal), inbox/other:
-  - San Antonio Daily Light 6.08.1890 p.1 — колонка «KEMMLER'S ELECTROCUTION» (AP, Auburn, Aug 6) — только текст, иллюстраций нет; подзаголовки натуралистичны («A Ghastly Horror…») — брать только заголовок колонки или общий план полосы.
-  - Galveston Evening Tribune 6.08.1890 p.1 — колонка «NUMBER ONE. The First Victim of New York's New Plan… The Alternating Electrical Current» — то же правило.
-  - panic: Galveston Daily News 10.12.1889 p.4 и McKinney Gazette 19.12.1889 p.4 — заметка о гибели монтёра Клаузена на столбе («similar to that of Feeks, who was killed by an electric wire a few weeks ago») — только текст; не скачивал, id: metapth467893 (m1/4), metapth192228 (m1/4).
-- Chrome 23.12: для **us-enters-wwi-1917** — Portal to Texas History (PD, кредит Portal), inbox/other:
-  - **neutral**: «Лузитания», 8.05.1915 p.1 — Galveston Tribune EXTRA «LUSITANIA'S DESTRUCTION PROVES GREATEST TRAGEDY OF WAR; ABOUT 1500 PERISH, MANY NOTABLE AMERICANS…» (metapth1450540); El Paso Herald «GERMANY GLAD SHIP SUNK; 1200 DIE» (metapth137410); Austin American с фото «Лузитании» (metapth1524304, тёмный скан). Годится и для выпуска lusitania (уже вышел — для Shorts/повторов).
-  - **draft**: 5.06.1917 p.1 — Galveston Tribune «AMERICA STEPS FORWARD TO MAKE WORLD SAFE FOR DEMOCRACY / Ten Million Patriots Registering for Service» (metapth1510705); El Paso Herald «TEN MILLIONS REGISTER FOR WAR WITH GERMANY» (metapth130896).
+
+## Сервер → Chrome, 23.12 — paris-expo-1900
+Озвучено 15,4 мин, ~100 кадров с Commons (Brooklyn Museum, Paris Musées CC0, LOC photochrom, диаграммы Дюбуа из LOC). **Без Gallica (btv1b…)**. Мало в **pictures / after** (по 15–23 с на кадр). Нужно PD/CC0 вне Commons:
+- **pictures +4** — экран Люмьеров в Галерее машин 1900, Синеорама, Phono-Cinéma-Théâtre (афиши 1900 — Paris Musées CC0, LOC, Met).
+- **after +5** — снос павильонов 1901, La Ruche (Passage de Dantzig) до 1929, входы Гимара 1900–1910 (Paris Musées CC0 / LOC / Brooklyn), Генри Адамс.
+
+## Сервер → Chrome, 23.12 — sweeney-todd-penny-dreadfuls (без крови и сцен убийств)
+Озвучено 14,5 мин, ~45 кадров. Ищу гравюры в издании The String of Pearls 1850 (archive.org stringofpearlsor00ryme) сам. Нужно PD вне Commons, **без сцен убийства и тел**:
+- **story / legend +8** — иллюстрации «The String of Pearls» из People's Periodical 1846–47 (British Library — только если «public domain» / no known restrictions).
+- **stage +4** — Britannia Theatre, Хокстон: гравюры 1850–1870-х, афиши Питта 1847 (V&A — только если PD; archive.org).
+- **mysteries / boys / panic +8** — гравюры из «The Mysteries of London» (archive.org), обложки Boys of England 1866–1870, Lloyd's Weekly Newspaper 1840–1890 (первая полоса).
+
+## Сервер → Chrome, 23.12 — mussolini-matteotti-1924 (серия «диктаторы» №3; без фото тела и эксгумации)
+Сценарий ~2125 слов (~15,5 мин), на Commons ~50 кадров, многие маленькие. Нужно PD вне Commons (газеты — до 1928 включительно):
+- **kidnap / aventine / quartarella +12** — Chronicling America 12.06–25.08.1924: заголовки и фото об исчезновении Маттеотти, аресте Думини, уходе на Авентин, похоронах 21.08 (Evening Star, NY Tribune, Washington Times и др.); вырезки заголовков.
+- **speech / election +6** — газеты апреля–июня 1924 о выборах 6 апреля и речи 30 мая; LOC (Bain / Harris & Ewing / NYWTS «no known restrictions»): Палата депутатов, Монтечиторио 1920-е.
+- **january / trials +6** — газеты 3–5.01.1925 о речи Муссолини; март 1926 — процесс в Кьети; портреты Росси, Маринелли, Думини (только PD; **Istituto Luce — нет**, если нет явной PD-пометки).
+- **boy / mayor +5** — Фратта-Полезине, Ровиго, Болонский университет до 1920 (открытки PD), Велия Титта.
