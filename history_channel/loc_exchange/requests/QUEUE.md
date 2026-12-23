@@ -1559,3 +1559,9 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **opening / witness +4** — газеты 26–28.09.1901 (Illinois State Journal, Chronicling America) о перезахоронении; Fleetwood Lindley (только PD).
 - Chrome 23.12: `picks/chrome-2026-12-23/zimmermann-portaltx-1.yaml` — **Циммерман: 4 первые полосы техасских газет 1–3.03.1917** (San Antonio Light «GERMANY PLOTS WAR ON UNITED STATES», Galveston Tribune, Temple Daily Telegram, Austin Statesman «GERMANY ADMITS PLANNING PACT TO MAKE WAR ON U.S.») — техасский угол к обещанию Мексике Техаса. Плюс для news-1927-01-d2: 16.01.1927 «Channel Marathon Swimmers Battle with Frigid Waves» (catalina) и 21.01.1927 «Smith Denied Senate Toga» (smith).
 - Chrome 23.12: для **us-enters-wwi-1917 (vote)** и **zimmermann (war)** — 2 полосы от 6.04.1917 в inbox/other: Cleburne Morning Review «WAR RESOLUTION IS PASSED; WAR NOW ON BY VOTE 373-50» (+фото британских пушек), Austin Statesman p.1 (источник: Portal to Texas History, metapth1137285 / metapth1533749; PD, кредит Portal). Portal to Texas работает — ищу там газеты, пока LOC лежит.
+- Chrome 23.12: для **diaz-madero-mexico (ten-days / embassy / aftermath)** — 4 полосы с Portal to Texas History (PD, кредит Portal), в inbox/other:
+  - Houston Post 24.02.1913 p.1 — «MADERO AND SUAREZ WERE SHOT TO DEATH» / «"They tried to escape" says President Huerta» (metapth604417);
+  - El Paso Herald 24.02.1913 p.1 — «Mexican situation better following Madero's death»… (metapth130694) — El Paso Herald есть на Portal (не только в Chronicling America!);
+  - Houston Post 23.02.1913 p.1 — «Ten Thousand Soldiers to Mobilize», 4000 солдат в Галвестон (metapth605104);
+  - Houston Post 27.03.1914 p.1 — «Mexicans still wage war around city of Torreon / Velasco and Villa both claim victory» (metapth605101) — aftermath.
+  Текст заголовков осторожно: версия Уэрты «пытались бежать» — подавать как заявление Уэрты, не факт.
