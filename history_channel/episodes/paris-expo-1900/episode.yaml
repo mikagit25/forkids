@@ -1,0 +1,365 @@
+title: 'Paris 1900: The World''s Fair That Showed the Twentieth Century'
+intro_chapter: Paris, 14 April 1900
+subtitle: Moving sidewalks, a palace of electricity, talking films, the first Métro line and fifty million visitors at the
+  greatest exhibition of the Belle Époque
+slug: paris-expo-1900
+language: en
+era: [1889, 1901]
+visual_context: Paris Exposition Universelle 1900 Porte Monumentale Palace of Electricity Chateau d'eau Pont Alexandre III
+  Grand Palais Petit Palais Rue des Nations moving sidewalk Grande Roue Globe Celeste Trocadero Eiffel Tower 1900 Metro Belle
+  Epoque
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1900, mood: hopeful}
+thumbnail: {scene: cold-open, big: PARIS 1900, small: THE WORLD'S FAIR}
+tags: [Paris 1900, Exposition Universelle 1900, 1900 Paris Exposition, world's fair, Belle Époque, Palace of Electricity,
+  moving sidewalk, Grande Roue de Paris, Porte Monumentale, Pont Alexandre III, Grand Palais, Petit Palais, Paris Métro 1900,
+  Hector Guimard, Art Nouveau, Gare d'Orsay, Lumière, telegraphone, 1900 Olympics, W. E. B. Du Bois, Exhibit of American Negroes,
+  Eiffel Tower 1900, history documentary, Archive Tales]
+references: ['Wikipedia: Exposition Universelle (1900); Grand Palais; Petit Palais; Pont Alexandre III; Paris Métro Line 1;
+    Hector Guimard; Gare d''Orsay; Grande Roue de Paris; Cinéorama; Valdemar Poulsen; Rudolf Diesel; 1900 Summer Olympics;
+    Émile Loubet']
+scenes:
+- id: cold-open
+  narration: 'On the fourteenth of April 1900, President Émile Loubet opened the Universal Exposition in Paris. Many of its
+    buildings were still unfinished. Over the next seven months more than fifty million people came to see it. They walked
+    through a gate lit by thousands of electric bulbs, rode a pavement that moved by itself, watched films that talked, and
+    stood beneath a palace crowned by a goddess of electricity. Paris had built a temporary city of palaces along the Seine,
+    to celebrate the century that was ending and to show off the one that was about to begin. Almost all of it was torn down
+    within months. This is the story of what it was like.
+
+    '
+  images:
+  - {file: 'curid:303503'}
+  - {file: 'curid:24651743'}
+  - {file: 'curid:18094947'}
+  - {file: 'curid:303517'}
+- id: century
+  chapter: I. A Century on Show
+  date: 1851–1900
+  narration: 'The first international exhibition had been held in London in 1851. The French emperor Napoleon the third visited
+    it and was so impressed that he ordered one for Paris, in 1855. More followed, in 1867, in 1878, and in 1889, the centenary
+    of the Revolution, when the Eiffel Tower was built as the entrance. Planning for 1900 began in 1892, under President Carnot,
+    with Alfred Picard as commissioner general. It took so long that three presidents of France and ten ministers of commerce
+    came and went before the exposition opened. Fifty six countries were invited to take part officially, and forty accepted.
+
+    '
+  images:
+  - {file: 'curid:117808156'}
+  - {file: 'curid:107787267'}
+  - {file: 'curid:3686643'}
+  - {file: 'curid:139416686'}
+  - {file: 'curid:24385563'}
+- id: plaster
+  chapter: II. A City of Plaster
+  date: 1896–1900
+  narration: 'The exposition covered a hundred and twelve hectares on both banks of the Seine, from the esplanade of the Invalides
+    to the Champ de Mars, with another hundred and four hectares in the Bois de Vincennes. That was ten times the size of
+    the exposition of 1855. Almost everything was meant to be temporary. The palaces were built on iron frames and covered
+    with staff, a cheap artificial stone that could be moulded into columns, statues, walls and stairs. More than eighty three
+    thousand exhibitors, about half of them French, were divided into eighteen groups and a hundred and twenty one classes,
+    and given space in the great palaces according to what they showed.
+
+    '
+  images:
+  - {file: 'curid:136562448'}
+  - {file: 'curid:136562507'}
+  - {file: 'curid:136680745'}
+  - {file: 'curid:136562891'}
+  - {file: 'curid:24692186'}
+- id: gate
+  chapter: III. The Gate
+  date: 1900
+  narration: 'Visitors entered through the Porte Monumentale on the Place de la Concorde, designed by René Binet. It was a
+    great arch covered in coloured ceramics, flanked by two slender towers and crowned by a statue more than six metres tall
+    called La Parisienne. She was dressed not as a goddess but in the latest Paris fashion, designed by the couturier Jeanne
+    Paquin. At night the gate was lit by three thousand two hundred light bulbs and forty arc lamps, and forty thousand people
+    an hour could pass through it to the twenty six ticket booths. Many critics hated it. Some called it the ugliest thing
+    at the fair, and Parisians nicknamed it the salamander, after the fat iron stoves of the time.
+
+    '
+  images:
+  - {file: 'curid:137319436'}
+  - {file: 'curid:136680005'}
+  - {file: 'curid:137319408'}
+  - {file: 'curid:24727587'}
+  - {file: 'curid:137319019'}
+- id: bridge
+  chapter: IV. The Bridge and the Palaces
+  date: 1896–1900
+  narration: 'The new Pont Alexandre the third joined the two halves of the fair. It was named after the Russian emperor who
+    had died in 1894, to celebrate the new alliance between France and Russia, and his son Nicholas the second laid its foundation
+    stone in 1896. A single steel arch a hundred and eight metres long carried it across the Seine, and its pillars were crowned
+    with gilded winged horses. Beyond it stood two new palaces for art. The Grand Palais looked light, but its iron frame
+    used nine thousand tonnes of metal, more than the Eiffel Tower. Inside its great glass hall were the paintings and sculptures
+    of the past decade. Facing it, the Petit Palais showed French art from its beginnings to 1800.
+
+    '
+  images:
+  - {file: 'curid:24727266'}
+  - {file: 'curid:21257319'}
+  - {file: 'curid:20943258'}
+  - {file: 'curid:303505'}
+  - {file: 'curid:22267135'}
+  - {file: 'curid:303507'}
+  - {file: 'curid:11158682'}
+- id: electricity
+  chapter: V. The Palace of Electricity
+  date: 1900
+  narration: 'The star of the fair was electricity. On the Champ de Mars stood the Palace of Electricity, four hundred and
+    twenty metres long, its front shaped like a peacock spreading its tail. On top stood a statue of the Spirit of Electricity
+    in a chariot, holding a torch powered by fifty thousand volts. Inside, steam engines and generators made the electricity
+    for the whole exposition, and visitors could go in and watch them work. In front of it the Water Castle poured a hundred
+    thousand litres of water a minute down a cascade, lit at night by coloured lights that kept changing. The fair stayed
+    open long after dark. Seven thousand two hundred lamps lit the two buildings, and the Eiffel Tower, repainted yellow for
+    the occasion, carried seven thousand more.
+
+    '
+  images:
+  - {file: 'curid:124831342'}
+  - {file: 'curid:20929141'}
+  - {file: 'curid:303519'}
+  - {file: 'curid:4995572'}
+  - {file: 'curid:4140271'}
+  - {file: 'curid:137333825'}
+- id: sidewalk
+  chapter: VI. The Street of the Future
+  date: 1900
+  narration: 'The exposition was so big that it needed its own transport. Along its edge ran the Rue de l''Avenir, the Street
+    of the Future, a moving pavement raised seven metres above the ground, with nine stations. Passengers stepped from a fixed
+    platform onto a slow belt, moving at about four kilometres an hour, and then onto a faster one at eight and a half. They
+    could stand and hold a post, or walk. Beside it a small electric train ran the other way. And in the Bois de Vincennes,
+    from August, an experimental electric bus that drew its power from overhead wires carried passengers on a circular route,
+    the first trolleybus line in regular passenger service anywhere.
+
+    '
+  images:
+  - {file: 'curid:24761548'}
+  - {file: 'curid:137322542'}
+  - {file: 'curid:24761571'}
+  - {file: 'curid:14545478'}
+  - {file: 'curid:137326144'}
+- id: wonders
+  chapter: VII. Wonders
+  date: 1900
+  narration: 'There was a giant Ferris wheel, the Grande Roue, whose forty cars could carry sixteen hundred people at once.
+    A ride cost one franc, or two in first class, and people still queued for an hour. There was the Globe Céleste, a blue
+    and gold sphere forty five metres across, inside which visitors watched the stars and planets projected overhead. It had
+    a tragic start. On the twenty ninth of April one of its access ramps, built hastily in a new material, reinforced concrete,
+    collapsed onto the street, killing nine people, and France soon wrote its first rules for reinforced concrete. In the
+    Palace of Optics a huge telescope, the largest refractor of its time, projected the moon onto a screen, magnified ten
+    thousand times, in front of two thousand seated visitors.
+
+    '
+  images:
+  - {file: 'curid:20269224'}
+  - {file: 'curid:24643683'}
+  - {file: 'curid:137320508'}
+  - {file: 'curid:20930052'}
+  - {file: 'curid:137321153'}
+  - {file: 'curid:20934699'}
+  - {file: 'curid:138790051'}
+  - {file: 'curid:20934741'}
+- id: pictures
+  chapter: VIII. Pictures That Move and Speak
+  date: 1900
+  narration: 'The Lumière brothers, who had shown the first public films five years earlier, projected their films on a screen
+    twenty one metres wide in the old Gallery of Machines. At the Phono-Cinéma-Théâtre, the pictures on the screen were synchronised
+    with phonographs, an early kind of talking film. The Cinéorama tried to put the audience in the basket of a balloon, with
+    ten projectors throwing a moving landscape onto a circular screen around them. The Danish engineer Valdemar Poulsen showed
+    his telegraphone, the first magnetic recorder of sound, and recorded the voice of the Austrian emperor Franz Joseph, the
+    oldest magnetic recording believed to survive. And on a small engine built by the Otto company, the new diesel engine
+    ran on peanut oil, so smoothly that few visitors noticed.
+
+    '
+  images:
+  - {file: 'curid:20931884'}
+  - {file: 'curid:20929147'}
+  - {file: 'curid:131593760'}
+  - {file: 'curid:22267630'}
+- id: nations
+  chapter: IX. The Street of Nations
+  date: 1900
+  narration: 'Along the left bank of the Seine stood the Rue des Nations, a row of national pavilions, each paid for by its
+    own country and built in a style from its history. Italy, Turkey, the United States, Austria, Hungary, Great Britain,
+    Belgium, Norway, Germany, Spain, Sweden, Greece, Serbia and Mexico stood side by side along the river. The German pavilion
+    was the tallest, seventy six metres high. The American one was modest, a version of the Capitol in Washington. Britain
+    built a Jacobean style mansion designed by Edwin Lutyens. Bosnia and Herzegovina had murals painted by Alphonse Mucha,
+    and Finland, though officially part of the Russian Empire, had its own pavilion in a clean, modern style.
+
+    '
+  images:
+  - {file: 'curid:20929873'}
+  - {file: 'curid:20935048'}
+  - {file: 'curid:7792753'}
+  - {file: 'curid:20931997'}
+  - {file: 'curid:20933190'}
+  - {file: 'curid:20931995'}
+  - {file: 'curid:140034465'}
+- id: dubois
+  chapter: X. The Exhibit of American Negroes
+  date: 1900
+  narration: 'One of the most remarkable displays was not in a pavilion at all, but in the Palace of Social Economy. The Exhibit
+    of American Negroes was organised by the lawyer Thomas Calloway, with Daniel Murray of the Library of Congress and the
+    scholar W. E. B. Du Bois. Its aim was to show the progress of African Americans in the generation since slavery. It included
+    a statuette of Frederick Douglass, four bound volumes of almost four hundred patents by Black inventors, photographs from
+    universities such as Fisk, Howard and Tuskegee, and some five hundred photographs of African American men and women, their
+    homes, churches and businesses.
+
+    '
+  images:
+  - {file: 'curid:20929993'}
+  - {file: 'curid:20943483'}
+  - {file: 'curid:20929207'}
+- id: empire
+  chapter: XI. The Empire on the Hill
+  date: 1900
+  narration: 'On the hill of the Trocadéro, France displayed its empire. The colonies and protectorates of France, the Netherlands,
+    Britain and Portugal had pavilions built in the styles of their countries, with markets, temples and a riverside village
+    from Laos, and men and women brought from the colonies worked there as guides, soldiers, musicians and dancers in front
+    of the visitors. Tunisia built a copy of a mosque, the Dutch East Indies a copy of an eighth century temple. The Russian
+    pavilion was modelled on the towers of the Kremlin. China''s pavilion was a temple, and in August, when news came of the
+    Boxer rising in Beijing, a Chinese procession at the fair was attacked by angry Parisians.
+
+    '
+  images:
+  - {file: 'curid:20933801'}
+  - {file: 'curid:20932046'}
+  - {file: 'curid:20932077'}
+  - {file: 'curid:7792796'}
+  - {file: 'curid:137321640'}
+  - {file: 'curid:20904659'}
+  - {file: 'curid:20933976'}
+  - {file: 'curid:20933690'}
+- id: metro
+  chapter: XII. Underground
+  date: 1900
+  narration: 'Some of the most lasting changes were not inside the fair at all. On the nineteenth of July 1900 the first line
+    of the Paris Métro opened, built in just twenty months under the engineer Fulgence Bienvenüe, running from Porte de Vincennes
+    to Porte Maillot. Its stations were entered through iron and glass entrances designed by Hector Guimard, with green painted
+    iron stems that curved like plants, and signs that read Métropolitain. On the left bank, the Gare d''Orsay had opened
+    in May, the first electrified city terminus in the world. It was built just in time for the exposition, and its trains
+    ran on electricity.
+
+    '
+  images:
+  - {file: 'curid:24701917'}
+  - {file: 'curid:151722947'}
+  - {file: 'curid:24755595'}
+  - {file: 'curid:24701891'}
+  - {file: 'curid:20933993'}
+- id: games
+  chapter: XIII. The Games
+  date: May–October 1900
+  narration: 'Between May and October the second modern Olympic Games were held as part of the exposition, the first outside
+    Greece, though the official report hardly called them Olympic at all. There were nearly a thousand competitors in nineteen
+    sports, and for the first time women took part. The British tennis player Charlotte Cooper became the first woman to win
+    an individual Olympic event. Some sports were held only that once, including motor racing, ballooning, cricket, croquet,
+    and a swimming obstacle race. One balloon flew from Paris all the way to Russia, almost two thousand kilometres in under
+    thirty six hours.
+
+    '
+  images:
+  - {file: 'curid:20930072'}
+  - {file: 'curid:20904639'}
+  - {file: 'curid:20930088'}
+  - {file: 'curid:20932206'}
+- id: money
+  chapter: XIV. The Bill
+  date: 1900
+  narration: 'A ticket cost one franc, at a time when a Paris worker earned about forty or fifty centimes an hour, and most
+    attractions charged extra. A simple meal cost two and a half francs, half a day''s wages. In September President Loubet
+    gave a banquet in the Tuileries gardens for more than twenty thousand mayors from all over France and its colonies, served
+    at six hundred tables, with orders passed by telephone. On the eighteenth of August three thousand grand prizes and tens
+    of thousands of medals were handed out, and firms like Campbell''s Soup added the Paris prize to their advertisements
+    and labels. But the accounts did not balance. With unplanned costs, the exposition cost about a hundred and forty seven
+    million francs, and ended with a large deficit.
+
+    '
+  images:
+  - {file: 'curid:131609663'}
+  - {file: 'curid:131609754'}
+  - {file: 'curid:80448183'}
+  - {file: 'curid:12070452'}
+- id: after
+  chapter: XV. What Remained
+  date: 1900–today
+  narration: 'The exposition closed on the twelfth of November 1900. Almost all the palaces were demolished, and their wood,
+    iron and plaster sold off. The sculptor Alfred Boucher bought pieces at auction and built from them a studio building
+    called La Ruche, the Beehive, where Chagall, Modigliani and Léger would later live and work. The Grand Palais, the Petit
+    Palais and the Pont Alexandre the third still stand. So do eighty six of Guimard''s Métro entrances, protected as historic
+    monuments since 1978. The Gare d''Orsay closed as a station in 1939 and reopened in 1986 as the Musée d''Orsay. And the
+    American historian Henry Adams, after walking among the great electric generators, wrote a chapter called The Dynamo and
+    the Virgin, comparing the power of the new machines with the power that religion had held over earlier ages.
+
+    '
+  images:
+  - {file: 'curid:20943241'}
+  - {file: 'curid:20943264'}
+  - {file: 'curid:24701946'}
+- id: closing
+  narration: 'For seven months in 1900, Paris showed the world a city of the future made of plaster and light. Much of what
+    it promised came true: electric cities, moving pictures, recorded sound, underground railways, engines that would run
+    the new century. Fourteen years later the same European nations whose pavilions stood side by side along the Seine were
+    at war. The palaces are gone. What remains are the bridges, two museums, some green iron entrances to the Métro, and thousands
+    of photographs of the summer when the twentieth century was put on display.
+
+    '
+  images:
+  - {file: 'curid:18094947'}
+  - {file: 'curid:303517'}
+  - {file: 'curid:24385552'}
+summary: 'On 14 April 1900 President Émile Loubet opened the Universal Exposition in Paris, which more than fifty million
+  people visited in seven months. The real story: a temporary city of plaster palaces, the Porte Monumentale and La Parisienne,
+  the Pont Alexandre III, the Grand and Petit Palais, the Palace of Electricity and the Water Castle, the moving sidewalk,
+  the Grande Roue and the Globe Céleste, Lumière films, the telegraphone and the diesel engine, the Street of Nations, the
+  Exhibit of American Negroes, the colonial pavilions, the first Métro line and Guimard''s entrances, the 1900 Olympics, the
+  cost, and what survives. Told with photographs and prints of the time.'
+localizations:
+  es:
+    title: 'París 1900: la Exposición Universal que mostró el siglo XX'
+    subtitle: Aceras móviles, un palacio de la electricidad, películas sonoras, la primera línea de metro y cincuenta millones
+      de visitantes en la mayor exposición de la Belle Époque
+    summary: 'El 14 de abril de 1900 el presidente Émile Loubet inauguró la Exposición Universal de París, que visitaron más
+      de cincuenta millones de personas. La historia real: palacios de yeso, la Puerta Monumental, el puente Alejandro III,
+      el Grand y el Petit Palais, el Palacio de la Electricidad, la acera móvil, la Gran Noria, el cine de los Lumière, la
+      calle de las Naciones, la exposición de W. E. B. Du Bois, el primer metro, los Juegos de 1900 y lo que queda.'
+    chapters: ['París, 14 de abril de 1900', I. Un siglo en exposición, II. Una ciudad de yeso, III. La puerta, IV. El puente
+        y los palacios, V. El Palacio de la Electricidad, VI. La calle del futuro, VII. Maravillas, VIII. Imágenes que se
+        mueven y hablan, IX. La calle de las Naciones, X. La exposición de los afroamericanos, XI. El imperio en la colina,
+      XII. Bajo tierra, XIII. Los juegos, XIV. La cuenta, XV. Lo que quedó]
+  pt:
+    title: 'Paris 1900: a Exposição Universal que mostrou o século XX'
+    subtitle: Calçadas rolantes, um palácio da eletricidade, filmes falados, a primeira linha de metrô e cinquenta milhões
+      de visitantes na maior exposição da Belle Époque
+    summary: 'Em 14 de abril de 1900 o presidente Émile Loubet abriu a Exposição Universal de Paris, visitada por mais de
+      cinquenta milhões de pessoas. A história real: palácios de gesso, a Porta Monumental, a ponte Alexandre III, o Grand
+      e o Petit Palais, o Palácio da Eletricidade, a calçada rolante, a Grande Roda, o cinema dos Lumière, a rua das Nações,
+      a exposição de W. E. B. Du Bois, o primeiro metrô, os Jogos de 1900 e o que restou.'
+    chapters: ['Paris, 14 de abril de 1900', I. Um século em exposição, II. Uma cidade de gesso, III. A porta, IV. A ponte
+        e os palácios, V. O Palácio da Eletricidade, VI. A rua do futuro, VII. Maravilhas, VIII. Imagens que se movem e falam,
+      IX. A rua das Nações, X. A exposição dos afro-americanos, XI. O império na colina, XII. Debaixo da terra, XIII. Os jogos,
+      XIV. A conta, XV. O que restou]
+  fr:
+    title: 'Paris 1900 : l''Exposition universelle qui montra le XXe siècle'
+    subtitle: Trottoir roulant, palais de l'Électricité, films parlants, première ligne de métro et cinquante millions de
+      visiteurs à la plus grande exposition de la Belle Époque
+    summary: 'Le 14 avril 1900, le président Émile Loubet inaugura l''Exposition universelle de Paris, visitée par plus de
+      cinquante millions de personnes. La vraie histoire : des palais de staff, la Porte monumentale, le pont Alexandre-III,
+      le Grand et le Petit Palais, le palais de l''Électricité, le trottoir roulant, la Grande Roue, les films Lumière, la
+      rue des Nations, l''exposition de W. E. B. Du Bois, la première ligne de métro, les Jeux de 1900 et ce qui en reste.'
+    chapters: ['Paris, 14 avril 1900', I. Un siècle exposé, II. Une ville de plâtre, III. La porte, IV. Le pont et les palais,
+      V. Le palais de l'Électricité, VI. La rue de l'Avenir, VII. Merveilles, VIII. Des images qui bougent et qui parlent,
+      IX. La rue des Nations, X. L'exposition des Noirs américains, XI. L'empire sur la colline, XII. Sous terre, XIII. Les
+        jeux, XIV. L'addition, XV. Ce qui reste]
+  de:
+    title: 'Paris 1900: Die Weltausstellung, die das 20. Jahrhundert zeigte'
+    subtitle: Rollende Gehsteige, ein Palast der Elektrizität, sprechende Filme, die erste Metrolinie und fünfzig Millionen
+      Besucher auf der größten Ausstellung der Belle Époque
+    summary: 'Am 14. April 1900 eröffnete Präsident Émile Loubet die Weltausstellung in Paris, die mehr als fünfzig Millionen
+      Menschen besuchten. Die wahre Geschichte: Paläste aus Gips, die Porte Monumentale, die Pont Alexandre III, Grand und
+      Petit Palais, der Palast der Elektrizität, der rollende Gehsteig, das Riesenrad, die Filme der Lumières, die Straße
+      der Nationen, die Ausstellung von W. E. B. Du Bois, die erste Metrolinie, die Spiele von 1900 und was blieb.'
+    chapters: ['Paris, 14. April 1900', I. Ein Jahrhundert in der Ausstellung, II. Eine Stadt aus Gips, III. Das Tor, IV.
+        Die Brücke und die Paläste, V. Der Palast der Elektrizität, VI. Die Straße der Zukunft, VII. Wunder, VIII. Bilder,
+      die sich bewegen und sprechen, IX. Die Straße der Nationen, X. Die Ausstellung der Afroamerikaner, XI. Das Imperium
+        auf dem Hügel, XII. Unter der Erde, XIII. Die Spiele, XIV. Die Rechnung, XV. Was blieb]
