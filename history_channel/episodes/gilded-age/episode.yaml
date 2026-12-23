@@ -4,58 +4,19 @@ subtitle: Robber barons, the Four Hundred, Boss Tweed, the tenements of Mulberry
   them by flash
 slug: gilded-age
 language: en
-era:
-- 1865
-- 1905
+era: [1865, 1905]
 visual_context: Gilded Age New York 1870s 1880s 1890s Fifth Avenue Vanderbilt mansion Astor Four Hundred Tweed Nast Tammany
   Five Points Mulberry Bend tenements Jacob Riis How the Other Half Lives Brooklyn Bridge Ellis Island
-voice:
-  backend: kokoro
-  name: bm_george
-  lang: en-gb
-  speed: 0.9
-music:
-  generate: true
-  seed: 1883
-  mood: mysterious
-thumbnail:
-  scene: cold-open
-  big: THE GILDED AGE
-  small: NEW YORK 1883
-tags:
-- Gilded Age
-- Gilded Age New York
-- The Gilded Age history
-- robber barons
-- Cornelius Vanderbilt
-- Jay Gould
-- Black Friday 1869
-- Andrew Carnegie
-- J. P. Morgan
-- Boss Tweed
-- Tammany Hall
-- Thomas Nast
-- Mrs. Astor
-- The Four Hundred
-- Ward McAllister
-- Alva Vanderbilt
-- Vanderbilt ball 1883
-- Fifth Avenue mansions
-- Jacob Riis
-- How the Other Half Lives
-- tenements
-- Five Points
-- Mulberry Bend
-- Brooklyn Bridge
-- Ellis Island
-- Bradley Martin Ball
-- 19th century New York
-- history documentary
-- Archive Tales
-references:
-- 'Wikipedia: Gilded Age; Jacob Riis; How the Other Half Lives; Caroline Schermerhorn Astor; The Four Hundred (Gilded Age);
-  Alva Belmont; Cornelius Vanderbilt; Jay Gould; William M. Tweed; Thomas Nast; Fifth Avenue; Five Points, Manhattan; Mulberry
-  Bend; Tenement; Brooklyn Bridge; Ellis Island; Andrew Carnegie; J. P. Morgan; Bradley-Martin Ball'
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1883, mood: mysterious}
+thumbnail: {scene: cold-open, big: THE GILDED AGE, small: NEW YORK 1883}
+tags: [Gilded Age, Gilded Age New York, The Gilded Age history, robber barons, Cornelius Vanderbilt, Jay Gould, Black Friday
+    1869, Andrew Carnegie, J. P. Morgan, Boss Tweed, Tammany Hall, Thomas Nast, Mrs. Astor, The Four Hundred, Ward McAllister,
+  Alva Vanderbilt, Vanderbilt ball 1883, Fifth Avenue mansions, Jacob Riis, How the Other Half Lives, tenements, Five Points,
+  Mulberry Bend, Brooklyn Bridge, Ellis Island, Bradley Martin Ball, 19th century New York, history documentary, Archive Tales]
+references: ['Wikipedia: Gilded Age; Jacob Riis; How the Other Half Lives; Caroline Schermerhorn Astor; The Four Hundred (Gilded
+    Age); Alva Belmont; Cornelius Vanderbilt; Jay Gould; William M. Tweed; Thomas Nast; Fifth Avenue; Five Points, Manhattan;
+    Mulberry Bend; Tenement; Brooklyn Bridge; Ellis Island; Andrew Carnegie; J. P. Morgan; Bradley-Martin Ball']
 scenes:
 - id: cold-open
   narration: 'In March 1883, Alva Vanderbilt opened her new house on Fifth Avenue, a French style chateau that took up a whole
@@ -68,10 +29,9 @@ scenes:
 
     '
   images:
-  - file: curid:68080598
-  - file: curid:36434418
-  - file: curid:9481015
-  - file: curid:58628773
+  - {file: 'curid:36434418'}
+  - {file: 'curid:9481015'}
+  - {file: 'curid:58628773'}
 - id: name
   chapter: I. A Thin Coat of Gold
   date: 1873–1900
@@ -84,10 +44,9 @@ scenes:
 
     '
   images:
-  - file: curid:84276034
-  - file: curid:6980918
-  - file: curid:153150545
-  - file: curid:65846940
+  - {file: 'curid:84276034'}
+  - {file: 'curid:153150545'}
+  - {file: 'curid:65846940'}
 - id: commodore
   chapter: II. The Commodore
   date: 1794–1877
@@ -99,12 +58,12 @@ scenes:
 
     '
   images:
-  - file: curid:57871803
-  - file: curid:121545212
-  - file: curid:50019645
-  - file: curid:68099594
-  - file: curid:4140743
-  - file: curid:67504615
+  - {file: 'curid:57871803'}
+  - {file: 'curid:121545212'}
+  - {file: 'curid:50019645'}
+  - {file: 'curid:68099594'}
+  - {file: 'curid:4140743'}
+  - {file: 'curid:67504615'}
 - id: gould
   chapter: III. Black Friday
   date: 1869
@@ -117,11 +76,10 @@ scenes:
 
     '
   images:
-  - file: curid:67868654
-  - file: curid:139674240
-  - file: curid:31167999
-  - file: curid:4930077
-  - file: curid:58015469
+  - {file: 'curid:67868654'}
+  - {file: 'curid:31167999'}
+  - {file: 'curid:4930077'}
+  - {file: 'curid:58015469'}
 - id: tweed
   chapter: IV. The Boss
   date: 1858–1878
@@ -134,11 +92,10 @@ scenes:
 
     '
   images:
-  - file: curid:5229245
-  - file: curid:102377030
-  - file: curid:31938589
-  - file: curid:67376456
-  - file: curid:12230358
+  - {file: 'curid:5229245'}
+  - {file: 'curid:102377030'}
+  - {file: 'curid:31938589'}
+  - {file: 'curid:12230358'}
 - id: nast
   chapter: V. Them Damned Pictures
   date: 1869–1878
@@ -151,12 +108,11 @@ scenes:
 
     '
   images:
-  - file: curid:48782601
-  - file: curid:67612942
-  - file: curid:48783298
-  - file: curid:20533969
-  - file: curid:67540591
-  - file: curid:30307901
+  - {file: 'curid:48782601'}
+  - {file: 'curid:48783298'}
+  - {file: 'curid:20533969'}
+  - {file: 'curid:67540591'}
+  - {file: 'curid:30307901'}
 - id: avenue
   chapter: VI. Fifth Avenue
   date: 1862–1900
@@ -168,12 +124,12 @@ scenes:
 
     '
   images:
-  - file: curid:3207020
-  - file: curid:64878471
+  - {file: 'curid:3207020'}
+  - {file: 'curid:64878471'}
   - file: curid:7169299
-  - file: curid:31045967
-  - file: curid:11164208
-  - file: curid:8097147
+    crop: [0, 0.05, 0.5, 0.95]
+  - {file: 'curid:31045967'}
+  - {file: 'curid:11164208'}
 - id: astor
   chapter: VII. The Four Hundred
   date: 1870s–1892
@@ -187,12 +143,12 @@ scenes:
 
     '
   images:
-  - file: curid:3924869
-  - file: curid:57398286
-  - file: curid:25248610
-  - file: curid:79525108
-  - file: curid:31896753
-  - file: curid:31255782
+  - {file: 'curid:3924869'}
+  - {file: 'curid:57398286'}
+  - {file: 'curid:25248610'}
+  - {file: 'curid:79525108'}
+  - {file: 'curid:31896753'}
+  - {file: 'curid:31255782'}
 - id: ball
   chapter: VIII. The Ball
   date: 26 March 1883
@@ -205,12 +161,12 @@ scenes:
 
     '
   images:
-  - file: curid:68068352
-  - file: curid:68094558
-  - file: curid:68094574
-  - file: curid:20462826
-  - file: curid:7751989
-  - file: curid:18386246
+  - {file: 'curid:68068352'}
+  - {file: 'curid:68094558'}
+  - {file: 'curid:68094574'}
+  - {file: 'curid:20462826'}
+  - {file: 'curid:7751989'}
+  - {file: 'curid:18386246'}
 - id: bridge
   chapter: IX. The Bridge and the Island
   date: 1883–1892
@@ -223,13 +179,13 @@ scenes:
 
     '
   images:
-  - file: curid:65586045
-  - file: curid:68153098
-  - file: curid:66281879
-  - file: curid:67384557
-  - file: curid:5595978
-  - file: curid:67859534
-  - file: curid:68153561
+  - {file: 'curid:65586045'}
+  - {file: 'curid:68153098'}
+  - {file: 'curid:66281879'}
+  - {file: 'curid:67384557'}
+  - {file: 'curid:5595978'}
+  - {file: 'curid:67859534'}
+  - {file: 'curid:68153561'}
 - id: tenements
   chapter: X. The Tenements
   date: 1865–1890
@@ -243,14 +199,15 @@ scenes:
 
     '
   images:
-  - file: curid:48985579
-  - file: curid:605458
+  - {file: 'curid:48985579'}
+  - {file: 'curid:605458'}
   - file: curid:50062429
-  - file: curid:68232241
-  - file: curid:2583976
-  - file: curid:121956892
-  - file: curid:9481113
-  - file: curid:2584021
+    crop: [0.08, 0.05, 0.5, 0.85]
+  - {file: 'curid:68232241'}
+  - {file: 'curid:2583976'}
+  - {file: 'curid:121956892'}
+  - {file: 'curid:9481113'}
+  - {file: 'curid:2584021'}
 - id: riis
   chapter: XI. The Police Reporter
   date: 1870–1887
@@ -263,11 +220,11 @@ scenes:
 
     '
   images:
-  - file: curid:67877595
-  - file: curid:68032276
-  - file: curid:68232226
-  - file: curid:121640278
-  - file: curid:31894267
+  - {file: 'curid:67877595'}
+  - {file: 'curid:68032276'}
+  - {file: 'curid:68232226'}
+  - {file: 'curid:121640278'}
+  - {file: 'curid:31894267'}
 - id: flash
   chapter: XII. Flash
   date: 1887–1888
@@ -279,11 +236,11 @@ scenes:
 
     '
   images:
-  - file: curid:2010247
-  - file: curid:9481084
-  - file: curid:2584012
-  - file: curid:9488333
-  - file: curid:16464536
+  - {file: 'curid:2010247'}
+  - {file: 'curid:9481084'}
+  - {file: 'curid:2584012'}
+  - {file: 'curid:9488333'}
+  - {file: 'curid:16464536'}
 - id: half
   chapter: XIII. How the Other Half Lives
   date: 1889–1890
@@ -296,14 +253,12 @@ scenes:
 
     '
   images:
-  - file: curid:122197126
-  - file: curid:2871956
-  - file: curid:121854329
-  - file: curid:122195931
-  - file: curid:15894127
-  - file: curid:2125337
-  - file: curid:121957716
-  - file: curid:122066140
+  - {file: 'curid:122197126'}
+  - {file: 'curid:121854329'}
+  - {file: 'curid:122195931'}
+  - {file: 'curid:2125337'}
+  - {file: 'curid:121957716'}
+  - {file: 'curid:122066140'}
 - id: steel
   chapter: XIV. Steel and Money
   date: 1883–1901
@@ -317,12 +272,12 @@ scenes:
 
     '
   images:
-  - file: curid:159960889
-  - file: curid:47006675
-  - file: curid:43217465
-  - file: curid:68133676
-  - file: curid:66918820
-  - file: curid:187121046
+  - {file: 'curid:159960889'}
+  - {file: 'curid:47006675'}
+  - {file: 'curid:43217465'}
+  - {file: 'curid:68133676'}
+  - {file: 'curid:66918820'}
+  - {file: 'curid:187121046'}
 - id: martin
   chapter: XV. The Last Great Ball
   date: 10 February 1897
@@ -336,12 +291,12 @@ scenes:
 
     '
   images:
-  - file: curid:89775069
-  - file: curid:89786440
-  - file: curid:89786433
-  - file: curid:89787420
-  - file: curid:89786437
-  - file: curid:67139612
+  - {file: 'curid:89775069'}
+  - {file: 'curid:89786440'}
+  - {file: 'curid:89786433'}
+  - {file: 'curid:89787420'}
+  - {file: 'curid:89786437'}
+  - {file: 'curid:67139612'}
 - id: reform
   chapter: XVI. The Park at the Bend
   date: 1895–1901
@@ -355,11 +310,11 @@ scenes:
 
     '
   images:
-  - file: curid:133449132
-  - file: curid:2972458
-  - file: curid:653503
-  - file: curid:111624543
-  - file: curid:9481064
+  - {file: 'curid:133449132'}
+  - {file: 'curid:2972458'}
+  - {file: 'curid:653503'}
+  - {file: 'curid:111624543'}
+  - {file: 'curid:9481064'}
 - id: closing
   narration: 'The Gilded Age left New York its bridges, its museums, its libraries, and a few of its mansions. Most of the
     mansions of Fifth Avenue were torn down long ago, and the Empire State Building stands where Mrs. Astor''s house was.
@@ -370,9 +325,9 @@ scenes:
 
     '
   images:
-  - file: curid:58628773
-  - file: curid:9481015
-  - file: curid:66282190
+  - {file: 'curid:58628773'}
+  - {file: 'curid:9481015'}
+  - {file: 'curid:66282190'}
 summary: 'In March 1883 Alva Vanderbilt opened her Fifth Avenue chateau with a costume ball, while a few miles south families
   of ten slept in single rooms at Mulberry Bend. The real story of Gilded Age New York: Mark Twain''s name for the era, Commodore
   Vanderbilt''s fortune, Jay Gould and Black Friday, Boss Tweed and Thomas Nast''s cartoons, Fifth Avenue mansions, Mrs. Astor
@@ -388,24 +343,10 @@ localizations:
       a pocos kilómetros familias enteras dormían en una sola habitación. La historia real de Nueva York en la Edad Dorada:
       Vanderbilt, Jay Gould y el Viernes Negro, Boss Tweed y Thomas Nast, la señora Astor y los Cuatrocientos, el puente de
       Brooklyn y Ellis Island, Jacob Riis y Cómo vive la otra mitad, Carnegie y Morgan, y el baile Bradley Martin.'
-    chapters:
-    - Nueva York, marzo de 1883
-    - I. Una fina capa de oro
-    - II. El Comodoro
-    - III. Viernes Negro
-    - IV. El jefe
-    - V. Esos malditos dibujos
-    - VI. La Quinta Avenida
-    - VII. Los Cuatrocientos
-    - VIII. El baile
-    - IX. El puente y la isla
-    - X. Los conventillos
-    - XI. El reportero de policía
-    - XII. Flash
-    - XIII. Cómo vive la otra mitad
-    - XIV. Acero y dinero
-    - XV. El último gran baile
-    - XVI. El parque de la curva
+    chapters: ['Nueva York, marzo de 1883', I. Una fina capa de oro, II. El Comodoro, III. Viernes Negro, IV. El jefe, V.
+        Esos malditos dibujos, VI. La Quinta Avenida, VII. Los Cuatrocientos, VIII. El baile, IX. El puente y la isla, X.
+        Los conventillos, XI. El reportero de policía, XII. Flash, XIII. Cómo vive la otra mitad, XIV. Acero y dinero, XV.
+        El último gran baile, XVI. El parque de la curva]
   pt:
     title: 'A Era Dourada: as mansões da Quinta Avenida e a outra metade de Nova York'
     subtitle: Os barões ladrões, os Quatrocentos, Boss Tweed, os cortiços de Mulberry Bend e o repórter que os fotografou
@@ -414,24 +355,10 @@ localizations:
       poucos quilômetros famílias inteiras dormiam num só quarto. A história real de Nova York na Era Dourada: Vanderbilt,
       Jay Gould e a Sexta-feira Negra, Boss Tweed e Thomas Nast, a sra. Astor e os Quatrocentos, a ponte do Brooklyn e Ellis
       Island, Jacob Riis e Como Vive a Outra Metade, Carnegie e Morgan, e o baile Bradley Martin.'
-    chapters:
-    - Nova York, março de 1883
-    - I. Uma fina camada de ouro
-    - II. O Comodoro
-    - III. Sexta-feira Negra
-    - IV. O chefão
-    - V. Aqueles malditos desenhos
-    - VI. A Quinta Avenida
-    - VII. Os Quatrocentos
-    - VIII. O baile
-    - IX. A ponte e a ilha
-    - X. Os cortiços
-    - XI. O repórter policial
-    - XII. Flash
-    - XIII. Como vive a outra metade
-    - XIV. Aço e dinheiro
-    - XV. O último grande baile
-    - XVI. O parque da curva
+    chapters: ['Nova York, março de 1883', I. Uma fina camada de ouro, II. O Comodoro, III. Sexta-feira Negra, IV. O chefão,
+      V. Aqueles malditos desenhos, VI. A Quinta Avenida, VII. Os Quatrocentos, VIII. O baile, IX. A ponte e a ilha, X. Os
+        cortiços, XI. O repórter policial, XII. Flash, XIII. Como vive a outra metade, XIV. Aço e dinheiro, XV. O último grande
+        baile, XVI. O parque da curva]
   fr:
     title: 'Le Gilded Age : les palais de la Cinquième Avenue et l''autre moitié de New York'
     subtitle: Les barons voleurs, les Quatre Cents, Boss Tweed, les taudis de Mulberry Bend et le reporter qui les photographia
@@ -440,24 +367,10 @@ localizations:
       kilomètres des familles entières dormaient dans une seule pièce. La vraie histoire du New York du Gilded Age : Vanderbilt,
       Jay Gould et le Vendredi noir, Boss Tweed et Thomas Nast, Mrs. Astor et les Quatre Cents, le pont de Brooklyn et Ellis
       Island, Jacob Riis et How the Other Half Lives, Carnegie et Morgan, et le bal Bradley Martin.'
-    chapters:
-    - New York, mars 1883
-    - I. Une fine couche d'or
-    - II. Le Commodore
-    - III. Le Vendredi noir
-    - IV. Le Boss
-    - V. Ces maudits dessins
-    - VI. La Cinquième Avenue
-    - VII. Les Quatre Cents
-    - VIII. Le bal
-    - IX. Le pont et l'île
-    - X. Les taudis
-    - XI. Le reporter de police
-    - XII. Le flash
-    - XIII. Comment vit l'autre moitié
-    - XIV. L'acier et l'argent
-    - XV. Le dernier grand bal
-    - XVI. Le parc de la courbe
+    chapters: ['New York, mars 1883', I. Une fine couche d'or, II. Le Commodore, III. Le Vendredi noir, IV. Le Boss, V. Ces
+        maudits dessins, VI. La Cinquième Avenue, VII. Les Quatre Cents, VIII. Le bal, IX. Le pont et l'île, X. Les taudis,
+      XI. Le reporter de police, XII. Le flash, XIII. Comment vit l'autre moitié, XIV. L'acier et l'argent, XV. Le dernier
+        grand bal, XVI. Le parc de la courbe]
   de:
     title: 'Das Vergoldete Zeitalter: Die Villen der Fifth Avenue und die andere Hälfte von New York'
     subtitle: Raubritter, die Vierhundert, Boss Tweed, die Mietskasernen von Mulberry Bend und der Polizeireporter, der sie
@@ -466,21 +379,7 @@ localizations:
       Kilometer südlich ganze Familien in einem einzigen Zimmer schliefen. Die wahre Geschichte des New York im Gilded Age:
       Vanderbilt, Jay Gould und der Schwarze Freitag, Boss Tweed und Thomas Nast, Mrs. Astor und die Vierhundert, die Brooklyn
       Bridge und Ellis Island, Jacob Riis und How the Other Half Lives, Carnegie und Morgan und der Bradley-Martin-Ball.'
-    chapters:
-    - New York, März 1883
-    - I. Eine dünne Goldschicht
-    - II. Der Commodore
-    - III. Schwarzer Freitag
-    - IV. Der Boss
-    - V. Diese verdammten Bilder
-    - VI. Die Fifth Avenue
-    - VII. Die Vierhundert
-    - VIII. Der Ball
-    - IX. Die Brücke und die Insel
-    - X. Die Mietskasernen
-    - XI. Der Polizeireporter
-    - XII. Blitzlicht
-    - XIII. Wie die andere Hälfte lebt
-    - XIV. Stahl und Geld
-    - XV. Der letzte große Ball
-    - XVI. Der Park an der Biegung
+    chapters: ['New York, März 1883', I. Eine dünne Goldschicht, II. Der Commodore, III. Schwarzer Freitag, IV. Der Boss,
+      V. Diese verdammten Bilder, VI. Die Fifth Avenue, VII. Die Vierhundert, VIII. Der Ball, IX. Die Brücke und die Insel,
+      X. Die Mietskasernen, XI. Der Polizeireporter, XII. Blitzlicht, XIII. Wie die andere Hälfte lebt, XIV. Stahl und Geld,
+      XV. Der letzte große Ball, XVI. Der Park an der Biegung]

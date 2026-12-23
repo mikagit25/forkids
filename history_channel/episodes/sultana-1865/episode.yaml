@@ -130,7 +130,7 @@ scenes:
   - {file: 'curid:143435307'}
   - {file: 'curid:78096583'}
   maps:
-  - match: the Sultana left St. Louis on the thirteenth of April
+  - match: bound for New Orleans
     sentences: 2
     style: route
     title: The Sultana's last trip, April 1865

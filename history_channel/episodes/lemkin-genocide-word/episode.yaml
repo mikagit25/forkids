@@ -1,0 +1,300 @@
+title: 'Raphael Lemkin: The Man Who Invented the Word Genocide'
+intro_chapter: Paris, 9 December 1948
+subtitle: How a Polish Jewish lawyer, who lost forty nine relatives in the Holocaust, spent his life making the destruction
+  of a people a crime under international law
+slug: lemkin-genocide-word
+language: en
+era: [1900, 1960]
+series: genocide
+visual_context: Raphael Lemkin genocide word 1944 Axis Rule in Occupied Europe Lwow University 1920s Warsaw 1930s League of
+  Nations Madrid 1933 Stockholm 1940 Duke University 1941 Nuremberg Robert Jackson United Nations 1946 1948 Palais de Chaillot
+  Genocide Convention
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1948, mood: somber}
+thumbnail: {scene: cold-open, big: THE WORD GENOCIDE, small: RAPHAEL LEMKIN}
+tags: [Raphael Lemkin, Rafal Lemkin, genocide, origin of the word genocide, Genocide Convention, 1948 Genocide Convention,
+  Axis Rule in Occupied Europe, international law, crimes against humanity, Nuremberg trials, Robert H. Jackson, United Nations
+    1948, Soghomon Tehlirian, Talaat Pasha, Armenian genocide, Holocaust, Lwow University, Duke University, human rights history,
+  history documentary, Archive Tales]
+references: ['Wikipedia: Raphael Lemkin; Genocide Convention; Genocide; Axis Rule in Occupied Europe; Soghomon Tehlirian;
+    Simele massacre; Nuremberg trials; United Nations General Assembly Resolution 96; Hersch Lauterpacht; Crimes against humanity']
+scenes:
+- id: cold-open
+  narration: 'On the ninth of December 1948, in Paris, the General Assembly of the United Nations adopted a treaty to prevent
+    and punish a crime that, a few years earlier, had not even had a name. It was the first human rights treaty the Assembly
+    ever adopted, and the vote was unanimous. Much of its text came from the proposals of one man, a forty eight year old
+    lawyer from eastern Poland who had no country to go back to and almost no money. He had invented the name of the crime
+    himself. His name was Raphael Lemkin, and the word was genocide. This is the story of how a question he asked as a student
+    became international law, and of how little he was thanked for it.
+
+    '
+  images:
+  - {file: 'curid:41533303'}
+  - {file: 'curid:141597664'}
+  - {file: 'curid:14504947'}
+  - {file: 'curid:122905944'}
+- id: boy
+  chapter: I. The Farm near Wolkowysk
+  date: 1900–1918
+  narration: 'Rafal Lemkin was born on the twenty fourth of June 1900, on a farm near Wolkowysk, in a part of the Russian
+    Empire that is now Belarus. His family was Jewish. His father farmed, and his mother, a painter and a reader of philosophy
+    and languages, taught her three sons at home. As a boy he asked her about the sack of Carthage, the Mongol invasions and
+    the persecution of the Huguenots. At twelve he read Quo Vadis, and the scene in which Nero throws Christians to the lions.
+    Later he wrote that a line, red from blood, led from the Roman arena through the gallows of France to the pogrom of Bialystok.
+    In the First World War the front passed over the family farm. The house was destroyed by artillery, and his brother Samuel
+    died of pneumonia and hunger while the family hid in the forest.
+
+    '
+  images:
+  - {file: 'curid:41533310'}
+  - {file: 'curid:184858691'}
+- id: student
+  chapter: II. The Question
+  date: 1921
+  narration: 'Lemkin studied at the university in Lwow. He was a gifted linguist who would come to speak nine languages and
+    read fourteen. As a student he learned about the mass killing of Armenians in the Ottoman Empire during the war, and about
+    the trial in Berlin in 1921 of Soghomon Tehlirian, a young Armenian who had shot Talaat Pasha, the main organiser of the
+    killings, in the street. Tehlirian had shot him on a Berlin street on the fifteenth of March 1921, and a German jury of
+    twelve men took little more than an hour to find him not guilty. A man had been tried for killing one person. The man
+    who organised the killing of a whole people had never been tried at all. He asked his professor, Juliusz Makarewicz, why
+    Talaat could not have been tried for his crimes against the Armenians. Makarewicz answered with the doctrine of state
+    sovereignty. Consider a farmer who owns a flock of chickens, he said. He kills them, and this is his business. If you
+    interfere, you are trespassing. But the Armenians are not chickens, Lemkin answered. Sovereignty, he concluded, cannot
+    be conceived as the right to kill millions of innocent people.
+
+    '
+  images:
+  - {file: 'curid:127259826'}
+  - {file: 'curid:140504985'}
+  - {file: 'curid:141333561'}
+  - {file: 'curid:141404577'}
+- id: prosecutor
+  chapter: III. The Prosecutor
+  date: 1926–1933
+  narration: 'After studying philosophy in Heidelberg, he returned to Lwow to study law in 1926. He became an assistant prosecutor,
+    and from 1929 to 1934 a public prosecutor at the district court in Warsaw. He was also secretary of the committee that
+    codified Poland''s criminal law, and with an American professor from Duke University, Malcolm McDermott, he translated
+    the Polish penal code of 1932 into English. In 1933 he heard of another massacre, of Assyrians in Iraq around the village
+    of Simele, in August of that year. It deepened his interest in laws against mass atrocities.
+
+    '
+  images:
+  - {file: 'curid:140890027'}
+  - {file: 'curid:124339332'}
+  - {file: 'curid:183919714'}
+  - {file: 'curid:150967149'}
+  - {file: 'curid:112751420'}
+- id: madrid
+  chapter: IV. Madrid
+  date: 1933–1939
+  narration: 'In 1933 Lemkin prepared a paper for a League of Nations conference on international criminal law in Madrid.
+    He wrote an essay proposing a new offence against the law of nations, which he called the crime of barbarity. In Poland,
+    the foreign minister Jozef Beck was displeased by his comments, and in 1934 Lemkin resigned as a prosecutor and went into
+    private practice in Warsaw. He went on writing books on criminal and financial law, and in 1937 he represented Poland
+    at a congress on criminal law in Paris.
+
+    '
+  images:
+  - {file: 'curid:184221418'}
+  - {file: 'curid:156564238'}
+  - {file: 'curid:190310200'}
+  - {file: 'curid:72661976'}
+- id: escape
+  chapter: V. Escape
+  date: 1939–1941
+  narration: 'On the sixth of September 1939, a week after Germany invaded Poland, Lemkin left Warsaw and headed east towards
+    his family. He was caught between the German army from the west and the Soviet army from the east, and barely escaped
+    capture. He crossed into Lithuania, and by the spring of 1940 he had reached Sweden, where he taught at the university
+    in Stockholm. There he began to collect the decrees and orders that the Germans issued in every country they occupied,
+    sure that official documents would reveal aims they did not state openly. He spent long days in the central library, translating
+    and comparing them. With the help of his old colleague McDermott, he was given permission to enter the United States,
+    and in 1941 he arrived to teach law at Duke University in North Carolina.
+
+    '
+  images:
+  - {file: 'curid:116748951'}
+  - {file: 'curid:184515289'}
+  - {file: 'curid:35106555'}
+- id: word
+  chapter: VI. A New Word
+  date: 1941–1944
+  narration: 'In America Lemkin worked as a consultant to the Board of Economic Warfare, and later as an adviser to the War
+    Department. He wrote a book analysing German rule in occupied Europe, law by law, and in November 1944 the Carnegie Endowment
+    for International Peace published it, as Axis Rule in Occupied Europe. In it he gave the crime a name. He joined the Greek
+    word genos, meaning a people, a tribe or a kind, to the Latin ending cide, a killing. Genocide, he wrote, does not necessarily
+    mean the immediate destruction of a nation. It means a coordinated plan of different actions aiming at the destruction
+    of the essential foundations of the life of national groups, with the aim of annihilating the groups themselves. His idea
+    was broader than killing. It included the destruction of a group''s culture, language, religion and economic life.
+
+    '
+  images:
+  - {file: 'curid:141597664'}
+  - {file: 'curid:41533312'}
+- id: loss
+  chapter: VII. Forty Nine
+  date: 1939–1945
+  narration: 'While he wrote, the crime he was describing was being committed against his own family. Lemkin lost forty nine
+    relatives in the Holocaust. The only members of his family in Europe who survived were his brother Elias, Elias''s wife
+    and their two sons, who had been sent to a Soviet labour camp. After the war Lemkin helped them emigrate to Montreal.
+    For the rest of his life he spoke of his work as a way of preventing future Hitlers.
+
+    '
+  images:
+  - {file: 'curid:44005900'}
+  - {file: 'curid:28850221'}
+  - {file: 'curid:100073472'}
+- id: nuremberg
+  chapter: VIII. Nuremberg
+  date: 1945–1946
+  narration: 'In 1945 and 1946 Lemkin was an adviser to Robert Jackson, the American Supreme Court justice who led the prosecution
+    at the international military tribunal at Nuremberg. All the prosecutors except the Americans mentioned the new concept
+    of genocide in court. But genocide was not yet a crime in any international law, and the Nazi leaders were tried for crimes
+    against peace, war crimes and crimes against humanity. To Lemkin, this was one reason the trials did not do complete justice
+    for the destruction of racial, ethnic and religious groups. The British lawyer Hersch Lauterpacht had championed crimes
+    against humanity, which protected individuals. Lemkin wanted a crime that protected groups, and that required proof of
+    intent to destroy them.
+
+    '
+  images:
+  - {file: 'curid:1192318'}
+  - {file: 'curid:90940990'}
+  - {file: 'curid:10101982'}
+  - {file: 'curid:31185969'}
+- id: un
+  chapter: IX. The Lobbyist
+  date: 1946–1948
+  narration: 'So Lemkin went to the United Nations. He presented a draft resolution to one country after another, trying to
+    persuade them to sponsor it, and with American support it reached the General Assembly. On the eleventh of December 1946,
+    at its first session, the General Assembly adopted Resolution 96, which declared genocide a crime under international
+    law and asked for a treaty to prevent and punish it. Lemkin worked on the drafts. He played down his own Zionist sympathies
+    to win support from Arab and Muslim delegations, and counted the Lebanese delegate Karim Azkoul among his allies. In the
+    negotiations the definition narrowed. At first the delegates voted to include political groups, but the Soviet Union and
+    a number of other states would not accept it, and they were left out.
+
+    '
+  images:
+  - {file: 'curid:17102513'}
+  - {file: 'curid:41533348'}
+  - {file: 'curid:44005927'}
+- id: convention
+  chapter: X. The Convention
+  date: 9 December 1948
+  narration: 'On the ninth of December 1948, at the Palais de Chaillot in Paris, the General Assembly adopted the Convention
+    on the Prevention and Punishment of the Crime of Genocide. It defined genocide as any of five acts committed with intent
+    to destroy, in whole or in part, a national, ethnical, racial or religious group as such. Killing members of the group.
+    Causing them serious bodily or mental harm. Deliberately imposing conditions of life calculated to destroy it. Imposing
+    measures to prevent births. Forcibly transferring its children to another group. It also made conspiracy, incitement,
+    attempt and complicity crimes, and it said that rulers and officials could be punished as well as private individuals.
+    The Convention came into force on the twelfth of January 1951, after the twentieth country ratified it.
+
+    '
+  images:
+  - {file: 'curid:122905944'}
+  - {file: 'curid:96453017'}
+  - {file: 'curid:14504947'}
+  - {file: 'curid:44006021'}
+- id: last
+  chapter: XI. The Last Years
+  date: 1948–1959
+  narration: 'Lemkin went on campaigning for ratification, country by country. He lectured at Yale, and in 1955 became a professor
+    of law at Rutgers. He was nominated for the Nobel Peace Prize ten times, and never received it. His own adopted country,
+    the United States, did not ratify the Convention in his lifetime. In his last years he lived in poverty in a New York
+    apartment. On the twenty eighth of August 1959 he died of a heart attack in New York, at the age of fifty nine. Only a
+    handful of people came to his funeral at Riverside Church. He left unfinished a three volume history of genocide, and
+    an autobiography he called Totally Unofficial.
+
+    '
+  images:
+  - {file: 'curid:41533353'}
+  - {file: 'curid:134067047'}
+  - {file: 'curid:134067045'}
+- id: cases
+  chapter: XII. Other Peoples
+  date: 1953–1957
+  narration: 'Lemkin did not think of genocide as something that had happened only to Jews or Armenians. In 1953, in a speech
+    in New York, he described the Soviet famine in Ukraine of the early 1930s as part of a deliberate programme of Soviet
+    Russification, and called it genocide. Between 1953 and 1957 he worked with representatives of several governments, among
+    them Egypt, to make genocide a crime in their own penal codes, and with lawyers from Arab delegations at the United Nations
+    to build a case against French officials over Algeria. His books and articles had also argued that colonial conquests
+    outside Europe could be genocide. He wanted the word to be used for every people that needed it.
+
+    '
+  images:
+  - {file: 'curid:41533348'}
+  - {file: 'curid:17102513'}
+- id: rain
+  chapter: XIII. Rain on a Fallow Plain
+  date: 1959–1998
+  narration: 'Near the end of his life Lemkin believed he had failed. The fact is, he wrote, that the rain of my work fell
+    on a fallow plain, only this rain was a mixture of the blood and tears of eight million innocent people throughout the
+    world. Included also were the tears of my parents and my friends. For decades the Convention was rarely used. The United
+    States became a party only in 1988, forty years after it was opened for signature, and with reservations. Then, in the
+    1990s, international tribunals were set up for the former Yugoslavia and for Rwanda, and in the case of Jean-Paul Akayesu
+    the tribunal for Rwanda handed down a landmark judgment on genocide. Lemkin''s word had become the law he wanted.
+
+    '
+  images:
+  - {file: 'curid:136122047'}
+  - {file: 'curid:4936727'}
+  - {file: 'curid:94953230'}
+- id: closing
+  narration: 'Today more than one hundred and fifty countries are party to the Genocide Convention, and its definition is
+    used by the International Criminal Court and written into the laws of many nations. Lemkin''s broader idea, that a people
+    can be destroyed through its culture, its language and its institutions as well as by killing, is still argued over by
+    lawyers and historians. But the word itself is used everywhere, in every language. Few people who say it know that it
+    was coined by one man, in a book on occupation law, in the middle of a war that destroyed his own family.
+
+    '
+  images:
+  - {file: 'curid:41533303'}
+  - {file: 'curid:141597664'}
+  - {file: 'curid:70073388'}
+summary: 'On 9 December 1948 the United Nations unanimously adopted the Genocide Convention. The real story of Raphael Lemkin,
+  the Polish Jewish lawyer who invented the word genocide: his childhood near Wolkowysk, the question he asked as a student
+  in Lwow after the 1921 Tehlirian trial, the Madrid proposal of 1933, his escape in 1939, Axis Rule in Occupied Europe in
+  1944, the forty nine relatives he lost in the Holocaust, Nuremberg, Resolution 96, the 1948 Convention and its five acts,
+  his death in poverty in 1959, and the first international conviction for genocide in 1998. Told with photographs and documents
+  of the time; no images of victims are shown.'
+localizations:
+  es:
+    title: 'Raphael Lemkin: el hombre que inventó la palabra genocidio'
+    subtitle: Cómo un abogado judío polaco, que perdió a cuarenta y nueve familiares en el Holocausto, dedicó su vida a convertir
+      la destrucción de un pueblo en un crimen del derecho internacional
+    summary: 'El 9 de diciembre de 1948 la ONU adoptó por unanimidad la Convención sobre el Genocidio. La historia real de
+      Raphael Lemkin: su pregunta de estudiante tras el juicio de Tehlirian en 1921, la propuesta de Madrid de 1933, su huida
+      en 1939, el libro de 1944 donde nació la palabra, Núremberg, la Resolución 96, la Convención de 1948 y su muerte en
+      la pobreza en 1959.'
+    chapters: ['París, 9 de diciembre de 1948', I. La granja cerca de Wolkowysk, II. La pregunta, III. El fiscal, IV. Madrid,
+      V. La huida, VI. Una palabra nueva, VII. Cuarenta y nueve, VIII. Núremberg, IX. El cabildero, X. La Convención, XI.
+        Los últimos años, XII. Otros pueblos, XIII. Lluvia sobre un campo en barbecho]
+  pt:
+    title: 'Raphael Lemkin: o homem que inventou a palavra genocídio'
+    subtitle: Como um advogado judeu polonês, que perdeu quarenta e nove parentes no Holocausto, dedicou a vida a tornar a
+      destruição de um povo um crime do direito internacional
+    summary: 'Em 9 de dezembro de 1948 a ONU adotou por unanimidade a Convenção sobre o Genocídio. A história real de Raphael
+      Lemkin: sua pergunta de estudante após o julgamento de Tehlirian em 1921, a proposta de Madri de 1933, a fuga em 1939,
+      o livro de 1944 em que a palavra nasceu, Nuremberg, a Resolução 96, a Convenção de 1948 e sua morte na pobreza em 1959.'
+    chapters: ['Paris, 9 de dezembro de 1948', I. A fazenda perto de Wolkowysk, II. A pergunta, III. O promotor, IV. Madri,
+      V. A fuga, VI. Uma palavra nova, VII. Quarenta e nove, VIII. Nuremberg, IX. O lobista, X. A Convenção, XI. Os últimos
+        anos, XII. Outros povos, XIII. Chuva sobre um campo em pousio]
+  fr:
+    title: 'Raphael Lemkin : l''homme qui a inventé le mot génocide'
+    subtitle: Comment un juriste juif polonais, qui perdit quarante-neuf proches dans la Shoah, consacra sa vie à faire de
+      la destruction d'un peuple un crime de droit international
+    summary: 'Le 9 décembre 1948, l''ONU adopta à l''unanimité la Convention sur le génocide. La vraie histoire de Raphael
+      Lemkin : sa question d''étudiant après le procès Tehlirian de 1921, la proposition de Madrid en 1933, sa fuite en 1939,
+      le livre de 1944 où naquit le mot, Nuremberg, la résolution 96, la Convention de 1948 et sa mort dans la pauvreté en
+      1959.'
+    chapters: ['Paris, 9 décembre 1948', I. La ferme près de Wolkowysk, II. La question, III. Le procureur, IV. Madrid, V.
+        La fuite, VI. Un mot nouveau, VII. Quarante-neuf, VIII. Nuremberg, IX. Le lobbyiste, X. La Convention, XI. Les dernières
+        années, XII. D'autres peuples, XIII. La pluie sur une terre en friche]
+  de:
+    title: 'Raphael Lemkin: Der Mann, der das Wort Völkermord erfand'
+    subtitle: Wie ein polnisch-jüdischer Jurist, der neunundvierzig Angehörige im Holocaust verlor, sein Leben dem Ziel widmete,
+      die Vernichtung eines Volkes zum Verbrechen nach Völkerrecht zu machen
+    summary: 'Am 9. Dezember 1948 nahm die UNO einstimmig die Völkermordkonvention an. Die wahre Geschichte Raphael Lemkins:
+      seine Frage als Student nach dem Tehlirian-Prozess 1921, der Vorschlag von Madrid 1933, die Flucht 1939, das Buch von
+      1944, in dem das Wort entstand, Nürnberg, Resolution 96, die Konvention von 1948 und sein Tod in Armut 1959.'
+    chapters: ['Paris, 9. Dezember 1948', I. Der Hof bei Wolkowysk, II. Die Frage, III. Der Staatsanwalt, IV. Madrid, V. Die
+        Flucht, VI. Ein neues Wort, VII. Neunundvierzig, VIII. Nürnberg, IX. Der Lobbyist, X. Die Konvention, XI. Die letzten
+        Jahre, XII. Andere Völker, XIII. Regen auf brachem Feld]

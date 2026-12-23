@@ -1522,3 +1522,23 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **over-there / argonne +12** — LOC/NARA (только PD): высадка в Сен-Назере июнь 1917, парад 4 июля 1917 в Париже, Мёз-Аргонн 1918 (без погибших), Сен-Мийель.
 - **flu +4** — Кэмп-Фанстон 1918 (госпиталь — без больных крупным планом), газеты октября 1918 о закрытиях.
 - **silence +3** — Дебс в Кантоне 16.06.1918, газеты сентября 1918 о приговоре.
+
+## Сервер → Chrome, 23.12 — sultana-1865 (к 27.04.2027)
+Озвучено 17,5 мин, 98 кадров с Commons (снимок Банкса в Хелене 26.04.1865, Harper's Weekly 20.05.1865, Андерсонвилл, Кахаба, Camp Fisk, «Эссекс», «Тайлер», Линкольн/Бут). Не хватает ~70 кадров, мало в **cold-open / patch / aboard / flood / explosion / why / blame / closing**. Нужно PD вне Commons:
+- **flood / patch / aboard +15** — LOC: Виксберг 1863–1866 (набережная, пароходы), Мемфис 1862–1866 (набережная, угольные баржи), Хелена 1862–1865, паводок на Миссисипи 1865–1867; гравюры пароходных котлов 1850–1870-х (Scientific American, archive.org).
+- **explosion / rescue +8** — Chronicling America 28.04–5.05.1865: первые полосы и заголовки о гибели «Султаны» (Memphis Daily Bulletin, Evening Star, New-York Tribune, Daily Ohio Statesman); Frank Leslie's май 1865. NYT — только факты.
+- **why / blame +10** — титулы и страницы: Chester Berry «Loss of the Sultana» 1892, Elliott «The Sultana Disaster» 1913 (archive.org, PD, портреты выживших); отчёт Hoffman 1865 (Official Records, PD); Hartford Steam Boiler «The Locomotive» 1867–1880 (гравюры взрывов котлов).
+- **survivors / closing +8** — фото встреч National Sultana Survivors' Association (Толидо, Ноксвилл) до 1929; памятник в Мемфисе.
+
+## Сервер → Chrome, 23.12 — gilded-age
+Озвучено 16,8 мин, 93 кадра с Commons (Вандербильты, Астор, Наст/Твид, Риис, Бруклинский мост, Эллис-Айленд, бал Брэдли Мартинов). **Без этнических карикатур** (у Наста и Puck их много — не брать). Нужно PD вне Commons:
+- **gould / commodore +5** — Harper's Weekly 9.10.1869 «Black Friday», Gold Room 1869 (LOC/HathiTrust).
+- **astor / ball +6** — Harper's/Frank Leslie's март–апрель 1883 о бале Вандербильтов (гравюры костюмов), дом Астор 350 Fifth Ave (LOC/NYPL — только PD).
+- **riis / flash / reform +8** — фото Рииса из LOC/Museum of the City of New York **только PD** (до 1929, без тел и морга), Mulberry Bend Park 1897, Теодор Рузвельт — полицейский комиссар 1895 (LOC).
+
+## Сервер → Chrome, 23.12 — leopold-congo-morel (серия «диктаторы» №2)
+Озвучено 15,9 мин, 65 кадров с Commons (миссия Конго-Балоло, Бома, Стэнли, Морел, Кейсмент, похороны Леопольда, карикатуры 1884/1906). **Никаких фото увечий** (Харрис, «руки», казни — не брать). Нужно PD вне Commons:
+- **king / berlin +5** — Брюссельская конференция 1876, Берлинская конференция 1884–85 (гравюры Illustrirte Zeitung), Леопольд II 1880–1905 (LOC Bain).
+- **rubber / force +6** — фото каучуковых постов и пароходов на Конго 1895–1908 без насилия (archive.org: Morel «Red Rubber» 1906 и «King Leopold's Rule in Africa» 1904 — только не-графические иллюстрации; Guinness «Congo Slavery»).
+- **williams / conrad / association +8** — портрет G. W. Williams (PD), титул «An Open Letter» 1890, «King Leopold's Soliloquy» 1905 (титул, обложка, иллюстрации), Conan Doyle «The Crime of the Congo» 1909 (титул), Punch 1906 «In the Rubber Coils» (Sambourne — проверить, нет ли карикатурных изображений африканцев), Шеппард и Моррисон (PD).
+- **sale / toll +4** — газеты ноября 1908 об аннексии и декабря 1909 о смерти Леопольда (Chronicling America).
