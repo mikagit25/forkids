@@ -1565,3 +1565,6 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
   - Houston Post 23.02.1913 p.1 — «Ten Thousand Soldiers to Mobilize», 4000 солдат в Галвестон (metapth605104);
   - Houston Post 27.03.1914 p.1 — «Mexicans still wage war around city of Torreon / Velasco and Villa both claim victory» (metapth605101) — aftermath.
   Текст заголовков осторожно: версия Уэрты «пытались бежать» — подавать как заявление Уэрты, не факт.
+- Chrome 23.12: для **tehlirian-trial-1921 (march / verdict)** — с Portal to Texas History (PD, кредит Portal), inbox/other:
+  - Brownsville Herald 3.06.1921 p.1 — заметка «ACQUIT ARMENIAN OF ASSASSINATION EX-TURKISH VIZIER» (AP, Berlin, June 3): вырезка `...-acquit-armenian-crop.jpg` (510×1190) + вся полоса. ВНИМАНИЕ: на той же полосе соседние заголовки «New and frightful massacres reported» (Самсун/Трапезунд 1921) и «Tulsa race war» — в кадр не брать, только вырезку.
+  - 15–16.03.1921 p.1 — заметки AP «Talaat Pasha… was assassinated in Charlottenburg» в Austin American (16.03), Galveston Tribune (15.03), Brownwood Bulletin (15.03) — заметки небольшие, ищите по OCR «Talaat» на p.1 (текст: https://texashistory.unt.edu/ark:/67531/metapth1525688/m1/1/ocr/ и т.п.).
