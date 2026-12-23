@@ -1,0 +1,27 @@
+episodes: [news-1927-01-d2, news-1927-01-d3]
+source: The Portal to Texas History (texashistory.unt.edu) — files in inbox/other
+collected: 2026-12-23
+license: "US newspapers published 1927 are public domain (since 1.1.2023). Portal terms of use ask for credit: 'Courtesy of Johnson County Historical Collective / The Portal to Texas History'."
+items:
+  - episode: news-1927-01-d3
+    gap: baylor
+    file: inbox/other/portaltx-1927-01-23-cleburne-morning-review-p1-ten-baylor-boys-die.jpg
+    size: 1500x1886
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1666800/m1/1/"
+    caption: "Cleburne Morning Review, Sunday 23 Jan 1927, p.1 — banner 'TEN BAYLOR BOYS DIE IN RAILWAY CROSSING ACCIDENT', 'Round Rock is Scene of Awful Tragedy Saturday'; also 'Chinese Riot at Shanghai'"
+    note: "headline crop for cold-open; scan is only 1500 px wide (microfilm)"
+  - episode: news-1927-01-d2
+    gap: texas
+    file: inbox/other/portaltx-1927-01-19-cleburne-morning-review-p1-governor-moody.jpg
+    size: "~1500 wide"
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1666796/m1/1/"
+    caption: "Cleburne Morning Review, Wed 19 Jan 1927, p.1 — 'GOVERNOR MOODY ASKS CO-OPERATION OF LEGISLATURE' (day after the 18 Jan inauguration)"
+  - episode: news-1927-01-d2
+    gap: cold-open / other news
+    file: inbox/other/portaltx-1927-01-18-cleburne-morning-review-p1-nicaragua.jpg
+    size: "~1500 wide"
+    source_url: "https://texashistory.unt.edu/ark:/67531/metapth1666795/m1/1/"
+    caption: "Cleburne Morning Review, Tue 18 Jan 1927, p.1 — 'Nicaraguan President Declines Costa Rican Mediation'"
+more_in_portal:
+  - "Same title, consecutive ids: metapth1666793 (~15 Jan), 1666794 (~16 Jan, 'Nutt is strong witness...'), 1666797 (20 Jan), 1666798 (21 Jan) — Cleburne Morning Review Jan 1927; Frank L. Smith (19 Jan) likely in 20/21 Jan issues"
+  - "Other Jan 1927 issues mentioning Round Rock/Baylor: Taylor High Cotton Boll 25.01 (metapth1945503), Granger News 27.01 (metapth410775), Ferguson Forum 27.01 (metapth1846113), Bartlett Tribune 28.01 (metapth76172), Simmons Brand 29.01 (metapth96642)"
