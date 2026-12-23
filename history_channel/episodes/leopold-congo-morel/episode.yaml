@@ -1,0 +1,467 @@
+title: 'King Leopold''s Congo: The Clerk, the Consul and the Campaign That Exposed Him'
+intro_chapter: Antwerp, about 1900
+subtitle: How a Belgian king owned a country in Africa as his private property, and how a shipping clerk, a British consul,
+  missionaries and Mark Twain forced him to give it up
+slug: leopold-congo-morel
+language: en
+era:
+- 1876
+- 1930
+visual_context: Congo Free State 1885 1908 Leopold II Belgium Stanley Berlin Conference Boma Congo River steamer rubber Force
+  Publique E. D. Morel Roger Casement Congo Reform Association missionaries Brussels
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1904
+  mood: tense
+thumbnail:
+  scene: cold-open
+  big: KING LEOPOLD'S CONGO
+  small: 1885–1908
+tags:
+- Congo Free State
+- King Leopold II
+- Leopold II of Belgium
+- Belgian Congo
+- E. D. Morel
+- Roger Casement
+- Casement Report
+- Congo Reform Association
+- George Washington Williams
+- crimes against humanity
+- Henry Morton Stanley
+- Berlin Conference
+- red rubber
+- Force Publique
+- William Henry Sheppard
+- Alice Seeley Harris
+- Mark Twain
+- King Leopold's Soliloquy
+- Arthur Conan Doyle
+- The Crime of the Congo
+- Joseph Conrad
+- Heart of Darkness
+- colonial history
+- African history
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: Congo Free State; Atrocities in the Congo Free State; Leopold II of Belgium; E. D. Morel; Roger Casement; Casement
+  Report; Congo Reform Association; King Leopold''s Soliloquy; Henry Morton Stanley; Berlin Conference; Force Publique; George
+  Washington Williams; William Henry Sheppard; Alice Seeley Harris; Heart of Darkness'
+scenes:
+- id: cold-open
+  narration: 'Around the year 1900, a young clerk at a Liverpool shipping company noticed something odd in the books. His
+    company''s ships came back to Antwerp from the Congo loaded with rubber and ivory, worth a fortune. But on the way out,
+    they carried little that could be traded. Guns, ammunition, chains. If nothing was being sold to the Congolese in exchange,
+    the clerk reasoned, then the rubber was being taken from them by force. The clerk was Edmund Dene Morel. The colony was
+    the Congo Free State, a territory in the heart of Africa more than seventy times the size of Belgium, owned not by a country
+    but by one man, King Leopold the second. This is the story of how Leopold got the Congo, what happened there, and how
+    a campaign of ordinary people made the world look.
+
+    '
+  images:
+  - file: curid:30892550
+  - file: curid:84788167
+  - file: curid:30893554
+  - file: curid:30895876
+- id: king
+  chapter: I. A Colony for a King
+  date: 1865–1876
+  narration: 'Leopold the second became king of the Belgians in 1865, at the age of thirty. He wanted a colony, for himself.
+    In 1876 he invited explorers, geographers and philanthropists to a geographical conference in Brussels, and proposed an
+    international association to bring civilisation to central Africa and to fight the slave trade there. He was elected its
+    chairman. The association was presented as a scientific and humanitarian body. In practice it became a way for Leopold
+    to lay claim, under a philanthropic name, to a territory that no European power had yet taken.
+
+    '
+  images:
+  - file: curid:150183233
+  - file: curid:65149242
+  - file: curid:161553998
+  - file: curid:128357460
+- id: stanley
+  chapter: II. Stanley
+  date: 1874–1884
+  narration: 'The man he needed was Henry Morton Stanley, the Welsh-American journalist famous for finding David Livingstone.
+    Between 1874 and 1877 Stanley crossed Africa and followed the Congo River to the Atlantic, reaching Boma near its mouth
+    after nine hundred and ninety nine days, with a hundred and fourteen of the two hundred and twenty eight people who had
+    set out. When the British showed no interest, Leopold hired him. From 1879 to 1884 Stanley worked in the Congo basin for
+    the king, building a road from the lower river up to Stanley Pool, putting steamers on the upper river, and collecting
+    treaties from local chiefs. The treaties, long documents in a language the chiefs did not understand, signed over their
+    land.
+
+    '
+  images:
+  - file: curid:3628808
+  - file: curid:70032502
+  - file: curid:120738518
+  - file: curid:9966202
+  - file: curid:1453896
+  - file: curid:125011570
+  maps:
+  - match: From 1879 to 1884 Stanley worked in the Congo basin
+    sentences: 2
+    style: route
+    title: Up the Congo, 1879–1884
+    region:
+    - 10
+    - -9
+    - 28
+    - 4
+    points:
+    - - 12.3
+      - -6.0
+      - Mouth of the Congo
+    - - 13.05
+      - -5.85
+      - Boma
+    - - 13.45
+      - -5.82
+      - Matadi
+    - - 15.3
+      - -4.32
+      - Stanley Pool
+    - - 18.27
+      - 0.05
+      - Equateur
+    - - 25.19
+      - 0.52
+      - Stanley Falls
+- id: berlin
+  chapter: III. Berlin
+  date: 1884–1885
+  narration: 'Leopold''s campaign for recognition was skilful. He made promises of open trade to Britain and Germany, offered
+    France the first option to buy the territory if he ever sold it, and he sent the American president carefully edited copies
+    of Stanley''s treaties. In April 1884 the United States became the first country to recognise his claim. In November 1884
+    Otto von Bismarck opened a conference in Berlin of fourteen nations to settle the question of the Congo. The powers agreed
+    that trade there would be open to all, without tariffs, and that the slave trade would be suppressed. Leopold''s association
+    received the largest share, about two and a third million square kilometres, with perhaps thirty million people. In 1885
+    he named it the Congo Free State. It was not a colony of Belgium. It was his. He never once went there.
+
+    '
+  images:
+  - file: curid:94066589
+  - file: curid:94114880
+  - file: curid:84788167
+  - file: curid:10006324
+- id: rubber
+  chapter: IV. Ivory and Rubber
+  date: 1887–1903
+  narration: 'By 1890 the king was deep in debt. Then the world changed in his favour. In 1887 John Boyd Dunlop invented the
+    inflatable rubber tyre, and bicycles, then cars, made the demand for rubber soar. In 1891 and 1892 Leopold issued decrees
+    that made almost everything the forest produced, all ivory and rubber, the property of the state. Villages were given
+    quotas of rubber to deliver, at a price set by the state, as well as food for the posts. The rubber came from wild vines
+    in the rain forest, not from plantation trees as in Brazil. To collect it, workers slashed the vines and let the latex
+    dry on their own bodies, then scraped it off their skin, often taking their hair with it. The men spent so long in the
+    forest searching for vines that, as one refugee later said, the women had to give up cultivating the fields, and people
+    starved. Officials were paid commissions on what their districts produced. By the late 1890s rubber had overtaken ivory
+    as the Free State''s great source of money, and the peak came in 1903.
+
+    '
+  images:
+  - file: curid:30893866
+  - file: curid:30893334
+  - file: curid:30896007
+  - file: curid:31999401
+  - file: curid:42893294
+- id: force
+  chapter: V. The Force Publique
+  date: 1890s–1900s
+  narration: 'The quotas were enforced by the Force Publique, Leopold''s private army, with European officers and African
+    soldiers, many of them recruited far from home or taken as children. Soldiers took women and children as hostages until
+    the men brought in enough rubber. Villages that failed to meet the quota were burned. People were flogged with the chicotte,
+    a whip of dried hippopotamus hide. Soldiers were ordered to account for every cartridge they used, and to bring back the
+    right hand of each person they had shot, and the collection of hands became the most notorious symbol of the regime. One
+    refugee described it simply. We were always in the forest to find the rubber vines. When we failed and our rubber was
+    short, the soldiers came to our towns and killed us.
+
+    '
+  images:
+  - file: curid:94029002
+  - file: curid:30895899
+  - file: curid:30895526
+  - file: curid:30896038
+- id: williams
+  chapter: VI. The Open Letter
+  date: 1890
+  narration: 'The first public accusation came from an American. George Washington Williams was a Civil War veteran, a Baptist
+    minister, a lawyer and a historian, and the first African American elected to the Ohio legislature. He had met Leopold
+    and been impressed by him. In 1890 he travelled to the Congo to see the king''s work for himself, and was shocked by what
+    he found. On the eighteenth of July 1890 he wrote an open letter to His Serene Majesty Leopold the second, describing
+    the abuses in detail, and he described them as crimes against humanity, one of the first uses of that phrase. Williams
+    had fought as a boy of fourteen in the Union Army, under an assumed name. He did not live to see the campaign his letter
+    began. He died of tuberculosis in Blackpool, England, in August 1891, at the age of forty one.
+
+    '
+  images:
+  - file: curid:139160450
+  - file: curid:47616923
+  - file: curid:30893554
+- id: conrad
+  chapter: VII. Heart of Darkness
+  date: 1890–1899
+  narration: 'In the same year, 1890, a Polish born sailor named Joseph Conrad came to the Congo to captain a river steamer
+    for a Belgian trading company. There he met a young Irishman working in the Congo, Roger Casement, and liked him at once.
+    Conrad''s months on the river stayed with him. In 1899 he published Heart of Darkness, the story of a steamer captain
+    sent up an African river to find an ivory trader named Kurtz, who has made himself master of the people around his station.
+
+    '
+  images:
+  - file: curid:98259540
+  - file: curid:30896064
+  - file: curid:30895922
+- id: morel
+  chapter: VIII. The Clerk
+  date: 1891–1903
+  narration: 'Morel had been born in Paris in 1873, the son of a French civil servant and an English Quaker mother. In 1891
+    he became a clerk at Elder Dempster, the Liverpool shipping firm that held the contract for the route between Antwerp
+    and Boma. Because he spoke French, he was often sent to Belgium, where he saw the Free State''s shipping accounts. The
+    ships to the Congo carried guns, chains and explosives. The ships from the Congo came back full of rubber and ivory. When
+    he raised it with the head of the company, he was offered a promotion overseas, and then a well paid consultancy, in exchange
+    for his silence. He refused both. In 1901 he left the company to become a full time journalist, and in 1903 he founded
+    his own paper, the West African Mail.
+
+    '
+  images:
+  - file: curid:52006509
+  - file: curid:30895492
+  - file: curid:30895447
+  - file: curid:30893199
+  maps:
+  - match: the Liverpool shipping firm that held the contract
+    sentences: 1
+    style: route
+    title: Antwerp to Boma
+    region:
+    - -22
+    - -10
+    - 16
+    - 55
+    points:
+    - - 4.4
+      - 51.22
+      - Antwerp
+    - - 13.05
+      - -5.85
+      - Boma
+- id: casement
+  chapter: IX. The Consul
+  date: 1903–1904
+  narration: 'In May 1903 the British House of Commons passed a resolution reminding the powers that the Free State had promised
+    to govern its people with humanity and to allow free trade. The Foreign Office instructed its consul at Boma, Roger Casement,
+    to go up country and investigate. Casement travelled for weeks in the upper Congo basin, interviewing workers, overseers
+    and soldiers. His report, published in 1904, ran to forty pages, with twenty more pages of statements from Congolese witnesses.
+    The root of the evil, he had written to the Foreign Office, lies in the fact that the government of the Congo is above
+    all a commercial trust. Just before the report came out, a mutual friend introduced Casement to Morel.
+
+    '
+  images:
+  - file: curid:67329980
+  - file: curid:151638248
+  - file: curid:31999863
+  - file: curid:30895829
+- id: association
+  chapter: X. The Congo Reform Association
+  date: 1904–1909
+  narration: 'Casement could not lead a public campaign while he served as a consul, so he persuaded Morel to found the Congo
+    Reform Association in 1904, with Morel at its head. Missionaries sent eyewitness accounts and photographs. The British
+    missionary Alice Seeley Harris had photographed the victims at her mission station, and in 1906 she and her husband John
+    showed her pictures at two hundred meetings in forty nine American cities by magic lantern. The African American missionary
+    William Sheppard reported on a massacre by soldiers sent to collect taxes, and was later sued for libel by a rubber company,
+    and acquitted. Mark Twain wrote King Leopold''s Soliloquy in 1905, a satire in which the king raves in his own defence,
+    and Arthur Conan Doyle wrote The Crime of the Congo.
+
+    '
+  images:
+  - file: curid:30895737
+  - file: curid:30895823
+  - file: curid:110414137
+  - file: curid:30893256
+  - file: curid:30895802
+  - file: curid:94072381
+- id: commission
+  chapter: XI. The Commission
+  date: 1904–1906
+  narration: 'In Belgium, the socialist leader Emile Vandervelde and other critics in parliament forced a reluctant king to
+    appoint his own commission of inquiry. In 1905 it reported, and confirmed the substance of Casement''s report. Officials
+    responsible for killings during a rubber collecting expedition in 1903 were arrested and punished. The king offered reforms.
+    But international opinion had turned against his personal rule, and the question became who would take the Congo from
+    him. Belgium, the obvious candidate, spent two years debating it.
+
+    '
+  images:
+  - file: curid:30895899
+  - file: curid:30893610
+  - file: curid:30895851
+- id: sale
+  chapter: XII. The Sale
+  date: 1908–1909
+  narration: 'On the fifteenth of November 1908 the Belgian parliament annexed the Congo Free State, and it became the Belgian
+    Congo. Leopold did not give it away. The deal cost Belgium two hundred and fifteen and a half million francs, to pay off
+    the Free State''s debts and bond holders, forty five and a half million for the king''s building projects in Belgium,
+    and fifty million for Leopold himself. Before the handover, the archives of the Free State were burned. According to his
+    aide, the king said that the Congo had been taken from him, but they have no right to know what I did there. Leopold died
+    at Laeken on the seventeenth of December 1909. As his funeral procession passed through Brussels, the crowd booed.
+
+    '
+  images:
+  - file: curid:166777553
+  - file: curid:167933119
+  - file: curid:66864350
+  - file: curid:988098
+  - file: curid:166777424
+- id: toll
+  chapter: XIII. How Many
+  date: 1885–1924
+  narration: 'How many people died in the Congo Free State is still argued over. There was no census until 1924, when the
+    population was counted at about ten million. Morel believed the country had once held twenty million people, and Twain
+    wrote of ten million dead. The historian Adam Hochschild, drawing on the work of the anthropologist Jan Vansina and on
+    a Belgian government commission of 1919, which said the population had fallen by about half, suggested a figure of around
+    ten million. Vansina himself later revised his view, arguing that the worst losses in the rubber regions should not be
+    applied to the whole country. More recent demographic research suggests a fall of more than a million people, from disease,
+    famine, violence, lower birth rates and flight. Every estimate agrees that the population fell. How far, the records that
+    were burned can no longer say.
+
+    '
+  images:
+  - file: curid:30896038
+  - file: curid:30893061
+  - file: curid:30895642
+- id: after
+  chapter: XIV. Afterwards
+  date: 1910–1970
+  narration: 'The Congo Reform Association dissolved itself in 1913. Its leaders went in very different directions. Casement
+    was knighted in 1911 for exposing abuses in the rubber trade of the Peruvian Amazon. During the First World War he sought
+    German help for an Irish rising, and in 1916 he was executed for high treason. Morel became a leader of the British anti-war
+    movement and was jailed for six months in 1917. After the war he led a campaign accusing Black French colonial troops
+    in the occupied Rhineland of outrages, in language that was openly racist. In 1922 he was elected to Parliament for Labour,
+    defeating Winston Churchill, and he died in 1924. Alice Seeley Harris lived to the age of one hundred, and was interviewed
+    by the BBC in 1970.
+
+    '
+  images:
+  - file: curid:101443178
+  - file: curid:66975251
+  - file: curid:67772044
+  - file: curid:30893452
+- id: closing
+  narration: 'King Leopold''s Congo had been created at an international conference in the name of humanity and free trade.
+    It was brought down by a shipping clerk who read the accounts, a consul who went to look, missionaries with cameras, and
+    writers who would not let the subject drop. Much of the evidence was destroyed in 1908. What survives are the reports,
+    the letters, the pamphlets and the photographs that the campaign carried around the world, and the questions they raised
+    about what one man, or one country, could be allowed to do to another people far away.
+
+    '
+  images:
+  - file: curid:30893554
+  - file: curid:30892550
+  - file: curid:30893866
+summary: 'From 1885 to 1908 the Congo Free State, a territory more than seventy times the size of Belgium, was the private
+  property of King Leopold II. The real story: the Brussels conference of 1876, Henry Morton Stanley''s treaties, the Berlin
+  Conference, the rubber boom and the quotas, the Force Publique, George Washington Williams''s open letter and the phrase
+  crimes against humanity, Joseph Conrad and Heart of Darkness, the shipping clerk E. D. Morel, Roger Casement''s report,
+  the Congo Reform Association, Alice Seeley Harris, William Sheppard, Mark Twain and Arthur Conan Doyle, the annexation of
+  1908 and the burned archives, and the long argument over the death toll. Told with photographs, maps and cartoons of the
+  time; no photographs of mutilations are shown.'
+localizations:
+  es:
+    title: 'El Congo del rey Leopoldo: el empleado, el cónsul y la campaña que lo desenmascaró'
+    subtitle: Cómo un rey belga poseyó un país africano como propiedad privada, y cómo un empleado naviero, un cónsul británico,
+      misioneros y Mark Twain lo obligaron a renunciar a él
+    summary: 'De 1885 a 1908 el Estado Libre del Congo fue propiedad privada del rey Leopoldo II. La historia real: Stanley
+      y sus tratados, la Conferencia de Berlín, el caucho y las cuotas, la Force Publique, la carta abierta de George Washington
+      Williams, Conrad y El corazón de las tinieblas, E. D. Morel, el informe Casement, la Asociación para la Reforma del
+      Congo, Mark Twain y Conan Doyle, la anexión de 1908 y el debate sobre el número de muertos.'
+    chapters:
+    - Amberes, hacia 1900
+    - I. Una colonia para un rey
+    - II. Stanley
+    - III. Berlín
+    - IV. Marfil y caucho
+    - V. La Force Publique
+    - VI. La carta abierta
+    - VII. El corazón de las tinieblas
+    - VIII. El empleado
+    - IX. El cónsul
+    - X. La Asociación para la Reforma del Congo
+    - XI. La comisión
+    - XII. La venta
+    - XIII. Cuántos
+    - XIV. Después
+  pt:
+    title: 'O Congo do rei Leopoldo: o escriturário, o cônsul e a campanha que o desmascarou'
+    subtitle: Como um rei belga possuiu um país africano como propriedade particular, e como um escriturário de navegação,
+      um cônsul britânico, missionários e Mark Twain o obrigaram a abrir mão dele
+    summary: 'De 1885 a 1908 o Estado Livre do Congo foi propriedade particular do rei Leopoldo II. A história real: Stanley
+      e seus tratados, a Conferência de Berlim, a borracha e as cotas, a Force Publique, a carta aberta de George Washington
+      Williams, Conrad e O Coração das Trevas, E. D. Morel, o relatório Casement, a Associação para a Reforma do Congo, Mark
+      Twain e Conan Doyle, a anexação de 1908 e o debate sobre o número de mortos.'
+    chapters:
+    - Antuérpia, por volta de 1900
+    - I. Uma colônia para um rei
+    - II. Stanley
+    - III. Berlim
+    - IV. Marfim e borracha
+    - V. A Force Publique
+    - VI. A carta aberta
+    - VII. O Coração das Trevas
+    - VIII. O escriturário
+    - IX. O cônsul
+    - X. A Associação para a Reforma do Congo
+    - XI. A comissão
+    - XII. A venda
+    - XIII. Quantos
+    - XIV. Depois
+  fr:
+    title: 'Le Congo du roi Léopold : le commis, le consul et la campagne qui l''ont démasqué'
+    subtitle: Comment un roi belge posséda un pays africain comme propriété privée, et comment un commis d'armateur, un consul
+      britannique, des missionnaires et Mark Twain l'obligèrent à y renoncer
+    summary: 'De 1885 à 1908, l''État indépendant du Congo fut la propriété privée du roi Léopold II. La vraie histoire :
+      Stanley et ses traités, la conférence de Berlin, le caoutchouc et les quotas, la Force publique, la lettre ouverte de
+      George Washington Williams, Conrad et Au cœur des ténèbres, E. D. Morel, le rapport Casement, la Congo Reform Association,
+      Mark Twain et Conan Doyle, l''annexion de 1908 et le débat sur le nombre de morts.'
+    chapters:
+    - Anvers, vers 1900
+    - I. Une colonie pour un roi
+    - II. Stanley
+    - III. Berlin
+    - IV. Ivoire et caoutchouc
+    - V. La Force publique
+    - VI. La lettre ouverte
+    - VII. Au cœur des ténèbres
+    - VIII. Le commis
+    - IX. Le consul
+    - X. La Congo Reform Association
+    - XI. La commission
+    - XII. La vente
+    - XIII. Combien
+    - XIV. Après
+  de:
+    title: 'König Leopolds Kongo: Der Angestellte, der Konsul und die Kampagne, die ihn entlarvte'
+    subtitle: Wie ein belgischer König ein afrikanisches Land als Privatbesitz besaß und wie ein Reederei-Angestellter, ein
+      britischer Konsul, Missionare und Mark Twain ihn zwangen, es aufzugeben
+    summary: 'Von 1885 bis 1908 war der Kongo-Freistaat Privatbesitz König Leopolds II. Die wahre Geschichte: Stanley und
+      seine Verträge, die Berliner Konferenz, Kautschuk und Quoten, die Force Publique, der offene Brief von George Washington
+      Williams, Conrad und Herz der Finsternis, E. D. Morel, der Casement-Bericht, die Congo Reform Association, Mark Twain
+      und Conan Doyle, die Annexion von 1908 und der Streit um die Zahl der Toten.'
+    chapters:
+    - Antwerpen, um 1900
+    - I. Eine Kolonie für einen König
+    - II. Stanley
+    - III. Berlin
+    - IV. Elfenbein und Kautschuk
+    - V. Die Force Publique
+    - VI. Der offene Brief
+    - VII. Herz der Finsternis
+    - VIII. Der Angestellte
+    - IX. Der Konsul
+    - X. Die Congo Reform Association
+    - XI. Die Kommission
+    - XII. Der Verkauf
+    - XIII. Wie viele
+    - XIV. Danach

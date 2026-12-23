@@ -1,0 +1,424 @@
+title: 'The Sultana, 1865: The Worst Maritime Disaster in American History'
+intro_chapter: The Mississippi, 27 April 1865
+subtitle: How a steamboat built for 376 passengers left Vicksburg with more than two thousand people on board, most of them
+  Union soldiers just freed from Confederate prisons
+slug: sultana-1865
+language: en
+era: [1863, 1890]
+visual_context: Sultana steamboat 1865 Mississippi River Civil War Vicksburg Memphis Helena Andersonville Cahaba paroled prisoners
+  Lincoln assassination steamboat explosion
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1865, mood: tense}
+thumbnail: {scene: cold-open, big: THE SULTANA, small: APRIL 1865}
+tags: [Sultana, Sultana disaster, Sultana steamboat, 1865, worst maritime disaster in US history, Mississippi River, steamboat
+    explosion, boiler explosion, Civil War, Union prisoners of war, Andersonville, Cahaba prison, Camp Fisk, Vicksburg, Memphis,
+  Helena Arkansas, Captain J. Cass Mason, Reuben Hatch, Abraham Lincoln assassination, John Wilkes Booth, Titanic of the Mississippi,
+  American history, history documentary, Archive Tales]
+references: ['Wikipedia: Sultana (steamboat); Cahaba Prison; Andersonville Prison; American Civil War prison camps; Assassination
+    of Abraham Lincoln; John Wilkes Booth; Memphis National Cemetery; Hartford Steam Boiler; Helena, Arkansas']
+scenes:
+- id: cold-open
+  narration: 'On the twenty sixth of April 1865, a photographer in Helena, Arkansas, took a picture of a steamboat tied up
+    at the river bank. Her decks were black with people. They were standing on the roofs, crowded along the rails, packed
+    so tightly that there was hardly room to sit down. Most of them were Union soldiers, just released from Confederate prison
+    camps, going home at the end of the Civil War. The boat was the Sultana. She had been built to carry three hundred and
+    seventy six passengers. That day she was carrying more than two thousand people. A little more than twenty four hours
+    after the photograph was taken, at two in the morning, her boilers exploded on the Mississippi north of Memphis. About
+    eleven hundred people died, more than on any other ship in American history. And almost no one remembers her name.
+
+    '
+  images:
+  - {file: 'curid:4922812'}
+  - {file: 'curid:81882289'}
+  - {file: 'curid:67146086'}
+- id: boat
+  chapter: I. The Boat
+  date: 1863
+  narration: 'The Sultana was launched in Cincinnati on the third of January 1863, the fifth steamboat to carry that name.
+    She was a wooden side-wheeler, two hundred and sixty feet long, built for the cotton trade on the lower Mississippi. For
+    two years she ran a regular route between St. Louis and New Orleans, and the army often hired her to carry troops. Her
+    two paddle wheels were driven by four boilers of a newer type, called tubular boilers. Each was eighteen feet long and
+    packed with twenty four iron flues, five inches wide, running through the water. They made twice as much steam from the
+    same fuel as the old kind. But they had a weakness. The water around the flues had to be kept at the right level all the
+    time. Muddy river water left sediment between the tubes, and the narrow spaces were hard to clean. If the water ran low,
+    the iron could overheat in spots, and an overheated boiler could burst. And the whole boat, like most steamboats of the
+    time, was made of light wood covered in paint and varnish.
+
+    '
+  images:
+  - {file: 'curid:65585174'}
+  - {file: 'curid:65585207'}
+  - {file: 'curid:63293763'}
+  - {file: 'curid:169513449'}
+  - {file: 'curid:66401748'}
+  - {file: 'curid:60870489'}
+  - {file: 'curid:17319164'}
+  - {file: 'curid:61598772'}
+- id: prisoners
+  chapter: II. The Prisoners
+  date: 1863–1865
+  narration: 'Early in the war, captured soldiers were usually exchanged within weeks. A prisoner could be released on parole,
+    promising not to fight again until he was exchanged for a man of the same rank on the other side. In 1863 the system broke
+    down, when the Confederacy refused to treat captured Black soldiers the same as white ones. In 1864 General Ulysses Grant,
+    knowing that the South needed its men back far more than the North did, opposed wholesale exchanges. The prison camps
+    filled up. At Andersonville in Georgia, about forty five thousand Union soldiers were held during the war, and nearly
+    thirteen thousand of them died. At Cahaba in Alabama, a cotton warehouse built for about five hundred prisoners held more
+    than three thousand by March 1865. Cahaba had one of the lowest death rates of any prison of the war, but its water was
+    unsafe and its men were plagued by fleas.
+
+    '
+  images:
+  - {file: 'curid:65804248'}
+  - file: curid:66220886
+    crop: [0.25, 0.25, 0.76, 0.57]
+  - file: curid:66220848
+    crop: [0.25, 0.25, 0.76, 0.57]
+  - {file: 'curid:68399029'}
+  - {file: 'curid:65803917'}
+  - {file: 'curid:67966119'}
+  - file: curid:66220910
+    crop: [0.25, 0.25, 0.76, 0.57]
+  - {file: 'curid:66220968'}
+  - {file: 'curid:65804342'}
+  - {file: 'curid:66024894'}
+  - {file: 'curid:65804125'}
+  - {file: 'curid:61639594'}
+  - {file: 'curid:61571976'}
+  - {file: 'curid:69434714'}
+  - {file: 'curid:47048808'}
+  - {file: 'curid:68400172'}
+- id: camp
+  chapter: III. Camp Fisk
+  date: March–April 1865
+  narration: 'Early in 1865, as the war came to its end, exchanges began again. The prisoners of Cahaba were marched out in
+    March, and thousands of men from Cahaba and Andersonville were brought to a small parole camp outside Vicksburg, Mississippi,
+    known as Camp Fisk, to wait for a boat to take them north. On the ninth of April General Lee surrendered at Appomattox.
+    The men at Camp Fisk had survived the war and the prisons. All they needed now was a ride home. Most of them came from
+    Ohio, Michigan, Indiana, Kentucky, Tennessee and West Virginia. Many were still weak from illness and hunger, but in the
+    camp they had begun to get their strength back.
+
+    '
+  images:
+  - file: curid:68106398
+    crop: [0, 0, 1, 0.6]
+  - file: curid:53249571
+    crop: [0.05, 0.06, 0.5, 0.92]
+  - file: curid:53249579
+    crop: [0, 0, 0.5, 1]
+  - file: curid:68010292
+    crop: [0.15, 0.12, 0.85, 0.75]
+  - file: curid:67744446
+    crop: [0.15, 0.12, 0.85, 0.75]
+  - {file: 'curid:68382141'}
+  - {file: 'curid:44522850'}
+- id: news
+  chapter: IV. The News
+  date: 15 April 1865
+  narration: 'Under Captain James Cass Mason of St. Louis, the Sultana left St. Louis on the thirteenth of April, bound for
+    New Orleans. On the morning of the fifteenth she was tied up at Cairo, Illinois, when word arrived that President Abraham
+    Lincoln had been shot in Washington. Telegraph lines to the South had been almost entirely cut by the war. So Captain
+    Mason grabbed an armload of Cairo newspapers and headed downriver, carrying the news of Lincoln''s death to the towns
+    of the lower Mississippi. The Sultana was one of the boats that told the South the president was dead.
+
+    '
+  images:
+  - {file: 'curid:65721345'}
+  - {file: 'curid:76531451'}
+  - {file: 'curid:61644996'}
+  - {file: 'curid:65647050'}
+  - {file: 'curid:67047327'}
+  - {file: 'curid:143435307'}
+  - {file: 'curid:78096583'}
+  maps:
+  - match: the Sultana left St. Louis on the thirteenth of April
+    sentences: 2
+    style: route
+    title: The Sultana's last trip, April 1865
+    region: [-95, 28.5, -86, 39.5]
+    points:
+    - [-90.2, 38.63, St. Louis]
+    - [-89.18, 37.0, Cairo]
+    - [-90.05, 35.15, Memphis]
+    - [-90.59, 34.53, Helena]
+    - [-90.88, 32.35, Vicksburg]
+    - [-90.07, 29.95, New Orleans]
+- id: deal
+  chapter: V. The Deal
+  date: April 1865
+  narration: 'At Vicksburg, Mason was approached by Captain Reuben Hatch, the army''s chief quartermaster there. The government
+    would pay any steamboat two dollars and seventy five cents for every enlisted man it carried north, and eight dollars
+    for every officer. Hatch knew that Mason needed money. He offered to guarantee him a full load of about a thousand prisoners,
+    if Mason would give him a kickback. Mason agreed. Hatch was a man with a long record of corruption and incompetence, who
+    had kept his job through political connections. His older brother, Ozias Hatch, was an Illinois politician and a close
+    friend of President Lincoln. Hatch had faced court-martial charges before, and had escaped them with letters of recommendation
+    from Lincoln and from Grant.
+
+    '
+  images:
+  - {file: 'curid:65657398'}
+  - {file: 'curid:66367646'}
+  - {file: 'curid:43601061'}
+  - {file: 'curid:64502263'}
+  - {file: 'curid:68243179'}
+  - {file: 'curid:21189446'}
+- id: patch
+  chapter: VI. The Patch
+  date: 21–24 April 1865
+  narration: 'The Sultana went on to New Orleans and left again on the twenty first of April, heading north with about seventy
+    cabin and deck passengers, some livestock, and a crew of eighty five. About ten hours below Vicksburg one of her four
+    boilers sprang a leak, and she limped into Vicksburg on reduced steam. A mechanic was brought aboard. He wanted to cut
+    out the ruptured seam and replace it. That would take two or three days, and by then the prisoners would have been sent
+    home on other boats. So the chief engineer, Nathan Wintringer, persuaded him to make a temporary repair. The bulging plate
+    was hammered back, and a patch of thinner metal was riveted over the seam. The work took one day. While it was being done,
+    the prisoners came aboard.
+
+    '
+  images:
+  - file: curid:53249564
+    crop: [0.04, 0.06, 0.5, 0.9]
+  - {file: 'curid:65994848'}
+  - {file: 'curid:1298525'}
+- id: aboard
+  chapter: VII. Two Thousand Aboard
+  date: 24 April 1865
+  narration: 'Hatch had promised about a thousand men. But the parole camp books were in confusion, and there were suspicions
+    that other steamboat captains were offering bribes too. The officer in charge of the loading, Captain George Williams,
+    decided to put every man in the camp on the Sultana, believing there were fewer than fifteen hundred. When she backed
+    away from Vicksburg on the night of the twenty fourth of April, she was carrying about nineteen hundred and fifty paroled
+    prisoners, twenty two guards from the fifty eighth Ohio Infantry, seventy paying passengers and eighty five crew. Two
+    thousand one hundred and twenty seven people, on a boat licensed for three hundred and seventy six. The cabins were already
+    full, so the soldiers were packed into every open space on every deck. In places the decks creaked and sagged, and had
+    to be propped up with heavy wooden beams.
+
+    '
+  images:
+  - {file: 'curid:49307857'}
+  - file: curid:4922812
+    crop: [0.0, 0.15, 0.55, 0.85]
+  - file: curid:4922812
+    crop: [0.45, 0.15, 1.0, 0.85]
+  - {file: 'curid:68061911'}
+- id: flood
+  chapter: VIII. The Flood
+  date: 25–26 April 1865
+  narration: 'For two days the Sultana fought her way upriver against one of the worst spring floods in the river''s history.
+    In places the Mississippi had spread out three miles wide, and only the tops of the trees showed above the water. On the
+    twenty sixth of April she stopped at Helena, Arkansas, and the photographer Thomas Bankes took his picture of the crowded
+    boat. That evening, around seven, she reached Memphis, and the crew unloaded a hundred and twenty tons of sugar from the
+    hold. Some men went ashore. When she left near midnight, about two hundred were left behind. She crossed to some coal
+    barges to take on fuel, and at about one in the morning she turned north again, into the dark.
+
+    '
+  images:
+  - {file: 'curid:67186908'}
+  - {file: 'curid:114859606'}
+  - file: curid:46359461
+    crop: [0.04, 0.05, 0.96, 0.82]
+- id: explosion
+  chapter: IX. Two in the Morning
+  date: 27 April 1865
+  narration: 'At about two in the morning on the twenty seventh of April, seven miles north of Memphis, the Sultana''s boilers
+    exploded. First one, then, a split second later, two more. The blast came out of the top rear of the boilers and tore
+    upward through the crowded decks, destroying the pilot house. With no one left to steer her, the boat began to drift.
+    The two smokestacks fell. One crashed back into the hole the explosion had made, the other forward onto the upper deck,
+    which collapsed onto the deck below. The broken wood fell into the open furnaces and caught fire, and soon the upper works
+    of the boat were burning. Men who survived the blast had a choice between the fire and the river. Many of them were still
+    weak from the prisons. In the cold flood water, men clung to each other, and whole groups went under together.
+
+    '
+  images:
+  - {file: 'curid:169607346'}
+  - {file: 'curid:81904057'}
+  - {file: 'curid:174890981'}
+  maps:
+  - match: seven miles north of Memphis
+    sentences: 1
+    style: spread
+    title: Above Memphis, 27 April 1865
+    region: [-91.2, 34.4, -89.2, 35.9]
+    points:
+    - [-90.05, 35.15, Memphis]
+    - [-90.2, 35.2, Marion]
+    - [-90.59, 34.53, Helena]
+- id: rescue
+  chapter: X. The River
+  date: 27 April 1865
+  narration: 'About half an hour after the explosion, the steamer Bostona, coming downriver, arrived at the burning wreck
+    and pulled scores of men out of the water. Others were carried seven miles downstream by the current, past the waterfront
+    of Memphis, calling for help in the dark, until the crews of docked steamboats and navy warships heard them and put out
+    boats. The steamers Silver Spray, Jenny Lind and Pocahontas joined the rescue, with the ironclad Essex and the gunboat
+    Tyler. Some survivors were found clinging to the tops of flooded trees along the Arkansas shore. The burning hull of the
+    Sultana drifted to the west bank and sank at about seven in the morning, near the place that is now Marion, Arkansas.
+    Captain Mason and most of his officers were among the dead.
+
+    '
+  images:
+  - {file: 'curid:66603970'}
+  - {file: 'curid:65815042'}
+  - {file: 'curid:120134826'}
+  - {file: 'curid:157936330'}
+  - {file: 'curid:115174918'}
+  - {file: 'curid:65814963'}
+  - {file: 'curid:66606406'}
+- id: count
+  chapter: XI. The Count
+  date: 1865–1880
+  narration: 'No one knows exactly how many died. In May 1865 the army''s Commissary General of Prisoners, William Hoffman,
+    reported a loss of one thousand two hundred and thirty eight. The customs service counted one thousand five hundred and
+    forty seven. In 1880 Congress and the War Department gave the figure as one thousand two hundred and fifty nine. The most
+    recent research puts the toll at one thousand one hundred and sixty four, and the survivors at nine hundred and sixty
+    three. Bodies were found downriver for months, some as far away as Vicksburg, and many were never recovered. In Memphis,
+    the hospitals of an occupied city took in about seven hundred and sixty survivors, and only thirty one of them died in
+    the weeks that followed. The dead soldiers were buried at Fort Pickering, and later moved to the new Memphis National
+    Cemetery. A minstrel troupe that had travelled on the Sultana gave a benefit show, and the crew of the Essex raised a
+    thousand dollars.
+
+    '
+  images:
+  - {file: 'curid:47027249'}
+  - {file: 'curid:3686678'}
+  - {file: 'curid:3686700'}
+  - {file: 'curid:28340330'}
+  - {file: 'curid:3686679'}
+  - {file: 'curid:3686704'}
+  - {file: 'curid:28340437'}
+- id: forgotten
+  chapter: XII. Overshadowed
+  date: April–May 1865
+  narration: 'In any other month the Sultana would have filled the front pages for weeks. But April 1865 was not an ordinary
+    month. Lee had surrendered at Appomattox. Lincoln had been murdered on the fourteenth, and his funeral train was carrying
+    his body across the North toward Springfield, Illinois. On the twenty sixth of April, the day before the explosion, soldiers
+    had cornered John Wilkes Booth in a tobacco barn in Virginia and killed him. The country was exhausted by four years of
+    war and by a long list of the dead. The news of a steamboat lost on the Mississippi was printed, and then pushed aside.
+
+    '
+  images:
+  - {file: 'curid:2640151'}
+  - {file: 'curid:68203536'}
+  - {file: 'curid:67744869'}
+  - {file: 'curid:68400140'}
+  - {file: 'curid:9600857'}
+  - {file: 'curid:49483205'}
+  - {file: 'curid:134771963'}
+  - {file: 'curid:68239679'}
+  - {file: 'curid:7165501'}
+- id: why
+  chapter: XIII. Why
+  date: 1865–2015
+  narration: 'The official inquiry blamed the boilers. As the overloaded, top heavy boat followed the bends of the river,
+    she rolled heavily from side to side. Her four boilers were connected and mounted side by side, so that when she leaned,
+    water ran out of the highest one, and the fire kept burning under its empty tubes. When she rolled back, water rushed
+    onto the red hot iron and flashed into steam. The inquiry found that rolling, low water and the hurried repair at Vicksburg
+    together had burst the boilers. Others claimed sabotage. In 1888 a man in St. Louis said that a former Confederate agent,
+    Robert Louden, had confessed to hiding a bomb disguised as a lump of coal in the fuel. Most historians reject the story,
+    because the explosion began at the top rear of the boilers, far from the furnaces. A later study blamed the iron used
+    for the boilers, which grew brittle with heating and cooling, the muddy water, and the crowded design of the tubes. Tubular
+    boilers were taken off steamboats on the lower Mississippi after two more boats that used them exploded soon afterwards.
+    In 1866, the year after the disaster, a company was founded in Hartford, Connecticut, to inspect and insure steam boilers,
+    at a time when a boiler exploded somewhere in the country about once every four days.
+
+    '
+  images:
+  - {file: 'curid:134300581'}
+  - {file: 'curid:197021611'}
+  - {file: 'curid:71919346'}
+  - {file: 'curid:133276356'}
+  - {file: 'curid:14726397'}
+- id: blame
+  chapter: XIV. No One to Blame
+  date: 1865–1871
+  narration: 'No one was ever held to account. Captain Frederic Speed, the officer who had sent the prisoners from the parole
+    camp into Vicksburg, was tried for overcrowding the Sultana and found guilty. But the army''s Judge Advocate General overturned
+    the verdict, because Speed had spent the whole day at the camp and had not put a single man on the boat himself. Captain
+    Williams, who had put them on board, was a regular army officer and a West Point graduate, and the army did not pursue
+    him. Reuben Hatch quickly resigned to avoid a court-martial and went into hiding. He refused three separate summonses
+    to testify at Speed''s trial, and died in 1871. Captain Mason, who had agreed to the load and to the repair, had died
+    with his boat.
+
+    '
+  images:
+  - {file: 'curid:65657418'}
+  - file: curid:66220872
+    crop: [0.25, 0.25, 0.76, 0.57]
+  - {file: 'curid:66367525'}
+- id: survivors
+  chapter: XV. The Survivors
+  date: 1885–1941
+  narration: 'In December 1885, survivors living in Indiana, Michigan and Ohio began holding a reunion every year, as the
+    National Sultana Survivors'' Association. A southern group, men from Tennessee and Kentucky, began meeting near Knoxville
+    in 1889. Both met as close as they could to the twenty seventh of April. By the 1920s only a handful could come. In 1929
+    two men attended the southern reunion, and the following year only one. The last northern survivor, Jordan Barr of the
+    fifteenth Michigan Infantry, died in 1938, at ninety three. The last of all, Charles Eldridge of the third Tennessee Cavalry,
+    died at home in September 1941, at the age of ninety six, more than seventy six years after the night on the river.
+
+    '
+  images:
+  - {file: 'curid:66619807'}
+  - {file: 'curid:79072344'}
+  - {file: 'curid:107914330'}
+  - {file: 'curid:76738976'}
+  - {file: 'curid:65659012'}
+- id: closing
+  narration: 'The Mississippi has moved since 1865. In 1982 an expedition led by a Memphis lawyer, Jerry Potter, found blackened
+    timbers believed to be from the Sultana, about thirty two feet down, under a soybean field on the Arkansas side, two miles
+    from where the river now runs. Monuments stand in Memphis, Marion, Vicksburg, Knoxville, Cincinnati and towns in Indiana,
+    Michigan and Ohio. The men on her decks had lived through battles, through Andersonville and Cahaba, through the end of
+    the war. They had been put on a broken boat because it paid someone to put them there. More people died on the Sultana
+    than on any other ship in the history of the United States, and no one was ever punished for it.
+
+    '
+  images:
+  - {file: 'curid:18658142'}
+  - {file: 'curid:81882289'}
+summary: 'On 27 April 1865 the steamboat Sultana exploded on the Mississippi north of Memphis, killing about 1,164 people,
+  the worst maritime disaster in American history. The real story: a steamboat built for 376 passengers, Union prisoners of
+  war freed from Andersonville and Cahaba, Camp Fisk at Vicksburg, Captain Mason carrying the news of Lincoln''s death downriver,
+  Reuben Hatch''s kickback, the patched boiler, more than two thousand people aboard, the photograph at Helena, the explosion
+  at two in the morning, the rescue from the flood, the disputed death toll, the sabotage theories, why no one was ever punished,
+  and the last survivors. Told with photographs, engravings and maps of the time.'
+localizations:
+  es:
+    title: 'El Sultana, 1865: el peor desastre marítimo de la historia de Estados Unidos'
+    subtitle: Cómo un vapor construido para 376 pasajeros salió de Vicksburg con más de dos mil personas a bordo, casi todas
+      soldados de la Unión recién liberados de prisiones confederadas
+    summary: 'El 27 de abril de 1865 el vapor Sultana estalló en el Misisipi al norte de Memphis y murieron unas 1.164 personas,
+      el peor desastre marítimo de la historia de Estados Unidos. La historia real: los prisioneros de Andersonville y Cahaba,
+      Camp Fisk, la noticia de la muerte de Lincoln, el soborno de Reuben Hatch, la caldera remendada, más de dos mil personas
+      a bordo, la foto de Helena, la explosión, el rescate, la cifra de muertos y por qué nadie fue castigado.'
+    chapters: ['El Misisipi, 27 de abril de 1865', I. El barco, II. Los prisioneros, III. Camp Fisk, IV. La noticia, V. El
+        trato, VI. El remiendo, VII. Dos mil a bordo, VIII. La crecida, IX. Las dos de la madrugada, X. El río, XI. La cuenta,
+      XII. Eclipsado, XIII. Por qué, XIV. Sin culpables, XV. Los supervivientes]
+  pt:
+    title: 'O Sultana, 1865: o pior desastre marítimo da história dos Estados Unidos'
+    subtitle: Como um vapor construído para 376 passageiros saiu de Vicksburg com mais de duas mil pessoas a bordo, quase
+      todas soldados da União recém-libertados de prisões confederadas
+    summary: 'Em 27 de abril de 1865 o vapor Sultana explodiu no Mississippi ao norte de Memphis e morreram cerca de 1.164
+      pessoas, o pior desastre marítimo da história dos Estados Unidos. A história real: os prisioneiros de Andersonville
+      e Cahaba, Camp Fisk, a notícia da morte de Lincoln, a propina de Reuben Hatch, a caldeira remendada, mais de duas mil
+      pessoas a bordo, a foto de Helena, a explosão, o resgate, o número de mortos e por que ninguém foi punido.'
+    chapters: ['O Mississippi, 27 de abril de 1865', I. O barco, II. Os prisioneiros, III. Camp Fisk, IV. A notícia, V. O
+        acordo, VI. O remendo, VII. Dois mil a bordo, VIII. A cheia, IX. Duas da manhã, X. O rio, XI. A contagem, XII. Esquecido,
+      XIII. Por quê, XIV. Sem culpados, XV. Os sobreviventes]
+  fr:
+    title: 'Le Sultana, 1865 : la pire catastrophe maritime de l''histoire des États-Unis'
+    subtitle: Comment un vapeur construit pour 376 passagers quitta Vicksburg avec plus de deux mille personnes à bord, presque
+      toutes des soldats de l'Union tout juste libérés des prisons confédérées
+    summary: 'Le 27 avril 1865, le vapeur Sultana explosa sur le Mississippi au nord de Memphis, faisant environ 1 164 morts,
+      la pire catastrophe maritime de l''histoire des États-Unis. La vraie histoire : les prisonniers d''Andersonville et
+      de Cahaba, Camp Fisk, la nouvelle de la mort de Lincoln, le pot-de-vin de Reuben Hatch, la chaudière rapiécée, plus
+      de deux mille personnes à bord, la photo d''Helena, l''explosion, les secours, le bilan et pourquoi personne ne fut
+      puni.'
+    chapters: ['Le Mississippi, 27 avril 1865', I. Le bateau, II. Les prisonniers, III. Camp Fisk, IV. La nouvelle, V. Le
+        marché, VI. La rustine, VII. Deux mille à bord, VIII. La crue, IX. Deux heures du matin, X. Le fleuve, XI. Le bilan,
+      XII. Éclipsé, XIII. Pourquoi, XIV. Aucun coupable, XV. Les survivants]
+  de:
+    title: 'Die Sultana, 1865: Die schlimmste Schiffskatastrophe der amerikanischen Geschichte'
+    subtitle: Wie ein Dampfer für 376 Passagiere Vicksburg mit mehr als zweitausend Menschen an Bord verließ, fast alle Unionssoldaten,
+      die gerade aus Gefangenenlagern der Konföderierten freigekommen waren
+    summary: 'Am 27. April 1865 explodierte der Dampfer Sultana auf dem Mississippi nördlich von Memphis; etwa 1.164 Menschen
+      starben, die schlimmste Schiffskatastrophe der amerikanischen Geschichte. Die wahre Geschichte: die Gefangenen von Andersonville
+      und Cahaba, Camp Fisk, die Nachricht von Lincolns Tod, Reuben Hatchs Bestechung, der geflickte Kessel, mehr als zweitausend
+      Menschen an Bord, das Foto von Helena, die Explosion, die Rettung, die Zahl der Toten und warum niemand bestraft wurde.'
+    chapters: ['Der Mississippi, 27. April 1865', I. Das Schiff, II. Die Gefangenen, III. Camp Fisk, IV. Die Nachricht, V.
+        Der Handel, VI. Der Flicken, VII. Zweitausend an Bord, VIII. Das Hochwasser, IX. Zwei Uhr morgens, X. Der Fluss, XI.
+        Die Zählung, XII. Überschattet, XIII. Warum, XIV. Keine Schuldigen, XV. Die Überlebenden]
