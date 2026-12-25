@@ -71,7 +71,6 @@ scenes:
   images:
   - {file: 'curid:100648334'}
   - {file: 'curid:8376460'}
-  - {file: 'curid:8359460'}
 - id: lloyd
   chapter: III. Edward Lloyd
   date: 1832–1850
@@ -276,15 +275,6 @@ scenes:
     title: Illustration from The String of Pearls
     date: '1850'
     crop: [0.08, 0.2, 0.92, 0.84]
-  - file: web:ia:stringofpearlsor00ryme-360
-    image: https://archive.org/download/stringofpearlsor00ryme/page/n360.jpg
-    page_url: https://archive.org/details/stringofpearlsor00ryme/page/n360/mode/1up
-    rights: Public domain (published 1850, London)
-    credit: The String of Pearls, or The Barber of Fleet Street (Edward Lloyd, 1850), University of North Carolina at Chapel
-      Hill, via Internet Archive
-    title: Illustration from The String of Pearls
-    date: '1850'
-    crop: [0.08, 0.2, 0.92, 0.84]
   - file: web:ia:stringofpearlsor00ryme-376
     image: https://archive.org/download/stringofpearlsor00ryme/page/n376.jpg
     page_url: https://archive.org/details/stringofpearlsor00ryme/page/n376/mode/1up
@@ -305,7 +295,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:132807224'}
   - {file: 'curid:67041384'}
   - file: web:ia:stringofpearlsor00ryme-224
     image: https://archive.org/download/stringofpearlsor00ryme/page/n224.jpg

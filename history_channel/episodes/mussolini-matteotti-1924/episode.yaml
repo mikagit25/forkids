@@ -28,7 +28,6 @@ scenes:
     '
   images:
   - {file: 'curid:75221503'}
-  - {file: 'curid:168732181'}
   - {file: 'curid:110561217'}
 - id: boy
   chapter: I. A Boy from the Polesine
@@ -59,7 +58,16 @@ scenes:
     '
   images:
   - {file: 'curid:145111972'}
-  - {file: 'curid:77746201'}
+  maps:
+  - match: In 1912 he became mayor
+    sentences: 6
+    style: spread
+    title: Matteotti's Italy, 1908-1919
+    points:
+    - [11.64, 45.03, Fratta Polesine]
+    - [11.69, 44.98, 'Villamarzana, 1912']
+    - [12.5, 41.9, Rome]
+    - [15.55, 38.19, 'Messina, 1916-1919']
 - id: deputy
   chapter: III. The Storm
   date: 1919–1921
@@ -174,6 +182,7 @@ scenes:
     '
   images:
   - {file: 'curid:146357541'}
+  - {file: 'curid:145138914'}
   - {file: 'curid:146357554'}
   - {file: 'curid:86290025'}
 - id: aventine
@@ -192,7 +201,6 @@ scenes:
   - {file: 'curid:49612658'}
   - {file: 'curid:20643467'}
   - {file: 'curid:152477801'}
-  - {file: 'curid:92776559'}
 - id: quartarella
   chapter: XI. The Quartarella
   date: August 1924
@@ -240,7 +248,15 @@ scenes:
     '
   images:
   - {file: 'curid:159582273'}
-  - {file: 'curid:20724857'}
+  maps:
+  - match: The men from the car were tried
+    sentences: 3
+    style: route
+    title: From Rome to Chieti, 1926
+    region: [10.5, 40.6, 16.0, 44.2]
+    points:
+    - [12.5, 41.9, Rome]
+    - [14.17, 42.35, 'Chieti, March 1926']
 - id: debate
   chapter: XIV. Who Gave the Order?
   date: 1924–today
@@ -268,7 +284,6 @@ scenes:
 
     '
   images:
-  - {file: 'curid:144990888'}
   - {file: 'curid:169340330'}
   - {file: 'curid:121770717'}
 summary: 'On 30 May 1924 the socialist deputy Giacomo Matteotti told the Italian Chamber of Deputies that the election Mussolini
