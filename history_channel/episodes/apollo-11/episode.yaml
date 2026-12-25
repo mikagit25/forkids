@@ -1,0 +1,459 @@
+title: 'Apollo 11: What Really Happened on the Moon'
+intro_chapter: Sea of Tranquility, 20 July 1969
+subtitle: The computer alarms, the fuel running out, the broken switch and other little-known moments of the first Moon landing
+slug: apollo-11
+language: en
+era: [1957, 2021]
+visual_context: Apollo 11 1969 Saturn V Neil Armstrong Buzz Aldrin Michael Collins lunar module Eagle command module Columbia
+  Sea of Tranquility Mission Control Houston Hasselblad NASA photographs
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1969, mood: hopeful}
+thumbnail: {scene: cold-open, big: APOLLO 11, small: THE REAL STORY}
+tags: [Apollo 11, Moon landing, '1969', Neil Armstrong, Buzz Aldrin, Michael Collins, Eagle has landed, 1202 alarm, Apollo
+    Guidance Computer, Margaret Hamilton, Saturn V, NASA, Space Race, Sea of Tranquility, Luna 15, In Event of Moon Disaster,
+  USS Hornet, space history, history documentary, Archive Tales]
+references: ['Wikipedia: Apollo 11; Neil Armstrong; Michael Collins (astronaut); Apollo Guidance Computer; Margaret Hamilton
+    (software engineer); Saturn V; Apollo 1; Apollo 11 missing tapes; Lunar Laser Ranging experiment']
+scenes:
+- id: cold-open
+  narration: On the twentieth of July 1969, about thirty thousand feet above the Moon, the guidance computer of the lunar
+    module Eagle began flashing an alarm, a program code the crew had never been briefed on. Neither astronaut knew what it
+    meant. A few minutes later, with the fuel running low, Neil Armstrong was flying the spacecraft by hand, searching for
+    somewhere to land, over a field of boulders. Everyone knows the words that came next. The Eagle has landed. Far fewer
+    people know how close the first Moon landing came to not happening at all, or what really went on during those eight days.
+    This is the real story of Apollo 11.
+  images:
+  - {file: 'curid:43961458'}
+  - {file: 'curid:43961973'}
+  - {file: 'curid:43962222'}
+  - {file: 'curid:6449831'}
+  - {file: 'curid:70740916'}
+  - {file: 'curid:94287471'}
+  - {file: 'curid:80018148'}
+- id: challenge
+  chapter: I. The Challenge
+  date: 1961–1967
+  narration: 'On the twenty fifth of May 1961, President John F. Kennedy asked Congress to commit the United States to a goal:
+    before this decade is out, landing a man on the Moon and returning him safely to the Earth. It was a move in the Space
+    Race with the Soviet Union. In October 1957 the Soviets had launched Sputnik, the first artificial satellite. In April
+    1961 Yuri Gagarin became the first man to orbit the Earth. Three weeks later, Alan Shepard became the first American in
+    space, on a fifteen minute flight that did not even reach orbit. Because the Soviet rockets were more powerful, Kennedy
+    chose a goal beyond the reach of any rocket either side then had, so that both would start from the same line. In September
+    1962, in a football stadium in Houston, he explained. We choose to go to the Moon in this decade and do the other things,
+    not because they are easy, but because they are hard. In January 1967 the program suffered its worst setback. During a
+    launch rehearsal, a fire swept through the cabin of the first Apollo spacecraft, killing its three astronauts, Gus Grissom,
+    Ed White and Roger Chaffee.'
+  images:
+  - {file: 'curid:154815182'}
+  - {file: 'curid:38029304'}
+  - {file: 'curid:6448829'}
+  - {file: 'curid:150945498'}
+  - {file: 'curid:150945501'}
+  - {file: 'curid:154685004'}
+  - {file: 'curid:133680165'}
+  - {file: 'curid:111185'}
+  - {file: 'curid:68146662'}
+- id: machine
+  chapter: II. The Machine
+  date: 1961–1969
+  narration: To get there, NASA built the giant Saturn V rocket. Its first stage had five F-1 engines, still the most powerful
+    single-chamber liquid-fuelled rocket engines ever built. When all five were first tested together, their roar shattered
+    a plate-glass bank window fifteen miles away. On the twentieth of May 1969, the assembled rocket and spacecraft, more
+    than five thousand tonnes, left the Vehicle Assembly Building on a giant crawler and moved slowly to Launch Pad 39A. Inside
+    the spacecraft was a computer. The Apollo Guidance Computer had about two thousand words of working memory. Its programs
+    were stored in core rope memory, wires woven through and around tiny magnetic rings. The flight software was written at
+    the Massachusetts Institute of Technology, in a division led by the programmer Margaret Hamilton. Her team built in ways
+    for the computer to recover from errors by restarting, and to interrupt the astronauts with priority alarms. Both would
+    matter on the day.
+  images:
+  - {file: 'curid:6454829'}
+  - {file: 'curid:80862955'}
+  - {file: 'curid:80863700'}
+  - {file: 'curid:80862984'}
+  - {file: 'curid:47329543'}
+  - {file: 'curid:150566432'}
+  - {file: 'curid:150566380'}
+  - {file: 'curid:6448895'}
+  - {file: 'curid:47332746'}
+  - {file: 'curid:155053829'}
+  - {file: 'curid:84150177'}
+  - {file: 'curid:43988989'}
+  - {file: 'curid:83033991'}
+  - {file: 'curid:80677736'}
+  - {file: 'curid:3612525'}
+  - {file: 'curid:37255847'}
+- id: crew
+  chapter: III. Three Men
+  date: '1969'
+  narration: The crew of Apollo 11 were all on their second and last spaceflight. Neil Armstrong, the commander, a civilian
+    test pilot. Michael Collins, who would fly the command module, Columbia. And Edwin Aldrin, known as Buzz, who would fly
+    down to the surface with Armstrong in the lunar module, Eagle. At their first press conference, the first question was
+    which of them would step onto the Moon first. It had not been decided. Early plans had the lunar module pilot going out
+    first, and Aldrin wanted to. But in the end the commander was chosen. Aldrin long believed it came down to the position
+    of the hatch. Years later, flight director Chris Kraft revealed that senior managers had decided the first man on the
+    Moon should be like Charles Lindbergh, calm and quiet.
+  images:
+  - {file: 'curid:97332420'}
+  - {file: 'curid:6458833'}
+  - {file: 'curid:2423435'}
+  - {file: 'curid:66845382'}
+  - {file: 'curid:66845816'}
+  - {file: 'curid:10240558'}
+  - {file: 'curid:47329577'}
+  - {file: 'curid:70740904'}
+  - {file: 'curid:150566180'}
+  - {file: 'curid:150566247'}
+- id: names
+  chapter: IV. Eagle and Columbia
+  date: '1969'
+  narration: Collins designed the mission badge. At the suggestion of a fellow astronaut, he chose the American bald eagle,
+    and a simulator instructor suggested an olive branch in its beak, for a peaceful mission. NASA's managers thought the
+    eagle's bare talons looked too warlike, so the olive branch was moved into its claws. The crew decided not to put their
+    names on the badge, so that it would stand for everyone who had worked towards a Moon landing. The lunar module was named
+    Eagle, after the badge. The command module was named Columbia, after the Columbiad, the giant cannon that fired a spacecraft
+    to the Moon in Jules Verne's novel of 1865, From the Earth to the Moon.
+  images:
+  - {file: 'curid:80111032'}
+  - {file: 'curid:98602278'}
+  - {file: 'curid:151249451'}
+  - {file: 'curid:47333049'}
+  - {file: 'curid:80863704'}
+  - {file: 'curid:155066966'}
+  - {file: 'curid:80111024'}
+  - {file: 'curid:43972161'}
+  - {file: 'curid:43972247'}
+- id: site
+  chapter: V. Where to Land
+  date: 1968–1969
+  narration: Choosing where to land took two years of study, using photographs from uncrewed probes. The site had to be near
+    the Moon's equator, smooth, with few craters, and free of hills or cliffs that might confuse the landing radar. For good
+    visibility during the approach, the Sun had to be low behind the lander, between seven and twenty degrees above the horizon.
+    That limited launch to one day a month. A landing just after lunar dawn would also spare the astronauts the worst extremes
+    of temperature. The choice fell on a site in the Sea of Tranquility. In May 1969, the crew of Apollo 10 flew their lunar
+    module to within fifteen kilometres of it, and reported that it looked acceptable.
+  images:
+  - {file: 'curid:146040915'}
+  - {file: 'curid:80316654'}
+  - {file: 'curid:145988604'}
+  - {file: 'curid:69016861'}
+  - {file: 'curid:43988656'}
+  - {file: 'curid:80016669'}
+  - {file: 'curid:80016715'}
+  - {file: 'curid:80016776'}
+  - {file: 'curid:80016823'}
+  - {file: 'curid:80016874'}
+- id: launch
+  chapter: VI. Launch
+  date: 16 July 1969
+  narration: The day before the launch, the civil rights leader Ralph Abernathy led a protest near the space centre against
+    spending on space while Americans lived in poverty. NASA's administrator, Thomas Paine, met him, and agreed to host the
+    protesters as spectators at the launch. On the morning of the sixteenth of July 1969, the crew had the traditional breakfast
+    of steak and eggs, put on their suits and were driven to the launch pad. An estimated one million people watched from
+    the highways and beaches around Cape Kennedy. Among them were a former president, Lyndon Johnson, the vice president,
+    nineteen state governors and about three and a half thousand journalists from fifty six countries. The launch was shown
+    live on television in thirty three countries, and President Nixon watched it from the White House. At 9:32 in the morning
+    local time, the Saturn V rocket lifted off. Less than three hours later, the third stage fired again and sent the spacecraft
+    towards the Moon. On the nineteenth of July, behind the Moon and out of contact with Earth, they fired their engine and
+    went into lunar orbit. They were not alone. A Soviet robot probe, Luna 15, was also circling the Moon.
+  images:
+  - {file: 'curid:20918477'}
+  - {file: 'curid:6454838'}
+  - {file: 'curid:80863693'}
+  - {file: 'curid:80862942'}
+  - {file: 'curid:80862940'}
+  - {file: 'curid:6458422'}
+  - {file: 'curid:155083379'}
+  - {file: 'curid:80862962'}
+  - {file: 'curid:80863722'}
+  - {file: 'curid:80863689'}
+  - {file: 'curid:47324902'}
+  - {file: 'curid:47331374'}
+  - {file: 'curid:47333340'}
+  - {file: 'curid:47333321'}
+  - {file: 'curid:20711566'}
+  - {file: 'curid:65878618'}
+- id: alarms
+  chapter: VII. Twelve Oh Two
+  date: 20 July 1969
+  narration: 'On the twentieth of July, Armstrong and Aldrin climbed into Eagle and undocked. Collins, alone in Columbia,
+    watched it turn, and checked that its landing legs were down. As they descended, the astronauts noticed they were passing
+    landmarks a few seconds early. They were going to land miles beyond their target. Then the alarms began, codes twelve
+    oh two and twelve oh one. The computer was overloaded, unable to finish all its tasks in time, and was restarting to keep
+    only the most important ones. In Mission Control, two engineers, Steve Bales and Jack Garman, recognised the codes as
+    warnings, not reasons to abort. The answer went up to the crew: go. The cause was found later: a hardware problem in the
+    rendezvous radar that was flooding the computer with false signals.'
+  images:
+  - {file: 'curid:19337516'}
+  - {file: 'curid:1564350'}
+  - {file: 'curid:155132821'}
+  - {file: 'curid:80863653'}
+  - {file: 'curid:80863657'}
+  - {file: 'curid:116408896'}
+  - {file: 'curid:43988669'}
+  - {file: 'curid:43988664'}
+  - {file: 'curid:43972173'}
+  - {file: 'curid:43972197'}
+  - {file: 'curid:43972270'}
+  - {file: 'curid:80108371'}
+- id: landing
+  chapter: VIII. The Last Seconds
+  date: 20 July 1969
+  narration: 'When Armstrong looked out again, he saw the computer was taking them into a boulder field beside a large crater.
+    He took manual control and flew on, looking for a clear spot. He found one, then saw a crater in it, and flew on again.
+    Aldrin called out height and speed. Dust kicked up by the engine hid the ground. At a hundred feet above the surface,
+    they had about ninety seconds of fuel left. Contact light, said Aldrin, as a probe below a footpad touched the Moon. Eagle
+    settled at 20:17 universal time, on the twentieth of July 1969. The displays had shown fuel for about twenty five more
+    seconds of flight. Later analysis suggested the real margin was closer to fifty. Fuel sloshing in the tanks had set off
+    an early warning. Houston, Tranquility Base here, said Armstrong. The Eagle has landed. In Mission Control, Charlie Duke
+    answered: you got a bunch of guys about to turn blue. We''re breathing again.'
+  images:
+  - {file: 'curid:43988975'}
+  - {file: 'curid:114203393'}
+  - {file: 'curid:99622722'}
+  - {file: 'curid:43990154'}
+  - {file: 'curid:80016848'}
+  - {file: 'curid:43990301'}
+  - {file: 'curid:80016642'}
+  - {file: 'curid:80016692'}
+  - {file: 'curid:80016798'}
+  - {file: 'curid:80016852'}
+  - {file: 'curid:49132918'}
+  - {file: 'curid:49133087'}
+  - {file: 'curid:49133248'}
+  - {file: 'curid:170516196'}
+- id: steps
+  chapter: IX. The First Steps
+  date: 20–21 July 1969
+  narration: 'Before going outside, Aldrin asked everyone listening to pause and give thanks in their own way, and privately
+    took communion. Preparing to go out took longer than planned, three and a half hours. Then Armstrong squeezed through
+    the hatch with his backpack and climbed down the ladder. On the way he pulled a ring that opened an equipment bay and
+    switched on a television camera. The pictures were received in America and Australia, at Honeysuckle Creek and at the
+    Parkes radio telescope, and watched by at least six hundred million people. At 02:56 universal time, Armstrong stepped
+    off the footpad. That''s one small step for man, one giant leap for mankind. He said he had meant to say for a man. Whether
+    the a was lost in the transmission or never spoken is still debated. He described the surface as very fine-grained, almost
+    like a powder. Within minutes he scooped up a contingency sample of soil, in case they had to leave in a hurry. When Aldrin
+    joined him, he described the view in two words: magnificent desolation.'
+  images:
+  - {file: 'curid:12763792'}
+  - {file: 'curid:80862891'}
+  - {file: 'curid:525386'}
+  - {file: 'curid:742506'}
+  - {file: 'curid:170707078'}
+  - {file: 'curid:155130469'}
+  - {file: 'curid:30940684'}
+  - {file: 'curid:80862890'}
+  - {file: 'curid:32925835'}
+  - {file: 'curid:65878659'}
+  - {file: 'curid:65878604'}
+  - {file: 'curid:65878567'}
+  - {file: 'curid:49132926'}
+  - {file: 'curid:49133148'}
+  - {file: 'curid:716044'}
+  - {file: 'curid:170850148'}
+- id: surface
+  chapter: X. Two and a Half Hours
+  date: 21 July 1969
+  narration: 'In one sixth of Earth''s gravity, they found that a loping run worked best. They planted the flag, but the pole
+    would only go about two inches into the hard ground, and Aldrin feared it might fall over in front of the television audience.
+    President Nixon spoke to them by radio telephone from the White House. They set up a seismometer to detect moonquakes
+    and a laser reflector. Armstrong walked about sixty metres to photograph a crater, and they collected twenty one and a
+    half kilograms of rock and soil. Three minerals new to science were found in it. One was named armalcolite, after Armstrong,
+    Aldrin and Collins. On the ladder was a plaque: Here men from the planet Earth first set foot upon the Moon, July 1969
+    A.D. We came in peace for all mankind. They left behind a patch in memory of the Apollo 1 crew, medals honouring two dead
+    Soviet cosmonauts, Yuri Gagarin and Vladimir Komarov, a gold olive branch, and a disc with messages from the leaders of
+    seventy three countries.'
+  images:
+  - {file: 'curid:43962052'}
+  - {file: 'curid:43961579'}
+  - {file: 'curid:43961816'}
+  - {file: 'curid:80017967'}
+  - {file: 'curid:43961959'}
+  - {file: 'curid:43962166'}
+  - {file: 'curid:80018071'}
+  - {file: 'curid:80018085'}
+  - {file: 'curid:80018118'}
+  - {file: 'curid:32049'}
+  - {file: 'curid:70740912'}
+  - {file: 'curid:78023536'}
+  - {file: 'curid:80017850'}
+  - {file: 'curid:49133070'}
+  - {file: 'curid:43962430'}
+  - {file: 'curid:114205110'}
+  - {file: 'curid:170848826'}
+  - {file: 'curid:6457480'}
+  - {file: 'curid:47333280'}
+  - {file: 'curid:20918546'}
+- id: pen
+  chapter: XI. The Felt-Tip Pen
+  date: 21 July 1969
+  narration: Back inside Eagle, while moving around the cramped cabin, Aldrin damaged a circuit breaker, the one that would
+    arm the engine for take-off from the Moon. If it could not be pushed in, they might be stranded. He used the tip of a
+    felt-tip pen to push it in. In Washington, the President's speechwriter, William Safire, had prepared a statement in case
+    they did not come back. It was titled In Event of Moon Disaster. While they slept, Luna 15 began its descent, elsewhere
+    on the Moon. It crashed into the Moon about two hours before Eagle was due to lift off. At 17:54 universal time, Eagle's
+    ascent engine fired. Looking up for a moment, Aldrin saw the flag, blown by the exhaust, fall over.
+  images:
+  - {file: 'curid:99622703'}
+  - {file: 'curid:99622708'}
+  - {file: 'curid:99622733'}
+  - {file: 'curid:80016854'}
+  - {file: 'curid:99622766'}
+  - {file: 'curid:43972109'}
+  - {file: 'curid:43972181'}
+  - {file: 'curid:43972199'}
+  - {file: 'curid:80108362'}
+  - {file: 'curid:80108390'}
+  - {file: 'curid:43989870'}
+  - {file: 'curid:43989993'}
+- id: collins
+  chapter: XII. Alone
+  date: 20–21 July 1969
+  narration: For almost a day, Michael Collins circled the Moon alone. On every orbit, for forty eight minutes, he was behind
+    the Moon and cut off from any contact with Earth. It has often been said that no human since Adam had known such solitude.
+    Collins said he did not feel lonely. What he felt, he wrote, was awareness, anticipation, satisfaction, confidence, almost
+    exultation. He was prepared, if something went wrong, to fly Columbia down to rescue Eagle. It was not needed. In his
+    pocket kit, Armstrong had carried a piece of wood and fabric from the Wright brothers' first aeroplane of 1903. Eagle
+    met Columbia in lunar orbit, and they docked on the twenty first of July.
+  images:
+  - {file: 'curid:99622724'}
+  - {file: 'curid:43988672'}
+  - {file: 'curid:43988681'}
+  - {file: 'curid:80016649'}
+  - {file: 'curid:80016656'}
+  - {file: 'curid:80862897'}
+  - {file: 'curid:1144182'}
+  - {file: 'curid:80108065'}
+  - {file: 'curid:43972202'}
+  - {file: 'curid:43972255'}
+  - {file: 'curid:43972343'}
+  - {file: 'curid:43972349'}
+- id: home
+  chapter: XIII. The Storm
+  date: 22–24 July 1969
+  narration: On the way home, a bearing failed at the tracking station on Guam. There was no time for a proper repair, so
+    the station director's ten year old son, Greg, used his small hands to reach inside and pack it with grease. In the Pacific,
+    an Air Force meteorologist with access to secret spy satellite images saw that a dangerous storm was heading for the splashdown
+    zone. Officers risked their careers to have the landing area moved four hundred kilometres. On the twenty fourth of July,
+    Columbia splashed down safely near the aircraft carrier Hornet. The astronauts were given isolation suits and spent the
+    next three weeks in quarantine, in case they had brought back germs from the Moon. President Nixon welcomed them aboard
+    Hornet. As a result of what you've done, he told them, the world has never been closer together.
+  images:
+  - {file: 'curid:28489102'}
+  - {file: 'curid:525393'}
+  - {file: 'curid:70740921'}
+  - {file: 'curid:7595535'}
+  - {file: 'curid:155132823'}
+  - {file: 'curid:20918764'}
+  - {file: 'curid:70740919'}
+  - {file: 'curid:150566172'}
+  - {file: 'curid:150566188'}
+  - {file: 'curid:150566204'}
+  - {file: 'curid:17739230'}
+  - {file: 'curid:18901195'}
+  - {file: 'curid:10956706'}
+  - {file: 'curid:116179220'}
+  - {file: 'curid:150566258'}
+- id: parades
+  chapter: XIV. Giant Leap
+  date: '1969'
+  narration: 'On the thirteenth of August 1969, the astronauts rode in ticker-tape parades in New York and Chicago. An estimated
+    six million people lined the streets. That evening President Nixon awarded each of them the Presidential Medal of Freedom.
+    Then came a thirty eight day world tour called Giant Leap: twenty two countries, from Mexico City to Tokyo. In London
+    they met Queen Elizabeth. In West Berlin the mayor showed them the Wall. In Belgrade, between four and five hundred thousand
+    people lined their route. In Moscow, officials said that sending people to the Moon was dangerous and unnecessary, and
+    denied there had ever been a race. Only in 1989 was it revealed that the Soviet Union had tried to land cosmonauts on
+    the Moon and failed.'
+  images:
+  - {file: 'curid:72906003'}
+  - {file: 'curid:6458092'}
+  - {file: 'curid:6458044'}
+  - {file: 'curid:176638'}
+  - {file: 'curid:51429683'}
+  - {file: 'curid:51429704'}
+  - {file: 'curid:79804697'}
+  - {file: 'curid:6458137'}
+  - {file: 'curid:106217089'}
+  - {file: 'curid:192808042'}
+- id: legacy
+  chapter: XV. What They Left
+  date: 1969–today
+  narration: The original high-quality recordings of the moonwalk, made before the signal was converted for television, were
+    probably erased, as NASA routinely reused magnetic tapes. The seismometer worked until August 1969. The laser reflector
+    still works. Observatories on Earth still fire lasers at it and time the reflected light, to measure the distance to the
+    Moon. In 2009 a NASA orbiter photographed the landing site from above, clearly enough to see Eagle's descent stage, the
+    instruments, and the astronauts' foot trails. In 2012 a team funded by Jeff Bezos found the first-stage engines on the
+    floor of the Atlantic and raised parts of two of them. The command module Columbia toured the United States and went to
+    the Smithsonian in 1971. Moon dust from Apollo 11 was given as gifts to more than a hundred nations. Armstrong left NASA
+    in 1971 and taught engineering. He died in 2012. Collins died in 2021. Eagle's upper stage, left in lunar orbit, was long
+    thought to have crashed. Some calculations made in 2021 suggest it may still be circling the Moon.
+  images:
+  - {file: 'curid:178713516'}
+  - {file: 'curid:155586363'}
+  - {file: 'curid:155271273'}
+  - {file: 'curid:130639406'}
+  - {file: 'curid:18408597'}
+  - {file: 'curid:7333182'}
+  - {file: 'curid:41082438'}
+  - {file: 'curid:6449936'}
+  - {file: 'curid:80863696'}
+  - {file: 'curid:80017828'}
+  - {file: 'curid:43961895'}
+  - {file: 'curid:43962305'}
+- id: closing
+  narration: Apollo 11 is remembered for a few famous words. But it succeeded because of a computer that knew what to drop,
+    two engineers who knew which alarms to ignore, a pilot who kept his nerve, and a felt-tip pen. As Collins said on the
+    way home, all you see is the three of us, but beneath the surface are thousands and thousands of others.
+  images:
+  - {file: 'curid:80017861'}
+  - {file: 'curid:80018051'}
+  - {file: 'curid:43962453'}
+summary: 'On 20 July 1969 the lunar module Eagle landed in the Sea of Tranquility with computer alarms sounding and fuel running
+  out. The real story: Kennedy''s challenge, the Saturn V and the guidance computer, the crew, the badge and the names, the
+  landing site, the launch, the 1202 alarms, the last seconds, the first steps, the felt-tip pen that saved the lift-off,
+  Collins alone in orbit, the secret storm, the celebrations, and what was left on the Moon. NASA photographs (public domain).'
+localizations:
+  es:
+    title: 'Apolo 11: lo que realmente pasó en la Luna'
+    subtitle: Las alarmas del ordenador, el combustible que se acababa, el interruptor roto y otros momentos poco conocidos
+      del primer alunizaje
+    summary: 'El 20 de julio de 1969 el módulo lunar Eagle aterrizó en el mar de la Tranquilidad con alarmas del ordenador
+      y poco combustible. La historia real: el desafío de Kennedy, el Saturno V y el ordenador de guiado, la tripulación,
+      la emblema y los nombres, el lugar de aterrizaje, el lanzamiento, las alarmas 1202, los últimos segundos, los primeros
+      pasos, el rotulador que salvó el despegue, Collins solo en órbita, la tormenta secreta, las celebraciones y lo que quedó
+      en la Luna.'
+    chapters: ['Mar de la Tranquilidad, 20 de julio de 1969', I. El desafío, II. La máquina, III. Tres hombres, IV. Eagle
+        y Columbia, V. Dónde aterrizar, VI. El lanzamiento, VII. Doce cero dos, VIII. Los últimos segundos, IX. Los primeros
+        pasos, X. Dos horas y media, XI. El rotulador, XII. Solo, XIII. La tormenta, XIV. Un gran salto, XV. Lo que dejaron]
+  pt:
+    title: 'Apollo 11: o que realmente aconteceu na Lua'
+    subtitle: Os alarmes do computador, o combustível acabando, o disjuntor quebrado e outros momentos pouco conhecidos do
+      primeiro pouso na Lua
+    summary: 'Em 20 de julho de 1969 o módulo lunar Eagle pousou no Mar da Tranquilidade com alarmes do computador e pouco
+      combustível. A história real: o desafio de Kennedy, o Saturno V e o computador de navegação, a tripulação, o emblema
+      e os nomes, o local de pouso, o lançamento, os alarmes 1202, os últimos segundos, os primeiros passos, a caneta que
+      salvou a decolagem, Collins sozinho em órbita, a tempestade secreta, as celebrações e o que ficou na Lua.'
+    chapters: ['Mar da Tranquilidade, 20 de julho de 1969', I. O desafio, II. A máquina, III. Três homens, IV. Eagle e Columbia,
+      V. Onde pousar, VI. O lançamento, VII. Doze zero dois, VIII. Os últimos segundos, IX. Os primeiros passos, X. Duas horas
+        e meia, XI. A caneta, XII. Sozinho, XIII. A tempestade, XIV. Um salto gigante, XV. O que deixaram]
+  fr:
+    title: 'Apollo 11 : ce qui s''est vraiment passé sur la Lune'
+    subtitle: Les alarmes de l'ordinateur, le carburant presque épuisé, le disjoncteur cassé et d'autres moments méconnus
+      du premier alunissage
+    summary: 'Le 20 juillet 1969, le module lunaire Eagle se posa dans la mer de la Tranquillité malgré les alarmes de l''ordinateur
+      et un carburant presque épuisé. La vraie histoire : le défi de Kennedy, la Saturn V et l''ordinateur de guidage, l''équipage,
+      l''emblème et les noms, le site d''alunissage, le lancement, les alarmes 1202, les dernières secondes, les premiers
+      pas, le feutre qui sauva le décollage, Collins seul en orbite, la tempête secrète, les célébrations et ce qui resta
+      sur la Lune.'
+    chapters: ['Mer de la Tranquillité, 20 juillet 1969', I. Le défi, II. La machine, III. Trois hommes, IV. Eagle et Columbia,
+      V. Où se poser, VI. Le lancement, VII. Douze zéro deux, VIII. Les dernières secondes, IX. Les premiers pas, X. Deux
+        heures et demie, XI. Le feutre, XII. Seul, XIII. La tempête, XIV. Un bond de géant, XV. Ce qu’ils ont laissé]
+  de:
+    title: 'Apollo 11: Was auf dem Mond wirklich geschah'
+    subtitle: Computeralarme, fast leere Tanks, ein abgebrochener Schalter und andere wenig bekannte Momente der ersten Mondlandung
+    summary: 'Am 20. Juli 1969 landete die Mondfähre Eagle im Meer der Ruhe – trotz Computeralarmen und knappem Treibstoff.
+      Die wahre Geschichte: Kennedys Herausforderung, die Saturn V und der Bordcomputer, die Besatzung, Emblem und Namen,
+      der Landeplatz, der Start, die Alarme 1202, die letzten Sekunden, die ersten Schritte, der Filzstift, der den Rückstart
+      rettete, Collins allein im Orbit, der geheime Sturm, die Feiern und was auf dem Mond blieb.'
+    chapters: ['Meer der Ruhe, 20. Juli 1969', I. Die Herausforderung, II. Die Maschine, III. Drei Männer, IV. Eagle und Columbia,
+      'V. Wo landen?', VI. Der Start, VII. Zwölf null zwei, VIII. Die letzten Sekunden, IX. Die ersten Schritte, X. Zweieinhalb
+        Stunden, XI. Der Filzstift, XII. Allein, XIII. Der Sturm, XIV. Ein riesiger Sprung, XV. Was sie zurückließen]
