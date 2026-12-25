@@ -1,0 +1,226 @@
+title: 'Radio Genocide: RTLM and the Rwanda Media Trial'
+intro_chapter: Arusha, 3 December 2003
+subtitle: How a radio station in Kigali incited the genocide of 1994, and how a UN tribunal in Arusha convicted the men behind
+  it
+slug: rtlm-media-trial
+language: en
+era: [1990, 2026]
+series: genocide
+content_warning: true
+visual_context: RTLM radio Rwanda 1994 International Criminal Tribunal for Rwanda Arusha media trial Nahimana Barayagwiza
+  Ngeze Kangura Kigali Genocide Memorial transistor radio
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1994, mood: somber}
+thumbnail: {scene: cold-open, big: RADIO GENOCIDE, small: RWANDA 1994}
+tags: [RTLM, Radio Télévision Libre des Mille Collines, Rwandan genocide, genocide against the Tutsi, Media Case, ICTR, International
+    Criminal Tribunal for Rwanda, Arusha, Ferdinand Nahimana, Hassan Ngeze, Jean-Bosco Barayagwiza, Kangura, incitement to
+    genocide, hate speech, Félicien Kabuga, Georges Ruggiu, accountability, history documentary, Archive Tales]
+references: ['Wikipedia: Radio Télévision Libre des Mille Collines; International Criminal Tribunal for Rwanda; Ferdinand
+    Nahimana; Hassan Ngeze; Jean-Bosco Barayagwiza; Georges Ruggiu; Simon Bikindi; Félicien Kabuga; Rwandan genocide; Arusha
+    Accords; Incitement to genocide']
+scenes:
+- id: cold-open
+  narration: On the third of December 2003, in a courtroom of the International Criminal Tribunal for Rwanda, in the Tanzanian
+    town of Arusha, three men were found guilty of genocide. Two of them had run a radio station. The third had published
+    a newspaper. Without a firearm, machete or any physical weapon, the judges told them, you caused the deaths of thousands
+    of innocent civilians. It was the first time since Nuremberg that an international court had judged the media for its
+    part in a genocide. This is the story of the radio station Rwandans called Radio Genocide.
+  images:
+  - {file: 'curid:18115621'}
+  - {file: 'curid:123637810'}
+  - {file: 'curid:199930088'}
+  - {file: 'curid:18115597'}
+  - {file: 'curid:199934959'}
+- id: radio
+  chapter: I. Radio of the Thousand Hills
+  date: 1990–1993
+  narration: Rwanda is called the land of a thousand hills. In the early nineteen nineties many Rwandans could not read, and
+    radio reached far more people than newspapers or television. In 1990 a journalist named Hassan Ngeze founded a magazine
+    called Kangura. In December 1990 it published the so-called Hutu Ten Commandments, a set of rules that spread contempt
+    and suspicion of the Tutsi minority. In 1992 hard-liners close to President Juvénal Habyarimana began planning a radio
+    station. Radio Télévision Libre des Mille Collines, RTLM, went on air on the eighth of July 1993. At first it borrowed
+    the transmitters of the state radio. Its director was the historian Ferdinand Nahimana, who had been dismissed from Radio
+    Rwanda. The chairman of its executive committee was a senior foreign ministry official, Jean-Bosco Barayagwiza. Much of
+    the money allegedly came from a wealthy businessman, Félicien Kabuga.
+  images:
+  - {file: 'curid:18019449'}
+  - {file: 'curid:105245578'}
+  - {file: 'curid:91836854'}
+  - {file: 'curid:749992'}
+  - {file: 'curid:157921585'}
+  - {file: 'curid:69512838'}
+  - {file: 'curid:69513898'}
+  - {file: 'curid:48881350'}
+  - {file: 'curid:69512793'}
+  - {file: 'curid:56598667'}
+- id: peace
+  chapter: II. Against the Peace
+  date: 1993–1994
+  narration: Since 1990 the government had been at war with the Rwandan Patriotic Front, a mostly Tutsi rebel army. On the
+    fourth of August 1993, at Arusha, the two sides signed a peace agreement, to share power and merge their armies. RTLM
+    attacked the peace talks from the start. It was popular, especially with young people. Unlike the state radio, it played
+    the latest Zairean music, its presenters joked, and between the songs it spread hatred of Tutsi, of Hutu who supported
+    the peace, and of the United Nations peacekeepers. In January 1994 the station publicly berated the Canadian commander
+    of the UN mission, General Roméo Dallaire.
+  images:
+  - {file: 'curid:173714316'}
+  - {file: 'curid:140871800'}
+  - {file: 'curid:67675633'}
+  - {file: 'curid:173715021'}
+  - {file: 'curid:23331861'}
+  - {file: 'curid:2681019'}
+  - {file: 'curid:69513902'}
+- id: april
+  chapter: III. The Sixth of April
+  date: April 1994
+  narration: On the evening of the sixth of April 1994, the plane carrying President Habyarimana was shot down as it approached
+    Kigali. Everyone on board was killed. RTLM blamed the Tutsi rebels, and began calling for a final war. The next day the
+    killing began. Over about one hundred days, members of the Tutsi minority, as well as moderate Hutu and Twa, were systematically
+    murdered, often by their own neighbours. Most scholarly estimates put the number of Tutsi killed at between five hundred
+    thousand and six hundred and sixty two thousand.
+  images:
+  - {file: 'curid:749963'}
+  - {file: 'curid:151551268'}
+  - {file: 'curid:96859900'}
+  - {file: 'curid:2309303'}
+  - {file: 'curid:18115486'}
+  - {file: 'curid:18115493'}
+- id: air
+  chapter: IV. On the Air
+  date: April–July 1994
+  narration: Throughout the genocide, RTLM broadcast day and night. Its presenters called Tutsi cockroaches. They reported
+    the killings as victories. They read out names of people to be found. Its most popular presenter, Kantano Habimana, urged
+    those who had guns to go and encircle the cockroaches. A Belgian, Georges Ruggiu, who did not speak Kinyarwanda, broadcast
+    in French to the educated elite. Between broadcasts the station played songs by the singer Simon Bikindi. One notorious
+    broadcast in Kigali told listeners that they had missed some of the enemies, and that the graves were not yet full. The
+    United States military drew up a plan to jam the station. It was never carried out. Officials cited the cost, international
+    broadcasting agreements, and the American commitment to free speech.
+  images:
+  - {file: 'curid:69513903'}
+  - {file: 'curid:69513899'}
+  - {file: 'curid:69513901'}
+  - {file: 'curid:69512689'}
+  - {file: 'curid:69512897'}
+  - {file: 'curid:69512910'}
+  - {file: 'curid:69513897'}
+- id: effect
+  chapter: V. How Much Did Words Kill?
+  date: 1994–2018
+  narration: How much did the radio itself cause? One study estimated that around ten per cent of the violence could be attributed
+    to RTLM's broadcasts, and that in areas with full radio coverage, more people were later prosecuted for violence. A later
+    paper, in 2018, questioned those findings. What is not in doubt is what the station said. In July 1994, as the rebel army
+    took control of the country, RTLM loaded its mobile equipment and fled to Zaire with Hutu refugees.
+  images:
+  - {file: 'curid:149624456'}
+  - {file: 'curid:149624451'}
+  - {file: 'curid:149624457'}
+  - {file: 'curid:18115617'}
+  - {file: 'curid:61921112'}
+  - {file: 'curid:18115808'}
+- id: arusha
+  chapter: VI. The Tribunal
+  date: 1994–2015
+  narration: On the eighth of November 1994 the United Nations Security Council created the International Criminal Tribunal
+    for Rwanda. In 1995 it was given its seat in Arusha, the same town where the peace agreement had been signed. Its first
+    trial, of Jean-Paul Akayesu, began in 1997. That case established that rape could be an act of genocide. Over twenty one
+    years, the tribunal convicted sixty one people and acquitted fourteen. It closed on the thirty first of December 2015.
+  images:
+  - {file: 'curid:16761979'}
+  - {file: 'curid:131128528'}
+  - {file: 'curid:131128058'}
+  - {file: 'curid:156003953'}
+  maps:
+  - match: In 1995 it was given its seat in Arusha
+    sentences: 2
+    style: route
+    title: Kigali to Arusha
+    region: [28.0, -6.0, 38.5, 1.5]
+    points:
+    - [30.06, -1.95, Kigali]
+    - [36.68, -3.37, 'Arusha, ICTR']
+- id: trial
+  chapter: VII. The Media Trial
+  date: 2000–2003
+  narration: Nahimana was arrested in Cameroon in 1996, and Ngeze in Kenya in 1997. Their joint trial, together with Barayagwiza,
+    began on the twenty third of October 2000. Barayagwiza refused to take part, saying the judges were not impartial. Nahimana
+    denied responsibility. After the sixth of April, he said, he could no longer recognise the station. It had been taken
+    over by radicals whose views he did not share. The prosecution argued that he had planned, directed and supported its
+    broadcasts, knowing their effect on the population. On the third of December 2003 all three were convicted. Nahimana and
+    Ngeze were sentenced to life imprisonment, and Barayagwiza to thirty five years. The judges wrote that the power of the
+    media to create and destroy fundamental human values comes with great responsibility. Reporters Without Borders, despite
+    its concern for press freedom, welcomed the verdict.
+  images:
+  - {file: 'curid:131296695'}
+  - {file: 'curid:74539721'}
+  - {file: 'curid:61921127'}
+  - {file: 'curid:61921115'}
+  - {file: 'curid:18115800'}
+  - {file: 'curid:18115830'}
+  - {file: 'curid:165412112'}
+- id: appeal
+  chapter: VIII. Appeal
+  date: 2000–2026
+  narration: 'In 2007 the appeals chamber overturned some of the convictions and reduced the sentences: thirty years for Nahimana,
+    thirty two for Barayagwiza, thirty five for Ngeze. Georges Ruggiu had already pleaded guilty, and in 2000 was sentenced
+    to twelve years. Simon Bikindi was convicted of incitement in 2008. In 2009 a Rwandan community court sentenced the presenter
+    Valérie Bemeriki to life. Félicien Kabuga, the station''s financier, spent twenty six years as a fugitive. He was arrested
+    near Paris in 2020, declared unfit to stand trial in 2023 because of dementia, and died in custody in 2026.'
+  images:
+  - {file: 'curid:18115838'}
+  - {file: 'curid:149624452'}
+  - {file: 'curid:170119373'}
+  - {file: 'curid:159022866'}
+  - {file: 'curid:192829630'}
+  - {file: 'curid:155118249'}
+- id: closing
+  narration: At Nuremberg in 1946, the publisher Julius Streicher was convicted for words. In 1948, the Genocide Convention
+    made direct and public incitement to commit genocide a crime. In Arusha, half a century later, that principle was tested
+    again, against a radio station that had sounded like entertainment.
+  images:
+  - {file: 'curid:188314012'}
+  - {file: 'curid:189965152'}
+  - {file: 'curid:127322970'}
+  - {file: 'curid:96463189'}
+summary: 'On 3 December 2003 the International Criminal Tribunal for Rwanda convicted two leaders of the radio station RTLM
+  and the editor of the magazine Kangura. The real story: the Radio of the Thousand Hills, its campaign against the Arusha
+  peace, 6 April 1994, what the station said, the debate about its effect, the tribunal and the media trial, the appeal, and
+  Félicien Kabuga. A short episode; no images of victims.'
+localizations:
+  es:
+    title: 'Radio Genocidio: RTLM y el juicio de los medios de Ruanda'
+    subtitle: Cómo una emisora de radio de Kigali incitó al genocidio de 1994, y cómo un tribunal de la ONU en Arusha juzgó
+      a sus responsables
+    summary: 'El 3 de diciembre de 2003 el Tribunal Penal Internacional para Ruanda condenó a dos responsables de la radio
+      RTLM y al editor de la revista Kangura. La historia real: la radio de las Mil Colinas, la campaña contra la paz de Arusha,
+      el 6 de abril de 1994, lo que decía la radio, el debate sobre su efecto, el tribunal y el juicio de los medios, la apelación
+      y Félicien Kabuga. Sin imágenes de víctimas.'
+    chapters: ['Arusha, 3 de diciembre de 2003', I. La radio de las Mil Colinas, II. Contra la paz, III. El 6 de abril, IV.
+        En el aire, 'V. ¿Cuánto mataron las palabras?', VI. El tribunal, VII. El juicio de los medios, VIII. La apelación]
+  pt:
+    title: 'Rádio Genocídio: a RTLM e o julgamento da mídia de Ruanda'
+    subtitle: Como uma rádio de Kigali incitou o genocídio de 1994, e como um tribunal da ONU em Arusha julgou seus responsáveis
+    summary: 'Em 3 de dezembro de 2003 o Tribunal Penal Internacional para Ruanda condenou dois dirigentes da rádio RTLM e
+      o editor da revista Kangura. A história real: a rádio das Mil Colinas, a campanha contra a paz de Arusha, o 6 de abril
+      de 1994, o que a rádio dizia, o debate sobre seu efeito, o tribunal e o julgamento da mídia, a apelação e Félicien Kabuga.
+      Sem imagens de vítimas.'
+    chapters: ['Arusha, 3 de dezembro de 2003', I. A rádio das Mil Colinas, II. Contra a paz, III. O 6 de abril, IV. No ar,
+      'V. Quanto as palavras mataram?', VI. O tribunal, VII. O julgamento da mídia, VIII. A apelação]
+  fr:
+    title: 'Radio Génocide : la RTLM et le procès des médias rwandais'
+    subtitle: Comment une radio de Kigali incita au génocide de 1994, et comment un tribunal de l'ONU à Arusha jugea ses dirigeants
+    summary: 'Le 3 décembre 2003, le Tribunal pénal international pour le Rwanda condamna deux dirigeants de la RTLM et le
+      rédacteur du journal Kangura. La vraie histoire : la Radio des Mille Collines, la campagne contre la paix d''Arusha,
+      le 6 avril 1994, ce que disait la radio, le débat sur son effet, le tribunal et le procès des médias, l''appel et Félicien
+      Kabuga. Aucune image de victimes.'
+    chapters: ['Arusha, 3 décembre 2003', I. La Radio des Mille Collines, II. Contre la paix, III. Le 6 avril, IV. À l’antenne,
+      'V. Combien les mots ont-ils tué ?', VI. Le tribunal, VII. Le procès des médias, VIII. L’appel]
+  de:
+    title: 'Radio Völkermord: RTLM und der Medienprozess zu Ruanda'
+    subtitle: Wie ein Radiosender in Kigali zum Völkermord von 1994 aufhetzte – und wie ein UN-Tribunal in Arusha seine Verantwortlichen
+      verurteilte
+    summary: 'Am 3. Dezember 2003 verurteilte der Internationale Strafgerichtshof für Ruanda zwei Verantwortliche des Senders
+      RTLM und den Herausgeber der Zeitschrift Kangura. Die wahre Geschichte: das Radio der Tausend Hügel, die Kampagne gegen
+      den Frieden von Arusha, der 6. April 1994, was der Sender sagte, der Streit über seine Wirkung, das Tribunal und der
+      Medienprozess, die Berufung und Félicien Kabuga. Keine Bilder von Opfern.'
+    chapters: ['Arusha, 3. Dezember 2003', I. Das Radio der Tausend Hügel, II. Gegen den Frieden, III. Der 6. April, IV. Auf
+        Sendung, 'V. Wie viel töteten Worte?', VI. Das Tribunal, VII. Der Medienprozess, VIII. Die Berufung]
