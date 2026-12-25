@@ -1647,3 +1647,4 @@ Portal to Texas History (PD):
 - Palestine Daily Herald 7.04.1920 p.1 (metapth1015234) — INS из Чикаго: Lowell Thomas рассказывает о Фейсале, провозглашённом королём Сирии (Thomas был при штабе Фейсала).
 - Также (не скачивал): Galveston Tribune 14.05.1920 p.5 (metapth1594285) — продолжение о Лоуренсе «told by Lowell Thomas, who spent many months with Lawrence in Arabia»; 21.05.1920 (metapth1594291).
 - matteotti: о похоронах (авг. 1924) в техасских газетах не нашёл. Jacksboro Gazette 18.09.1924 p.6 (metapth730136) — убийство фашистского деятеля Казалини 12.09.1924, убийца говорил, что мстит за Маттеотти (контекст эскалации; насилие — только текстом).
+- semmelweis: портрета Johann Klein (1788–1856, глава I акушерской клиники) в Wien Museum нет (по запросам «Johann Klein», «Klein Gebärklinik» — только однофамильцы). Если нужен — ÖNB Bildarchiv (Porträtsammlung) или Commons.
