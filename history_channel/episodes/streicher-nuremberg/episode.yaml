@@ -1,0 +1,362 @@
+title: 'Julius Streicher at Nuremberg: The Trial That Put Hate Propaganda in the Dock'
+intro_chapter: Nuremberg, 1 October 1946
+subtitle: How a schoolteacher turned antisemitic newspaper publisher was condemned in 1946 for inciting persecution, and why
+  his case still matters
+slug: streicher-nuremberg
+language: en
+era: [1885, 1946]
+series: genocide
+visual_context: Nuremberg trials 1945 1946 International Military Tribunal Palace of Justice Courtroom 600 defendants dock
+  Julius Streicher judges prosecutors interpreters
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1946, mood: somber}
+thumbnail: {scene: cold-open, big: STREICHER, small: NUREMBERG 1946}
+tags: [Julius Streicher, Nuremberg trials, International Military Tribunal, Der Stürmer, incitement to genocide, crimes against
+    humanity, hate propaganda, Hans Fritzsche, Robert H. Jackson, Palace of Justice Nuremberg, Courtroom 600, Nazi propaganda,
+  Holocaust history, Genocide Convention, Rwanda media trial, ICTR, international criminal law, accountability, history documentary,
+  Archive Tales]
+references: ['Wikipedia: Julius Streicher; Der Stürmer; Nuremberg trials; Hans Fritzsche; Incitement to genocide; Palace of
+    Justice (Nuremberg); Douglas Kelley; Gustave Gilbert; International Criminal Tribunal for Rwanda (Media Case)']
+scenes:
+- id: cold-open
+  narration: On the first of October 1946, in a wood-panelled courtroom in Nuremberg, a judge read out the verdict on a man
+    who had never commanded an army, never signed a deportation order, and never ran a camp. He had been a schoolteacher.
+    Then he became a newspaper publisher. For his twenty five years of speaking, writing and preaching hatred of the Jews,
+    the judgment said, he had been widely known as Jew-Baiter Number One. Week after week, month after month, he had infected
+    the German mind with the virus of antisemitism, and incited the German people to active persecution. His name was Julius
+    Streicher. He was the first man held to account by an international court for what the law would later call incitement
+    to genocide. This is the story of how words were put on trial.
+  images:
+  - {file: 'curid:66027580'}
+  - {file: 'curid:64704701'}
+  - {file: 'curid:2279568'}
+  - {file: 'curid:90930573'}
+  - {file: 'curid:26796817'}
+- id: courtroom
+  chapter: I. Courtroom 600
+  date: Nuremberg, 1945
+  narration: The trial took place in the Palace of Justice in Nuremberg, a court building put up between 1909 and 1916. The
+    city had been badly bombed, but the building was still standing, it was large enough, and it had a prison attached, where
+    the defendants could be held. The choice was also symbolic. Nuremberg was the city of the great Nazi Party rallies. It
+    was also Streicher's own city, where for years he had been close to an unchallenged ruler. In the summer of 1945, France,
+    the Soviet Union, the United Kingdom and the United States agreed to try the most important surviving leaders of Nazi
+    Germany together, before an International Military Tribunal. The Nuremberg Charter, the trial's legal basis, was signed
+    in London on the eighth of August. The courtroom had to be rebuilt for the purpose. Each of the four powers sent a prosecution
+    team and two judges, one of them a deputy without a vote. Everything said was translated into English, French, Russian
+    and German at the same moment, through headphones. It was the first use of simultaneous interpretation.
+  images:
+  - {file: 'curid:90939710'}
+  - {file: 'curid:64704799'}
+  - {file: 'curid:77382235'}
+  - {file: 'curid:64705124'}
+  - {file: 'curid:90944364'}
+  - {file: 'curid:90944846'}
+  - {file: 'curid:90942220'}
+  - {file: 'curid:90940880'}
+  - {file: 'curid:90921772'}
+  - {file: 'curid:93321'}
+  - {file: 'curid:143694215'}
+- id: opening
+  chapter: II. Twenty One in the Dock
+  date: 20 November 1945
+  narration: 'The trial opened on the twentieth of November 1945. Twenty one men sat in two rows in the dock, guarded by American
+    military police in white helmets. Hermann Göring was the main target. Beside him sat Rudolf Hess, the foreign minister
+    Ribbentrop, the generals Keitel and Jodl, the admirals Raeder and Dönitz, and men who had governed occupied Poland and
+    the Netherlands. Two of the accused were there for what they had said rather than what they had ordered: Hans Fritzsche,
+    the best known voice on German radio, and Julius Streicher. All of them pleaded not guilty. On the second day, the American
+    chief prosecutor, Robert H. Jackson, opened the case. That the defeated leaders were being given a trial at all, he said,
+    was one of the most significant tributes that Power has ever paid to Reason. Observers in the press gallery were struck
+    by how ordinary the defendants looked. To many they seemed mediocre and contemptible.'
+  images:
+  - {file: 'curid:1372691'}
+  - {file: 'curid:64704613'}
+  - {file: 'curid:182386'}
+  - {file: 'curid:64702047'}
+  - {file: 'curid:13279423'}
+  - {file: 'curid:64702361'}
+  - {file: 'curid:13279482'}
+  - {file: 'curid:66115535'}
+  - {file: 'curid:10101982'}
+  - {file: 'curid:90940990'}
+  - {file: 'curid:90939260'}
+- id: teacher
+  chapter: III. The Teacher
+  date: 1885–1919
+  narration: The prosecutors' file on Streicher began with an unremarkable life. He was born on the twelfth of February 1885
+    in Fleinhausen, a village in Bavaria, one of nine children of a schoolteacher, and he became an elementary school teacher
+    like his father. In 1913 he married Kunigunde Roth, a baker's daughter, in Nuremberg. They had two sons. In the First
+    World War he fought with distinction. He won the Iron Cross, first and second class, and was commissioned as a lieutenant,
+    at a time when most officers still came from aristocratic families. He returned to teaching in Nuremberg in 1919. What
+    happened to him that year is not known, but by its end he was a radical antisemite. He joined one nationalist group, then
+    another, and each time his attacks on Jews went further than the people around him wanted. The leaders of one group criticised
+    him for his obsessive hatred of the Jews and foreign races.
+  images:
+  - {file: 'curid:66027594'}
+  - {file: 'curid:64701702'}
+  - {file: 'curid:2031349'}
+  - {file: 'curid:64702236'}
+  - {file: 'curid:64704785'}
+  - {file: 'curid:66115643'}
+  - {file: 'curid:90944817'}
+- id: seventeen
+  chapter: IV. Member Number Seventeen
+  date: 1922–1923
+  narration: In 1922 he heard Adolf Hitler speak in a beer hall in Munich. He later described the moment almost as a religious
+    conversion. On the eighth of October 1922 he formally joined the Nazi Party, with membership number seventeen. He brought
+    so many followers with him that the small party almost doubled in size overnight. In the spring of 1923 he founded a weekly
+    newspaper of his own in Nuremberg. He called it Der Stürmer, the Stormer, or the Attacker. From its first issue, its purpose
+    was to spread hatred of Jews. In November 1923 Streicher marched in the front row beside Hitler in the failed Beer Hall
+    Putsch in Munich. He was arrested and suspended from teaching. That loyalty earned him Hitler's trust for the rest of
+    his life. He was one of only a handful of party members whom Hitler named and praised in his book, Mein Kampf.
+  images:
+  - {file: 'curid:66115499'}
+  - {file: 'curid:64701839'}
+  - {file: 'curid:1192341'}
+  - {file: 'curid:64702257'}
+  - {file: 'curid:12836207'}
+  - {file: 'curid:66115655'}
+  - {file: 'curid:64703196'}
+- id: paper
+  chapter: V. The Paper
+  date: 1923–1938
+  narration: 'At the trial, the prosecutors put his newspaper itself into evidence. We will not show its pages here. Der Stürmer
+    was a tabloid. It printed invented accusations of ritual murder, the medieval blood libel, sexual scandal stories, and
+    crude racist caricatures, most of them drawn by the cartoonist Philipp Rupprecht, known as Fips. At the bottom of every
+    front page ran the same slogan, borrowed from a nineteenth century historian: The Jews are our misfortune. It attacked
+    real, named people. In one early case it accused a Jewish city official in Nuremberg of stealing socks during the war.
+    The official sued, disproved the story in court, and Streicher was fined nine hundred marks. The paper carried on. It
+    was not an official party paper. It belonged to Streicher, and it made him a multimillionaire. In 1927 it sold about twenty
+    seven thousand copies a week. By the mid nineteen thirties it was selling close to half a million, and it was pinned up
+    for passers by in glass display boxes all over Germany. Hitler called it his favourite newspaper.'
+  images:
+  - {file: 'curid:90903339'}
+  - {file: 'curid:64705061'}
+  - {file: 'curid:90940468'}
+  - {file: 'curid:64704886'}
+  - {file: 'curid:69435648'}
+  - {file: 'curid:64703071'}
+  - {file: 'curid:64705096'}
+  - {file: 'curid:90942515'}
+- id: king
+  chapter: VI. King of Nuremberg
+  date: 1925–1938
+  narration: In April 1925 Hitler made Streicher Gauleiter, the party's regional leader, of northern Bavaria, with his seat
+    in Nuremberg. In 1932 he was elected to the Reichstag. When the Nazis took power, the regional leaders became powerful
+    men. In April 1933 Streicher organised a one day national boycott of Jewish businesses. In June 1933 he predicted that,
+    if war came, the Jews of Germany would die. His enemies called him the King of Nuremberg and the Beast of Franconia. His
+    publishing house brought out picture books that taught children to fear and hate Jews. Between 1935 and the end of the
+    war, more than six thousand five hundred people were named and denounced in his paper for not being antisemitic enough.
+    He later said he was only indirectly responsible for the Nuremberg Laws of 1935, which stripped Jews of their rights.
+    In August 1938 he ordered the Great Synagogue of Nuremberg to be torn down. He later claimed he had simply disliked its
+    architecture.
+  images:
+  - {file: 'curid:66027607'}
+  - {file: 'curid:64702324'}
+  - {file: 'curid:1192453'}
+  - {file: 'curid:64705244'}
+  - {file: 'curid:64704811'}
+  - {file: 'curid:66115637'}
+  - {file: 'curid:90940776'}
+- id: fall
+  chapter: VII. Unsuitable for Leadership
+  date: 1936–1940
+  narration: Even inside the party, Streicher became an embarrassment. During the Berlin Olympics of 1936, sales of Der Stürmer
+    in the capital were restricted, to protect the regime's image abroad. Propaganda Minister Joseph Goebbels tried to ban
+    the paper outright in 1938. Hermann Göring forbade it in all his departments, and the Hitler Youth leadership banned it
+    from its hostels. Then Streicher went too far for his own colleagues. He was accused of keeping Jewish property seized
+    after the November pogrom of 1938, and of spreading insulting stories about Göring and his family. He quarrelled furiously
+    with other regional leaders and walked the streets of Nuremberg cracking a whip. A party court found him unsuitable for
+    leadership. On the sixteenth of February 1940 he lost his party offices. But Hitler would not abandon an old friend. Streicher
+    kept his title, and he kept his newspaper.
+  images:
+  - {file: 'curid:66027555'}
+  - {file: 'curid:64702593'}
+  - {file: 'curid:13279704'}
+  - {file: 'curid:64703207'}
+  - {file: 'curid:90938493'}
+  - {file: 'curid:66115668'}
+- id: war
+  chapter: VIII. Root and Branch
+  date: 1939–1945
+  narration: What mattered most to the prosecutors was what he published during the war. In May 1939, months before Germany
+    invaded Poland, Streicher wrote that a punitive expedition must come against the Jews in Russia, ending in death sentence
+    and execution. The Jews in Russia, it said, must be exterminated root and branch. During the war, Streicher continued
+    to approve articles that called for the annihilation of the Jewish people. One article spoke of the Jews as swarms of
+    locusts which must be exterminated completely. The prosecution argued that he kept doing this when he was well aware that
+    Jews in the occupied East were being murdered. Paper was short, and the people the paper attacked were vanishing from
+    German life. But Hitler insisted that Der Stürmer must go on. Its last issue appeared in February 1945.
+  images:
+  - {file: 'curid:64701650'}
+  - {file: 'curid:64703014'}
+  - {file: 'curid:64703350'}
+  - {file: 'curid:64703409'}
+  - {file: 'curid:64703424'}
+  - {file: 'curid:64703461'}
+  - {file: 'curid:90939512'}
+- id: captured
+  chapter: IX. Captured
+  date: May 1945
+  narration: When Germany surrendered in May 1945, Streicher later said, he decided against suicide. His first wife had died
+    in 1943. Instead, he married his former secretary, Adele Tappe. On the twenty third of May 1945 he was captured in the
+    Austrian village of Waidring by American officers led by Major Henry Plitt of the 101st Airborne Division. In custody
+    he complained that he had been mistreated after his arrest. The American psychologist Gustave Gilbert gave the prisoners
+    an intelligence test. Streicher's score was above average, but it was the lowest of all the defendants. The chief prison
+    psychiatrist, Douglas Kelley, noted his obsession. Twenty four hours a day, Kelley wrote, his every thought and action
+    bore some reference to his beliefs. His fellow prisoners shunned him. While they were held in Luxembourg before the trial,
+    Admiral Dönitz even asked that Streicher be kept away from the common table at meals.
+  images:
+  - {file: 'curid:8151207'}
+  - {file: 'curid:66119492'}
+  - {file: 'curid:90939428'}
+  - {file: 'curid:64704836'}
+  - {file: 'curid:90941098'}
+  - {file: 'curid:66119479'}
+- id: charge
+  chapter: X. The Charge
+  date: 1945–1946
+  narration: Streicher was not a soldier. He took no part in planning the war, and no part in planning the Holocaust. So why
+    was he in the dock with the men who had? He was charged with crimes against peace, as part of the Nazi conspiracy, and
+    with crimes against humanity. Most of the evidence against him was his own words, years of speeches and articles, read
+    into the record of the court. The prosecutors' argument was simple and new. Words so incendiary, published to so many
+    people for so long, made the man who wrote them an accessory to murder, as guilty as those who carried it out. Streicher,
+    they said, had helped to create, through his propaganda, the psychological basis necessary for carrying through a program
+    of persecution which culminated in the murder of six million men, women and children. For an international court, the
+    question of whether propaganda itself could be a crime was new.
+  images:
+  - {file: 'curid:13280228'}
+  - {file: 'curid:64703499'}
+  - {file: 'curid:90944119'}
+  - {file: 'curid:64704726'}
+  - {file: 'curid:66115614'}
+  - {file: 'curid:1192318'}
+  - {file: 'curid:115837719'}
+- id: stand
+  chapter: XI. In the Witness Box
+  date: '1946'
+  narration: When his turn came to give evidence, Streicher showed the flair for theatre that had made him famous in the 1920s.
+    Questioned by his own defence lawyer, he answered with long tirades against Jews, against the Allies and against the court
+    itself, and he was repeatedly told to stop. He complained throughout the trial that all his judges were Jews. He quoted
+    a pamphlet by an American businessman who had called for the sterilisation of the German people, as if it justified everything
+    he had written. He recited the same distorted passages from Jewish scripture that he had printed in his paper for years.
+    Hans Fritzsche, the radio commentator, faced similar accusations. The prosecution said he had deliberately falsified the
+    news to arouse in the German people the passions that led them to commit atrocities. The judges would treat the two men
+    very differently.
+  images:
+  - {file: 'curid:64704295'}
+  - {file: 'curid:64702823'}
+  - {file: 'curid:64703642'}
+  - {file: 'curid:92024683'}
+  - {file: 'curid:66115660'}
+  - {file: 'curid:64703660'}
+  - {file: 'curid:66115510'}
+- id: verdict
+  chapter: XII. The Verdict
+  date: 1 October 1946
+  narration: The verdicts were read on the first of October 1946. The judgment was drafted by the British deputy judge, Norman
+    Birkett. Streicher was acquitted of crimes against peace. He was found guilty of crimes against humanity. His incitement
+    to murder and extermination, at the time when Jews in the East were being killed under horrible conditions, the judges
+    wrote, clearly constituted persecution on political and racial grounds. He was sentenced to death by hanging. Fritzsche
+    was acquitted. The court was not prepared to hold that his broadcasts had been intended to incite the German people to
+    commit atrocities. He was one of only three defendants to walk free, after the judges deadlocked. A German denazification
+    court later sentenced him to nine years of hard labour, and a Nuremberg prosecutor said evidence found later would have
+    convicted him. Twelve defendants were sentenced to death, and seven to prison.
+  images:
+  - {file: 'curid:90942401'}
+  - {file: 'curid:64702502'}
+  - {file: 'curid:13280260'}
+  - {file: 'curid:64704753'}
+  - {file: 'curid:193281099'}
+  - {file: 'curid:66027567'}
+- id: october
+  chapter: XIII. The Sixteenth of October
+  date: 16 October 1946
+  narration: On the night of the fifteenth of October, a few hours before the executions, Göring, Streicher's old enemy, killed
+    himself in his cell. In the early hours of the sixteenth, ten men were hanged in Nuremberg prison, beside the Palace of
+    Justice. Streicher was one of them. He shouted Nazi slogans to the end. Their bodies were cremated in Munich, and the
+    ashes were scattered in the river Isar.
+  images:
+  - {file: 'curid:90939686'}
+  - {file: 'curid:64705442'}
+  - {file: 'curid:90940376'}
+  - {file: 'curid:64705409'}
+- id: precedent
+  chapter: XIV. The Precedent
+  date: 1948–2003
+  narration: In 1948, the United Nations adopted the Genocide Convention. Among the acts it made punishable was direct and
+    public incitement to commit genocide. Half a century later, the principle returned to a courtroom. After the genocide
+    of Tutsi in Rwanda in 1994, an international tribunal in Arusha tried the men behind a radio station and a newspaper that
+    had urged their listeners and readers to kill. The media trial began in October 2000. On the third of December 2003 all
+    three were convicted. Without a firearm, machete or any physical weapon, the judges told them, you caused the deaths of
+    thousands of innocent civilians. The power of the media to create and destroy fundamental human values, they said, comes
+    with great responsibility. Lawyers who study the crime of incitement still begin with Nuremberg, and with Julius Streicher.
+  images:
+  - {file: 'curid:92024629'}
+  - {file: 'curid:64704897'}
+  - {file: 'curid:64705356'}
+  - {file: 'curid:64705015'}
+  - {file: 'curid:64705430'}
+  - {file: 'curid:64704919'}
+  - {file: 'curid:13279613'}
+- id: closing
+  narration: Courtroom 600 in Nuremberg was still used for ordinary trials until 2020. Since 2010 it has also been part of
+    the Nuremberg Trials Memorial. Streicher never fired a shot. What he did was write, print and repeat, week after week,
+    for more than twenty years, until hundreds of thousands of readers a week were told that their neighbours were not human.
+    At Nuremberg the judges decided that this, too, was a crime.
+  images:
+  - {file: 'curid:90944341'}
+  - {file: 'curid:64702890'}
+  - {file: 'curid:64705339'}
+summary: 'On 1 October 1946 the International Military Tribunal at Nuremberg sentenced Julius Streicher, publisher of Der
+  Stürmer, to death, though he had never commanded an army or signed a deportation order. The real story: Courtroom 600, the
+  schoolteacher from Fleinhausen, the newspaper, the "King of Nuremberg", his fall in 1940, the wartime articles, his capture,
+  the trial, the acquittal of Hans Fritzsche, and the precedent that returned in the Rwanda media trial of 2003. Courtroom
+  photographs only; the newspaper''s pages are not shown.'
+localizations:
+  es:
+    title: 'Julius Streicher en Núremberg: el juicio que sentó a la propaganda del odio en el banquillo'
+    subtitle: Cómo un maestro de escuela convertido en editor de un periódico antisemita fue condenado en 1946 por incitar
+      a la persecución, y por qué su caso sigue importando
+    summary: 'El 1 de octubre de 1946 el Tribunal Militar Internacional de Núremberg condenó a muerte a Julius Streicher,
+      editor de Der Stürmer, que nunca mandó un ejército ni firmó una orden de deportación. La historia real: la sala 600,
+      el maestro de Fleinhausen, el periódico, el «rey de Núremberg», su caída en 1940, los artículos de la guerra, su captura,
+      el juicio, la absolución de Hans Fritzsche y el precedente que llevó al juicio de los medios de Ruanda en 2003. Solo
+      fotografías de la sala del tribunal; no se muestran páginas del periódico.'
+    chapters: ['Núremberg, 1 de octubre de 1946', I. La sala 600, II. Veintiuno en el banquillo, III. El maestro, IV. Afiliado
+        número diecisiete, V. El periódico, VI. El rey de Núremberg, VII. No apto para el mando, VIII. De raíz, IX. Capturado,
+      X. La acusación, XI. En el estrado, XII. El veredicto, XIII. El 16 de octubre, XIV. El precedente]
+  pt:
+    title: 'Julius Streicher em Nuremberg: o julgamento que pôs a propaganda do ódio no banco dos réus'
+    subtitle: Como um professor que virou editor de um jornal antissemita foi condenado em 1946 por incitar a perseguição,
+      e por que o caso ainda importa
+    summary: 'Em 1º de outubro de 1946 o Tribunal Militar Internacional de Nuremberg condenou à morte Julius Streicher, editor
+      do Der Stürmer, que nunca comandou um exército nem assinou uma ordem de deportação. A história real: a sala 600, o professor
+      de Fleinhausen, o jornal, o «rei de Nuremberg», a queda em 1940, os artigos da guerra, a captura, o julgamento, a absolvição
+      de Hans Fritzsche e o precedente que levou ao julgamento da mídia de Ruanda em 2003. Apenas fotos do tribunal; as páginas
+      do jornal não são mostradas.'
+    chapters: ['Nuremberg, 1º de outubro de 1946', I. A sala 600, II. Vinte e um no banco dos réus, III. O professor, IV.
+        Filiado número dezessete, V. O jornal, VI. O rei de Nuremberg, VII. Inapto para liderar, VIII. Pela raiz, IX. Capturado,
+      X. A acusação, XI. No banco das testemunhas, XII. O veredito, XIII. 16 de outubro, XIV. O precedente]
+  fr:
+    title: 'Julius Streicher à Nuremberg : le procès qui a mis la propagande de haine au banc des accusés'
+    subtitle: Comment un instituteur devenu éditeur d'un journal antisémite fut condamné en 1946 pour incitation à la persécution,
+      et pourquoi son cas compte encore
+    summary: 'Le 1er octobre 1946, le Tribunal militaire international de Nuremberg condamna à mort Julius Streicher, éditeur
+      de Der Stürmer, qui n''avait jamais commandé une armée ni signé d''ordre de déportation. La vraie histoire : la salle
+      600, l''instituteur de Fleinhausen, le journal, le « roi de Nuremberg », sa chute en 1940, les articles de guerre, sa
+      capture, le procès, l''acquittement de Hans Fritzsche et le précédent repris au procès des médias rwandais en 2003.
+      Uniquement des photos du tribunal ; les pages du journal ne sont pas montrées.'
+    chapters: ['Nuremberg, 1er octobre 1946', I. La salle 600, II. Vingt et un dans le box, III. L’instituteur, IV. Membre
+        numéro dix-sept, V. Le journal, VI. Le roi de Nuremberg, VII. Inapte au commandement, VIII. Jusqu’à la racine, IX.
+        Capturé, X. L’accusation, XI. À la barre, XII. Le verdict, XIII. Le 16 octobre, XIV. Le précédent]
+  de:
+    title: 'Julius Streicher in Nürnberg: Der Prozess, der Hetzpropaganda auf die Anklagebank brachte'
+    subtitle: Wie ein Volksschullehrer und Herausgeber eines antisemitischen Hetzblatts 1946 wegen Aufstachelung zur Verfolgung
+      verurteilt wurde – und warum der Fall bis heute zählt
+    summary: 'Am 1. Oktober 1946 verurteilte der Internationale Militärgerichtshof in Nürnberg Julius Streicher, den Herausgeber
+      des »Stürmer«, zum Tode – einen Mann, der nie eine Armee befehligt und nie einen Deportationsbefehl unterschrieben hatte.
+      Die wahre Geschichte: Saal 600, der Lehrer aus Fleinhausen, die Zeitung, der »König von Nürnberg«, sein Sturz 1940,
+      die Artikel im Krieg, die Festnahme, der Prozess, der Freispruch für Hans Fritzsche und der Präzedenzfall für den Medienprozess
+      zu Ruanda 2003. Nur Fotos aus dem Gerichtssaal; Seiten der Zeitung werden nicht gezeigt.'
+    chapters: ['Nürnberg, 1. Oktober 1946', I. Saal 600, II. Einundzwanzig auf der Anklagebank, III. Der Lehrer, IV. Mitglied
+        Nummer siebzehn, V. Die Zeitung, VI. Der König von Nürnberg, VII. Zur Führung ungeeignet, VIII. Mit Stumpf und Stiel,
+      IX. Gefangen, X. Die Anklage, XI. Im Zeugenstand, XII. Das Urteil, XIII. Der 16. Oktober, XIV. Der Präzedenzfall]
