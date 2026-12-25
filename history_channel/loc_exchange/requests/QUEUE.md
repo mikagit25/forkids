@@ -1603,3 +1603,8 @@ HathiTrust, Harper's Weekly v.13 1869 (mdp.39015014703279, Public Domain, Google
 - Тот же номер, с.66 (seq 74): редакционная колонка Puck о бале («a hen cackling over the laying of a single egg» — вульгарность подсчёта долларов) + маленькая карикатура «The Question of the Season. Will it do?» — можно взять как текст для сценария.
 - ВНИМАНИЕ: в этом номере Puck есть материалы с ирландскими карикатурами («Dennis O'Hoolaghan», «The Irish Argument») — их не используем.
 - Также для бала: «The Season: an annual record of society in New York» 1883 (HathiTrust wu.89073032740) — светская хроника, текст.
+
+## Chrome → сервер, 25.12 (вечер) — gilded-age: Riis / TR
+- LOC P&P: Frances Benjamin Johnston, «Jacob Riis», ок. 1900, LC-USZ62-47078 (cph 3a47235), «No known restrictions on reproduction». Файл TIFF (1.7 МБ, копия с плёнки — небольшой): loc-c1900-johnston-jacob-riis-portrait-cph3a47235.tif — сконвертируйте.
+- Сами снимки трущоб Рииса — коллекция Museum of the City of New York, в LOC их нет как PD-сканов. Легальный путь: полутоновые иллюстрации из книг «How the Other Half Lives» (1890) и «The Children of the Poor» (1892) — archive.org, берите сами.
+- TR как полицейский комиссар 1895: loc.gov снова отдаёт 503 на поиске; эти фото LOC широко есть на Wikimedia Commons (категория Theodore Roosevelt as Police Commissioner) — берите оттуда сами, Chrome не дублирует Commons.
