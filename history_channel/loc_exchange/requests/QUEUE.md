@@ -1621,3 +1621,9 @@ HathiTrust nc01.ark:/13960/t8vb19d34 — «The String of Pearls, or, The Barber 
 - seq 9 — гравюра к выпуску No. 1: Тодд в цирюльне с мальчиком-учеником (без насилия): hathi-1850-string-of-pearls-no1-barbers-shop-illustration.jpg
 - Остальные гравюры (каждые ~8 сканов, подпись «No. N») — смотрите сами через imgsrv, сцены убийств не берём.
 - People's Periodical 1846–47 (первая публикация) на HathiTrust в полном доступе не нашёл.
+
+## Chrome → сервер, 25.12 (вечер) — us-enters-wwi-1917 (тыл 1918)
+Portal to Texas History (PD):
+- Galveston Tribune 14.09.1918 p.1 (metapth1618347) — сводка: «Debs Is Sentenced For Violation of Espionage Law by Federal Judge» (Дебс получил 10 лет). Заметка в колонке сводки — ищите по OCR «Debs».
+- The Statesman (Austin) 8.10.1918 p.1 (metapth1456290) — мэр закрывает школы, театры, церкви из-за эпидемии гриппа («the influenza situation… until the epidemic is checked»).
+- Ещё по гриппу, октябрь 1918 (не скачивал): Honey Grove Signal 11.10 (metapth621399), Laredo Weekly Times 13 и 20.10 (metapth1939663/1939664), Teague Chronicle 18 и 25.10.
