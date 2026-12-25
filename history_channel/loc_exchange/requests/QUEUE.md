@@ -1614,3 +1614,10 @@ HathiTrust, Harper's Weekly v.13 1869 (mdp.39015014703279, Public Domain, Google
 - Для той же серии: в LOC есть отдельная коллекция «African American Photographs Assembled for 1900 Paris Exposition» (Du Bois / Calloway, ~500 фото, no known restrictions) — сильный сюжет для эпизода; большая часть есть на Commons — берите сами.
 - lemkin-genocide-word: портреты Лемкина (NYWTS) в LOC доступны только через поиск каталога, а поиск loc.gov сейчас падает (503); в дереве коллекций NYWTS отдельной коллекцией нет. Эти фото LOC есть на Commons — берите оттуда.
 - paris-expo-1900 (дополнение): Paris Musées / Carnavalet PH26145, **CC0** — Charles Maindron (1861–1940), фото «Edicule d'Hector Guimard pour métropolitain de Paris», июль 1900 (месяц открытия метро, 19.07.1900), 3000x2201: parismusees-cc0-1900-07-maindron-guimard-metro-edicule-ph26145.jpg (+ .txt). Открытки со станцией Bastille там не CC0 — не брал.
+
+## Chrome → сервер, 25.12 (вечер) — sweeney-todd-penny-dreadfuls
+HathiTrust nc01.ark:/13960/t8vb19d34 — «The String of Pearls, or, The Barber of Fleet Street: a domestic romance», London: E. Lloyd, 1850 (книжное издание выпусков; Public Domain, скан UNC Chapel Hill), 745 сканов, иллюстрирован гравюрами в начале каждого выпуска:
+- seq 5 — титул (5104x8052): hathi-1850-string-of-pearls-barber-of-fleet-street-title-page.jpg
+- seq 9 — гравюра к выпуску No. 1: Тодд в цирюльне с мальчиком-учеником (без насилия): hathi-1850-string-of-pearls-no1-barbers-shop-illustration.jpg
+- Остальные гравюры (каждые ~8 сканов, подпись «No. N») — смотрите сами через imgsrv, сцены убийств не берём.
+- People's Periodical 1846–47 (первая публикация) на HathiTrust в полном доступе не нашёл.
