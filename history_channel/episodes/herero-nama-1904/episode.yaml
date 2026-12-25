@@ -1,0 +1,403 @@
+title: 'Namibia 1904: The Herero and Nama Genocide'
+intro_chapter: Namibia, 2 October 1904
+subtitle: How a German colonial war became a genocide that Germany acknowledged more than a century later, and why the 2021
+  settlement is still disputed
+slug: herero-nama-1904
+language: en
+era: [1884, 2023]
+series: genocide
+content_warning: true
+visual_context: German South West Africa 1904 Herero Nama Samuel Maharero Hendrik Witbooi Lothar von Trotha Waterberg Omaheke
+  Windhoek Swakopmund Lüderitz Schutztruppe Namibia memorials
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1904, mood: somber}
+thumbnail: {scene: cold-open, big: NAMIBIA 1904, small: HERERO AND NAMA}
+tags: [Herero and Nama genocide, Namibian genocide, Herero, Nama, German South West Africa, Namibia history, Lothar von Trotha,
+  Samuel Maharero, Hendrik Witbooi, Battle of Waterberg, Omaheke, Shark Island, German colonialism, colonial history, genocide
+    recognition, Germany Namibia 2021, reparations, accountability, history documentary, Archive Tales]
+references: ['Wikipedia: Herero and Nama genocide; Herero Wars; Samuel Maharero; Lothar von Trotha; Shark Island concentration
+    camp; Germany–Namibia relations; Reiterdenkmal; Kalahari Desert']
+scenes:
+- id: cold-open
+  narration: On the second of October 1904, in the colony of German South West Africa, today Namibia, the German commander,
+    General Lothar von Trotha, issued an order to the Herero people. Within the German boundaries, it read, every Herero,
+    with or without firearms, with or without cattle, will be shot. I will not accommodate women and children any more. Between
+    1904 and 1908, tens of thousands of Herero and Nama people died, in battle, in the desert, and in prison camps. More than
+    a century later, in 2015, the German government acknowledged that this had been a genocide. In 2021 it agreed to pay one
+    point one billion euros in development aid, while rejecting any legal responsibility. This is the story of what happened,
+    and of how long it took to be called by its name.
+  images:
+  - {file: 'curid:71201551'}
+  - {file: 'curid:20986608'}
+  - {file: 'curid:10997145'}
+  - {file: 'curid:31634337'}
+  - {file: 'curid:16231659'}
+  - {file: 'curid:5900226'}
+  - {file: 'curid:1102287'}
+- id: land
+  chapter: I. People of the Cattle
+  date: before 1884
+  narration: The Herero are a Bantu-speaking people who had moved into the region from the north centuries earlier. They lived
+    as herders. Cattle were at the centre of their culture and wealth, and the name Herero is said to mean possessor of cattle.
+    To the south lived the Nama, a Khoikhoi people. For much of the nineteenth century, Herero and Nama fought each other
+    over grazing land and water. From the eighteen forties, German missionaries arrived, and traders followed. The region
+    was being drawn into the wider world.
+  images:
+  - {file: 'curid:31634457'}
+  - {file: 'curid:31634415'}
+  - {file: 'curid:31634516'}
+  - {file: 'curid:31634416'}
+  - {file: 'curid:31634546'}
+  - {file: 'curid:31634410'}
+  - {file: 'curid:31634542'}
+  - {file: 'curid:31634669'}
+  - {file: 'curid:30724990'}
+  - {file: 'curid:31634680'}
+  - {file: 'curid:852977'}
+  - {file: 'curid:31634686'}
+- id: colony
+  chapter: II. Germany Arrives
+  date: 1884–1903
+  narration: In 1884 Chancellor Otto von Bismarck claimed the territory for Germany. At first German rule existed mostly on
+    paper. The first soldiers arrived in 1889, and settlers in significant numbers only in the mid eighteen nineties. It was
+    Germany's only true settler colony. The Nama leader Hendrik Witbooi resisted. In 1893 the Germans attacked his people,
+    and in 1894 a new governor, Theodor Leutwein, cornered him in the mountains and made him sign a treaty. The Witbooi Nama
+    became German allies. Leutwein played the peoples of the colony against one another. When his treaties were broken, he
+    used his remaining allies to defeat the rebels and took their land and cattle, which were sold to settlers. Prospecting
+    for minerals brought little, so many colonists turned to land and cattle themselves, in direct competition with the Herero.
+    Then a cattle plague, rinderpest, killed most of the Herero herds, pushing many into poverty and debt.
+  images:
+  - {file: 'curid:201873018'}
+  - {file: 'curid:115080439'}
+  - {file: 'curid:31634498'}
+  - {file: 'curid:31634485'}
+  - {file: 'curid:31634472'}
+  - {file: 'curid:31634495'}
+  - {file: 'curid:77258293'}
+  - {file: 'curid:31634488'}
+  - {file: 'curid:77107510'}
+  - {file: 'curid:31634508'}
+  - {file: 'curid:31634528'}
+  - {file: 'curid:31634484'}
+  - {file: 'curid:37936103'}
+  - {file: 'curid:31634530'}
+- id: injustice
+  chapter: III. Two Kinds of Law
+  date: 1894–1903
+  narration: 'Historians point to one grievance above all: the law itself. If a white person was killed, several Africans
+    could be executed in return. If a settler killed an African, the courts usually found a way to acquit him, or imposed
+    a minimal punishment. German employers were legally allowed to beat and flog their African workers. Violence by settlers
+    went largely unpunished, and the police and soldiers were often among those responsible. At the same time, the colonial
+    government began planning to move the indigenous peoples onto reserves.'
+  images:
+  - {file: 'curid:31634525'}
+  - {file: 'curid:20986622'}
+  - {file: 'curid:49478269'}
+  - {file: 'curid:20986629'}
+  - {file: 'curid:117490547'}
+  - {file: 'curid:85076474'}
+  - {file: 'curid:31634651'}
+  - {file: 'curid:31715710'}
+  - {file: 'curid:85076471'}
+  - {file: 'curid:48756390'}
+- id: uprising
+  chapter: IV. The Uprising
+  date: January 1904
+  narration: At the end of 1903, a company of German troops was sent to the far south of the colony to put down an unrelated
+    revolt. In the whole colony there were now only about seven hundred and seventy German soldiers. On the twelfth of January
+    1904 the Herero rose, under their paramount chief, Samuel Maharero. Farms and trading posts were attacked, and between
+    one hundred and twenty three and one hundred and sixty Germans were killed, most of them farmers and traders. Maharero
+    had ordered his men to spare women, children, missionaries, and whites who were not German. He wrote to Hendrik Witbooi,
+    asking the Nama to join him. Let us die fighting, he wrote. Witbooi refused, and the letters reached the Germans. Within
+    days, the Herero had destroyed post offices, occupied the military station at the Waterberg and besieged the fort at Gobabis.
+    Maharero allowed a group of missionaries, with some German women and children, safe passage to Okahandja. In the colony,
+    panicked settlers rounded up any Herero they could find. Women were jailed in Swakopmund, and hundreds of men were shipped
+    to Cape Town. In Berlin, the chancellor told the Reichstag that the rebellion had broken out without apparent cause.
+  images:
+  - {file: 'curid:54033114'}
+  - {file: 'curid:20986623'}
+  - {file: 'curid:31634524'}
+  - {file: 'curid:20986636'}
+  - {file: 'curid:38055174'}
+  - {file: 'curid:175185033'}
+  - {file: 'curid:81050304'}
+  - {file: 'curid:31634667'}
+  - {file: 'curid:77258505'}
+  maps:
+  - match: Within days, the Herero
+    sentences: 2
+    style: spread
+    title: The uprising, January 1904
+    region: [13.5, -24.5, 20.5, -18.5]
+    points:
+    - [16.92, -21.98, Okahandja]
+    - [17.08, -22.57, Windhoek]
+    - [17.2, -20.45, Waterberg]
+    - [18.97, -22.45, Gobabis]
+    - [14.53, -22.68, Swakopmund]
+- id: trotha
+  chapter: V. Trotha
+  date: June 1904
+  narration: In the colony, settlers' newspapers spread exaggerated and invented atrocity stories, and many colonists demanded
+    revenge. In the Reichstag, the socialist leader August Bebel raised the killings of Herero prisoners, and Leutwein admitted
+    that Bebel was mostly right, but said he could not stop violence demanded by the public and his own soldiers. He tried
+    to negotiate with Maharero, but was overruled. The German General Staff lost confidence in him. In his place came General
+    Lothar von Trotha, a veteran of colonial wars in East Africa and of the campaign against the Boxer uprising in China.
+    He arrived on the eleventh of June 1904, with orders from Kaiser Wilhelm the Second to crush the rebellion by all means
+    necessary. He refused offers of surrender. Reinforcements and machine guns arrived by sea. Maharero, still hoping for
+    a negotiated end to the war, gathered his people, around sixty thousand men, women and children with their cattle, at
+    the foot of the Waterberg, a mountain with water and grazing.
+  images:
+  - {file: 'curid:65196328'}
+  - {file: 'curid:20986645'}
+  - {file: 'curid:18320729'}
+  - {file: 'curid:20986642'}
+  - {file: 'curid:90565358'}
+  - {file: 'curid:31634673'}
+  - {file: 'curid:41679424'}
+  - {file: 'curid:85075506'}
+  - {file: 'curid:1286203'}
+  - {file: 'curid:77996190'}
+- id: waterberg
+  chapter: VI. Waterberg
+  date: August 1904
+  narration: On the eleventh of August 1904 the Germans attacked at the Waterberg, with artillery and machine guns. After
+    a day of fighting, the German ring did not hold. Most of the Herero broke out to the southeast. Trotha declared victory,
+    but some of his own officers disagreed. The aim had been to end the war in one blow. They fled east, into the Omaheke,
+    the dry western edge of the Kalahari, a name derived from a Tswana word meaning the great thirst.
+  images:
+  - {file: 'curid:77965420'}
+  - {file: 'curid:1122023'}
+  - {file: 'curid:185670146'}
+  - {file: 'curid:20986647'}
+  - {file: 'curid:30819959'}
+  - {file: 'curid:20986648'}
+  - {file: 'curid:5694840'}
+  - {file: 'curid:20986649'}
+  - {file: 'curid:1072613'}
+  - {file: 'curid:159619888'}
+- id: omaheke
+  chapter: VII. The Omaheke
+  date: August–December 1904
+  narration: German detachments followed the Herero along dry riverbeds. Some water holes were guarded by soldiers. Others
+    were poisoned. When soldiers met Herero, they often killed them indiscriminately. At the end of September, the exhausted
+    German troops stopped the pursuit. Trotha set up a line of military posts about two hundred and fifty kilometres long
+    along the western edge of the desert. On the second of October he issued his order. Historians still debate whether he
+    meant to kill every Herero or to drive them out of the colony. Either way, the order ruled out surrender. Trotha rejected
+    pleas from missionaries, settlers, and many of his own senior officers. Around forty thousand Herero are estimated to
+    have died in the desert, many of them of thirst.
+  images:
+  - {file: 'curid:77995593'}
+  - {file: 'curid:20986611'}
+  - {file: 'curid:20986621'}
+  - {file: 'curid:20986617'}
+  - {file: 'curid:20986613'}
+  - {file: 'curid:20986631'}
+  - {file: 'curid:20986615'}
+  - {file: 'curid:20986651'}
+  - {file: 'curid:20986634'}
+  - {file: 'curid:175185031'}
+  - {file: 'curid:3172192'}
+  maps:
+  - match: At the end of September
+    sentences: 2
+    style: route
+    title: The Omaheke, 1904
+    region: [15.5, -24.0, 21.5, -18.5]
+    points:
+    - [17.2, -20.45, 'Waterberg, 11 Aug']
+    - [18.12, -19.57, Grootfontein]
+    - [18.97, -22.45, Gobabis]
+    - [20.0, -21.3, Omaheke]
+- id: withdrawn
+  chapter: VIII. Berlin Hesitates
+  date: December 1904
+  narration: In Germany, support for the war was crumbling. Socialists and Christian groups opposed it on humanitarian grounds.
+    The chief of the General Staff, Alfred von Schlieffen, doubted that Trotha could ever succeed and recommended that the
+    Herero be made to surrender instead. Chancellor Bernhard von Bülow appealed to the Kaiser, and on the sixth of December
+    1904 the order was withdrawn. But the alternative was not freedom. Survivors who came out of the bush, or were rounded
+    up, were to be held as prisoners, in concentration camps.
+  images:
+  - {file: 'curid:2782146'}
+  - {file: 'curid:73082671'}
+  - {file: 'curid:87790618'}
+  - {file: 'curid:74751077'}
+  - {file: 'curid:89529794'}
+  - {file: 'curid:66750307'}
+  - {file: 'curid:125157662'}
+- id: nama
+  chapter: IX. The Nama War
+  date: 1904–1908
+  narration: The Nama had fought alongside the Germans at the Waterberg. But after news of what had happened to the Herero,
+    and rumours that the Nama too would be disarmed, Hendrik Witbooi turned against Germany in late 1904. Most of the Nama
+    followed him. They fought a guerrilla war. At its height, some two thousand Nama fighters tied down fourteen thousand
+    German soldiers. In April 1905 Trotha issued a second order, threatening the Nama, but now offering terms to those who
+    surrendered. Those who did were sent to the camps. Witbooi was killed in battle on the twenty ninth of October 1905. Trotha
+    was recalled at the end of that year. Another leader, Jakob Morenga, fought on until his death in 1907, and the last,
+    Simon Kooper, accepted a peace in 1908 and went into exile.
+  images:
+  - {file: 'curid:31634519'}
+  - {file: 'curid:31634347'}
+  - {file: 'curid:77287443'}
+  - {file: 'curid:31634407'}
+  - {file: 'curid:78056105'}
+  - {file: 'curid:117578622'}
+  - {file: 'curid:78130165'}
+  - {file: 'curid:87738301'}
+  - {file: 'curid:15212708'}
+  - {file: 'curid:101308851'}
+  - {file: 'curid:15212719'}
+- id: camps
+  chapter: X. The Camps
+  date: 1905–1908
+  narration: 'There were five main camps, at Windhoek, Okahandja, Karibib, Swakopmund and Lüderitz. Three quarters of the
+    prisoners were women and children. They lived behind barbed wire in makeshift shelters, with little clothing and too little
+    food. Disease spread: dysentery, scurvy, typhoid, tuberculosis. All prisoners were forced to work, building roads, railways
+    and harbours, often under beatings. The worst was on Shark Island, off Lüderitz, on the cold Atlantic coast. Between one
+    thousand and three thousand Herero and Nama died there between 1905 and 1907. Herero men were sent out as so-called peace
+    patrols, to persuade those still in the bush to surrender with promises of food and decent treatment. The deputy governor
+    said there were no innocent prisoners, and that their suffering would teach the Herero a lesson. Around half of all the
+    prisoners died. Some of their skulls were sent to Germany, to be studied as supposed proof of racial inferiority. The
+    camps were officially closed on the Kaiser''s birthday, the twenty seventh of January 1908.'
+  images:
+  - {file: 'curid:117552078'}
+  - {file: 'curid:46361002'}
+  - {file: 'curid:48758349'}
+  - {file: 'curid:59100670'}
+  - {file: 'curid:157364694'}
+  - {file: 'curid:101574624'}
+  - {file: 'curid:101949915'}
+  - {file: 'curid:20986646'}
+  - {file: 'curid:77992378'}
+  - {file: 'curid:85076470'}
+  - {file: 'curid:101574623'}
+  maps:
+  - match: There were five main camps
+    sentences: 1
+    style: spread
+    title: The camps, 1905–1908
+    region: [13.0, -28.0, 19.5, -20.5]
+    points:
+    - [17.08, -22.57, Windhoek]
+    - [16.92, -21.98, Okahandja]
+    - [15.83, -21.93, Karibib]
+    - [14.53, -22.68, Swakopmund]
+    - [15.16, -26.64, 'Lüderitz, Shark Island']
+- id: after
+  chapter: XI. Ceased to Exist
+  date: 1908–1915
+  narration: The official German history of the war declared that the Herero had ceased to exist as a tribe. Between forty
+    and eighty thousand Herero, about eighty per cent of the people, and around ten thousand Nama, about half, had died. Samuel
+    Maharero and about a thousand followers escaped across the desert to British Bechuanaland, today Botswana. In 1907 new
+    laws banned all Herero from owning land or cattle. They had to register with the authorities and wear a numbered metal
+    tag. Their land was confiscated and largely sold to settlers. In 1912, on the Kaiser's birthday, a bronze horseman was
+    unveiled in Windhoek, in honour of the German soldiers and civilians who had died in the war.
+  images:
+  - {file: 'curid:8874460'}
+  - {file: 'curid:40225441'}
+  - {file: 'curid:41890260'}
+  - {file: 'curid:12156398'}
+  - {file: 'curid:97094847'}
+  - {file: 'curid:20986637'}
+  - {file: 'curid:19010031'}
+  - {file: 'curid:20986640'}
+  - {file: 'curid:714139'}
+- id: silence
+  chapter: XII. A Book Destroyed
+  date: 1915–1990
+  narration: In 1915, during the First World War, South African troops conquered the colony. In 1918 the British published
+    a report on German rule, the Blue Book, with a detailed record of the killings. It was used to argue that Germany should
+    lose its colonies. In 1926, as relations with Germany improved, Britain withdrew the Blue Book and copies were destroyed.
+    Namibia became a territory ruled by South Africa, and later by apartheid. Samuel Maharero died in exile in 1923. In August
+    his body was brought home and reburied in Okahandja beside his ancestors. The funeral was the first great gathering of
+    the Herero since the war, and they have commemorated it every year since. It was not until the nineteen sixties that a
+    historian, Horst Drechsler, working in East Germany, first argued in a full study that this had been genocide. Namibia
+    became independent in 1990, with the land still divided much as the colonial era had left it. For Herero and Nama representatives,
+    land remains the most important consequence of the genocide.
+  images:
+  - {file: 'curid:48674503'}
+  - {file: 'curid:11920068'}
+  - {file: 'curid:82908641'}
+  - {file: 'curid:3016207'}
+  - {file: 'curid:108473224'}
+  - {file: 'curid:82908642'}
+  - {file: 'curid:151606935'}
+  - {file: 'curid:31634432'}
+- id: recognition
+  chapter: XIII. Apology
+  date: 2004–2023
+  narration: In August 2004, a hundred years after the war, Germany's development minister, Heidemarie Wieczorek-Zeul, spoke
+    in Namibia. We Germans, she said, accept our historic and moral responsibility and the guilt incurred by Germans at that
+    time. Skulls taken to Germany were returned to Namibia in 2011, 2014 and 2018. The bronze horseman was taken down in 2013.
+    In 2015 the German government acknowledged the genocide. In 2021 it agreed with Namibia's government to provide one point
+    one billion euros over thirty years, as development aid rather than reparations. Most organisations representing the Herero
+    and Nama rejected the deal. They had wanted to negotiate directly with Germany. In 2023 traditional leaders went to court
+    in Namibia to try to overturn it.
+  images:
+  - {file: 'curid:82669276'}
+  - {file: 'curid:82669277'}
+  - {file: 'curid:82669289'}
+  - {file: 'curid:82671153'}
+  - {file: 'curid:10063748'}
+  - {file: 'curid:18255410'}
+  - {file: 'curid:9800100'}
+  - {file: 'curid:15233156'}
+  - {file: 'curid:82908638'}
+- id: closing
+  narration: Today the Waterberg plateau is a nature park. Samuel Maharero is one of the national heroes of Namibia. For the
+    descendants of those who died there, the question is no longer whether it happened. It is what an apology owes, and who
+    has the right to accept it.
+  images:
+  - {file: 'curid:5694873'}
+  - {file: 'curid:1072635'}
+  - {file: 'curid:82671152'}
+  - {file: 'curid:20986627'}
+summary: 'On 2 October 1904 General Lothar von Trotha issued his extermination order against the Herero. The real story: the
+  people of the cattle, the German colony, two kinds of law, Samuel Maharero''s uprising, the Waterberg, the Omaheke, Hendrik
+  Witbooi''s Nama war, the concentration camps and Shark Island, the Blue Book that was destroyed, and Germany''s acknowledgement
+  in 2015 and 2021. No images of prisoners or victims.'
+localizations:
+  es:
+    title: 'Namibia 1904: el genocidio herero y nama'
+    subtitle: Cómo una guerra colonial alemana se convirtió en un genocidio que Alemania reconoció más de un siglo después,
+      y por qué el acuerdo de 2021 sigue en disputa
+    summary: 'El 2 de octubre de 1904 el general Lothar von Trotha emitió su orden de exterminio contra los herero. La historia
+      real: el pueblo del ganado, la colonia alemana, dos clases de ley, el levantamiento de Samuel Maharero, Waterberg, el
+      desierto de Omaheke, la guerra nama de Hendrik Witbooi, los campos de concentración y la isla Shark, el Libro Azul destruido
+      y el reconocimiento de 2015 y 2021. Sin imágenes de prisioneros ni de víctimas.'
+    chapters: ['Namibia, 2 de octubre de 1904', I. El pueblo del ganado, II. Llega Alemania, III. Dos clases de ley, IV. El
+        levantamiento, V. Trotha, VI. Waterberg, VII. El Omaheke, VIII. Berlín duda, IX. La guerra nama, X. Los campos, XI.
+        «Dejaron de existir», XII. Un libro destruido, XIII. La disculpa]
+  pt:
+    title: 'Namíbia 1904: o genocídio herero e nama'
+    subtitle: Como uma guerra colonial alemã se tornou um genocídio reconhecido pela Alemanha mais de um século depois, e
+      por que o acordo de 2021 ainda é contestado
+    summary: 'Em 2 de outubro de 1904 o general Lothar von Trotha emitiu sua ordem de extermínio contra os herero. A história
+      real: o povo do gado, a colônia alemã, duas leis, o levante de Samuel Maharero, Waterberg, o deserto de Omaheke, a guerra
+      nama de Hendrik Witbooi, os campos de concentração e a ilha Shark, o Livro Azul destruído e o reconhecimento de 2015
+      e 2021. Sem imagens de prisioneiros nem de vítimas.'
+    chapters: ['Namíbia, 2 de outubro de 1904', I. O povo do gado, II. A Alemanha chega, III. Duas leis, IV. O levante, V.
+        Trotha, VI. Waterberg, VII. O Omaheke, VIII. Berlim hesita, IX. A guerra nama, X. Os campos, XI. «Deixaram de existir»,
+      XII. Um livro destruído, XIII. O pedido de desculpas]
+  fr:
+    title: 'Namibie 1904 : le génocide des Herero et des Nama'
+    subtitle: Comment une guerre coloniale allemande est devenue un génocide reconnu par l'Allemagne plus d'un siècle plus
+      tard, et pourquoi l'accord de 2021 reste contesté
+    summary: 'Le 2 octobre 1904, le général Lothar von Trotha émit son ordre d''extermination contre les Herero. La vraie
+      histoire : le peuple du bétail, la colonie allemande, deux lois, le soulèvement de Samuel Maharero, le Waterberg, le
+      désert de l''Omaheke, la guerre nama de Hendrik Witbooi, les camps de concentration et l''île Shark, le Livre bleu détruit
+      et la reconnaissance de 2015 et 2021. Aucune image de prisonniers ni de victimes.'
+    chapters: ['Namibie, 2 octobre 1904', I. Le peuple du bétail, II. L’Allemagne arrive, III. Deux lois, IV. Le soulèvement,
+      V. Trotha, VI. Le Waterberg, VII. L’Omaheke, VIII. Berlin hésite, IX. La guerre nama, X. Les camps, XI. « Ils ont cessé
+        d’exister », XII. Un livre détruit, XIII. Les excuses]
+  de:
+    title: 'Namibia 1904: Der Völkermord an den Herero und Nama'
+    subtitle: Wie ein deutscher Kolonialkrieg zum Völkermord wurde, den Deutschland erst über hundert Jahre später anerkannte
+      – und warum die Einigung von 2021 umstritten bleibt
+    summary: 'Am 2. Oktober 1904 erließ General Lothar von Trotha seinen Vernichtungsbefehl gegen die Herero. Die wahre Geschichte:
+      das Volk der Rinder, die deutsche Kolonie, zweierlei Recht, der Aufstand unter Samuel Maharero, der Waterberg, die Omaheke,
+      der Krieg der Nama unter Hendrik Witbooi, die Konzentrationslager und die Haifischinsel, das vernichtete Blaubuch und
+      die Anerkennung 2015 und 2021. Keine Bilder von Gefangenen oder Opfern.'
+    chapters: ['Namibia, 2. Oktober 1904', I. Das Volk der Rinder, II. Deutschland kommt, III. Zweierlei Recht, IV. Der Aufstand,
+      V. Trotha, VI. Waterberg, VII. Die Omaheke, VIII. Berlin zögert, IX. Der Krieg der Nama, X. Die Lager, XI. »Aufgehört
+        zu existieren«, XII. Ein vernichtetes Buch, XIII. Die Entschuldigung]
