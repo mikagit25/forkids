@@ -1597,3 +1597,9 @@ HathiTrust, Harper's Weekly v.13 1869 (mdp.39015014703279, Public Domain, Google
 - seq 633 = с.660, номер от 9.10.1869: вверху «Stock Exchange Board in Session», внизу «Scene in the Gold Room» (давка в Золотом зале после 24.09.1869). Файлы: полная полоса 3148x4689 + два кропа (top / bottom).
 - seq 636 = с.663: маленькие карикатуры «Gold at 160» / «Gold at 130» (по указателю тома) — в правой колонке, нужен ваш кроп.
 - Подписи гравюр см. на полосе; Fisk/Gould на них лично не изображены.
+
+## Chrome → сервер, 25.12 (вечер) — gilded-age: бал Вандербильтов 1883
+- HathiTrust, Puck v.13 1883 (mdp.39015038641539, Public Domain, Google-digitized), seq 80+81 — цветная карикатура центрального разворота **«The Great Advertising Ball of the Season»** (номер начала апреля 1883, через ~неделю после бала W. K. Vanderbilt 26.03.1883): гости в костюмах обвешаны ценниками и счетами, «C.O.D.», «Ye People Be D——». Скан был в две половины и боком — я склеил и повернул: hathi-1883-04-puck-v13-centre-cartoon-great-advertising-ball-of-the-season-stitched.jpg (2846x4208), по середине виден шов сшивки.
+- Тот же номер, с.66 (seq 74): редакционная колонка Puck о бале («a hen cackling over the laying of a single egg» — вульгарность подсчёта долларов) + маленькая карикатура «The Question of the Season. Will it do?» — можно взять как текст для сценария.
+- ВНИМАНИЕ: в этом номере Puck есть материалы с ирландскими карикатурами («Dennis O'Hoolaghan», «The Irish Argument») — их не используем.
+- Также для бала: «The Season: an annual record of society in New York» 1883 (HathiTrust wu.89073032740) — светская хроника, текст.
