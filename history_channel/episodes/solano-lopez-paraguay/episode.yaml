@@ -30,11 +30,11 @@ scenes:
   - {file: 'curid:42508743'}
   - {file: 'curid:71526771'}
   - {file: 'curid:116337316'}
-  - {file: 'curid:15597800'}
-  - {file: 'curid:21880683'}
-  - {file: 'curid:103842468'}
-  - {file: 'curid:9672220'}
   - {file: 'curid:21881032'}
+  - {file: 'curid:15518982'}
+  - {file: 'curid:41395156'}
+  - {file: 'curid:29826183'}
+  - {file: 'curid:7010374'}
 - id: francia
   chapter: I. El Supremo
   date: 1811–1840
@@ -45,7 +45,6 @@ scenes:
     world. He banned almost all foreign trade and encouraged the country to make what it needed for itself. He died in 1840.
   images:
   - {file: 'curid:39194790'}
-  - {file: 'curid:4297503'}
   - {file: 'curid:1194190'}
   - {file: 'curid:39264781'}
   - {file: 'curid:89070534'}
@@ -69,10 +68,8 @@ scenes:
   - {file: 'curid:123418806'}
   - {file: 'curid:44787422'}
   - {file: 'curid:39264779'}
-  - {file: 'curid:49142896'}
   - {file: 'curid:146747005'}
   - {file: 'curid:47685425'}
-  - {file: 'curid:85440118'}
   - {file: 'curid:15518836'}
   - {file: 'curid:183197123'}
 - id: paris
@@ -86,14 +83,11 @@ scenes:
     his partner, the mother of his children, and the most powerful woman in the country.
   images:
   - {file: 'curid:44828778'}
-  - {file: 'curid:123422809'}
   - {file: 'curid:125157049'}
   - {file: 'curid:123422152'}
   - {file: 'curid:17019035'}
-  - {file: 'curid:118363450'}
   - {file: 'curid:129590901'}
   - {file: 'curid:128012006'}
-  - {file: 'curid:13308547'}
   - {file: 'curid:61042308'}
 - id: president
   chapter: IV. The Marshal-President
@@ -109,7 +103,6 @@ scenes:
   - {file: 'curid:94769331'}
   - {file: 'curid:123420783'}
   - {file: 'curid:4229016'}
-  - {file: 'curid:123420784'}
   - {file: 'curid:123431154'}
   - {file: 'curid:14316311'}
   - {file: 'curid:37570992'}
@@ -133,9 +126,7 @@ scenes:
   - {file: 'curid:145248821'}
   - {file: 'curid:180747188'}
   - {file: 'curid:11604158'}
-  - {file: 'curid:145248822'}
   - {file: 'curid:13265791'}
-  - {file: 'curid:145248823'}
   - {file: 'curid:39801822'}
   - {file: 'curid:166285308'}
   - {file: 'curid:59592299'}
@@ -247,7 +238,6 @@ scenes:
   - {file: 'curid:123420785'}
   - {file: 'curid:116150266'}
   - {file: 'curid:123420781'}
-  - {file: 'curid:15597842'}
   - {file: 'curid:128432394'}
   - {file: 'curid:52114765'}
 - id: dezembrada
@@ -272,7 +262,6 @@ scenes:
   - {file: 'curid:68316896'}
   - {file: 'curid:15304579'}
   - {file: 'curid:158075447'}
-  - {file: 'curid:8817209'}
   - {file: 'curid:124972856'}
 - id: hills
   chapter: XI. The Campaign of the Hills
@@ -304,12 +293,11 @@ scenes:
     own hands before she was taken prisoner. She was deported to Europe, and died in Paris in 1886.
   images:
   - {file: 'curid:71043420'}
-  - {file: 'curid:38783903'}
-  - {file: 'curid:15661658'}
   - {file: 'curid:103837591'}
-  - {file: 'curid:13308553'}
   - {file: 'curid:4734393'}
-  - {file: 'curid:38783815'}
+  - {file: 'curid:13363002'}
+  - {file: 'curid:134199444'}
+  - {file: 'curid:179103166'}
   maps:
   - match: López retreated north,
     sentences: 2
@@ -334,7 +322,6 @@ scenes:
   images:
   - {file: 'curid:68317797'}
   - {file: 'curid:44784295'}
-  - {file: 'curid:191106224'}
   - {file: 'curid:4734887'}
   - {file: 'curid:4734489'}
   - {file: 'curid:15389445'}
@@ -361,7 +348,6 @@ scenes:
   - {file: 'curid:25947455'}
   - {file: 'curid:67121504'}
   - {file: 'curid:123421510'}
-  - {file: 'curid:126182777'}
 - id: closing
   narration: 'Francisco Solano López wanted to make his small country a power among giants. He believed that Paraguay''s independence
     would die with him. Paraguay survived. But a generation of its people did not. And in Asunción, one and a half centuries
