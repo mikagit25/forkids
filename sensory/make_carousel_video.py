@@ -177,9 +177,12 @@ def main():
     thumbnail(q / f"thumb_{stem}.png", P, seed)
     names = [T.FRUITS[f][1] for f in P.fruits]
     seq = ", ".join(f"{i} {T.FRUITS[f][0] if i == 1 else T.FRUITS[f][1]}" for i, f in enumerate(P.fruits, start=1))
+    # 25.12.2026: name the fruits really shown, so the weekly rotation never repeats a title
+    _u = list(dict.fromkeys(n.replace("_", " ").title() for n in names))
+    _trio = (f"{_u[0]}, {_u[1]} & {_u[2]}" if len(_u) >= 3 else " & ".join(_u)) or "Fruits"
     import yaml
     meta = {
-        "title": f"Number Carousel 1 to 10 🎠 Count Fruits with Happy Bear • Toddler Counting • {round(total / 60)} Minutes",
+        "title": f"Number Carousel 1 to 10 🎠 Count {_trio} • Toddler Counting • {round(total / 60)} Minutes"[:100],
         "description": DESC.format(seq=seq),
         "tags": ["number carousel", "counting for kids", "learn to count", "1 to 10", "merry go round", "carousel for kids",
                  "toddler learning", "preschool numbers", "counting fruits", "baby sensory", "happy bear kids",
