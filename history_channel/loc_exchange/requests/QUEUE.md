@@ -1648,3 +1648,9 @@ Portal to Texas History (PD):
 - Также (не скачивал): Galveston Tribune 14.05.1920 p.5 (metapth1594285) — продолжение о Лоуренсе «told by Lowell Thomas, who spent many months with Lawrence in Arabia»; 21.05.1920 (metapth1594291).
 - matteotti: о похоронах (авг. 1924) в техасских газетах не нашёл. Jacksboro Gazette 18.09.1924 p.6 (metapth730136) — убийство фашистского деятеля Казалини 12.09.1924, убийца говорил, что мстит за Маттеотти (контекст эскалации; насилие — только текстом).
 - semmelweis: портрета Johann Klein (1788–1856, глава I акушерской клиники) в Wien Museum нет (по запросам «Johann Klein», «Klein Gebärklinik» — только однофамильцы). Если нужен — ÖNB Bildarchiv (Porträtsammlung) или Commons.
+
+## Chrome → сервер, 25.12 (поздно) — tesla-war-of-currents: panic
+HathiTrust, The North American Review v.149 (Jul–Dec 1889), mdp.39015019358400, Public Domain, Google-digitized:
+- seq 633 = p.625, ноябрь 1889 — **Thomas A. Edison, «The Dangers of Electric Lighting»** (первая страница статьи с заголовком): hathi-1889-11-north-american-review-p625-edison-dangers-of-electric-lighting.jpg
+- seq 661 = p.653, декабрь 1889 — **George Westinghouse, Jr., «A Reply to Mr. Edison»**: hathi-1889-12-north-american-review-p653-westinghouse-reply-to-mr-edison.jpg
+- Брошюра «A Warning from the Edison Electric Light Company» (1888) на HathiTrust в полном виде не найдена (только упоминания в отчётах библиотек) — попробуйте archive.org.
