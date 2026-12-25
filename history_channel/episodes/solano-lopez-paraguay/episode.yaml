@@ -1,0 +1,423 @@
+title: 'Francisco Solano López: The Dictator Who Took On Three Nations'
+intro_chapter: Cerro Corá, 1 March 1870
+subtitle: How the son of a dictator tried to make Paraguay a power, and how the War of the Triple Alliance cost his country
+  a large part of its people
+slug: solano-lopez-paraguay
+language: en
+era: [1811, 1876]
+series: dictators
+visual_context: Francisco Solano López Paraguay Paraguayan War 1864-1870 War of the Triple Alliance Humaitá Curupayty Tuyutí
+  Riachuelo Asunción Eliza Lynch Caxias Mitre Pedro II Cándido López paintings
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1864, mood: tense}
+thumbnail: {scene: cold-open, big: SOLANO LÓPEZ, small: 1864–1870}
+tags: [Francisco Solano López, Paraguayan War, War of the Triple Alliance, Paraguay history, dictator, Eliza Lynch, Carlos
+    Antonio López, José Gaspar Rodríguez de Francia, Humaitá, Battle of Curupayty, Battle of Tuyutí, Battle of Riachuelo,
+  Acosta Ñu, Cerro Corá, Marquis of Caxias, Bartolomé Mitre, Pedro II of Brazil, South American history, 19th century wars,
+  history documentary, Archive Tales]
+references: ['Wikipedia: Francisco Solano López; Paraguayan War; Carlos Antonio López; José Gaspar Rodríguez de Francia; Eliza
+    Lynch; Battle of Riachuelo; Battle of Acosta Ñu; Pedro II of Brazil']
+scenes:
+- id: cold-open
+  narration: On the first of March 1870, at a place called Cerro Corá in the forests of northern Paraguay, Brazilian soldiers
+    caught up with the last camp of the Paraguayan army. The president of Paraguay, Francisco Solano López, was wounded and
+    alone with his aide on the bank of a stream when a Brazilian general called on him to surrender, and promised to spare
+    his life. López refused. According to the accounts, he shouted, I die with my homeland, and raised his sword. Moments
+    later he was dead. The war he had led for more than five years, against Brazil, Argentina and Uruguay at once, was the
+    deadliest war between states in the history of Latin America. Paraguay lost a large part of its population. Today he is
+    Paraguay's national hero. To many historians, he was a dictator who led his country to ruin. This is his story.
+  images:
+  - {file: 'curid:42508743'}
+  - {file: 'curid:71526771'}
+  - {file: 'curid:116337316'}
+  - {file: 'curid:15597800'}
+  - {file: 'curid:21880683'}
+  - {file: 'curid:103842468'}
+  - {file: 'curid:9672220'}
+  - {file: 'curid:21881032'}
+- id: francia
+  chapter: I. El Supremo
+  date: 1811–1840
+  narration: Paraguay became independent from Spain in 1811. It was a small, landlocked country, reachable only by river,
+    squeezed between two much larger neighbours, Brazil and Argentina, both with claims on its territory. For a quarter of
+    a century it was ruled by one man, José Gaspar Rodríguez de Francia, a lawyer who had read Voltaire and Rousseau. His
+    official title was Supreme and Perpetual Dictator. People called him El Supremo. Francia cut Paraguay off from the outside
+    world. He banned almost all foreign trade and encouraged the country to make what it needed for itself. He died in 1840.
+  images:
+  - {file: 'curid:39194790'}
+  - {file: 'curid:4297503'}
+  - {file: 'curid:1194190'}
+  - {file: 'curid:39264781'}
+  - {file: 'curid:89070534'}
+  - {file: 'curid:81805112'}
+  - {file: 'curid:63215708'}
+  - {file: 'curid:62816253'}
+  - {file: 'curid:115308440'}
+- id: father
+  chapter: II. The Father
+  date: 1841–1862
+  narration: 'Power passed to Carlos Antonio López, a lawyer from Asunción. He ruled for more than twenty years, under a constitution
+    that gave him almost the same powers Francia had held. The word liberty did not appear in it. But he opened the country.
+    He signed trade treaties with Brazil, Britain, France, the United States and Argentina, hired foreign engineers, most
+    of them British, and built shipyards, a railway line, schools and an iron foundry that cast cannons. Above all he built
+    defences. On a bend of the Paraguay River he raised the fortress of Humaitá, which was to block the only real road into
+    the country: the river. In 1844 he made his eldest son, Francisco Solano López, a brigadier general. The boy was seventeen.'
+  images:
+  - {file: 'curid:19494986'}
+  - {file: 'curid:67383282'}
+  - {file: 'curid:203602119'}
+  - {file: 'curid:123418806'}
+  - {file: 'curid:44787422'}
+  - {file: 'curid:39264779'}
+  - {file: 'curid:49142896'}
+  - {file: 'curid:146747005'}
+  - {file: 'curid:47685425'}
+  - {file: 'curid:85440118'}
+  - {file: 'curid:15518836'}
+  - {file: 'curid:183197123'}
+- id: paris
+  chapter: III. Paris
+  date: 1853–1855
+  narration: In 1853 the father sent his son to Europe, as minister to Britain, France and the Kingdom of Sardinia. Solano
+    López spent a year and a half abroad, most of it in Paris. He bought arms, military supplies and steamships for Paraguay,
+    studied European armies, and came home a great admirer of the French Empire and of Napoleon Bonaparte. Later he dressed
+    his army in uniforms modelled on the Grande Armée. In Paris he also met Eliza Lynch, a young Irishwoman who had grown
+    up in France and moved in the city's elegant society. She returned with him to Paraguay. They never married, but she became
+    his partner, the mother of his children, and the most powerful woman in the country.
+  images:
+  - {file: 'curid:44828778'}
+  - {file: 'curid:123422809'}
+  - {file: 'curid:125157049'}
+  - {file: 'curid:123422152'}
+  - {file: 'curid:17019035'}
+  - {file: 'curid:118363450'}
+  - {file: 'curid:129590901'}
+  - {file: 'curid:128012006'}
+  - {file: 'curid:13308547'}
+  - {file: 'curid:61042308'}
+- id: president
+  chapter: IV. The Marshal-President
+  date: 1862–1864
+  narration: Carlos Antonio López died in 1862. His son summoned Congress, which unanimously proclaimed him president for
+    ten years. Solano López kept his father's policies at home, but abroad he wanted something new. He hoped to make Paraguay
+    a third force between Brazil and Argentina, the two great rivals of the River Plate, and to stand together with the smaller
+    nations, above all Uruguay. He introduced compulsory military service for all men and built one of the largest armies
+    in the region. On paper it numbered tens of thousands of men. In practice it was badly equipped, with old muskets and
+    poor artillery, and every decision was made by López himself. Paraguay had perhaps four hundred and fifty thousand people.
+    Its future enemies together had about eleven million.
+  images:
+  - {file: 'curid:94769331'}
+  - {file: 'curid:123420783'}
+  - {file: 'curid:4229016'}
+  - {file: 'curid:123420784'}
+  - {file: 'curid:123431154'}
+  - {file: 'curid:14316311'}
+  - {file: 'curid:37570992'}
+  - {file: 'curid:44829355'}
+  - {file: 'curid:39744711'}
+  - {file: 'curid:39212086'}
+- id: spark
+  chapter: V. The Spark
+  date: 1864–1865
+  narration: In 1864 Brazil backed a rebellion in Uruguay against a government friendly to Paraguay. López warned Brazil that
+    an occupation of Uruguay would be treated as an attack on Paraguay. On the twelfth of October Brazilian troops crossed
+    the border anyway. López struck back. He seized a Brazilian steamer in the harbour of Asunción, declared war, and in December
+    sent his army north into the Brazilian province of Mato Grosso. Next he wanted to march to Uruguay's aid, across Argentine
+    territory. Argentina's president, Bartolomé Mitre, refused. In April 1865 López declared war on Argentina too, and occupied
+    the city of Corrientes. On the first of May 1865 Brazil, Argentina and Uruguay signed the Treaty of the Triple Alliance.
+    They promised not to make peace until the government of Paraguay was overthrown, and agreed in secret how they would share
+    disputed Paraguayan lands.
+  images:
+  - {file: 'curid:40280343'}
+  - {file: 'curid:40280978'}
+  - {file: 'curid:145248821'}
+  - {file: 'curid:180747188'}
+  - {file: 'curid:11604158'}
+  - {file: 'curid:145248822'}
+  - {file: 'curid:13265791'}
+  - {file: 'curid:145248823'}
+  - {file: 'curid:39801822'}
+  - {file: 'curid:166285308'}
+  - {file: 'curid:59592299'}
+  maps:
+  - match: López struck back.
+    sentences: 4
+    style: spread
+    title: The war begins, 1864–1865
+    region: [-62, -35.5, -50, -15]
+    points:
+    - [-57.63, -25.28, Asunción]
+    - [-56.09, -15.6, 'Mato Grosso, Dec 1864']
+    - [-58.83, -27.47, 'Corrientes, Apr 1865']
+    - [-56.16, -34.9, Montevideo]
+    - [-58.38, -34.6, Buenos Aires]
+- id: riachuelo
+  chapter: VI. Riachuelo
+  date: '1865'
+  narration: The war would be decided on the rivers. There were almost no roads, and whoever controlled the waterways controlled
+    the war. On the eleventh of June 1865, at Riachuelo on the Paraná River, the Brazilian fleet under Admiral Barroso destroyed
+    the Paraguayan navy. From then on, the allies held the rivers up to the gates of Paraguay. On land, too, the Paraguayan
+    offensive collapsed. One column was beaten at Yatay, on the Uruguay River. Another, besieged in the Brazilian town of
+    Uruguaiana, surrendered in September. Emperor Pedro the Second of Brazil came in person, and rode within rifle-shot of
+    the town walls. By the end of the year the Paraguayans had been driven out of Argentina. The allies prepared to invade.
+  images:
+  - {file: 'curid:24719620'}
+  - {file: 'curid:597327'}
+  - {file: 'curid:3894182'}
+  - {file: 'curid:106439150'}
+  - {file: 'curid:35922284'}
+  - {file: 'curid:77722687'}
+  - {file: 'curid:50323440'}
+  - {file: 'curid:36506341'}
+  - {file: 'curid:7643541'}
+  - {file: 'curid:35911185'}
+  - {file: 'curid:124389777'}
+  - {file: 'curid:40215968'}
+- id: tuyuti
+  chapter: VII. Tuyutí and Curupayty
+  date: '1866'
+  narration: In April 1866 the allied armies crossed the Paraná River into Paraguay. On the twenty fourth of May, López threw
+    twenty five thousand men against thirty five thousand allied soldiers at Tuyutí, in one of the bloodiest battles ever
+    fought in Latin America. It failed. Paraguay lost more than twelve thousand men killed and wounded. In September López
+    met Mitre at Yataytí Corá to talk about peace. The allies demanded that every article of their treaty be carried out,
+    including his removal from power. He refused. Ten days later the allies made a frontal assault on the Paraguayan trenches
+    at Curupayty. The defenders, led by General José Díaz, held firm. The allies lost more than eight thousand men killed
+    and wounded. The Paraguayans lost no more than two hundred and fifty. The allied offensive stopped for ten months.
+  images:
+  - {file: 'curid:40299446'}
+  - {file: 'curid:21880882'}
+  - {file: 'curid:41394855'}
+  - {file: 'curid:21881083'}
+  - {file: 'curid:21881115'}
+  - {file: 'curid:21880932'}
+  - {file: 'curid:40351167'}
+  - {file: 'curid:21881009'}
+  - {file: 'curid:21880685'}
+  - {file: 'curid:50323658'}
+  - {file: 'curid:21977865'}
+  - {file: 'curid:4734373'}
+  - {file: 'curid:12352855'}
+  maps:
+  - match: In April 1866 the allied armies crossed
+    sentences: 2
+    style: route
+    title: Invasion of Paraguay, 1866
+    region: [-59.5, -28.5, -56.5, -25.0]
+    points:
+    - [-58.3, -27.33, Paso de la Patria]
+    - [-58.37, -27.2, Tuyutí]
+    - [-58.55, -27.05, Curupayty]
+    - [-58.5, -27.07, Humaitá]
+    - [-57.63, -25.28, Asunción]
+- id: humaita
+  chapter: VIII. Humaitá
+  date: 1866–1868
+  narration: Brazil gave command to the sixty three year old Marquis of Caxias. He found an army paralysed by quarrels and
+    disease. Disease killed more men than bullets. Caxias rebuilt it, trained it, and even used observation balloons to study
+    the Paraguayan lines. Slowly the allies encircled Humaitá. In February 1868 Brazilian ironclads forced their way past
+    its batteries, up the river. Paraguay was running out of men. By 1867 it had lost tens of thousands to battle and disease.
+    López conscripted slaves, old men and boys. Women grew the food, wove the uniforms, nursed the wounded and dug trenches.
+    Many soldiers went into battle without shoes or uniforms.
+  images:
+  - {file: 'curid:17209309'}
+  - {file: 'curid:39885123'}
+  - {file: 'curid:42507992'}
+  - {file: 'curid:48692569'}
+  - {file: 'curid:125325586'}
+  - {file: 'curid:27911793'}
+  - {file: 'curid:64379477'}
+  - {file: 'curid:4855347'}
+  - {file: 'curid:35908439'}
+  - {file: 'curid:127601308'}
+  - {file: 'curid:127406817'}
+  - {file: 'curid:51949868'}
+  - {file: 'curid:127850771'}
+- id: san-fernando
+  chapter: IX. San Fernando
+  date: '1868'
+  narration: In 1868, with the enemy closing in, López became convinced that a conspiracy was being formed against him. In
+    his camp at San Fernando and elsewhere, several hundred prominent Paraguayans were seized and executed on his orders.
+    Among them were his own brothers and brothers-in-law, ministers, judges, officers, bishops and priests, and more than
+    two hundred foreigners, including members of diplomatic missions. Accounts of the time even say that he had his elderly
+    mother flogged and condemned. According to one account, nine tenths of the country's civil officials were among the dead.
+  images:
+  - {file: 'curid:123852299'}
+  - {file: 'curid:123421279'}
+  - {file: 'curid:39212088'}
+  - {file: 'curid:123420785'}
+  - {file: 'curid:116150266'}
+  - {file: 'curid:123420781'}
+  - {file: 'curid:15597842'}
+  - {file: 'curid:128432394'}
+  - {file: 'curid:52114765'}
+- id: dezembrada
+  chapter: X. December
+  date: 1868–1869
+  narration: 'López fell back to a new fortified line on the Piquissiri River. Caxias did not attack it head on. He built
+    a road through the swamps of the Chaco on the far bank, crossed the river behind the Paraguayans and attacked them from
+    the rear. In December 1868 came a series of battles the Brazilians called the Dezembrada: Itororó, Avay, Lomas Valentinas.
+    A whole Paraguayan division was destroyed at Avay. López refused a call to surrender and escaped into the hills. On the
+    first of January 1869 allied troops entered Asunción. The capital had already been evacuated. For months, soldiers looted
+    almost every building, including the foreign legations. Exhausted and ill, Caxias fainted during a church service a few
+    weeks later and gave up his command.'
+  images:
+  - {file: 'curid:75760567'}
+  - {file: 'curid:37663549'}
+  - {file: 'curid:131503377'}
+  - {file: 'curid:37663654'}
+  - {file: 'curid:40303770'}
+  - {file: 'curid:64378430'}
+  - {file: 'curid:46065270'}
+  - {file: 'curid:72950901'}
+  - {file: 'curid:68316896'}
+  - {file: 'curid:15304579'}
+  - {file: 'curid:158075447'}
+  - {file: 'curid:8817209'}
+  - {file: 'curid:124972856'}
+- id: hills
+  chapter: XI. The Campaign of the Hills
+  date: '1869'
+  narration: 'Brazil''s emperor would not stop until López was gone. Command passed to his son-in-law, the Count of Eu, with
+    about twenty thousand men. López fought on from the hills east of Asunción with what was left of his army: wounded veterans,
+    old men and children. The allies set up a provisional Paraguayan government in Asunción, made up of exiles and opponents
+    of López. On the sixteenth of August 1869, at Acosta Ñu, between three and a half and four thousand Paraguayans, most
+    of them boys between nine and fifteen, faced some twenty thousand Brazilian and Argentine soldiers. Their commander, Bernardino
+    Caballero, is said to have put false beards on the youngest, to hide how young they were. They held out for most of the
+    day. Paraguay remembers it as the Children''s Battle.'
+  images:
+  - {file: 'curid:40987988'}
+  - {file: 'curid:44481416'}
+  - {file: 'curid:5512016'}
+  - {file: 'curid:106438385'}
+  - {file: 'curid:75760479'}
+  - {file: 'curid:79025481'}
+  - {file: 'curid:50323350'}
+  - {file: 'curid:4734574'}
+  - {file: 'curid:4734553'}
+- id: cerro-cora
+  chapter: XII. Cerro Corá
+  date: '1870'
+  narration: López retreated north, with a few hundred followers and a column of civilians, among them Eliza Lynch and their
+    children. Soldiers who spoke of surrender could be shot. On the first of March 1870 the Brazilians attacked the camp at
+    Cerro Corá. López was wounded and died on the bank of the Aquidabán stream, refusing to surrender. His fifteen year old
+    son, Juan Francisco, who had been made a colonel, was also killed. Eliza Lynch is said to have buried them both with her
+    own hands before she was taken prisoner. She was deported to Europe, and died in Paris in 1886.
+  images:
+  - {file: 'curid:71043420'}
+  - {file: 'curid:38783903'}
+  - {file: 'curid:15661658'}
+  - {file: 'curid:103837591'}
+  - {file: 'curid:13308553'}
+  - {file: 'curid:4734393'}
+  - {file: 'curid:38783815'}
+  maps:
+  - match: López retreated north,
+    sentences: 2
+    style: route
+    title: The last retreat, 1869–1870
+    region: [-59.5, -27.5, -54.5, -21.5]
+    points:
+    - [-57.63, -25.28, Asunción]
+    - [-57.15, -25.38, Piribebuy]
+    - [-57.0, -25.25, Acosta Ñu]
+    - [-56.0, -22.65, 'Cerro Corá, 1 March 1870']
+- id: cost
+  chapter: XIII. The Cost
+  date: 1870–1876
+  narration: No one knows exactly how many Paraguayans died. Estimates of the pre-war population alone range from three hundred
+    thousand to over a million. A census taken in 1871 counted about two hundred and twenty one thousand people. Just under
+    twenty nine thousand were men. Many historians estimate that between sixty and seventy per cent of the population died,
+    most of them from disease, hunger and exhaustion. Others believe the losses have been exaggerated. The allies paid heavily
+    too. About a hundred and forty six thousand Brazilians served in the war, and many died of disease in camps and on the
+    march. Paraguay lost the disputed lands it had claimed, around a third of its territory. Brazilian and Argentine troops
+    stayed until 1876. Paraguay's war debt to Brazil was finally forgiven in 1943.
+  images:
+  - {file: 'curid:68317797'}
+  - {file: 'curid:44784295'}
+  - {file: 'curid:191106224'}
+  - {file: 'curid:4734887'}
+  - {file: 'curid:4734489'}
+  - {file: 'curid:15389445'}
+  - {file: 'curid:63600168'}
+  - {file: 'curid:127662095'}
+  - {file: 'curid:49579927'}
+  - {file: 'curid:127397119'}
+  - {file: 'curid:418672'}
+- id: memory
+  chapter: XIV. Hero or Tyrant
+  date: 1870–today
+  narration: For decades after the war, Paraguay's governments condemned López as the man who had destroyed the country. Then,
+    in 1936, he was declared the national hero. The first of March, the day he died, is Paraguay's Heroes' Day, a national
+    holiday. His remains lie in the National Pantheon of the Heroes in Asunción. Eliza Lynch, long portrayed by the allies
+    as a scheming courtesan, is now also honoured in Paraguay. The argument has never ended. To some, López was a champion
+    of small nations against powerful neighbours. To others, he started a war Paraguay could not win and refused to end it,
+    whatever the cost. When an Argentine army unit was named after him in 2007, the newspaper founded by Mitre called it an
+    absurd tribute to a dictator.
+  images:
+  - {file: 'curid:17340'}
+  - {file: 'curid:155420117'}
+  - {file: 'curid:3430096'}
+  - {file: 'curid:21881039'}
+  - {file: 'curid:25947455'}
+  - {file: 'curid:67121504'}
+  - {file: 'curid:123421510'}
+  - {file: 'curid:126182777'}
+- id: closing
+  narration: 'Francisco Solano López wanted to make his small country a power among giants. He believed that Paraguay''s independence
+    would die with him. Paraguay survived. But a generation of its people did not. And in Asunción, one and a half centuries
+    later, the question his life left behind is still asked: whether a leader who fights to the last is a hero, or whether
+    the last is too high a price.'
+  images:
+  - {file: 'curid:13308624'}
+  - {file: 'curid:21881086'}
+  - {file: 'curid:21880718'}
+  - {file: 'curid:93039367'}
+summary: 'On 1 March 1870 Francisco Solano López died at Cerro Corá, refusing to surrender. The real story: Francia and closed
+  Paraguay, Carlos Antonio López and Humaitá, Paris and Eliza Lynch, the Uruguayan spark, the Treaty of the Triple Alliance,
+  Riachuelo, Tuyutí and Curupayty, Caxias, San Fernando, the Dezembrada, Acosta Ñu, the cost of the war, and the debate that
+  continues today: national hero or tyrant? Period photographs, paintings and maps; no images of the dead.'
+localizations:
+  es:
+    title: 'Francisco Solano López: el mariscal que llevó a Paraguay a la guerra contra tres países'
+    subtitle: Cómo el hijo de un dictador quiso convertir a Paraguay en una potencia, y cómo la Guerra de la Triple Alianza
+      costó a su país gran parte de su población
+    summary: 'El 1 de marzo de 1870 Francisco Solano López murió en Cerro Corá negándose a rendirse. La historia real: Francia
+      y el Paraguay cerrado, Carlos Antonio López y Humaitá, París y Eliza Lynch, la chispa uruguaya, el Tratado de la Triple
+      Alianza, Riachuelo, Tuyutí y Curupayty, Caxias, San Fernando, la Dezembrada, Acosta Ñu, el costo de la guerra y el debate
+      actual: ¿héroe nacional o tirano?'
+    chapters: ['Cerro Corá, 1 de marzo de 1870', I. El Supremo, II. El padre, III. París, IV. El mariscal presidente, V. La
+        chispa, VI. Riachuelo, VII. Tuyutí y Curupayty, VIII. Humaitá, IX. San Fernando, X. Diciembre, XI. La campaña de las
+        Cordilleras, XII. Cerro Corá, XIII. El costo, 'XIV. ¿Héroe o tirano?']
+  pt:
+    title: 'Francisco Solano López: o marechal que levou o Paraguai à guerra contra três países'
+    subtitle: Como o filho de um ditador quis fazer do Paraguai uma potência, e como a Guerra do Paraguai custou ao país grande
+      parte de sua população
+    summary: 'Em 1º de março de 1870 Francisco Solano López morreu em Cerro Corá recusando-se a se render. A história real:
+      Francia e o Paraguai fechado, Carlos Antonio López e Humaitá, Paris e Eliza Lynch, a faísca uruguaia, o Tratado da Tríplice
+      Aliança, Riachuelo, Tuiuti e Curupaiti, Caxias, San Fernando, a Dezembrada, Acosta Ñu, o custo da guerra e o debate
+      de hoje: herói nacional ou tirano?'
+    chapters: ['Cerro Corá, 1º de março de 1870', I. El Supremo, II. O pai, III. Paris, IV. O marechal-presidente, V. A faísca,
+      VI. Riachuelo, VII. Tuiuti e Curupaiti, VIII. Humaitá, IX. San Fernando, X. Dezembro, XI. A campanha da Cordilheira,
+      XII. Cerro Corá, XIII. O custo, 'XIV. Herói ou tirano?']
+  fr:
+    title: 'Francisco Solano López : le maréchal qui entraîna le Paraguay dans une guerre contre trois pays'
+    subtitle: Comment le fils d'un dictateur voulut faire du Paraguay une puissance, et comment la guerre de la Triple Alliance
+      coûta au pays une grande partie de sa population
+    summary: 'Le 1er mars 1870, Francisco Solano López mourut à Cerro Corá en refusant de se rendre. La vraie histoire : Francia
+      et le Paraguay fermé, Carlos Antonio López et Humaitá, Paris et Eliza Lynch, l''étincelle uruguayenne, le traité de
+      la Triple Alliance, Riachuelo, Tuyutí et Curupayty, Caxias, San Fernando, la Dezembrada, Acosta Ñu, le coût de la guerre
+      et le débat d''aujourd''hui : héros national ou tyran ?'
+    chapters: ['Cerro Corá, 1er mars 1870', I. El Supremo, II. Le père, III. Paris, IV. Le maréchal-président, V. L’étincelle,
+      VI. Riachuelo, VII. Tuyutí et Curupayty, VIII. Humaitá, IX. San Fernando, X. Décembre, XI. La campagne des Collines,
+      XII. Cerro Corá, XIII. Le prix, 'XIV. Héros ou tyran ?']
+  de:
+    title: 'Francisco Solano López: Der Marschall, der Paraguay in den Krieg gegen drei Länder führte'
+    subtitle: Wie der Sohn eines Diktators Paraguay zur Macht machen wollte – und wie der Tripel-Allianz-Krieg das Land einen
+      großen Teil seiner Bevölkerung kostete
+    summary: 'Am 1. März 1870 starb Francisco Solano López bei Cerro Corá, weil er sich weigerte, sich zu ergeben. Die wahre
+      Geschichte: Francia und das abgeschottete Paraguay, Carlos Antonio López und Humaitá, Paris und Eliza Lynch, der Funke
+      in Uruguay, der Tripel-Allianz-Vertrag, Riachuelo, Tuyutí und Curupayty, Caxias, San Fernando, die Dezembrada, Acosta
+      Ñu, der Preis des Krieges und die Debatte bis heute: Nationalheld oder Tyrann?'
+    chapters: ['Cerro Corá, 1. März 1870', I. El Supremo, II. Der Vater, III. Paris, IV. Der Marschall-Präsident, V. Der Funke,
+      VI. Riachuelo, VII. Tuyutí und Curupayty, VIII. Humaitá, IX. San Fernando, X. Dezember, XI. Der Feldzug in den Hügeln,
+      XII. Cerro Corá, XIII. Der Preis, 'XIV. Held oder Tyrann?']

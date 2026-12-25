@@ -1,0 +1,438 @@
+title: 'Imam Shamil: The Caucasus War Behind Dune'
+intro_chapter: Gunib, 25 August 1859
+subtitle: How an imam from Dagestan held out against the Russian Empire for twenty five years, and how his story found its
+  way into Frank Herbert’s novel
+slug: shamil-caucasus
+language: en
+era: [1797, 1871]
+visual_context: Imam Shamil Caucasian War 1817-1864 Dagestan Chechnya Gimry Akhulgo Dargo Gunib 1859 Hadji Murad Vorontsov
+  Baryatinsky Gagarin lithographs Roubaud Horschelt
+voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
+music: {generate: true, seed: 1859, mood: tense}
+thumbnail: {scene: cold-open, big: SHAMIL, small: THE WAR BEHIND DUNE}
+tags: [Imam Shamil, Caucasian War, Dune, Fremen, Frank Herbert, The Sabres of Paradise, Lesley Blanch, Dagestan, Chechnya,
+  Caucasian Imamate, Gunib, Akhulgo, Battle of Dargo, Hadji Murad, Leo Tolstoy, Russian Empire, 19th century history, Dune
+    inspiration, real history behind Dune, history documentary, Archive Tales]
+references: ['Wikipedia: Imam Shamil; Russian conquest of Chechnya and Dagestan (Murid War); Siege of Akhoulgo; Battle of
+    Dargo (1845); Caucasian Imamate; Hadji Murad; Ghazi Muhammad; Hamzat Bek; Aleksey Yermolov; Leo Tolstoy; Dune (novel)']
+scenes:
+- id: cold-open
+  narration: On the twenty fifth of August 1859, on a mountain plateau in Dagestan called Gunib, the leader of the mountain
+    resistance surrendered to the Russian commander-in-chief, Prince Aleksandr Baryatinsky. For a quarter of a century he
+    had held off the army of the Russian Empire, in the mountains and forests of the north-eastern Caucasus. His name was
+    Shamil, the third Imam of the Caucasian Imamate. His enemies called him the Caucasian Eagle. A century later, the writer
+    Lesley Blanch told his story in a book called The Sabres of Paradise. An American writer named Frank Herbert read it,
+    and some of its words, proverbs and themes found their way into a novel about a desert planet. This is the real story
+    behind it.
+  images:
+  - {file: 'curid:11103234'}
+  - {file: 'curid:3619817'}
+  - {file: 'curid:12276555'}
+  - {file: 'curid:117503548'}
+  - {file: 'curid:42127304'}
+  - {file: 'curid:12647976'}
+  - {file: 'curid:124337398'}
+  - {file: 'curid:4802223'}
+  - {file: 'curid:15515752'}
+- id: gimry
+  chapter: I. The Boy from Gimry
+  date: 1797–1829
+  narration: Shamil was born in 1797 into an Avar Muslim family in Gimry, a small village in the mountains of what is now
+    Dagestan. He was first named Ali. When he fell ill as a child, his family followed a local custom and changed his name,
+    to Shamuyil, the Arabic form of Samuel. In the Caucasus it was pronounced Shamil. His father was a landowner, which allowed
+    Shamil and his close friend, Ghazi Muhammad, to study Arabic, logic and religion. Accounts describe him as well over six
+    feet tall, famous for his strength, his horsemanship and his skill with weapons. Dagestan was a land of high plateaus
+    cut by deep canyons. Villages were built on crags, with stone houses packed so closely together that the whole village
+    worked as a fortress.
+  images:
+  - {file: 'curid:13290074'}
+  - {file: 'curid:19321440'}
+  - {file: 'curid:2083031'}
+  - {file: 'curid:19321127'}
+  - {file: 'curid:12199065'}
+  - {file: 'curid:19321273'}
+  - {file: 'curid:12225723'}
+  - {file: 'curid:12228200'}
+  - {file: 'curid:115050562'}
+  - {file: 'curid:524143'}
+- id: empire
+  chapter: II. The Empire Arrives
+  date: 1801–1829
+  narration: 'As Shamil grew up, the Russian Empire was pushing south, into lands claimed by the Ottoman Empire and by Persia.
+    In 1801 Russia annexed Georgia, on the far side of the mountains. To hold it, it needed the Georgian Military Road, the
+    only practical route across the main range, and a chain of forts along the northern edge of the mountains, the Caucasian
+    Line. In 1818 General Aleksey Yermolov founded the fortress of Grozny. The long struggle that followed, from 1817 to 1864,
+    is known as the Caucasian War. One of Yermolov''s officers described the Caucasus as an enormous fortress that could not
+    be taken by storm, only by siege. That is how the war was fought: for decades.'
+  images:
+  - {file: 'curid:10501359'}
+  - {file: 'curid:1873708'}
+  - {file: 'curid:74484193'}
+  - {file: 'curid:14576390'}
+  - {file: 'curid:12199105'}
+  - {file: 'curid:17461130'}
+  - {file: 'curid:12228883'}
+  - {file: 'curid:104318915'}
+  - {file: 'curid:12229052'}
+  - {file: 'curid:115050256'}
+  - {file: 'curid:36863263'}
+  maps:
+  - match: In 1801 Russia annexed Georgia
+    sentences: 3
+    style: spread
+    title: The Caucasus, 1801–1818
+    region: [41.5, 40.8, 48.8, 44.8]
+    points:
+    - [44.79, 41.72, Tiflis]
+    - [44.68, 43.02, Vladikavkaz]
+    - [45.69, 43.32, 'Grozny, 1818']
+    - [46.84, 42.76, Gimry]
+- id: first-imam
+  chapter: III. The First Imam
+  date: 1829–1832
+  narration: In the mountains, an old spiritual tradition took on a new meaning. The Naqshbandi Sufi order taught strict obedience
+    to religious law and to one's teacher. Under Russian pressure, these ideas merged with the call to holy war. Shamil's
+    friend Ghazi Muhammad began to preach in Gimry in 1827. By the end of 1829 he was calling openly for holy war against
+    Russia, and he was proclaimed Imam. Shamil became his disciple and adviser. In October 1832 Russian troops stormed Gimry.
+    Sixty of the Imam's followers were trapped in a fortified house, and nearly all of them were killed, Ghazi Muhammad among
+    them. Only two escaped. One was Shamil. The story told later was that he leapt over a line of soldiers, cut down three
+    of them, and was run through by a bayonet, before vanishing into the dark. For months, both sides believed he was dead.
+  images:
+  - {file: 'curid:9996368'}
+  - {file: 'curid:61409017'}
+  - {file: 'curid:12188282'}
+  - {file: 'curid:12214184'}
+  - {file: 'curid:115050757'}
+  - {file: 'curid:12214190'}
+  - {file: 'curid:12198968'}
+  - {file: 'curid:12214197'}
+  - {file: 'curid:12221272'}
+  - {file: 'curid:19335527'}
+  - {file: 'curid:12228828'}
+- id: third-imam
+  chapter: IV. The Third Imam
+  date: 1832–1837
+  narration: The second Imam, Hamzat Bek, captured the capital of the Avar khans at Khunzakh in 1834 and had the ruling family
+    killed. A few weeks later he himself was killed in the mosque of Khunzakh, by a young man named Hadji Murad and his companions,
+    avenging the princes. In September 1834 Shamil was proclaimed Imam. He began his rule harshly. He had the last young heir
+    of the Avar khans killed. For a time he was too weak to fight. He spent the next years preaching, studying the Koran and
+    building his authority, village by village. In 1837 a Russian general, Klugenau, met him at a spring near Gimry to talk
+    peace. When Klugenau held out his hand, one of Shamil's companions seized his arm and said it was not fitting for the
+    Imam to touch the hand of an unbeliever. Shamil stepped between them. The talks came to nothing.
+  images:
+  - {file: 'curid:12228486'}
+  - {file: 'curid:12228743'}
+  - {file: 'curid:12198956'}
+  - {file: 'curid:12228513'}
+  - {file: 'curid:12258979'}
+  - {file: 'curid:10501040'}
+  - {file: 'curid:10497079'}
+  - {file: 'curid:12214130'}
+  - {file: 'curid:12228856'}
+  - {file: 'curid:12214174'}
+  - {file: 'curid:192205246'}
+- id: akhulgo
+  chapter: V. Akhulgo
+  date: '1839'
+  narration: Shamil prepared a mountain stronghold called Akhulgo, two steep rocks in a bend of the Andi Koysu river, protected
+    by cliffs on almost every side. In June 1839 General Pavel Grabbe besieged it. Inside were about four thousand people,
+    men, women and children, of whom perhaps a thousand were fighters. The siege lasted eighty days. During negotiations,
+    as a sign of good faith, Shamil handed over his twelve year old son, Jamaluddin, as a hostage. He refused to surrender
+    himself or go into exile. The Russians stormed the rock in August. Most of the defenders were killed. One of Shamil's
+    young sons died in the fighting. On the night it fell, Shamil escaped with a handful of followers. The Russians believed
+    the war was almost won.
+  images:
+  - {file: 'curid:14575318'}
+  - {file: 'curid:19336551'}
+  - {file: 'curid:34654592'}
+  - {file: 'curid:19336374'}
+  - {file: 'curid:123012140'}
+  - {file: 'curid:12214199'}
+  - {file: 'curid:128870020'}
+  - {file: 'curid:12214214'}
+  - {file: 'curid:12214217'}
+  - {file: 'curid:19335612'}
+- id: imamate
+  chapter: VI. The Imamate
+  date: 1840–1844
+  narration: 'Shamil reached the forests of Chechnya with seven followers. Within six months, his state was alive again, and
+    his men were fighting near Grozny. He united quarrelsome clans and villages through charisma, piety and the strict, even-handed
+    application of religious law. A Russian source called him a man of great tact and a subtle politician. He governed through
+    a state council and military deputies called naibs, collected taxes, and built a standing cavalry, each horseman supported
+    by ten households. He saw alcohol, brought by the Russians, as a corruption of traditional values. A Russian commander
+    put a price on his head: its weight in gold. Shamil wrote back that he was honoured, but could not return the compliment.
+    He would not give a straw for the general''s head. In 1843, in a lightning campaign, his forces took twelve Russian forts
+    and twenty seven guns, and recovered most of Dagestan.'
+  images:
+  - {file: 'curid:3749991'}
+  - {file: 'curid:6776204'}
+  - {file: 'curid:14575858'}
+  - {file: 'curid:154377149'}
+  - {file: 'curid:129087142'}
+  - {file: 'curid:12228024'}
+  - {file: 'curid:194048943'}
+  - {file: 'curid:12214226'}
+  - {file: 'curid:12199079'}
+  - {file: 'curid:12214253'}
+  - {file: 'curid:162097405'}
+  - {file: 'curid:14575835'}
+  maps:
+  - match: Shamil reached the forests of Chechnya
+    sentences: 2
+    style: spread
+    title: Shamil's war, 1832–1859
+    region: [44.5, 41.6, 48.3, 43.9]
+    points:
+    - [46.84, 42.76, Gimry]
+    - [46.78, 42.79, 'Akhulgo, 1839']
+    - [46.27, 43.0, 'Dargo, 1845']
+    - [46.1, 42.96, Vedeno]
+    - [46.96, 42.39, 'Gunib, 1859']
+- id: dargo
+  chapter: VII. Dargo
+  date: '1845'
+  narration: Tsar Nicholas the First wanted a decisive blow. In 1845 he sent a new viceroy, Count Mikhail Vorontsov, with
+    orders to strike at Shamil's capital, the village of Dargo, deep in the Chechen forest. Vorontsov had doubts, but obeyed.
+    He set out with about eighteen thousand men. Shamil did not try to stop him in open battle. He let the army wear itself
+    out. When the Russians reached Dargo, they found it burning. Their supply columns had to come through the forest, and
+    the mountaineers attacked them from both sides, from behind barricades of fallen trees. Hardly any supplies got through.
+    Vorontsov had to fight his way out, with more than a thousand wounded, until another general, Freitag, came to his rescue.
+    According to the figures of the time, the expedition lost three generals, nearly two hundred officers and more than three
+    thousand men killed or wounded.
+  images:
+  - {file: 'curid:4335132'}
+  - {file: 'curid:12160489'}
+  - {file: 'curid:106263398'}
+  - {file: 'curid:112432991'}
+  - {file: 'curid:12276706'}
+  - {file: 'curid:109421734'}
+  - {file: 'curid:12199183'}
+  - {file: 'curid:1143898'}
+  - {file: 'curid:19639265'}
+  - {file: 'curid:13301470'}
+  - {file: 'curid:114357496'}
+- id: hadji-murad
+  chapter: VIII. Hadji Murad
+  date: 1840–1852
+  narration: The young man who had killed the second Imam, Hadji Murad, had sided with the Russians for years. In 1840, denounced
+    by a rival, he was arrested, broke free on a narrow mountain path and threw himself off a cliff. He landed in snow, broke
+    his leg, recovered, and went over to Shamil. He became Shamil's most famous commander, a daring raider whom the Russians
+    nicknamed the red devil. But in 1851 Shamil named his own son as his successor. Hadji Murad was seen as a threat, and
+    a secret council sentenced him to death. Warned in time, he fled to the Russians. In April 1852, trying to escape from
+    them and return to the mountains, he was surrounded and killed. The young Leo Tolstoy was serving in the Caucasus in those
+    years. Half a century later he wrote a novella about Hadji Murad. It was published in 1912, after Tolstoy's death.
+  images:
+  - {file: 'curid:9982227'}
+  - {file: 'curid:18701559'}
+  - {file: 'curid:10554165'}
+  - {file: 'curid:163359348'}
+  - {file: 'curid:128720551'}
+  - {file: 'curid:12214263'}
+  - {file: 'curid:3759320'}
+  - {file: 'curid:12214273'}
+  - {file: 'curid:12214277'}
+  - {file: 'curid:3756078'}
+  - {file: 'curid:12214280'}
+- id: axe
+  chapter: IX. The Axe
+  date: 1846–1856
+  narration: The Russians learned from Dargo. Instead of sending great columns into the forest, they began to cut it down.
+    A road through the forest was only safe if the trees were felled for a musket shot on either side. Year after year, soldiers
+    cut wide clearings into the Chechen woods. Cossack settlements moved forward behind them, and villagers were pushed north,
+    or deeper into the mountains. People caught between the two sides suffered from both. Villages that submitted to Russia
+    faced Shamil's punishment. Villages that resisted faced Russian raids. In 1852 Prince Aleksandr Baryatinsky took command
+    on the Chechen front. He continued the forest-cutting and the destruction of lowland villages, and slowly the Imamate
+    lost its best farmland.
+  images:
+  - {file: 'curid:12199016'}
+  - {file: 'curid:133649244'}
+  - {file: 'curid:49281388'}
+  - {file: 'curid:67941388'}
+  - {file: 'curid:63711017'}
+  - {file: 'curid:10553112'}
+  - {file: 'curid:113361660'}
+  - {file: 'curid:15720341'}
+  - {file: 'curid:203616916'}
+- id: princesses
+  chapter: X. The Princesses and the Son
+  date: 1853–1858
+  narration: When the Crimean War broke out in 1853, Shamil hoped that the Ottoman Empire, Britain or France would come to
+    his aid. In Europe his name was famous. Newspapers printed his portrait, and plays were written about him. But no army
+    ever came. In July 1854 Shamil's son raided a country estate in Georgia and carried off two princesses, granddaughters
+    of the last king of Georgia. They were held in Shamil's capital for eight months. Their account is one of the few descriptions
+    we have of his household. The price of their freedom was Shamil's son. Jamaluddin, the boy given up at Akhulgo, had grown
+    up in Russia and become an officer in the Russian army. In March 1855 he was exchanged for the princesses and forty thousand
+    roubles. He came home a stranger. He could not adapt to life in the mountains, and he died in 1858, aged twenty nine.
+  images:
+  - {file: 'curid:11680913'}
+  - {file: 'curid:15847059'}
+  - {file: 'curid:200898677'}
+  - {file: 'curid:3898419'}
+  - {file: 'curid:131920714'}
+  - {file: 'curid:68252662'}
+  - {file: 'curid:128548515'}
+  - {file: 'curid:114750949'}
+  - {file: 'curid:33014060'}
+  - {file: 'curid:114978651'}
+  - {file: 'curid:12214158'}
+  - {file: 'curid:12214232'}
+- id: gunib
+  chapter: XI. Gunib
+  date: 1858–1859
+  narration: With the Crimean War over, Russia turned its full strength on the Caucasus. In 1858 its troops took the Argun
+    valley and cut Chechnya in two. On the first of April 1859, after a two month siege, Shamil's capital, Vedeno, fell. Village
+    after village, and many of his commanders, submitted. Shamil retreated south to Gunib, a natural fortress high above the
+    valleys. On the way, his baggage and treasury were plundered twice. He arrived with about four hundred followers. Baryatinsky
+    surrounded the mountain with a far larger army. On the twenty fifth of August the Russians stormed it from several sides
+    at once. Shamil was left with about fifty men. He could have died fighting, but his wives and children were with him,
+    and he chose to surrender.
+  images:
+  - {file: 'curid:88930035'}
+  - {file: 'curid:86162327'}
+  - {file: 'curid:8288361'}
+  - {file: 'curid:56640863'}
+  - {file: 'curid:8288265'}
+  - {file: 'curid:177796126'}
+  - {file: 'curid:4363101'}
+  - {file: 'curid:113620207'}
+  - {file: 'curid:181015429'}
+  - {file: 'curid:181015606'}
+- id: exile
+  chapter: XII. An Honoured Prisoner
+  date: 1859–1871
+  narration: 'Shamil was taken to Saint Petersburg to meet Tsar Alexander the Second, who openly admired his resistance. Then
+    he was sent into honourable exile in Kaluga, a small town near Moscow, with his family. In 1859 he wrote to one of his
+    deputies: By the will of the Almighty, I have fallen into the hands of unbelievers. The Great Emperor has settled me here,
+    in a tall spacious house with carpets and all the necessities. In 1868 he was allowed to move to Kyiv. In 1869 he received
+    permission to make the pilgrimage to Mecca. In Istanbul the Ottoman sultan received him at the Topkapi Palace. In Mecca
+    he met another famous resistance leader, Emir Abdelkader of Algeria. He died in Medina in February 1871 and was buried
+    in the cemetery of al-Baqi. One of his sons became a general in the Ottoman army. Another became a general in the Russian
+    army.'
+  images:
+  - {file: 'curid:42584378'}
+  - {file: 'curid:128607967'}
+  - {file: 'curid:49315295'}
+  - {file: 'curid:4061153'}
+  - {file: 'curid:128869637'}
+  - {file: 'curid:12214222'}
+  - {file: 'curid:128581025'}
+  - {file: 'curid:12214243'}
+  - {file: 'curid:128284377'}
+  - {file: 'curid:12214260'}
+  - {file: 'curid:5236883'}
+  maps:
+  - match: Shamil was taken to Saint Petersburg
+    sentences: 5
+    style: route
+    title: Shamil's last journey, 1859–1871
+    points:
+    - [46.96, 42.39, Gunib]
+    - [30.32, 59.94, St Petersburg]
+    - [36.26, 54.51, Kaluga]
+    - [30.52, 50.45, 'Kyiv, 1868']
+    - [28.98, 41.01, Istanbul]
+    - [39.83, 21.42, Mecca]
+    - [39.61, 24.47, 'Medina, 1871']
+- id: memory
+  chapter: XIII. Memory
+  date: 1859–today
+  narration: The war did not end with Shamil. Fighting in the eastern Caucasus went on for several more years, and in the
+    western Caucasus the conquest of Circassia was completed in 1864. Historians still argue over Shamil. To the peoples of
+    the North Caucasus he is a national hero. Russian officers who fought him came to respect him. Historians also record
+    the harshness of his rule, which grew worse in the last years of the war, and which turned some of his own people against
+    him. His story travelled far. A wordless melody said to have been composed by Shamil in captivity was taken up by the
+    Chabad Hasidic movement, as an image of the soul longing for freedom. And in 1960 a British writer, Lesley Blanch, published
+    a narrative history of the war, called The Sabres of Paradise.
+  images:
+  - {file: 'curid:79886475'}
+  - {file: 'curid:192300103'}
+  - {file: 'curid:121694923'}
+  - {file: 'curid:113914270'}
+  - {file: 'curid:203512151'}
+  - {file: 'curid:174833918'}
+  - {file: 'curid:128720366'}
+  - {file: 'curid:12214238'}
+  - {file: 'curid:12214248'}
+  - {file: 'curid:12214267'}
+- id: dune
+  chapter: XIV. From Gunib to Arrakis
+  date: 1960–1965
+  narration: 'Frank Herbert was then researching a novel about a desert planet, its fierce people, and the empire that wanted
+    its riches. Herbert drew heavily on Blanch''s book. Chakobsa, a Caucasian hunting language, became a battle language in
+    his novel. Kanly, the Caucasian word for a blood feud, became the formal feud between the noble Houses. He borrowed proverbs
+    too. Blanch wrote that in the Caucasus, to kill with the point lacked artistry. In the novel, the young hero is told:
+    killing with the tip lacks artistry. Polish comes from the city, wisdom from the hills, became polish comes from the cities,
+    wisdom from the desert. The book, Dune, was rejected by more than twenty publishers, and finally printed in August 1965
+    by a company better known for car repair manuals.'
+  images:
+  - {file: 'curid:12214179'}
+  - {file: 'curid:12623223'}
+  - {file: 'curid:200440789'}
+  - {file: 'curid:12214124'}
+  - {file: 'curid:11826576'}
+  - {file: 'curid:12214138'}
+  - {file: 'curid:12214203'}
+  - {file: 'curid:12214210'}
+  - {file: 'curid:12214285'}
+  - {file: 'curid:12214282'}
+  - {file: 'curid:12214270'}
+- id: closing
+  narration: The Fremen of Arrakis are fiction. Their story borrows from many deserts and many peoples. But some of their
+    words, and some of their pride, come from the mountains of Dagestan and the forests of Chechnya, where for twenty five
+    years a man from Gimry held out against an empire, and then, on a plateau called Gunib, laid down his sword.
+  images:
+  - {file: 'curid:127875162'}
+  - {file: 'curid:57492233'}
+  - {file: 'curid:2083079'}
+  - {file: 'curid:12214272'}
+summary: 'On 25 August 1859 Imam Shamil surrendered at Gunib, after a quarter of a century of resistance to the Russian Empire
+  in Dagestan and Chechnya. The real story: Gimry, the first imam, the siege of Akhulgo, the Imamate, the Dargo disaster,
+  Hadji Murad, the felling of the forests, the Georgian princesses and the hostage son, exile in Kaluga and the pilgrimage
+  to Mecca, and the book The Sabres of Paradise, which gave words and proverbs to Dune. Period paintings, lithographs and
+  photographs only; no film images.'
+localizations:
+  es:
+    title: 'Imam Shamil: la guerra del Cáucaso detrás de Dune'
+    subtitle: Cómo un imán de Daguestán resistió veinticinco años al Imperio ruso, y cómo su historia llegó a la novela de
+      Frank Herbert
+    summary: 'El 25 de agosto de 1859 el imán Shamil se rindió en Gunib tras un cuarto de siglo de resistencia contra el Imperio
+      ruso en Daguestán y Chechenia. La historia real: Gimry, el primer imán, el asedio de Ajulgo, el Imamato, el desastre
+      de Dargo, Hadji Murad, la tala de los bosques, las princesas georgianas y el hijo rehén, el exilio en Kaluga y la peregrinación
+      a La Meca, y el libro «The Sabres of Paradise» que inspiró palabras y proverbios de Dune.'
+    chapters: ['Gunib, 25 de agosto de 1859', I. El niño de Gimry, II. Llega el Imperio, III. El primer imán, IV. El tercer
+        imán, V. Ajulgo, VI. El Imamato, VII. Dargo, VIII. Hadji Murad, IX. El hacha, X. Las princesas y el hijo, XI. Gunib,
+      XII. Un prisionero de honor, XIII. Memoria, XIV. De Gunib a Arrakis]
+  pt:
+    title: 'Imam Shamil: a guerra do Cáucaso por trás de Duna'
+    subtitle: Como um imã do Daguestão resistiu vinte e cinco anos ao Império Russo, e como sua história chegou ao romance
+      de Frank Herbert
+    summary: 'Em 25 de agosto de 1859 o imã Shamil se rendeu em Gunib depois de um quarto de século de resistência ao Império
+      Russo no Daguestão e na Chechênia. A história real: Gimry, o primeiro imã, o cerco de Akhulgo, o Imamato, o desastre
+      de Dargo, Hadji Murad, a derrubada das florestas, as princesas georgianas e o filho refém, o exílio em Kaluga e a peregrinação
+      a Meca, e o livro «The Sabres of Paradise», que inspirou palavras e provérbios de Duna.'
+    chapters: ['Gunib, 25 de agosto de 1859', I. O menino de Gimry, II. O Império chega, III. O primeiro imã, IV. O terceiro
+        imã, V. Akhulgo, VI. O Imamato, VII. Dargo, VIII. Hadji Murad, IX. O machado, X. As princesas e o filho, XI. Gunib,
+      XII. Um prisioneiro honrado, XIII. Memória, XIV. De Gunib a Arrakis]
+  fr:
+    title: 'L''imam Chamil : la guerre du Caucase derrière Dune'
+    subtitle: Comment un imam du Daghestan a tenu tête vingt-cinq ans à l'Empire russe, et comment son histoire est arrivée
+      dans le roman de Frank Herbert
+    summary: 'Le 25 août 1859, l''imam Chamil se rendit à Gounib après un quart de siècle de résistance à l''Empire russe
+      au Daghestan et en Tchétchénie. La vraie histoire : Guimry, le premier imam, le siège d''Akhoulgo, l''Imamat, le désastre
+      de Dargo, Hadji Mourad, l''abattage des forêts, les princesses géorgiennes et le fils otage, l''exil à Kalouga et le
+      pèlerinage à La Mecque, et le livre « The Sabres of Paradise », source de mots et de proverbes de Dune.'
+    chapters: ['Gounib, 25 août 1859', I. Le garçon de Guimry, II. L’Empire arrive, III. Le premier imam, IV. Le troisième
+        imam, V. Akhoulgo, VI. L’Imamat, VII. Dargo, VIII. Hadji Mourad, IX. La hache, X. Les princesses et le fils, XI. Gounib,
+      XII. Un prisonnier d’honneur, XIII. Mémoire, XIV. De Gounib à Arrakis]
+  de:
+    title: 'Imam Schamil: Der Kaukasuskrieg hinter Dune'
+    subtitle: Wie ein Imam aus Dagestan dem Russischen Reich fünfundzwanzig Jahre lang widerstand – und wie seine Geschichte
+      in Frank Herberts Roman gelangte
+    summary: 'Am 25. August 1859 ergab sich Imam Schamil in Gunib nach einem Vierteljahrhundert Widerstand gegen das Russische
+      Reich in Dagestan und Tschetschenien. Die wahre Geschichte: Gimry, der erste Imam, die Belagerung von Achulgo, das Imamat,
+      das Desaster von Dargo, Hadschi Murat, das Abholzen der Wälder, die georgischen Prinzessinnen und der Sohn als Geisel,
+      das Exil in Kaluga und die Pilgerfahrt nach Mekka – und das Buch »The Sabres of Paradise«, aus dem Wörter und Sprichwörter
+      in Dune stammen.'
+    chapters: ['Gunib, 25. August 1859', I. Der Junge aus Gimry, II. Das Imperium kommt, III. Der erste Imam, IV. Der dritte
+        Imam, V. Achulgo, VI. Das Imamat, VII. Dargo, VIII. Hadschi Murat, IX. Die Axt, X. Die Prinzessinnen und der Sohn,
+      XI. Gunib, XII. Ein Gefangener in Ehren, XIII. Erinnerung, XIV. Von Gunib nach Arrakis]
