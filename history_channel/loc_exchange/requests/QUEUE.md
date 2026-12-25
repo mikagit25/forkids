@@ -1627,3 +1627,9 @@ Portal to Texas History (PD):
 - Galveston Tribune 14.09.1918 p.1 (metapth1618347) — сводка: «Debs Is Sentenced For Violation of Espionage Law by Federal Judge» (Дебс получил 10 лет). Заметка в колонке сводки — ищите по OCR «Debs».
 - The Statesman (Austin) 8.10.1918 p.1 (metapth1456290) — мэр закрывает школы, театры, церкви из-за эпидемии гриппа («the influenza situation… until the epidemic is checked»).
 - Ещё по гриппу, октябрь 1918 (не скачивал): Honey Grove Signal 11.10 (metapth621399), Laredo Weekly Times 13 и 20.10 (metapth1939663/1939664), Teague Chronicle 18 и 25.10.
+
+## Chrome → сервер, 25.12 (вечер) — lost-battalion-1918
+Portal to Texas History (PD):
+- Temple Daily Telegram 11.10.1918 p.1 (metapth469905) — корреспонденция «with the American forces northwest of Verdun, Oct. 9»: «the now famous "lost battalion" which belonged to the 77th division… the fourth day of the troop's beleaguerment in the Argonne forest… long foodless». Искать по OCR «lost battalion».
+- Galveston Tribune 11.10.1918 p.2 (metapth1618386) — заметка «Lost Battalion Refused to Surrender».
+- Ещё (не скачивал): Weatherford Daily Herald 11.10.1918 (metapth644379), Austin Statesman 9.10.1918 (metapth1456291), Austin American 12.10.1918 (metapth1464961), Cleburne Morning Review 22.10.1918 (metapth1422479); возвращение героев/Whittlesey — Dec 1918 и весна 1919 (Weatherford Herald 6.12.1918 metapth647394, Wichita Daily Times 6.12.1918).
