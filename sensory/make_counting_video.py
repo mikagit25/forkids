@@ -267,7 +267,9 @@ def main():
     wav.with_suffix(".json").unlink(missing_ok=True)
 
     chars_used = list(dict.fromkeys(shown))       # 25.11.2026: name the characters really shown (was a 2nd random draw)
-    names = ", ".join(c.title() for c in chars_used[:5]) + " and friends"
+    def _nm(c):                                   # 25.12.2026: sprite ids like "blue_whale" -> "Blue Whale"
+        return c.replace("_", " ").title()
+    names = ", ".join(_nm(c) for c in chars_used[:5]) + " and friends"
     thumb = q / f"thumb_{stem}.png"
     make_thumbnail(thumb, chars_used, seed)
 
@@ -275,10 +277,10 @@ def main():
     dur_str = f"{int(round(minutes))} Minutes"
     meta = {
         # 25.11.2026 analytics: titles naming the characters ("with Blueberry & Pumpkin") are the channel's best
-        "title": f"Count 1 to 10 with {chars_used[0].title()} & {chars_used[1].title()} 🔢 Sensory Counting for Babies & Toddlers • {dur_str}"[:100],
+        "title": f"Count 1 to 10 with {_nm(chars_used[0])} & {_nm(chars_used[1])} 🔢 Sensory Counting for Babies & Toddlers • {dur_str}"[:100],
         "description": DESCRIPTION_TMPL.format(
-            names=", ".join(c.title() for c in chars_used),
-            first=chars_used[0].title(),
+            names=", ".join(_nm(c) for c in chars_used),
+            first=_nm(chars_used[0]),
         ),
         "tags": ["counting for kids", "baby sensory", "learn to count", "1 to 10", "toddler learning",
                  "kids music", "sensory video", "happy bear kids", "numbers for toddlers",

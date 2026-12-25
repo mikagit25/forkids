@@ -614,8 +614,11 @@ def main():
                 if name.startswith(("kids_classical_", "sort_fix_", "sleep_program_")):
                     return (5, 9, p.stat().st_mtime)
                 rank = 6
-                for pat, r in (("sensory_coloring", 0), ("sensory_sorting", 0), ("counting", 0), ("sensory_train", 0), ("sensory_carousel", 0), ("sensory_cars_", 0), ("sensory_planes_", 0), ("sensory_abctrain", 0), ("sensory_colors", 0), ("sensory_vehicles", 1), ("sensory_stars", 1), ("sensory_sleep", 1), ("lullab", 1), ("highcontrast", 2),
-                               ("_bounce_", 2), ("peekaboo", 3), ("aquarium", 3), ("_march_", 4),
+                # 25.12.2026 analytics (Dec): lullabies 743 views/7 d, 1164/14 d; Number Train 513/4 d, 1080/18 d; colours 1211/16 d;
+                # 12-min Bounce 1221/30 d; short "Count 1 to 10 with X & Y" only 4-377 -> lullabies up to 0, Bounce 1, short counting down to 2
+                for pat, r in (("sensory_coloring", 0), ("sensory_sorting", 0), ("sensory_train", 0), ("sensory_carousel", 0), ("sensory_cars_", 0), ("sensory_planes_", 0), ("sensory_abctrain", 0), ("sensory_colors", 0), ("sensory_sleep", 0), ("lullab", 0),
+                               ("_bounce_", 1), ("sensory_vehicles", 1), ("sensory_stars", 1), ("counting", 2), ("highcontrast", 2), ("peekaboo", 2),
+                               ("aquarium", 3), ("_march_", 4),
                                ("_calypso_", 5), ("_disco_", 8)):
                     if pat in name:
                         rank = r

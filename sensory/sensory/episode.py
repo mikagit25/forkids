@@ -44,7 +44,7 @@ def title_for(genre: str, minutes: float, n: int) -> str:
 
 
 def description_for(genre: str, minutes: float, cast: list[str]) -> str:
-    names = ", ".join(sorted({c.replace('blueberry', 'blueberry').title() for c in cast}))
+    names = ", ".join(sorted({c.replace('_', ' ').title() for c in cast}))
     word, style = GENRE_WORDS[genre]
     text = f"""🍓 Happy fruit friends dance to cheerful {style}! {names} bounce, wiggle and giggle on a calm black background — perfect visual stimulation for babies and toddlers.
 
@@ -167,7 +167,7 @@ def duration_words(minutes: float) -> str:
 
 
 def sleep_description(minutes: float, cast: list[str], credit: str) -> str:
-    names = ", ".join(sorted({c.title() for c in cast}))
+    names = ", ".join(sorted({c.replace('_', ' ').title() for c in cast}))
     return f"""🌙 Time for sleep! {names} close their eyes and float slowly among twinkling stars while calm, gentle music plays.
 
 This {duration_words(minutes).lower()} bedtime video is made for babies and toddlers: a dark, peaceful night sky, soft slow movement and nothing sudden or loud. The sleepy fruit friends drift up and down like a soft breath, and every minute a new group of friends floats in to say goodnight.
