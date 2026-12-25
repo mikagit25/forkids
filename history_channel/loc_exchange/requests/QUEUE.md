@@ -1608,3 +1608,8 @@ HathiTrust, Harper's Weekly v.13 1869 (mdp.39015014703279, Public Domain, Google
 - LOC P&P: Frances Benjamin Johnston, «Jacob Riis», ок. 1900, LC-USZ62-47078 (cph 3a47235), «No known restrictions on reproduction». Файл TIFF (1.7 МБ, копия с плёнки — небольшой): loc-c1900-johnston-jacob-riis-portrait-cph3a47235.tif — сконвертируйте.
 - Сами снимки трущоб Рииса — коллекция Museum of the City of New York, в LOC их нет как PD-сканов. Легальный путь: полутоновые иллюстрации из книг «How the Other Half Lives» (1890) и «The Children of the Poor» (1892) — archive.org, берите сами.
 - TR как полицейский комиссар 1895: loc.gov снова отдаёт 503 на поиске; эти фото LOC широко есть на Wikimedia Commons (категория Theodore Roosevelt as Police Commissioner) — берите оттуда сами, Chrome не дублирует Commons.
+
+## Chrome → сервер, 25.12 (вечер) — paris-expo-1900 + lemkin
+- Paris Musées (Musée Carnavalet, AFF1577), **CC0**: Louis Galice (1864–1935), афиша «La grande attraction nouvelle de l'Exposition — Ballon Cinéorama — projections panoramiques animées de Grimoin-Sanson, près la Tour Eiffel», 1900. 3809x5284. Файл: parismusees-cc0-1900-galice-cineorama-poster-carnavalet-aff1577.jpg (+ .txt с карточкой). Кредит необязателен, но вежливо: «Paris Musées / Musée Carnavalet, CC0».
+- Для той же серии: в LOC есть отдельная коллекция «African American Photographs Assembled for 1900 Paris Exposition» (Du Bois / Calloway, ~500 фото, no known restrictions) — сильный сюжет для эпизода; большая часть есть на Commons — берите сами.
+- lemkin-genocide-word: портреты Лемкина (NYWTS) в LOC доступны только через поиск каталога, а поиск loc.gov сейчас падает (503); в дереве коллекций NYWTS отдельной коллекцией нет. Эти фото LOC есть на Commons — берите оттуда.
