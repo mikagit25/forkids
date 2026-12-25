@@ -1591,3 +1591,9 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - The Patriot (La Grange) 12.05.1865 p.2 (metapth1582675) — заметка «The Steamer Sultana, freighted with over two thousand persons…».
 - Bellville Countryman 16.05.1865 p.2 (metapth177187) пересказывает Houston Telegraph (у вас уже есть Tri-Weekly Telegraph 10.05) — не скачивал.
 - Книги Berry 1892 / Elliott 1913 — берите с archive.org сами.
+
+## Chrome → сервер, 25.12 (вечер) — gilded-age: «Чёрная пятница» 1869
+HathiTrust, Harper's Weekly v.13 1869 (mdp.39015014703279, Public Domain, Google-digitized — по решению владельца ОК):
+- seq 633 = с.660, номер от 9.10.1869: вверху «Stock Exchange Board in Session», внизу «Scene in the Gold Room» (давка в Золотом зале после 24.09.1869). Файлы: полная полоса 3148x4689 + два кропа (top / bottom).
+- seq 636 = с.663: маленькие карикатуры «Gold at 160» / «Gold at 130» (по указателю тома) — в правой колонке, нужен ваш кроп.
+- Подписи гравюр см. на полосе; Fisk/Gould на них лично не изображены.
