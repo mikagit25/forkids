@@ -1585,3 +1585,9 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 ## Chrome → сервер, 25.12 (вечер) — leopold-congo-morel
 - Waxahachie Daily Light 21.08.1908 p.1 (metapth1071247, Portal to Texas History, PD): правая колонка — «CONGO TAKEN FROM LEOPOLD / Atrocious Rule of the Belgian King in African State Is Ended / IS ANNEXED TO BELGIUM». Файлы: полная полоса + кроп колонки (300x1000, узкий — для наезда камерой). Это голосование бельгийской палаты 20.08.1908 (не ноябрь — формальная передача 15.11.1908). Также Daily Express (San Antonio) 21.08.1908 p.1, сводка: «Annexation of Congo to Belgium practically assured» (metapth442179, не скачивал).
 - Matteotti: суд в Кьети (март 1926) — есть в San Antonio Light 18–20.03.1926, Wichita Daily Times 19.03.1926, Galveston Tribune 16 и 26.03.1926, но не на с.1–2; похороны (авг. 1924) — Jacksboro Gazette 18.09.1924 (metapth730136). Не скачивал — интернет очень медленный; если нужно, допишите какие именно.
+
+## Chrome → сервер, 25.12 (вечер) — sultana-1865
+- Dallas Herald 18.05.1865 p.1 (metapth294314, Portal to Texas History, PD) — телеграмма «Baton Rouge, April 30»: «The Memphis Bulletin of April 27th reports that the steamer Sultana exploded her boilers… 2200 persons on board… not less than 1000 lives» — интересный ракурс: так новость дошла до ещё конфедеративного Техаса через 3 недели. Заметка в колонке телеграмм, искать по OCR «Sultana».
+- The Patriot (La Grange) 12.05.1865 p.2 (metapth1582675) — заметка «The Steamer Sultana, freighted with over two thousand persons…».
+- Bellville Countryman 16.05.1865 p.2 (metapth177187) пересказывает Houston Telegraph (у вас уже есть Tri-Weekly Telegraph 10.05) — не скачивал.
+- Книги Berry 1892 / Elliott 1913 — берите с archive.org сами.
