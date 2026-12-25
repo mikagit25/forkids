@@ -31,7 +31,6 @@ scenes:
   - {file: 'curid:117503548'}
   - {file: 'curid:42127304'}
   - {file: 'curid:12647976'}
-  - {file: 'curid:124337398'}
   - {file: 'curid:4802223'}
   - {file: 'curid:15515752'}
 - id: gimry
@@ -47,7 +46,6 @@ scenes:
   images:
   - {file: 'curid:13290074'}
   - {file: 'curid:19321440'}
-  - {file: 'curid:2083031'}
   - {file: 'curid:19321127'}
   - {file: 'curid:12199065'}
   - {file: 'curid:19321273'}
@@ -99,14 +97,11 @@ scenes:
     of them, and was run through by a bayonet, before vanishing into the dark. For months, both sides believed he was dead.
   images:
   - {file: 'curid:9996368'}
-  - {file: 'curid:61409017'}
-  - {file: 'curid:12188282'}
   - {file: 'curid:12214184'}
   - {file: 'curid:115050757'}
   - {file: 'curid:12214190'}
   - {file: 'curid:12198968'}
   - {file: 'curid:12214197'}
-  - {file: 'curid:12221272'}
   - {file: 'curid:19335527'}
   - {file: 'curid:12228828'}
 - id: third-imam
@@ -123,14 +118,11 @@ scenes:
   - {file: 'curid:12228486'}
   - {file: 'curid:12228743'}
   - {file: 'curid:12198956'}
-  - {file: 'curid:12228513'}
   - {file: 'curid:12258979'}
   - {file: 'curid:10501040'}
-  - {file: 'curid:10497079'}
   - {file: 'curid:12214130'}
   - {file: 'curid:12228856'}
   - {file: 'curid:12214174'}
-  - {file: 'curid:192205246'}
 - id: akhulgo
   chapter: V. Akhulgo
   date: '1839'
@@ -144,14 +136,11 @@ scenes:
   images:
   - {file: 'curid:14575318'}
   - {file: 'curid:19336551'}
-  - {file: 'curid:34654592'}
   - {file: 'curid:19336374'}
-  - {file: 'curid:123012140'}
   - {file: 'curid:12214199'}
   - {file: 'curid:128870020'}
   - {file: 'curid:12214214'}
   - {file: 'curid:12214217'}
-  - {file: 'curid:19335612'}
 - id: imamate
   chapter: VI. The Imamate
   date: 1840–1844
@@ -168,7 +157,6 @@ scenes:
   - {file: 'curid:6776204'}
   - {file: 'curid:14575858'}
   - {file: 'curid:154377149'}
-  - {file: 'curid:129087142'}
   - {file: 'curid:12228024'}
   - {file: 'curid:194048943'}
   - {file: 'curid:12214226'}
@@ -202,7 +190,6 @@ scenes:
   images:
   - {file: 'curid:4335132'}
   - {file: 'curid:12160489'}
-  - {file: 'curid:106263398'}
   - {file: 'curid:112432991'}
   - {file: 'curid:12276706'}
   - {file: 'curid:109421734'}
@@ -224,11 +211,9 @@ scenes:
   images:
   - {file: 'curid:9982227'}
   - {file: 'curid:18701559'}
-  - {file: 'curid:10554165'}
   - {file: 'curid:163359348'}
   - {file: 'curid:128720551'}
   - {file: 'curid:12214263'}
-  - {file: 'curid:3759320'}
   - {file: 'curid:12214273'}
   - {file: 'curid:12214277'}
   - {file: 'curid:3756078'}
@@ -350,7 +335,6 @@ scenes:
   - {file: 'curid:113914270'}
   - {file: 'curid:203512151'}
   - {file: 'curid:174833918'}
-  - {file: 'curid:128720366'}
   - {file: 'curid:12214238'}
   - {file: 'curid:12214248'}
   - {file: 'curid:12214267'}
@@ -366,7 +350,6 @@ scenes:
     by a company better known for car repair manuals.'
   images:
   - {file: 'curid:12214179'}
-  - {file: 'curid:12623223'}
   - {file: 'curid:200440789'}
   - {file: 'curid:12214124'}
   - {file: 'curid:11826576'}
@@ -382,9 +365,9 @@ scenes:
     years a man from Gimry held out against an empire, and then, on a plateau called Gunib, laid down his sword.
   images:
   - {file: 'curid:127875162'}
-  - {file: 'curid:57492233'}
-  - {file: 'curid:2083079'}
+  - {file: 'curid:19336221'}
   - {file: 'curid:12214272'}
+  - {file: 'curid:19336220'}
 summary: 'On 25 August 1859 Imam Shamil surrendered at Gunib, after a quarter of a century of resistance to the Russian Empire
   in Dagestan and Chechnya. The real story: Gimry, the first imam, the siege of Akhulgo, the Imamate, the Dargo disaster,
   Hadji Murad, the felling of the forests, the Georgian princesses and the hostage son, exile in Kaluga and the pilgrimage
