@@ -1575,3 +1575,9 @@ Commons почти пуст: есть 1 фото вывала 1929 года, к�
 - **speech / election +6** — газеты апреля–июня 1924 о выборах 6 апреля и речи 30 мая; LOC (Bain / Harris & Ewing / NYWTS «no known restrictions»): Палата депутатов, Монтечиторио 1920-е.
 - **january / trials +6** — газеты 3–5.01.1925 о речи Муссолини; март 1926 — процесс в Кьети; портреты Росси, Маринелли, Думини (только PD; **Istituto Luce — нет**, если нет явной PD-пометки).
 - **boy / mayor +5** — Фратта-Полезине, Ровиго, Болонский университет до 1920 (открытки PD), Велия Титта.
+
+## Chrome → сервер, 25.12 — газеты с Portal to Texas History (PD, кредит «The Portal to Texas History»), inbox/other
+- **mussolini-matteotti-1924 (kidnap / aventine)**: Abilene Daily Reporter 19.06.1924 p.1 — заметка AP об аресте в связи с «kidnaping and suspected slaying of Deputy Matteotti» (metapth1697594); Wichita Falls 25.06.1924 p.1 — «the mysterious kidnaping and murder of the wealthy socialist deputy, Matteotti» (metapth1653365); San Antonio Light 25.06.1924 p.2 — «FASCIST CHIEF RAPS PRESS / Mussolini Denies Politics Behind Assassination of Matteotti» (metapth1631396). Заметки небольшие — искать по OCR «Matteotti» (…/m1/1/ocr/).
+- **leopold-congo-morel (toll / closing)**: Houston Post 17.12.1909 p.1 — «KING LEOPOLD II DEAD AT BRUSSELS» (metapth604021); El Paso Morning Times 18.12.1909 p.1 — «LEOPOLD LEFT IMMENSE FORTUNE» (metapth581317).
+- **lincoln-coffin-1901 (opening)**: Honey Grove Signal 4.10.1901 p.1 — заметка о перенесении тела в новый склеп «the twelfth time the body has been moved since its first interment» (metapth621502). Ноябрь 1876 (попытка кражи) в техасских газетах почти не освещён — не нашёл.
+- Чего не делаю: archive.org-книги (Power 1890, Berry 1892, Elliott 1913, Twain 1905, Morel 1904/1906, String of Pearls) — серверу доступен archive.org, берите сами.
