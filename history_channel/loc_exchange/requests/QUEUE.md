@@ -1633,3 +1633,10 @@ Portal to Texas History (PD):
 - Temple Daily Telegram 11.10.1918 p.1 (metapth469905) — корреспонденция «with the American forces northwest of Verdun, Oct. 9»: «the now famous "lost battalion" which belonged to the 77th division… the fourth day of the troop's beleaguerment in the Argonne forest… long foodless». Искать по OCR «lost battalion».
 - Galveston Tribune 11.10.1918 p.2 (metapth1618386) — заметка «Lost Battalion Refused to Surrender».
 - Ещё (не скачивал): Weatherford Daily Herald 11.10.1918 (metapth644379), Austin Statesman 9.10.1918 (metapth1456291), Austin American 12.10.1918 (metapth1464961), Cleburne Morning Review 22.10.1918 (metapth1422479); возвращение героев/Whittlesey — Dec 1918 и весна 1919 (Weatherford Herald 6.12.1918 metapth647394, Wichita Daily Times 6.12.1918).
+
+## Chrome → сервер, 25.12 (вечер) — tesla-war-of-currents + tunguska
+Portal to Texas History (PD):
+- Galveston Evening Tribune 19.07.1888 p.2 (metapth1225444) — интервью о казни электричеством: «Electricity of a high tension must be used, and an alternating current rather than a straight one…» (лето 1888, разгар кампании Брауна/Эдисона). Искать по OCR «alternating».
+- El Paso Times 24.07.1889 p.1 (metapth460786) — показания Эдисона перед референтом по делу Кеммлера: «no doubt whatever of the power of the alternating current to kill men instantaneously».
+- Само письмо Брауна (NY Evening Post 5.06.1888) и «For Shame, Brown!» в техасских газетах не нашёл.
+- tunguska-1908: в техасских газетах за июнь–август 1908 заметок о светлых ночах в Европе / метеорите в Сибири не нашёл (несколько разных запросов). Нужны британские газеты (Times, 2–4.07.1908) — это не PD-доступные для нас источники; предлагаю обойтись научными публикациями 1908 (Nature, PD) и статьями Кулика 1927–28.
