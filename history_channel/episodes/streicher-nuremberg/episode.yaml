@@ -28,10 +28,15 @@ scenes:
     to genocide. This is the story of how words were put on trial.
   images:
   - {file: 'curid:66027580'}
+  - {file: 'curid:64701727'}
   - {file: 'curid:64704701'}
+  - {file: 'curid:64702130'}
   - {file: 'curid:2279568'}
+  - {file: 'curid:66115552'}
   - {file: 'curid:90930573'}
+  - {file: 'curid:145415236'}
   - {file: 'curid:26796817'}
+  - {file: 'curid:64703238'}
 - id: courtroom
   chapter: I. Courtroom 600
   date: Nuremberg, 1945
@@ -92,10 +97,15 @@ scenes:
     him for his obsessive hatred of the Jews and foreign races.
   images:
   - {file: 'curid:66027594'}
+  - {file: 'curid:64701764'}
   - {file: 'curid:64701702'}
+  - {file: 'curid:64702220'}
   - {file: 'curid:2031349'}
+  - {file: 'curid:64704912'}
   - {file: 'curid:64702236'}
+  - {file: 'curid:64703032'}
   - {file: 'curid:64704785'}
+  - {file: 'curid:66115469'}
   - {file: 'curid:66115643'}
   - {file: 'curid:90944817'}
 - id: seventeen
@@ -110,10 +120,15 @@ scenes:
     his life. He was one of only a handful of party members whom Hitler named and praised in his book, Mein Kampf.
   images:
   - {file: 'curid:66115499'}
+  - {file: 'curid:64701796'}
   - {file: 'curid:64701839'}
+  - {file: 'curid:64702248'}
   - {file: 'curid:1192341'}
+  - {file: 'curid:64704927'}
   - {file: 'curid:64702257'}
+  - {file: 'curid:64703057'}
   - {file: 'curid:12836207'}
+  - {file: 'curid:66115483'}
   - {file: 'curid:66115655'}
   - {file: 'curid:64703196'}
 - id: paper
@@ -130,11 +145,17 @@ scenes:
     for passers by in glass display boxes all over Germany. Hitler called it his favourite newspaper.'
   images:
   - {file: 'curid:90903339'}
+  - {file: 'curid:64701875'}
   - {file: 'curid:64705061'}
+  - {file: 'curid:64702281'}
   - {file: 'curid:90940468'}
+  - {file: 'curid:64704947'}
   - {file: 'curid:64704886'}
+  - {file: 'curid:64703093'}
   - {file: 'curid:69435648'}
+  - {file: 'curid:92024842'}
   - {file: 'curid:64703071'}
+  - {file: 'curid:64705270'}
   - {file: 'curid:64705096'}
   - {file: 'curid:90942515'}
 - id: king
@@ -151,12 +172,19 @@ scenes:
     architecture.
   images:
   - {file: 'curid:66027607'}
+  - {file: 'curid:64701895'}
   - {file: 'curid:64702324'}
+  - {file: 'curid:64702294'}
   - {file: 'curid:1192453'}
+  - {file: 'curid:64704959'}
   - {file: 'curid:64705244'}
+  - {file: 'curid:64703141'}
   - {file: 'curid:64704811'}
+  - {file: 'curid:66115606'}
   - {file: 'curid:66115637'}
+  - {file: 'curid:64705278'}
   - {file: 'curid:90940776'}
+  - {file: 'curid:145415147'}
 - id: fall
   chapter: VII. Unsuitable for Leadership
   date: 1936–1940
@@ -170,11 +198,17 @@ scenes:
     kept his title, and he kept his newspaper.
   images:
   - {file: 'curid:66027555'}
+  - {file: 'curid:64701926'}
   - {file: 'curid:64702593'}
+  - {file: 'curid:64702307'}
   - {file: 'curid:13279704'}
+  - {file: 'curid:64704971'}
   - {file: 'curid:64703207'}
+  - {file: 'curid:64703163'}
   - {file: 'curid:90938493'}
+  - {file: 'curid:66115519'}
   - {file: 'curid:66115668'}
+  - {file: 'curid:64705286'}
 - id: war
   chapter: VIII. Root and Branch
   date: 1939–1945
@@ -206,11 +240,18 @@ scenes:
     Admiral Dönitz even asked that Streicher be kept away from the common table at meals.
   images:
   - {file: 'curid:8151207'}
+  - {file: 'curid:64704828'}
   - {file: 'curid:66119492'}
+  - {file: 'curid:64704848'}
   - {file: 'curid:90939428'}
+  - {file: 'curid:64704863'}
   - {file: 'curid:64704836'}
+  - {file: 'curid:64704874'}
   - {file: 'curid:90941098'}
+  - {file: 'curid:90942500'}
   - {file: 'curid:66119479'}
+  - {file: 'curid:64703446'}
+  - {file: 'curid:64703453'}
 - id: charge
   chapter: X. The Charge
   date: 1945–1946
@@ -262,11 +303,17 @@ scenes:
     convicted him. Twelve defendants were sentenced to death, and seven to prison.
   images:
   - {file: 'curid:90942401'}
+  - {file: 'curid:64701941'}
   - {file: 'curid:64702502'}
+  - {file: 'curid:64702337'}
   - {file: 'curid:13280260'}
+  - {file: 'curid:64704983'}
   - {file: 'curid:64704753'}
+  - {file: 'curid:64703175'}
   - {file: 'curid:193281099'}
+  - {file: 'curid:66115541'}
   - {file: 'curid:66027567'}
+  - {file: 'curid:6228251'}
 - id: october
   chapter: XIII. The Sixteenth of October
   date: 16 October 1946
@@ -304,8 +351,11 @@ scenes:
     At Nuremberg the judges decided that this, too, was a crime.
   images:
   - {file: 'curid:90944341'}
+  - {file: 'curid:64702350'}
   - {file: 'curid:64702890'}
+  - {file: 'curid:64705291'}
   - {file: 'curid:64705339'}
+  - {file: 'curid:64703188'}
 summary: 'On 1 October 1946 the International Military Tribunal at Nuremberg sentenced Julius Streicher, publisher of Der
   Stürmer, to death, though he had never commanded an army or signed a deportation order. The real story: Courtroom 600, the
   schoolteacher from Fleinhausen, the newspaper, the "King of Nuremberg", his fall in 1940, the wartime articles, his capture,
