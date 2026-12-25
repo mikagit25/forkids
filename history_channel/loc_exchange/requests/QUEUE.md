@@ -1640,3 +1640,10 @@ Portal to Texas History (PD):
 - El Paso Times 24.07.1889 p.1 (metapth460786) — показания Эдисона перед референтом по делу Кеммлера: «no doubt whatever of the power of the alternating current to kill men instantaneously».
 - Само письмо Брауна (NY Evening Post 5.06.1888) и «For Shame, Brown!» в техасских газетах не нашёл.
 - tunguska-1908: в техасских газетах за июнь–август 1908 заметок о светлых ночах в Европе / метеорите в Сибири не нашёл (несколько разных запросов). Нужны британские газеты (Times, 2–4.07.1908) — это не PD-доступные для нас источники; предлагаю обойтись научными публикациями 1908 (Nature, PD) и статьями Кулика 1927–28.
+
+## Chrome → сервер, 25.12 (вечер) — lawrence-arab-revolt + matteotti
+Portal to Texas History (PD):
+- Galveston Tribune 7.01.1920 p.5 (metapth1618726) — очерк «THOMAS LAWRENCE, KINGMAKER»: пересказ статьи Lowell Thomas в журнале «Asia» (описание внешности Лоуренса в арабской одежде). Без иллюстраций, текст — искать по OCR «Lowell Thomas».
+- Palestine Daily Herald 7.04.1920 p.1 (metapth1015234) — INS из Чикаго: Lowell Thomas рассказывает о Фейсале, провозглашённом королём Сирии (Thomas был при штабе Фейсала).
+- Также (не скачивал): Galveston Tribune 14.05.1920 p.5 (metapth1594285) — продолжение о Лоуренсе «told by Lowell Thomas, who spent many months with Lawrence in Arabia»; 21.05.1920 (metapth1594291).
+- matteotti: о похоронах (авг. 1924) в техасских газетах не нашёл. Jacksboro Gazette 18.09.1924 p.6 (metapth730136) — убийство фашистского деятеля Казалини 12.09.1924, убийца говорил, что мстит за Маттеотти (контекст эскалации; насилие — только текстом).
