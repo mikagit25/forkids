@@ -123,6 +123,8 @@ scenes:
   - {file: 'curid:81050304'}
   - {file: 'curid:31634667'}
   - {file: 'curid:77258505'}
+  - {file: 'curid:37874943'}
+  - {file: 'curid:37792465'}
   maps:
   - match: Within days, the Herero
     sentences: 2
@@ -149,7 +151,6 @@ scenes:
     the foot of the Waterberg, a mountain with water and grazing.
   images:
   - {file: 'curid:65196328'}
-  - {file: 'curid:20986645'}
   - {file: 'curid:18320729'}
   - {file: 'curid:20986642'}
   - {file: 'curid:90565358'}
@@ -172,7 +173,6 @@ scenes:
   - {file: 'curid:20986647'}
   - {file: 'curid:30819959'}
   - {file: 'curid:20986648'}
-  - {file: 'curid:5694840'}
   - {file: 'curid:20986649'}
   - {file: 'curid:1072613'}
   - {file: 'curid:159619888'}
@@ -223,7 +223,6 @@ scenes:
   - {file: 'curid:87790618'}
   - {file: 'curid:74751077'}
   - {file: 'curid:89529794'}
-  - {file: 'curid:66750307'}
   - {file: 'curid:125157662'}
 - id: nama
   chapter: IX. The Nama War
@@ -238,7 +237,6 @@ scenes:
   images:
   - {file: 'curid:31634519'}
   - {file: 'curid:31634347'}
-  - {file: 'curid:77287443'}
   - {file: 'curid:31634407'}
   - {file: 'curid:78056105'}
   - {file: 'curid:117578622'}
@@ -299,7 +297,6 @@ scenes:
   - {file: 'curid:12156398'}
   - {file: 'curid:97094847'}
   - {file: 'curid:20986637'}
-  - {file: 'curid:19010031'}
   - {file: 'curid:20986640'}
   - {file: 'curid:714139'}
 - id: silence
@@ -315,14 +312,19 @@ scenes:
     became independent in 1990, with the land still divided much as the colonial era had left it. For Herero and Nama representatives,
     land remains the most important consequence of the genocide.
   images:
-  - {file: 'curid:48674503'}
   - {file: 'curid:11920068'}
-  - {file: 'curid:82908641'}
   - {file: 'curid:3016207'}
   - {file: 'curid:108473224'}
-  - {file: 'curid:82908642'}
   - {file: 'curid:151606935'}
   - {file: 'curid:31634432'}
+  - {file: 'curid:152997098'}
+  - {file: 'curid:48758495'}
+  - {file: 'curid:129543519'}
+  - {file: 'curid:31634509'}
+  - {file: 'curid:82673730'}
+  - {file: 'curid:2166845'}
+  - {file: 'curid:159619949'}
+  - {file: 'curid:159616897'}
 - id: recognition
   chapter: XIII. Apology
   date: 2004–2023
@@ -334,15 +336,15 @@ scenes:
     and Nama rejected the deal. They had wanted to negotiate directly with Germany. In 2023 traditional leaders went to court
     in Namibia to try to overturn it.
   images:
-  - {file: 'curid:82669276'}
   - {file: 'curid:82669277'}
   - {file: 'curid:82669289'}
   - {file: 'curid:82671153'}
   - {file: 'curid:10063748'}
   - {file: 'curid:18255410'}
-  - {file: 'curid:9800100'}
   - {file: 'curid:15233156'}
   - {file: 'curid:82908638'}
+  - {file: 'curid:163588915'}
+  - {file: 'curid:62335438'}
 - id: closing
   narration: Today the Waterberg plateau is a nature park. Samuel Maharero is one of the national heroes of Namibia. For the
     descendants of those who died there, the question is no longer whether it happened. It is what an apology owes, and who
