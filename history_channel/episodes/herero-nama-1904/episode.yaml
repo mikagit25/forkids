@@ -51,7 +51,6 @@ scenes:
   - {file: 'curid:31634410'}
   - {file: 'curid:31634542'}
   - {file: 'curid:31634669'}
-  - {file: 'curid:30724990'}
   - {file: 'curid:31634680'}
   - {file: 'curid:852977'}
   - {file: 'curid:31634686'}
@@ -75,7 +74,6 @@ scenes:
   - {file: 'curid:31634495'}
   - {file: 'curid:77258293'}
   - {file: 'curid:31634488'}
-  - {file: 'curid:77107510'}
   - {file: 'curid:31634508'}
   - {file: 'curid:31634528'}
   - {file: 'curid:31634484'}
@@ -122,7 +120,6 @@ scenes:
   - {file: 'curid:175185033'}
   - {file: 'curid:81050304'}
   - {file: 'curid:31634667'}
-  - {file: 'curid:77258505'}
   - {file: 'curid:37874943'}
   - {file: 'curid:37792465'}
   maps:
@@ -195,8 +192,6 @@ scenes:
   - {file: 'curid:20986631'}
   - {file: 'curid:20986615'}
   - {file: 'curid:20986651'}
-  - {file: 'curid:20986634'}
-  - {file: 'curid:175185031'}
   - {file: 'curid:3172192'}
   maps:
   - match: At the end of September
@@ -223,7 +218,6 @@ scenes:
   - {file: 'curid:87790618'}
   - {file: 'curid:74751077'}
   - {file: 'curid:89529794'}
-  - {file: 'curid:125157662'}
 - id: nama
   chapter: IX. The Nama War
   date: 1904–1908
@@ -240,7 +234,6 @@ scenes:
   - {file: 'curid:31634407'}
   - {file: 'curid:78056105'}
   - {file: 'curid:117578622'}
-  - {file: 'curid:78130165'}
   - {file: 'curid:87738301'}
   - {file: 'curid:15212708'}
   - {file: 'curid:101308851'}
@@ -323,7 +316,6 @@ scenes:
   - {file: 'curid:31634509'}
   - {file: 'curid:82673730'}
   - {file: 'curid:2166845'}
-  - {file: 'curid:159619949'}
   - {file: 'curid:159616897'}
 - id: recognition
   chapter: XIII. Apology
