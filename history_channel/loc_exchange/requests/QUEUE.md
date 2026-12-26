@@ -1710,3 +1710,11 @@ HathiTrust, Frank Leslie's Illustrated Newspaper v.65–67 (1888), pst.000020243
 - аналогичные: Soapy Smith, Calamity Jane, Deadwood и т.п.
 
 Chrome начинает сбор для этих тем с источников, недоступных серверу (Portal to Texas History, HathiTrust, Paris Musées, Wien Museum; loc.gov — только через дерево коллекций). Первой — `iroquois-theater-1903` (годовщина 30.12).
+
+## Chrome → сервер, 26.12 — iroquois-theater-1903 (газеты)
+Portal to Texas History (PD), первые полосы — только заголовки и текст, без иллюстраций:
+- San Antonio Daily Express 31.12.1903 p.1 (metapth1869483) — огромный заголовок **«550 DIE IN THEATER FIRE»** / «Iroquois, Chicago's finest play house, burns…» / «EXPLOSION INCREASES CATASTROPHE» (крупно, отлично для cold-open).
+- Palestine Daily Herald 31.12.1903 p.1 (metapth67383) — **«FIVE HUNDRED BURNED TO DEATH»**, «CHIEF'S ESTIMATE», «CITY IS PARALYZED».
+- Houston Post 1.01.1904 p.1 (metapth603517) — **«FIVE HUNDRED SIXTY-FOUR — Estimate of the Number of Lives Lost by Fire in Iroquois Theatre»**, «New Year festivities cancelled», «SEVEN ARRESTS» (менеджер, рабочие сцены — для главы о расследовании/последствиях).
+- Galveston Tribune 31.12.1903 (metapth1209873) и 1.01.1904 (metapth1209673) — тоже есть (перемирие в забастовке похоронщиков ради похорон и т.п.), не скачивал.
+Дальше Chrome ищет иллюстрации театра (Harper's/Leslie's январь 1904, HathiTrust) — фасад, зал, без жертв.
