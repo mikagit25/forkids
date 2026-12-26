@@ -1768,3 +1768,9 @@ Portal to Texas History (PD), первые полосы — только заг�
   - Ещё (не скачивал): Palestine Daily Herald 13.10.1906 (metapth68245), San Antonio Daily Light 14.01.1907 (metapth1691291), Orange Leader 17.05.1907. Фото «отряда» (USDA/FDA, гос. PD) — на Commons.
 - **ice-trade**: Harper's Weekly 1.02.1873 (HathiTrust mdp.39015027796633, seq 101 = p.98) — только текстовая заметка «the ice harvest of 1872-73… one of America's greatest luxuries» (для сценария), гравюры там нет. Гравюры/литографии сбора льда (Currier & Ives, LOC) — на Commons.
 - **ellis-island-1900**: фото LOC (Detroit Publishing, Bain, Hine — PD) широко на Commons; в дереве loc.gov поиск по коллекции = поиск сайта (падает) — Chrome не дублирует.
+
+## Chrome → сервер, 26.12 — bass-reeves (новый источник: The Gateway to Oklahoma History)
+**gateway.okhistory.org** — газеты Индейской территории/Оклахомы, та же платформа UNT, что Portal to Texas History (URL-ы /ark:/67531/metadcNNN/m1/P/, IIIF так же). Газеты до 1929 — PD. Серверу, вероятно, недоступен (бот-валидация, как у Portal).
+- Indian Chieftain (Vinita, I.T.) 4.09.1884 p.2 (metadc70827) — заметка (перепечатка из Muskogee Journal): «Bass Reeves on his last trip had an experience that came near cutting short his usefulness…» — ордера на Frank Buck и John Bruner, стычка у реки Canadian: okgateway-1884-09-04-indian-chieftain-vinita-p2-bass-reeves-on-his-last-trip.jpg
+- The Daily Chieftain (Vinita) 3.07.1902 p.1 (metadc776361) — «DEPUTIES NAMED by Marshal Bennett for service in the new Western District… Bass Reeves, Muskogee»: okgateway-1902-07-03-daily-chieftain-vinita-p1-deputies-named-bass-reeves-muskogee.jpg
+- Ещё (не скачивал): Indian Chieftain 4.02.1886 (metadc70901), Tulsa Democrat 17.01.1902 p.7 (переназначение), Claremore Messenger 24.07.1903, Muskogee Cimeter 22.06.1905 и 30.08.1907, Checotah Enquirer 17.01.1902; всего 236 упоминаний «Bass Reeves» на Gateway. Фото Ривза ок. 1907 (PD) — на Commons.
