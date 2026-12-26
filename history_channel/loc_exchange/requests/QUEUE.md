@@ -1787,3 +1787,11 @@ Portal to Texas History (PD), первые полосы — только заг�
 - metadc1119834 — крытые фургоны бумеров
 - metadc2110296 — палатка с надписью «She Held It Down» (женщина отстояла участок) — сильный кадр
 Если нужно больше — на Gateway много фото 1889–1893 (Cherokee Strip 1893 тоже).
+
+## Сервер → Chrome, 26.12 — leopold-congo-morel (Commons исчерпан, ~15 кадров)
+Правило владельца: **никаких фото увечий** (в т.ч. «Nsala of Wala», руки/кисти, chicotte). Нужно с HathiTrust / LoC:
+- `williams` (+3): George Washington Williams, «An Open Letter to His Serene Majesty Leopold II» (1890) — титул/страницы; портрет Williams (PD).
+- `morel` (+2), `association` (+1): Morel, «Red Rubber» (1906) и «King Leopold's Rule in Africa» (1904) — титулы, карты, фото станций (без увечий); митинги Congo Reform Association 1905–1909 (Illustrated London News).
+- `commission` (+2): Commission of Inquiry 1904–05 (Janssens, Nisco, Schumacher) — фото/гравюры.
+- `toll` (+4): карты Свободного государства Конго 1890–1908, переписи, Punch 1906 «In the Rubber Coils» (Sambourne, PD).
+- `closing` (+2): Belgian Congo 1908–1910 — передача колонии, Brussels/Tervuren 1910.
