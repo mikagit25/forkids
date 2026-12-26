@@ -1664,3 +1664,7 @@ HathiTrust, Scientific American v.139 (July–Dec 1928), uiug.30112004386212, **
 Подходит для глав vanavara / morning / site / theories. Подписи — «Courtesy Science Service» / Американский музей естественной истории — для 1928 это PD. В тексте статьи есть показания С. Семёнова из Ванавары (цитата для сценария).
 Ещё в выдаче HathiTrust (не открывал): Publications of the Astronomical Society of the Pacific v.39–40 (1927–28), Science n.s. v.67 (1928), Popular Mechanics v.51 (1929) — там могут быть фото вывала.
 - tunguska (доп.): Popular Mechanics v.51, 1929 (umn.319510027966985, PD Google), seq 146–148 = с.572–574 — статья о метеоритах с текстом о Кулике и Тунгуске, но иллюстрации там — Аризонский кратер, комета, метеорит Пири (не Тунгуска). Не скачивал; если нужна гравюра кометы/кратера для theories — seq 146–148.
+- tunguska (доп., только текст для сценария, PD Google на HathiTrust; фото там нет):
+  - Publications of the Astronomical Society of the Pacific v.40 1928 (mdp.39015018020860), seq 191–193 = p.143–145 — N. T. Bobrovnikoff, «The Podkamennaya Tunguska Meteorite»: пересказ отчётов Кулика 1927, показания Семёнова и Косолапова (Ванавара), эвенки о погибшем стаде, сейсмограф и барограф в Иркутске.
+  - Science n.s. v.67 1928 (mdp.39015038756592), seq 608 = p.490 — заметка: зона ожога 30 км, вывал 50 км, «воронки», гипотеза роя метеоров.
+  - Popular Astronomy v.38 1930 (mdp.39015013754299), seq 665 = p.589 — о «серебристых облаках» в ночь падения 30.06.1908 (для главы world).
