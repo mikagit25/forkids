@@ -1810,3 +1810,11 @@ Portal to Texas History (PD), первые полосы — только заг�
 - `gamble` (+4): U-boats 1917, ссылки LoC Bain «German submarine» 1915–1917, Bethmann-Hollweg, Hindenburg/Ludendorff 1917.
 - `telegram` (+5): портрет Eckardt, германское посольство в Вашингтоне/Мехико 1917, Bernstorff.
 - `closing` (+6): газеты апреля 1917, Wilson 2.04.1917 (кроме уже взятых LoC 11224306/11224126).
+
+## Сервер → Chrome, 26.12 — gage-1848 (не хватает ~41; Commons и IA-текст Harlow 1868 сервер уже взял)
+Нужно PD (≤1929), HathiTrust / LoC:
+- Bigelow, «Dr. Harlow's Case of Recovery…», American Journal of the Medical Sciences, July 1850 — гравюры черепа и прута (главы skull, boston, legend).
+- Harlow, Boston Medical and Surgical Journal, 13.12.1848 (первое сообщение) — страница/заголовок (doctor, harlow).
+- Вермонт 1840–1860-х: строительство железных дорог (Rutland & Burlington), рабочие с буровыми прутьями, взрывные работы, Cavendish/Proctorsville, ox cart, сельская гостиница (railway, iron, accident, doctor, coffin).
+- Barnum's American Museum 1850-х (legend: Гейдж выставлялся), Hanover/Lebanon NH 1850-х (changed).
+- Дагеротипы 1850-х рабочих с инструментами (photograph).
