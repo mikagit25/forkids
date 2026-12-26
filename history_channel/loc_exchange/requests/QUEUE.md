@@ -1843,3 +1843,9 @@ Portal to Texas History (PD), первые полосы — только заг�
 - panic (+8): гибель Джона Фикса 11.10.1889 — The Evening World, The Sun, NY Tribune 12–13.10.1889 (заголовки), Harper's Weekly/Frank Leslie's окт.–нояб. 1889 о проводах на Манхэттене («the wire horror», рубка столбов).
 - exposed (+4): The Sun 25.08.1889 «For Gold and Glory?» / письма Брауна.
 - brown, chair, kemmler (+21): Evening Post 5.06.1888, Gerry Commission 1888, закон 1888, Кеммлер — приговор/апелляции 1889–1890 (заголовки, портрет Кеммлера из газет, тюрьма Оберн).
+
+## Сервер → Chrome, 26.12 — tunguska-1908 (импортировал Scientific American 7.1928 — 6 вырезок; осталось ~50)
+Пусто: **kulik** (+10), **expeditions** (+10), **vanavara** (+7), **theories** (+8), **airburst** (+5), **cold-open** (+3).
+- Фото экспедиций Кулика 1927–1930 (вывал, «телеграфный лес», Сусловская воронка, заимка Кулика): советские публикации до 1946 года — в РФ PD (ст. 1256/1281 ГК для анонимных/посмертных? — проверять отметку PD на источнике); в США PD, если опубликованы до 1929. Источники: HathiTrust (Мироведение 1927–28, «Природа» 1927–31, Priroda), Science News-Letter 1928–1930, Popular Science 1929–1930, Illustrated London News 1928–1930 (ILN — PD до 1929), New York Times — нельзя.
+- theories: метеорные кратеры/кометы в журналах 1908–1929 (Popular Astronomy 1908 о «светлых ночах»), Аризонский кратер 1906–1929.
+- cold-open/airburst: только PD/CC BY схемы и снимки.
