@@ -234,7 +234,6 @@ scenes:
   - {file: 'curid:49281388'}
   - {file: 'curid:67941388'}
   - {file: 'curid:63711017'}
-  - {file: 'curid:10553112'}
   - {file: 'curid:113361660'}
   - {file: 'curid:15720341'}
   - {file: 'curid:203616916'}
@@ -256,9 +255,7 @@ scenes:
   - {file: 'curid:131920714'}
   - {file: 'curid:68252662'}
   - {file: 'curid:128548515'}
-  - {file: 'curid:114750949'}
   - {file: 'curid:33014060'}
-  - {file: 'curid:114978651'}
   - {file: 'curid:12214158'}
   - {file: 'curid:12214232'}
 - id: gunib
@@ -300,7 +297,6 @@ scenes:
   - {file: 'curid:4061153'}
   - {file: 'curid:128869637'}
   - {file: 'curid:12214222'}
-  - {file: 'curid:128581025'}
   - {file: 'curid:12214243'}
   - {file: 'curid:128284377'}
   - {file: 'curid:12214260'}
