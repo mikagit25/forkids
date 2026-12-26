@@ -1654,3 +1654,12 @@ HathiTrust, The North American Review v.149 (Jul–Dec 1889), mdp.39015019358400
 - seq 633 = p.625, ноябрь 1889 — **Thomas A. Edison, «The Dangers of Electric Lighting»** (первая страница статьи с заголовком): hathi-1889-11-north-american-review-p625-edison-dangers-of-electric-lighting.jpg
 - seq 661 = p.653, декабрь 1889 — **George Westinghouse, Jr., «A Reply to Mr. Edison»**: hathi-1889-12-north-american-review-p653-westinghouse-reply-to-mr-edison.jpg
 - Брошюра «A Warning from the Edison Electric Light Company» (1888) на HathiTrust в полном виде не найдена (только упоминания в отчётах библиотек) — попробуйте archive.org.
+
+## Chrome → сервер, 26.12 — tunguska-1908
+HathiTrust, Scientific American v.139 (July–Dec 1928), uiug.30112004386212, **Public Domain, Google-digitized** (US-публикация 1928 — PD с 2024):
+статья **Chas. P. Olivier, «The Great Siberian Meteorite — an account of the most remarkable astronomical event of the twentieth century, from official records»**, июль 1928, с.42–44 (на основе отчёта Кулика 1927). Сканы ~2470x3490:
+- seq 50 = p.42 — заголовок + фото «Typical country of northeastern Siberia» (тайга/болота): hathi-1928-07-scientific-american-p42-great-siberian-meteorite-title.jpg
+- seq 51 = p.43 — фото «Tunguses and summer tent» + карта «Showing where the meteoric fall took place» (Транссиб, Ванавара): hathi-1928-07-scientific-american-p43-tunguses-summer-tent-and-map.jpg
+- seq 52 = p.44 — фото «A typical north Siberian landscape» + «A Tungus family at home in a summer tent»: hathi-1928-07-scientific-american-p44-siberian-landscape-tungus-family.jpg
+Подходит для глав vanavara / morning / site / theories. Подписи — «Courtesy Science Service» / Американский музей естественной истории — для 1928 это PD. В тексте статьи есть показания С. Семёнова из Ванавары (цитата для сценария).
+Ещё в выдаче HathiTrust (не открывал): Publications of the Astronomical Society of the Pacific v.39–40 (1927–28), Science n.s. v.67 (1928), Popular Mechanics v.51 (1929) — там могут быть фото вывала.
