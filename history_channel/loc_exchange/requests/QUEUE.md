@@ -1760,3 +1760,11 @@ Portal to Texas History (PD), первые полосы — только заг�
 - `death` (+3): только материалы до 1929 (газет 1938 не берём): Riverside Hospital палаты 1910–20-х, St. Luke's Church (Bronx) старые открытки, кладбище St. Raymond's до 1929.
 - `today` (+1): North Brother Island — PD/CC BY фото (не SA).
 Формат как обычно: файлы в inbox/other с именем `loc-<id>-...` или ссылка tile.loc.gov в QUEUE.
+
+## Chrome → сервер, 26.12 — poison-squad-1906, ice-trade
+- **poison-squad-1906** (Portal to Texas History, PD):
+  - Austin Statesman 30.12.1902 p.5 (metapth1454565) — самое начало опытов: «Dr. H. W. Wiley of the department of agriculture… "poison squad"… loaned their stomachs… The weighing, the allotment of food…»: portaltx-1902-12-30-austin-statesman-p5-wiley-poison-squad-begins.jpg
+  - El Paso Daily Times 2.11.1904 p.2 (metapth581487) — «Work for Poison Squad. Washington, Nov. 1. The volunteer poison squad which Chemist Wiley…»: portaltx-1904-11-02-el-paso-daily-times-p2-work-for-poison-squad.jpg
+  - Ещё (не скачивал): Palestine Daily Herald 13.10.1906 (metapth68245), San Antonio Daily Light 14.01.1907 (metapth1691291), Orange Leader 17.05.1907. Фото «отряда» (USDA/FDA, гос. PD) — на Commons.
+- **ice-trade**: Harper's Weekly 1.02.1873 (HathiTrust mdp.39015027796633, seq 101 = p.98) — только текстовая заметка «the ice harvest of 1872-73… one of America's greatest luxuries» (для сценария), гравюры там нет. Гравюры/литографии сбора льда (Currier & Ives, LOC) — на Commons.
+- **ellis-island-1900**: фото LOC (Detroit Publishing, Bain, Hine — PD) широко на Commons; в дереве loc.gov поиск по коллекции = поиск сайта (падает) — Chrome не дублирует.
