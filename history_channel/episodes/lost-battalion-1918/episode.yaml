@@ -1,391 +1,595 @@
 title: 'The Lost Battalion: The Real Story of Cher Ami and the Argonne, 1918'
 intro_chapter: Argonne, 4 October 1918
-subtitle: How some 550 New York soldiers were trapped for six days in the Argonne Forest, and what the records really say
-  about the most famous pigeon of the war
+subtitle: How some 550 New York soldiers were trapped for six days in the Argonne Forest, and what the records really say about the most famous pigeon of the war
 slug: lost-battalion-1918
 language: en
-era: [1884, 1921]
+era:
+- 1884
+- 1921
 series: wwi-110
-visual_context: Lost Battalion 1918 Argonne Forest Meuse-Argonne offensive 77th Division 308th Infantry Charles Whittlesey
-  carrier pigeons Signal Corps Pigeon Service Cher Ami Camp Upton 50th Aero Squadron DH-4
-voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
-music: {generate: true, seed: 1918, mood: tense}
-thumbnail: {scene: cold-open, big: THE LOST BATTALION, small: ARGONNE 1918}
-tags: [Lost Battalion, Cher Ami, Charles Whittlesey, Argonne Forest, Meuse-Argonne offensive, World War I, WWI, 77th Division,
-  308th Infantry, carrier pigeon, war pigeon, Medal of Honor, George McMurtry, Nelson Holderman, Abraham Krotoshinsky, Harold
-    Goettler, Erwin Bleckley, American Expeditionary Forces, '1918', history documentary, Archive Tales]
-references: ['Wikipedia: Lost Battalion (World War I); Charles White Whittlesey; Cher Ami; Meuse–Argonne offensive; Erwin
-    R. Bleckley; Harold Ernest Goettler; Abraham Krotoshinsky; George G. McMurtry']
+visual_context: Lost Battalion 1918 Argonne Forest Meuse-Argonne offensive 77th Division 308th Infantry Charles Whittlesey carrier pigeons Signal Corps Pigeon Service Cher Ami Camp Upton 50th Aero Squadron DH-4
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1918
+  mood: tense
+thumbnail:
+  scene: cold-open
+  big: THE LOST BATTALION
+  small: ARGONNE 1918
+tags:
+- Lost Battalion
+- Cher Ami
+- Charles Whittlesey
+- Argonne Forest
+- Meuse-Argonne offensive
+- World War I
+- WWI
+- 77th Division
+- 308th Infantry
+- carrier pigeon
+- war pigeon
+- Medal of Honor
+- George McMurtry
+- Nelson Holderman
+- Abraham Krotoshinsky
+- Harold Goettler
+- Erwin Bleckley
+- American Expeditionary Forces
+- '1918'
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: Lost Battalion (World War I); Charles White Whittlesey; Cher Ami; Meuse–Argonne offensive; Erwin R. Bleckley; Harold Ernest Goettler; Abraham Krotoshinsky; George G. McMurtry'
 scenes:
 - id: cold-open
-  narration: On the afternoon of the fourth of October 1918, in a ravine deep in the Argonne Forest in France, several hundred
-    American soldiers were trapped. German troops held the ridges all around them. And now shells were falling on them from
-    behind, from their own artillery. Their commander, Major Charles Whittlesey, wrote a message on a slip of thin paper.
-    We are along the road parallel two seventy six point four, it read. Our artillery is dropping a barrage directly on us.
-    For heaven's sake stop it. The message was rolled into a capsule and tied to the leg of the last carrier pigeon they had
-    left. The story of that pigeon, Cher Ami, became one of the most famous legends of the First World War. The records tell
-    a more complicated story. This is the real story of the Lost Battalion.
+  narration: On the afternoon of the fourth of October 1918, in a ravine deep in the Argonne Forest in France, several hundred American soldiers were trapped. German troops held the ridges all around them. And now shells were falling on them from behind, from their own artillery. Their commander, Major Charles Whittlesey, wrote a message on a slip of thin paper. We are along the road parallel two seventy six point four, it read. Our artillery is dropping a barrage directly on us. For heaven's sake stop it. The message was rolled into a capsule and tied to the leg of the last carrier pigeon they had left. The story of that pigeon, Cher Ami, became one of the most famous legends of the First World War. The records tell a more complicated story. This is the real story of the Lost Battalion.
   images:
-  - {file: 'curid:129766785'}
+  - file: curid:129766785
   - file: curid:62138315
-    crop: &id001 [0.56, 0.03, 0.97, 0.42]
-  - {file: 'curid:15991475'}
-  - {file: 'curid:5900250'}
-  - {file: 'curid:33522065'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:33443434
+  - file: curid:15991475
+  - file: curid:129766733
+  - file: curid:5900250
+  - file: curid:33522065
 - id: metropolitan
   chapter: I. The Metropolitan Division
   date: 1917–1918
-  narration: The men in the ravine belonged to the 77th Division of the United States Army. It was known as the Metropolitan
-    Division, because most of its soldiers came from New York City. Many were recent immigrants or working-class men from
-    the streets of the Lower East Side. Between them they spoke some forty two languages and dialects. Its emblem was the
-    Statue of Liberty. They had trained at Camp Upton, a new army camp on Long Island, half a mile from a little town called
-    Yaphank. Yaphank, where the hell is Yaphank, was said to be a common question among the recruits.
+  narration: The men in the ravine belonged to the 77th Division of the United States Army. It was known as the Metropolitan Division, because most of its soldiers came from New York City. Many were recent immigrants or working-class men from the streets of the Lower East Side. Between them they spoke some forty two languages and dialects. Its emblem was the Statue of Liberty. They had trained at Camp Upton, a new army camp on Long Island, half a mile from a little town called Yaphank. Yaphank, where the hell is Yaphank, was said to be a common question among the recruits.
   images:
-  - {file: 'curid:62613397'}
-  - {file: 'curid:62613879'}
-  - {file: 'curid:62706869'}
-  - {file: 'curid:62706787'}
-  - {file: 'curid:96412311'}
-  - {file: 'curid:33532248'}
-  - {file: 'curid:62600570'}
-  - {file: 'curid:62706803'}
-  - {file: 'curid:67457724'}
-  - {file: 'curid:62704377'}
-  - {file: 'curid:67564225'}
-  - {file: 'curid:62420613'}
-  - {file: 'curid:62420635'}
-  - {file: 'curid:51226383'}
-  - {file: 'curid:96993350'}
+  - file: curid:62613397
+    crop:
+    - 0.578
+    - 0.03
+    - 0.978
+    - 0.436
+  - file: curid:62613879
+    crop:
+    - 0.568
+    - 0.098
+    - 0.923
+    - 0.434
+  - file: curid:62706869
+    crop:
+    - 0.42
+    - 0.278
+    - 0.915
+    - 0.655
+  - file: curid:62706787
+    crop:
+    - 0.578
+    - 0.116
+    - 0.941
+    - 0.407
+  - file: curid:96412311
+    crop:
+    - 0.645
+    - 0.071
+    - 0.96
+    - 0.706
+  - file: curid:33532248
+  - file: curid:62600570
+    crop:
+    - 0.332
+    - 0.161
+    - 0.921
+    - 0.767
+  - file: curid:62706803
+    crop:
+    - 0.536
+    - 0.076
+    - 0.935
+    - 0.468
+  - file: curid:67457724
+  - file: curid:62704377
+    crop:
+    - 0.37
+    - 0.04
+    - 0.972
+    - 0.704
+  - file: curid:67564225
+  - file: curid:62420613
+  - file: curid:62420635
+  - file: curid:51226383
+  - file: curid:96993350
 - id: lawyer
   chapter: II. The Lawyer
   date: 1884–1918
-  narration: One of their officers was Charles White Whittlesey, born in 1884 in Florence, Wisconsin, the son of a logger.
-    He studied at Williams College, where classmates nicknamed him the Count for his aristocratic manner, and then at Harvard
-    Law School. He became a lawyer in New York. For some years he was a member of the Socialist Party, until he left it. In
-    May 1917, a month after the United States entered the war, Whittlesey joined the army. He sailed to France as a captain
-    in the 308th Infantry Regiment, and was soon promoted to major and given command of a battalion.
+  narration: One of their officers was Charles White Whittlesey, born in 1884 in Florence, Wisconsin, the son of a logger. He studied at Williams College, where classmates nicknamed him the Count for his aristocratic manner, and then at Harvard Law School. He became a lawyer in New York. For some years he was a member of the Socialist Party, until he left it. In May 1917, a month after the United States entered the war, Whittlesey joined the army. He sailed to France as a captain in the 308th Infantry Regiment, and was soon promoted to major and given command of a battalion.
   images:
-  - {file: 'curid:62722537'}
-  - {file: 'curid:67470376'}
-  - {file: 'curid:63599578'}
-  - {file: 'curid:129766733'}
-  - {file: 'curid:62636797'}
-  - {file: 'curid:62706794'}
-  - {file: 'curid:62600612'}
-  - {file: 'curid:97008712'}
+  - file: curid:62722537
+    crop:
+    - 0.562
+    - 0.202
+    - 0.927
+    - 0.431
+  - file: curid:67470376
+  - file: curid:63599578
+  - file: curid:62636797
+    crop:
+    - 0.555
+    - 0.07
+    - 0.97
+    - 0.41
+  - file: curid:62706794
+    crop:
+    - 0.553
+    - 0.116
+    - 0.918
+    - 0.462
+  - file: curid:62600612
+    crop:
+    - 0.569
+    - 0.142
+    - 0.924
+    - 0.433
+  - file: curid:97008712
 - id: forest
   chapter: III. The Forest
   date: September 1918
-  narration: The Argonne is a long, dense forest of ravines and ridges in north-eastern France. The Germans had held it since
-    the early months of the war, and in four years they had turned it into a fortress. Trenches, machine gun nests and pre-sighted
-    artillery covered every approach. Barbed wire ran for hundreds of miles, in places higher than a man's head, and even
-    across the bottoms of streams. On the twenty sixth of September 1918, the Americans launched the Meuse-Argonne offensive,
-    the largest operation in the history of the United States Army, with more than a million American soldiers. The troops
-    were inexperienced, and the Spanish flu was spreading through the ranks. The division commander gave a blunt order. Ground
-    once captured must not be given up. We are not going back, but forward.
+  narration: The Argonne is a long, dense forest of ravines and ridges in north-eastern France. The Germans had held it since the early months of the war, and in four years they had turned it into a fortress. Trenches, machine gun nests and pre-sighted artillery covered every approach. Barbed wire ran for hundreds of miles, in places higher than a man's head, and even across the bottoms of streams. On the twenty sixth of September 1918, the Americans launched the Meuse-Argonne offensive, the largest operation in the history of the United States Army, with more than a million American soldiers. The troops were inexperienced, and the Spanish flu was spreading through the ranks. The division commander gave a blunt order. Ground once captured must not be given up. We are not going back, but forward.
   images:
-  - {file: 'curid:33521663'}
-  - {file: 'curid:62546406'}
-  - {file: 'curid:26474104'}
-  - {file: 'curid:188997'}
-  - {file: 'curid:157321029'}
-  - {file: 'curid:113831153'}
-  - {file: 'curid:62544236'}
-  - {file: 'curid:166722540'}
-  - {file: 'curid:62616006'}
-  - {file: 'curid:134071596'}
+  - file: curid:33521663
+  - file: curid:62546406
+    crop:
+    - 0.356
+    - 0.205
+    - 0.868
+    - 0.749
+  - file: curid:26474104
+  - file: curid:188997
+  - file: curid:157321029
+  - file: curid:113831153
+  - file: curid:62544236
+    crop:
+    - 0.361
+    - 0.196
+    - 0.865
+    - 0.746
+  - file: curid:166722540
+  - file: curid:62616006
+    crop:
+    - 0.433
+    - 0.245
+    - 0.914
+    - 0.64
+  - file: curid:134071596
 - id: ravine
   chapter: IV. Into the Ravine
   date: 2 October 1918
-  narration: On the morning of the second of October, Whittlesey's battalion and a second battalion under Captain George McMurtry
-    attacked north up a ravine, towards a road and a railway line beyond a stream called the Charlevaux. They made good progress.
-    But they did not know that the French on their left and the American units on their right had been stopped. The Germans
-    closed in behind them. The next day they were joined by a company of the 307th under Captain Nelson Holderman. In all,
-    about five hundred and fifty men were now cut off, in a hollow on the slope of the ravine that became known as the pocket.
-    Whittlesey sent runners back to find help. None of them returned. All were killed or captured.
+  narration: On the morning of the second of October, Whittlesey's battalion and a second battalion under Captain George McMurtry attacked north up a ravine, towards a road and a railway line beyond a stream called the Charlevaux. They made good progress. But they did not know that the French on their left and the American units on their right had been stopped. The Germans closed in behind them. The next day they were joined by a company of the 307th under Captain Nelson Holderman. In all, about five hundred and fifty men were now cut off, in a hollow on the slope of the ravine that became known as the pocket. Whittlesey sent runners back to find help. None of them returned. All were killed or captured.
   images:
-  - {file: 'curid:62467195'}
-  - {file: 'curid:71123967'}
-  - {file: 'curid:63571260'}
-  - {file: 'curid:2904470'}
-  - {file: 'curid:80769471'}
+  - file: curid:62467195
+    crop:
+    - 0.681
+    - 0.246
+    - 0.93
+    - 0.427
+  - file: curid:71123967
+  - file: curid:2904470
+  - file: curid:80769471
   - file: curid:62466005
-    crop: *id001
-  - {file: 'curid:113418308'}
-  - {file: 'curid:172378088'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:113418308
+  - file: curid:172378088
   - file: curid:62466006
-    crop: *id001
-  - {file: 'curid:7769349'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:7769349
   maps:
   - match: On the morning of the second of October
     sentences: 2
     style: spread
     title: The Argonne, October 1918
-    region: [4.4, 48.9, 5.4, 49.45]
+    region:
+    - 4.4
+    - 48.9
+    - 5.4
+    - 49.45
     points:
-    - [4.83, 49.21, Charlevaux ravine]
-    - [4.85, 49.18, Binarville]
-    - [4.92, 49.3, Grandpré]
-    - [5.03, 49.23, Varennes]
-    - [5.16, 49.06, Rampont (pigeon loft)]
+    - - 4.83
+      - 49.21
+      - Charlevaux ravine
+    - - 4.85
+      - 49.18
+      - Binarville
+    - - 4.92
+      - 49.3
+      - Grandpré
+    - - 5.03
+      - 49.23
+      - Varennes
+    - - 5.16
+      - 49.06
+      - Rampont (pigeon loft)
 - id: pocket
   chapter: V. The Pocket
   date: 3–4 October 1918
-  narration: On the afternoon of the third, the Germans attacked from all sides, with rifles, machine guns, grenades and mortars.
-    Holderman tried to break out through the rear of the pocket, and failed. The men had dug their holes too close together,
-    which made easy targets for mortars and snipers. Food ran out. Water could only be reached by crawling under fire to a
-    nearby stream. The Germans had at first believed the Americans outnumbered them, but now their own forces in the ravine
-    had nearly doubled. Ammunition ran low, and bandages were taken from the dead and reused on the wounded. The battalion
-    had brought eight carrier pigeons with them. With every runner lost, the pigeons became the only way to reach headquarters.
-    One by one, Whittlesey sent them out, reporting the position, asking for help.
+  narration: On the afternoon of the third, the Germans attacked from all sides, with rifles, machine guns, grenades and mortars. Holderman tried to break out through the rear of the pocket, and failed. The men had dug their holes too close together, which made easy targets for mortars and snipers. Food ran out. Water could only be reached by crawling under fire to a nearby stream. The Germans had at first believed the Americans outnumbered them, but now their own forces in the ravine had nearly doubled. Ammunition ran low, and bandages were taken from the dead and reused on the wounded. The battalion had brought eight carrier pigeons with them. With every runner lost, the pigeons became the only way to reach headquarters. One by one, Whittlesey sent them out, reporting the position, asking for help.
   images:
-  - {file: 'curid:62545638'}
-  - {file: 'curid:1765558'}
+  - file: curid:62545638
+    crop:
+    - 0.362
+    - 0.208
+    - 0.869
+    - 0.745
+  - file: curid:1765558
   - file: curid:62138316
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
   - file: curid:62138320
-    crop: *id001
-  - {file: 'curid:96943132'}
-  - {file: 'curid:96556262'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:96943132
+    crop:
+    - 0.545
+    - 0.109
+    - 0.903
+    - 0.453
+  - file: curid:96556262
+    crop:
+    - 0.489
+    - 0.187
+    - 0.903
+    - 0.432
   - file: curid:62138327
-    crop: *id001
-  - {file: 'curid:113418309'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:113418309
   - file: curid:62466007
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
   - file: curid:62138330
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
 - id: barrage
   chapter: VI. The Barrage
   date: 4 October 1918
-  narration: On the afternoon of the fourth, American guns opened fire on the slope of the ravine. The artillery believed
-    the battalion was on the southern slope. In fact it was on the northern one, and the shells fell on the Americans. Historians
-    still argue about why. Some say Whittlesey had sent wrong coordinates. Others say his coordinates were right, and the
-    gunners' aim was off. Whittlesey wrote his message and gave it to the pigeon handler, Private Omer Richards. A nearby
-    shell startled them, and one bird escaped. Richards took the last pigeon, tied on the message and threw it into the air.
-    According to the accounts, the bird landed on a branch and would not leave, until Richards climbed the tree and shook
-    it. Then it flew, through German fire. It is said to have reached its loft, twenty five miles away, in twenty five minutes,
-    about five minutes after the shelling had stopped.
+  narration: On the afternoon of the fourth, American guns opened fire on the slope of the ravine. The artillery believed the battalion was on the southern slope. In fact it was on the northern one, and the shells fell on the Americans. Historians still argue about why. Some say Whittlesey had sent wrong coordinates. Others say his coordinates were right, and the gunners' aim was off. Whittlesey wrote his message and gave it to the pigeon handler, Private Omer Richards. A nearby shell startled them, and one bird escaped. Richards took the last pigeon, tied on the message and threw it into the air. According to the accounts, the bird landed on a branch and would not leave, until Richards climbed the tree and shook it. Then it flew, through German fire. It is said to have reached its loft, twenty five miles away, in twenty five minutes, about five minutes after the shelling had stopped.
   images:
-  - {file: 'curid:33443434'}
-  - {file: 'curid:17903009'}
+  - file: curid:17903009
   - file: curid:62138332
-    crop: *id001
-  - {file: 'curid:96425105'}
-  - {file: 'curid:61769509'}
-  - {file: 'curid:96869785'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:96425105
+    crop:
+    - 0.613
+    - 0.149
+    - 0.906
+    - 0.451
+  - file: curid:61769509
+  - file: curid:96869785
+    crop:
+    - 0.607
+    - 0.119
+    - 0.906
+    - 0.453
   - file: curid:62138399
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
   - file: curid:62138408
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
   - file: curid:62138410
-    crop: *id001
-  - {file: 'curid:15957930'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:15957930
   - file: curid:62160946
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
 - id: airmen
   chapter: VII. The Airmen
   date: 5–6 October 1918
-  narration: Headquarters now knew roughly where the battalion was. Aircraft tried to drop food and ammunition. Every package
-    missed, falling into the woods or into German hands. On the sixth of October, two airmen of the 50th Aero Squadron, pilot
-    Lieutenant Harold Goettler and observer Lieutenant Erwin Bleckley, flew a second supply mission that afternoon. Having
-    met violent fire on their first trip, they came in still lower, to drop the packages more precisely. Their aircraft was
-    brought down by rifle and machine gun fire from the ground. Goettler was killed instantly. Bleckley died before he could
-    reach a hospital. Both were awarded the Medal of Honor after their deaths.
+  narration: Headquarters now knew roughly where the battalion was. Aircraft tried to drop food and ammunition. Every package missed, falling into the woods or into German hands. On the sixth of October, two airmen of the 50th Aero Squadron, pilot Lieutenant Harold Goettler and observer Lieutenant Erwin Bleckley, flew a second supply mission that afternoon. Having met violent fire on their first trip, they came in still lower, to drop the packages more precisely. Their aircraft was brought down by rifle and machine gun fire from the ground. Goettler was killed instantly. Bleckley died before he could reach a hospital. Both were awarded the Medal of Honor after their deaths.
   images:
-  - {file: 'curid:67528025'}
-  - {file: 'curid:32622135'}
-  - {file: 'curid:32622143'}
-  - {file: 'curid:32622170'}
-  - {file: 'curid:37454119'}
-  - {file: 'curid:32622038'}
-  - {file: 'curid:59241410'}
-  - {file: 'curid:59240431'}
-  - {file: 'curid:32622098'}
-  - {file: 'curid:30479350'}
-  - {file: 'curid:32622117'}
-  - {file: 'curid:32622123'}
-  - {file: 'curid:37454122'}
-  - {file: 'curid:29480472'}
+  - file: curid:67528025
+  - file: curid:32622135
+  - file: curid:32622143
+  - file: curid:32622170
+  - file: curid:37454119
+  - file: curid:32622038
+  - file: curid:59241410
+  - file: curid:59240431
+  - file: curid:32622098
+  - file: curid:30479350
+  - file: curid:32622117
+  - file: curid:32622123
+  - file: curid:37454122
+  - file: curid:29480472
 - id: surrender
   chapter: VIII. The Letter
   date: 7 October 1918
-  narration: On the seventh of October, a blindfolded American soldier, Private Lowell Hollingshead, who had been captured
-    by the Germans, came back into the pocket carrying a white flag and a typed letter. The suffering of your wounded men
-    can be heard over here in the German lines, it said, and we are appealing to your humane sentiments to stop. Please treat
-    the bearer as an honorable man. He is quite a soldier. We envy you. According to a popular story, Whittlesey answered,
-    go to hell. He later denied it. He said no reply had been necessary. He ordered the white panels laid out to signal aircraft
-    to be pulled in, so that the Germans would not mistake them for surrender. The Germans had brought up an elite battalion
-    of storm troops, and in one attack they even used flamethrowers. The pocket held.
+  narration: On the seventh of October, a blindfolded American soldier, Private Lowell Hollingshead, who had been captured by the Germans, came back into the pocket carrying a white flag and a typed letter. The suffering of your wounded men can be heard over here in the German lines, it said, and we are appealing to your humane sentiments to stop. Please treat the bearer as an honorable man. He is quite a soldier. We envy you. According to a popular story, Whittlesey answered, go to hell. He later denied it. He said no reply had been necessary. He ordered the white panels laid out to signal aircraft to be pulled in, so that the Germans would not mistake them for surrender. The Germans had brought up an elite battalion of storm troops, and in one attack they even used flamethrowers. The pocket held.
   images:
-  - {file: 'curid:62467187'}
-  - {file: 'curid:62467191'}
-  - {file: 'curid:15991547'}
-  - {file: 'curid:15993330'}
-  - {file: 'curid:113433306'}
-  - {file: 'curid:113418310'}
-  - {file: 'curid:87257222'}
-  - {file: 'curid:87257230'}
+  - file: curid:62467187
+    crop:
+    - 0.666
+    - 0.186
+    - 0.926
+    - 0.425
+  - file: curid:62467191
+    crop:
+    - 0.624
+    - 0.125
+    - 0.928
+    - 0.444
+  - file: curid:15993330
+  - file: curid:113433306
+  - file: curid:113418310
+  - file: curid:87257222
+  - file: curid:87257230
   - file: curid:62295257
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
 - id: relief
   chapter: IX. Relief
   date: 7–8 October 1918
-  narration: Behind them, the rest of the 77th Division had attacked again and again to reach them. In the first four days,
-    the rest of the 308th Infantry alone lost seven hundred and sixty six men. The news reached the highest levels of the
-    American command. The veteran 28th Division and the fresh 82nd were sent in, and Pershing added the 1st Division. The
-    Germans brought up a Prussian Guards division to meet them. One of the officers killed searching for the battalion was
-    Captain Eddie Grant, a former major league baseball player. Inside the pocket, Whittlesey asked for a volunteer to slip
-    out and bring back help. Private Abraham Krotoshinsky, a barber from Poland who had come to New York in 1912, crept out.
-    At one point he lay still, playing dead, while a German officer stepped on his hand. He reached an American company and
-    guided it back. On the night of the seventh to the eighth, the relief force reached the pocket. Of the more than five
-    hundred men who had gone in, only one hundred and ninety four walked out unhurt. The rest had been killed, wounded, captured
-    or were missing.
+  narration: Behind them, the rest of the 77th Division had attacked again and again to reach them. In the first four days, the rest of the 308th Infantry alone lost seven hundred and sixty six men. The news reached the highest levels of the American command. The veteran 28th Division and the fresh 82nd were sent in, and Pershing added the 1st Division. The Germans brought up a Prussian Guards division to meet them. One of the officers killed searching for the battalion was Captain Eddie Grant, a former major league baseball player. Inside the pocket, Whittlesey asked for a volunteer to slip out and bring back help. Private Abraham Krotoshinsky, a barber from Poland who had come to New York in 1912, crept out. At one point he lay still, playing dead, while a German officer stepped on his hand. He reached an American company and guided it back. On the night of the seventh to the eighth, the relief force reached the pocket. Of the more than five hundred men who had gone in, only one hundred and ninety four walked out unhurt. The rest had been killed, wounded, captured or were missing.
   images:
-  - {file: 'curid:18453343'}
-  - {file: 'curid:62164700'}
-  - {file: 'curid:185682103'}
-  - {file: 'curid:153420796'}
-  - {file: 'curid:157019144'}
-  - {file: 'curid:87257207'}
+  - file: curid:18453343
+  - file: curid:62164700
+    crop:
+    - 0.409
+    - 0.095
+    - 0.951
+    - 0.637
+  - file: curid:185682103
+  - file: curid:153420796
+  - file: curid:87257207
   - file: curid:62295256
-    crop: *id001
-  - {file: 'curid:151990539'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
   - file: curid:62127744
-    crop: *id001
-  - {file: 'curid:71123633'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:71123633
+  - file: curid:15991547
 - id: heroes
   chapter: X. Heroes
   date: 1918–1919
-  narration: War correspondents had already named them the Lost Battalion, and the story made headlines across America. Whittlesey
-    was promoted to lieutenant colonel. In December 1918 he and McMurtry received two of the first three Medals of Honor awarded
-    for the war. Holderman received one too. Krotoshinsky received the Distinguished Service Cross from General Pershing.
-    In 1919 a film, The Lost Battalion, was made about them, and Whittlesey and Krotoshinsky appeared in it. In May 1919 the
-    men of the 308th marched up Fifth Avenue in New York.
+  narration: War correspondents had already named them the Lost Battalion, and the story made headlines across America. Whittlesey was promoted to lieutenant colonel. In December 1918 he and McMurtry received two of the first three Medals of Honor awarded for the war. Holderman received one too. Krotoshinsky received the Distinguished Service Cross from General Pershing. In 1919 a film, The Lost Battalion, was made about them, and Whittlesey and Krotoshinsky appeared in it. In May 1919 the men of the 308th marched up Fifth Avenue in New York.
   images:
-  - {file: 'curid:80735127'}
-  - {file: 'curid:63371917'}
-  - {file: 'curid:62581892'}
-  - {file: 'curid:35855623'}
-  - {file: 'curid:90101413'}
-  - {file: 'curid:129015451'}
-  - {file: 'curid:130604463'}
-  - {file: 'curid:157019031'}
+  - file: curid:80735127
+  - file: curid:63371917
+  - file: curid:35855623
+  - file: curid:90101413
+  - file: curid:129015451
+  - file: curid:130604463
 - id: legend
   chapter: XI. The Legend of Cher Ami
   date: 1918–2021
-  narration: And the pigeon became a celebrity. Cher Ami, French for dear friend, was an English-bred bird, one of six hundred
-    given in May 1918 to the American Army's new pigeon service, which had been set up at Pershing's request. He served with
-    a mobile loft at Rampont, behind the Argonne front. In April 1919 he arrived in America on board the ship Ohioan. The
-    ship's captain told reporters the bird had saved the Lost Battalion, shot through the breast and with a leg shot away.
-    The story spread, with ever more dramatic details. It was said that Pershing had decorated him. He had not. Cher Ami died
-    of his wounds in June 1919, and was preserved for the Smithsonian Institution. But when the Smithsonian asked for his
-    war record, the Army's Signal Corps could find nothing showing that he had carried the Lost Battalion's message. The records
-    do show that Cher Ami was badly wounded carrying a message, probably later that October, near the village of Grandpré.
-    A Smithsonian curator has concluded that nothing conclusive links the bird to the Lost Battalion. France awarded Cher
-    Ami the Croix de Guerre, for messages delivered at Verdun. In 2021, DNA tests confirmed what the Army had always said,
-    that the bird was male. Whichever pigeon flew out of the pocket that day, its message got through.
+  narration: And the pigeon became a celebrity. Cher Ami, French for dear friend, was an English-bred bird, one of six hundred given in May 1918 to the American Army's new pigeon service, which had been set up at Pershing's request. He served with a mobile loft at Rampont, behind the Argonne front. In April 1919 he arrived in America on board the ship Ohioan. The ship's captain told reporters the bird had saved the Lost Battalion, shot through the breast and with a leg shot away. The story spread, with ever more dramatic details. It was said that Pershing had decorated him. He had not. Cher Ami died of his wounds in June 1919, and was preserved for the Smithsonian Institution. But when the Smithsonian asked for his war record, the Army's Signal Corps could find nothing showing that he had carried the Lost Battalion's message. The records do show that Cher Ami was badly wounded carrying a message, probably later that October, near the village of Grandpré. A Smithsonian curator has concluded that nothing conclusive links the bird to the Lost Battalion. France awarded Cher Ami the Croix de Guerre, for messages delivered at Verdun. In 2021, DNA tests confirmed what the Army had always said, that the bird was male. Whichever pigeon flew out of the pocket that day, its message got through.
   images:
-  - {file: 'smithsonian:NMAH-2004-39199-01'}
-  - {file: 'curid:62545640'}
-  - {file: 'curid:62544060'}
-  - {file: 'curid:62544075'}
-  - {file: 'curid:28076574'}
-  - {file: 'curid:74510387'}
-  - {file: 'curid:132341302'}
-  - {file: 'curid:62545635'}
-  - {file: 'curid:58072130'}
-  - {file: 'curid:74483937'}
+  - file: smithsonian:NMAH-2004-39199-01
+  - file: curid:62545640
+    crop:
+    - 0.358
+    - 0.208
+    - 0.868
+    - 0.734
+  - file: curid:62544060
+    crop:
+    - 0.361
+    - 0.223
+    - 0.868
+    - 0.753
+  - file: curid:62544075
+    crop:
+    - 0.367
+    - 0.205
+    - 0.866
+    - 0.741
+  - file: curid:132341302
+  - file: curid:62545635
+    crop:
+    - 0.362
+    - 0.22
+    - 0.869
+    - 0.747
+  - file: curid:58072130
+  - file: curid:74483937
   - file: curid:62138100
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
   - file: curid:62138108
-    crop: *id001
-  - file: curid:62138111
-    crop: *id001
-  - file: curid:62138113
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
   - file: curid:62138115
-    crop: *id001
-  - {file: 'curid:132342522'}
-  - {file: 'curid:11454580'}
-  - {file: 'curid:62545637'}
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:132342522
+  - file: curid:11454580
+  - file: curid:62545637
+    crop:
+    - 0.36
+    - 0.22
+    - 0.865
+    - 0.744
 - id: afterward
   chapter: XII. A Battle Casualty
   date: 1919–1921
-  narration: Whittlesey went back to his law practice on Wall Street, but he was in constant demand for speeches, parades
-    and honorary degrees. Not a day goes by, he told a friend, but I hear from some of my old outfit, usually about some sorrow
-    or misfortune. I cannot bear it much more. In November 1921 he was one of the pallbearers at the burial of the Unknown
-    Soldier at Arlington, alongside Alvin York. A few days later he sailed from New York for Havana. On the first night at
-    sea he vanished from the ship. He had taken his own life. His body was never found. In his will he left George McMurtry
-    the German letter demanding their surrender. At his memorial, the commander of the 308th said that his death was in reality
-    a battle casualty.
+  narration: Whittlesey went back to his law practice on Wall Street, but he was in constant demand for speeches, parades and honorary degrees. Not a day goes by, he told a friend, but I hear from some of my old outfit, usually about some sorrow or misfortune. I cannot bear it much more. In November 1921 he was one of the pallbearers at the burial of the Unknown Soldier at Arlington, alongside Alvin York. A few days later he sailed from New York for Havana. On the first night at sea he vanished from the ship. He had taken his own life. His body was never found. In his will he left George McMurtry the German letter demanding their surrender. At his memorial, the commander of the 308th said that his death was in reality a battle casualty.
   images:
-  - {file: 'curid:67617190'}
-  - {file: 'curid:67617224'}
-  - {file: 'curid:129766708'}
-  - {file: 'curid:67617129'}
-  - {file: 'curid:67003815'}
-  - {file: 'curid:67617144'}
+  - file: curid:67617190
+  - file: curid:67617224
+  - file: curid:129766708
+  - file: curid:67617129
+  - file: curid:67003815
+  - file: curid:67617144
   - file: curid:62138121
-    crop: *id001
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
 - id: closing
-  narration: The Meuse-Argonne offensive lasted forty seven days, until the Armistice on the eleventh of November 1918. More
-    than twenty six thousand Americans were killed. It remains the deadliest campaign in the history of the United States
-    Army. Today a monument to the Lost Battalion stands in the Argonne. And in Washington, in the National Museum of American
-    History, a one-legged pigeon is still on display, a legend that may have borrowed another bird's story, standing for all
-    the messages that got through.
+  narration: The Meuse-Argonne offensive lasted forty seven days, until the Armistice on the eleventh of November 1918. More than twenty six thousand Americans were killed. It remains the deadliest campaign in the history of the United States Army. Today a monument to the Lost Battalion stands in the Argonne. And in Washington, in the National Museum of American History, a one-legged pigeon is still on display, a legend that may have borrowed another bird's story, standing for all the messages that got through.
   images:
-  - {file: 'curid:11254311'}
-  - {file: 'curid:33521221'}
-  - {file: 'curid:49020428'}
+  - file: curid:11254311
+  - file: curid:33521221
+  - file: curid:49020428
   - file: curid:62138124
-    crop: *id001
-  - {file: 'curid:152236905'}
-summary: 'On 4 October 1918 Major Charles Whittlesey sent his last pigeon message while his own artillery shelled his men.
-  The real story: the Metropolitan Division, the Argonne Forest, the pocket, the friendly fire, the airmen Goettler and Bleckley,
-  the German letter demanding surrender, the rescue, the legend of Cher Ami and what the records show, and Whittlesey''s tragic
-  end. Period photographs (US Army Signal Corps, Library of Congress, Smithsonian); no images of the dead.'
+    crop:
+    - 0.56
+    - 0.03
+    - 0.97
+    - 0.42
+  - file: curid:152236905
+summary: 'On 4 October 1918 Major Charles Whittlesey sent his last pigeon message while his own artillery shelled his men. The real story: the Metropolitan Division, the Argonne Forest, the pocket, the friendly fire, the airmen Goettler and Bleckley, the German letter demanding surrender, the rescue, the legend of Cher Ami and what the records show, and Whittlesey''s tragic end. Period photographs (US Army Signal Corps, Library of Congress, Smithsonian); no images of the dead.'
 localizations:
   es:
     title: 'El Batallón Perdido: la verdadera historia de Cher Ami y el Argonne, 1918'
-    subtitle: Cómo unos 550 soldados de Nueva York quedaron rodeados seis días en el bosque de Argonne, y lo que los archivos
-      dicen realmente sobre la paloma más famosa de la guerra
-    summary: 'El 4 de octubre de 1918 el mayor Charles Whittlesey envió su último mensaje con una paloma mientras su propia
-      artillería bombardeaba a sus hombres. La historia real: la División Metropolitana, el bosque de Argonne, el «bolsillo»,
-      el fuego amigo, los aviadores Goettler y Bleckley, la carta alemana pidiendo la rendición, el rescate, la leyenda de
-      Cher Ami y lo que muestran los registros, y el trágico final de Whittlesey.'
-    chapters: ['Argonne, 4 de octubre de 1918', I. La División Metropolitana, II. El abogado, III. El bosque, IV. En el barranco,
-      V. El bolsillo, VI. El fuego de barrera, VII. Los aviadores, VIII. La carta, IX. El rescate, X. Héroes, XI. La leyenda
-        de Cher Ami, XII. Una baja de guerra]
+    subtitle: Cómo unos 550 soldados de Nueva York quedaron rodeados seis días en el bosque de Argonne, y lo que los archivos dicen realmente sobre la paloma más famosa de la guerra
+    summary: 'El 4 de octubre de 1918 el mayor Charles Whittlesey envió su último mensaje con una paloma mientras su propia artillería bombardeaba a sus hombres. La historia real: la División Metropolitana, el bosque de Argonne, el «bolsillo», el fuego amigo, los aviadores Goettler y Bleckley, la carta alemana pidiendo la rendición, el rescate, la leyenda de Cher Ami y lo que muestran los registros, y el trágico final de Whittlesey.'
+    chapters:
+    - Argonne, 4 de octubre de 1918
+    - I. La División Metropolitana
+    - II. El abogado
+    - III. El bosque
+    - IV. En el barranco
+    - V. El bolsillo
+    - VI. El fuego de barrera
+    - VII. Los aviadores
+    - VIII. La carta
+    - IX. El rescate
+    - X. Héroes
+    - XI. La leyenda de Cher Ami
+    - XII. Una baja de guerra
   pt:
     title: 'O Batalhão Perdido: a verdadeira história de Cher Ami e do Argonne, 1918'
-    subtitle: Como cerca de 550 soldados de Nova York ficaram cercados por seis dias na floresta de Argonne, e o que os arquivos
-      realmente dizem sobre o pombo mais famoso da guerra
-    summary: 'Em 4 de outubro de 1918 o major Charles Whittlesey enviou sua última mensagem por pombo enquanto a própria artilharia
-      bombardeava seus homens. A história real: a Divisão Metropolitana, a floresta de Argonne, o «bolsão», o fogo amigo,
-      os aviadores Goettler e Bleckley, a carta alemã pedindo rendição, o resgate, a lenda de Cher Ami e o que os registros
-      mostram, e o fim trágico de Whittlesey.'
-    chapters: ['Argonne, 4 de outubro de 1918', I. A Divisão Metropolitana, II. O advogado, III. A floresta, IV. Na ravina,
-      V. O bolsão, VI. A barragem, VII. Os aviadores, VIII. A carta, IX. O resgate, X. Heróis, XI. A lenda de Cher Ami, XII.
-        Uma baixa de guerra]
+    subtitle: Como cerca de 550 soldados de Nova York ficaram cercados por seis dias na floresta de Argonne, e o que os arquivos realmente dizem sobre o pombo mais famoso da guerra
+    summary: 'Em 4 de outubro de 1918 o major Charles Whittlesey enviou sua última mensagem por pombo enquanto a própria artilharia bombardeava seus homens. A história real: a Divisão Metropolitana, a floresta de Argonne, o «bolsão», o fogo amigo, os aviadores Goettler e Bleckley, a carta alemã pedindo rendição, o resgate, a lenda de Cher Ami e o que os registros mostram, e o fim trágico de Whittlesey.'
+    chapters:
+    - Argonne, 4 de outubro de 1918
+    - I. A Divisão Metropolitana
+    - II. O advogado
+    - III. A floresta
+    - IV. Na ravina
+    - V. O bolsão
+    - VI. A barragem
+    - VII. Os aviadores
+    - VIII. A carta
+    - IX. O resgate
+    - X. Heróis
+    - XI. A lenda de Cher Ami
+    - XII. Uma baixa de guerra
   fr:
     title: 'Le Bataillon perdu : la vraie histoire de Cher Ami et de l''Argonne, 1918'
-    subtitle: Comment quelque 550 soldats new-yorkais furent encerclés six jours en forêt d'Argonne, et ce que disent vraiment
-      les archives sur le pigeon le plus célèbre de la guerre
-    summary: 'Le 4 octobre 1918, le commandant Charles Whittlesey envoya son dernier message par pigeon alors que sa propre
-      artillerie bombardait ses hommes. La vraie histoire : la division « Metropolitan », la forêt d''Argonne, la « poche
-      », le tir ami, les aviateurs Goettler et Bleckley, la lettre allemande demandant la reddition, la délivrance, la légende
-      de Cher Ami et ce que montrent les archives, et la fin tragique de Whittlesey.'
-    chapters: ['Argonne, 4 octobre 1918', I. La division Metropolitan, II. L’avocat, III. La forêt, IV. Dans le ravin, V.
-        La poche, VI. Le barrage, VII. Les aviateurs, VIII. La lettre, IX. La délivrance, X. Des héros, XI. La légende de
-        Cher Ami, XII. Une victime de la guerre]
+    subtitle: Comment quelque 550 soldats new-yorkais furent encerclés six jours en forêt d'Argonne, et ce que disent vraiment les archives sur le pigeon le plus célèbre de la guerre
+    summary: 'Le 4 octobre 1918, le commandant Charles Whittlesey envoya son dernier message par pigeon alors que sa propre artillerie bombardait ses hommes. La vraie histoire : la division « Metropolitan », la forêt d''Argonne, la « poche », le tir ami, les aviateurs Goettler et Bleckley, la lettre allemande demandant la reddition, la délivrance, la légende de Cher Ami et ce que montrent les archives, et la fin tragique de Whittlesey.'
+    chapters:
+    - Argonne, 4 octobre 1918
+    - I. La division Metropolitan
+    - II. L’avocat
+    - III. La forêt
+    - IV. Dans le ravin
+    - V. La poche
+    - VI. Le barrage
+    - VII. Les aviateurs
+    - VIII. La lettre
+    - IX. La délivrance
+    - X. Des héros
+    - XI. La légende de Cher Ami
+    - XII. Une victime de la guerre
   de:
     title: 'Das verlorene Bataillon: Die wahre Geschichte von Cher Ami und den Argonnen, 1918'
-    subtitle: Wie rund 550 Soldaten aus New York sechs Tage im Argonnerwald eingeschlossen waren – und was die Akten wirklich
-      über die berühmteste Taube des Krieges sagen
-    summary: 'Am 4. Oktober 1918 schickte Major Charles Whittlesey seine letzte Nachricht per Brieftaube, während die eigene
-      Artillerie seine Männer beschoss. Die wahre Geschichte: die Metropolitan Division, der Argonnerwald, der »Kessel«, das
-      Eigenfeuer, die Flieger Goettler und Bleckley, der deutsche Brief mit der Aufforderung zur Kapitulation, die Rettung,
-      die Legende von Cher Ami und was die Akten zeigen – und Whittleseys tragisches Ende.'
-    chapters: ['Argonnen, 4. Oktober 1918', I. Die Metropolitan Division, II. Der Anwalt, III. Der Wald, IV. In der Schlucht,
-      V. Der Kessel, VI. Das Sperrfeuer, VII. Die Flieger, VIII. Der Brief, IX. Die Rettung, X. Helden, XI. Die Legende von
-        Cher Ami, XII. Ein Kriegsopfer]
+    subtitle: Wie rund 550 Soldaten aus New York sechs Tage im Argonnerwald eingeschlossen waren – und was die Akten wirklich über die berühmteste Taube des Krieges sagen
+    summary: 'Am 4. Oktober 1918 schickte Major Charles Whittlesey seine letzte Nachricht per Brieftaube, während die eigene Artillerie seine Männer beschoss. Die wahre Geschichte: die Metropolitan Division, der Argonnerwald, der »Kessel«, das Eigenfeuer, die Flieger Goettler und Bleckley, der deutsche Brief mit der Aufforderung zur Kapitulation, die Rettung, die Legende von Cher Ami und was die Akten zeigen – und Whittleseys tragisches Ende.'
+    chapters:
+    - Argonnen, 4. Oktober 1918
+    - I. Die Metropolitan Division
+    - II. Der Anwalt
+    - III. Der Wald
+    - IV. In der Schlucht
+    - V. Der Kessel
+    - VI. Das Sperrfeuer
+    - VII. Die Flieger
+    - VIII. Der Brief
+    - IX. Die Rettung
+    - X. Helden
+    - XI. Die Legende von Cher Ami
+    - XII. Ein Kriegsopfer
