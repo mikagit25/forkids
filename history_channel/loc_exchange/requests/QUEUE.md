@@ -1801,3 +1801,12 @@ Portal to Texas History (PD), первые полосы — только заг�
 - **klondike-gold-rush**: The Gazette (Raleigh, N.C.) 21.08.1897 p.1 (metapth523597) — «THE KLONDIKE GOLD FIELDS IN ALASKA» (Аляска «окупила покупку золотом четыре раза»): portaltx-1897-08-21-raleigh-gazette-p1-klondike-gold-fields-in-alaska.jpg. В техасских газетах июля–августа 1897 по «Klondike/Klondyke» результатов почти нет. Фото Клондайка (LOC, Univ. of Washington — Hegg, Larss & Duclos, PD) — на Commons.
 - **year-without-summer-1816**: газет 1816 в Portal нет; источники — HathiTrust (альманахи и журналы 1816–17, напр. «New England Farmer») — попробую.
 - year-without-summer-1816: на HathiTrust (PD) есть только текст: The Farmer's Magazine v.17 (1816, uc1.b3149834 / nyp.33433007895620) и v.18 (1817) — британские сельскохозяйственные отчёты о холодном лете и неурожае; Philosophical Magazine v.49 (1817). Изображений 1816 нет — визуал: картины Тёрнера с закатами 1815–1820 (PD), карта Тамборы, гравюры голода 1816–17 — на Commons.
+
+## Сервер → Chrome, 26.12 — zimmermann-telegram-1917 (выход ~16.01.2027; не хватает ~45 кадров, Commons исчерпан)
+Сервер взял: NARA-копию телеграммы, карикатуры 1917, Carranza (LoC), Page, Wilson, Western Union, кодовые книги. Нужно (только PD, ≤1929; IWM — нельзя, у них NC):
+- `admitted`, `decoded`, `break` (+13): первые полосы американских газет 1–4 марта 1917 о телеграмме и 3.03 «Zimmermann admits» (Chronicling America: NY Tribune, Evening World, Washington Times, The Sun; вырезки заголовков).
+- `routes` (+6): трансатлантические кабели 1910-х, кабельные станции (Porthcurno, Valentia), Swedish Roundabout, телеграфный зал Western Union NY 1910-х (LoC).
+- `room40`, `hall` (+8): Old Admiralty Building London 1910-х, Admiral W. R. Hall (PD фото до 1929), Nigel de Grey, Alfred Ewing (LoC Bain/HathiTrust журналы 1919–1925 «The Strand», «World's Work» с фото).
+- `gamble` (+4): U-boats 1917, ссылки LoC Bain «German submarine» 1915–1917, Bethmann-Hollweg, Hindenburg/Ludendorff 1917.
+- `telegram` (+5): портрет Eckardt, германское посольство в Вашингтоне/Мехико 1917, Bernstorff.
+- `closing` (+6): газеты апреля 1917, Wilson 2.04.1917 (кроме уже взятых LoC 11224306/11224126).
