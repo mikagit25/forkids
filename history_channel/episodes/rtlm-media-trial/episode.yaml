@@ -61,7 +61,6 @@ scenes:
   - file: curid:18019449
   - file: curid:91836854
   - file: curid:749992
-  - file: curid:157921585
   - file: curid:69512838
   - file: curid:69513898
   - file: curid:48881350
@@ -74,7 +73,6 @@ scenes:
   date: 1993–1994
   narration: Since 1990 the government had been at war with the Rwandan Patriotic Front, a mostly Tutsi rebel army. On the fourth of August 1993, at Arusha, the two sides signed a peace agreement, to share power and merge their armies. RTLM attacked the peace talks from the start. It was popular, especially with young people. Unlike the state radio, it played the latest Zairean music, its presenters joked, and between the songs it spread hatred of Tutsi, of Hutu who supported the peace, and of the United Nations peacekeepers. In January 1994 the station publicly berated the Canadian commander of the UN mission, General Roméo Dallaire.
   images:
-  - file: curid:173714316
   - file: curid:140871800
   - file: curid:67675633
   - file: curid:173715021
@@ -131,7 +129,6 @@ scenes:
   - file: curid:131128058
   - file: curid:156003953
   - file: curid:203324938
-  - file: curid:149260936
   maps:
   - match: In 1995 it was given its seat in Arusha
     sentences: 2
@@ -161,7 +158,6 @@ scenes:
   - file: curid:18115830
   - file: curid:203324930
   - file: curid:149234237
-  - file: curid:203324941
 - id: appeal
   chapter: VIII. Appeal
   date: 2000–2026
