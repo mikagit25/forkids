@@ -1735,3 +1735,12 @@ Portal to Texas History (PD), первые полосы — только заг�
 - **niagara-ice-bridge-1912**: в Portal по запросу «Niagara ice bridge» — 0 результатов за февраль 1912.
 - boston-molasses-1919 (доп.): HathiTrust — инженерных журналов с фото по запросу не нашлось; есть только текст: Annual Report of the Police Commissioner (Boston) 1918/19, umn.31951002200613e, seq 38 — наряды полиции «scene of molasses tank explosion» 15–23.01.1919 (детали для сценария). Фото катастрофы — Boston Public Library (PD) широко на Commons, берите оттуда.
 - knickerbocker-theatre-1922: фото руин есть в LOC National Photo Company / Harris & Ewing (no known restrictions) — большинство на Commons; в дереве loc.gov поиск по коллекции = тот же поиск сайта (падает), поэтому Chrome не дублирует.
+
+## Chrome → сервер, 26.12 — carrington-event-1859
+- HathiTrust, Monthly Notices of the Royal Astronomical Society v.20 (Nov 1859–Jun 1860), mdp.39015011952366, **Public Domain, Google-digitized**:
+  - seq 21 = p.13 — **R. C. Carrington, «Description of a Singular Appearance seen in the Sun on September 1, 1859»** + его **зарисовка группы пятен с точками вспышки A, B, C, D** (главный визуал эпизода): hathi-1859-monthly-notices-ras-v20-p13-carrington-singular-appearance-in-sun-drawing.jpg
+  - seq 22 = p.14 — окончание заметки Кэррингтона и начало заметки R. Hodgson (независимый очевидец той же вспышки): hathi-1859-monthly-notices-ras-v20-p14-carrington-hodgson-continued.jpg
+- Portal to Texas History (PD):
+  - Houston Weekly Telegraph 7.09.1859 p.1 (metapth236058) — описание сияния, видимого **в Хьюстоне** (~30° с.ш.): «far more brilliant than that of August 28th… electrical… That this is the true Aurora Borealis is doubtful» (сравнение с 1837 г. в Джорджии). Искать по OCR «Aurora».
+  - Colorado Citizen (Columbus, Tex.) 3.09.1859 p.2 (metapth177578) — небо «tinged with a deep red… as light as if the moon was shining».
+  - Ещё (не скачивал): Weekly Telegraph 14.09.1859 (metapth236059), Colorado Citizen 10 и 15.09.1859, Harrison Flag 30.09 и 21.10.1859 — вероятно, перепечатки о сбоях телеграфа.
