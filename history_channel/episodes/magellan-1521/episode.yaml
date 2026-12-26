@@ -1,608 +1,575 @@
 title: 'Magellan: The Real Story of the First Voyage Around the World'
 intro_chapter: Mactan, 27 April 1521
-subtitle: Mutinies, the strait at the end of the world, ninety eight days of hunger, Lapulapu on the beach at Mactan, and
-  the eighteen men who came home
+subtitle: Mutinies, the strait at the end of the world, ninety eight days of hunger, Lapulapu on the beach at Mactan, and the eighteen men who came home
 slug: magellan-1521
 language: en
-era: [1480, 1565]
-visual_context: Magellan Elcano expedition 1519-1522 Pigafetta Victoria carrack Strait of Magellan Patagonia Guam Cebu Mactan
-  Lapulapu Humabon Tidore Moluccas cloves Seville 16th-century maps engravings
-voice: {backend: kokoro, name: bm_george, lang: en-gb, speed: 0.9}
-music: {generate: true, seed: 1521, mood: tense}
-thumbnail: {scene: cold-open, big: MAGELLAN, small: THE REAL STORY}
-tags: [Ferdinand Magellan, Magellan, first circumnavigation, Juan Sebastián Elcano, Antonio Pigafetta, Lapulapu, Battle of
-    Mactan, Rajah Humabon, Enrique of Malacca, Strait of Magellan, Patagonia, Victoria ship, Spice Islands, Moluccas, Tidore,
-  cloves, Treaty of Tordesillas, Santo Niño de Cebú, Age of Discovery, Philippines history, Lav Diaz, history documentary,
-  Archive Tales]
-references: ['Wikipedia: Magellan expedition; Ferdinand Magellan; Juan Sebastián Elcano; Antonio Pigafetta; Battle of Mactan;
-    Lapulapu; Rajah Humabon; Enrique of Malacca; Strait of Magellan; Patagonia; Victoria (ship); Santo Niño de Cebú; Magellan''s
-    Cross; Treaty of Tordesillas; Spice trade; Lav Diaz']
-summary: 'In April 1521 Ferdinand Magellan was killed on the beach at Mactan; in September 1522 the Victoria came home with
-  eighteen men, having sailed around the world. The real story: the spice race and the Treaty of Tordesillas, a Portuguese
-  outcast and a young Spanish king, mutinies at sea and at Port Saint Julian, the strait at the end of the world, ninety eight
-  days of hunger in the Pacific, Guam, Limasawa and Cebu, Lapulapu and the Battle of Mactan, the feast of 1 May, the Spice
-  Islands, the lost day and the long way home. Period maps, engravings, manuscripts and photographs only; no film images.'
+era:
+- 1480
+- 1565
+visual_context: Magellan Elcano expedition 1519-1522 Pigafetta Victoria carrack Strait of Magellan Patagonia Guam Cebu Mactan Lapulapu Humabon Tidore Moluccas cloves Seville 16th-century maps engravings
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1521
+  mood: tense
+thumbnail:
+  scene: cold-open
+  big: MAGELLAN
+  small: THE REAL STORY
+tags:
+- Ferdinand Magellan
+- Magellan
+- first circumnavigation
+- Juan Sebastián Elcano
+- Antonio Pigafetta
+- Lapulapu
+- Battle of Mactan
+- Rajah Humabon
+- Enrique of Malacca
+- Strait of Magellan
+- Patagonia
+- Victoria ship
+- Spice Islands
+- Moluccas
+- Tidore
+- cloves
+- Treaty of Tordesillas
+- Santo Niño de Cebú
+- Age of Discovery
+- Philippines history
+- Lav Diaz
+- history documentary
+- Archive Tales
+references:
+- 'Wikipedia: Magellan expedition; Ferdinand Magellan; Juan Sebastián Elcano; Antonio Pigafetta; Battle of Mactan; Lapulapu; Rajah Humabon; Enrique of Malacca; Strait of Magellan; Patagonia; Victoria (ship); Santo Niño de Cebú; Magellan''s Cross; Treaty of Tordesillas; Spice trade; Lav Diaz'
+summary: 'In April 1521 Ferdinand Magellan was killed on the beach at Mactan; in September 1522 the Victoria came home with eighteen men, having sailed around the world. The real story: the spice race and the Treaty of Tordesillas, a Portuguese outcast and a young Spanish king, mutinies at sea and at Port Saint Julian, the strait at the end of the world, ninety eight days of hunger in the Pacific, Guam, Limasawa and Cebu, Lapulapu and the Battle of Mactan, the feast of 1 May, the Spice Islands, the lost day and the long way home. Period maps, engravings, manuscripts and photographs only; no film images.'
 scenes:
 - id: cold-open
-  narration: On the morning of the twenty seventh of April 1521, on the island of Mactan, in what is now the Philippines,
-    forty nine armed Europeans waded ashore through water up to their thighs. Their boats could not come any closer because
-    of the coral reef. On the beach, according to the man who wrote it all down, more than fifteen hundred warriors were waiting
-    for them. Within an hour, the commander of the expedition, a Portuguese captain sailing for the king of Spain, was dead.
-    Seventeen months later, a single battered ship with eighteen exhausted men on board limped into a Spanish harbour. It
-    had sailed all the way around the world. This is the real story of Ferdinand Magellan's voyage, and of the people he met
-    along the way.
+  narration: On the morning of the twenty seventh of April 1521, on the island of Mactan, in what is now the Philippines, forty nine armed Europeans waded ashore through water up to their thighs. Their boats could not come any closer because of the coral reef. On the beach, according to the man who wrote it all down, more than fifteen hundred warriors were waiting for them. Within an hour, the commander of the expedition, a Portuguese captain sailing for the king of Spain, was dead. Seventeen months later, a single battered ship with eighteen exhausted men on board limped into a Spanish harbour. It had sailed all the way around the world. This is the real story of Ferdinand Magellan's voyage, and of the people he met along the way.
   images:
-  - {file: 'curid:195932347'}
-  - {file: 'curid:27947881'}
-  - {file: 'curid:93176311'}
-  - {file: 'curid:93176292'}
-  - {file: 'curid:1593812'}
-  - {file: 'curid:93177176'}
-  - {file: 'curid:43128666'}
+  - file: curid:195932347
+  - file: curid:27947881
+  - file: curid:93176292
+  - file: curid:1593812
+  - file: curid:93177176
+  - file: curid:43128666
 - id: spice
   chapter: I. The Smell of Cloves
   date: 1494–1511
-  narration: In the early sixteenth century, some of the most valuable goods on Earth grew on a handful of small volcanic
-    islands in what is now eastern Indonesia. Europeans called them the Moluccas, the Spice Islands. Cloves grew there and
-    almost nowhere else, and nutmeg on the nearby Banda Islands. By the time these dried flower buds and seeds reached the
-    markets of Europe, after passing through the hands of Malay, Indian, Arab and Venetian merchants, they sold for many times
-    their original price. In 1494 Spain and Portugal divided the newly explored world between them with the Treaty of Tordesillas,
-    along a line drawn through the Atlantic. Portugal took the route east around Africa, and in 1498 Vasco da Gama reached
-    India. In 1511 the Portuguese captured Malacca, the great trading port on the Malay peninsula, and soon afterwards their
-    ships reached the Moluccas. But nobody knew where the line of Tordesillas ran on the other side of the globe. If the Spice
-    Islands lay in the Spanish half, Spain could claim them. It only had to find a way to get there by sailing west.
+  narration: In the early sixteenth century, some of the most valuable goods on Earth grew on a handful of small volcanic islands in what is now eastern Indonesia. Europeans called them the Moluccas, the Spice Islands. Cloves grew there and almost nowhere else, and nutmeg on the nearby Banda Islands. By the time these dried flower buds and seeds reached the markets of Europe, after passing through the hands of Malay, Indian, Arab and Venetian merchants, they sold for many times their original price. In 1494 Spain and Portugal divided the newly explored world between them with the Treaty of Tordesillas, along a line drawn through the Atlantic. Portugal took the route east around Africa, and in 1498 Vasco da Gama reached India. In 1511 the Portuguese captured Malacca, the great trading port on the Malay peninsula, and soon afterwards their ships reached the Moluccas. But nobody knew where the line of Tordesillas ran on the other side of the globe. If the Spice Islands lay in the Spanish half, Spain could claim them. It only had to find a way to get there by sailing west.
   images:
-  - {file: 'curid:20596031'}
-  - {file: 'curid:129474250'}
-  - {file: 'curid:64236764'}
-  - {file: 'curid:45298020'}
-  - {file: 'curid:15279834'}
-  - {file: 'curid:22701139'}
-  - {file: 'curid:1030887'}
-  - {file: 'curid:85452347'}
-  - {file: 'curid:2232978'}
-  - {file: 'curid:3688101'}
-  - {file: 'curid:36612568'}
-  - {file: 'curid:85452037'}
-  - {file: 'curid:85451941'}
-  - {file: 'curid:151109034'}
-  - {file: 'curid:85095912'}
-  - {file: 'curid:159553326'}
+  - file: curid:20596031
+  - file: curid:129474250
+  - file: curid:64236764
+  - file: curid:45298020
+  - file: curid:15279834
+  - file: curid:22701139
+  - file: curid:1030887
+  - file: curid:85452347
+  - file: curid:2232978
+  - file: curid:3688101
+  - file: curid:36612568
+  - file: curid:85452037
+  - file: curid:85451941
+  - file: curid:151109034
+  - file: curid:85095912
+  - file: curid:159553326
   maps:
   - match: In 1494 Spain and Portugal divided
     sentences: 3
     style: spread
     title: The race for the spices
-    region: [-20, -20, 140, 55]
+    region:
+    - -20
+    - -20
+    - 140
+    - 55
     points:
-    - [-9.14, 38.72, Lisbon]
-    - [-5.98, 37.39, Seville]
-    - [102.25, 2.19, 'Malacca, 1511']
-    - [127.38, 0.79, The Moluccas]
-    - [129.9, -4.53, Banda]
+    - - -9.14
+      - 38.72
+      - Lisbon
+    - - -5.98
+      - 37.39
+      - Seville
+    - - 102.25
+      - 2.19
+      - Malacca, 1511
+    - - 127.38
+      - 0.79
+      - The Moluccas
+    - - 129.9
+      - -4.53
+      - Banda
 - id: outcast
   chapter: II. The Portuguese Outcast
   date: 1480–1517
-  narration: Fernão de Magalhães, known in English as Ferdinand Magellan, was born around 1480 in northern Portugal, into
-    a family of minor nobility, and grew up as a page at the royal court. In 1505, aged about twenty five, he sailed for India
-    with the fleet of the first Portuguese viceroy, and he spent eight years in Asia. He was wounded in battle, and he took
-    part in the Portuguese campaigns at Malacca. A friend, and possibly a cousin, Francisco Serrão, went on to the Moluccas
-    and settled on the island of Ternate. Serrão's letters described the riches of the Spice Islands, and Magellan kept them.
-    Back in Europe, Magellan fought in Morocco, where a leg wound left him with a permanent limp. He was accused of trading
-    illegally with the enemy. The charges were proven false, but he never regained the favour of King Manuel the First, who
-    refused him even a small increase in his pay. Around 1516, the king granted Magellan's request to be allowed to serve
-    another master. In 1517, Magellan moved to Spain.
+  narration: Fernão de Magalhães, known in English as Ferdinand Magellan, was born around 1480 in northern Portugal, into a family of minor nobility, and grew up as a page at the royal court. In 1505, aged about twenty five, he sailed for India with the fleet of the first Portuguese viceroy, and he spent eight years in Asia. He was wounded in battle, and he took part in the Portuguese campaigns at Malacca. A friend, and possibly a cousin, Francisco Serrão, went on to the Moluccas and settled on the island of Ternate. Serrão's letters described the riches of the Spice Islands, and Magellan kept them. Back in Europe, Magellan fought in Morocco, where a leg wound left him with a permanent limp. He was accused of trading illegally with the enemy. The charges were proven false, but he never regained the favour of King Manuel the First, who refused him even a small increase in his pay. Around 1516, the king granted Magellan's request to be allowed to serve another master. In 1517, Magellan moved to Spain.
   images:
-  - {file: 'curid:92245823'}
-  - {file: 'curid:15387316'}
-  - {file: 'curid:142407862'}
-  - {file: 'curid:83375601'}
-  - {file: 'curid:77018958'}
-  - {file: 'curid:147781137'}
-  - {file: 'curid:2626619'}
-  - {file: 'curid:46916384'}
-  - {file: 'curid:68155413'}
-  - {file: 'curid:165612477'}
-  - {file: 'curid:165754843'}
-  - {file: 'curid:27982427'}
-  - {file: 'curid:147781166'}
+  - file: curid:92245823
+  - file: curid:15387316
+  - file: curid:142407862
+  - file: curid:83375601
+  - file: curid:147781137
+  - file: curid:2626619
+  - file: curid:46916384
+  - file: curid:165612477
+  - file: curid:165754843
+  - file: curid:27982427
+  - file: curid:147781166
 - id: contract
   chapter: III. A Contract with a Young King
   date: 1517–1519
-  narration: 'In Seville, Magellan found allies at the Casa de Contratación, the royal house that controlled Spain''s trade
-    with the Americas. He married Beatriz Barbosa, the daughter of a Portuguese official in the city, and they had a son.
-    Together with the Portuguese cosmographer Rui Faleiro, he put his plan before the new king of Spain, Charles the First,
-    who was then just eighteen years old, and who would soon become the Holy Roman Emperor Charles the Fifth. The plan was
-    simple to state: sail west, find a passage through or around the American continent, and reach the Spice Islands without
-    ever entering Portuguese waters. On the twenty second of March 1518, the king agreed. Magellan and Faleiro were named
-    captains general, with the promise of a share of the profits and the government of any lands they found. The Crown paid
-    for most of the expedition, and the merchant Cristóbal de Haro put up much of the rest, with money linked to the great
-    German banking houses of the Fuggers and the Welsers. Portugal did everything it could to stop the voyage. And many Spanish
-    officials did not trust a Portuguese commander either.'
+  narration: 'In Seville, Magellan found allies at the Casa de Contratación, the royal house that controlled Spain''s trade with the Americas. He married Beatriz Barbosa, the daughter of a Portuguese official in the city, and they had a son. Together with the Portuguese cosmographer Rui Faleiro, he put his plan before the new king of Spain, Charles the First, who was then just eighteen years old, and who would soon become the Holy Roman Emperor Charles the Fifth. The plan was simple to state: sail west, find a passage through or around the American continent, and reach the Spice Islands without ever entering Portuguese waters. On the twenty second of March 1518, the king agreed. Magellan and Faleiro were named captains general, with the promise of a share of the profits and the government of any lands they found. The Crown paid for most of the expedition, and the merchant Cristóbal de Haro put up much of the rest, with money linked to the great German banking houses of the Fuggers and the Welsers. Portugal did everything it could to stop the voyage. And many Spanish officials did not trust a Portuguese commander either.'
   images:
-  - {file: 'curid:93145476'}
-  - {file: 'curid:3592932'}
-  - {file: 'curid:86450157'}
-  - {file: 'curid:25643032'}
-  - {file: 'curid:34657489'}
-  - {file: 'curid:118072748'}
-  - {file: 'curid:151755937'}
-  - {file: 'curid:103778850'}
-  - {file: 'curid:93176298'}
-  - {file: 'curid:93176299'}
-  - {file: 'curid:26315413'}
-  - {file: 'curid:27989771'}
-  - {file: 'curid:142179820'}
-  - {file: 'curid:85997126'}
-  - {file: 'curid:121698745'}
-  - {file: 'curid:38737672'}
-  - {file: 'curid:198958604'}
-  - {file: 'curid:20936522'}
-  - {file: 'curid:90122394'}
+  - file: curid:93145476
+  - file: curid:3592932
+  - file: curid:86450157
+  - file: curid:34657489
+  - file: curid:118072748
+  - file: curid:151755937
+  - file: curid:103778850
+  - file: curid:93176298
+  - file: curid:93176299
+  - file: curid:26315413
+  - file: curid:27989771
+  - file: curid:85997126
+  - file: curid:121698745
+  - file: curid:38737672
+  - file: curid:198958604
+  - file: curid:20936522
+  - file: curid:90122394
 - id: armada
   chapter: IV. The Armada of the Moluccas
   date: '1519'
-  narration: 'The fleet was called the Armada de Molucca. It had five ships: the flagship Trinidad, the San Antonio, the Concepción,
-    the Victoria and the small Santiago, all of them black with tar. No contemporary picture of any of them survives; every
-    image of these ships was made later. They carried supplies for two years. Wine and hard biscuit made up four fifths of
-    the food, along with salted meat, cheese, figs, and quince paste for the officers, which, without anyone knowing it, may
-    have protected them from scurvy. Rui Faleiro did not sail; he was removed before departure, and a Spanish nobleman, Juan
-    de Cartagena, became the fleet''s inspector general. On board were about two hundred and seventy men: Spaniards, Portuguese,
-    Italians, Greeks, Flemings, Germans, two Irishmen and one Englishman. There was also Magellan''s servant Enrique, a man
-    from the Malay world who had been enslaved at Malacca years before, and who would serve as interpreter. A Basque ship''s
-    master named Juan Sebastián Elcano had signed on, hoping for a royal pardon. And a young gentleman from Vicenza in Italy,
-    Antonio Pigafetta, came along simply because he wanted to see the world. He kept a journal. Almost everything we know
-    about what happened next comes from him.'
+  narration: 'The fleet was called the Armada de Molucca. It had five ships: the flagship Trinidad, the San Antonio, the Concepción, the Victoria and the small Santiago, all of them black with tar. No contemporary picture of any of them survives; every image of these ships was made later. They carried supplies for two years. Wine and hard biscuit made up four fifths of the food, along with salted meat, cheese, figs, and quince paste for the officers, which, without anyone knowing it, may have protected them from scurvy. Rui Faleiro did not sail; he was removed before departure, and a Spanish nobleman, Juan de Cartagena, became the fleet''s inspector general. On board were about two hundred and seventy men: Spaniards, Portuguese, Italians, Greeks, Flemings, Germans, two Irishmen and one Englishman. There was also Magellan''s servant Enrique, a man from the Malay world who had been enslaved at Malacca years before, and who would serve as interpreter. A Basque ship''s master named Juan Sebastián Elcano had signed on, hoping for a royal pardon. And a young gentleman from Vicenza in Italy, Antonio Pigafetta, came along simply because he wanted to see the world. He kept a journal. Almost everything we know about what happened next comes from him.'
   images:
-  - {file: 'curid:196568012'}
-  - {file: 'curid:3672027'}
-  - {file: 'curid:93176309'}
-  - {file: 'curid:93176312'}
-  - {file: 'curid:93176316'}
-  - {file: 'curid:28605543'}
-  - {file: 'curid:181580987'}
-  - {file: 'curid:202344817'}
-  - {file: 'curid:36798777'}
-  - {file: 'curid:12436189'}
-  - {file: 'curid:10237572'}
-  - {file: 'curid:131807159'}
-  - {file: 'curid:165066475'}
-  - {file: 'curid:158742724'}
+  - file: curid:196568012
+  - file: curid:3672027
+  - file: curid:93176309
+  - file: curid:93176312
+  - file: curid:93176316
+  - file: curid:28605543
+  - file: curid:181580987
+  - file: curid:202344817
+  - file: curid:36798777
+  - file: curid:10237572
+  - file: curid:131807159
+  - file: curid:165066475
+  - file: curid:158742724
 - id: atlantic
   chapter: V. South
   date: 1519–1520
-  narration: 'On the twentieth of September 1519, the fleet left Sanlúcar de Barrameda, at the mouth of the Guadalquivir.
-    At the Canary Islands, Magellan received a secret warning: some of the Spanish captains were planning a mutiny, and Juan
-    de Cartagena, captain of the San Antonio, was their leader. Portugal had also sent ships to arrest him. Magellan chose
-    an unusual course and followed the coast of Africa. Cartagena challenged him openly, and at a meeting on board the flagship
-    he declared that he would no longer obey. Magellan had him seized and put in the stocks. In the storms near the equator,
-    the sailors saw Saint Elmo''s fire glowing at the top of the mast, and took it as a sign of protection. In December the
-    fleet reached the bay of what is now Rio de Janeiro. Pigafetta wrote that it had not rained there for two months, and
-    when the rain began on the day they arrived, the local people said the strangers had brought it from heaven. The crew
-    traded knives, mirrors and bells for food. In January 1520 a wide opening in the coast raised Magellan''s hopes, but as
-    the ships went in, the water turned fresh. It was the estuary of the Río de la Plata, not a strait.'
+  narration: 'On the twentieth of September 1519, the fleet left Sanlúcar de Barrameda, at the mouth of the Guadalquivir. At the Canary Islands, Magellan received a secret warning: some of the Spanish captains were planning a mutiny, and Juan de Cartagena, captain of the San Antonio, was their leader. Portugal had also sent ships to arrest him. Magellan chose an unusual course and followed the coast of Africa. Cartagena challenged him openly, and at a meeting on board the flagship he declared that he would no longer obey. Magellan had him seized and put in the stocks. In the storms near the equator, the sailors saw Saint Elmo''s fire glowing at the top of the mast, and took it as a sign of protection. In December the fleet reached the bay of what is now Rio de Janeiro. Pigafetta wrote that it had not rained there for two months, and when the rain began on the day they arrived, the local people said the strangers had brought it from heaven. The crew traded knives, mirrors and bells for food. In January 1520 a wide opening in the coast raised Magellan''s hopes, but as the ships went in, the water turned fresh. It was the estuary of the Río de la Plata, not a strait.'
   images:
-  - {file: 'curid:174974045'}
-  - {file: 'curid:93176303'}
-  - {file: 'curid:135602940'}
-  - {file: 'curid:18150959'}
-  - {file: 'curid:15798241'}
-  - {file: 'curid:68106446'}
-  - {file: 'curid:93176302'}
-  - {file: 'curid:67641980'}
-  - {file: 'curid:120546344'}
-  - {file: 'curid:67189750'}
-  - {file: 'curid:1713560'}
-  - {file: 'curid:64896520'}
-  - {file: 'curid:136746025'}
-  - {file: 'curid:128575845'}
+  - file: curid:174974045
+  - file: curid:93176303
+  - file: curid:135602940
+  - file: curid:18150959
+  - file: curid:68106446
+  - file: curid:93176302
+  - file: curid:67641980
+  - file: curid:120546344
+  - file: curid:67189750
+  - file: curid:1713560
+  - file: curid:64896520
+  - file: curid:136746025
   maps:
   - match: On the twentieth of September 1519
     sentences: 4
     style: route
     title: South along the coasts, 1519–1520
     points:
-    - [-6.35, 36.78, 'Sanlúcar, Sept 1519']
-    - [-16.25, 28.47, Tenerife]
-    - [-43.2, -22.9, 'Rio de Janeiro, Dec 1519']
-    - [-56.2, -34.9, 'Río de la Plata, Jan 1520']
-    - [-67.72, -49.31, 'Port Saint Julian, Mar 1520']
+    - - -6.35
+      - 36.78
+      - Sanlúcar, Sept 1519
+    - - -16.25
+      - 28.47
+      - Tenerife
+    - - -43.2
+      - -22.9
+      - Rio de Janeiro, Dec 1519
+    - - -56.2
+      - -34.9
+      - Río de la Plata, Jan 1520
+    - - -67.72
+      - -49.31
+      - Port Saint Julian, Mar 1520
 - id: julian
   chapter: VI. Easter at Port Saint Julian
   date: '1520'
-  narration: The fleet crept south along the coast of Patagonia, sailing only by day as winter closed in. On the thirty first
-    of March 1520 they anchored in a sheltered bay they called Port Saint Julian. The next night, Easter Sunday, the captains
-    of the Concepción and the Victoria, Gaspar de Quesada and Luis de Mendoza, joined Cartagena in a second mutiny. They seized
-    the San Antonio. Three of the five ships were now in rebel hands. Magellan answered with a trick. He sent his constable,
-    Gonzalo de Espinosa, to the Victoria with a letter for Mendoza, and while Mendoza read it, Espinosa killed him. Armed
-    men followed, and the Victoria was retaken. The mutiny collapsed. Quesada was executed, and Cartagena and a priest were
-    marooned on the coast when the fleet sailed on. More than forty other men, Elcano among them, were spared and put to hard
-    labour in chains. While the fleet waited for spring, the small Santiago was wrecked on a scouting voyage, although its
-    crew survived. Here the Europeans met the people of the region, who were much taller than themselves. The sailors took
-    them for giants, and Magellan called them Patagones. The name Patagonia comes from that word.
+  narration: The fleet crept south along the coast of Patagonia, sailing only by day as winter closed in. On the thirty first of March 1520 they anchored in a sheltered bay they called Port Saint Julian. The next night, Easter Sunday, the captains of the Concepción and the Victoria, Gaspar de Quesada and Luis de Mendoza, joined Cartagena in a second mutiny. They seized the San Antonio. Three of the five ships were now in rebel hands. Magellan answered with a trick. He sent his constable, Gonzalo de Espinosa, to the Victoria with a letter for Mendoza, and while Mendoza read it, Espinosa killed him. Armed men followed, and the Victoria was retaken. The mutiny collapsed. Quesada was executed, and Cartagena and a priest were marooned on the coast when the fleet sailed on. More than forty other men, Elcano among them, were spared and put to hard labour in chains. While the fleet waited for spring, the small Santiago was wrecked on a scouting voyage, although its crew survived. Here the Europeans met the people of the region, who were much taller than themselves. The sailors took them for giants, and Magellan called them Patagones. The name Patagonia comes from that word.
   images:
-  - {file: 'curid:93176304'}
-  - {file: 'curid:93176307'}
-  - {file: 'curid:93177174'}
-  - {file: 'curid:135767644'}
-  - {file: 'curid:14004780'}
-  - {file: 'curid:110370212'}
-  - {file: 'curid:1806'}
-  - {file: 'curid:88088550'}
-  - {file: 'curid:110755651'}
-  - {file: 'curid:112461202'}
-  - {file: 'curid:61661454'}
-  - {file: 'curid:117944927'}
-  - {file: 'curid:43947394'}
-  - {file: 'curid:106839194'}
-  - {file: 'curid:147115593'}
-  - {file: 'curid:67394920'}
-  - {file: 'curid:116531770'}
+  - file: curid:93176304
+  - file: curid:93176307
+  - file: curid:93177174
+  - file: curid:135767644
+  - file: curid:110370212
+  - file: curid:1806
+  - file: curid:88088550
+  - file: curid:112461202
+  - file: curid:61661454
+  - file: curid:43947394
+  - file: curid:106839194
+  - file: curid:147115593
+  - file: curid:67394920
 - id: strait
   chapter: VII. The Strait
   date: October–November 1520
-  narration: 'On the twenty first of October 1520 the fleet rounded a headland at fifty two degrees south, which they named
-    the Cape of the Virgins. Beyond it, a storm drove two of the ships deep into a bay and through a narrow gap. When they
-    came back, they reported that the passage went on and on, and that the water stayed salt and deep. This was what Magellan
-    had been searching for. The fleet went in on the first of November, All Saints'' Day, and he named it the Channel of All
-    Saints. Today it carries his name: the Strait of Magellan, more than five hundred kilometres of twisting channels, cold
-    winds and mountains. At a fork in the channel, the San Antonio disappeared. Its pilot, Estêvão Gomes, had stabbed and
-    chained the captain, who was Magellan''s cousin, and turned back for Spain. When a boat sent ahead returned with the news
-    that the open ocean had been found, Pigafetta wrote that Magellan wept for joy. On the twenty eighth of November, three
-    ships sailed out into a calm sea. Magellan called it the Mar Pacífico, the peaceful sea.'
+  narration: 'On the twenty first of October 1520 the fleet rounded a headland at fifty two degrees south, which they named the Cape of the Virgins. Beyond it, a storm drove two of the ships deep into a bay and through a narrow gap. When they came back, they reported that the passage went on and on, and that the water stayed salt and deep. This was what Magellan had been searching for. The fleet went in on the first of November, All Saints'' Day, and he named it the Channel of All Saints. Today it carries his name: the Strait of Magellan, more than five hundred kilometres of twisting channels, cold winds and mountains. At a fork in the channel, the San Antonio disappeared. Its pilot, Estêvão Gomes, had stabbed and chained the captain, who was Magellan''s cousin, and turned back for Spain. When a boat sent ahead returned with the news that the open ocean had been found, Pigafetta wrote that Magellan wept for joy. On the twenty eighth of November, three ships sailed out into a calm sea. Magellan called it the Mar Pacífico, the peaceful sea.'
   images:
-  - {file: 'curid:57756755'}
-  - {file: 'curid:112470264'}
-  - {file: 'curid:31553541'}
-  - {file: 'curid:135767652'}
-  - {file: 'curid:67394852'}
-  - {file: 'curid:88089609'}
-  - {file: 'curid:42535187'}
-  - {file: 'curid:11360783'}
-  - {file: 'curid:149215834'}
-  - {file: 'curid:10328106'}
-  - {file: 'curid:44949681'}
-  - {file: 'curid:51705533'}
-  - {file: 'curid:73646348'}
-  - {file: 'curid:35059'}
-  - {file: 'curid:169181421'}
-  - {file: 'curid:34866144'}
-  - {file: 'curid:34698680'}
-  - {file: 'curid:88089610'}
-  - {file: 'curid:88528672'}
-  - {file: 'curid:120608392'}
-  - {file: 'curid:9097407'}
-  - {file: 'curid:60640885'}
-  - {file: 'curid:21266744'}
-  - {file: 'curid:177759106'}
+  - file: curid:57756755
+  - file: curid:112470264
+  - file: curid:31553541
+  - file: curid:135767652
+  - file: curid:67394852
+  - file: curid:88089609
+  - file: curid:42535187
+  - file: curid:11360783
+  - file: curid:149215834
+  - file: curid:10328106
+  - file: curid:44949681
+  - file: curid:51705533
+  - file: curid:73646348
+  - file: curid:35059
+  - file: curid:169181421
+  - file: curid:34866144
+  - file: curid:34698680
+  - file: curid:88089610
+  - file: curid:88528672
+  - file: curid:120608392
+  - file: curid:9097407
+  - file: curid:60640885
+  - file: curid:21266744
+  - file: curid:177759106
   maps:
   - match: Today it carries his name
     sentences: 2
     style: spread
     title: The Strait of Magellan
-    region: [-76.5, -55.5, -66, -50.5]
+    region:
+    - -76.5
+    - -55.5
+    - -66
+    - -50.5
     points:
-    - [-68.35, -52.33, Cape of the Virgins]
-    - [-70.9, -53.16, Punta Arenas (today)]
-    - [-74.7, -52.73, To the Pacific]
+    - - -68.35
+      - -52.33
+      - Cape of the Virgins
+    - - -70.9
+      - -53.16
+      - Punta Arenas (today)
+    - - -74.7
+      - -52.73
+      - To the Pacific
 - id: pacific
   chapter: VIII. Ninety Eight Days
   date: 1520–1521
-  narration: Magellan, like every geographer of his time, had no idea how big the Pacific was. He expected to cross it in
-    a few days. It took three months and twenty days. By sheer bad luck, the fleet's course ran between the great island groups,
-    and they sighted only two small uninhabited islands, where they could not land. They called them the Unfortunate Islands.
-    The food ran out. Pigafetta wrote that they ate old biscuit reduced to powder and full of worms, which stank of the rats
-    that had eaten the good part of it, and they drank yellow, stinking water. They ate the ox hides that protected the rigging,
-    after soaking them in the sea for days, and sawdust, and rats, which the men sold to one another for half a ducat each.
-    Many men's gums swelled until they could not eat. It was scurvy, and nobody then knew its cause. According to Pigafetta,
-    nineteen men died on the crossing, and many more fell ill.
+  narration: Magellan, like every geographer of his time, had no idea how big the Pacific was. He expected to cross it in a few days. It took three months and twenty days. By sheer bad luck, the fleet's course ran between the great island groups, and they sighted only two small uninhabited islands, where they could not land. They called them the Unfortunate Islands. The food ran out. Pigafetta wrote that they ate old biscuit reduced to powder and full of worms, which stank of the rats that had eaten the good part of it, and they drank yellow, stinking water. They ate the ox hides that protected the rigging, after soaking them in the sea for days, and sawdust, and rats, which the men sold to one another for half a ducat each. Many men's gums swelled until they could not eat. It was scurvy, and nobody then knew its cause. According to Pigafetta, nineteen men died on the crossing, and many more fell ill.
   images:
-  - {file: 'curid:11327603'}
-  - {file: 'curid:27989605'}
-  - {file: 'curid:21907355'}
-  - {file: 'curid:104936628'}
-  - {file: 'curid:135767645'}
-  - {file: 'curid:31432889'}
-  - {file: 'curid:7886974'}
-  - {file: 'curid:204845869'}
-  - {file: 'curid:204845957'}
-  - {file: 'curid:204837630'}
-  - {file: 'curid:2061644'}
+  - file: curid:11327603
+  - file: curid:27989605
+  - file: curid:21907355
+  - file: curid:135767645
+  - file: curid:31432889
+  - file: curid:7886974
+  - file: curid:204845869
+  - file: curid:204845957
+  - file: curid:204837630
   maps:
   - match: By sheer bad luck
     sentences: 2
     style: route
     title: Across the Pacific, 1520–1521
-    region: [-180, -58, -60, 22]
+    region:
+    - -180
+    - -58
+    - -60
+    - 22
     points:
-    - [-74.7, -52.73, 'Out of the strait, 28 Nov']
-    - [-138.8, -14.8, 'San Pablo, 24 Jan']
-    - [-151.8, -11.4, 'Tiburones, 4 Feb']
-    - [-179.5, 10, To Guam]
+    - - -74.7
+      - -52.73
+      - Out of the strait, 28 Nov
+    - - -138.8
+      - -14.8
+      - San Pablo, 24 Jan
+    - - -151.8
+      - -11.4
+      - Tiburones, 4 Feb
+    - - -179.5
+      - 10
+      - To Guam
 - id: guam
   chapter: IX. The Island of Thieves
   date: March 1521
-  narration: On the sixth of March 1521 they reached the island of Guam. The Chamorro people came out to meet them in outrigger
-    canoes, the proas, whose speed astonished the Europeans. Dozens came aboard and began taking things, especially anything
-    made of iron, and finally the small boat of the flagship. The Chamorros may have understood the meeting as an exchange,
-    since they had already given the fleet some supplies; the crew saw it as theft. Magellan named the place the Island of
-    Thieves. The next day he sent armed men ashore. They burned forty or fifty houses, killed seven men and took back the
-    boat. Pigafetta's own hand-drawn map of these islands survives in his manuscript.
+  narration: On the sixth of March 1521 they reached the island of Guam. The Chamorro people came out to meet them in outrigger canoes, the proas, whose speed astonished the Europeans. Dozens came aboard and began taking things, especially anything made of iron, and finally the small boat of the flagship. The Chamorros may have understood the meeting as an exchange, since they had already given the fleet some supplies; the crew saw it as theft. Magellan named the place the Island of Thieves. The next day he sent armed men ashore. They burned forty or fifty houses, killed seven men and took back the boat. Pigafetta's own hand-drawn map of these islands survives in his manuscript.
   images:
-  - {file: 'curid:86793175'}
-  - {file: 'curid:82198314'}
-  - {file: 'curid:135767642'}
-  - {file: 'curid:127423766'}
-  - {file: 'curid:133908219'}
-  - {file: 'curid:17700899'}
-  - {file: 'curid:17700916'}
-  - {file: 'curid:17700909'}
+  - file: curid:82198314
+  - file: curid:133908219
+  - file: curid:17700899
+  - file: curid:17700916
+  - file: curid:17700909
+  - file: curid:7916588
+  - file: curid:147155594
+  - file: curid:17701087
 - id: cebu
   chapter: X. Limasawa and Cebu
   date: March–April 1521
-  narration: On the sixteenth of March the fleet sighted the mountains of Samar and anchored at the uninhabited island of
-    Homonhon, where people from a neighbouring island brought fish, coconuts and palm wine. It was the first recorded European
-    arrival in the islands now called the Philippines. At Limasawa, a few days later, something remarkable happened. When
-    local people paddled out, Enrique spoke to them in Malay, and they understood him. The man taken from Malacca years before
-    had come back by the western route, to the edge of his own world. Magellan made a blood compact with the local ruler,
-    Rajah Kolambu, and on Easter Sunday a Mass was said on the island. Then, instead of sailing on to the Spice Islands as
-    his officers urged, Magellan went to Cebu, a busy port that traded with Chinese and Arab merchants. Its ruler, Rajah Humabon,
-    normally made visiting ships pay a tribute; Magellan persuaded him to waive it. On the fourteenth of April, Humabon, his
-    wife and many of their people were baptised. Magellan gave the queen a small image of the Christ Child. It is still in
-    Cebu today, known as the Santo Niño. Nearby, a cross that marks the one Magellan's men raised stands in a stone pavilion.
+  narration: On the sixteenth of March the fleet sighted the mountains of Samar and anchored at the uninhabited island of Homonhon, where people from a neighbouring island brought fish, coconuts and palm wine. It was the first recorded European arrival in the islands now called the Philippines. At Limasawa, a few days later, something remarkable happened. When local people paddled out, Enrique spoke to them in Malay, and they understood him. The man taken from Malacca years before had come back by the western route, to the edge of his own world. Magellan made a blood compact with the local ruler, Rajah Kolambu, and on Easter Sunday a Mass was said on the island. Then, instead of sailing on to the Spice Islands as his officers urged, Magellan went to Cebu, a busy port that traded with Chinese and Arab merchants. Its ruler, Rajah Humabon, normally made visiting ships pay a tribute; Magellan persuaded him to waive it. On the fourteenth of April, Humabon, his wife and many of their people were baptised. Magellan gave the queen a small image of the Christ Child. It is still in Cebu today, known as the Santo Niño. Nearby, a cross that marks the one Magellan's men raised stands in a stone pavilion.
   images:
-  - {file: 'curid:135767641'}
-  - {file: 'curid:18269488'}
-  - {file: 'curid:95818520'}
-  - {file: 'curid:68766093'}
-  - {file: 'curid:95802020'}
-  - {file: 'curid:203597759'}
-  - {file: 'curid:17789955'}
-  - {file: 'curid:112568822'}
-  - {file: 'curid:173639118'}
-  - {file: 'curid:91776121'}
-  - {file: 'curid:68306430'}
-  - {file: 'curid:22897161'}
-  - {file: 'curid:18269490'}
-  - {file: 'curid:18269573'}
-  - {file: 'curid:129102807'}
-  - {file: 'curid:52292369'}
-  - {file: 'curid:2857376'}
+  - file: curid:135767641
+  - file: curid:95818520
+  - file: curid:68766093
+  - file: curid:95802020
+  - file: curid:203597759
+  - file: curid:17789955
+  - file: curid:112568822
+  - file: curid:173639118
+  - file: curid:91776121
+  - file: curid:68306430
+  - file: curid:22897161
+  - file: curid:129102807
+  - file: curid:52292369
   maps:
   - match: On the sixteenth of March the fleet
     sentences: 3
     style: route
     title: Into the islands, March–April 1521
-    region: [121.5, 8.6, 127.2, 12.4]
+    region:
+    - 121.5
+    - 8.6
+    - 127.2
+    - 12.4
     points:
-    - [125.72, 10.73, 'Homonhon, 17 Mar']
-    - [125.07, 9.93, 'Limasawa, 28 Mar']
-    - [123.9, 10.3, 'Cebu, 7 Apr']
-    - [124.02, 10.31, Mactan]
+    - - 125.72
+      - 10.73
+      - Homonhon, 17 Mar
+    - - 125.07
+      - 9.93
+      - Limasawa, 28 Mar
+    - - 123.9
+      - 10.3
+      - Cebu, 7 Apr
+    - - 124.02
+      - 10.31
+      - Mactan
 - id: mactan
   chapter: XI. Lapulapu
   date: 27 April 1521
-  narration: Magellan now demanded that all the chiefs around Cebu accept Humabon as their overlord, submit to the king of
-    Spain and pay tribute. On the small island of Mactan, across a narrow channel from Cebu, one of the two chiefs, Zula,
-    sent gifts. The other refused. His name was Lapulapu. The historian William Henry Scott argued that Magellan misunderstood
-    how these islands worked. There was no single king, and a chief of Mactan, who could stop ships on their way into Cebu
-    harbour, owed Humabon nothing. Lapulapu reportedly said that he would not come and do reverence to someone he had been
-    commanding for so long. Magellan's men burned houses on Mactan. Then he decided to go himself, and he told Humabon's warriors
-    to stay in their boats and watch. Before dawn on the twenty seventh of April, forty nine men waded ashore. The reef kept
-    the boats so far out that their guns could not reach the beach. Lapulapu's warriors attacked from the front and both sides
-    with arrows, spears and stones, aiming at the men's unprotected legs. Magellan was hit in the leg by an arrow and ordered
-    a retreat. He was recognised as the captain, and the attack closed in on him. Pigafetta, wounded himself, saw him fall.
-    Lapulapu's people would not give up his body, not even for a ransom. No remains of Magellan have ever been found.
+  narration: Magellan now demanded that all the chiefs around Cebu accept Humabon as their overlord, submit to the king of Spain and pay tribute. On the small island of Mactan, across a narrow channel from Cebu, one of the two chiefs, Zula, sent gifts. The other refused. His name was Lapulapu. The historian William Henry Scott argued that Magellan misunderstood how these islands worked. There was no single king, and a chief of Mactan, who could stop ships on their way into Cebu harbour, owed Humabon nothing. Lapulapu reportedly said that he would not come and do reverence to someone he had been commanding for so long. Magellan's men burned houses on Mactan. Then he decided to go himself, and he told Humabon's warriors to stay in their boats and watch. Before dawn on the twenty seventh of April, forty nine men waded ashore. The reef kept the boats so far out that their guns could not reach the beach. Lapulapu's warriors attacked from the front and both sides with arrows, spears and stones, aiming at the men's unprotected legs. Magellan was hit in the leg by an arrow and ordered a retreat. He was recognised as the captain, and the attack closed in on him. Pigafetta, wounded himself, saw him fall. Lapulapu's people would not give up his body, not even for a ransom. No remains of Magellan have ever been found.
   images:
-  - {file: 'curid:7896360'}
-  - {file: 'curid:65049979'}
-  - {file: 'curid:5022961'}
-  - {file: 'curid:92365521'}
-  - {file: 'curid:18269487'}
-  - {file: 'curid:11360813'}
-  - {file: 'curid:3318711'}
-  - {file: 'curid:68306370'}
-  - {file: 'curid:175258024'}
-  - {file: 'curid:104464260'}
-  - {file: 'curid:118522363'}
-  - {file: 'curid:84549901'}
-  - {file: 'curid:7896321'}
+  - file: curid:7896360
+  - file: curid:65049979
+  - file: curid:5022961
+  - file: curid:92365521
+  - file: curid:11360813
+  - file: curid:3318711
+  - file: curid:68306370
+  - file: curid:175258024
+  - file: curid:104464260
+  - file: curid:118522363
+  - file: curid:84549901
+  - file: curid:7896321
 - id: feast
   chapter: XII. The Feast
   date: May 1521
-  narration: The survivors elected two new commanders, Magellan's brother-in-law Duarte Barbosa and Juan Serrano. Magellan's
-    will had promised Enrique his freedom on his master's death. The new commanders refused, and told him he would go on serving
-    as their slave. On the first of May, Rajah Humabon invited the officers to a feast. About thirty went ashore. Near the
-    end of the meal, armed men burst in and attacked them. Twenty seven were killed, among them Barbosa and the fleet's astronomer.
-    Serrano was dragged to the shore, begging the men on the ships to ransom him. The ships sailed away. Exactly why Humabon
-    turned on his guests is not known. The survivors blamed Enrique, saying he had told Humabon that the Spaniards were plotting
-    against him. Enrique stayed in Cebu, and he is never mentioned again in any document. Of the two hundred and seventy men
-    who had left Spain, only about a hundred and fifteen remained, too few for three ships. On the second of May they burned
-    the Concepción.
+  narration: The survivors elected two new commanders, Magellan's brother-in-law Duarte Barbosa and Juan Serrano. Magellan's will had promised Enrique his freedom on his master's death. The new commanders refused, and told him he would go on serving as their slave. On the first of May, Rajah Humabon invited the officers to a feast. About thirty went ashore. Near the end of the meal, armed men burst in and attacked them. Twenty seven were killed, among them Barbosa and the fleet's astronomer. Serrano was dragged to the shore, begging the men on the ships to ransom him. The ships sailed away. Exactly why Humabon turned on his guests is not known. The survivors blamed Enrique, saying he had told Humabon that the Spaniards were plotting against him. Enrique stayed in Cebu, and he is never mentioned again in any document. Of the two hundred and seventy men who had left Spain, only about a hundred and fifteen remained, too few for three ships. On the second of May they burned the Concepción.
   images:
-  - {file: 'curid:104463221'}
-  - {file: 'curid:155942393'}
-  - {file: 'curid:142519804'}
-  - {file: 'curid:18269574'}
-  - {file: 'curid:18269572'}
-  - {file: 'curid:68306431'}
-  - {file: 'curid:157986672'}
-  - {file: 'curid:143876758'}
-  - {file: 'curid:143876757'}
-  - {file: 'curid:143876759'}
-  - {file: 'curid:143880749'}
-  - {file: 'curid:6062875'}
+  - file: curid:104463221
+  - file: curid:142519804
+  - file: curid:68306431
+  - file: curid:157986672
+  - file: curid:143876758
+  - file: curid:143876757
+  - file: curid:143876759
+  - file: curid:143880749
+  - file: curid:6062875
 - id: spice-islands
   chapter: XIII. The Spice Islands
   date: '1521'
-  narration: For six months the two remaining ships, the Trinidad and the Victoria, wandered through the islands of Southeast
-    Asia. At Brunei, Pigafetta saw the court of the sultan and the elephants that carried its envoys. Along the way the crew
-    turned to piracy and robbed a junk bound for China. In September the commanders were replaced, and Juan Sebastián Elcano,
-    the pardoned mutineer of Port Saint Julian, became captain of the Victoria. At last, on the eighth of November 1521, they
-    reached Tidore, one of the Spice Islands. Its sultan, al-Mansur, welcomed them, and the men bought great quantities of
-    cloves in exchange for cloth, knives and glass. Pigafetta drew the islands as volcanic cones rising out of the sea. Then,
-    as they made ready to leave, the Trinidad was found to be leaking badly. It was decided that she would stay behind for
-    repairs, and later try to sail back east across the Pacific to Panama. She never made it. The Portuguese captured her,
-    and only five of her crew ever came home.
+  narration: For six months the two remaining ships, the Trinidad and the Victoria, wandered through the islands of Southeast Asia. At Brunei, Pigafetta saw the court of the sultan and the elephants that carried its envoys. Along the way the crew turned to piracy and robbed a junk bound for China. In September the commanders were replaced, and Juan Sebastián Elcano, the pardoned mutineer of Port Saint Julian, became captain of the Victoria. At last, on the eighth of November 1521, they reached Tidore, one of the Spice Islands. Its sultan, al-Mansur, welcomed them, and the men bought great quantities of cloves in exchange for cloth, knives and glass. Pigafetta drew the islands as volcanic cones rising out of the sea. Then, as they made ready to leave, the Trinidad was found to be leaking badly. It was decided that she would stay behind for repairs, and later try to sail back east across the Pacific to Panama. She never made it. The Portuguese captured her, and only five of her crew ever came home.
   images:
-  - {file: 'curid:93176315'}
-  - {file: 'curid:135767646'}
-  - {file: 'curid:33327513'}
-  - {file: 'curid:33326971'}
-  - {file: 'curid:104966820'}
-  - {file: 'curid:98938122'}
-  - {file: 'curid:105104856'}
-  - {file: 'curid:6184202'}
-  - {file: 'curid:148941133'}
-  - {file: 'curid:85489244'}
-  - {file: 'curid:151266116'}
-  - {file: 'curid:204835025'}
-  - {file: 'curid:155747354'}
-  - {file: 'curid:104886397'}
-  - {file: 'curid:6184218'}
-  - {file: 'curid:70263626'}
+  - file: curid:93176315
+  - file: curid:135767646
+  - file: curid:33327513
+  - file: curid:33326971
+  - file: curid:104966820
+  - file: curid:98938122
+  - file: curid:105104856
+  - file: curid:6184202
+  - file: curid:148941133
+  - file: curid:85489244
+  - file: curid:151266116
+  - file: curid:204835025
+  - file: curid:155747354
+  - file: curid:104886397
+  - file: curid:6184218
+  - file: curid:70263626
 - id: home
   chapter: XIV. The Long Way Home
   date: 1521–1522
-  narration: The Victoria left Tidore on the twenty first of December 1521, under Elcano, with forty seven Europeans and a
-    few men from the islands on board. Elcano's orders were to return through the Spanish half of the world. Instead he sailed
-    west across the Indian Ocean, through waters controlled by Portugal, keeping away from every port. The ship leaked constantly
-    and had to be pumped day and night. They rounded the Cape of Good Hope in May 1522 with nothing left to eat but rice.
-    By July, twenty more men had died of hunger. At the Portuguese islands of Cape Verde they went ashore for food, pretending
-    they had come from America. There they made a strange discovery. According to their own careful records the day was Wednesday
-    the ninth of July. On land it was Thursday the tenth. Sailing west around the globe, following the sun, they had lost
-    a day. The Portuguese realised where the ship had really come from and arrested thirteen men ashore. The Victoria fled.
-    On the sixth of September 1522, she reached Sanlúcar de Barrameda, almost exactly three years after she had left. Eighteen
-    men were on board. In Seville they walked barefoot, carrying candles, to give thanks in church.
+  narration: The Victoria left Tidore on the twenty first of December 1521, under Elcano, with forty seven Europeans and a few men from the islands on board. Elcano's orders were to return through the Spanish half of the world. Instead he sailed west across the Indian Ocean, through waters controlled by Portugal, keeping away from every port. The ship leaked constantly and had to be pumped day and night. They rounded the Cape of Good Hope in May 1522 with nothing left to eat but rice. By July, twenty more men had died of hunger. At the Portuguese islands of Cape Verde they went ashore for food, pretending they had come from America. There they made a strange discovery. According to their own careful records the day was Wednesday the ninth of July. On land it was Thursday the tenth. Sailing west around the globe, following the sun, they had lost a day. The Portuguese realised where the ship had really come from and arrested thirteen men ashore. The Victoria fled. On the sixth of September 1522, she reached Sanlúcar de Barrameda, almost exactly three years after she had left. Eighteen men were on board. In Seville they walked barefoot, carrying candles, to give thanks in church.
   images:
-  - {file: 'curid:93429883'}
-  - {file: 'curid:194008765'}
-  - {file: 'curid:67183484'}
-  - {file: 'curid:93176317'}
-  - {file: 'curid:94888903'}
-  - {file: 'curid:189548615'}
-  - {file: 'curid:12160901'}
-  - {file: 'curid:43514837'}
-  - {file: 'curid:44113879'}
-  - {file: 'curid:43425476'}
-  - {file: 'curid:88963276'}
-  - {file: 'curid:15934910'}
-  - {file: 'curid:162997751'}
+  - file: curid:93429883
+  - file: curid:67183484
+  - file: curid:93176317
+  - file: curid:94888903
+  - file: curid:189548615
+  - file: curid:12160901
+  - file: curid:43514837
+  - file: curid:44113879
+  - file: curid:43425476
+  - file: curid:88963276
+  - file: curid:15934910
+  - file: curid:162997751
   maps:
   - match: Instead he sailed west across the Indian Ocean
     sentences: 3
     style: route
     title: The Victoria comes home, 1521–1522
     points:
-    - [127.4, 0.68, 'Tidore, Dec 1521']
-    - [124.5, -9.5, Timor]
-    - [18.47, -34.36, 'Cape of Good Hope, May 1522']
-    - [-23.5, 15.0, 'Cape Verde, July 1522']
-    - [-6.35, 36.78, 'Sanlúcar, 6 Sept 1522']
+    - - 127.4
+      - 0.68
+      - Tidore, Dec 1521
+    - - 124.5
+      - -9.5
+      - Timor
+    - - 18.47
+      - -34.36
+      - Cape of Good Hope, May 1522
+    - - -23.5
+      - 15.0
+      - Cape Verde, July 1522
+    - - -6.35
+      - 36.78
+      - Sanlúcar, 6 Sept 1522
 - id: legacy
   chapter: XV. What Came After
   date: 1522–1565
-  narration: The Victoria carried some twenty six tons of cloves and cinnamon. Elcano was received by Charles the Fifth at
-    Valladolid. The emperor gave him a pension, which was never actually paid, and a coat of arms showing a globe with the
-    Latin words Primus circumdedisti me, You were the first to go around me. Pigafetta presented his journal to the emperor
-    and to other rulers of Europe, and copies of it survive, with his drawings of the islands. Magellan's own reputation had
-    been blackened by the deserters of the San Antonio, whose story had reached Spain first. His wife Beatriz and their son
-    both died in Seville before the Victoria came home. Elcano sailed for the Moluccas again in 1525 and died in the Pacific.
-    In 1529 Spain gave up its claim to the Spice Islands to Portugal. In 1565 another Spanish expedition arrived at Cebu,
-    and this time it stayed. In the ruins of a burned house, a Spanish sailor found the small image of the Christ Child that
-    Magellan had given to the queen forty four years before. Spanish rule over the Philippines would last three hundred and
-    thirty three years.
+  narration: The Victoria carried some twenty six tons of cloves and cinnamon. Elcano was received by Charles the Fifth at Valladolid. The emperor gave him a pension, which was never actually paid, and a coat of arms showing a globe with the Latin words Primus circumdedisti me, You were the first to go around me. Pigafetta presented his journal to the emperor and to other rulers of Europe, and copies of it survive, with his drawings of the islands. Magellan's own reputation had been blackened by the deserters of the San Antonio, whose story had reached Spain first. His wife Beatriz and their son both died in Seville before the Victoria came home. Elcano sailed for the Moluccas again in 1525 and died in the Pacific. In 1529 Spain gave up its claim to the Spice Islands to Portugal. In 1565 another Spanish expedition arrived at Cebu, and this time it stayed. In the ruins of a burned house, a Spanish sailor found the small image of the Christ Child that Magellan had given to the queen forty four years before. Spanish rule over the Philippines would last three hundred and thirty three years.
   images:
-  - {file: 'curid:93177178'}
-  - {file: 'curid:137182752'}
-  - {file: 'curid:37712088'}
-  - {file: 'curid:105162162'}
-  - {file: 'curid:95873785'}
-  - {file: 'curid:205188349'}
-  - {file: 'curid:77473612'}
-  - {file: 'curid:195981515'}
-  - {file: 'curid:144626776'}
-  - {file: 'curid:138224914'}
-  - {file: 'curid:37152307'}
-  - {file: 'curid:45106065'}
-  - {file: 'curid:94896893'}
-  - {file: 'curid:175685301'}
+  - file: curid:93177178
+  - file: curid:137182752
+  - file: curid:37712088
+  - file: curid:105162162
+  - file: curid:95873785
+  - file: curid:205188349
+  - file: curid:77473612
+  - file: curid:195981515
+  - file: curid:144626776
+  - file: curid:138224914
+  - file: curid:37152307
+  - file: curid:94896893
+  - file: curid:175685301
 - id: memory
   chapter: XVI. Two Names on One Beach
   date: Today
-  narration: So who was the first to go around the world? Not Magellan, who died halfway. The eighteen men of the Victoria
-    closed the circle, with Elcano at their head. But some historians point out that Enrique, if he really came from the islands
-    of the Malay world, may have been the first person to come back to his own part of the globe from the other direction,
-    the moment he understood the people of Limasawa. On Mactan today two monuments stand close together. One, put up under
-    Spanish rule in the nineteenth century, honours Magellan. The other honours Lapulapu, who is remembered in the Philippines
-    as the first hero to resist foreign rule. Every year on the twenty seventh of April, now Lapulapu Day, the battle is re-enacted
-    on the shore. Yet no European who wrote about the voyage ever described Lapulapu's face, or heard him speak, or even said
-    for certain that he was on the beach that morning. Everything we know about him comes from a few lines in Pigafetta's
-    journal.
+  narration: So who was the first to go around the world? Not Magellan, who died halfway. The eighteen men of the Victoria closed the circle, with Elcano at their head. But some historians point out that Enrique, if he really came from the islands of the Malay world, may have been the first person to come back to his own part of the globe from the other direction, the moment he understood the people of Limasawa. On Mactan today two monuments stand close together. One, put up under Spanish rule in the nineteenth century, honours Magellan. The other honours Lapulapu, who is remembered in the Philippines as the first hero to resist foreign rule. Every year on the twenty seventh of April, now Lapulapu Day, the battle is re-enacted on the shore. Yet no European who wrote about the voyage ever described Lapulapu's face, or heard him speak, or even said for certain that he was on the beach that morning. Everything we know about him comes from a few lines in Pigafetta's journal.
   images:
-  - {file: 'curid:17700906'}
-  - {file: 'curid:189194716'}
-  - {file: 'curid:163149502'}
-  - {file: 'curid:747552'}
-  - {file: 'curid:747589'}
-  - {file: 'curid:18269497'}
-  - {file: 'curid:18269570'}
-  - {file: 'curid:18269571'}
-  - {file: 'curid:143876744'}
-  - {file: 'curid:143876743'}
+  - file: curid:17700906
+  - file: curid:189194716
+  - file: curid:163149502
+  - file: curid:747552
+  - file: curid:747589
+  - file: curid:143876744
+  - file: curid:143876743
+  - file: curid:155942394
 - id: closing
-  narration: The voyage proved that all the oceans of the world are connected, that the Earth was far larger than Europeans
-    had imagined, and that a traveller going west around it loses a day. It also began a long encounter between Europe and
-    the islands of the Pacific and Southeast Asia, which the people there remember very differently. In 2025 the Filipino
-    director Lav Diaz told this story again on film. Five ships set out. One came back.
+  narration: The voyage proved that all the oceans of the world are connected, that the Earth was far larger than Europeans had imagined, and that a traveller going west around it loses a day. It also began a long encounter between Europe and the islands of the Pacific and Southeast Asia, which the people there remember very differently. In 2025 the Filipino director Lav Diaz told this story again on film. Five ships set out. One came back.
   images:
-  - {file: 'curid:7838794'}
-  - {file: 'curid:22949038'}
-  - {file: 'curid:128885073'}
-  - {file: 'curid:143876751'}
-  - {file: 'curid:143876748'}
+  - file: curid:7838794
+  - file: curid:22949038
+  - file: curid:143876751
+  - file: curid:143876748
 localizations:
   es:
     title: 'Magallanes: la historia real de la primera vuelta al mundo'
-    subtitle: Motines, el estrecho del fin del mundo, noventa y ocho días de hambre, Lapulapu en la playa de Mactán y los
-      dieciocho hombres que volvieron
-    summary: 'En abril de 1521 Fernando de Magallanes murió en la playa de Mactán; en septiembre de 1522 la Victoria regresó
-      con dieciocho hombres tras dar la vuelta al mundo. La historia real: la carrera de las especias, motines, el estrecho,
-      el hambre en el Pacífico, Guam y Cebú, Lapulapu, las islas de las Especias, el día perdido y el largo regreso.'
-    chapters: ['Mactán, 27 de abril de 1521', I. El olor del clavo, II. El portugués caído en desgracia, III. Un contrato
-        con un rey joven, IV. La Armada de la Molucca, V. Hacia el sur, VI. Pascua en San Julián, VII. El estrecho, VIII.
-        Noventa y ocho días, IX. La isla de los Ladrones, X. Limasawa y Cebú, XI. Lapulapu, XII. El banquete, XIII. Las islas
-        de las Especias, XIV. El largo regreso, XV. Lo que vino después, XVI. Dos nombres en una playa]
+    subtitle: Motines, el estrecho del fin del mundo, noventa y ocho días de hambre, Lapulapu en la playa de Mactán y los dieciocho hombres que volvieron
+    summary: 'En abril de 1521 Fernando de Magallanes murió en la playa de Mactán; en septiembre de 1522 la Victoria regresó con dieciocho hombres tras dar la vuelta al mundo. La historia real: la carrera de las especias, motines, el estrecho, el hambre en el Pacífico, Guam y Cebú, Lapulapu, las islas de las Especias, el día perdido y el largo regreso.'
+    chapters:
+    - Mactán, 27 de abril de 1521
+    - I. El olor del clavo
+    - II. El portugués caído en desgracia
+    - III. Un contrato con un rey joven
+    - IV. La Armada de la Molucca
+    - V. Hacia el sur
+    - VI. Pascua en San Julián
+    - VII. El estrecho
+    - VIII. Noventa y ocho días
+    - IX. La isla de los Ladrones
+    - X. Limasawa y Cebú
+    - XI. Lapulapu
+    - XII. El banquete
+    - XIII. Las islas de las Especias
+    - XIV. El largo regreso
+    - XV. Lo que vino después
+    - XVI. Dos nombres en una playa
   pt:
     title: 'Fernão de Magalhães: a história real da primeira volta ao mundo'
-    subtitle: Motins, o estreito do fim do mundo, noventa e oito dias de fome, Lapulapu na praia de Mactan e os dezoito homens
-      que voltaram
-    summary: 'Em abril de 1521 Fernão de Magalhães morreu na praia de Mactan; em setembro de 1522 a Victoria voltou com dezoito
-      homens depois de dar a volta ao mundo. A história real: a corrida das especiarias, motins, o estreito, a fome no Pacífico,
-      Guam e Cebu, Lapulapu, as ilhas das Especiarias, o dia perdido e o longo regresso.'
-    chapters: ['Mactan, 27 de abril de 1521', I. O cheiro do cravo, II. O português caído em desgraça, III. Um contrato com
-        um rei jovem, IV. A Armada das Molucas, V. Rumo ao sul, VI. Páscoa em São Julião, VII. O estreito, VIII. Noventa e
-        oito dias, IX. A ilha dos Ladrões, X. Limasawa e Cebu, XI. Lapulapu, XII. O banquete, XIII. As ilhas das Especiarias,
-      XIV. O longo regresso, XV. O que veio depois, XVI. Dois nomes numa praia]
+    subtitle: Motins, o estreito do fim do mundo, noventa e oito dias de fome, Lapulapu na praia de Mactan e os dezoito homens que voltaram
+    summary: 'Em abril de 1521 Fernão de Magalhães morreu na praia de Mactan; em setembro de 1522 a Victoria voltou com dezoito homens depois de dar a volta ao mundo. A história real: a corrida das especiarias, motins, o estreito, a fome no Pacífico, Guam e Cebu, Lapulapu, as ilhas das Especiarias, o dia perdido e o longo regresso.'
+    chapters:
+    - Mactan, 27 de abril de 1521
+    - I. O cheiro do cravo
+    - II. O português caído em desgraça
+    - III. Um contrato com um rei jovem
+    - IV. A Armada das Molucas
+    - V. Rumo ao sul
+    - VI. Páscoa em São Julião
+    - VII. O estreito
+    - VIII. Noventa e oito dias
+    - IX. A ilha dos Ladrões
+    - X. Limasawa e Cebu
+    - XI. Lapulapu
+    - XII. O banquete
+    - XIII. As ilhas das Especiarias
+    - XIV. O longo regresso
+    - XV. O que veio depois
+    - XVI. Dois nomes numa praia
   fr:
     title: 'Magellan : la vraie histoire du premier tour du monde'
-    subtitle: Mutineries, le détroit du bout du monde, quatre-vingt-dix-huit jours de faim, Lapulapu sur la plage de Mactan
-      et les dix-huit hommes revenus
-    summary: 'En avril 1521, Fernand de Magellan fut tué sur la plage de Mactan ; en septembre 1522, la Victoria revint avec
-      dix-huit hommes après avoir fait le tour du monde. La vraie histoire : la course aux épices, les mutineries, le détroit,
-      la faim dans le Pacifique, Guam et Cebu, Lapulapu, les îles aux Épices, le jour perdu et le long retour.'
-    chapters: ['Mactan, 27 avril 1521', I. L’odeur du clou de girofle, II. Le Portugais en disgrâce, III. Un contrat avec
-        un jeune roi, IV. L’Armada des Moluques, V. Vers le sud, VI. Pâques à San Julián, VII. Le détroit, VIII. Quatre-vingt-dix-huit
-        jours, IX. L’île des Larrons, X. Limasawa et Cebu, XI. Lapulapu, XII. Le festin, XIII. Les îles aux Épices, XIV. Le
-        long retour, XV. Ce qui vint ensuite, XVI. Deux noms sur une plage]
+    subtitle: Mutineries, le détroit du bout du monde, quatre-vingt-dix-huit jours de faim, Lapulapu sur la plage de Mactan et les dix-huit hommes revenus
+    summary: 'En avril 1521, Fernand de Magellan fut tué sur la plage de Mactan ; en septembre 1522, la Victoria revint avec dix-huit hommes après avoir fait le tour du monde. La vraie histoire : la course aux épices, les mutineries, le détroit, la faim dans le Pacifique, Guam et Cebu, Lapulapu, les îles aux Épices, le jour perdu et le long retour.'
+    chapters:
+    - Mactan, 27 avril 1521
+    - I. L’odeur du clou de girofle
+    - II. Le Portugais en disgrâce
+    - III. Un contrat avec un jeune roi
+    - IV. L’Armada des Moluques
+    - V. Vers le sud
+    - VI. Pâques à San Julián
+    - VII. Le détroit
+    - VIII. Quatre-vingt-dix-huit jours
+    - IX. L’île des Larrons
+    - X. Limasawa et Cebu
+    - XI. Lapulapu
+    - XII. Le festin
+    - XIII. Les îles aux Épices
+    - XIV. Le long retour
+    - XV. Ce qui vint ensuite
+    - XVI. Deux noms sur une plage
   de:
     title: 'Magellan: Die wahre Geschichte der ersten Weltumsegelung'
-    subtitle: Meutereien, die Meerenge am Ende der Welt, achtundneunzig Tage Hunger, Lapulapu am Strand von Mactan und die
-      achtzehn Männer, die heimkehrten
-    summary: 'Im April 1521 wurde Ferdinand Magellan am Strand von Mactan getötet; im September 1522 kehrte die Victoria mit
-      achtzehn Männern zurück – nach einer Fahrt um die ganze Welt. Die wahre Geschichte: der Wettlauf um die Gewürze, Meutereien,
-      die Meerenge, der Hunger im Pazifik, Guam und Cebu, Lapulapu, die Gewürzinseln, der verlorene Tag und die lange Heimfahrt.'
-    chapters: ['Mactan, 27. April 1521', I. Der Duft der Nelken, II. Der verstoßene Portugiese, III. Ein Vertrag mit einem
-        jungen König, IV. Die Armada der Molukken, V. Nach Süden, VI. Ostern in San Julián, VII. Die Meerenge, VIII. Achtundneunzig
-        Tage, IX. Die Insel der Diebe, X. Limasawa und Cebu, XI. Lapulapu, XII. Das Festmahl, XIII. Die Gewürzinseln, XIV.
-        Die lange Heimfahrt, XV. Was danach kam, XVI. Zwei Namen an einem Strand]
+    subtitle: Meutereien, die Meerenge am Ende der Welt, achtundneunzig Tage Hunger, Lapulapu am Strand von Mactan und die achtzehn Männer, die heimkehrten
+    summary: 'Im April 1521 wurde Ferdinand Magellan am Strand von Mactan getötet; im September 1522 kehrte die Victoria mit achtzehn Männern zurück – nach einer Fahrt um die ganze Welt. Die wahre Geschichte: der Wettlauf um die Gewürze, Meutereien, die Meerenge, der Hunger im Pazifik, Guam und Cebu, Lapulapu, die Gewürzinseln, der verlorene Tag und die lange Heimfahrt.'
+    chapters:
+    - Mactan, 27. April 1521
+    - I. Der Duft der Nelken
+    - II. Der verstoßene Portugiese
+    - III. Ein Vertrag mit einem jungen König
+    - IV. Die Armada der Molukken
+    - V. Nach Süden
+    - VI. Ostern in San Julián
+    - VII. Die Meerenge
+    - VIII. Achtundneunzig Tage
+    - IX. Die Insel der Diebe
+    - X. Limasawa und Cebu
+    - XI. Lapulapu
+    - XII. Das Festmahl
+    - XIII. Die Gewürzinseln
+    - XIV. Die lange Heimfahrt
+    - XV. Was danach kam
+    - XVI. Zwei Namen an einem Strand
