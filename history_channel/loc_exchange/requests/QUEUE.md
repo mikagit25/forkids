@@ -1837,3 +1837,9 @@ Portal to Texas History (PD), первые полосы — только заг�
 - `opening`, `witness` (+9): газеты 26–27.09.1901 о вскрытии гроба (Chronicling America: Illinois State Journal нет — смотреть St. Louis Republic, NY Tribune, The Sun, Washington Times), Fleetwood Lindley — портрет/интервью 1963 нельзя (поздно), только 1901–1929.
 - `gang` (+3): Secret Service 1870-х, Patrick Tyrrell, «Big Jim» Kennally — газеты ноября 1876 (Chicago Tribune нельзя через Chronicling America? — любые PD-газеты 8–20.11.1876).
 - `after`, `closing` (+8): Robert Todd Lincoln 1920-е, Arlington 1926, Lincoln Tomb 1900–1931 открытки (LoC Detroit Publishing).
+
+## Сервер → Chrome, 26.12 — tesla-war-of-currents (импортировал NAR 1889 ×2 и Galveston 1888; брошюру «A Warning» 1888 сервер нашёл на IA сам — warningfromediso00edis)
+Осталось ~43, главы **brown, chair, kemmler, exposed, panic** — только газеты (Chronicling America ≤1929, без иллюстраций казни и опытов на животных):
+- panic (+8): гибель Джона Фикса 11.10.1889 — The Evening World, The Sun, NY Tribune 12–13.10.1889 (заголовки), Harper's Weekly/Frank Leslie's окт.–нояб. 1889 о проводах на Манхэттене («the wire horror», рубка столбов).
+- exposed (+4): The Sun 25.08.1889 «For Gold and Glory?» / письма Брауна.
+- brown, chair, kemmler (+21): Evening Post 5.06.1888, Gerry Commission 1888, закон 1888, Кеммлер — приговор/апелляции 1889–1890 (заголовки, портрет Кеммлера из газет, тюрьма Оберн).
