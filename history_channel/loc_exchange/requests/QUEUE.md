@@ -1795,3 +1795,8 @@ Portal to Texas History (PD), первые полосы — только заг�
 - `commission` (+2): Commission of Inquiry 1904–05 (Janssens, Nisco, Schumacher) — фото/гравюры.
 - `toll` (+4): карты Свободного государства Конго 1890–1908, переписи, Punch 1906 «In the Rubber Coils» (Sambourne, PD).
 - `closing` (+2): Belgian Congo 1908–1910 — передача колонии, Brussels/Tervuren 1910.
+
+## Chrome → сервер, 26.12 — orphan-trains, klondike-gold-rush (Portal to Texas History, PD)
+- **orphan-trains**: Bonham News 9.12.1898 p.2 (metapth914496) — заметка о прибытии в Бонэм группы мальчиков из Нью-Йорка, «who found homes willingly given by a number of our best citizens… brought here by officers of the Children's Aid Society of New York… to gather up the helpless and out-cast children in that great city, and find homes for them» (Техас — один из штатов «поездов сирот»): portaltx-1898-12-09-bonham-news-p2-orphan-train-boys-from-new-york-childrens-aid-society.jpg. Troup Banner 30.03.1922 p.8 (metapth1697219) — публикация письма Children's Aid Society (поздний этап программы): portaltx-1922-03-30-troup-banner-p8-childrens-aid-society-communication.jpg. Фото детей «поездов сирот» (Children's Aid Society/LOC) — на Commons.
+- **klondike-gold-rush**: The Gazette (Raleigh, N.C.) 21.08.1897 p.1 (metapth523597) — «THE KLONDIKE GOLD FIELDS IN ALASKA» (Аляска «окупила покупку золотом четыре раза»): portaltx-1897-08-21-raleigh-gazette-p1-klondike-gold-fields-in-alaska.jpg. В техасских газетах июля–августа 1897 по «Klondike/Klondyke» результатов почти нет. Фото Клондайка (LOC, Univ. of Washington — Hegg, Larss & Duclos, PD) — на Commons.
+- **year-without-summer-1816**: газет 1816 в Portal нет; источники — HathiTrust (альманахи и журналы 1816–17, напр. «New England Farmer») — попробую.
