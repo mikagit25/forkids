@@ -27,6 +27,21 @@ SKIP = {"1918-flu"}          # kept only for comparison (auto vs hand-picked)
 
 # New topics agreed with the owner, started only when the episodes above wait only for Chrome (target date, why)
 PLANNED = [
+    ("iroquois-theater-1903", "by 30.12.2026 (anniversary; owner 26.12)", "Disaster that changed the law #1: Iroquois Theatre fire, exit signs, panic bar"),
+    ("collinwood-school-1908", "by 4.03.2027 (owner 26.12)", "Disaster that changed the law: Collinwood school fire -> school fire drills"),
+    ("knickerbocker-theatre-1922", "by 28.01.2027 (owner 26.12)", "Disaster that changed the law: roof collapse under snow -> snow-load codes"),
+    ("niagara-ice-bridge-1912", "by 4.02.2027 (owner 26.12)", "Disaster that changed the law: Niagara ice bridge -> ban on the ice"),
+    ("carrington-event-1859", "owner 26.12 (solar maximum 2025-26)", "the 1859 solar storm: telegraphs sparking, auroras to the Caribbean"),
+    ("railroad-time-zones-1883", "owner 26.12, everyday things", "the day of two noons, 18.11.1883"),
+    ("poison-squad-1906", "owner 26.12, everyday things", "Harvey Wiley's Poison Squad and the Pure Food and Drug Act"),
+    ("great-moon-hoax-1835", "owner 26.12, everyday things", "The Sun's Great Moon Hoax, August 1835"),
+    ("ice-trade", "owner 26.12, everyday things", "Frederic Tudor and the ice trade"),
+    ("ellis-island-1900", "owner 26.12, what life was like", "an immigrant's day at Ellis Island c.1900"),
+    ("orphan-trains", "owner 26.12, what life was like", "orphan trains 1854-1929"),
+    ("year-without-summer-1816", "owner 26.12, what life was like", "Tambora and the year without a summer"),
+    ("bass-reeves", "owner 26.12, real Wild West", "Deputy US Marshal Bass Reeves (no series stills)"),
+    ("klondike-gold-rush", "owner 26.12, real Wild West", "Klondike 1896-99"),
+    ("oklahoma-land-run-1889", "owner 26.12, real Wild West", "the land run of 22.04.1889"),
     ("zimmermann-telegram-1917", "Jan 2027 (telegram 16.01.1917; owner 22.12)", "WWI 110 years: Room 40, the offer to Mexico, US papers"),
     ("prairie-winter", "Jan 2027 (Children's Blizzard 12.01.1888; owner 22.12)", "how settler families survived the prairie winter 1870-1900"),
     ("nuremberg-1945", "Jan 2027", "Netflix 'Nuremberg': the real trials"),
