@@ -1832,3 +1832,8 @@ Portal to Texas History (PD), первые полосы — только заг�
 - `cold-open`, `berlin` (+9): Berlin-Charlottenburg 1919–1922 (Hardenbergstraße, Bahnhof Zoo, Kurfürstendamm) — LoC Bain, Europeana PD.
 - `moabit` (+4): Kriminalgericht Moabit до 1929 (открытки).
 - `lemkin`, `closing` (+11): Lwów 1921 университет; Стамбул 1943 (только PD), карта Османской империи 1914.
+
+## Сервер → Chrome, 26.12 — lincoln-coffin-1901 (сервер взял ~44 с Commons; осталось ~24)
+- `opening`, `witness` (+9): газеты 26–27.09.1901 о вскрытии гроба (Chronicling America: Illinois State Journal нет — смотреть St. Louis Republic, NY Tribune, The Sun, Washington Times), Fleetwood Lindley — портрет/интервью 1963 нельзя (поздно), только 1901–1929.
+- `gang` (+3): Secret Service 1870-х, Patrick Tyrrell, «Big Jim» Kennally — газеты ноября 1876 (Chicago Tribune нельзя через Chronicling America? — любые PD-газеты 8–20.11.1876).
+- `after`, `closing` (+8): Robert Todd Lincoln 1920-е, Arlington 1926, Lincoln Tomb 1900–1931 открытки (LoC Detroit Publishing).
