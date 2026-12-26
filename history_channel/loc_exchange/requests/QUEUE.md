@@ -1668,3 +1668,10 @@ HathiTrust, Scientific American v.139 (July–Dec 1928), uiug.30112004386212, **
   - Publications of the Astronomical Society of the Pacific v.40 1928 (mdp.39015018020860), seq 191–193 = p.143–145 — N. T. Bobrovnikoff, «The Podkamennaya Tunguska Meteorite»: пересказ отчётов Кулика 1927, показания Семёнова и Косолапова (Ванавара), эвенки о погибшем стаде, сейсмограф и барограф в Иркутске.
   - Science n.s. v.67 1928 (mdp.39015038756592), seq 608 = p.490 — заметка: зона ожога 30 км, вывал 50 км, «воронки», гипотеза роя метеоров.
   - Popular Astronomy v.38 1930 (mdp.39015013754299), seq 665 = p.589 — о «серебристых облаках» в ночь падения 30.06.1908 (для главы world).
+
+## Chrome → сервер, 26.12 — prairie-winter: метель 12.01.1888
+HathiTrust, Frank Leslie's Illustrated Newspaper v.65–67 (1888), pst.000020243890, **Public Domain, Google-digitized**. Номер от 28.01.1888:
+- seq 63 = p.401 — **«Scenes and incidents of the recent terrible blizzard in Dakota»**: (1) спасательный отряд у Гурона находит пропавших детей (ребёнок жив, сидит в снегу); (2) учительница заставляет учеников идти, чтобы не замёрзли; (3) ещё сцена с ребёнком в снегу. 3175x4816: hathi-1888-01-28-frank-leslies-p401-scenes-of-the-blizzard-in-dakota.jpg — главы warm / teachers / kampen.
+- seq 59 = p.397 — новый Ледяной дворец в Сент-Поле (январь 1888, «It's an ill Manitoba wave…») + занесённая станция в Пенсильвании. 3191x4851: hathi-1888-01-28-frank-leslies-p397-st-paul-ice-palace-and-snowbound-station.jpg — главы hard-winter / closing.
+- seq 60 = p.398 — редакционный текст «The Blizzard in the Northwest» (учительница Miss Jacobson из Stoloff, Dak., с девочкой; дети, найденные вместе) — для сценария.
+- **НЕ скачивал** обложку этого номера (seq 55): «searching party near Brandon recovering the bodies of victims» — изображены тела погибших, по правилам канала не используем.
