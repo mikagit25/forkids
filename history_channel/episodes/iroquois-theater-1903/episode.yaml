@@ -1,0 +1,1209 @@
+title: 'The Iroquois Theatre Fire: 600 Dead in the ''Absolutely Fireproof'' Theatre (Chicago, 1903)'
+intro_chapter: Chicago, 30 December 1903
+subtitle: The deadliest single-building fire in American history, and how it gave us the exit sign and the panic bar
+slug: iroquois-theater-1903
+language: en
+era:
+- 1895
+- 1915
+series: disaster-changed-the-law
+visual_context: Iroquois Theatre Chicago 1903 fire theatre interior Randolph Street
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1903
+  mood: somber
+thumbnail:
+  scene: cold-open
+  big: IROQUOIS
+  small: '1903'
+content_warning: true
+tags:
+- Iroquois Theatre fire
+- Iroquois Theater
+- Chicago 1903
+- theatre fire
+- Eddie Foy
+- Mr. Bluebeard
+- panic bar
+- Von Duprin
+- fire safety history
+- fire exit
+- Death Alley
+- Chicago history
+- '1903'
+- disaster history
+- building codes
+- asbestos curtain
+- Brooklyn Theatre fire
+- Ringtheater fire
+- history documentary
+- Archive Tales
+references:
+- Marshall Everett, The Great Chicago Theater Disaster (Publishers Union of America, 1904)
+- Iroquois Theatre souvenir programme, opening performance 23 November 1903 (University of Illinois at Chicago)
+- The American Architect and Building News, vol. 83, 9 January 1904, pp. 9-11
+- San Antonio Daily Express and Palestine Daily Herald, 31 December 1903; The Houston Post, 1 January 1904
+- 'Nat Brandt, Chicago Death Trap: The Iroquois Theatre Fire of 1903 (2003)'
+- 'Wikipedia: Iroquois Theatre fire; Von Duprin'
+scenes:
+- id: cold-open
+  date: Chicago, 30 December 1903
+  narration: On a cold Wednesday afternoon in the last week of 1903, two thousand people, most of them women and children on their school holidays, filled the newest theatre in Chicago. The posters called it absolutely fireproof. Twenty minutes after a small flame appeared above the stage, at least six hundred of them were dead. It was the deadliest fire in a single building in American history, worse than the Great Chicago Fire itself. And almost everything that killed them had been there, in plain sight, before the curtain went up. This is the story of the Iroquois Theatre.
+  images:
+  - file: web:ia:greatchicagothea00everiala-n3
+    image: https://archive.org/download/greatchicagothea00everiala/page/n3.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n3/mode/1up
+    rights: Public domain (published 1904)
+    title: In front of the theater at the time of the fire, 30 December 1903, 4 p.m.
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.016
+    - 0.078
+    - 0.991
+    - 0.894
+  - file: web:texashistory:1903-12-31-san-antonio-daily-express-p1-550-die-in-theater-fire
+    image: https://texashistory.unt.edu/ark:/67531/metapth1869483/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1869483/m1/1/
+    rights: Public domain (published 1903-1904)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: '''550 Die in Theater Fire'', San Antonio Daily Express, 31 December 1903'
+  - file: web:ia:iroquoistheatrer00iroq-n7
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n7.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n7/mode/1up
+    rights: Public domain (published 1903)
+    title: The Iroquois Theatre facade, 1903
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.169
+    - 0.096
+    - 0.87
+    - 0.789
+  - file: web:ia:greatchicagothea00everiala-n276
+    image: https://archive.org/download/greatchicagothea00everiala/page/n276.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n276/mode/1up
+    rights: Public domain (published 1904)
+    title: Scene on the stage when the fire started
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.214
+    - 0.084
+    - 0.827
+    - 0.913
+    rotate: 90
+  - file: curid:124999108
+  - file: web:ia:greatchicagothea00everiala-n282
+    image: https://archive.org/download/greatchicagothea00everiala/page/n282.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n282/mode/1up
+    rights: Public domain (published 1904)
+    title: Main exit from the first balcony, where the greatest loss of life occurred
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.096
+    - 0.134
+    - 0.926
+    - 0.854
+    rotate: 90
+  montage: true
+- id: finest
+  chapter: I. The Finest Theatre in Chicago
+  date: Randolph Street, November 1903
+  narration: 'The Iroquois stood on Randolph Street, in the heart of the Loop, between State and Dearborn. It was built by a group of theatre owners who wanted a playhouse that women could visit on a day of shopping in town, close to the big department stores and the police patrols. It opened on the twenty third of November 1903, five weeks before the fire. The critics loved it. One wrote that few theatres in America could rival its architectural perfection. There was a grand staircase of marble, a hall of mirrors and gold, and a promenade where people with cheap tickets and people with expensive ones could see each other on the way to their seats. It held about sixteen hundred people on three levels: the main floor, a balcony above it, and a high gallery above that. On the advertisements and on the programmes were two words: absolutely fireproof.'
+  images:
+  - file: curid:11159342
+  - file: curid:4126622
+  - file: curid:45514094
+  - file: web:ia:iroquoistheatrer00iroq-n6
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n6.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n6/mode/1up
+    rights: Public domain (published 1903)
+    title: Iroquois Theatre souvenir programme, opening 23 November 1903 (cover)
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.265
+    - 0.259
+    - 0.677
+    - 0.567
+  - file: web:ia:iroquoistheatrer00iroq-n15
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n15.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n15/mode/1up
+    rights: Public domain (published 1903)
+    title: The Iroquois Theatre building, Randolph Street (drawing, 1903)
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.196
+    - 0.107
+    - 0.871
+    - 0.782
+  - file: web:ia:iroquoistheatrer00iroq-n9
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n9.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n9/mode/1up
+    rights: Public domain (published 1903)
+    title: The grand stair hall, 1903
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.181
+    - 0.092
+    - 0.861
+    - 0.801
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n277
+    image: https://archive.org/download/greatchicagothea00everiala/page/n277.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n277/mode/1up
+    rights: Public domain (published 1904)
+    title: Promenade in the front part of the Iroquois Theater
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.055
+    - 0.085
+    - 0.874
+    - 0.91
+    rotate: 90
+  - file: web:ia:iroquoistheatrer00iroq-n28
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n28.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n28/mode/1up
+    rights: Public domain (published 1903)
+    title: The foyer and promenade, 1903
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.557
+    - 0.064
+    - 0.795
+    - 0.199
+  - file: web:ia:iroquoistheatrer00iroq-n30
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n30.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n30/mode/1up
+    rights: Public domain (published 1903)
+    title: Interior of the Iroquois Theatre, 1903
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.487
+    - 0.086
+    - 0.827
+    - 0.289
+- id: warnings
+  chapter: II. The Warnings
+  date: November 1903
+  narration: 'Not everyone was convinced. An editor of a magazine called Fireproof toured the building while it was going up and listed what he saw: no draft shaft above the stage, wooden trim everywhere, and too few exits. A few days before the opening, a Chicago fire captain named Patrick Jennings walked through on his own. He found no sprinklers, no fire alarm box, no telephone and no water connections on the stage. He spoke to the theatre''s own fireman, William Sallers, who agreed but was afraid of losing his job if he complained. When Jennings reported to his battalion chief, he was told that nothing could be done, because the theatre already had a fireman. The fireman''s equipment was six tubes of a powder called Kilfyre, sold for putting out chimney fires in houses. The instructions said to hurl the powder at the base of the flames.'
+  images:
+  - file: web:ia:iroquoistheatrer00iroq-n31
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n31.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n31/mode/1up
+    rights: Public domain (published 1903)
+    title: The proscenium and stage of the Iroquois Theatre, 1903
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.177
+    - 0.093
+    - 0.854
+    - 0.801
+    rotate: 90
+  - file: web:ia:iroquoistheatrer00iroq-n38
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n38.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n38/mode/1up
+    rights: Public domain (published 1903)
+    title: The Iroquois Theatre at night, 1903
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.114
+    - 0.159
+    - 0.799
+    - 0.714
+  - file: web:ia:iroquoistheatrer00iroq-n39
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n39.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n39/mode/1up
+    rights: Public domain (published 1903)
+    title: The Iroquois Theatre building, rear view (1903)
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.207
+    - 0.086
+    - 0.873
+    - 0.791
+    rotate: 90
+  - file: curid:36479597
+  - file: web:ia:greatchicagothea00everiala-n16
+    image: https://archive.org/download/greatchicagothea00everiala/page/n16.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n16/mode/1up
+    rights: Public domain (published 1904)
+    title: Skylight on the roof of the theater, nailed down during the fire
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.05
+    - 0.085
+    - 0.841
+    - 0.901
+    rotate: 90
+  - file: curid:200758433
+  - file: curid:101219807
+  - file: web:ia:iroquoistheatrer00iroq-n75
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n75.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n75/mode/1up
+    rights: Public domain (published 1903)
+    title: Interior decoration of the Iroquois by Marshall Field & Co. (advertisement, 1903)
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.175
+    - 0.079
+    - 0.922
+    - 0.483
+  - file: web:ia:iroquoistheatrer00iroq-n92
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n92.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n92/mode/1up
+    rights: Public domain (published 1903)
+    title: Seats of the Iroquois Theatre, A. H. Andrews Co. (advertisement, 1903)
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.247
+    - 0.264
+    - 0.769
+    - 0.622
+- id: bluebeard
+  chapter: III. Mr. Bluebeard
+  date: 30 December 1903
+  narration: The show was Mr. Bluebeard, a lavish musical comedy imported from the Drury Lane theatre in London, with flying fairies, a cast and crew of about three hundred, and the comedian Eddie Foy, who played a woman named Sister Anne. Business had been poor in the first weeks. But on Wednesday the thirtieth of December, a holiday week, the matinee sold out. Every seat was taken, and hundreds more people bought tickets for standing room at the back. Some sat in the aisles. Foy later remembered looking out during the first act. I had never before seen so many women and children in an audience, he wrote. Even the gallery was full of mothers and children. In all, more than two thousand people were inside. The doors of the upper levels had been locked or gated during the performance, as usual, so that nobody with a cheap ticket could slip down into a better seat.
+  images:
+  - file: curid:7289247
+  - file: curid:50696128
+  - file: curid:136334418
+  - file: curid:136334367
+  - file: curid:52221449
+  - file: web:ia:greatchicagothea00everiala-n275
+    image: https://archive.org/download/greatchicagothea00everiala/page/n275.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n275/mode/1up
+    rights: Public domain (published 1904)
+    title: Eddie Foy, who told the audience to go out slowly
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.042
+    - 0.101
+    - 0.869
+    - 0.81
+  - file: web:ia:greatchicagothea00everiala-n7
+    image: https://archive.org/download/greatchicagothea00everiala/page/n7.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n7/mode/1up
+    rights: Public domain (published 1904)
+    title: Bonnie Maginn, leading actress of the Mr. Bluebeard company
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.164
+    - 0.14
+    - 0.931
+    - 0.825
+  - file: web:ia:greatchicagothea00everiala-n168
+    image: https://archive.org/download/greatchicagothea00everiala/page/n168.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n168/mode/1up
+    rights: Public domain (published 1904)
+    title: Nellie Reed, leader of the flying ballet, killed by the fire
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.107
+    - 0.07
+    - 0.931
+    - 0.895
+  - file: curid:105130443
+- id: spark
+  chapter: IV. A Quarter Past Three
+  date: about 3.15 p.m.
+  narration: At about a quarter past three, early in the second act, eight men and eight women were singing a slow number called In the Pale Moonlight. The house lights were dimmed, and the stage was lit with a blue spotlight to look like night. Up on a narrow platform beside the stage, an arc lamp began to spark. Its operator, William McMullen, later said he had warned that the lamp stood too close to the scenery. A muslin curtain caught fire. McMullen tried to beat out the flame with his hands, but it ran up the fabric, out of reach. William Sallers threw his Kilfyre, but the fire was high above his head, and the powder fell back onto the stage. Above them, in the fly loft, hung thousands of square feet of painted canvas scenery, dry as paper. Within seconds it was burning. The singers kept singing for a little while, as performers are taught to do. Then pieces of burning scenery began to fall.
+  images:
+  - file: web:ia:greatchicagothea00everiala-n17
+    image: https://archive.org/download/greatchicagothea00everiala/page/n17.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n17/mode/1up
+    rights: Public domain (published 1904)
+    title: Back part of the theatre while the fire raged (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.152
+    - 0.089
+    - 0.899
+    - 0.888
+  - file: web:ia:greatchicagothea00everiala-n173
+    image: https://archive.org/download/greatchicagothea00everiala/page/n173.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n173/mode/1up
+    rights: Public domain (published 1904)
+    title: Inside the Iroquois Theatre while the fire raged (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.08
+    - 0.082
+    - 0.902
+    - 0.906
+    rotate: 90
+  - file: curid:7909238
+  - file: curid:2923646
+  - file: web:ia:greatchicagothea00everiala-n170
+    image: https://archive.org/download/greatchicagothea00everiala/page/n170.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n170/mode/1up
+    rights: Public domain (published 1904)
+    title: The stage of the theatre in ruins
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.116
+    - 0.18
+    - 0.941
+    - 0.804
+  - file: curid:36479596
+  - file: web:ia:greatchicagothea00everiala-n169
+    image: https://archive.org/download/greatchicagothea00everiala/page/n169.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n169/mode/1up
+    rights: Public domain (published 1904)
+    title: Firemen helping the chorus girls out of the theater cellar (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.092
+    - 0.086
+    - 0.915
+    - 0.917
+  - file: curid:107043705
+  - file: curid:37033396
+- id: curtain
+  chapter: V. The Curtain That Did Not Fall
+  date: 3.15 p.m.
+  narration: Audiences in 1903 knew what a theatre fire could do. In 1876 the Brooklyn Theatre in New York had burned, and at least two hundred and seventy eight people died. In 1881 the Ring Theatre in Vienna burned, and at least three hundred and eighty four died. That was why every modern theatre had a safety curtain, a heavy fireproof screen that could be dropped between the stage and the audience to keep a fire on its own side. The Iroquois had one too. Someone shouted to lower it, and it began to come down. Then it stopped, about twenty feet above the stage floor, caught on a light reflector that stuck out from the side of the arch. One end hung lower than the other. Through the triangle of open space beneath it, the audience could see the fire. Later, a chemist tested a piece of the curtain. It was not the woven asbestos and wire that the city required. It was mostly wood pulp. In a fire, he said, it would have been of no value at all. Nobody had ever tested whether it would come down.
+  images:
+  - file: curid:17584449
+  - file: curid:68230536
+  - file: curid:32646593
+  - file: curid:1371334
+  - file: curid:156759162
+  - file: curid:156464375
+  - file: web:ia:greatchicagothea00everiala-n14
+    image: https://archive.org/download/greatchicagothea00everiala/page/n14.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n14/mode/1up
+    rights: Public domain (published 1904)
+    title: Front rows of seats and front of the stage after the fire
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.077
+    - 0.135
+    - 0.861
+    - 0.846
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n15
+    image: https://archive.org/download/greatchicagothea00everiala/page/n15.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n15/mode/1up
+    rights: Public domain (published 1904)
+    title: Ruins on the stage
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.109
+    - 0.128
+    - 0.879
+    - 0.829
+    rotate: 90
+  - file: curid:63507580
+- id: foy
+  chapter: VI. Eddie Foy
+  date: 3.17 p.m.
+  narration: 'Eddie Foy was getting ready for his next scene. He ran to the stage, first making sure that a stagehand had taken his young son out of the building. Then he walked to the footlights, with burning pieces of scenery falling around him, and spoke to the audience. Take your time, he told them. Go out slowly. Don''t get excited. He called down to the orchestra leader to play, and some of the musicians kept playing an overture while the fire grew behind him. For a minute or two, the people on the main floor began to move calmly towards the doors. Newspapers later called Foy a hero. But the people in the balcony and in the gallery could hardly hear him, and they could see what he could not: the whole stage behind him was in flames.'
+  images:
+  - file: web:ia:greatchicagothea00everiala-n165
+    image: https://archive.org/download/greatchicagothea00everiala/page/n165.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n165/mode/1up
+    rights: Public domain (published 1904)
+    title: Rescue of the living by Chicago firemen (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.086
+    - 0.09
+    - 0.912
+    - 0.914
+  - file: web:ia:greatchicagothea00everiala-n11
+    image: https://archive.org/download/greatchicagothea00everiala/page/n11.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n11/mode/1up
+    rights: Public domain (published 1904)
+    title: Firemen rescuing the living (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.13
+    - 0.088
+    - 0.91
+    - 0.896
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n163
+    image: https://archive.org/download/greatchicagothea00everiala/page/n163.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n163/mode/1up
+    rights: Public domain (published 1904)
+    title: Carrying out the dead and the living (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.078
+    - 0.055
+    - 0.904
+    - 0.882
+  - file: web:ia:greatchicagothea00everiala-n176
+    image: https://archive.org/download/greatchicagothea00everiala/page/n176.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n176/mode/1up
+    rights: Public domain (published 1904)
+    title: Diagram showing how people got out of the gallery
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.08
+    - 0.06
+    - 0.93
+    - 0.93
+    rotate: 90
+  - file: curid:67983414
+  - file: curid:136334467
+  - file: curid:48740628
+  - file: curid:50804772
+- id: fireball
+  chapter: VII. The Wind From the Stage Door
+  date: 3.18 p.m.
+  narration: Behind the scenery, the performers and stagehands were escaping. Some ran down to the cellar and climbed out through a coal hatch. Others went out of dressing room windows. Someone opened the great double doors at the back of the stage, used for moving scenery in and out of the building. A blast of freezing December air rushed in. The roof above the stage had vents, meant to open in a fire and let the heat escape upwards. At the Iroquois they had been nailed or wired shut. With nowhere else to go, the fire was pushed out under the stuck curtain, into the auditorium. A ball of flame and burning gas rolled over the heads of the people on the main floor and up into the balcony and the gallery. At the same moment the switchboard burned, and every light in the theatre went out. The only light left was the fire.
+  images:
+  - file: web:ia:greatchicagothea00everiala-n172
+    image: https://archive.org/download/greatchicagothea00everiala/page/n172.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n172/mode/1up
+    rights: Public domain (published 1904)
+    title: 'In the theater: doors locked, panic, fire and death (drawing)'
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.099
+    - 0.094
+    - 0.919
+    - 0.904
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n162
+    image: https://archive.org/download/greatchicagothea00everiala/page/n162.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n162/mode/1up
+    rights: Public domain (published 1904)
+    title: Arch at the top of the gallery stairway (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.123
+    - 0.062
+    - 0.937
+    - 0.885
+  - file: web:ia:greatchicagothea00everiala-n167
+    image: https://archive.org/download/greatchicagothea00everiala/page/n167.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n167/mode/1up
+    rights: Public domain (published 1904)
+    title: Carrying out the victims from the second balcony (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.083
+    - 0.08
+    - 0.913
+    - 0.909
+  - file: web:ia:greatchicagothea00everiala-n372t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n372.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n372/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.043
+    - 0.104
+    - 0.807
+    - 0.451
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n372b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n372.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n372/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.046
+    - 0.547
+    - 0.81
+    - 0.893
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n373t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n373.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n373/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.012
+    - 0.103
+    - 0.776
+    - 0.439
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n373b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n373.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n373/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.0
+    - 0.546
+    - 0.782
+    - 0.898
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n374t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n374.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n374/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.06
+    - 0.109
+    - 0.818
+    - 0.457
+    rotate: 90
+- id: doors
+  chapter: VIII. Doors That Would Not Open
+  date: 3.20 p.m.
+  narration: The Iroquois had about thirty exits. Most of them were useless. Some were hidden behind heavy curtains and had no exit signs. Others were fastened with a kind of bolt, imported from Europe, called a bascule lock, which almost nobody in Chicago knew how to open. Some doors opened inwards, so that the crowd pressing against them held them shut. A saloon keeper named Frank Houseman, a former baseball player, saw an usher refusing to open one of them. He recognised the lock, because his ice box at home had the same one, and he forced it open himself. But most of the doors stayed closed. There were ornamental doors that looked like exits and led nowhere. In one passage that was not an exit at all, about two hundred people died. The worst of it was on the stairways from the gallery and the balcony, where people fell, and others fell on top of them, until the bodies were piled several feet high. Most of the dead were not burned. They were crushed, or suffocated by the smoke.
+  images:
+  - file: web:ia:greatchicagothea00everiala-n12
+    image: https://archive.org/download/greatchicagothea00everiala/page/n12.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n12/mode/1up
+    rights: Public domain (published 1904)
+    title: Jewelry and clothing of the victims of the fire
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.082
+    - 0.091
+    - 0.88
+    - 0.906
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n13
+    image: https://archive.org/download/greatchicagothea00everiala/page/n13.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n13/mode/1up
+    rights: Public domain (published 1904)
+    title: 'In front of the theater: the dead laid on the sidewalk'
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.132
+    - 0.137
+    - 0.909
+    - 0.839
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n166
+    image: https://archive.org/download/greatchicagothea00everiala/page/n166.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n166/mode/1up
+    rights: Public domain (published 1904)
+    title: Scene in Death Alley, rear of the theatre (drawing)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.104
+    - 0.088
+    - 0.931
+    - 0.91
+  - file: web:ia:greatchicagothea00everiala-n174
+    image: https://archive.org/download/greatchicagothea00everiala/page/n174.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n174/mode/1up
+    rights: Public domain (published 1904)
+    title: Looking for her children among the dead
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.108
+    - 0.173
+    - 0.93
+    - 0.817
+    rotate: 90
+  - file: curid:36479600
+  - file: web:ia:greatchicagothea00everiala-n278
+    image: https://archive.org/download/greatchicagothea00everiala/page/n278.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n278/mode/1up
+    rights: Public domain (published 1904)
+    title: Relatives trying to find their dead
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.101
+    - 0.096
+    - 0.933
+    - 0.92
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n279
+    image: https://archive.org/download/greatchicagothea00everiala/page/n279.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n279/mode/1up
+    rights: Public domain (published 1904)
+    title: Waiting their turn to get into the morgue
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.072
+    - 0.133
+    - 0.904
+    - 0.862
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n280
+    image: https://archive.org/download/greatchicagothea00everiala/page/n280.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n280/mode/1up
+    rights: Public domain (published 1904)
+    title: Police making a list of unidentified victims
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.092
+    - 0.137
+    - 0.921
+    - 0.85
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n281
+    image: https://archive.org/download/greatchicagothea00everiala/page/n281.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n281/mode/1up
+    rights: Public domain (published 1904)
+    title: Carting away the dead
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.057
+    - 0.086
+    - 0.875
+    - 0.914
+    rotate: 90
+  - file: curid:17584221
+- id: alley
+  chapter: IX. Death Alley
+  date: Couch Place, 3.25 p.m.
+  narration: Behind the theatre ran a narrow alley called Couch Place. On that side, iron fire escapes hung from the upper doors. When the doors were forced open, people came out onto narrow landings covered with ice, in thick smoke, with flames behind them. On one of them, the landing had been built two feet lower than the floor inside, and people tripped and fell as they stepped out. Some jumped. The first to fall broke the fall of those who came after them. Across the alley stood a building of Northwestern University. Students and workmen there pushed a ladder, and then planks, across the gap between the two buildings, and a few people crawled over to safety. Today the alley is still there. Chicagoans still call it Death Alley.
+  images:
+  - file: curid:149680153
+  - file: curid:129214764
+  - file: curid:79747644
+  - file: curid:76559846
+  - file: web:ia:greatchicagothea00everiala-n374b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n374.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n374/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.054
+    - 0.553
+    - 0.819
+    - 0.9
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n375t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n375.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n375/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.045
+    - 0.107
+    - 0.822
+    - 0.453
+    rotate: 90
+- id: firemen
+  chapter: X. No Alarm Box, No Telephone
+  date: 3.33 p.m.
+  narration: The Iroquois had no fire alarm box and no telephone. A stagehand had to run through the streets to the nearest fire station, Engine Company Thirteen. On the way to the theatre, at about twenty seven minutes to four, one of the firemen pulled an alarm box to call for more help. When the firemen reached the doors and climbed the stairs, the fire in the auditorium was almost out. It had burned for only a few minutes. What they found has never been forgotten in Chicago. The firemen and policemen worked for hours to separate the living from the dead. The bodies were laid in the lobby, on the sidewalk and in a restaurant next door. Everything that the crowd had dropped, shoes, hats, purses, coats and toys, was gathered up into heaps in the foyer.
+  images:
+  - file: web:texashistory:1903-12-31-palestine-daily-herald-p1-five-hundred-burned
+    image: https://texashistory.unt.edu/ark:/67531/metapth67383/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth67383/m1/1/
+    rights: Public domain (published 1903-1904)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: '''Five Hundred Burned to Death'', Palestine Daily Herald, 31 December 1903'
+  - file: curid:36921528
+  - file: web:ia:greatchicagothea00everiala-n284t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n284.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n284/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.06
+    - 0.104
+    - 0.815
+    - 0.45
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n284b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n284.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n284/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.049
+    - 0.543
+    - 0.818
+    - 0.893
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n285t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n285.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n285/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.042
+    - 0.097
+    - 0.812
+    - 0.453
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n285b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n285.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n285/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.0
+    - 0.546
+    - 0.824
+    - 0.904
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n286t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n286.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n286/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.054
+    - 0.094
+    - 0.821
+    - 0.436
+    rotate: 90
+- id: count
+  chapter: XI. Six Hundred and Two
+  date: 31 December 1903
+  narration: The final count was six hundred and two dead. About five hundred and seventy five died on the day; others died of their injuries in the weeks that followed. Most were women and children. Of the three hundred people working on and behind the stage, only five died. One of them was the aerialist Nellie Reed, the leader of the flying ballet, who was waiting high above the stage to fly out over the audience scattering carnations. She was burned and died three days later. All night, the families of Chicago went from hospital to hospital and from morgue to morgue, looking for wives and children who had gone to the matinee. The New Year celebrations across the city were cancelled. Messages of sympathy arrived from President Theodore Roosevelt, from the Lord Mayor of London and from the mayor of Vienna.
+  images:
+  - file: web:ia:greatchicagothea00everiala-n286b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n286.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n286/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.055
+    - 0.538
+    - 0.832
+    - 0.891
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n287t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n287.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n287/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.039
+    - 0.103
+    - 0.802
+    - 0.454
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n287b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n287.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n287/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.0
+    - 0.539
+    - 0.799
+    - 0.902
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n369t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n369.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n369/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.027
+    - 0.105
+    - 0.79
+    - 0.453
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n369b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n369.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n369/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.0
+    - 0.551
+    - 0.793
+    - 0.897
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n370t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n370.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n370/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.042
+    - 0.104
+    - 0.816
+    - 0.451
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n370b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n370.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n370/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.055
+    - 0.547
+    - 0.815
+    - 0.895
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n371t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n371.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n371/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.04
+    - 0.105
+    - 0.804
+    - 0.454
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n371b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n371.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n371/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.0
+    - 0.549
+    - 0.803
+    - 0.898
+    rotate: 90
+- id: blame
+  chapter: XII. Who Was to Blame
+  date: January 1904
+  narration: The investigations found that almost every safety rule in the city's own laws had been broken, and that the city had not enforced them. It was said that some inspectors had been given free tickets. The theatre's managers, Will Davis and Harry Powers, the city's building commissioner and others were arrested and charged with manslaughter. A coroner's jury blamed the mayor, Carter Harrison, as well. Harrison closed every theatre in Chicago for six weeks. But in court, the theatre's lawyers argued that the city's own ordinances were too vague to be enforced, and they delayed the cases again and again. Three years later most of the charges were dismissed. No one went to prison for the deaths of six hundred people. The Iroquois itself had hardly been damaged on the outside. Within a year it reopened under another name.
+  images:
+  - file: web:texashistory:1904-01-01-houston-post-p1-iroquois-564-seven-arrests
+    image: https://texashistory.unt.edu/ark:/67531/metapth603517/m1/1/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth603517/m1/1/
+    rights: Public domain (published 1903-1904)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: '''Five Hundred Sixty-Four'', The Houston Post, 1 January 1904 (seven arrests)'
+  - file: web:ia:greatchicagothea00everiala-n288
+    image: https://archive.org/download/greatchicagothea00everiala/page/n288.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n288/mode/1up
+    rights: Public domain (published 1904)
+    title: Will J. Davis, theater manager arrested for manslaughter
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.315
+    - 0.11
+    - 0.76
+    - 0.871
+  - file: web:ia:greatchicagothea00everiala-n273
+    image: https://archive.org/download/greatchicagothea00everiala/page/n273.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n273/mode/1up
+    rights: Public domain (published 1904)
+    title: Harry J. Powers, theater manager arrested for manslaughter
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.062
+    - 0.113
+    - 0.892
+    - 0.818
+  - file: web:ia:greatchicagothea00everiala-n283
+    image: https://archive.org/download/greatchicagothea00everiala/page/n283.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n283/mode/1up
+    rights: Public domain (published 1904)
+    title: Managers Davis and Powers giving bonds after their arrest
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.069
+    - 0.088
+    - 0.904
+    - 0.914
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n6
+    image: https://archive.org/download/greatchicagothea00everiala/page/n6.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n6/mode/1up
+    rights: Public domain (published 1904)
+    title: Carter H. Harrison, Mayor of Chicago
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.045
+    - 0.097
+    - 0.833
+    - 0.799
+  - file: web:ia:greatchicagothea00everiala-n274
+    image: https://archive.org/download/greatchicagothea00everiala/page/n274.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n274/mode/1up
+    rights: Public domain (published 1904)
+    title: Monroe Fulkerson, attorney for the Fire Department
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.1
+    - 0.065
+    - 0.933
+    - 0.89
+  - file: curid:139054920
+  - file: curid:66831510
+- id: law
+  chapter: XIII. The Law That Changed
+  date: 1904 to 1908
+  narration: Yet the Iroquois changed the theatre for ever. Within days, theatres across America and Europe were closed for inspection. In New York on New Year's Eve, some managers removed the standing room. City after city passed new laws. Every exit had to be clearly marked and lit. Exit doors had to open outwards, in the direction a crowd would push. They could be locked from the outside, but never from the inside. Safety curtains had to be real asbestos, and tested. Vents above the stage had to open by themselves. In Indianapolis, a hardware salesman named Carl Prinzler was haunted by the stories of people dying at locked doors. With an architect, Henry Dupont, and the Vonnegut Hardware Company, he designed a bar across a door that opens it when a crowd simply pushes against it. By 1908 the panic bar, sold under the name Von Duprin, was on the market. Today it is on almost every public door in the world.
+  images:
+  - file: curid:34950721
+  - file: curid:37719278
+  - file: curid:148832650
+  - file: curid:66950461
+  - file: curid:37105796
+  - file: curid:27487110
+  - file: web:ia:greatchicagothea00everiala-n10
+    image: https://archive.org/download/greatchicagothea00everiala/page/n10.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n10/mode/1up
+    rights: Public domain (published 1904)
+    title: Measuring the exit where hundreds were killed
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.062
+    - 0.09
+    - 0.868
+    - 0.91
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n8
+    image: https://archive.org/download/greatchicagothea00everiala/page/n8.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n8/mode/1up
+    rights: Public domain (published 1904)
+    title: Door to the fire escape that could not be opened
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.061
+    - 0.103
+    - 0.847
+    - 0.806
+  - file: curid:66903212
+- id: memory
+  chapter: XIV. Remembering
+  date: Chicago
+  narration: The rebuilt theatre became the Colonial in 1905, and was torn down in 1925. On its site stands another theatre, the Oriental, later renamed the Nederlander. A hospital, the Iroquois Memorial Hospital, was built with money given in memory of the victims, and for many years Chicago held a memorial service every thirtieth of December. In Montrose Cemetery there is a monument to the dead. Most people who walk through a theatre door today have never heard of the Iroquois. But every time they push a bar and the door swings outwards, every time they see a green exit sign glowing in the dark, they are using something that was paid for by the people who went to see Mr. Bluebeard on a winter afternoon in 1903.
+  images:
+  - file: web:hathi:1904-sheet-music-the-burning-iroquois-cover-theatre-facade
+    image: https://babel.hathitrust.org/cgi/pt?id=mdp.39015080988226
+    page_url: https://babel.hathitrust.org/cgi/pt?id=mdp.39015080988226
+    rights: Public domain (published 1904)
+    date: '1904'
+    credit: HathiTrust
+    title: '''The Burning Iroquois'', song sheet (Frank K. Root & Co., 1904), cover with the theatre facade'
+  - file: curid:119817838
+  - file: curid:2923656
+  - file: web:ia:greatchicagothea00everiala-n375b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n375.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n375/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.0
+    - 0.548
+    - 0.825
+    - 0.9
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n376t
+    image: https://archive.org/download/greatchicagothea00everiala/page/n376.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n376/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.051
+    - 0.105
+    - 0.825
+    - 0.438
+    rotate: 90
+  - file: web:ia:greatchicagothea00everiala-n376b
+    image: https://archive.org/download/greatchicagothea00everiala/page/n376.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n376/mode/1up
+    rights: Public domain (published 1904)
+    title: Portrait of a victim of the Iroquois Theatre fire (from Everett, 1904)
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.04
+    - 0.542
+    - 0.817
+    - 0.888
+    rotate: 90
+  - file: web:ia:iroquoistheatrer00iroq-n36
+    image: https://archive.org/download/iroquoistheatrer00iroq/page/n36.jpg
+    page_url: https://archive.org/details/iroquoistheatrer00iroq/page/n36/mode/1up
+    rights: Public domain (published 1903)
+    title: Ceiling decoration of the Iroquois Theatre, 1903
+    date: '1903'
+    credit: Iroquois Theatre souvenir programme (1903), University of Illinois at Chicago, Internet Archive
+    crop:
+    - 0.383
+    - 0.329
+    - 0.592
+    - 0.492
+- id: closing
+  narration: The theatre was called absolutely fireproof, and it did not burn down. Its walls survived. It was the people inside who had no way out. If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
+  images:
+  - file: web:ia:greatchicagothea00everiala-n9
+    image: https://archive.org/download/greatchicagothea00everiala/page/n9.jpg
+    page_url: https://archive.org/details/greatchicagothea00everiala/page/n9/mode/1up
+    rights: Public domain (published 1904)
+    title: Front view of the Iroquois Theater
+    date: '1904'
+    credit: Marshall Everett, The Great Chicago Theater Disaster (1904), Internet Archive
+    crop:
+    - 0.14
+    - 0.137
+    - 0.921
+    - 0.862
+    rotate: 90
+  - file: curid:149681308
+summary: On 30 December 1903, during a holiday matinee of Mr. Bluebeard, a spark from a stage lamp set fire to the scenery of Chicago's new Iroquois Theatre, advertised as absolutely fireproof. The safety curtain jammed, the doors were locked or hidden, and at least 602 people died, most of them women and children. The story of the warnings, Eddie Foy, Death Alley, the trials that punished no one, and the new laws that gave the world outward-opening doors, exit signs and the panic bar.
+localizations:
+  es:
+    title: 'El incendio del teatro Iroquois: 600 muertos en el teatro «absolutamente a prueba de fuego» (Chicago, 1903)'
+    subtitle: El incendio más mortífero en un solo edificio de la historia de Estados Unidos, y cómo nos dio la señal de salida y la barra antipánico
+    summary: El 30 de diciembre de 1903, durante una función de vacaciones de Mr. Bluebeard, una chispa de un foco incendió el decorado del nuevo teatro Iroquois de Chicago, anunciado como absolutamente a prueba de fuego. El telón de seguridad se atascó, las puertas estaban cerradas u ocultas y murieron al menos 602 personas, en su mayoría mujeres y niños. Las advertencias, Eddie Foy, el Callejón de la Muerte, los juicios sin condenas y las nuevas leyes que dieron al mundo las puertas que abren hacia fuera, las señales de salida y la barra antipánico.
+    chapters:
+    - Chicago, 30 de diciembre de 1903
+    - I. El mejor teatro de Chicago
+    - II. Las advertencias
+    - III. Mr. Bluebeard
+    - IV. Las tres y cuarto
+    - V. El telón que no bajó
+    - VI. Eddie Foy
+    - VII. El viento de la puerta del escenario
+    - VIII. Puertas que no se abrían
+    - IX. El Callejón de la Muerte
+    - X. Sin alarma, sin teléfono
+    - XI. Seiscientos dos
+    - XII. ¿Quién tuvo la culpa?
+    - XIII. La ley que cambió
+    - XIV. Recordar
+  pt:
+    title: 'O incêndio do Teatro Iroquois: 600 mortos no teatro «absolutamente à prova de fogo» (Chicago, 1903)'
+    subtitle: O incêndio mais mortal num único edifício da história dos Estados Unidos, e como ele nos deu a placa de saída e a barra antipânico
+    summary: Em 30 de dezembro de 1903, durante uma matinê de férias de Mr. Bluebeard, uma faísca de um refletor incendiou o cenário do novo Teatro Iroquois de Chicago, anunciado como absolutamente à prova de fogo. A cortina de segurança emperrou, as portas estavam trancadas ou escondidas e pelo menos 602 pessoas morreram, a maioria mulheres e crianças. Os avisos, Eddie Foy, o Beco da Morte, os julgamentos sem condenados e as novas leis que deram ao mundo portas que abrem para fora, placas de saída e a barra antipânico.
+    chapters:
+    - Chicago, 30 de dezembro de 1903
+    - I. O melhor teatro de Chicago
+    - II. Os avisos
+    - III. Mr. Bluebeard
+    - IV. Três e quinze
+    - V. A cortina que não desceu
+    - VI. Eddie Foy
+    - VII. O vento da porta do palco
+    - VIII. Portas que não abriam
+    - IX. O Beco da Morte
+    - X. Sem alarme, sem telefone
+    - XI. Seiscentos e dois
+    - XII. Quem foi o culpado?
+    - XIII. A lei que mudou
+    - XIV. Lembrar
+  fr:
+    title: 'L''incendie du théâtre Iroquois : 600 morts dans le théâtre « absolument ignifugé » (Chicago, 1903)'
+    subtitle: L'incendie le plus meurtrier dans un seul bâtiment de l'histoire américaine, et comment il nous a donné le panneau de sortie et la barre antipanique
+    summary: Le 30 décembre 1903, pendant une matinée de vacances de Mr. Bluebeard, une étincelle d'un projecteur enflamme le décor du nouveau théâtre Iroquois de Chicago, présenté comme absolument ignifugé. Le rideau de sécurité se bloque, les portes sont verrouillées ou cachées, et au moins 602 personnes meurent, surtout des femmes et des enfants. Les avertissements, Eddie Foy, l'Allée de la mort, les procès sans condamnation et les nouvelles lois qui ont donné au monde les portes s'ouvrant vers l'extérieur, les panneaux de sortie et la barre antipanique.
+    chapters:
+    - Chicago, 30 décembre 1903
+    - I. Le plus beau théâtre de Chicago
+    - II. Les avertissements
+    - III. Mr. Bluebeard
+    - IV. Trois heures et quart
+    - V. Le rideau qui n'est pas tombé
+    - VI. Eddie Foy
+    - VII. Le vent de la porte de scène
+    - VIII. Des portes qui ne s'ouvraient pas
+    - IX. L'Allée de la mort
+    - X. Ni alarme ni téléphone
+    - XI. Six cent deux
+    - XII. Qui était responsable ?
+    - XIII. La loi qui a changé
+    - XIV. Se souvenir
+  de:
+    title: 'Der Brand des Iroquois-Theaters: 600 Tote im „absolut feuerfesten“ Theater (Chicago, 1903)'
+    subtitle: Der tödlichste Brand in einem einzelnen Gebäude der US-Geschichte – und wie er uns das Notausgangsschild und die Panikstange brachte
+    summary: Am 30. Dezember 1903 setzte während einer Ferien-Matinee von Mr. Bluebeard ein Funke aus einem Bühnenscheinwerfer die Kulissen des neuen Iroquois-Theaters in Chicago in Brand, das als absolut feuerfest beworben wurde. Der Eiserne Vorhang klemmte, die Türen waren verschlossen oder versteckt, und mindestens 602 Menschen starben, meist Frauen und Kinder. Die Warnungen, Eddie Foy, die Todesgasse, die Prozesse ohne Verurteilung und die neuen Gesetze, die der Welt nach außen öffnende Türen, Notausgangsschilder und die Panikstange brachten.
+    chapters:
+    - Chicago, 30. Dezember 1903
+    - I. Das schönste Theater Chicagos
+    - II. Die Warnungen
+    - III. Mr. Bluebeard
+    - IV. Viertel nach drei
+    - V. Der Vorhang, der nicht fiel
+    - VI. Eddie Foy
+    - VII. Der Wind durch die Bühnentür
+    - VIII. Türen, die sich nicht öffneten
+    - IX. Die Todesgasse
+    - X. Kein Feuermelder, kein Telefon
+    - XI. Sechshundertzwei
+    - XII. Wer war schuld?
+    - XIII. Das Gesetz, das sich änderte
+    - XIV. Erinnern
