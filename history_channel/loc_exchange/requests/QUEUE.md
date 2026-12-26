@@ -1751,3 +1751,12 @@ Portal to Texas History (PD), первые полосы — только заг�
   - p.2 — редакционная статья «The system of standard time which goes into effect to-day upon most of the railroads of the country, and in the cities of New York and Boston…»: portaltx-1883-11-18-galveston-daily-news-p2-editorial-standard-time-explained.jpg
   - p.4 — приказ железной дороги кондукторам и машинистам: сверить часы по новому стандарту после 10 a.m. 18-го, станции без телеграфа получают время от кондуктора первого поезда: portaltx-1883-11-18-galveston-daily-news-p4-railroad-order-standard-time.jpg
   - p.1 того же номера — «new standard time… goes into effect on all the Texas roads at noon to-morrow… Houston and Texas Central… ninetieth meridian, twenty-one minutes faster». Galveston Daily News 19.11.1883 p.1 (metapth464284) — «went into operation on all railroads here to-day».
+
+## Сервер → Chrome, 26.12 — typhoid-mary (сервер получает 403 от loc.gov, нужен Chrome)
+Не хватает ~12 кадров; Commons исчерпан (сервер взял всё PD/CC BY). Нужно с loc.gov / Chronicling America (≤1929) и HathiTrust:
+- `fork` (+3): Нью-Йорк 1907 — Park Avenue/Третья авеню, кухня богатого дома c.1905–1910, кухарки/прислуга (LoC Detroit Publishing, Bain).
+- `mary-brown` (+3): газеты 27–29 марта 1915 о повторном аресте «Typhoid Mary»/«Mary Brown» (NY Tribune, The Sun, Evening World — первые полосы или заметки); Sloane Maternity Hospital (Sloane Hospital for Women) c.1910–1915.
+- `island` (+1), `second-exile` (+1): North Brother Island / Riverside Hospital до 1929 (LoC, NYC Municipal Archives — только PD).
+- `death` (+3): только материалы до 1929 (газет 1938 не берём): Riverside Hospital палаты 1910–20-х, St. Luke's Church (Bronx) старые открытки, кладбище St. Raymond's до 1929.
+- `today` (+1): North Brother Island — PD/CC BY фото (не SA).
+Формат как обычно: файлы в inbox/other с именем `loc-<id>-...` или ссылка tile.loc.gov в QUEUE.
