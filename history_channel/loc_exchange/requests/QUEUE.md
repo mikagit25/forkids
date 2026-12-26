@@ -1818,3 +1818,10 @@ Portal to Texas History (PD), первые полосы — только заг�
 - Вермонт 1840–1860-х: строительство железных дорог (Rutland & Burlington), рабочие с буровыми прутьями, взрывные работы, Cavendish/Proctorsville, ox cart, сельская гостиница (railway, iron, accident, doctor, coffin).
 - Barnum's American Museum 1850-х (legend: Гейдж выставлялся), Hanover/Lebanon NH 1850-х (changed).
 - Дагеротипы 1850-х рабочих с инструментами (photograph).
+
+## Сервер → Chrome, 26.12 — lemkin-genocide-word (не хватает ~48; Commons почти пуст)
+Правила серии: без фото жертв и тел, нейтрально. Нужно PD/CC0/CC BY (не SA, не NC):
+- `boy` (+6): Волковыск/Wołkowysk и окрестности до 1914 (Polona — проверять лицензию; Europeana PD), деревни Гродненской губ. 1900-е.
+- `word`, `last`, `rain`, `cases` (+22): Lemkin 1940-е–1950-е — фото, где правообладатель — US Government (NARA, Library of Congress «New York World-Telegram & Sun» collection — **no known restrictions**!), Duke/Yale 1940-е; первая страница «Axis Rule in Occupied Europe» (1944) только если в HathiTrust помечена Public Domain.
+- `un`, `convention` (+10): ООН 1946–1948 — Lake Success, Flushing Meadows, Palais de Chaillot 1948 — фото NARA / LoC World-Telegram (no known restrictions). UN Photo — нельзя (условия ООН).
+- `cold-open`, `closing`, `loss` (+8): то же; Нью-Йорк 1950-х (LoC World-Telegram).
