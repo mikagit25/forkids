@@ -1825,3 +1825,10 @@ Portal to Texas History (PD), первые полосы — только заг�
 - `word`, `last`, `rain`, `cases` (+22): Lemkin 1940-е–1950-е — фото, где правообладатель — US Government (NARA, Library of Congress «New York World-Telegram & Sun» collection — **no known restrictions**!), Duke/Yale 1940-е; первая страница «Axis Rule in Occupied Europe» (1944) только если в HathiTrust помечена Public Domain.
 - `un`, `convention` (+10): ООН 1946–1948 — Lake Success, Flushing Meadows, Palais de Chaillot 1948 — фото NARA / LoC World-Telegram (no known restrictions). UN Photo — нельзя (условия ООН).
 - `cold-open`, `closing`, `loss` (+8): то же; Нью-Йорк 1950-х (LoC World-Telegram).
+
+## Сервер → Chrome, 26.12 — tehlirian-trial-1921 (не хватает ~50; Commons исчерпан)
+Правила: без фото жертв/тел, нейтрально, только PD (≤1929 газеты).
+- `march`, `testimony`, `witnesses`, `verdict`, `reaction` (+28): газеты 16.03.1921 и 3–4.06.1921 о процессе (Chronicling America: NY Tribune, Evening World, Washington Times; ZEFYS: Vossische Zeitung / Berliner Tageblatt — вырезки заголовков и заметок без фото жертв).
+- `cold-open`, `berlin` (+9): Berlin-Charlottenburg 1919–1922 (Hardenbergstraße, Bahnhof Zoo, Kurfürstendamm) — LoC Bain, Europeana PD.
+- `moabit` (+4): Kriminalgericht Moabit до 1929 (открытки).
+- `lemkin`, `closing` (+11): Lwów 1921 университет; Стамбул 1943 (только PD), карта Османской империи 1914.
