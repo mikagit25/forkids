@@ -1775,3 +1775,15 @@ Portal to Texas History (PD), первые полосы — только заг�
 - The Daily Chieftain (Vinita) 3.07.1902 p.1 (metadc776361) — «DEPUTIES NAMED by Marshal Bennett for service in the new Western District… Bass Reeves, Muskogee»: okgateway-1902-07-03-daily-chieftain-vinita-p1-deputies-named-bass-reeves-muskogee.jpg
 - Ещё (не скачивал): Indian Chieftain 4.02.1886 (metadc70901), Tulsa Democrat 17.01.1902 p.7 (переназначение), Claremore Messenger 24.07.1903, Muskogee Cimeter 22.06.1905 и 30.08.1907, Checotah Enquirer 17.01.1902; всего 236 упоминаний «Bass Reeves» на Gateway. Фото Ривза ок. 1907 (PD) — на Commons.
 - oklahoma-land-run-1889: на Gateway есть фото самой гонки из Oklahoma Historical Society Photograph Collection, напр. «Land Run» 22.04.1889 (metadc1618771 — человек ищет участок), улица с палатками 27.04.1889 (metadc1620236), вокзал Гутри до гонки (metadc1083154), «Boomers» (metadc1624530). **Не скачивал**: на сайте статус «no copyright or licensing has been determined», использование описано как «Educational / Private Use». Сами снимки 1889 года по закону США — PD (анонимные, >120 лет), но формально лицензия не указана → решение за владельцем. Если ОК — Chrome скачает (IIIF /iiif/ark:/67531/metadcNNN/m1/1/full/full/0/default.jpg).
+
+## Решение владельца 26.12 + Chrome → сервер — oklahoma-land-run-1889
+Владелец разрешил брать фото 1889 г. из Oklahoma Historical Society Photograph Collection на Gateway (снимки 1889 — PD по закону США; кредит: «Oklahoma Historical Society / The Gateway to Oklahoma History»). Загружено 8 фото (1500 px по длинной стороне, inbox/other, префикс okgateway-ohs-landrun-…, в имени — metadc-id; описания на gateway.okhistory.org/ark:/67531/<id>/):
+- metadc1618771 — человек ищет участок под город, 22.04.1889
+- metadc1620236 — улица с палатками и толпой, 27.04.1889 (Гутри)
+- metadc1083154 — вокзал Гутри до гонки, апрель 1889
+- metadc1624530 — «Boomers»: линия фургонов на равнине
+- metadc1618147 — толпа у дома, подпись «Our Home…»
+- metadc1083095 — фургоны переправляются через реку
+- metadc1119834 — крытые фургоны бумеров
+- metadc2110296 — палатка с надписью «She Held It Down» (женщина отстояла участок) — сильный кадр
+Если нужно больше — на Gateway много фото 1889–1893 (Cherokee Strip 1893 тоже).
