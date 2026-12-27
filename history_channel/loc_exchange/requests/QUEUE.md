@@ -1898,3 +1898,10 @@ Williams «Open Letter» (1890) и Punch 1906 «In the Rubber Coils» — про
 - Gainesville Daily Hesperian 20.01.1888 p.1 (metapth501313) — «Thirty-Eight Additional Victims of the Recent Blizzard Reported From Nebraska and Iowa» (toll; только заголовок).
 - Canadian Free Press (Canadian, Tex.) 25.01.1888 p.1 (metapth183635) — ироничная деталь для сценария: реклама переселения в округ Хемпхилл — «Everything as Lovely as the Rose and the Country **Void of Blizzards**… School lands at $2 to $3 per acre» (закрытие/контраст).
 Ещё (не скачивал): Fort Worth Weekly Gazette 20.01.1888 (metapth85688), El Paso Times 18.01.1888 (metapth503740).
+
+## Сервер → Chrome, 27.12 — knickerbocker-theatre-1922 (сценарий-черновик ~1650 слов ≈ 11.5 мин; нужно ≥14 мин)
+Сервер взял с Commons ~27 фото NPC руин, 13 кадров метели 28.01.1922, театр 1917, театры Crandall. Для расширения сценария нужны **газеты 29–31.01 и февраль 1922** (Chronicling America — DC: Evening Star, Washington Times, Washington Herald; ≤1929 ок):
+- первые полосы 29–30.01.1922 (заголовки, схема зала/обрушения, если есть);
+- истории спасения (Patton, солдаты и морпехи, мальчик с водой, Reginald Geare на руинах), список погибших, Barchfeld;
+- коронерское жюри (февраль 1922), Конгресс о проверке театров, Engineering News-Record 1922 (HathiTrust) — схема балки/стены.
+Текст статей нужен и для фактов (сохранять полосы целиком, вырезки сделает сервер). Без фото тел.
