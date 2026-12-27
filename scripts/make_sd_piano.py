@@ -140,6 +140,9 @@ PROGRAMS = {
         "mutopia_beethovenlv_lvb_sonate_90_1"],
     # 30.11.2026: Bach fugues (PD editions only - Goldberg / Chopin Preludes on Mutopia are CC BY-SA, not allowed)
     6: ["bach_das_wohltemperierte_clavier_i_fuga_i_wtk1_fugue1", "bach_das_wohltemperierte_clavier_i_praeludium_iv_bwv849a", "bach_das_wohltemperierte_clavier_i_fuga_iv_bwv849b", "bach_das_wohltemperierte_clavier_i_fuga_iii_bwv848b", "bach_das_wohltemperierte_clavier_i_fuga_vi_bwv851_fugue06", "bach_das_wohltemperierte_clavier_i_fuga_viii_bwv853b", "bach_das_wohltemperierte_clavier_i_fuga_x_bwv855b", "bach_das_wohltemperierte_clavier_i_fuga_xi_bwv856_fugue11", "bach_das_wohltemperierte_clavier_i_fuga_xv_bwv860_fuga15", "bach_das_wohltemperierte_clavier_i_fuga_xvi_bwv861_fuga16", "bach_das_wohltemperierte_clavier_i_fuga_xvii_bach_fugue17", "bach_das_wohltemperierte_clavier_i_fuga_xx_bwv865_fuga20", "bach_das_wohltemperierte_clavier_i_fuga_xxiv_bwv869b", "bach_das_wohltemperierte_clavier_ii_fuga_i_wtk2fuga1", "bach_das_wohltemperierte_clavier_ii_fuga_ii_wtk2_fugue2", "mutopia_bachjs_contrapunctusxii"],
+    # 27.12.2026 owner: Schubert Impromptus complete (Mutopia, all Public Domain)
+    7: ["schubert_impromptu_d899_1", "schubert_impromptu_d899_2", "schubert_impromptu_d899_3", "schubert_impromptu_d899_4",
+        "schubert_impromptu_d935_1", "schubert_impromptu_d935_2", "schubert_impromptu_d935_3", "schubert_impromptu_d935_4"],
 }
 # 24.11.2026 owner: classical titles lead with COMPOSER and WORK (people search by composer); purpose after "|"
 TITLES = {
