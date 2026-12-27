@@ -71,8 +71,8 @@ scenes:
   - file: curid:3686643
   - file: curid:139416686
   - file: curid:24385563
-  - file: curid:89258737
   - file: curid:58235879
+  - file: curid:66894999
 - id: plaster
   chapter: II. A City of Plaster
   date: 1896–1900
@@ -254,7 +254,6 @@ scenes:
   narration: 'One of the most remarkable displays was not in a pavilion at all, but in the Palace of Social Economy. The Exhibit of American Negroes was organised by the lawyer Thomas Calloway, with Daniel Murray of the Library of Congress and the scholar W. E. B. Du Bois. Its aim was to show the progress of African Americans in the generation since slavery. It included a statuette of Frederick Douglass, four bound volumes of almost four hundred patents by Black inventors, photographs from universities such as Fisk, Howard and Tuskegee, and some five hundred photographs of African American men and women, their homes, churches and businesses. Du Bois added two studies of his own: The Georgia Negro, thirty two handmade graphs and charts, and a set of about thirty statistical graphics drawn by his students at Atlanta University. Today the whole exhibit is kept at the Library of Congress.'
   images:
   - file: curid:67042744
-  - file: curid:52723277
   - file: curid:20929993
   - file: curid:56351048
   - file: curid:32218592
@@ -343,9 +342,9 @@ scenes:
   - file: curid:24701946
   - file: curid:17678978
   - file: curid:17669601
-  - file: curid:112477324
-  - file: curid:112499928
   - file: curid:20570187
+  - file: curid:136781636
+  - file: curid:148674265
 - id: closing
   narration: 'For seven months in 1900, Paris showed the world a city of the future made of plaster and light. Much of what it promised came true: electric cities, moving pictures, recorded sound, underground railways, engines that would run the new century. Fourteen years later the same European nations whose pavilions stood side by side along the Seine were at war. The palaces are gone. What remains are the bridges, two museums, some green iron entrances to the Métro, and thousands of photographs of the summer when the twentieth century was put on display.
 
@@ -359,8 +358,8 @@ scenes:
     - 0.5
     - 0.95
   - file: curid:193294117
+  - file: curid:20935021
   - file: curid:85927193
-  - file: curid:24385552
 summary: 'On 14 April 1900 President Émile Loubet opened the Universal Exposition in Paris, which more than fifty million people visited in seven months. The real story: a temporary city of plaster palaces, the Porte Monumentale and La Parisienne, the Pont Alexandre III, the Grand and Petit Palais, the Palace of Electricity and the Water Castle, the moving sidewalk, the Grande Roue and the Globe Céleste, Lumière films, the telegraphone and the diesel engine, the Street of Nations, the Exhibit of American Negroes, the colonial pavilions, the first Métro line and Guimard''s entrances, the 1900 Olympics, the cost, and what survives. Told with photographs and prints of the time.'
 localizations:
   es:
