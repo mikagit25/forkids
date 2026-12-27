@@ -91,6 +91,10 @@ scenes:
     date: '1940'
     note: Fort Bridger
   - file: curid:32862264
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:80168651
   - file: curid:80148259
 - id: warnings
@@ -106,6 +110,10 @@ scenes:
   images:
   - file: curid:33220026
   - file: curid:87660775
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:59456451
   - file: curid:7492053
   - file: curid:59455046
@@ -267,6 +275,10 @@ scenes:
   - file: curid:67000642
   - file: curid:7202701
   - file: curid:9870717
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:12644642
 - id: reed-returns
   title: Reed Tries to Return

@@ -215,17 +215,18 @@ scenes:
 
     '
   images:
-  - file: curid:53249564
-    crop:
-    - 0.04
-    - 0.06
-    - 0.5
-    - 0.9
-  - file: curid:65994848
   - file: curid:1298525
   - file: curid:70740008
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:150766169
   - file: curid:156273202
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: aboard
   chapter: VII. Two Thousand Aboard
   date: 24 April 1865
@@ -234,18 +235,6 @@ scenes:
     '
   images:
   - file: curid:49307857
-  - file: curid:4922812
-    crop:
-    - 0.0
-    - 0.15
-    - 0.55
-    - 0.85
-  - file: curid:4922812
-    crop:
-    - 0.45
-    - 0.15
-    - 1.0
-    - 0.85
   - file: curid:68061911
   - file: web:ia:lossofsultanarem00berr-n49
     image: https://archive.org/download/lossofsultanarem00berr/page/n49.jpg
@@ -271,6 +260,10 @@ scenes:
     - 0.17
     - 0.77
     - 0.57
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: web:ia:lossofsultanarem00berr-n89
     image: https://archive.org/download/lossofsultanarem00berr/page/n89.jpg
     page_url: https://archive.org/details/lossofsultanarem00berr/page/n89/mode/1up
@@ -283,6 +276,10 @@ scenes:
     - 0.15
     - 0.8
     - 0.56
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: flood
   chapter: VIII. The Flood
   date: 25–26 April 1865
@@ -428,7 +425,6 @@ scenes:
     '
   images:
   - file: curid:2640151
-  - file: curid:68203536
   - file: curid:67744869
   - file: curid:68400140
   - file: curid:9600857
@@ -445,10 +441,13 @@ scenes:
   images:
   - file: curid:134300581
   - file: curid:197021611
-  - file: curid:71919346
   - file: curid:133276356
   - file: curid:14726397
   - file: curid:68107216
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:89387942
   - file: curid:133677425
   - file: web:ia:lossofsultanarem00berr-n235
@@ -571,10 +570,16 @@ scenes:
   images:
   - file: curid:18658142
   - file: curid:74405218
-  - file: curid:74405217
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:99173611
   - file: curid:86020616
-  - file: curid:81882289
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 summary: 'On 27 April 1865 the steamboat Sultana exploded on the Mississippi north of Memphis, killing about 1,164 people, the worst maritime disaster in American history. The real story: a steamboat built for 376 passengers, Union prisoners of war freed from Andersonville and Cahaba, Camp Fisk at Vicksburg, Captain Mason carrying the news of Lincoln''s death downriver, Reuben Hatch''s kickback, the patched boiler, more than two thousand people aboard, the photograph at Helena, the explosion at two in the morning, the rescue from the flood, the disputed death toll, the sabotage theories, why no one was ever punished, and the last survivors. Told with photographs, engravings and maps of the time.'
 localizations:
   es:

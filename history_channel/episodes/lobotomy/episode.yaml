@@ -368,6 +368,10 @@ scenes:
   - file: curid:36014336
   - file: curid:140150867
   - file: curid:8327787
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: rosemary
   title: Rosemary
   narration: 'One of their patients came from one of the most famous families in America. Rosemary Kennedy was the eldest daughter of Joseph Kennedy, and the sister of a future president. She had learned to sit up and walk later than other children, and as a young woman she had become restless and moody. In November 1941, when she was twenty three, her father arranged a lobotomy, without telling her mother. Freeman and Watts operated while she was awake, and stopped when she could no longer speak clearly. The operation destroyed much of what she had been. She could no longer walk or speak properly. She spent the rest of her long life in care, at a convent home in Wisconsin, and for years her own brothers and sisters did not know where she was. Rosemary died in 2005, at the age of eighty six.
@@ -626,6 +630,10 @@ scenes:
   images:
   - file: curid:33824028
   - file: curid:33823258
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:38564496
   - file: curid:113098625
   - file: curid:605352
@@ -657,6 +665,10 @@ scenes:
     rights: CC BY 4.0 (Wellcome Collection)
     title: Facade of mental hospital, Nottingham
     note: asylum building
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: web:wellcome:L0015470
     image: https://iiif.wellcomecollection.org/image/L0015470/full/max/0/default.jpg
     page_url: https://wellcomecollection.org/works/wujqf4sz

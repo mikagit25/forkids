@@ -60,6 +60,10 @@ scenes:
   images:
   - file: curid:36434418
   - file: curid:9481015
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:58628773
   - file: curid:64932767
   - file: curid:31931742
