@@ -1,4 +1,83 @@
-# Sacred Drift — задачи для сервера (владелец 9.12.2026)
+# Sacred Drift — задачи для сервера
+
+## НОВОЕ 27.12.2026 (владелец одобрил; из сессии Claude в чате)
+
+**Цифры Studio:** 96 просмотров за 28 дней, 27 подписчиков. Пик — 18–24.10 (≈820 за неделю), 20–26.12 — 15.
+Рекомендации дали ≈430 просмотров в неделю пика, сейчас ≈0. CTR часовых видео 1,4–2,7 %.
+Последние 6 длинных видео — медитации (0–3 просмотра), Бах «Fugues» — 10.
+**Курс:** на первом месте спокойное фортепиано, медитации — не больше одной в неделю.
+
+Порядок: A → B → C → D → E. Квота общая с EN: сначала плановые загрузки, потом эти задачи.
+
+### A. Описание канала (уже изменено в Studio 27.12)
+- Перенести текст ниже в `sacred_drift/config/channel_metadata_sd.yaml` → `channel.description`, иначе
+  `update_sd_channel.py` вернёт старое. Сам `update_sd_channel.py` для этого запускать не нужно.
+- Ключевые слова канала в том же файле: убрать healing / anxiety / chakra с первых мест, вперёд поставить
+  classical piano for sleep, calm piano, bach piano, satie, debussy, chopin, study music, sleep music, rain sounds.
+  Показать владельцу до отправки на YouTube.
+
+```
+Quiet piano and calm soundscapes for sleep, reading and focus.
+
+Sacred Drift plays Bach, Chopin, Satie, Debussy and Mozart slowly and softly, at an even volume, so the music can stay in the background while you fall asleep, study or rest.
+
+On this channel:
+🎹 Calm classical piano, with a tracklist for every programme
+🌙 Long sessions for the night
+🌧 Rain, singing bowls and ambient music
+
+How it is made: our piano programmes are rendered from public-domain scores with our own performance software and a sampled concert grand. No existing recordings are used. Ambient sessions are synthesized or made with AI music tools.
+
+New piano programmes are added regularly. Tell us in the comments which composer you would like to hear next.
+```
+
+### B. Неправильный хэндл — ссылка ведёт на ЧУЖОЙ канал
+- Наш канал: **@Sacred-Drift** (UCTAAc0Ih4PpwY9agi2tT8Gg). `@SacredDrift` — чужой канал (UC43gnMYXiO9IAmB3gw12DSw).
+- Заменить `@SacredDrift` → `@Sacred-Drift` в шаблонах описаний: `generate_sd_compilation.py` (2 места), `make_sd_short.py`,
+  `make_sd_video.py`, `make_sd_piano.py`, `generate_sacred_drift_short.py`, `generate_fire_shader.py`, `generate_fire_ambient.py`,
+  `generate_ambient_video.py`, `adapt_cnr_to_sd.py`, `live_stream.py`; в промпте `localize_video.py` (стр. ~431);
+  в комментарии `publish_queue.py` и в `CLAUDE.md` (2 места).
+- НЕ трогать: хэштег `#SacredDrift`, User-Agent `SacredDrift/1.0`. В `_TITLE_STRIP_SUFFIXES` (`localize_video.py`) старый
+  вариант оставить и добавить новый.
+- Заменить также во всех `meta_*.yaml` очереди `sacred_drift/output/queue/` и `sacred_drift/output/piano/`.
+- Уже загруженные видео (публичные и запланированные): описание и локализации через `videos.update` (50 единиц),
+  партиями не больше 90 в день, по образцу `sd_enable_embed.py`: сначала `--dry-run`, состояние в `data/`.
+  Порядок: запланированные, потом длинные по просмотрам, потом Shorts. Передавать snippet целиком (title, tags, categoryId,
+  язык), чтобы ничего не стереть. Старые описания сохранить в журнал.
+
+### C. Расписание: Ср + Сб — фортепиано, Пн — одна медитация
+- Проверить `schedule_ahead.py --list` и ответить, почему в слотах Ср/Сб вышли медитации. Предположение: в очереди кончились
+  `sd_piano_*`, и `_sort_key` в `publish_queue.py` взял `sd_comp_*`.
+- Сделать так, чтобы Ср/Сб без готового `sd_piano_*` оставались ПУСТЫМИ, а не заполнялись медитацией.
+- Уже запланированные медитации на Ср/Сб: снять `publishAt` (оставить private), НЕ удалять.
+
+### D. Повторы
+- «Awakening Journey — Morning, Yoga & Cosmic 🌅 • 1 Hour» вышло дважды за ~3 недели. Проверить, почему не сработал
+  анти-дубль: по `CLAUDE.md` в `upload_registry.json` было только 7 видео SD. Перестроить реестр для SD
+  (`build_upload_registry.py`) и проверить запланированные и очередь на одинаковые названия.
+- Повтор на канале не удалять: прислать владельцу список пар с просмотрами.
+
+### E. Следующие фортепианные программы (рендер ночью, последовательно)
+- Прислать владельцу список: какие программы 1–6 уже вышли, какие есть в запасе, у каких были заявки Content ID и чем кончились.
+- Затем предложить 4 новые, каждая с одной ясной темой: Шопен для сна; Сати целиком; Бах — медленные части; Дебюсси и Шуман вечером.
+  Только партитуры PD / CC BY (CC BY-SA нельзя). Рендер — после ответа владельца.
+- Длина: 1 час (часовые дают ≈3× просмотров против 3–10 ч); ОДНУ программу для сна сделать на 3 часа как проверку.
+- Превью: 2–3 крупных слова, портрет композитора, читается на телевизоре. Цель CTR ≥ 4 %.
+- Описание честное: «rendered from public-domain scores with our own performance software». Не писать, что играет живой пианист.
+- Без обещаний: «healing», «anxiety relief», «stay asleep all night», «No ads».
+
+### Не делать
+- Эфиры не включать. Предупреждение YouTube от 8.10 (эфир «Nature & Earth Sounds», правило «Сторонний контент») действует до 18.01.2027.
+- Shorts остаются на паузе (исправить строку «14/нед» в `CLAUDE.md`).
+- Видео закрытого канала Classical Night Relax на SD не переносить (`adapt_cnr_to_sd.py` не запускать): жалоба по DSA ещё рассматривается.
+- Ничего не удалять с канала без «да» владельца.
+
+### Отчёт
+Дописать сюда, что сделано по A–E. Контроль: 10.01 и 24.01.2027 — просмотры, показы и CTR отдельно по фортепиано и медитациям.
+
+---
+
+# Задачи от 9.12.2026
 
 Время есть, торопиться не нужно: всё делать в пределах дневной квоты API (проект kids-chanel-497308, 10 000 единиц
 в день, ОБЩИЙ с загрузками EN-канала). Загрузка = 1600, videos.update = 50, list = 1.
