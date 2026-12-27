@@ -1,0 +1,1048 @@
+title: 'The Collinwood School Fire, 1908: How 172 Children Gave Us the Fire Drill'
+intro_chapter: North Collinwood, Ohio, 4 March 1908
+subtitle: One of the deadliest school disasters in American history, and the safety rules it left behind
+slug: collinwood-school-1908
+language: en
+era:
+- 1890
+- 1925
+series: disaster-changed-the-law
+visual_context: Collinwood Ohio 1908 Lake View school fire Cleveland
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1908
+  mood: somber
+thumbnail:
+  scene: cold-open
+  big: COLLINWOOD
+  small: '1908'
+content_warning: true
+tags:
+- Collinwood school fire
+- Lake View School fire
+- Collinwood 1908
+- Cleveland history
+- school fire
+- fire drill
+- fire safety history
+- disaster history
+- Ohio history
+- '1908'
+- Iroquois Theatre fire
+- Boyertown fire
+- building codes
+- history documentary
+- Archive Tales
+references:
+- Marshall Everett, Complete Story of the Collinwood School Disaster and How Such Horrors Can Be Prevented (Cleveland, 1908)
+- Wichita Daily Times, 4 March 1908; Palestine Daily Herald, 5 March 1908
+- 'Encyclopedia of Cleveland History: Collinwood School Fire'
+- 'Wikipedia: Collinwood school fire; Rhoads Opera House fire; Our Lady of the Angels School fire'
+scenes:
+- id: cold-open
+  date: North Collinwood, Ohio, 4 March 1908
+  narration: On the morning of Ash Wednesday, the fourth of March 1908, more than three hundred children were at their desks in a brick school on the edge of Cleveland, Ohio. Before ten o'clock, the school was burning. Within an hour it was an empty shell. One hundred and seventy two children died, together with two of their teachers and a man who tried to save them. Most of them died only a few steps from the back door. It was one of the deadliest school disasters in American history, and it changed the way schools were built and the way children were taught to leave them. This is the story of the Collinwood school fire.
+  images:
+  - file: web:ia:completestoryofc00neil-n9
+    image: https://archive.org/download/completestoryofc00neil/page/n9.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n9/mode/1up
+    rights: Public domain (published 1908)
+    title: The Collinwood school, photographed while the fire still raged
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.237
+    - 0.124
+    - 0.924
+    - 0.77
+    rotate: 90
+  - file: web:texashistory:1908-03-04-wichita-daily-times-p1-collinwood
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1908)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Wichita Daily Times, 4 March 1908: bulletin on the Collinwood school fire'
+    date: '1908-03-04'
+  - file: web:ia:completestoryofc00neil-n13
+    image: https://archive.org/download/completestoryofc00neil/page/n13.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n13/mode/1up
+    rights: Public domain (published 1908)
+    title: A class of Collinwood school children, taken before the fire
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.053
+    - 0.461
+    - 0.433
+    - 0.9
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n183
+    image: https://archive.org/download/completestoryofc00neil/page/n183.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n183/mode/1up
+    rights: Public domain (published 1908)
+    title: Ruins of the Collinwood school
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.357
+    - 0.174
+    - 0.921
+    - 0.875
+    rotate: 90
+  - file: curid:134841483
+  montage: true
+- id: town
+  chapter: I. A Railroad Town
+  date: Collinwood, 1908
+  narration: Collinwood was a young village on the shore of Lake Erie, just east of Cleveland. It had grown up around the great railroad yards and shops of the Lake Shore and Michigan Southern Railway, and many of its families were working families, a good number of them immigrants, whose fathers worked for the railroad. The village had grown so fast that its schools were always full. The Lake View School was a brick building with three floors, counting the rooms under the roof, where the youngest children had their lessons. Its outer walls were of brick, but inside, the floors, the stairs and the walls were made of wood. There were stairways at the front and at the back, a door at each end, and a fire escape on the outside. Nine teachers worked there, all of them young women, under a principal, Miss Anna Moran.
+  images:
+  - file: curid:3322803
+  - file: curid:159752069
+  - file: curid:8097365
+  - file: curid:8097369
+  - file: curid:117129008
+  - file: curid:43215649
+  - file: curid:68567800
+  - file: web:ia:completestoryofc00neil-n174
+    image: https://archive.org/download/completestoryofc00neil/page/n174.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n174/mode/1up
+    rights: Public domain (published 1908)
+    title: Collinwood City Hall and fire engine house
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.167
+    - 0.116
+    - 0.778
+    - 0.871
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n12
+    image: https://archive.org/download/completestoryofc00neil/page/n12.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n12/mode/1up
+    rights: Public domain (published 1908)
+    title: Two Collinwood schoolboys (1908)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.97
+- id: morning
+  chapter: II. Ash Wednesday
+  date: 4 March 1908, 9.30 a.m.
+  narration: 'A book published a few weeks later described the morning: early spring sunshine, mothers standing in their doorways, children running up the street, throwing their books at one another. The bell rang, the day began with a prayer, and lessons started. Many of the children were brothers and sisters, and some families had three or four children in the building. The school held fire drills about once a month, one of the teachers said afterwards, and the children knew the signal well. A little more than an hour after school began, smoke began to rise from the basement, below the front stairs, where the heating pipes ran close to the wooden beams.'
+  images:
+  - file: web:ia:completestoryofc00neil-n17t
+    image: https://archive.org/download/completestoryofc00neil/page/n17.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n17/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n17b
+    image: https://archive.org/download/completestoryofc00neil/page/n17.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n17/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n18t
+    image: https://archive.org/download/completestoryofc00neil/page/n18.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n18/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n18b
+    image: https://archive.org/download/completestoryofc00neil/page/n18.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n18/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n19t
+    image: https://archive.org/download/completestoryofc00neil/page/n19.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n19/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n19b
+    image: https://archive.org/download/completestoryofc00neil/page/n19.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n19/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n20t
+    image: https://archive.org/download/completestoryofc00neil/page/n20.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n20/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n20b
+    image: https://archive.org/download/completestoryofc00neil/page/n20.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n20/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+- id: alarm
+  chapter: III. The Alarm
+  date: about 9.40 a.m.
+  narration: The janitor, Fritz Hirter, was sweeping in the basement. According to his testimony, three little girls came running through and told him there was a fire, and he saw a wisp of smoke curling from under the front stairway. A girl named Emma Neibert also said that she had seen the fire and raised the alarm. Hirter ran upstairs and gave the signal for a fire drill, three taps on the gong, and then, he said, he ran to throw open the doors at the front and the back. Three of his own children were in the school. Nobody knows for certain how the fire began. Some blamed the furnace, some an overheated pipe against a wooden beam, some children playing in a closet under the stairs. What is certain is that it started under the front staircase, that it climbed the open stairwell like a chimney, and that within minutes the halls were full of smoke.
+  images:
+  - file: web:ia:completestoryofc00neil-n170
+    image: https://archive.org/download/completestoryofc00neil/page/n170.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n170/mode/1up
+    rights: Public domain (published 1908)
+    title: The heating plant under the front entrance, where the fire started
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.036
+    - 0.113
+    - 0.906
+    - 0.873
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n172
+    image: https://archive.org/download/completestoryofc00neil/page/n172.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n172/mode/1up
+    rights: Public domain (published 1908)
+    title: Fritz Hirter, the janitor, who lost three of his own children in the fire
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.03
+    - 0.296
+    - 0.367
+    - 0.692
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n168
+    image: https://archive.org/download/completestoryofc00neil/page/n168.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n168/mode/1up
+    rights: Public domain (published 1908)
+    title: Emma Neibert, the girl who discovered the fire and gave the alarm
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.007
+    - 0.117
+    - 0.872
+    - 0.873
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n8
+    image: https://archive.org/download/completestoryofc00neil/page/n8.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n8/mode/1up
+    rights: Public domain (published 1908)
+    title: Diagram of the Lake View School fire (1908)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.97
+  - file: web:ia:completestoryofc00neil-n21t
+    image: https://archive.org/download/completestoryofc00neil/page/n21.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n21/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n21b
+    image: https://archive.org/download/completestoryofc00neil/page/n21.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n21/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n22t
+    image: https://archive.org/download/completestoryofc00neil/page/n22.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n22/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+- id: stairs
+  chapter: IV. The Front Stairs
+  date: 9.45 a.m.
+  narration: When the gong sounded, the children closed their books, stood up and formed lines, as they had done so many times before. Some of the youngest were laughing. They thought it was a drill. Then the classes reached the stairs and saw smoke pouring up the front stairway and flames shooting up from the basement. The orderly lines broke. Those who ran out through the front door in the first moments escaped. But the front was soon cut off, and hundreds of children turned towards the back stairs, all at once, from every floor of the building.
+  images:
+  - file: web:ia:completestoryofc00neil-n22b
+    image: https://archive.org/download/completestoryofc00neil/page/n22.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n22/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n23t
+    image: https://archive.org/download/completestoryofc00neil/page/n23.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n23/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n23b
+    image: https://archive.org/download/completestoryofc00neil/page/n23.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n23/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n248t
+    image: https://archive.org/download/completestoryofc00neil/page/n248.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n248/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n248b
+    image: https://archive.org/download/completestoryofc00neil/page/n248.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n248/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n250t
+    image: https://archive.org/download/completestoryofc00neil/page/n250.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n250/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n11
+    image: https://archive.org/download/completestoryofc00neil/page/n11.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n11/mode/1up
+    rights: Public domain (published 1908)
+    title: 'Cartoon: mourning for Collinwood (1908)'
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.97
+- id: vestibule
+  chapter: V. The Back Door
+  date: 9.50 a.m.
+  narration: The worst of the disaster happened at the back of the building. Of the double doors at the bottom, one was fastened at the top, and the other was closed. In front of them was a narrow vestibule, made narrower by wooden partitions, and a short flight of steps. As the children rushed down, the first ones fell on the steps. Others fell over them. In a few moments the narrow passage was blocked by a pile of children, and those behind could not get out. Men from the neighbourhood pulled at the children from outside, but the pile was jammed so tightly that they could not free them. The fire reached the stairway behind them. Most of those who died, died there, a few steps from the open door.
+  images:
+  - file: web:ia:completestoryofc00neil-n171
+    image: https://archive.org/download/completestoryofc00neil/page/n171.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n171/mode/1up
+    rights: Public domain (published 1908)
+    title: The rear door where scores of children perished
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.131
+    - 0.108
+    - 0.933
+    - 0.851
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n178
+    image: https://archive.org/download/completestoryofc00neil/page/n178.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n178/mode/1up
+    rights: Public domain (published 1908)
+    title: Fritz Hirter making a diagram in the sand for Fire Marshal Brockman
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.065
+    - 0.12
+    - 0.892
+    - 0.879
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n182
+    image: https://archive.org/download/completestoryofc00neil/page/n182.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n182/mode/1up
+    rights: Public domain (published 1908)
+    title: The building inspectors and fire marshal after the fire
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.038
+    - 0.114
+    - 0.904
+    - 0.87
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n250b
+    image: https://archive.org/download/completestoryofc00neil/page/n250.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n250/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n251t
+    image: https://archive.org/download/completestoryofc00neil/page/n251.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n251/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n251b
+    image: https://archive.org/download/completestoryofc00neil/page/n251.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n251/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n252t
+    image: https://archive.org/download/completestoryofc00neil/page/n252.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n252/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n252b
+    image: https://archive.org/download/completestoryofc00neil/page/n252.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n252/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+- id: teachers
+  chapter: VI. The Teachers
+  date: 9.50 a.m.
+  narration: 'The nine teachers had only minutes to decide what to do. Miss Laura Bodey kept her class in line and led it through a classroom to the fire escape, and stood on the iron steps lifting the children down. Almost all of them lived. Miss Ruby Irwin ordered her pupils to run through the smoke to the front door; those who followed her escaped. Miss Ethel Rose saved all but three of her class. Some teachers climbed out of the windows with the children. Miss Pearl Lynn was dragged out unconscious from beneath the children by a policeman. Two teachers died. Miss Grace Fiske stayed with her youngest pupils, the six year olds, when she might have climbed out of a window. Miss Katherine Weiler threw herself into the crowd on the stairs, pushing the children back towards the fire escape. The last words people remembered from her were: quiet, children, quiet. Go back to the fire escape.'
+  images:
+  - file: web:ia:completestoryofc00neil-n253t
+    image: https://archive.org/download/completestoryofc00neil/page/n253.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n253/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n253b
+    image: https://archive.org/download/completestoryofc00neil/page/n253.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n253/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n254t
+    image: https://archive.org/download/completestoryofc00neil/page/n254.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n254/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n254b
+    image: https://archive.org/download/completestoryofc00neil/page/n254.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n254/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n255t
+    image: https://archive.org/download/completestoryofc00neil/page/n255.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n255/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n255b
+    image: https://archive.org/download/completestoryofc00neil/page/n255.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n255/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n256t
+    image: https://archive.org/download/completestoryofc00neil/page/n256.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n256/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n256b
+    image: https://archive.org/download/completestoryofc00neil/page/n256.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n256/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+- id: firemen
+  chapter: VII. Too Late
+  date: 10 a.m.
+  narration: Collinwood had a small fire department, with a horse drawn hook and ladder and a single engine. When it arrived, the upper floors were already burning, and its ladders could not reach the highest windows. Parents ran from their homes and from the railroad shops. They saw the building burn and could do nothing. Within less than an hour the roof and floors had fallen into the basement, and only the brick walls were left standing.
+  images:
+  - file: web:ia:completestoryofc00neil-n169
+    image: https://archive.org/download/completestoryofc00neil/page/n169.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n169/mode/1up
+    rights: Public domain (published 1908)
+    title: The Collinwood fire department hook and ladder
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.433
+    - 0.116
+    - 0.941
+    - 0.875
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n173
+    image: https://archive.org/download/completestoryofc00neil/page/n173.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n173/mode/1up
+    rights: Public domain (published 1908)
+    title: The Collinwood gas fire engine
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.389
+    - 0.125
+    - 0.927
+    - 0.88
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n180
+    image: https://archive.org/download/completestoryofc00neil/page/n180.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n180/mode/1up
+    rights: Public domain (published 1908)
+    title: Getting the last of the dead out of the building
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.019
+    - 0.109
+    - 0.833
+    - 0.632
+    rotate: 90
+  - file: curid:117241148
+  - file: curid:14989745
+- id: parents
+  chapter: VIII. Searching
+  date: 4 to 5 March 1908
+  narration: All that day and through the night, parents searched for their children. A large storehouse of the railroad near the station was turned into a temporary morgue. Fathers and mothers walked along the rows, trying to recognise a shoe, a ribbon, a piece of a coat. Some families had lost every child they had. The janitor, Fritz Hirter, who had tried to open the doors, lost three of his. Many of the dead could not be recognised at all.
+  images:
+  - file: web:ia:completestoryofc00neil-n175
+    image: https://archive.org/download/completestoryofc00neil/page/n175.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n175/mode/1up
+    rights: Public domain (published 1908)
+    title: Parents of the dead children rushing to the morgue
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.302
+    - 0.117
+    - 0.93
+    - 0.871
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n177
+    image: https://archive.org/download/completestoryofc00neil/page/n177.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n177/mode/1up
+    rights: Public domain (published 1908)
+    title: The Lake Shore Railroad storehouse used as a morgue
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.355
+    - 0.127
+    - 0.927
+    - 0.751
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n15
+    image: https://archive.org/download/completestoryofc00neil/page/n15.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n15/mode/1up
+    rights: Public domain (published 1908)
+    title: Parents in the morgue looking for their children
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.101
+    - 0.123
+    - 0.907
+    - 0.874
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n179
+    image: https://archive.org/download/completestoryofc00neil/page/n179.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n179/mode/1up
+    rights: Public domain (published 1908)
+    title: A wagon carrying children to the morgue
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.379
+    - 0.127
+    - 0.933
+    - 0.88
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n176
+    image: https://archive.org/download/completestoryofc00neil/page/n176.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n176/mode/1up
+    rights: Public domain (published 1908)
+    title: Delivering the dead at the morgue
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.055
+    - 0.119
+    - 0.902
+    - 0.876
+    rotate: 90
+- id: count
+  chapter: IX. One Hundred and Seventy Two
+  date: March 1908
+  narration: 'When the count was finished, one hundred and seventy two children had died, along with two teachers and a rescuer. The children were from six to fourteen years old. Nearly every street in North Collinwood had lost someone. The village of a few thousand people held funerals for days. The book of 1908 printed the list of the dead, one name after another, each with an age and a street: Hirter, Eda, aged eight, Collamer Street. Hirter, Helena, aged thirteen. Hirter, Walter. Page after page of children from the same few streets, many of them brothers and sisters. Next to the list, the book printed their photographs, sent in by the families: boys in their best jackets, girls with ribbons in their hair, posed in a photographer''s studio. Newspapers across the country carried the news on their front pages, and the photographs of the school''s empty walls became one of the most familiar images of the year.'
+  images:
+  - file: web:ia:completestoryofc00neil-n16
+    image: https://archive.org/download/completestoryofc00neil/page/n16.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n16/mode/1up
+    rights: Public domain (published 1908)
+    title: A row of the dead at the morgue
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.129
+    - 0.919
+    - 0.886
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n181
+    image: https://archive.org/download/completestoryofc00neil/page/n181.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n181/mode/1up
+    rights: Public domain (published 1908)
+    title: A row of the children's bodies in the temporary morgue
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.128
+    - 0.315
+    - 0.934
+    - 0.87
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n257t
+    image: https://archive.org/download/completestoryofc00neil/page/n257.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n257/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n257b
+    image: https://archive.org/download/completestoryofc00neil/page/n257.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n257/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n258t
+    image: https://archive.org/download/completestoryofc00neil/page/n258.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n258/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n258b
+    image: https://archive.org/download/completestoryofc00neil/page/n258.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n258/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n259t
+    image: https://archive.org/download/completestoryofc00neil/page/n259.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n259/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+- id: janitor
+  chapter: X. The Janitor
+  date: March 1908
+  narration: 'In the first days, most of the anger in Collinwood fell on the janitor. Rumours spread that he had let the furnace run too hot, or that he had locked a door. One father, mad with grief, tried to attack him, and the police put a guard on his house. Hirter told investigators that the morning had been mild, and that he had kept the fire lower than usual. On the Friday after the fire, he and his wife buried three of their children: Helena, Walter and little Ida. According to one account, Walter had been among the first to get out, but ran back into the building to find his eight year old sister, and died with her. Five hundred people gathered outside the house during the funeral, and six extra policemen were sent to keep order. Nobody touched the family that day. Many years later, the youngest Hirter daughter, Ella, who had escaped with her father, would be the last survivor of the fire.'
+  images:
+  - file: web:ia:completestoryofc00neil-n14
+    image: https://archive.org/download/completestoryofc00neil/page/n14.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n14/mode/1up
+    rights: Public domain (published 1908)
+    title: Fire Marshal Brockman interviewing Hirter, the janitor, after the fire
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.014
+    - 0.122
+    - 0.88
+    - 0.879
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n259b
+    image: https://archive.org/download/completestoryofc00neil/page/n259.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n259/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n261t
+    image: https://archive.org/download/completestoryofc00neil/page/n261.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n261/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n261b
+    image: https://archive.org/download/completestoryofc00neil/page/n261.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n261/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: web:ia:completestoryofc00neil-n263t
+    image: https://archive.org/download/completestoryofc00neil/page/n263.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n263/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+  - file: web:ia:completestoryofc00neil-n263b
+    image: https://archive.org/download/completestoryofc00neil/page/n263.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n263/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+  - file: curid:79327686
+- id: blame
+  chapter: XI. Who Was to Blame
+  date: March 1908
+  narration: Who was responsible? Some blamed the school board, which had built a wooden building to save money, and the architect. Others blamed the narrow back entrance, and the old belief that the doors had opened inwards, which was not true. The state fire marshal investigated. The coroner held a hearing within a few weeks, and found that the fire had been caused by the heating pipes, but held nobody legally responsible. Many parents were angry. They believed that the building itself had killed their children.
+  images:
+  - file: web:texashistory:1908-03-05-palestine-daily-herald-p1-collinwood
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1908)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Palestine Daily Herald, 5 March 1908: Board of Education investigating'
+    date: '1908-03-05'
+  - file: curid:114633890
+  - file: curid:117222752
+  - file: curid:149211206
+- id: memorial
+  chapter: XII. The Unidentified
+  date: Lake View Cemetery, 1908
+  narration: Nineteen children could not be identified. They were buried together in a single grave at Lake View Cemetery in Cleveland, where a monument now stands over them. The school's ruins were pulled down. The school board wanted to build a new school on the same spot, but the parents refused, and the land became a memorial garden. A new school, the Collinwood Memorial School, was built next to it, and this time it was designed to resist fire. In 1910, Collinwood voted to join the city of Cleveland.
+  images:
+  - file: curid:67880187
+  - file: web:ia:completestoryofc00neil-n39
+    image: https://archive.org/download/completestoryofc00neil/page/n39.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n39/mode/1up
+    rights: Public domain (published 1908)
+    title: '''In memory of the unidentified dead, Collinwood school fire, March 4, 1908'' (drawing, 1908)'
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.03
+    - 0.03
+    - 0.97
+    - 0.97
+  - file: curid:114638529
+  - file: curid:149211205
+  - file: curid:66585623
+- id: book
+  chapter: XIII. The Book of 1908
+  date: Spring 1908
+  narration: 'Within weeks, a book appeared in the shops: the Complete Story of the Collinwood School Disaster, and How Such Horrors Can Be Prevented. Like many books of its time, it was written in a hurry and sold door to door. It gathered newspaper reports, the stories of teachers and survivors, photographs of the ruins and portraits of the children, sent in by their families. Many of the photographs in this film come from it. But the book also made an argument. The safety of every schoolchild in the land, it said, depended on the strict enforcement of the building laws. Schools should be lower, built of fireproof materials, with wide, straight stairways, and with fire escapes separated from the building and opening off every classroom. Schoolhouses should be inspected regularly, and the heating checked. It even printed a design for a model school, with a tower at each corner, so that every room had its own way out. Collinwood was not the only warning that winter. Just seven weeks earlier, on the thirteenth of January 1908, a fire in the Rhoads Opera House in Boyertown, Pennsylvania, had killed about one hundred and seventy people during a church play.'
+  images:
+  - file: curid:66623748
+  - file: curid:36632913
+  - file: curid:27487110
+  - file: curid:194732265
+- id: law
+  chapter: XIV. The Law That Changed
+  date: 1908 and after
+  narration: 'The disaster at Collinwood came only four years after the Iroquois Theatre fire in Chicago, and once again the country asked how such a thing could happen. In Ohio and across the United States, school buildings were inspected, and many were found to be just as dangerous. New rules followed: more exits, stairways enclosed in fireproof walls, doors that opened outwards with nothing to block them, fire escapes, and alarms. And above all, regular fire drills, so that every child would know, without thinking, how to leave the building quickly, and in order. The lesson had to be learned more than once. Fifty years later, in December 1958, a fire at Our Lady of the Angels School in Chicago killed ninety two children and three nuns, and led to another wave of new rules, including sprinklers and fire alarms connected to the fire department. The fire drill that children still practise in schools today owes much to the children of Collinwood, and to those who came after them.'
+  images:
+  - file: curid:66950461
+  - file: curid:51440557
+  - file: curid:151760715
+- id: closing
+  narration: The last survivor of the fire, Ella Hirter, the janitor's youngest daughter, died in 2001, at the age of ninety nine. In 2003 the State of Ohio placed a historical marker at the site. Every time a school bell rings for a fire drill, and children walk out in two lines, they are following a lesson that was learned in Collinwood on a winter morning in 1908. If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
+  images:
+  - file: curid:114638412
+  - file: curid:147846482
+summary: On Ash Wednesday, 4 March 1908, fire broke out under the stairs of the Lake View School in North Collinwood, Ohio. 172 children, two teachers and a rescuer died, most of them in the narrow passage at the back door. The story of the alarm, the teachers who saved their classes, the janitor who lost three children, the unidentified dead, and the new rules for schools and fire drills.
+localizations:
+  es:
+    title: 'El incendio de la escuela de Collinwood, 1908: cómo 172 niños nos dieron el simulacro de incendio'
+    subtitle: Uno de los peores desastres escolares de la historia de Estados Unidos, y las normas de seguridad que dejó
+    summary: El miércoles de ceniza, 4 de marzo de 1908, estalló un incendio bajo la escalera de la escuela Lake View de North Collinwood, Ohio. Murieron 172 niños, dos maestras y un rescatador, la mayoría en el estrecho pasillo de la puerta trasera. La alarma, las maestras que salvaron a sus clases, el conserje que perdió a tres hijos, los muertos sin identificar y las nuevas normas para escuelas y simulacros.
+    chapters:
+    - North Collinwood, Ohio, 4 de marzo de 1908
+    - I. Un pueblo ferroviario
+    - II. Miércoles de ceniza
+    - III. La alarma
+    - IV. La escalera delantera
+    - V. La puerta trasera
+    - VI. Las maestras
+    - VII. Demasiado tarde
+    - VIII. La búsqueda
+    - IX. Ciento setenta y dos
+    - X. El conserje
+    - XI. ¿Quién tuvo la culpa?
+    - XII. Los no identificados
+    - XIII. El libro de 1908
+    - XIV. La ley que cambió
+  pt:
+    title: 'O incêndio da escola de Collinwood, 1908: como 172 crianças nos deram o simulado de incêndio'
+    subtitle: Um dos piores desastres escolares da história dos EUA e as regras de segurança que ele deixou
+    summary: Na Quarta-feira de Cinzas, 4 de março de 1908, um incêndio começou sob a escada da escola Lake View, em North Collinwood, Ohio. Morreram 172 crianças, duas professoras e um socorrista, a maioria no corredor estreito da porta dos fundos. O alarme, as professoras que salvaram suas turmas, o zelador que perdeu três filhos, os mortos não identificados e as novas regras para escolas e simulados.
+    chapters:
+    - North Collinwood, Ohio, 4 de março de 1908
+    - I. Uma cidade ferroviária
+    - II. Quarta-feira de Cinzas
+    - III. O alarme
+    - IV. A escada da frente
+    - V. A porta dos fundos
+    - VI. As professoras
+    - VII. Tarde demais
+    - VIII. A busca
+    - IX. Cento e setenta e dois
+    - X. O zelador
+    - XI. De quem foi a culpa?
+    - XII. Os não identificados
+    - XIII. O livro de 1908
+    - XIV. A lei que mudou
+  fr:
+    title: 'L''incendie de l''école de Collinwood, 1908 : comment 172 enfants nous ont donné l''exercice d''évacuation'
+    subtitle: L'une des pires catastrophes scolaires de l'histoire américaine, et les règles de sécurité qu'elle a laissées
+    summary: Le mercredi des Cendres, 4 mars 1908, un incendie éclate sous l'escalier de l'école Lake View de North Collinwood, dans l'Ohio. 172 enfants, deux institutrices et un sauveteur meurent, la plupart dans l'étroit couloir de la porte arrière. L'alarme, les institutrices qui ont sauvé leurs classes, le concierge qui a perdu trois enfants, les morts non identifiés et les nouvelles règles pour les écoles et les exercices d'évacuation.
+    chapters:
+    - North Collinwood, Ohio, 4 mars 1908
+    - I. Une ville de chemin de fer
+    - II. Mercredi des Cendres
+    - III. L'alarme
+    - IV. L'escalier de devant
+    - V. La porte de derrière
+    - VI. Les institutrices
+    - VII. Trop tard
+    - VIII. Les recherches
+    - IX. Cent soixante-douze
+    - X. Le concierge
+    - XI. À qui la faute ?
+    - XII. Les inconnus
+    - XIII. Le livre de 1908
+    - XIV. La loi qui a changé
+  de:
+    title: 'Der Schulbrand von Collinwood 1908: Wie 172 Kinder uns die Feuerübung gaben'
+    subtitle: Eine der schlimmsten Schulkatastrophen der US-Geschichte – und die Sicherheitsregeln, die sie hinterließ
+    summary: Am Aschermittwoch, dem 4. März 1908, brach unter der Treppe der Lake View School in North Collinwood, Ohio, ein Feuer aus. 172 Kinder, zwei Lehrerinnen und ein Helfer starben, die meisten im engen Gang an der Hintertür. Der Alarm, die Lehrerinnen, die ihre Klassen retteten, der Hausmeister, der drei Kinder verlor, die nicht identifizierten Toten und die neuen Regeln für Schulen und Feuerübungen.
+    chapters:
+    - North Collinwood, Ohio, 4. März 1908
+    - I. Eine Eisenbahnstadt
+    - II. Aschermittwoch
+    - III. Der Alarm
+    - IV. Die vordere Treppe
+    - V. Die Hintertür
+    - VI. Die Lehrerinnen
+    - VII. Zu spät
+    - VIII. Die Suche
+    - IX. Einhundertzweiundsiebzig
+    - X. Der Hausmeister
+    - XI. Wer war schuld?
+    - XII. Die Unbekannten
+    - XIII. Das Buch von 1908
+    - XIV. Das Gesetz, das sich änderte
