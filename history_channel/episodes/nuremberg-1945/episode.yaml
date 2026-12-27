@@ -104,10 +104,22 @@ scenes:
     '
   images:
   - file: curid:153950822
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:19739925
   - file: curid:2542368
   - file: curid:135064193
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:145138240
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   maps:
   - match: He was taken to a prisoner of war camp in Luxembourg
     sentences: 1

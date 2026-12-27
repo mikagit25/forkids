@@ -110,10 +110,22 @@ scenes:
     '
   images:
   - file: curid:78634180
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:78382999
   - file: curid:78382998
   - file: curid:26164456
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:78634179
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:33492878
 - id: revolt
   chapter: V. The Revolt Begins

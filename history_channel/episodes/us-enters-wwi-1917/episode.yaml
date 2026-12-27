@@ -68,6 +68,7 @@ scenes:
     - 0
     - 1
     - 1
+    rotate: -90
   - file: curid:62642797
   - file: curid:62428167
   - file: curid:16604859
