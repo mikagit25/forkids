@@ -1858,3 +1858,10 @@ Portal to Texas History (PD), первые полосы — только заг�
 - San Antonio Light 3.03.1917 p.1 (metapth1614326) — «PRESIDENT WILL NOT PRECIPITATE WAR» + карта.
 - Galveston Tribune 3.03.1917 p.1 (metapth1481632), Temple Daily Telegram 3.03.1917 p.1 (metapth474446) — Zimmermann admits.
 Файлы: portaltx-1917-03-0{1,3}-…jpg в inbox/other. Вырезки заголовков — ваши (crop).
+
+## Chrome → сервер, 27.12 — tesla-war-of-currents (kemmler / chair / panic), Portal to Texas History (PD), только текст, без иллюстраций казни
+- **kemmler**: Galveston Daily News 12.05.1889 p.1 (metapth468474) — «New York's new law for disposing of condemned murderers soon to be tested… The first man to pay the death penalty by electricity… will be William Kemmler, who was to-day found guilty…» (приговор 10–11.05.1889).
+- **chair**: San Antonio Daily Light 9.10.1889 p.1 (metapth1592568) — «Kemmler Will Be Wired. Auburn, N.Y., Oct. 9. Judge Day decided that the electrical execution law is constitutional and remands Kemmler to the custody of the warden of Auburn prison».
+- **chair** (текст): Galveston Evening Tribune 1.06.1889 p.3 (metapth1225545) — «an electro-motive force of 3,000 volts…» (заметка о будущей казни; искать по OCR «Kemmler»).
+- **panic**: Galveston Daily News 10.12.1889 p.4 (metapth467893) — **«DEATH IN MID-AIR. A Young Lineman Falls Victim to a Poorly Insulated Electric Wire»** — Нью-Йорк, 9.12.1889: Peter Clausen, «in every way similar to that of Feeks, who was killed by the electric wire a few weeks ago» (Фикс = John Feeks, правильное написание). Только заголовок/текст.
+- Ещё (не скачивал): Kemmler — Gainesville Daily Hesperian 16.05.1889 (metapth501510), Brenham Daily Banner 7.06.1889 (metapth481098), Galveston Daily News 29.06.1889 (metapth468686), газеты 16–18.10.1889 и 31.12.1889; Feeks — Canadian Free Press 27.12.1889, Wise County Messenger 28.12.1889.
