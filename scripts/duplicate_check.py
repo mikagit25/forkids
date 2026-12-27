@@ -40,7 +40,8 @@ def normalize_title(title: str) -> str:
 
 def title_similarity(a: str, b: str) -> float:
     """Jaccard similarity on word sets."""
-    wa, wb = set(normalize_title(a).split()), set(normalize_title(b).split())
+    from title_clean import strip_duration   # 27.12.2026: '… • 1 Hour' and '… • 3 Hours' are the same title
+    wa, wb = set(normalize_title(strip_duration(a)).split()), set(normalize_title(strip_duration(b)).split())
     if not wa or not wb:
         return 0.0
     return len(wa & wb) / len(wa | wb)
