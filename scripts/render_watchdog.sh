@@ -9,7 +9,7 @@
 set -euo pipefail
 cd /opt/kids_channel
 
-BOT_TOKEN="8931668276:AAHU58_vHoswhBnpOhc4wH3w0jimATkC7m8"
+BOT_TOKEN="$(cat /opt/kids_channel/credentials/telegram_bot_token.txt 2>/dev/null)"
 CHAT_ID="209381269"
 LOCK_FILE="/tmp/kids_render_watchdog.lock"
 RUNNER_SCRIPT="scripts/run_renders_sequential.sh"

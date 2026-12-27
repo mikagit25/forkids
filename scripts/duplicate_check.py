@@ -72,7 +72,7 @@ def register_upload(channel: str, video_id: str, title: str) -> None:
 
 def _send_telegram(text: str):
     import urllib.request
-    BOT_TOKEN = "8931668276:AAHU58_vHoswhBnpOhc4wH3w0jimATkC7m8"
+    from tg_token import BOT_TOKEN  # credentials/telegram_bot_token.txt
     CHAT_ID   = "209381269"
     try:
         payload = json.dumps({"chat_id": CHAT_ID, "text": text}).encode()

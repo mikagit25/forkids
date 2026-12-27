@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-BOT_TOKEN    = "8931668276:AAHU58_vHoswhBnpOhc4wH3w0jimATkC7m8"
+from tg_token import BOT_TOKEN  # credentials/telegram_bot_token.txt
 CHAT_ID      = "209381269"
 WEB_SECRET   = ROOT / "credentials" / "client_secret_kids_web.json"
 CALLBACK_URL = "https://medmind.pro/api/v1/auth/youtube/callback"

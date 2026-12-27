@@ -51,7 +51,7 @@ COL = {
     'youtube_id_id': 10, 'notes': 11, 'created': 12, 'updated': 13,
 }
 
-BOT_TOKEN = "8931668276:AAHU58_vHoswhBnpOhc4wH3w0jimATkC7m8"
+from tg_token import BOT_TOKEN  # credentials/telegram_bot_token.txt
 CHAT_ID   = "209381269"
 
 # ── Helpers ───────────────────────────────────────────────────────────────────

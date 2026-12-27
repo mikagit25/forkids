@@ -757,7 +757,9 @@ def main():
     except ImportError:
         _dup_check_available = False
 
-    for mp4_path in ready_queue[:limit]:
+    for mp4_path in ready_queue:   # 27.12.2026: a skipped duplicate no longer uses up the slot - take the next file
+        if uploaded >= limit:
+            break
         metadata = load_sidecar(mp4_path) or match_metadata(mp4_path.name, plan)
 
         # --- Duplicate guard ---
@@ -873,6 +875,7 @@ def main():
             uploaded += 1
         else:
             failed += 1
+            break      # real upload failure: stop (do not burn quota on the rest of the queue)
 
     print(f"\n{'='*50}")
     print(f"  Uploaded: {uploaded}   Failed: {failed}")

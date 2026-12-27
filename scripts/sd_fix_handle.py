@@ -15,6 +15,8 @@ import re
 import time
 from pathlib import Path
 
+from googleapiclient.errors import HttpError
+
 from sd_enable_embed import client, SD_CHANNEL, ROOT
 
 STATE = ROOT / "data" / "sd_handle_fix_done.json"
@@ -68,7 +70,7 @@ def main():
     print(f"{len(vids)} videos; with @SacredDrift: {len(todo)} public/scheduled ({n_s} scheduled), "
           f"{len(rest)} private/unlisted without date (not touched); this run: {min(a.max, len(todo))} "
           f"= {50 * min(a.max, len(todo))} quota units")
-    n = 0
+    n = errors = 0
     for v in todo[:a.max]:
         sn = {k: v["snippet"][k] for k in SNIP if k in v["snippet"]}
         sn["description"] = fix(sn.get("description"))
@@ -87,12 +89,23 @@ def main():
             f.write(json.dumps({"id": v["id"], "t": time.strftime("%Y-%m-%d %H:%M"), "title": sn["title"],
                                 "old_description": v["snippet"].get("description", ""),
                                 "old_localizations": v.get("localizations") or {}}, ensure_ascii=False) + "\n")
-        yt.videos().update(part=parts, body=body).execute()
+        try:
+            yt.videos().update(part=parts, body=body).execute()
+        except HttpError as e:
+            msg = str(e)
+            with LOG.open("a") as f:
+                f.write(json.dumps({"id": v["id"], "t": time.strftime("%Y-%m-%d %H:%M"), "error": msg[:500]}) + "\n")
+            if "quotaExceeded" in msg or "dailyLimitExceeded" in msg:
+                print("quota exceeded — stop for today")
+                break
+            print(f"  ⚠ {v['id']} failed, skipped: {msg[:160]}")
+            errors += 1
+            continue
         done.add(v["id"])
         n += 1
         STATE.write_text(json.dumps(sorted(done)))
     if not a.dry_run:
-        print(f"fixed {n}; left {len(todo) - n}")
+        print(f"fixed {n}; errors {errors}; left {len(todo) - n}")
 
 
 if __name__ == "__main__":

@@ -85,6 +85,9 @@ def main():
         print("\n".join(l for l in out.splitlines() if l.strip().startswith(("Title", "File", "→", "⚠", "slot", "No ", "[stage"))))
         if "quotaExceeded" in out or "exceeded your quota" in out.lower():
             print("quota exceeded — stop for today"); break
+        if "slot left empty" in out:      # 27.12.2026: SD Wed/Sat without piano stays empty on purpose - not an error
+            print(f"   {q} {iso}: left empty on purpose — next slot")
+            continue
         if a.dry_run:
             done += 1
             continue

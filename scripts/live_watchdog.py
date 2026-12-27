@@ -28,7 +28,7 @@ LOGS_DIR = ROOT / "logs"
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
-BOT_TOKEN = "8931668276:AAHU58_vHoswhBnpOhc4wH3w0jimATkC7m8"
+from tg_token import BOT_TOKEN  # credentials/telegram_bot_token.txt
 CHAT_ID   = "209381269"
 
 WATCHDOG_STATE  = LOGS_DIR / "live_watchdog_state.json"
