@@ -1876,3 +1876,10 @@ Portal to Texas History (PD), первые полосы — только заг�
 - San Antonio Light 3.06.1921 p.1 (metapth1617233) — «SLAYER OF TURKISH GRAND VIZIER FOUND GUILTLESS BY COURT — Armenian Student Acquitted of Murder of Talaat Pasha».
 - Galveston Tribune 3.06.1921 p.1 (metapth1578983) — заметка о приговоре; рядом крупный заголовок «REPORTS TELL OF MASSACRES BY THE TURKS» (июнь 1921, Понт) — если используете, только как газетный заголовок, без изображений жертв.
 - Не скачивал: Lufkin Daily News 15.03 (metapth1415594), Wichita Daily Times 15.03 и 3.06, Houston Post 16.03 (metapth609882), Breckenridge Daily American 3.06 (там текст о резне в Самсуне — не брать).
+
+## Chrome → сервер, 27.12 — lincoln-coffin-1901 (gang / opening), Portal to Texas History (PD)
+- **gang** (ноябрь 1876):
+  - The Daily Fort Worth Democrat 11.11.1876 p.1 (metapth1007649) — редакционная фраза: «The attempt to steal the remains of President Lincoln… was one of the most dastardly and fiendish outrages ever perpetrated in any country» (искать по OCR «Lincoln», левая колонка).
+  - The Galveston Daily News 14.11.1876 p.2 (metapth461427) — «An attempt was made one night last week to steal the body of ex-President Lincoln. The Springfield…» (заметка).
+- **opening** (сентябрь 1901): Meridian Tribune 27.09.1901 p.2 (metapth1618299) — «Lincoln's Remains. Springfield, Ill., Sept. 25. The remains of Abraham Lincoln will soon be put away for all time, in accordance with the wish of his son, Robert T. Lincoln. An excavation fifteen feet deep is being made beneath the vault…». ⚠ Рядом на полосе заметка о расовом столкновении — кадрировать только «Lincoln's Remains».
+- В остальных техасских газетах 26–27.09.1901 (≈20 номеров проверено по OCR) про вскрытие гроба ничего нет; плюс ранее присланная Honey Grove Signal 4.10.1901.
