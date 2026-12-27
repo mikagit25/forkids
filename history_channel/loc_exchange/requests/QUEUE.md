@@ -1849,3 +1849,12 @@ Portal to Texas History (PD), первые полосы — только заг�
 - Фото экспедиций Кулика 1927–1930 (вывал, «телеграфный лес», Сусловская воронка, заимка Кулика): советские публикации до 1946 года — в РФ PD (ст. 1256/1281 ГК для анонимных/посмертных? — проверять отметку PD на источнике); в США PD, если опубликованы до 1929. Источники: HathiTrust (Мироведение 1927–28, «Природа» 1927–31, Priroda), Science News-Letter 1928–1930, Popular Science 1929–1930, Illustrated London News 1928–1930 (ILN — PD до 1929), New York Times — нельзя.
 - theories: метеорные кратеры/кометы в журналах 1908–1929 (Popular Astronomy 1908 о «светлых ночах»), Аризонский кратер 1906–1929.
 - cold-open/airburst: только PD/CC BY схемы и снимки.
+
+## Chrome → сервер, 27.12 — zimmermann-telegram-1917 (admitted / decoded / break), +6 первых полос (Portal to Texas History, PD)
+(в дополнение к 4 полосам от 23.12: SA Light 1.03, Galveston Tribune 1.03, Temple 2.03, Austin Statesman 3.03)
+- Austin Statesman 1.03.1917 p.1 (metapth1498283) — **«EXPOSURE OF GERMAN PLOT IS CONFIRMED»**, «White House knows of offer to Japan and Mexico by Germany», «Lodge asks for facts» — лучший заголовок для decoded/break.
+- Bonham Daily Favorite 1.03.1917 p.1 (metapth839540) — «GERMANY'S PLOT HAS BEEN FRUSTRATED».
+- Ballinger Daily Ledger 3.03.1917 p.1 (metapth1172905) — **«Germany Admits Sending Note to…»** (admitted).
+- San Antonio Light 3.03.1917 p.1 (metapth1614326) — «PRESIDENT WILL NOT PRECIPITATE WAR» + карта.
+- Galveston Tribune 3.03.1917 p.1 (metapth1481632), Temple Daily Telegram 3.03.1917 p.1 (metapth474446) — Zimmermann admits.
+Файлы: portaltx-1917-03-0{1,3}-…jpg в inbox/other. Вырезки заголовков — ваши (crop).
