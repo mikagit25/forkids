@@ -150,6 +150,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n17b
     image: https://archive.org/download/completestoryofc00neil/page/n17.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n17/mode/1up
@@ -162,6 +163,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n18t
     image: https://archive.org/download/completestoryofc00neil/page/n18.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n18/mode/1up
@@ -174,6 +176,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n18b
     image: https://archive.org/download/completestoryofc00neil/page/n18.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n18/mode/1up
@@ -186,6 +189,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n19t
     image: https://archive.org/download/completestoryofc00neil/page/n19.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n19/mode/1up
@@ -198,6 +202,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n19b
     image: https://archive.org/download/completestoryofc00neil/page/n19.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n19/mode/1up
@@ -210,6 +215,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n20t
     image: https://archive.org/download/completestoryofc00neil/page/n20.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n20/mode/1up
@@ -222,6 +228,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n20b
     image: https://archive.org/download/completestoryofc00neil/page/n20.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n20/mode/1up
@@ -234,6 +241,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
 - id: alarm
   chapter: III. The Alarm
   date: about 9.40 a.m.
@@ -302,6 +310,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n21b
     image: https://archive.org/download/completestoryofc00neil/page/n21.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n21/mode/1up
@@ -314,6 +323,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n22t
     image: https://archive.org/download/completestoryofc00neil/page/n22.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n22/mode/1up
@@ -403,6 +413,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n11
     image: https://archive.org/download/completestoryofc00neil/page/n11.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n11/mode/1up
@@ -471,6 +482,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n251t
     image: https://archive.org/download/completestoryofc00neil/page/n251.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n251/mode/1up
@@ -483,6 +495,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n251b
     image: https://archive.org/download/completestoryofc00neil/page/n251.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n251/mode/1up
@@ -495,6 +508,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n252t
     image: https://archive.org/download/completestoryofc00neil/page/n252.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n252/mode/1up
@@ -507,6 +521,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n252b
     image: https://archive.org/download/completestoryofc00neil/page/n252.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n252/mode/1up
@@ -519,6 +534,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
 - id: teachers
   chapter: VI. The Teachers
   date: 9.50 a.m.
@@ -536,6 +552,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n253b
     image: https://archive.org/download/completestoryofc00neil/page/n253.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n253/mode/1up
@@ -548,6 +565,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n254t
     image: https://archive.org/download/completestoryofc00neil/page/n254.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n254/mode/1up
@@ -560,6 +578,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n254b
     image: https://archive.org/download/completestoryofc00neil/page/n254.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n254/mode/1up
@@ -572,6 +591,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n255t
     image: https://archive.org/download/completestoryofc00neil/page/n255.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n255/mode/1up
@@ -584,6 +604,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n255b
     image: https://archive.org/download/completestoryofc00neil/page/n255.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n255/mode/1up
@@ -596,6 +617,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n256t
     image: https://archive.org/download/completestoryofc00neil/page/n256.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n256/mode/1up
@@ -608,6 +630,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n256b
     image: https://archive.org/download/completestoryofc00neil/page/n256.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n256/mode/1up
@@ -620,6 +643,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
 - id: firemen
   chapter: VII. Too Late
   date: 10 a.m.
@@ -779,6 +803,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n257b
     image: https://archive.org/download/completestoryofc00neil/page/n257.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n257/mode/1up
@@ -791,6 +816,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n258t
     image: https://archive.org/download/completestoryofc00neil/page/n258.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n258/mode/1up
@@ -803,6 +829,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n258b
     image: https://archive.org/download/completestoryofc00neil/page/n258.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n258/mode/1up
@@ -815,6 +842,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n259t
     image: https://archive.org/download/completestoryofc00neil/page/n259.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n259/mode/1up
@@ -827,6 +855,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
 - id: janitor
   chapter: X. The Janitor
   date: March 1908
@@ -857,6 +886,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n261t
     image: https://archive.org/download/completestoryofc00neil/page/n261.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n261/mode/1up
@@ -869,6 +899,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n261b
     image: https://archive.org/download/completestoryofc00neil/page/n261.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n261/mode/1up
@@ -881,6 +912,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n263t
     image: https://archive.org/download/completestoryofc00neil/page/n263.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n263/mode/1up
@@ -893,6 +925,7 @@ scenes:
     - 0.04
     - 0.82
     - 0.5
+    rotate: 90
   - file: web:ia:completestoryofc00neil-n263b
     image: https://archive.org/download/completestoryofc00neil/page/n263.jpg
     page_url: https://archive.org/details/completestoryofc00neil/page/n263/mode/1up
@@ -905,6 +938,7 @@ scenes:
     - 0.5
     - 0.82
     - 0.96
+    rotate: 90
   - file: curid:79327686
 - id: blame
   chapter: XI. Who Was to Blame
@@ -948,22 +982,133 @@ scenes:
   narration: 'Within weeks, a book appeared in the shops: the Complete Story of the Collinwood School Disaster, and How Such Horrors Can Be Prevented. Like many books of its time, it was written in a hurry and sold door to door. It gathered newspaper reports, the stories of teachers and survivors, photographs of the ruins and portraits of the children, sent in by their families. Many of the photographs in this film come from it. But the book also made an argument. The safety of every schoolchild in the land, it said, depended on the strict enforcement of the building laws. Schools should be lower, built of fireproof materials, with wide, straight stairways, and with fire escapes separated from the building and opening off every classroom. Schoolhouses should be inspected regularly, and the heating checked. It even printed a design for a model school, with a tower at each corner, so that every room had its own way out. Collinwood was not the only warning that winter. Just seven weeks earlier, on the thirteenth of January 1908, a fire in the Rhoads Opera House in Boyertown, Pennsylvania, had killed about one hundred and seventy people during a church play.'
   images:
   - file: curid:66623748
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: web:ia:completestoryofc00neil-n249t
+    image: https://archive.org/download/completestoryofc00neil/page/n249.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n249/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n249b
+    image: https://archive.org/download/completestoryofc00neil/page/n249.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n249/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n260t
+    image: https://archive.org/download/completestoryofc00neil/page/n260.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n260/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.04
+    - 0.82
+    - 0.5
+    rotate: 90
+  - file: web:ia:completestoryofc00neil-n260b
+    image: https://archive.org/download/completestoryofc00neil/page/n260.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n260/mode/1up
+    rights: Public domain (published 1908)
+    title: Portrait of a child who died in the Collinwood school fire (from the 1908 memorial book)
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.05
+    - 0.5
+    - 0.82
+    - 0.96
+    rotate: 90
   - file: curid:36632913
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:27487110
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:194732265
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: web:ia:completestoryofc00neil-n245
+    image: https://archive.org/download/completestoryofc00neil/page/n245.jpg
+    page_url: https://archive.org/details/completestoryofc00neil/page/n245/mode/1up
+    rights: Public domain (published 1908)
+    title: '''The Model School'': design printed in the 1908 book, with a stair tower at each corner'
+    date: '1908'
+    credit: Complete Story of the Collinwood School Disaster (1908), Library of Congress, Internet Archive
+    crop:
+    - 0.17
+    - 0.24
+    - 0.93
+    - 0.75
 - id: law
   chapter: XIV. The Law That Changed
   date: 1908 and after
   narration: 'The disaster at Collinwood came only four years after the Iroquois Theatre fire in Chicago, and once again the country asked how such a thing could happen. In Ohio and across the United States, school buildings were inspected, and many were found to be just as dangerous. New rules followed: more exits, stairways enclosed in fireproof walls, doors that opened outwards with nothing to block them, fire escapes, and alarms. And above all, regular fire drills, so that every child would know, without thinking, how to leave the building quickly, and in order. The lesson had to be learned more than once. Fifty years later, in December 1958, a fire at Our Lady of the Angels School in Chicago killed ninety two children and three nuns, and led to another wave of new rules, including sprinklers and fire alarms connected to the fire department. The fire drill that children still practise in schools today owes much to the children of Collinwood, and to those who came after them.'
   images:
   - file: curid:66950461
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: curid:148832650
+  - file: curid:37105796
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: curid:124999108
+    detail:
+    - 0.5
+    - 0.5
+    - 1.5
   - file: curid:51440557
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:151760715
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: closing
   narration: The last survivor of the fire, Ella Hirter, the janitor's youngest daughter, died in 2001, at the age of ninety nine. In 2003 the State of Ohio placed a historical marker at the site. Every time a school bell rings for a fire drill, and children walk out in two lines, they are following a lesson that was learned in Collinwood on a winter morning in 1908. If you enjoyed this journey into the past, subscribe to Archive Tales. There are many more stories in the archives.
   images:
   - file: curid:114638412
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:147846482
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 summary: On Ash Wednesday, 4 March 1908, fire broke out under the stairs of the Lake View School in North Collinwood, Ohio. 172 children, two teachers and a rescuer died, most of them in the narrow passage at the back door. The story of the alarm, the teachers who saved their classes, the janitor who lost three children, the unidentified dead, and the new rules for schools and fire drills.
 localizations:
   es:

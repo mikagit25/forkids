@@ -166,10 +166,70 @@ scenes:
     - 0.5
     - 0.45
     - 1.6
+  - file: web:ia:gri_33125000251088-n155
+    image: https://archive.org/download/gri_33125000251088/page/n155.jpg
+    page_url: https://archive.org/details/gri_33125000251088/page/n155/mode/1up
+    rights: Public domain (published 1911)
+    title: Centennial procession in Mexico City, September 1910
+    date: 1910-09
+    credit: Crónica oficial de las fiestas del primer centenario de la independencia de México (1911), Getty Research Institute, Internet Archive
+    crop:
+    - 0.18
+    - 0.47
+    - 0.7
+    - 0.78
+  - file: web:ia:gri_33125000251088-n149
+    image: https://archive.org/download/gri_33125000251088/page/n149.jpg
+    page_url: https://archive.org/details/gri_33125000251088/page/n149/mode/1up
+    rights: Public domain (published 1911)
+    title: Crowds in the Zócalo before the cathedral, Centennial celebrations, September 1910
+    date: 1910-09
+    credit: Crónica oficial de las fiestas del primer centenario de la independencia de México (1911), Getty Research Institute, Internet Archive
+    crop:
+    - 0.21
+    - 0.45
+    - 0.71
+    - 0.81
+  - file: web:ia:gri_33125000251088-n160
+    image: https://archive.org/download/gri_33125000251088/page/n160.jpg
+    page_url: https://archive.org/details/gri_33125000251088/page/n160/mode/1up
+    rights: Public domain (published 1911)
+    title: Crowds watching a Centennial parade, Mexico City, September 1910
+    date: 1910-09
+    credit: Crónica oficial de las fiestas del primer centenario de la independencia de México (1911), Getty Research Institute, Internet Archive
+    crop:
+    - 0.06
+    - 0.47
+    - 0.56
+    - 0.76
+  - file: web:ia:gri_33125000251088-n178
+    image: https://archive.org/download/gri_33125000251088/page/n178.jpg
+    page_url: https://archive.org/details/gri_33125000251088/page/n178/mode/1up
+    rights: Public domain (published 1911)
+    title: Night illuminations for the Centennial, Mexico City, September 1910
+    date: 1910-09
+    credit: Crónica oficial de las fiestas del primer centenario de la independencia de México (1911), Getty Research Institute, Internet Archive
+    crop:
+    - 0.1
+    - 0.13
+    - 0.71
+    - 0.7
   - file: curid:105271150
   - file: curid:1538458
   - file: curid:1538462
   - file: curid:45594231
+  - file: web:ia:gri_33125000251088-n188
+    image: https://archive.org/download/gri_33125000251088/page/n188.jpg
+    page_url: https://archive.org/details/gri_33125000251088/page/n188/mode/1up
+    rights: Public domain (published 1911)
+    title: The Column of Independence with its golden angel, inaugurated 16 September 1910
+    date: 1910-09
+    credit: Crónica oficial de las fiestas del primer centenario de la independencia de México (1911), Getty Research Institute, Internet Archive
+    crop:
+    - 0.12
+    - 0.14
+    - 0.72
+    - 0.71
 - id: escape
   chapter: VI. The Escape
   date: October–November 1910
