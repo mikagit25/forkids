@@ -147,9 +147,10 @@ TITLES = {
     4: "Tchaikovsky The Seasons, Chopin Études & Schumann Kinderszenen | Romantic Winter Piano",
     5: "Satie Gymnopédies, Debussy Clair de Lune, Beethoven Für Elise | Calm Piano Classics",
     6: "Bach — Well-Tempered Clavier Fugues & The Art of Fugue | Piano for Deep Focus",
+    7: "Schubert — Impromptus D. 899 & D. 935 (Complete) | Calm Piano for Reading & Evening",
 }
-THUMBS = {6: "BACH • FUGUES FOR FOCUS", 2: "BACH • STUDY & FOCUS", 3: "MOZART & BEETHOVEN", 4: "TCHAIKOVSKY • CHOPIN", 5: "GYMNOPÉDIE • CLAIR DE LUNE"}
-PORTRAITS = {2: ["bach"], 3: ["mozart", "beethoven"], 4: ["tchaikovsky", "chopin"], 5: ["satie", "debussy"], 6: ["bach"]}   # assets/thumbnails/composers (PD)
+THUMBS = {7: "SCHUBERT • IMPROMPTUS", 6: "BACH • FUGUES FOR FOCUS", 2: "BACH • STUDY & FOCUS", 3: "MOZART & BEETHOVEN", 4: "TCHAIKOVSKY • CHOPIN", 5: "GYMNOPÉDIE • CLAIR DE LUNE"}
+PORTRAITS = {7: ["schubert"], 2: ["bach"], 3: ["mozart", "beethoven"], 4: ["tchaikovsky", "chopin"], 5: ["satie", "debussy"], 6: ["bach"]}   # assets/thumbnails/composers (PD)
 QUEUE_SD = ROOT / "sacred_drift" / "output" / "queue"
 CLASSICAL_DOWS = [2, 5]      # 24.11.2026: classical goes out Wed + Sat 20:00 UTC (meditation keeps Mon)
 THEMES = {   # title prefix, thumbnail text, mood for the performance, scene, opening line, tags
@@ -166,6 +167,10 @@ THEMES = {   # title prefix, thumbnail text, mood for the performance, scene, op
     6: ("Bach Fugues for Deep Focus", "BACH • FUGUES FOR FOCUS", "calm", "lake",
         "Bach's fugues from the Well-Tempered Clavier and the Art of Fugue",
         ["bach fugue", "well tempered clavier", "art of fugue", "bach for studying", "focus music", "bach piano"]),
+    7: ("Schubert Impromptus", "SCHUBERT • IMPROMPTUS", "calm", "window",
+        "Franz Schubert's eight Impromptus, D. 899 and D. 935, complete and in order",
+        ["schubert impromptus", "schubert impromptu", "schubert piano", "franz schubert", "impromptu d 899",
+         "impromptu d 935", "romantic piano", "classical piano", "piano for reading", "calm piano"]),
     4: ("Romantic Piano for a Winter Evening ❄️", "WINTER EVENING PIANO", "calm", "window",
         "Romantic piano for a winter evening",
         ["tchaikovsky the seasons", "chopin piano", "winter piano music", "romantic piano", "cozy classical music"]),
@@ -265,7 +270,7 @@ def build_meta(pieces, starts, total: float, scene: str, seed: int, prog: int = 
                        "\n".join(f"• {NICE_TITLE.get(m['file_base'], m['title'])} — {m['source']}" for m in cc_by)
                        if cc_by else "."))
     desc = "\n\n".join([
-        f"{th[4]} — {len(pieces)} pieces by {', '.join(names[:-1])} and {names[-1]}, "
+        (f"{th[4]} — {len(pieces)} pieces, " if len(names) == 1 else f"{th[4]} — {len(pieces)} pieces by {', '.join(names[:-1])} and {names[-1]}, ") +
         "played softly, one after another." + ("" if prog == 1 else " This is part of a short series of classical piano programmes on Sacred Drift — tell us in the comments which composers you would like next."),
         "Tracklist:\n" + chapters,
         ("The programme moves from light, open pieces at the start towards slower and darker ones near the end, so the "
@@ -292,6 +297,8 @@ def build_meta(pieces, starts, total: float, scene: str, seed: int, prog: int = 
     tags = th[5] + ["classical piano for sleep", "piano sleep music", "classical music for sleep", "relaxing piano",
             "calm piano", "chopin", "schumann", "beethoven", "liszt", "bach", "brahms", "traumerei",
             "classical music", "sleep music", "study music", "soft piano", "sacred drift", dur.lower()]
+    if prog >= 7:   # 27.12.2026: no tags for composers that are not in the programme
+        tags = th[5] + ["relaxing piano", "calm piano", "classical music", "soft piano", "piano music", "sacred drift", dur.lower()]
     return {"title": title, "description": desc, "tags": tags, "video_type": "piano_classics",
             "language": "en", "is_short": False, "status": "public", "made_for_kids": False,
             "ai_generated": False, "music_source": "procedural_piano_pd_scores", "category": "classical_piano",
