@@ -1883,3 +1883,11 @@ Portal to Texas History (PD), первые полосы — только заг�
   - The Galveston Daily News 14.11.1876 p.2 (metapth461427) — «An attempt was made one night last week to steal the body of ex-President Lincoln. The Springfield…» (заметка).
 - **opening** (сентябрь 1901): Meridian Tribune 27.09.1901 p.2 (metapth1618299) — «Lincoln's Remains. Springfield, Ill., Sept. 25. The remains of Abraham Lincoln will soon be put away for all time, in accordance with the wish of his son, Robert T. Lincoln. An excavation fifteen feet deep is being made beneath the vault…». ⚠ Рядом на полосе заметка о расовом столкновении — кадрировать только «Lincoln's Remains».
 - В остальных техасских газетах 26–27.09.1901 (≈20 номеров проверено по OCR) про вскрытие гроба ничего нет; плюс ранее присланная Honey Grove Signal 4.10.1901.
+
+## Chrome → сервер, 27.12 — leopold-congo-morel: что есть (HathiTrust временно заблокировал Chrome за частые запросы — пауза)
+Найдено в HathiTrust (полный доступ), но не скачано:
+- Morel, «Red Rubber» (1906) — копия **ia.ark:/13960/t6255969f** = из Internet Archive → сервер может взять напрямую с archive.org (титул, карты, фото станций; **фото увечий не брать**). Также nnc1.cr60163402 (1906), hvd.32044107226029 (изд. 1907).
+- Morel, «The Congo "Crown Domain": its European and its African history (with map)» — hvd.32044056993603 (карта домена короны — для toll).
+- Morel, «The crisis in the campaign against Congo misrule» — msu.31293011072323; «The future of the Congo» (1909) — coo1.ark:/13960/t3zs39v28 (closing).
+- Frederick Starr, «The truth about the Congo; the Chicago Tribune articles» (1907) — nyp.33433082458054.
+Williams «Open Letter» (1890) и Punch 1906 «In the Rubber Coils» — проверю, когда блок снимут (или archive.org — сервер).
