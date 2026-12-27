@@ -237,6 +237,20 @@ scenes:
     '
   images:
   - file: curid:49973156
+  - file: web:texashistory:1889-10-09-san-antonio-daily-light-p1-kemmler-will-be-wired
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1889)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'San Antonio Daily Light, 9 October 1889: ''Kemmler will be wired'''
+    date: '1889-10-09'
+  - file: web:texashistory:1889-06-01-galveston-evening-tribune-p3-kemmler-3000-volts
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1889)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Galveston Evening Tribune, 1 June 1889: on the electrical execution law'
+    date: '1889-06-01'
 - id: kemmler
   chapter: IX. Westinghoused
   date: 1889–1890
@@ -249,6 +263,20 @@ scenes:
     match: On the sixth of August 1890
   images:
   - file: curid:44098309
+  - file: web:texashistory:1889-05-12-galveston-daily-news-p1-kemmler-found-guilty
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1889)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Galveston Daily News, 12 May 1889: Kemmler to be the first executed by electricity'
+    date: '1889-05-12'
+  - file: web:texashistory:1889-07-24-el-paso-times-p1-edison-testifies-kemmler
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1889)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'El Paso Times, 24 July 1889: Edison testifies in the Kemmler case'
+    date: '1889-07-24'
 - id: exposed
   chapter: X. For Shame, Brown
   date: August 1889
@@ -276,7 +304,14 @@ scenes:
   narration: 'Then came the death of John Feeks, in front of the lunchtime crowd, close to the city''s government offices. New Yorkers called for the managers of the alternating current companies to be charged with manslaughter. Because Westinghouse owned many of the lighting companies, much of the blame fell on him. Edison now joined the public argument himself. In November 1889 he wrote in the North American Review that alternating current could only be made safe by limiting its voltage, and promised that his company would never adopt it while he was in charge. Westinghouse replied in the same magazine. In one year, he wrote, street cars and gas had caused eighty seven deaths, against five accidental deaths from electricity, and none in homes from his system. In December, the courts ordered the overhead lines cut down. Many New York streets stayed dark for the rest of the winter.
 
     '
-  images: []
+  images:
+  - file: web:texashistory:1889-12-10-galveston-daily-news-p4-death-in-mid-air
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1889)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Galveston Daily News, 10 December 1889: ''Death in mid-air'' — another lineman killed, like Feeks'
+    date: '1889-12-10'
 - id: merger
   chapter: XII. The War Ends in a Boardroom
   date: 1889–1892

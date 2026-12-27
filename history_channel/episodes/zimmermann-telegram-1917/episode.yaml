@@ -217,7 +217,28 @@ scenes:
   narration: 'All traffic that passed through British hands went to Room 40. Within a day, Nigel de Grey had partly decoded the telegram. Even incomplete, the meaning was clear: Germany was proposing to turn Mexico against the United States. Over the next three weeks, de Grey and William Montgomery worked to fill in the gaps. But Hall now had a problem. If he gave the telegram to the Americans, he would show the Germans that their codes were broken. And he would show the Americans that Britain was reading their diplomatic cables too. So Hall did something difficult. He waited.
 
     '
-  images: []
+  images:
+  - file: web:texashistory:1917-03-01-galveston-tribune-p1-sinister-german-plot
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Galveston Tribune, 1 March 1917: ''Sinister German plot'''
+    date: '1917-03-01'
+  - file: web:texashistory:1917-03-01-san-antonio-light-p1-germany-plots-war-on-us
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'San Antonio Light, 1 March 1917: ''Germany plots war on U.S.'''
+    date: '1917-03-01'
+  - file: web:texashistory:1917-03-01-austin-statesman-p1-exposure-of-german-plot-confirmed
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Austin Statesman, 1 March 1917: ''Exposure of German plot is confirmed'''
+    date: '1917-03-01'
 - id: break
   chapter: IX. The First of February
   date: February 1917
@@ -232,6 +253,20 @@ scenes:
   - file: curid:67203346
   - file: curid:67203541
   - file: curid:67203550
+  - file: web:texashistory:1917-03-01-bonham-daily-favorite-p1-germanys-plot-frustrated
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Bonham Daily Favorite, 1 March 1917: ''Germany''s plot has been frustrated'''
+    date: '1917-03-01'
+  - file: web:texashistory:1917-03-02-temple-daily-telegram-p1-german-plot-disclosure
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Temple Daily Telegram, 2 March 1917: the German plot disclosed'
+    date: '1917-03-02'
 - id: mexico-copy
   chapter: X. Mr H in Mexico City
   narration: 'The answer lay in Mexico. The German embassy in Washington had passed the message on to Mexico City by commercial telegraph, and it had re-encoded it in the older code, thirteen thousand and forty, which Room 40 could read completely. A British agent in Mexico, known only as Mr H, bribed an employee of the telegraph company and obtained a copy of the coded text. Now Britain could tell the world that the telegram had been obtained in Mexico. Nothing would be said about Room 40, or about reading American cables. Privately, the British would give the Americans the code, so that they could check the message against their own telegraph company''s records. In Berlin, the Foreign Office refused to believe that its codes could be broken. It ordered von Eckardt to hunt for a traitor in his own embassy in Mexico.
@@ -270,7 +305,42 @@ scenes:
     text: I cannot deny it. It is true.
     source: Arthur Zimmermann to an American journalist, Berlin, 3 March 1917
     match: I cannot deny it. It is true
-  images: []
+  images:
+  - file: web:texashistory:1917-03-03-austin-statesman-p1-germany-admits-planning-pact
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Austin Statesman, 3 March 1917: ''Germany admits planning pact'''
+    date: '1917-03-03'
+  - file: web:texashistory:1917-03-03-ballinger-daily-ledger-p1-germany-admits-sending-note
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Ballinger Daily Ledger, 3 March 1917: ''Germany admits sending note'''
+    date: '1917-03-03'
+  - file: web:texashistory:1917-03-03-galveston-tribune-p1-zimmermann
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Galveston Tribune, 3 March 1917: Zimmermann admits the telegram'
+    date: '1917-03-03'
+  - file: web:texashistory:1917-03-03-temple-daily-telegram-p1-zimmermann
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'Temple Daily Telegram, 3 March 1917: Zimmermann''s admission'
+    date: '1917-03-03'
+  - file: web:texashistory:1917-03-03-san-antonio-light-p1-president-will-not-precipitate-war-map
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1917)
+    credit: The Portal to Texas History (UNT Libraries), via Chrome
+    title: 'San Antonio Light, 3 March 1917: ''President will not precipitate war'''
+    date: '1917-03-03'
 - id: carranza
   chapter: XIII. Mexico Says No
   narration: 'In Mexico City, President Venustiano Carranza took the offer seriously enough to ask his generals to study it. Their answer was clear. Mexico was still in the middle of a civil war. The United States was far stronger. German promises of money were unreliable, and even with money, Mexico would have to buy its weapons from its neighbours. And even if it won, how could it hold Texas, New Mexico and Arizona, full of armed English speaking citizens? On the fourteenth of April 1917, Carranza declined Zimmermann''s proposal. Japan, already fighting on the Allied side, also said it had no interest in changing sides.
