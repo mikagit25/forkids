@@ -72,7 +72,23 @@ New piano programmes are added regularly. Tell us in the comments which composer
 - Видео закрытого канала Classical Night Relax на SD не переносить (`adapt_cnr_to_sd.py` не запускать): жалоба по DSA ещё рассматривается.
 - Ничего не удалять с канала без «да» владельца.
 
-### Отчёт
+### Отчёт (сервер, 27.12.2026)
+- **A.** `channel_metadata_sd.yaml`: новое описание, ключевые слова (фортепиано впереди, без healing/anxiety/chakra в начале),
+  заодно исправлены `handle: @Sacred-Drift` и `youtube_id: UCTAAc0Ih4PpwY9agi2tT8Gg` (там стоял id ЧУЖОГО канала). На YouTube не отправлялось.
+- **B.** `@SacredDrift → @Sacred-Drift` во всех шаблонах из списка, в промпте `localize_video.py` (старый вариант оставлен в
+  `_TITLE_STRIP_SUFFIXES`), в `CLAUDE.md`; 152 `meta_*.yaml` в `queue/` и `piano/` (копии: `data/sd_handle_fix_backup/`).
+  Загруженные: `scripts/sd_fix_handle.py` (snippet + локализации целиком, журнал `data/sd_handle_fix_log.jsonl`, состояние
+  `data/sd_handle_fix_done.json`). Dry-run: 243 видео (10 запланированных, 132 длинных, 101 Shorts) = 12 150 ед. → 3 дня по 90. **Ждёт «да».**
+- **C.** Причина: в `sacred_drift/output/queue/` нет ни одного `sd_piano_*` (все 6 программ вышли, файлы в `output/piano/`), а `_sort_key`
+  давал фортепиано приоритет, но не запрещал остальное → брались `sd_comp_*`. Исправлено: `SD_PIANO_DOWS = {2, 5}` в `publish_queue.py` —
+  на Ср/Сб в очереди SD только `sd_piano_*`, иначе «slot left empty» (и в кроне 20:00, и в `schedule_ahead --slot`); в другие дни фортепиано не берётся.
+  Проверено dry-run: 20.01 и 23.01 пусто, 25.01 (Пн) — одна медитация. Снять publishAt с 6 медитаций Ср/Сб: `scripts/sd_unschedule.py`
+  (остаются private, слоты освобождаются в `schedule_ahead.json`). Dry-run: 6 видео = 300 ед. **Ждёт «да».**
+- **D.** Реестр SD перестроен: 7 → 334. Причина повторов: реестр никогда не пополнялся после загрузок. Теперь `publish_queue.py` после каждой
+  загрузки сам дописывает видео в реестр (`register_upload` в `duplicate_check.py`). На канале 22 группы одинаковых названий (список — владельцу);
+  в очереди SD с новым реестром отсеются 18 файлов (16 длинных, 2 Shorts) — при публикации они уйдут в `output/rejected_duplicates/` (не удаляются).
+- **E.** Список и предложения отправлены владельцу (в чате). Рендер — после ответа.
+
 Дописать сюда, что сделано по A–E. Контроль: 10.01 и 24.01.2027 — просмотры, показы и CTR отдельно по фортепиано и медитациям.
 
 ---

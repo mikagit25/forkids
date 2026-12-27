@@ -341,7 +341,7 @@ def build_meta(fire_type: str, audio_name: str, dur_sec: int, meta_cfg: dict) ->
 About Sacred Drift:
 Sacred Drift is a sanctuary of sound and vision — fire ambience, solfeggio frequencies and sacred soundscapes for deep rest and inner peace.
 
-Subscribe 🔮 @SacredDrift
+Subscribe 🔮 @Sacred-Drift
 ━━━━━━━━━━━━━━━━━━━━━━━
 
 🔥 Fire ambience — footage licensed under Pexels License (free to use)

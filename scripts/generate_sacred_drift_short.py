@@ -189,7 +189,7 @@ Part of the Sacred Drift meditation library — solfeggio frequencies, chakra mu
 
 🎶 Music created with AI tools.
 
-Subscribe for daily meditation sessions 🔮 @SacredDrift
+Subscribe for daily meditation sessions 🔮 @Sacred-Drift
 
 #Meditation #SacredDrift #SolfeggioFrequencies #MeditationShorts #Shorts"""
 

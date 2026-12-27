@@ -146,7 +146,7 @@ No copyright claims. Safe for meditation, sleep and focus.
 About Sacred Drift:
 Sacred Drift is a sanctuary of sound — meditation music, healing frequencies and sacred soundscapes for those seeking deep rest, inner calm and spiritual connection.
 
-🔮 Subscribe for new sessions every week: @SacredDrift
+🔮 Subscribe for new sessions every week: @Sacred-Drift
 
 ────────────────────────────────────
 {footer}"""

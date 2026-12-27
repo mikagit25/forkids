@@ -382,7 +382,7 @@ _LANG_DUR: dict[str, str] = {
 # Suffix patterns to strip from titles before translation (channel name in title)
 _TITLE_STRIP_SUFFIXES = [
     " | Sacred Drift", " | Happy Bear Kids", " | Calm Classics",
-    " | Classical Night Relax", " | @SacredDrift",
+    " | Classical Night Relax", " | @SacredDrift", " | @Sacred-Drift",
 ]
 
 
@@ -428,7 +428,7 @@ def translate_field(text: str, target_lang: str, field: str,
     brand_rule = (
         "IMPORTANT: Never translate brand names — keep exactly as-is in English: "
         "'Sacred Drift', 'Happy Bear Kids', 'Calm Classics'. "
-        "Never translate channel handles: @SacredDrift, @HappyBearKids1. "
+        "Never translate channel handles: @Sacred-Drift, @HappyBearKids1. "
     )
 
     if field == "title":

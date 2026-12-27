@@ -55,6 +55,21 @@ def _load_registry(channel: str) -> list[dict]:
         return []
 
 
+def register_upload(channel: str, video_id: str, title: str) -> None:
+    """27.12.2026: add a fresh upload to the registry at once (before, the registry was only rebuilt by hand,
+    SD had 7 entries out of 333 and 'Awakening Journey' went out twice)."""
+    try:
+        reg = json.loads(REGISTRY_PATH.read_text()) if REGISTRY_PATH.exists() else {}
+        lst = reg.setdefault(channel, [])
+        if any(e.get("video_id") == video_id for e in lst):
+            return
+        lst.append({"video_id": video_id, "title": title, "title_norm": normalize_title(title),
+                    "privacy": "private", "sha256": None})
+        REGISTRY_PATH.write_text(json.dumps(reg, indent=2, ensure_ascii=False))
+    except Exception as e:
+        print(f"  ⚠ registry update failed: {e}")
+
+
 def _send_telegram(text: str):
     import urllib.request
     BOT_TOKEN = "8931668276:AAHU58_vHoswhBnpOhc4wH3w0jimATkC7m8"

@@ -14,7 +14,7 @@ GitHub: https://github.com/mikagit25/forkids
 | Канал | Тип | Хэндл | Channel ID | Токен | Очередь |
 |-------|-----|--------|------------|-------|---------|
 | **Happy Bear Kids** | Детский EN | @HappyBearKids1 | UCIOerrKr02oTAAk2_oOg0Xg | `credentials/youtube_token.json` | `output/queue/` |
-| **Sacred Drift** *(бывш. AR)* | Взрослый EN | @SacredDrift | UCTAAc0Ih4PpwY9agi2tT8Gg | `credentials/youtube_token_ar.json` | `sacred_drift/output/queue/` |
+| **Sacred Drift** *(бывш. AR)* | Взрослый EN | @Sacred-Drift | UCTAAc0Ih4PpwY9agi2tT8Gg | `credentials/youtube_token_ar.json` | `sacred_drift/output/queue/` |
 | **Calm Classics** *(бывш. ID)* | Взрослый EN | @happybearkidsin | UCOozTZwjXgkfYiTAzSzePAA | `credentials/youtube_token_id.json` | `output/queue_id/` |
 
 > ⚠️ `youtube_token_ar.json` — это токен Sacred Drift (взрослый канал медитации), НЕ детский AR!  
@@ -49,8 +49,8 @@ python3 scripts/reauth_youtube.py --channel id # Calm Classics канал
 |-------|-----|-------|--------|
 | EN (Happy Bear) | длинные | 18:00 UTC Пн, Ср, Пт, Вс (с 22.11.2026; генерация sensory тоже 4/нед, cron `#LIMITED-KIDS-4WK#`) | 4/нед |
 | EN (Happy Bear) | шортсы | **на паузе с 04.12.2026** (`#PAUSED-KIDS-SHORTS-041226#`: 30 шортсов ≈ 100 просмотров; длинные 50–130/день) | 0 |
-| **Sacred Drift** | длинные | 20:00 UTC Пн (медитация, 1 ч), Ср + Сб (классика: `sd_piano_*`, meta `publish_dow: [2, 5]`) — с 24.11.2026, `#LIMITED-SD-3WK#` | 3/нед |
-| **Sacred Drift** | шортсы | ежедневно 10:00 UTC, по 2 | 14/нед |
+| **Sacred Drift** | длинные | 20:00 UTC Пн (медитация, 1 ч), Ср + Сб (классика: `sd_piano_*`, meta `publish_dow: [2, 5]`) — **с 27.12: Ср/Сб только фортепиано, без готового `sd_piano_*` слот пустой** (`SD_PIANO_DOWS` в publish_queue.py) — с 24.11.2026, `#LIMITED-SD-3WK#` | 3/нед |
+| **Sacred Drift** | шортсы | **на паузе с 09.12.2026** (`#PAUSED-SD-SHORTS-091226#`) | 0 |
 | **Sacred Drift** | **live stream** | **остановлены 12.12.2026** (`#PAUSED-SD-LIVE-121226#`, владелец: SD не больше 3–4 видео/нед, архивы = однообразный контент) | 0 |
 | Calm Classics | длинные | по мере генерации | по наличию |
 
@@ -103,7 +103,7 @@ made_for_kids: false    # false для Calm Classics, true для EN/AR детс
 | Канал | Очередь | `--queue` флаг | Разрешённый контент |
 |-------|---------|----------------|-------------------|
 | EN детский (@HappyBearKids1) | `output/queue/` | `en` | Всё детское: dance, vocab, nursery, emotions, lullaby, etc. |
-| **Sacred Drift** (@SacredDrift) | `sacred_drift/output/queue/` | `sd` | Meditation, chakra, solfeggio, ambient, nature sounds, AI compilations |
+| **Sacred Drift** (@Sacred-Drift) | `sacred_drift/output/queue/` | `sd` | Meditation, chakra, solfeggio, ambient, nature sounds, AI compilations |
 | **Calm Classics** (@happybearkidsin) | `output/queue_id/` | `id` | `sleep_program`, `focus_program`, `visual_theme`, `nature_calm` — классика |
 | ~~AR~~ (заморожен) | `output/queue_ar/` | `ar` | **НЕ ГЕНЕРИРОВАТЬ** |
 

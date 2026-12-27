@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 QUEUE_DIR    = ROOT / "output" / "queue"
 QUEUE_AR_DIR = ROOT / "output" / "queue_ar"
 QUEUE_ID_DIR = ROOT / "output" / "queue_id"   # Classical Night Relax (@ClassicalNightRelax)
-QUEUE_SD_DIR = ROOT / "sacred_drift" / "output" / "queue"  # Sacred Drift (@SacredDrift)
+QUEUE_SD_DIR = ROOT / "sacred_drift" / "output" / "queue"  # Sacred Drift (@Sacred-Drift)
 UPLOADED_DIR = ROOT / "uploaded"
 PLAN_PATH    = ROOT / "config" / "weekly_plan.yaml"
 
@@ -52,6 +52,7 @@ DAY_OFFSETS = {
 # Classical music removed (Content ID risk from Musopen recordings).
 # Monday now uses procedural deep_sleep; Saturday uses rain instead of jazz.
 # v2.3 (trends analysis, Oct 2026) — mirrors program() in make_sd_video.py
+SD_PIANO_DOWS = {2, 5}   # 27.12.2026: Wed + Sat = classical piano only (empty slot if none ready)
 SD_DOW_THEME = {
     0: "nature",   # Monday    — Thunderstorm for sleep, 8 h dark screen
     1: "healing",  # Tuesday   — Frequency (432/528/777/963…), 3 h mandala
@@ -687,6 +688,16 @@ def main():
             key=_sort_key
         )
         all_queue = filter_queue(all_mp4s, args.type)
+        # 27.12.2026 owner: SD Wed + Sat = piano only. Without a ready sd_piano_* the slot stays EMPTY
+        # (before, _sort_key fell through to sd_comp_* meditations). Mon = one meditation, never piano-less fill elsewhere.
+        if active_queue_dir == QUEUE_SD_DIR and args.type == "long":
+            if _now().weekday() in SD_PIANO_DOWS:
+                all_queue = [p for p in all_queue if p.name.startswith("sd_piano_")]
+                if not all_queue:
+                    print(f"SD {_now():%a %Y-%m-%d}: piano slot, no sd_piano_* in queue — slot left empty")
+                    return
+            else:
+                all_queue = [p for p in all_queue if not p.name.startswith("sd_piano_")]
 
     # Split into ready (have meta+description+thumbnail) and not-ready
     ready_queue   = []
@@ -838,6 +849,14 @@ def main():
                             _delete_youtube_video(old_id, channel=args.queue)
                     except Exception as e:
                         print(f"  ⚠ replace_id cleanup failed: {e}")
+            if not args.dry_run and _dup_check_available and args.queue in ("en", "sd"):
+                try:
+                    from duplicate_check import register_upload
+                    _um = yaml.safe_load(open(UPLOADED_DIR / f"meta_{mp4_path.stem}.yaml")) or {}
+                    if _um.get("youtube_id"):
+                        register_upload(args.queue, _um["youtube_id"], (metadata or {}).get("title", ""))
+                except Exception as e:
+                    print(f"  ⚠ registry: {e}")
             if args.slot and not args.dry_run:
                 import json as _j
                 try:

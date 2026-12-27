@@ -494,7 +494,7 @@ def build_fire_video(key: str, loop_path: Path, force: bool = False) -> bool:
 About Sacred Drift:
 Sacred Drift is a sanctuary of sound and vision — ambient nature, fire, water and healing soundscapes for deep rest and inner peace.
 
-Subscribe 🔮 @SacredDrift
+Subscribe 🔮 @Sacred-Drift
 ━━━━━━━━━━━━━━━━━━━━━━━
 
 🎨 Visuals: original procedural GLSL shader animation (© Sacred Drift 2026)

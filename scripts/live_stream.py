@@ -396,7 +396,7 @@ def _sd_build_description(playlist: list[Path], mood: str) -> str:
         f"{mood_bullets}\n\n"
         f"🎵 All music AI-generated (Suno / Mureka) — 100% original, royalty-free.\n"
         f"🔔 Subscribe and hit the bell to catch our daily meditation streams!\n\n"
-        f"@SacredDrift\n\n"
+        f"@Sacred-Drift\n\n"
         f"{SD_HASHTAGS.get(mood, SD_HASHTAGS['healing'])}"
     )
 

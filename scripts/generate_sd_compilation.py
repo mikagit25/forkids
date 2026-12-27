@@ -542,7 +542,7 @@ A {dur_str.lower()} deep meditation session — {len(unique_names)} carefully se
 About Sacred Drift:
 Sacred Drift is a sanctuary of sound — solfeggio frequencies, chakra music and sacred soundscapes for deep rest and inner peace. New sessions every week.
 
-Subscribe 🔮 @SacredDrift
+Subscribe 🔮 @Sacred-Drift
 ━━━━━━━━━━━━━━━━━━━━━━━
 
 {code_track_notes(tracks)}
@@ -706,7 +706,7 @@ A {dur_str.lower()} collection of masterworks by {composer} — timeless classic
 About Sacred Drift:
 Sacred Drift is a sanctuary of sound — classical masterworks, solfeggio frequencies and sacred soundscapes for deep rest and inner peace.
 
-Subscribe 🔮 @SacredDrift
+Subscribe 🔮 @Sacred-Drift
 ━━━━━━━━━━━━━━━━━━━━━━━
 
 🎵 {last_name} — Works in this compilation:

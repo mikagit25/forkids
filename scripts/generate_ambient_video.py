@@ -410,7 +410,7 @@ def build_meta(atype: str, audio_name: str, dur_sec: int, meta_cfg: dict) -> dic
 About Sacred Drift:
 Sacred Drift is a sanctuary of sound and vision — ambient nature, fire, water and sacred soundscapes for deep rest and inner peace.
 
-Subscribe 🔮 @SacredDrift
+Subscribe 🔮 @Sacred-Drift
 ━━━━━━━━━━━━━━━━━━━━━━━
 
 📹 Footage licensed under Pexels License (free to use, no attribution required)
