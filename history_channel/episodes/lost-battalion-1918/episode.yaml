@@ -274,12 +274,6 @@ scenes:
     - 0.187
     - 0.903
     - 0.432
-  - file: curid:62138327
-    crop:
-    - 0.56
-    - 0.03
-    - 0.97
-    - 0.42
   - file: curid:113418309
   - file: curid:62466007
     crop:
@@ -435,7 +429,6 @@ scenes:
   date: 1918–2021
   narration: And the pigeon became a celebrity. Cher Ami, French for dear friend, was an English-bred bird, one of six hundred given in May 1918 to the American Army's new pigeon service, which had been set up at Pershing's request. He served with a mobile loft at Rampont, behind the Argonne front. In April 1919 he arrived in America on board the ship Ohioan. The ship's captain told reporters the bird had saved the Lost Battalion, shot through the breast and with a leg shot away. The story spread, with ever more dramatic details. It was said that Pershing had decorated him. He had not. Cher Ami died of his wounds in June 1919, and was preserved for the Smithsonian Institution. But when the Smithsonian asked for his war record, the Army's Signal Corps could find nothing showing that he had carried the Lost Battalion's message. The records do show that Cher Ami was badly wounded carrying a message, probably later that October, near the village of Grandpré. A Smithsonian curator has concluded that nothing conclusive links the bird to the Lost Battalion. France awarded Cher Ami the Croix de Guerre, for messages delivered at Verdun. In 2021, DNA tests confirmed what the Army had always said, that the bird was male. Whichever pigeon flew out of the pocket that day, its message got through.
   images:
-  - file: smithsonian:NMAH-2004-39199-01
   - file: curid:62545640
     crop:
     - 0.358
