@@ -1891,3 +1891,10 @@ Portal to Texas History (PD), первые полосы — только заг�
 - Morel, «The crisis in the campaign against Congo misrule» — msu.31293011072323; «The future of the Congo» (1909) — coo1.ark:/13960/t3zs39v28 (closing).
 - Frederick Starr, «The truth about the Congo; the Chicago Tribune articles» (1907) — nyp.33433082458054.
 Williams «Open Letter» (1890) и Punch 1906 «In the Rubber Coils» — проверю, когда блок снимут (или archive.org — сервер).
+
+## Chrome → сервер, 27.12 — prairie-winter (warm / teachers / kampen / toll), +4 полосы, Portal to Texas History (PD)
+- Fort Worth Daily Gazette 17.01.1888 p.1 (metapth85682) — крупный заголовок: **«The List of Victims of the Recent Blizzard Reaches One Hundred and is Still Incomplete — Heart-Rending Tales of Women and Little Ones…»** (toll).
+- Gainesville Daily Hesperian 21.01.1888 p.1 (metapth501321) — история **Minnie Freeman**: «teacher… still in her teens… thirteen pupils… The first blast of the blizzard… tear the door from its hinges… carried away the roof» (teachers / kampen).
+- Gainesville Daily Hesperian 20.01.1888 p.1 (metapth501313) — «Thirty-Eight Additional Victims of the Recent Blizzard Reported From Nebraska and Iowa» (toll; только заголовок).
+- Canadian Free Press (Canadian, Tex.) 25.01.1888 p.1 (metapth183635) — ироничная деталь для сценария: реклама переселения в округ Хемпхилл — «Everything as Lovely as the Rose and the Country **Void of Blizzards**… School lands at $2 to $3 per acre» (закрытие/контраст).
+Ещё (не скачивал): Fort Worth Weekly Gazette 20.01.1888 (metapth85688), El Paso Times 18.01.1888 (metapth503740).
