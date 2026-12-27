@@ -15,6 +15,7 @@ Output goes to sacred_drift/output/piano/ — NOT the auto queue: this is a test
 """
 from __future__ import annotations
 
+import re
 import argparse
 import json
 import subprocess
@@ -152,6 +153,7 @@ TITLES = {
 THUMBS = {7: "SCHUBERT • IMPROMPTUS", 6: "BACH • FUGUES FOR FOCUS", 2: "BACH • STUDY & FOCUS", 3: "MOZART & BEETHOVEN", 4: "TCHAIKOVSKY • CHOPIN", 5: "GYMNOPÉDIE • CLAIR DE LUNE"}
 PORTRAITS = {7: ["schubert"], 2: ["bach"], 3: ["mozart", "beethoven"], 4: ["tchaikovsky", "chopin"], 5: ["satie", "debussy"], 6: ["bach"]}   # assets/thumbnails/composers (PD)
 QUEUE_SD = ROOT / "sacred_drift" / "output" / "queue"
+REVIEW_FIRST = {7}           # 27.12.2026 owner: check loud passages before it goes to the queue
 CLASSICAL_DOWS = [2, 5]      # 24.11.2026: classical goes out Wed + Sat 20:00 UTC (meditation keeps Mon)
 THEMES = {   # title prefix, thumbnail text, mood for the performance, scene, opening line, tags
     1: ("Classical Piano for Sleep 🌙", "CLASSICAL PIANO FOR SLEEP", "sleep", "night",
@@ -251,7 +253,26 @@ def thumbnail(video: Path, out: Path, hours: int | None, text: str = "CLASSICAL 
     frame.unlink(missing_ok=True)
 
 
-def build_meta(pieces, starts, total: float, scene: str, seed: int, prog: int = 1) -> dict:
+def loud_check(audio: Path, starts, pieces, margin_lu: float = 8.0) -> dict:
+    """27.12.2026 owner: only claim 'no sudden loud passages' if it is true. EBU R128 short-term loudness (3 s) per 0.1 s;
+    a passage is 'loud' when it is more than margin_lu above the programme's integrated loudness."""
+    r = subprocess.run(["ffmpeg", "-nostats", "-i", str(audio), "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    pts = [(float(m.group(1)), float(m.group(2))) for m in re.finditer(r"t:\s*([\d.]+).*?S:\s*(-?[\d.]+)", r)]
+    integ = float(re.findall(r"I:\s*(-?[\d.]+) LUFS", r)[-1])
+    lra = float(re.findall(r"LRA:\s*([\d.]+) LU", r)[-1])
+    loud = [t for t, sl in pts if sl > integ + margin_lu and t > 5]
+    names = []
+    for t in loud:
+        k = max(i for i, st in enumerate(starts) if st <= t)
+        n = NICE_TITLE.get(pieces[k][1]["file_base"], pieces[k][1]["title"])
+        if n not in names:
+            names.append(n)
+    return {"integrated_lufs": integ, "lra_lu": lra, "max_short_term": max((sl for _, sl in pts), default=integ),
+            "loud_seconds": round(len(loud) * 0.1), "loud_pieces": names}
+
+
+def build_meta(pieces, starts, total: float, scene: str, seed: int, prog: int = 1, loud: dict | None = None) -> dict:
     th = THEMES[prog]
     mins = total / 60
     dur = f"{round(mins / 60)} Hour" + ("s" if round(mins / 60) > 1 else "") if mins >= 55 else f"{round(mins)} Minutes"
@@ -279,7 +300,12 @@ def build_meta(pieces, starts, total: float, scene: str, seed: int, prog: int = 
          "without sudden loud passages.") if prog == 1 else
         ("Every piece is played at a calm, even pace with a natural concert-hall sound and a few seconds of silence "
          "between pieces, so the music stays in the background while you read, study or work. The volume is kept "
-         "steady, without sudden loud passages, and the tracklist above lets you jump to any piece."),
+         "steady, without sudden loud passages, and the tracklist above lets you jump to any piece.")
+        if not (loud and loud["loud_pieces"]) else
+        ("Every piece is played at an unhurried pace with a natural concert-hall sound and a few seconds of silence "
+         "between pieces. The music keeps its own contrasts: some pieces (" + ", ".join(loud["loud_pieces"][:4]) +
+         ") rise to stronger, more dramatic passages, so keep the volume low if you listen while resting. "
+         "The tracklist above lets you jump to any piece."),
         "About this recording:\nThese are our own performances, rendered note by note from public-domain scores — no "
         "existing recording is used. The phrasing, dynamics, pedalling and gentle rubato are shaped by our own "
         "performance code, and the sound comes from a sampled concert grand piano.",
@@ -302,7 +328,7 @@ def build_meta(pieces, starts, total: float, scene: str, seed: int, prog: int = 
     return {"title": title, "description": desc, "tags": tags, "video_type": "piano_classics",
             "language": "en", "is_short": False, "status": "public", "made_for_kids": False,
             "ai_generated": False, "music_source": "procedural_piano_pd_scores", "category": "classical_piano",
-            "scene": scene, "seed": seed, "duration_sec": int(total), "stream_safe": True,
+            "scene": scene, "seed": seed, "duration_sec": int(total), "stream_safe": True, "loudness": loud or {},
             "pieces": [{"start": round(s, 1), "file": p.name, "composer": m["composer"], "title": m["title"],
                         "license": m["license"], "source": m["source"]} for s, (p, m) in zip(starts, pieces)]}
 
@@ -326,7 +352,9 @@ def main():
     starts = join(pieces, audio)
     total = duration(audio)
     print(f"   {len(pieces)} pieces, {total / 60:.1f} min → {audio}")
-    meta = build_meta(pieces, starts, total, a.scene, a.seed, a.program)
+    loud = loud_check(audio, starts, pieces)
+    print(f"   loudness: I={loud['integrated_lufs']} LUFS, LRA={loud['lra_lu']} LU, loud {loud['loud_seconds']} s in {loud['loud_pieces']}")
+    meta = build_meta(pieces, starts, total, a.scene, a.seed, a.program, loud)
     (OUT_DIR / f"meta_{stem}.yaml").write_text(yaml.dump(meta, allow_unicode=True, sort_keys=False))
     print(f"   title: {meta['title']}  ({len(meta['description'].split())} words)")
     if a.audio_only:
@@ -343,7 +371,9 @@ def main():
     print("④ thumbnail …")
     thumbnail(mp4, OUT_DIR / f"thumb_{stem}.png", int(total // 3600) or None, THUMBS.get(a.program, THEMES[a.program][1]),
               PORTRAITS.get(a.program, ()))
-    if a.program in TITLES and not a.no_queue:       # experiment programmes go straight into the SD queue
+    if a.program in REVIEW_FIRST:
+        print(f"   programme {a.program}: review first (loudness), not queued — copy to {QUEUE_SD} after review")
+    elif a.program in TITLES and not a.no_queue:       # experiment programmes go straight into the SD queue
         meta["publish_dow"] = CLASSICAL_DOWS
         (OUT_DIR / f"meta_{stem}.yaml").write_text(yaml.dump(meta, allow_unicode=True, sort_keys=False))
         import shutil

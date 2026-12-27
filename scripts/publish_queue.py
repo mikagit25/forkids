@@ -52,6 +52,8 @@ DAY_OFFSETS = {
 # Classical music removed (Content ID risk from Musopen recordings).
 # Monday now uses procedural deep_sleep; Saturday uses rain instead of jazz.
 # v2.3 (trends analysis, Oct 2026) — mirrors program() in make_sd_video.py
+SD_HOLD_THEMES = {"crown_chakra": "2027-02-01"}   # file-name pattern -> not before this date (slot date)
+SD_LONG_MIN_MINUTES = 20   # SD long slot: nothing shorter
 SD_PIANO_DOWS = {2, 5}   # 27.12.2026: Wed + Sat = classical piano only (empty slot if none ready)
 SD_DOW_THEME = {
     0: "nature",   # Monday    — Thunderstorm for sleep, 8 h dark screen
@@ -698,6 +700,18 @@ def main():
                     return
             else:
                 all_queue = [p for p in all_queue if not p.name.startswith("sd_piano_")]
+            # 27.12.2026: a 3-minute single track is not a long video for the 20:00 slot
+            def _mins(p):
+                try:
+                    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                                                capture_output=True, text=True, timeout=30).stdout or 0) / 60
+                except Exception:
+                    return 0
+            all_queue = [p for p in all_queue if _mins(p) >= SD_LONG_MIN_MINUTES]
+            # themes held back for a while (owner 27.12.2026: Crown Chakra went out 28.12 -> none in January)
+            for pat, until in SD_HOLD_THEMES.items():
+                if _now().strftime("%Y-%m-%d") < until:
+                    all_queue = [p for p in all_queue if pat not in p.name]
 
     # Split into ready (have meta+description+thumbnail) and not-ready
     ready_queue   = []
