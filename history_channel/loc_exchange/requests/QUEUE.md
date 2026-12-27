@@ -1865,3 +1865,14 @@ Portal to Texas History (PD), первые полосы — только заг�
 - **chair** (текст): Galveston Evening Tribune 1.06.1889 p.3 (metapth1225545) — «an electro-motive force of 3,000 volts…» (заметка о будущей казни; искать по OCR «Kemmler»).
 - **panic**: Galveston Daily News 10.12.1889 p.4 (metapth467893) — **«DEATH IN MID-AIR. A Young Lineman Falls Victim to a Poorly Insulated Electric Wire»** — Нью-Йорк, 9.12.1889: Peter Clausen, «in every way similar to that of Feeks, who was killed by the electric wire a few weeks ago» (Фикс = John Feeks, правильное написание). Только заголовок/текст.
 - Ещё (не скачивал): Kemmler — Gainesville Daily Hesperian 16.05.1889 (metapth501510), Brenham Daily Banner 7.06.1889 (metapth481098), Galveston Daily News 29.06.1889 (metapth468686), газеты 16–18.10.1889 и 31.12.1889; Feeks — Canadian Free Press 27.12.1889, Wise County Messenger 28.12.1889.
+
+## Chrome → сервер, 27.12 — tehlirian-trial-1921 (march / verdict / reaction), +6 полос, Portal to Texas History (PD)
+(в дополнение к 23.12: Austin American 16.03, Galveston Tribune 15.03, Brownwood Bulletin 15.03, Brownsville Herald 3.06 + кроп)
+Заметки небольшие — кадрировать по OCR (Talaat / Armenian). Без фото жертв.
+- Austin Statesman 15.03.1921 p.1 (metapth1534361) — «FORMER GRAND VIZIER [OF] TURKEY ASSASSINATED BY ARMENIAN STUDENT» (march).
+- Weatherford Daily Herald 3.06.1921 p.1 (metapth642305) — «ARMENIAN ACQUITTED OF MURDERING TURKISH OFFICIAL» (verdict). То же 4.06 p.2 (metapth642308, не скачивал).
+- Gainesville Daily Register 3.06.1921 p.1 (metapth1322885) — «ARMENIAN STUDENT SAYS HE SLEW TURKISH LEADER FOR OUTRAGE OF MOTHER; WAS ACQUITTED» (testimony/verdict).
+- Temple Daily Telegram 4.06.1921 p.1 (metapth466208) — «Young Armenian Freed of Murder of Taalat Pasha» (AP, Berlin).
+- San Antonio Light 3.06.1921 p.1 (metapth1617233) — «SLAYER OF TURKISH GRAND VIZIER FOUND GUILTLESS BY COURT — Armenian Student Acquitted of Murder of Talaat Pasha».
+- Galveston Tribune 3.06.1921 p.1 (metapth1578983) — заметка о приговоре; рядом крупный заголовок «REPORTS TELL OF MASSACRES BY THE TURKS» (июнь 1921, Понт) — если используете, только как газетный заголовок, без изображений жертв.
+- Не скачивал: Lufkin Daily News 15.03 (metapth1415594), Wichita Daily Times 15.03 и 3.06, Houston Post 16.03 (metapth609882), Breckenridge Daily American 3.06 (там текст о резне в Самсуне — не брать).
