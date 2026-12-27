@@ -64,7 +64,7 @@ def draw_tracked(d: ImageDraw.ImageDraw, xy, text, f, fill, tracking=0, anchor_c
 
 def wrap(d, text, f, max_w):
     """Greedy wrap to find the line count, then rebalance two-line titles (no orphans)."""
-    words, lines, cur = text.split(), [], ""
+    words, lines, cur = str(text).split(), [], ""   # a bare year (date: 1900) arrives as int
     for w in words:
         t = (cur + " " + w).strip()
         if d.textlength(t, font=f) <= max_w or not cur:
@@ -460,7 +460,7 @@ def build_timeline(episode: dict, manifest: dict, timings: dict):
             for later in episode["scenes"][idx + 1:]:
                 lu = [_attach_framing(i, _framing(later)) for i in used[later["id"]]]   # `teaser: true` picks it
                 lu = [i for i in lu if i.get("teaser")][:1] or lu[:1]
-                for it in (lu if later.get("chapter") else []):
+                for it in (lu if (later.get("chapter") or later.get("title")) else []):   # old episodes use `title`
                     if it["id"] not in {x["id"] for x in pool}:
                         pool.append({**it, "match": None})   # a teaser is not tied to a sentence of the cold open
         timed = [it for it in pool if it.get("match")]
