@@ -77,9 +77,17 @@ scenes:
     '
   images:
   - file: curid:24008769
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:11082183
   - file: curid:15779677
   - file: curid:87521492
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: cairo
   chapter: III. The Arab Bureau
   date: 1914–1916
@@ -165,6 +173,10 @@ scenes:
     match: The Hejaz war is one of dervishes against regular forces
   images:
   - file: curid:183547599
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:20790028
   - file: curid:85823055
   - file: curid:85822846
@@ -309,6 +321,10 @@ scenes:
   - file: curid:20638338
   - file: curid:124647717
   - file: curid:124647718
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:123660639
   - file: curid:123971639
 - id: legend
@@ -320,6 +336,10 @@ scenes:
   images:
   - file: curid:47241614
   - file: curid:7367070
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:85822446
   - file: curid:194874423
   - file: curid:109000050

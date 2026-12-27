@@ -69,9 +69,17 @@ scenes:
   - file: curid:78111964
   - file: curid:24455049
   - file: curid:64703014
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:90940376
   - file: curid:96747715
   - file: curid:96988240
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:163385881
 - id: charter
   chapter: II. New Crimes
@@ -216,6 +224,10 @@ scenes:
   - file: curid:91947438
   - file: curid:90939603
   - file: curid:64705370
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: hess
   chapter: XI. The Man Who Flew to Scotland
   narration: 'The strangest defendant was Rudolf Hess. He had been Hitler''s deputy until the tenth of May 1941, when he flew alone to Scotland in a small aircraft, hoping to arrange peace talks with Britain. He was taken prisoner, and spent the rest of the war in British hands. At Nuremberg he seemed confused and distant. For much of the trial he claimed that he had lost his memory. Kelley and the other doctors examined him again and again. Then, in court, Hess announced that the amnesia had been a ruse. The tribunal convicted him of crimes against peace and of conspiracy.

@@ -73,10 +73,18 @@ scenes:
     title: Carl Graf Vasquez, plan of the Alservorstadt with views incl. the K.K. Allgemeines Krankenhaus, c.1835
     date: c.1835
     credit: Wien Museum
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:98956048
     match: The Vienna General Hospital had been opened
   - file: curid:7514963
   - file: curid:88949663
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:97077847
     match: The Second Clinic was used to train midwives
   - file: curid:4545042
@@ -165,6 +173,10 @@ scenes:
   - file: met:46010
   - file: curid:36201750
   - file: curid:36200561
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: rejection
   chapter: VII. Gentlemen's Hands
   narration: 'At first the news travelled well. Hebra, who edited a leading Vienna medical journal, announced the discovery in December 1847 and again in April 1848, and compared it to Jenner''s vaccine against smallpox. But many senior obstetricians across Europe were not convinced. The idea had a deeply uncomfortable meaning: that doctors themselves had been killing their patients. A gentleman''s hands, they felt, could not be the cause of so much death. It also did not fit the medicine of the day, which blamed each disease on many causes at once, on the air, the weather, the mind and the body. Semmelweis insisted that childbed fever had one main cause, and that cause was dirt from decaying matter. In Britain, James Young Simpson wrote that there was nothing new in it. In Boston, Oliver Wendell Holmes had argued in 1843 that doctors could carry the fever from one mother to the next, and had met the same hostility. And Semmelweis made things harder for himself. For years he hardly published a word, and left others to explain his work, often badly.
@@ -283,6 +295,10 @@ scenes:
     title: Medicinalrath Dr. Josef Riedel, director of the Lower Austrian asylum from 1853, lithograph by August Prinzhofer, c.1855
     date: c.1855
     credit: Wien Museum
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:4550851
     match: By 1865 his behaviour
   - file: curid:121653593
@@ -290,7 +306,15 @@ scenes:
   - file: curid:195816224
     match: It was a public asylum
   - file: curid:85239975
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:153273341
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: vindication
   chapter: XII. Vindicated
   narration: 'Within a few years, the world began to catch up. In France, Louis Pasteur showed that fermentation and decay were the work of living microbes. In Glasgow in the 1860s, the surgeon Joseph Lister began to clean wounds, instruments and dressings with carbolic acid, and the deaths after his operations fell sharply. In the 1870s and 1880s, Robert Koch and others found the bacteria themselves, and showed that each disease had its own. Germ theory finally explained what Semmelweis had seen with numbers alone. The cadaverous particles were bacteria. Today his name lives on in a less flattering way as well. Psychologists speak of the Semmelweis reflex, the habit of rejecting new evidence because it goes against what everyone already believes.
