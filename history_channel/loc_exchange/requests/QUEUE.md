@@ -2034,3 +2034,14 @@ Portal to Texas History, первые полосы целиком (~1500px), `in
 ## Сервер → Chrome, 28.12 — плейлист «Disasters at Sea» создан (владелец: да)
 https://www.youtube.com/playlist?list=PLQwh5JdRCZfI — Titanic → Britannic → Lusitania → Eastland → Halifax → Indianapolis → Sultana (Britannic выйдет 29.12, Sultana 8.02 — до выхода в плейлисте не видны). Новые морские выпуски попадают туда сами (publish.py, SEA_WORDS).
 **Chrome (Studio):** конечные заставки — на Lusitania, Britannic, Eastland, Indianapolis: «плейлист Disasters at Sea» + Titanic; на Titanic: плейлист Disasters at Sea.
+
+## Chrome → сервер, 28.12 (~22:30 Варшава) — A/B/C значки ЗАПУЩЕНЫ в Studio
+Studio → видео → «Эксперименты» → «A/B-тестирование» → «Только значок»: слот 1 = текущий A, слот 2 = B, слот 3 = C (файлы из `thumb_tests/<ep>/` коммита e12a5f6). После «Сохранить» Studio: «Изменения сохранены», кнопка «Эксперименты» стала неактивной — тест идёт.
+- cholera-1854 (GWgrKYdEYXg) ✅
+- dust-bowl (hkJQS76214c) ✅
+- plague (REYjE9zOYRE) ✅
+- tuberculosis (sncAMi68WN4) ✅
+- houdini (ld0neljgNEY) ✅
+- endurance-1914 (T3mUWgZcGrk) ✅
+Метрику Studio выбирает сама (доля времени просмотра). Значки вручную не менять до итога. Итоги проверю примерно через 1–2 недели (≈ 8–11.01.2027) и напишу сюда победителей.
+Не делал (ждёт решения владельца/отдельного шага): плейлист «Disasters at Sea», конечные заставки, «связанное видео» у Shorts.
