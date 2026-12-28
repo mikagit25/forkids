@@ -335,10 +335,16 @@ scenes:
 
     '
   images:
-  - file: curid:58628773
-  - file: curid:9481015
   - file: curid:64932610
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:32271910
+    detail:
+    - 0.5
+    - 0.5
+    - 1.5
   - file: curid:40594138
   - file: curid:66282190
 summary: 'In March 1883 Alva Vanderbilt opened her Fifth Avenue chateau with a costume ball, while a few miles south families of ten slept in single rooms at Mulberry Bend. The real story of Gilded Age New York: Mark Twain''s name for the era, Commodore Vanderbilt''s fortune, Jay Gould and Black Friday, Boss Tweed and Thomas Nast''s cartoons, Fifth Avenue mansions, Mrs. Astor and the Four Hundred, the Vanderbilt ball, the Brooklyn Bridge and Ellis Island, the tenements of Five Points, Jacob Riis and flash photography, How the Other Half Lives, Carnegie and Morgan, the Bradley Martin ball, and Mulberry Bend Park. Told with photographs, cartoons and engravings of the time.'

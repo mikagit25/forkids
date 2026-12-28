@@ -71,7 +71,10 @@ scenes:
   - file: curid:32235848
   - file: curid:44020184
   - file: curid:156792068
-  - file: curid:66420257
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   maps:
   - match: Porfirio Díaz was baptised in the city of Oaxaca
     sentences: 1
@@ -217,7 +220,13 @@ scenes:
   - file: curid:105271150
   - file: curid:1538458
   - file: curid:1538462
-  - file: curid:45594231
+  - file: web:commons:45594231
+    image: https://upload.wikimedia.org/wikipedia/commons/f/f3/97.-_CCCLXXXII-1.1.7.0001_-_Programa_Ilustrado_de_los_festejos_oficiales_y_particulares.tif
+    page_url: https://commons.wikimedia.org/wiki/File:97.-_CCCLXXXII-1.1.7.0001_-_Programa_Ilustrado_de_los_festejos_oficiales_y_particulares.tif
+    rights: Public domain
+    title: Illustrated programme of the official Centennial festivities, September 1910
+    date: 1910-09
+    credit: Carso Center for the Study of Mexican History, via Wikimedia Commons
   - file: web:ia:gri_33125000251088-n188
     image: https://archive.org/download/gri_33125000251088/page/n188.jpg
     page_url: https://archive.org/details/gri_33125000251088/page/n188/mode/1up

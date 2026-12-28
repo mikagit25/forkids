@@ -271,7 +271,10 @@ scenes:
   - file: curid:36345051
   - file: curid:89185697
   - file: curid:58497698
-  - file: curid:24423410
+    detail:
+    - 0.5
+    - 0.4
+    - 1.6
 - id: damascus
   chapter: XI. Damascus
   date: 1 October 1918
