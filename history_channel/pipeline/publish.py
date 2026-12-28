@@ -25,6 +25,9 @@ def thumbnail(ep_dir: Path, episode: dict) -> Path:
         hero = max(cands, key=lambda i: (size(i)[0] / max(size(i)[1], 1) >= 1.3, size(i)[0]))
     W, H = 1280, 720
     im = Image.open(ep_dir / hero["file"]).convert("L")
+    if cfg.get("crop"):          # thumbnail.crop: [x0, y0, x1, y1] fractions — cut book margins / printed captions
+        x0, y0, x1, y1 = cfg["crop"]
+        im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))
     im = ImageOps.autocontrast(im, cutoff=1.5)
     im = ImageEnhance.Contrast(im).enhance(1.35).convert("RGB")
     im = ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.68, 0.45))

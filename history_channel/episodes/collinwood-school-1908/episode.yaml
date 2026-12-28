@@ -19,6 +19,12 @@ music:
   mood: somber
 thumbnail:
   scene: cold-open
+  image: commons:134841483
+  crop:
+  - 0.025
+  - 0.015
+  - 0.77
+  - 0.905
   big: COLLINWOOD
   small: '1908'
 content_warning: true
