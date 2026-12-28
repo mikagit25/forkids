@@ -1,0 +1,28 @@
+B:
+  center:
+  - 0.5
+  - 0.45
+  colorize: false
+  hook: 'TRAPPED
+
+    IN THE ICE'
+  image: commons:156541944
+  small: Shackleton 1915
+  style: color
+  text: left
+C:
+  center:
+  - 0.5
+  - 0.3
+  crop:
+  - 0.0
+  - 0.0
+  - 1.0
+  - 0.7
+  hook: '28 MEN.
+
+    NO WAY HOME.'
+  image: commons:31173208
+  small: Endurance 1915
+  style: color
+  text: left

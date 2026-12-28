@@ -1,0 +1,39 @@
+C:
+  center:
+  - 0.5
+  - 0.5
+  colorize: false
+  hook: THE REAL KILLER
+  image: commons:57273155
+  small: Black Death 1347
+  style: color
+  text: top
+B:
+  center:
+  - 0.5
+  - 0.2
+  colorize: false
+  crop:
+  - 0.0
+  - 0.0
+  - 1.0
+  - 0.8
+  hook: 'HALF OF
+
+    EUROPE
+
+    DIED'
+  image: commons:36313946
+  small: The Black Death
+  style: color
+  text: left
+C:
+  center:
+  - 0.5
+  - 0.5
+  colorize: false
+  hook: THE REAL KILLER
+  image: commons:57273155
+  small: Black Death 1347
+  style: color
+  text: top

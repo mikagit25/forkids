@@ -1,0 +1,26 @@
+B:
+  center:
+  - 0.5
+  - 0.4
+  colorize: false
+  hook: '1 IN 4 OF US
+
+    CARRY IT'
+  image: wellcome:vsk843dn
+  small: Tuberculosis
+  style: color
+  text: left
+C:
+  center:
+  - 0.5
+  - 0.35
+  colorize: false
+  hook: 'THE DEADLIEST
+
+    INFECTION
+
+    ON EARTH'
+  image: commons:98294437
+  small: Tuberculosis
+  style: color
+  text: left

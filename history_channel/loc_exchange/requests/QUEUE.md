@@ -2019,3 +2019,14 @@ Portal to Texas History, первые полосы целиком (~1500px), `in
 5. Дубли: перед новой темой сверка со списком вышедших (Galveston/Eastland уже сняты из плана 28.12).
 **Нужно решение владельца:** плейлист «Disasters at Sea» (Titanic → Britannic → Lusitania → Eastland → Halifax → Indianapolis → Sultana), правило 9.12 — плейлисты без спроса не создаём.
 **Chrome (Studio, когда будет время):** конечная заставка на Lusitania/Britannic → Titanic и обратно; у Shorts AT — «связанное видео» = полный выпуск.
+
+## Сервер → Chrome, 28.12 — A/B/C значки для «Тест и сравнение» (Studio)
+Новые стили значков (pipeline/thumbs.py, по разбору конкурентов: цвет/раскраска, одно крупное лицо или объект, 2–4 слова, которые дополняют название, красная плашка). Для каждого видео загрузить A, B, C в Studio → видео → «Тест и сравнение» (метрика — доля времени просмотра), срок — до итога YouTube (обычно 1–2 недели). Итоги написать сюда: какой вариант победил.
+
+- `cholera-1854` → https://youtu.be/GWgrKYdEYXg — `history_channel/thumb_tests/cholera-1854/` A (сейчас), B, C
+- `dust-bowl` → https://youtu.be/hkJQS76214c — `history_channel/thumb_tests/dust-bowl/` A (сейчас), B, C
+- `plague` → https://youtu.be/REYjE9zOYRE — `history_channel/thumb_tests/plague/` A (сейчас), B, C
+- `tuberculosis` → https://youtu.be/sncAMi68WN4 — `history_channel/thumb_tests/tuberculosis/` A (сейчас), B, C
+- `houdini` → https://youtu.be/ld0neljgNEY — `history_channel/thumb_tests/houdini/` A (сейчас), B, C
+- `endurance-1914` → https://youtu.be/T3mUWgZcGrk — `history_channel/thumb_tests/endurance-1914/` A (сейчас), B, C
+Пока идёт тест, значок вручную не менять. Остальные видео не трогаем — по итогам выберем стиль для всего канала.

@@ -1,0 +1,54 @@
+B:
+  arrow:
+  - 0.62
+  - 0.42
+  crop:
+  - 0.3
+  - 0.3
+  - 0.7
+  - 0.7
+  hook: 'ONE PUMP
+
+    KILLED SOHO'
+  image: web:wellcome:L0072917
+  small: London 1854
+  style: hook
+C:
+  crop:
+  - 0.05
+  - 0.08
+  - 0.95
+  - 0.85
+  hook: 'WHAT WAS IN
+
+    THE WATER?'
+  image: web:wellcome:L0011181
+  small: Cholera · London 1854
+  style: hook
+B:
+  arrow:
+  - 0.62
+  - 0.42
+  crop:
+  - 0.3
+  - 0.3
+  - 0.7
+  - 0.7
+  hook: 'ONE PUMP
+
+    KILLED SOHO'
+  image: web:wellcome:L0072917
+  small: London 1854
+  style: hook
+C:
+  crop:
+  - 0.05
+  - 0.08
+  - 0.95
+  - 0.85
+  hook: 'WHAT WAS IN
+
+    THE WATER?'
+  image: web:wellcome:L0011181
+  small: Cholera · London 1854
+  style: hook

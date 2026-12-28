@@ -1,0 +1,28 @@
+B:
+  hook: RUN FROM THE DUST
+  image: commons:146035952
+  small: Oklahoma 1936
+  style: hook
+  text: top
+C:
+  center:
+  - 0.5
+  - 0.3
+  crop:
+  - 0.0
+  - 0.0
+  - 1.0
+  - 0.75
+  hook: 'THEY LOST
+
+    EVERYTHING'
+  image: commons:16188255
+  small: The Dust Bowl
+  style: color
+  text: left
+B:
+  hook: RUN FROM THE DUST
+  image: commons:146035952
+  small: Oklahoma 1936
+  style: hook
+  text: top

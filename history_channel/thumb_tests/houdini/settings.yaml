@@ -1,0 +1,31 @@
+B:
+  center:
+  - 0.5
+  - 0.3
+  crop:
+  - 0.27
+  - 0.06
+  - 0.78
+  - 0.62
+  hook: 'HOW DID
+
+    HE ESCAPE?'
+  image: commons:9790068
+  small: Houdini
+  style: color
+  text: left
+C:
+  center:
+  - 0.5
+  - 0.2
+  crop:
+  - 0.08
+  - 0.04
+  - 0.92
+  - 0.8
+  hook: 'CHAINED.
+
+    THEN HE JUMPED.'
+  image: commons:68034981
+  small: Houdini · Boston 1908
+  style: hook

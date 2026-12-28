@@ -13,6 +13,9 @@ from .render import GOLD, font, fmt_ts
 def thumbnail(ep_dir: Path, episode: dict) -> Path:
     cfg = episode.get("thumbnail", {})
     man = json.loads((ep_dir / "manifest.json").read_text())
+    if cfg.get("style", "classic") != "classic":        # 28.12.2026: color / hook / split (pipeline/thumbs.py)
+        from . import thumbs
+        return thumbs.render(ep_dir, episode, man, ep_dir / "build" / "thumbnail.jpg")
     used = [i for v in man["scenes"].values() for i in v if i["use"]]
     hero = next((i for i in used if i["id"] == cfg.get("image")), None)
     if not hero:
