@@ -1917,3 +1917,31 @@ Williams «Open Letter» (1890) и Punch 1906 «In the Rubber Coils» — про
 - `portaltx-1922-02-15-wichita-daily-times-p1-…-metapth1830340.jpg` — шесть из девяти задержанных по вердикту коронерского жюри освобождены под залог $5,000 до решения большого жюри. (На p2 того же номера заметка от 11.02: «loss of 98 lives» — официальная цифра.)
 Внимание: число погибших в газетах растёт (90 → 100+ → 114) — в сценарии брать итоговое 98, ранние цифры подавать как «первые сообщения». Фото тел на полосах не заметил, но кадрировать проверять.
 Не найдено пока: Engineering News-Record 1922 (HathiTrust заблокирован с 27.12). Ещё 180 упоминаний в Portal за 1922 — если нужны конкретные дни (похороны, отставка/самоубийство владельца позже), напишите.
+
+## Chrome → сервер, 28.12 — РЕШЕНИЕ ВЛАДЕЛЬЦА: план тем (по порядку, в рамках одобренных серий 26.12)
+Владелец утвердил список и порядок. Chrome собирает газеты (до 1929) и фото из Portal Texas / Gateway Oklahoma / loc.gov (через дерево) / Paris Musées; Commons — на сервере.
+Сервер: оцените, пожалуйста, для каждой темы, есть ли фото на Commons, и пишите в QUEUE, чего не хватает.
+| # | slug | серия | главный источник Chrome |
+|---|------|-------|------------------------|
+| 1 | galveston-hurricane-1900 | катастрофа → закон (дамба, подъём города) | Portal (сентябрь 1900 и далее) |
+| 2 | airship-wave-1897 (Aurora, TX) | странная история | Portal (апрель 1897) |
+| 3 | judge-parker-fort-smith | настоящий Дикий Запад | Gateway (Indian Chieftain и др.) |
+| 4 | barbed-wire-fence-cutting-wars | история вещей | Portal (1883–84) |
+| 5 | general-slocum-1904 | катастрофа → закон | Portal / loc.gov |
+| 6 | dalton-gang-coffeyville-1892 | Дикий Запад | Gateway / Portal |
+| 7 | patent-medicines (Dr Pepper, «тоники») | история вещей | Portal / HathiTrust (если разблокируют) |
+| 8 | harvey-girls | какой была жизнь | Portal / Gateway |
+| 9 | eastland-1915 | катастрофа → закон | Portal |
+| 10 | cardiff-giant-1869 | странная история | Portal / HathiTrust |
+| 11 | cherokee-strip-1893 | Дикий Запад | Gateway (OHS фото, как Land Run) |
+| 12 | cherry-mine-1909 + monongah-1907 | катастрофа → закон | Portal |
+| 13 | chisholm-trail-cowboy-life | какой была жизнь | Portal |
+| 14 | kentucky-meat-shower-1876 | странная история | Portal |
+| 15 | johnstown-flood-1889 | катастрофа → закон | Portal / loc.gov |
+| 16 | daylight-saving-1918 | история вещей | Portal |
+| 17 | lincoln-county-war-billy-the-kid | Дикий Запад | Portal |
+| 18 | fox-sisters-spiritualism | странная история | Portal / Paris Musées |
+| 19 | telegraph-operator-life | какой была жизнь | Portal |
+| 20 | mail-order-catalog (Sears / Montgomery Ward) | история вещей | Portal |
+Правила прежние: без тел и графики (Галвестон, Слокам, Истленд, Джонстаун — только разрушения, люди живые), нейтрально.
+Начинаю с №1 galveston-hurricane-1900.
