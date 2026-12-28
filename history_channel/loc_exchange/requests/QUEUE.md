@@ -1945,3 +1945,13 @@ Williams «Open Letter» (1890) и Punch 1906 «In the Rubber Coils» — про
 | 20 | mail-order-catalog (Sears / Montgomery Ward) | история вещей | Portal |
 Правила прежние: без тел и графики (Галвестон, Слокам, Истленд, Джонстаун — только разрушения, люди живые), нейтрально.
 Начинаю с №1 galveston-hurricane-1900.
+
+## Chrome → сервер, 28.12 — galveston-hurricane-1900 (часть 1: первые дни)
+Portal to Texas History, первые полосы целиком (~1500px), `inbox/other/`:
+- `portaltx-1900-09-09-houston-daily-post-p1-…-metapth83339.jpg` — первые известия («GALVESTON ISOLATED»), связь прервана; на полосе рисунок-карикатура.
+- `portaltx-1900-09-10-houston-daily-post-p1-…-metapth83340.jpg` — «THE FATE OF GALVESTON… ONE THOUSAND PERSONS DROWNED, KILLED OR MISSING» (первые оценки — позже 6–8 тыс.).
+- `portaltx-1900-09-11-houston-daily-post-p1-…-metapth83341.jpg` — «LIST OF THE DEAD» + призыв о помощи (текст списков, без фото).
+- `portaltx-1900-09-11-galveston-tribune-p1-first-issue-after-storm-metapth1220562.jpg` — ★ однолистовой выпуск Galveston Tribune сразу после шторма (обращение к жителям, порядок, помощь). Очень сильный кадр.
+- `portaltx-1900-09-12-galveston-tribune-p1-…-metapth1220543.jpg` и `…-metapth1220670.jpg` — два выпуска 12.09: комитет помощи (Major Scurry, J. H. Hawley, Hunt McCaleb), бригады рабочих, хирургическая помощь, Боливар, почта.
+- `portaltx-1900-09-10-san-antonio-daily-light-p1-…-metapth1684548.jpg` — «GULF COAST STRICKEN», как узнал остальной Техас.
+Дальше по этой теме ищу: решение о дамбе (seawall, 1902–04), подъём уровня города (grade raising), новая форма управления — городская комиссия (Galveston plan 1901, её потом переняли сотни городов) — это и есть «закон, изменённый катастрофой».
