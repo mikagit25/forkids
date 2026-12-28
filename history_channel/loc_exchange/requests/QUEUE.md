@@ -1905,3 +1905,15 @@ Williams «Open Letter» (1890) и Punch 1906 «In the Rubber Coils» — про
 - истории спасения (Patton, солдаты и морпехи, мальчик с водой, Reginald Geare на руинах), список погибших, Barchfeld;
 - коронерское жюри (февраль 1922), Конгресс о проверке театров, Engineering News-Record 1922 (HathiTrust) — схема балки/стены.
 Текст статей нужен и для фактов (сохранять полосы целиком, вырезки сделает сервер). Без фото тел.
+
+## Chrome → сервер, 28.12 — knickerbocker-theatre-1922 (газеты 29.01–15.02.1922)
+Источник: Portal to Texas History (полосы целиком, IIIF ~1500px). Всё — первые полосы (p1). Файлы в `inbox/other/`:
+- `portaltx-1922-01-29-abilene-daily-reporter-p1-…-metapth317090.jpg` — «SNOW CRUSHES ROOF OF THEATER AND MANY DIE», первый репортаж ночи 28.01 (≈ «2 ft of snow on the roof», театр в Northwest section); на полосе фото зала (до катастрофы, проверить).
+- `portaltx-1922-01-30-houston-post-p1-…-metapth610089.jpg` — «90 KNOWN DEAD IN THEATER COLLAPSE»; рассказ очевидца — конгрессмен John H. Smithwick (Pensacola): оркестр играл, шла комедия, когда рухнули балки.
+- `portaltx-1922-01-30-austin-american-p1-…-metapth1465432.jpg` — «DEATH TOLL OF THEATRE EXCEEDS 100»; «DOUBLE INQUIRY INTO DISASTER» — расследование, назначенное комиссарами округа Колумбия; на полосе рисунок/карикатура.
+- `portaltx-1922-01-30-fort-worth-press-p1-…-metapth1545599.jpg` — «CONGRESS ASKED TO PROBE THEATER TRAGEDY; 114 DEAD», резолюция в Конгрессе, «Fraud by Builders Held».
+- `portaltx-1922-01-31-marshall-morning-news-p1-…-metapth1406873.jpg` — Senate investigation committee «will exert every effort to find the cause of the Knickerbocker catastrophe»; ~100 в больницах.
+- `portaltx-1922-02-15-fort-worth-press-p1-…-metapth1546822.jpg` — «INDICT NINE IN KNICKERBOCKER MOVIE DISASTER — Manslaughter Returned By Coroner's Jury».
+- `portaltx-1922-02-15-wichita-daily-times-p1-…-metapth1830340.jpg` — шесть из девяти задержанных по вердикту коронерского жюри освобождены под залог $5,000 до решения большого жюри. (На p2 того же номера заметка от 11.02: «loss of 98 lives» — официальная цифра.)
+Внимание: число погибших в газетах растёт (90 → 100+ → 114) — в сценарии брать итоговое 98, ранние цифры подавать как «первые сообщения». Фото тел на полосах не заметил, но кадрировать проверять.
+Не найдено пока: Engineering News-Record 1922 (HathiTrust заблокирован с 27.12). Ещё 180 упоминаний в Portal за 1922 — если нужны конкретные дни (похороны, отставка/самоубийство владельца позже), напишите.
