@@ -1,0 +1,451 @@
+title: 'The Knickerbocker Theatre Disaster, 1922: The Snowstorm That Brought Down a Roof'
+intro_chapter: Washington, 28 January 1922
+subtitle: The worst disaster in the history of Washington, and what engineers learned from it
+slug: knickerbocker-theatre-1922
+language: en
+era:
+- 1910
+- 1930
+series: disaster-changed-the-law
+visual_context: Washington DC 1922 Knickerbocker Theatre roof collapse snowstorm
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1922
+  mood: somber
+content_warning: true
+tags:
+- Knickerbocker Theatre
+- Knickerbocker Theatre disaster
+- Knickerbocker storm
+- 1922 blizzard
+- Washington DC history
+- roof collapse
+- snow load
+- building codes
+- engineering failure
+- Harry Crandall
+- Reginald Geare
+- '1922'
+- disaster history
+- history documentary
+- Archive Tales
+references:
+- Abilene Daily Reporter 29.01.1922; Houston Post, Austin American, Fort Worth Press 30.01.1922; Marshall Morning News 31.01.1922; Fort Worth Press 15.02.1922 (The Portal to Texas History)
+- National Photo Company Collection, Library of Congress (photographs 1917-1922)
+- 'Wikipedia: Knickerbocker Theatre (Washington, D.C.); January 1922 North American blizzard; Harry M. Crandall; Reginald Geare'
+summary: On the night of 28 January 1922, after the deepest snowfall in Washington's records, the flat roof of Harry Crandall's Knickerbocker Theatre collapsed onto the audience. 98 people died. The story
+  of the movie palace, the storm, the eyewitness in the balcony, the rescue, the first reports, the coroner's jury that charged nine men, and what engineers learned about snow on roofs.
+scenes:
+- id: cold-open
+  date: Washington, 28 January 1922
+  narration: On a Saturday night in January 1922, Washington lay buried under the deepest snow anyone could remember. Streetcars had stopped, cars were stuck in the drifts, and even Congress had adjourned.
+    But a few hundred people still made their way through the snow to the most elegant cinema in the city, to watch a comedy and forget the storm. Just after nine o'clock, without a sound of warning, the
+    roof came down. Ninety eight people were killed and more than a hundred injured. It was the worst disaster in the history of the capital. This is the story of the Knickerbocker Theatre.
+  images:
+  - file: curid:67862022
+  - file: curid:67620956
+  - file: web:texashistory:metapth317090#head
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth317090/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Abilene Daily Reporter, 29 January 1922: ''Snow crushes roof of theater and many die'''
+    date: '1922-01-29'
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 0.14
+  - file: curid:67620968
+  - file: curid:67740532
+  montage: true
+- id: palace
+  chapter: I. A Palace for the Movies
+  date: Washington, 1917
+  narration: 'In the years around the First World War, going to the movies became the great entertainment of American cities, and the cinemas grew into palaces. In Washington, the leading showman was Harry
+    Crandall. He had opened his first small theatre in 1907, and he dreamed of a large cinema in every part of the city. He bought and rebuilt neighbourhood movie houses, and then began to commission new
+    ones. At the height of his career he owned eighteen theatres in Washington, Maryland, Virginia and West Virginia. He wanted his cinemas to be community centres too, with space for lectures, clubs and
+    concerts when no film was showing. In 1917 he opened his finest one, the Knickerbocker, at Eighteenth Street and Columbia Road, in a prosperous neighbourhood of apartment buildings and fine houses north
+    of the White House. It was designed by a young architect, Reginald Geare, who would design most of Crandall''s new theatres: the Metropolitan, the York, the Lincoln. The Knickerbocker was the largest
+    movie house in Washington. It seated about seventeen hundred people, with a large balcony, an orchestra to accompany the silent films, and ballrooms and lounges for the well dressed audience. It was
+    a place where congressmen, diplomats and government officials came with their families.'
+  images:
+  - file: web:commons:67740553
+    image: https://upload.wikimedia.org/wikipedia/commons/b/bd/Knickerbocker_Theatre%2C_Wash.%2C_D.C.%2C_Oct.%2C_1917_LCCN2016852565.tif
+    page_url: https://commons.wikimedia.org/wiki/File:Knickerbocker_Theatre,_Wash.,_D.C.,_Oct.,_1917_LCCN2016852565.tif
+    rights: Public domain
+    title: Crandall's Knickerbocker Theatre at night, Washington, October 1917
+    date: 1917-10
+    credit: National Photo Company Collection, Library of Congress, via Wikimedia Commons
+  - file: web:commons:67740553
+    image: https://upload.wikimedia.org/wikipedia/commons/b/bd/Knickerbocker_Theatre%2C_Wash.%2C_D.C.%2C_Oct.%2C_1917_LCCN2016852565.tif
+    page_url: https://commons.wikimedia.org/wiki/File:Knickerbocker_Theatre,_Wash.,_D.C.,_Oct.,_1917_LCCN2016852565.tif
+    rights: Public domain
+    title: Crandall's Knickerbocker Theatre at night, Washington, October 1917
+    date: 1917-10
+    credit: National Photo Company Collection, Library of Congress, via Wikimedia Commons
+    detail:
+    - 0.5
+    - 0.5
+    - 1.5
+  - file: curid:67740508
+  - file: curid:67740508
+    detail: &id001
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: curid:67740532
+    detail:
+    - 0.5
+    - 0.55
+    - 1.5
+- id: roof
+  chapter: II. A Flat Roof
+  date: '1917'
+  narration: The Knickerbocker had a wide, flat roof, held up by long steel beams called trusses and girders. To make the big auditorium open and free of pillars, the beams rested on the brick walls of
+    the building. A flat roof is a fine thing in a warm climate. In a snowy one, the weight of the snow is carried by the beams, and they in turn press down on the walls. If one of those beams is not held
+    firmly in place, the whole roof depends on it. For almost five years, nothing happened.
+  images:
+  - file: curid:67621258
+  - file: curid:67621258
+    detail:
+    - 0.5
+    - 0.35
+    - 1.7
+  - file: curid:67620928
+  - file: curid:67620928
+    detail: *id001
+  - file: curid:67018305
+- id: storm
+  chapter: III. The Storm
+  date: 27 to 28 January 1922
+  narration: 'Washington had been below freezing since the twenty third of January. Then a storm formed off the coast of Georgia, deepened rapidly over the warm waters of the Gulf Stream, and crept slowly
+    north. Cut off from the winds that normally push such storms out to sea, it took three days to move up the coast, twice as long as forecasters of the time expected. Heavy snow fell from the Carolinas
+    to Pennsylvania. In Washington it snowed from Friday into Sunday morning, and the depth at the official station reached twenty eight inches, seventy one centimetres, the most since records began in
+    1885. On the railroads between Philadelphia and Washington, drifts were as high as sixteen feet. The snow was heavy and wet, and it kept falling. Streetcars stopped running, and the city was almost
+    paralysed. Photographers of the National Photo Company went out into the drifts and recorded it: buried cars, empty avenues, people struggling along the sidewalks with shovels. The storm would later
+    be named after the theatre it destroyed: the Knickerbocker storm.'
+  images:
+  - file: curid:30734718
+  - file: curid:30734716
+  - file: curid:67861732
+  - file: curid:67861758
+  - file: curid:67861713
+  - file: curid:67861801
+  - file: curid:67861788
+  - file: curid:67861837
+  - file: curid:67861845
+  - file: curid:67861782
+  - file: curid:67861815
+  - file: curid:67861765
+  - file: curid:67861722
+  - file: curid:67861796
+- id: evening
+  chapter: IV. Saturday Night
+  date: 28 January 1922, evening
+  narration: Despite the snow, the Knickerbocker opened as usual on Saturday evening. The film was a silent comedy, Get Rich Quick Wallingford, about two swindlers who fool a small town. Estimates of how
+    many people were inside vary, from about three hundred to perhaps a thousand. Many had walked from the apartment buildings nearby, glad to escape their homes after a day indoors. The orchestra played
+    in the pit. On the roof above them, a heavy, wet layer of snow lay undisturbed. Later, some witnesses said that the theatre staff had talked about clearing it, and decided it was not necessary.
+  images:
+  - file: curid:67018720
+  - file: curid:67018720
+    detail: *id001
+  - file: curid:67018129
+  - file: curid:67018129
+    detail: *id001
+  - file: curid:67018800
+  - file: curid:67018800
+    detail: *id001
+- id: collapse
+  chapter: V. Nine O'Clock
+  date: 28 January 1922, about 9 p.m.
+  narration: Shortly after nine o'clock, during an intermission according to some accounts, the roof gave way. The heavy snow split it down the middle. Most survivors said there was no warning at all. One
+    of the few people in the balcony, Congressman John Smithwick of Florida, told reporters from his hospital bed what he saw. The orchestra was playing, he said, and a comic film was running. Suddenly
+    there was a sharp crack. He looked up and saw a great crack running across the ceiling, right over his head. Plaster began to fall. He ducked down between the seats, and a heavy piece struck the seat
+    where he had just been sitting. The whole roof fell in one piece, struck the concrete balcony, and brought the balcony down with it onto the seats below. In a moment, the people in the orchestra seats
+    were buried under steel, concrete, brick and snow. Those near the walls and the doors were luckier. Some were saved because the falling balcony caught on the seats and left small spaces underneath.
+    Outside, a terrible cloud of dust and snow rose into the cold night air.
+  images:
+  - file: curid:66612834
+  - file: web:texashistory:metapth610089#smithwick
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth610089/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Houston Post, 30 January 1922: Representative Smithwick''s account from the balcony'
+    date: '1922-01-30'
+    crop:
+    - 0.785
+    - 0.27
+    - 1.0
+    - 0.62
+  - file: curid:67621241
+  - file: curid:67621241
+    detail: *id001
+  - file: curid:67018374
+  - file: curid:67018656
+  - file: curid:67018656
+    detail: *id001
+  - file: curid:67861897
+  - file: curid:46533403
+  - file: curid:23522813
+- id: rescue
+  chapter: VI. The Rescue
+  date: 28 to 29 January 1922
+  narration: A woman who saw it called the telephone exchange, and the operator raised the alarm to the police, the fire department and the hospitals. She also called the city government, which ordered
+    every theatre in Washington closed at once, in case others were in danger. Neighbours ran to help with their bare hands. Fire engines struggled through the drifts. Soon more than six hundred soldiers
+    and Marines arrived, and an army officer, Major George S. Patton, was among those who helped to lead the rescue. Ambulances came from Walter Reed army hospital, and taxi drivers volunteered to carry
+    the injured.
+  images:
+  - file: curid:67620932
+  - file: curid:67620932
+    detail: *id001
+  - file: curid:67018179
+  - file: curid:67018255
+  - file: curid:67018234
+  - file: curid:67018445
+  - file: curid:67018580
+- id: night
+  chapter: VII. Through the Night
+  date: 29 January 1922
+  narration: The rescuers worked all night under arc lights, cutting through the twisted steel with torches and lifting slabs of concrete by hand. Even by the next afternoon they had not been able to reach
+    everyone under the balcony. A young boy crawled through the gaps in the rubble, carrying water to people who were still alive. The architect, Reginald Geare, came to help, and his knowledge of the building
+    guided the rescuers. Neighbouring houses and shops became first aid stations. Women from the neighbourhood made coffee and food for the rescuers. A Christian Science church nearby became a temporary
+    morgue.
+  images:
+  - file: curid:67018515
+  - file: curid:67018515
+    detail: *id001
+  - file: curid:67018766
+  - file: curid:67018766
+    detail: *id001
+  - file: curid:67018462
+  - file: curid:67018334
+- id: news
+  chapter: VIII. The First Reports
+  date: 29 to 31 January 1922
+  narration: By Sunday morning the news had gone out across the country by telegraph. Newspapers far from Washington put it on their front pages. In Texas, the Abilene Daily Reporter wrote that snow had
+    crushed the roof of a theatre and that many had died. On Monday the Houston Post reported ninety known dead. The Austin American said the toll had passed one hundred. The Fort Worth Press put it at
+    one hundred and fourteen. In the confusion of the first days, the numbers rose and fell as the injured were counted, the missing were found, and the dead were identified. The final official count was
+    ninety eight. The same papers reported something else. Within two days, Congress had been asked to investigate, and a committee of the Senate promised to find the cause of the catastrophe.
+  images:
+  - file: web:texashistory:metapth317090#col
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth317090/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Abilene Daily Reporter, 29 January 1922: ''Washington theater collapses'''
+    date: '1922-01-29'
+    crop:
+    - 0.69
+    - 0.1
+    - 1.0
+    - 0.25
+  - file: web:texashistory:metapth610089#head
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth610089/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Houston Post, 30 January 1922: ''90 known dead in theater collapse'''
+    date: '1922-01-30'
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 0.11
+  - file: web:texashistory:metapth610089#injured
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth610089/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Houston Post, 30 January 1922: ''Hundred injured swells toll of disaster from snow-laden roof crash'''
+    date: '1922-01-30'
+    crop:
+    - 0.785
+    - 0.07
+    - 1.0
+    - 0.27
+  - file: web:texashistory:metapth1465432
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1465432/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Austin American, 30 January 1922: ''Death toll of theatre exceeds 100'''
+    date: '1922-01-30'
+    crop:
+    - 0.0
+    - 0.0
+    - 1.0
+    - 0.13
+  - file: web:texashistory:metapth1545599#head
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1545599/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Fort Worth Press, 30 January 1922: ''Congress asked to probe theater tragedy'''
+    date: '1922-01-30'
+    crop:
+    - 0.0
+    - 0.08
+    - 1.0
+    - 0.27
+  - file: web:texashistory:metapth1406873
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1406873/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Marshall Morning News, 31 January 1922: ''Senate investigation begins'''
+    date: '1922-01-31'
+    crop:
+    - 0.78
+    - 0.1
+    - 1.0
+    - 0.27
+  - file: curid:140608570
+- id: victims
+  chapter: IX. Ninety Eight
+  date: January 1922
+  narration: When the last victims had been brought out, ninety eight people had died, and one hundred and thirty three were injured. They included a former congressman from Pennsylvania, Andrew Jackson
+    Barchfeld, members of the diplomatic corps, business people, and two newspaper reporters. The papers wrote about a violinist from the theatre orchestra who had been married five days before, about a
+    honeymoon couple, and about a young boy brought to identify his mother, his father and his two sisters. For the city it was the worst disaster in its history.
+  images:
+  - file: web:texashistory:metapth610089#list
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth610089/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Houston Post, 30 January 1922: the first list of the dead'
+    date: '1922-01-30'
+    crop:
+    - 0.585
+    - 0.22
+    - 0.785
+    - 0.75
+  - file: web:texashistory:metapth610089#list
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth610089/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Houston Post, 30 January 1922: the first list of the dead'
+    date: '1922-01-30'
+    crop:
+    - 0.585
+    - 0.22
+    - 0.785
+    - 0.75
+    detail:
+    - 0.5
+    - 0.3
+    - 1.6
+  - file: curid:67620968
+    detail: *id001
+- id: city
+  chapter: X. A City in Mourning
+  date: February 1922
+  narration: The disaster happened in the capital itself, among the families of people who worked for the government, and the whole country followed the news. The funerals went on for days, while the streets
+    were still full of snow. Theatres all over the United States were inspected, and people looked up nervously at the ceilings of their favourite cinemas. In Washington, a coroner's jury was called, and
+    photographers recorded its members as they examined the ruins.
+  images:
+  - file: curid:67862122
+  - file: curid:67862122
+    detail: *id001
+  - file: curid:67861855
+  - file: curid:67861876
+- id: why
+  chapter: XI. Why Did It Fall?
+  date: '1922'
+  narration: 'There were many investigations: by the city government, by both houses of Congress, by the coroner and later by the courts. Early on, many blamed the design. The beams that carried the roof
+    rested directly on the brick walls, rather than on strong columns. A detailed study published by the engineering magazine Engineering News Record came to a more precise conclusion. The fault, it found,
+    was not in the steel itself. Under the weight of the snow, one of the walls had slowly moved, and one of the main beams had slipped from its seat. Once one beam fell, the rest of the roof followed.'
+  images:
+  - file: web:texashistory:metapth1545599#fraud
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1545599/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Fort Worth Press, 30 January 1922: ''Fraud by builders held as cause of catastrophe'''
+    date: '1922-01-30'
+    crop:
+    - 0.55
+    - 0.14
+    - 1.0
+    - 0.27
+  - file: web:texashistory:metapth1545599#fraud
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1545599/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Fort Worth Press, 30 January 1922: ''Fraud by builders held as cause of catastrophe'''
+    date: '1922-01-30'
+    crop:
+    - 0.55
+    - 0.14
+    - 1.0
+    - 0.27
+    detail: *id001
+- id: blame
+  chapter: XII. No One Responsible
+  date: 1922 to 1927
+  narration: 'On the fifteenth of February, the coroner''s jury gave its verdict. It found that the victims had died because of faulty construction and design, and it held nine men responsible: the architect,
+    Reginald Geare, two engineers, the general contractor, a sub-contractor, two foremen, and two of the city''s own building inspectors. All nine were charged with involuntary manslaughter and held on
+    bail of five thousand dollars each, until a grand jury could decide. The grand jury then indicted Geare and four others. None of them was convicted. Lawsuits by the families also failed, because the
+    courts could not decide who was liable: the architect, the builders, the steel suppliers, the owner, or the city inspectors who had approved the plans. No one was ever punished. But two men carried
+    the disaster for the rest of their lives. Geare had been chosen to design Crandall''s next great cinema, the Tivoli. After the Knickerbocker he was replaced by the New York architect Thomas Lamb, and
+    his career never recovered. Crandall went on running his theatres. In 1925 he sold most of his company to the Stanley Company of Philadelphia, which was later bought by Warner Brothers, and in 1929
+    he retired. Geare took his own life in 1927. Ten years later, Harry Crandall did the same.'
+  images:
+  - file: curid:67622191
+  - file: curid:67622191
+    detail: *id001
+  - file: web:texashistory:metapth1546822
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1546822/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Fort Worth Press, 15 February 1922: ''Indict nine in Knickerbocker movie disaster'''
+    date: '1922-02-15'
+    crop:
+    - 0.275
+    - 0.37
+    - 0.41
+    - 0.62
+  - file: web:texashistory:metapth1546822
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1546822/
+    rights: Public domain (published 1922)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Fort Worth Press, 15 February 1922: ''Indict nine in Knickerbocker movie disaster'''
+    date: '1922-02-15'
+    crop:
+    - 0.275
+    - 0.37
+    - 0.41
+    - 0.62
+    detail:
+    - 0.5
+    - 0.6
+    - 1.6
+- id: lesson
+  chapter: XIII. What Engineers Learned
+  date: after 1922
+  narration: 'The Knickerbocker became one of the best known engineering failures in American history, studied in the same way as the collapse of the Pemberton Mill in 1860 and, many years later, the Hyatt
+    Regency walkway in 1981. It taught a lesson that still matters: a roof has to be designed for the worst snow it may ever carry, and every beam must be firmly anchored, so that a small movement in one
+    wall cannot bring the whole structure down. Building rules around the country came to require that roofs be calculated for the weight of snow in their region.'
+  images:
+  - file: curid:34101501
+  - file: curid:34101501
+    detail: *id001
+- id: closing
+  narration: 'A new theatre, the Ambassador, designed by Thomas Lamb, was built on the same corner a year later, and was itself demolished in the 1960s. Two of Reginald Geare''s other cinemas still stand
+    in Washington: the York, and the Lincoln Theatre on U Street, which opened in 1922, the year of the disaster, and became a centre of Black musical life in the city. Today a bank stands on the site,
+    and a small marker remembers the dead. Every winter, when heavy snow falls on Washington, the newspapers remember the Knickerbocker storm. If you enjoyed this journey into the past, subscribe to Archive
+    Tales. There are many more stories in the archives.'
+  images:
+  - file: curid:67861829
+  - file: curid:67861820
+  - file: curid:67861809

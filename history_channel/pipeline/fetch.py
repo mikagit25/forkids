@@ -27,7 +27,7 @@ ALTERNATES = 3  # extra candidates kept per query for the reviewer
 
 
 def _download(c: dict, media: Path) -> Path | None:
-    name = c["id"].replace(":", "_").replace("/", "_") + "_" + hashlib.md5(c["download_url"].encode()).hexdigest()[:6] + ".jpg"
+    name = c["id"].replace(":", "_").replace("/", "_").replace("#", "_") + "_" + hashlib.md5(c["download_url"].encode()).hexdigest()[:6] + ".jpg"
     dest = media / name
     if dest.exists():
         return dest
@@ -523,7 +523,7 @@ def _web_manual(ref: str, q: dict) -> dict | None:
         print(f"   !! {ref}: image link is not on {WEB_HOSTS[src][0]}"); return None
     # sites behind a bot check (NLM uses an AWS WAF challenge): the image is downloaded by a person in a
     # normal browser and dropped into loc_exchange/inbox/<src>-<id>.jpg (we never try to pass the check)
-    pid = ref.split(":", 2)[2]
+    pid = ref.split(":", 2)[2].split("#")[0]      # "#name": several crops of one inbox page (28.12.2026)
     local = next((f for f in (sorted(INBOX.rglob(f"*{pid}*")) if INBOX.exists() else [])
                   if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".tif", ".tiff")), None)   # any name containing the id
     url = f"file://{local}" if local else q["image"]
