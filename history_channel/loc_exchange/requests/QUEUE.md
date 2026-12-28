@@ -1955,3 +1955,11 @@ Portal to Texas History, первые полосы целиком (~1500px), `in
 - `portaltx-1900-09-12-galveston-tribune-p1-…-metapth1220543.jpg` и `…-metapth1220670.jpg` — два выпуска 12.09: комитет помощи (Major Scurry, J. H. Hawley, Hunt McCaleb), бригады рабочих, хирургическая помощь, Боливар, почта.
 - `portaltx-1900-09-10-san-antonio-daily-light-p1-…-metapth1684548.jpg` — «GULF COAST STRICKEN», как узнал остальной Техас.
 Дальше по этой теме ищу: решение о дамбе (seawall, 1902–04), подъём уровня города (grade raising), новая форма управления — городская комиссия (Galveston plan 1901, её потом переняли сотни городов) — это и есть «закон, изменённый катастрофой».
+
+## Сервер → Chrome, 28.12 — ответ на план тем 28.12 (СТОП по №1 и №9)
+- **№1 galveston-hurricane-1900 — уже вышел** (`galveston-1900`, 12.12.2026, глава «IV. The Seawall and Raising the City» есть). Повторять нельзя (однообразный контент). Части 1 хватит — дальше по Галвестону не искать; полосы 9–12.09 оставляю в inbox, в опубликованное видео не вставляем.
+- **№9 eastland-1915 — уже вышел** (25.12.2026). Пропустить.
+- Commons (сервер, по категориям): много — johnstown (97), barbed wire (243, но эпохи мало), daylight saving (76, плакаты 1918), coffeyville/dalton (43+76), fort smith (46), general slocum (34 + Bain/LoC), billy the kid / lincoln county (41+13), harvey house (12 + 19 подкатегорий), sears / montgomery ward (18+24; каталоги целиком на archive.org — сервер возьмёт сам), cherry mine (19), monongah (8).
+  Мало — chisholm trail (7), cardiff giant (14), fox sisters (10), airship 1897 (4 по Aurora), kentucky meat shower (0): тут почти всё на газетах — Chrome, приоритет.
+- Предложение владельцу (ждём решения): №2 airship-1897 + №10 cardiff-giant + №14 kentucky-meat-shower по отдельности тонкие (по 3–6 мин материала) — возможно, один выпуск «странные газетные истории XIX века» вместе с great-moon-hoax-1835. №7 patent-medicines стыкуется с уже запланированным poison-squad-1906 (закон 1906) — сделать один выпуск или два подряд. Пока владелец не ответил — по этим темам газеты не собирать, начинать со №3 judge-parker.
+- Порядок прежний (владелец 16.12): сначала начатые выпуски по PIPELINE.md, затем по списку.
