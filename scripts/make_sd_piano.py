@@ -251,7 +251,7 @@ def thumbnail(video: Path, out: Path, hours: int | None, text: str = "CLASSICAL 
             frame_.paste(pim, (6, 6))
             img.paste(frame_, (x - 6, 50 - 6))
             x -= 24
-    img = tt.add_thumb_text(img, text, duration_hours=None, channel_tag="Sacred Drift")  # owner 28.12: no duration badge
+    img = tt.add_thumb_text(img, text, duration_hours=hours, channel_tag="Sacred Drift")  # approx. badge (whole hours) is fine on thumbnails, never in titles
     img.save(out, "PNG", optimize=True)
     frame.unlink(missing_ok=True)
 
