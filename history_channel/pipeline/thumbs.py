@@ -131,7 +131,7 @@ def render(ep_dir: Path, episode: dict, man: dict, out: Path) -> Path:
     used = {i["id"]: i for v in man["scenes"].values() for i in v if i.get("use")}
     hero = used[cfg["image"]]
     hook = cfg.get("hook") or episode["title"].split(":")[0]
-    small = cfg.get("small")
+    small = cfg.get("small_hook", cfg.get("small"))    # small_hook: label for new styles (small = classic subtitle)
     top = cfg.get("text") == "top"                  # keep faces / people at the bottom visible
     if style == "color" and cfg.get("text") == "left":        # portraits: photo on the right, text panel on the left
         ph = _grade(_load(ep_dir, hero, cfg.get("crop"), cfg.get("colorize", True)), True)
@@ -173,8 +173,13 @@ def render(ep_dir: Path, episode: dict, man: dict, out: Path) -> Path:
     elif style == "split":
         b = used[cfg["image2"]]
         col = cfg.get("colorize", False)
-        a_im = ImageOps.fit(_grade(_load(ep_dir, hero, cfg.get("crop"), col), col), (W, H), Image.LANCZOS)
-        b_im = ImageOps.fit(_grade(_load(ep_dir, b, cfg.get("crop2"), col), col), (W, H), Image.LANCZOS)
+        hw = int(W * 0.56)                       # each photo fills its own half, faces stay whole
+        a_im = Image.new("RGB", (W, H), INK)
+        a_im.paste(ImageOps.fit(_grade(_load(ep_dir, hero, cfg.get("crop"), col), col), (hw, H), Image.LANCZOS,
+                                centering=tuple(cfg.get("center", (0.5, 0.3)))), (0, 0))
+        b_im = Image.new("RGB", (W, H), INK)
+        b_im.paste(ImageOps.fit(_grade(_load(ep_dir, b, cfg.get("crop2"), col), col), (hw, H), Image.LANCZOS,
+                                centering=tuple(cfg.get("center2", (0.5, 0.3)))), (W - hw, 0))
         m = Image.new("L", (W, H), 0)
         ImageDraw.Draw(m).polygon([(W * 0.56, 0), (W, 0), (W, H), (W * 0.44, H)], fill=255)
         im = Image.composite(b_im, a_im, m)

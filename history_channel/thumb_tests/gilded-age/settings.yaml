@@ -1,0 +1,12 @@
+B:
+  center:
+  - 0.5
+  - 0.5
+  center2:
+  - 0.5
+  - 0.45
+  hook: TWO NEW YORKS
+  image: commons:58628773
+  image2: commons:9481015
+  small: The Gilded Age
+  style: split

@@ -1,0 +1,16 @@
+B:
+  center:
+  - 0.5
+  - 0.3
+  crop:
+  - 0.05
+  - 0.02
+  - 0.95
+  - 0.5
+  hook: 'THE BROKEN
+
+    PROMISE'
+  image: commons:183547599
+  small: Lawrence of Arabia
+  style: color
+  text: left

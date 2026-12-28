@@ -1,0 +1,22 @@
+B:
+  center:
+  - 0.5
+  - 0.0
+  colorize: true
+  crop:
+  - 0.0
+  - 0.0
+  - 1.0
+  - 0.62
+  crop2:
+  - 0.1
+  - 0.02
+  - 0.9
+  - 0.55
+  hook: 'THE DICTATOR
+
+    AND THE REBEL'
+  image: commons:44631509
+  image2: commons:5247432
+  small: Mexico 1910
+  style: split

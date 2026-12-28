@@ -20,6 +20,15 @@ thumbnail:
   scene: cold-open
   big: THE TEN TRAGIC DAYS
   small: MEXICO · 1913
+  style: split                     # 28.12.2026: new styles (pipeline/thumbs.py); classic kept above as fallback text
+  image: commons:44631509
+  image2: commons:5247432
+  crop: [0.0, 0.0, 1.0, 0.62]
+  crop2: [0.1, 0.02, 0.9, 0.55]
+  center: [0.5, 0.0]
+  colorize: true
+  hook: "THE DICTATOR\nAND THE REBEL"
+  small_hook: Mexico 1910
 tags:
 - Mexican Revolution
 - Porfirio Díaz
