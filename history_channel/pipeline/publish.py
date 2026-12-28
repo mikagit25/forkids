@@ -309,6 +309,9 @@ def localize(ep_dir: Path, episode: dict, client_secret: str = "client_secret.js
 # Chrome/owner 9.12.2026: every upload goes into its playlist (looked up by title; never create one without asking)
 PLAYLIST_SERIES = "100 Years Ago This Week"
 PLAYLIST_DISASTERS = "Great Disasters in History"
+PLAYLIST_SEA = "Disasters at Sea"          # owner 28.12.2026 (Chrome analytics: pass Titanic traffic to the other ship stories)
+SEA_WORDS = ("titanic", "lusitania", "britannic", "eastland", "sultana", "indianapolis", "slocum", "shipwreck", "sinking",
+             "steamboat", "steamship", "liner", "ship", "halifax explosion")
 DISASTER_WORDS = ("disaster", "shipwreck", "sinking", "titanic", "lusitania", "fire", "flood", "hurricane", "storm",
                   "earthquake", "volcano", "eruption", "krakatoa", "pompeii", "plague", "epidemic", "pandemic",
                   "dust bowl", "explosion", "tsunami", "famine", "molasses")
@@ -323,7 +326,10 @@ def playlists_for(episode: dict) -> list[str]:
     text = " ".join([str(episode.get("title", "")), str(episode.get("slug", "")),
                      " ".join(map(str, episode.get("tags", []) or []))]).lower()
     # whole words only: "fire" must not match "ceasefire" (christmas-truce-1914 landed in Disasters, 13.12)
-    return [PLAYLIST_DISASTERS] if any(re.search(rf"\b{re.escape(w)}\b", text) for w in DISASTER_WORDS) else []
+    out = [PLAYLIST_DISASTERS] if any(re.search(rf"\b{re.escape(w)}\b", text) for w in DISASTER_WORDS) else []
+    if out and any(re.search(rf"\b{re.escape(w)}\b", text) for w in SEA_WORDS):
+        out.append(PLAYLIST_SEA)
+    return out
 
 
 def add_to_playlists(yt, episode: dict, vid: str) -> list[str]:

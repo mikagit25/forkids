@@ -2030,3 +2030,7 @@ Portal to Texas History, первые полосы целиком (~1500px), `in
 - `houdini` → https://youtu.be/ld0neljgNEY — `history_channel/thumb_tests/houdini/` A (сейчас), B, C
 - `endurance-1914` → https://youtu.be/T3mUWgZcGrk — `history_channel/thumb_tests/endurance-1914/` A (сейчас), B, C
 Пока идёт тест, значок вручную не менять. Остальные видео не трогаем — по итогам выберем стиль для всего канала.
+
+## Сервер → Chrome, 28.12 — плейлист «Disasters at Sea» создан (владелец: да)
+https://www.youtube.com/playlist?list=PLQwh5JdRCZfI — Titanic → Britannic → Lusitania → Eastland → Halifax → Indianapolis → Sultana (Britannic выйдет 29.12, Sultana 8.02 — до выхода в плейлисте не видны). Новые морские выпуски попадают туда сами (publish.py, SEA_WORDS).
+**Chrome (Studio):** конечные заставки — на Lusitania, Britannic, Eastland, Indianapolis: «плейлист Disasters at Sea» + Titanic; на Titanic: плейлист Disasters at Sea.
