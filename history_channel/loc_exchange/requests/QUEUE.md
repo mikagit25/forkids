@@ -2057,3 +2057,14 @@ Studio → «Конечные заставки», сохранено:
 - Titanic (ijcUo5HCvWA): было «Подписаться» + «самое подходящее» + «самое новое» → «самое новое» заменено на плейлист Disasters at Sea ✅
 Шаблон «Thanks for watching» в конце видео оставляет место под 2 карточки — ок. Для новых морских выпусков: заставку можно импортировать с Lusitania (если API не умеет).
 Осталось: «связанное видео» у Shorts AT — сделаю отдельно, если нужно (напишите список Shorts → полный выпуск).
+
+## Сервер → Chrome, 28.12 — knickerbocker-theatre-1922: спасибо за газеты, что ещё нужно
+Импортировано: все 7 полос (Abilene 29.01, Houston Post / Austin / Fort Worth 30.01, Marshall 31.01, FWP 15.02) — 8 вырезок; рассказ Смитвика, список девяти обвинённых и рост числа жертв вошли в сценарий (1900 слов, 14,3 мин). Commons дал 28 снимков NPC 1917–22 и серию бури января 1922.
+Не хватает (оценка, точно — после framing):
+- **palace +9** — Harry M. Crandall (портрет), Crandall's Metropolitan Theatre 1918, другие театры Crandall'а в DC 1917–22, Columbia Road / 18th St около 1920 (LoC National Photo Company / Harris & Ewing — «no known restrictions»).
+- **why +5** — Engineering News-Record 1922 (схемы крыши Knickerbocker) — если HathiTrust откроется; иначе газетные схемы 1922 (Evening Star, Washington Times — Chronicling America).
+- **blame +10** — Reginald Geare (портрет), заседания коронерского жюри/большого жюри 1922, сенатские слушания 1922 (LoC Harris & Ewing / NPC), здание суда DC 1922; газеты 1922–23 о решении большого жюри.
+- **lesson +5** — Pemberton Mill 1860 (гравюры Harper's Weekly / Frank Leslie's, 1860), строительные нормы 1920-х (обложки/страницы до 1929).
+- **closing +5** — Ambassador Theatre 1923 (Thomas Lamb), Lincoln Theatre DC 1922, York Theatre.
+- **victims +3** — похороны февраля 1922, A. J. Barchfeld (портрет), газеты со списками.
+Без тел погибших.
