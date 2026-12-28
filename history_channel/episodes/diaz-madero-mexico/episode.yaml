@@ -241,8 +241,11 @@ scenes:
   - file: curid:2292120
   - file: curid:67071609
   - file: curid:6044735
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
   - file: curid:6044800
-  - file: curid:67071671
   - file: curid:66923833
   - file: curid:68154979
   - file: curid:67201427
