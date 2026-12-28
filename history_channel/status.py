@@ -33,8 +33,8 @@ PLANNED = [
     ("niagara-ice-bridge-1912", "by 4.02.2027 (owner 26.12)", "Disaster that changed the law: Niagara ice bridge -> ban on the ice"),
     ("carrington-event-1859", "owner 26.12 (solar maximum 2025-26)", "the 1859 solar storm: telegraphs sparking, auroras to the Caribbean"),
     ("railroad-time-zones-1883", "owner 26.12, everyday things", "the day of two noons, 18.11.1883"),
-    ("poison-squad-1906", "owner 26.12, everyday things", "Harvey Wiley's Poison Squad and the Pure Food and Drug Act"),
-    ("great-moon-hoax-1835", "owner 26.12, everyday things", "The Sun's Great Moon Hoax, August 1835"),
+    ("poison-squad-1906", "owner 26.12 + 28.12 (merged with patent medicines)", "patent medicines and 'tonics' -> Wiley's Poison Squad -> Pure Food and Drug Act 1906"),
+    ("strange-newspaper-stories", "owner 26.12 + 28.12 (merged)", "Great Moon Hoax 1835, Cardiff Giant 1869, Kentucky meat shower 1876, airship wave 1897 (Aurora, TX)"),
     ("ice-trade", "owner 26.12, everyday things", "Frederic Tudor and the ice trade"),
     ("ellis-island-1900", "owner 26.12, what life was like", "an immigrant's day at Ellis Island c.1900"),
     ("orphan-trains", "owner 26.12, what life was like", "orphan trains 1854-1929"),
@@ -71,6 +71,22 @@ PLANNED = [
     ("tesla-colorado-springs-1899", "Feb-Mar 2027", "Tesla series: artificial lightning"),
     ("tesla-radio-marconi", "Mar 2027", "Tesla series: who invented radio"),
     ("stauffenberg-july-1944", "reserve (owner 22.12): only if enough PD/CC BY images", "dictators series #5"),
+    # owner-approved plan 28.12 (Chrome QUEUE), in owner's order; galveston + eastland already published -> dropped;
+    # airship 1897 / cardiff giant / meat shower -> strange-newspaper-stories, patent medicines -> poison-squad-1906
+    ("judge-parker-fort-smith", "owner 28.12 #3, real Wild West", "the hanging judge of Fort Smith (no execution photos)"),
+    ("barbed-wire-fence-cutting-wars", "owner 28.12 #4, everyday things", "barbed wire and the Texas fence-cutting wars 1883-84"),
+    ("general-slocum-1904", "owner 28.12 #5, disaster -> law", "General Slocum fire, steamboat inspection reform (no bodies)"),
+    ("dalton-gang-coffeyville-1892", "owner 28.12 #6, real Wild West", "the Daltons' double bank raid (no bodies photo in thumbnail/cold-open)"),
+    ("harvey-girls", "owner 28.12 #8, what life was like", "Fred Harvey's houses and the Harvey Girls"),
+    ("cherokee-strip-1893", "owner 28.12 #11, real Wild West", "the Cherokee Outlet land run 16.09.1893"),
+    ("cherry-monongah-mines", "owner 28.12 #12, disaster -> law", "Monongah 1907 + Cherry 1909 -> Bureau of Mines 1910 (no bodies)"),
+    ("chisholm-trail-cowboy-life", "owner 28.12 #13, what life was like", "the Chisholm Trail and real cowboy life"),
+    ("johnstown-flood-1889", "owner 28.12 #15, disaster -> law", "Johnstown flood, the South Fork club and liability law (no bodies)"),
+    ("daylight-saving-1918", "owner 28.12 #16, everyday things", "the Standard Time Act 1918 and the first daylight saving"),
+    ("lincoln-county-war-billy-the-kid", "owner 28.12 #17, real Wild West", "the Lincoln County War and Billy the Kid"),
+    ("fox-sisters-spiritualism", "owner 28.12 #18, strange story", "the Fox sisters' rappings and the spiritualism craze"),
+    ("telegraph-operator-life", "owner 28.12 #19, what life was like", "a telegraph operator's life"),
+    ("mail-order-catalog", "owner 28.12 #20, everyday things", "Sears and Montgomery Ward catalogues"),
 ]
 
 
