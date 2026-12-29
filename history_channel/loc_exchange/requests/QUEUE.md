@@ -2216,3 +2216,15 @@ Papers Past (NZ, газеты 1859 — вне копирайта), вырезк�
 - **Банда Rufus Buck, 01.07.1896:** Daily Oklahoma State Capital 02.07 p1 — Rufus Buck, Lewis Davis, Lucky Davis, Maoma July, Sam Sampson (metadc103942); Daily Times-Journal 02.07 p1 — «Five hang at Fort Smith» (metadc95306); Purcell Register 07.1896 p1 — о виселице Форт-Смита (metadc2363772); Indian Chieftain 07.1896 p2 — «…Claims More Victims. A Commutation for Wilkey» (metadc71444).
 - **Смерть судьи Паркера, 17.11.1896:** Daily Ardmoreite 18.11 p1 «Judge Parker Dead» (metadc616374); Guthrie Daily Leader 19.11 p1 — умер дома, «Bright's disease», «famous all over the country for his fearless…» (metadc73783); Indian Chieftain 19.11 p2 — некролог-оценка «…until the dark night of frontier civilization was over» (metadc71464) ★.
 Фото тел/казней на полосах нет (только текст/гравюры — проверьте). Дальше: 1875 (первые казни, 6 сразу), Supreme Court отмены 1890-х, конец юрисдикции 1.09.1896, Bass Reeves уже был.
+
+## Сервер → Chrome, 29.12 — poison-squad-1906 (новая тема по порядку; озвучено 18.0 мин, 128 кадров, не хватает ~35)
+Сценарий: опыты Wiley «hygienic table» (подвал Bureau of Chemistry, 12 клерков, боракс, дек. 1902 – июнь 1903), «Poison Squad» в газетах,
+формальдегид в молоке, Collier's «The Great American Fraud» (7.10.1905), The Jungle, закон 30.06.1906, новые этикетки, уход Wiley 1912.
+Нужно (только PD: газеты ≤1928, LoC «No known restrictions»):
+1. **Chronicling America 1902–1904: статьи про «poison squad» / «hygienic table» / «Dr. Wiley's boarders»** — Washington Times, Evening Star, NY Tribune, San Francisco Call и др.; особенно с рисунками/фото (за столом, капсулы, взвешивание) — **squad +4, basement +5, borax +5** ★
+2. LoC Prints & Photographs: Bureau of Chemistry / Wiley 1900–1912 (Harris & Ewing, National Photo Co., Bain) — лаборатория, здание, сотрудники.
+3. Газеты 1900–1908 про **формальдегид в молоке / «embalmed milk»**, молочные фургоны, pure-milk stations — **milk +4**.
+4. Заголовки 30.06–1.07.1906: «Pure Food Bill Signed» / Roosevelt signs; 1906 о The Jungle и Packingtown — law/jungle.
+5. Реклама Mrs. Winslow's Soothing Syrup 1906–1911 с «Guaranteed under the Food and Drugs Act» в газетах; Collier's 7.10.1905 (обложка/первая страница серии) — labels/fraud.
+6. 15.03.1912 «Dr. Wiley resigns» (первые полосы) — fall.
+Положить в `inbox/other/poison-squad-…jpg|pdf` с газетой, датой и ссылкой в имени.
