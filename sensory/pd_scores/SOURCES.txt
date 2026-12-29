@@ -1,0 +1,7 @@
+Public-domain lullaby scores (MIDI typeset by Mutopia Project volunteers), downloaded 29.12.2026.
+Used by sensory/pd_lullaby.py — re-voiced and performed in code (FluidSynth + FluidR3_GM, MIT).
+
+schubert_wiegen_lied.mid  Franz Schubert, Wiegenlied D.498 (1816)       Public Domain  https://www.mutopiaproject.org/ftp/SchubertF/D498/schubert_wiegen_lied/
+LullabyBrahms-C.mid       Johannes Brahms, Wiegenlied Op.49 No.4 (1868)  Public Domain  https://www.mutopiaproject.org/ftp/BrahmsJ/LullabyBrahms-C/
+ries-wiegenlied.mid       Ferdinand Ries, Wiegenlied                     Public Domain  https://www.mutopiaproject.org/ftp/RiesF/ries-wiegenlied/
+faure_dolly_berceuse.mid  Gabriel Fauré, Berceuse (Dolly, Op.56, 1894)  Public Domain  https://www.mutopiaproject.org/ftp/FaureG/O56/faure_dolly_berceuse/
