@@ -100,6 +100,23 @@ def layout(w, h, CW, CH):
     return {"fill": False, "nw": nw, "nh": nh, "x": (CW - nw) // 2, "y": (CH - nh) // 2}
 
 
+def highlighted(rgb: np.ndarray, box) -> np.ndarray:
+    """The page with the quoted passage marked: everything else dimmed, the lines tinted warm and outlined.
+    box = [x0, y0, x1, y1] as fractions of the image (same convention as crop)."""
+    h, w = rgb.shape[:2]
+    x0, y0, x1, y1 = (int(round(v * s)) for v, s in zip(box, (w, h, w, h)))
+    pad = max(2, int(0.006 * max(w, h)))
+    x0, y0, x1, y1 = max(0, x0 - pad), max(0, y0 - pad), min(w, x1 + pad), min(h, y1 + pad)
+    out = (rgb.astype(np.float32) * 0.42)
+    reg = rgb[y0:y1, x0:x1].astype(np.float32)
+    tint = np.array([255, 236, 170], np.float32) / 255.0      # warm marker over paper; ink stays dark
+    out[y0:y1, x0:x1] = np.clip(reg * (0.55 + 0.45 * tint) + 22 * tint, 0, 255)
+    t = max(2, int(0.0025 * max(w, h)))
+    out = out.astype(np.uint8)
+    cv2.rectangle(out, (x0, y0), (x1 - 1, y1 - 1), (232, 178, 60), t)
+    return out
+
+
 def photo_canvas(rgb: np.ndarray, L, CW, CH) -> np.ndarray:
     if L["fill"]:
         r = cv2.resize(rgb, (L["nw"], L["nh"]), interpolation=cv2.INTER_CUBIC)
@@ -283,6 +300,7 @@ class Shot:
     depth: np.ndarray | None = field(default=None, repr=False)
     full_bleed: bool = True
     read: str = ""            # "scroll" | "sweep" for newspaper clippings (see reading())
+    hl: tuple | None = None   # highlight: [x0, y0, x1, y1] of the image - those lines light up like a marker
 
 
 def _seed(s: str) -> int:
@@ -313,8 +331,9 @@ def _photo_shots(t0, t1, state, n):
         else:   # nothing left at all: keep the last picture (flagged above, render will stop)
             it, det = state["last_item"]
         a, b = t0 + k * dur / n, t0 + (k + 1) * dur / n
-        out.append(Shot(a, b, "photo", item=it, colorize=bool(it.get("colorize")) and det is None,
-                        detail=det is not None, focus=tuple(det) if det else None,
+        hl = it.get("highlight") if (det is not None or not it.get("detail")) else None
+        out.append(Shot(a, b, "photo", item=it, colorize=bool(it.get("colorize")) and det is None and not hl,
+                        detail=det is not None, focus=tuple(det) if det else None, hl=tuple(hl) if hl else None,
                         credit=credit_line(it), seed=(_seed(it["id"]) + (7 if det else 0)) & 0xffff))
         state["last_item"] = (it, det)
     return out
@@ -350,8 +369,8 @@ def _framing(scene: dict) -> dict:
     out = {}
     for q in (scene.get("images") or []) or []:
         ref = q.get("file")
-        if ref and any(k in q for k in ("frame", "zoom", "pan", "detail", "teaser", "read")):
-            out[ref] = {k: q[k] for k in ("frame", "zoom", "pan", "detail", "teaser", "read") if k in q}
+        if ref and any(k in q for k in ("frame", "zoom", "pan", "detail", "teaser", "read", "highlight")):
+            out[ref] = {k: q[k] for k in ("frame", "zoom", "pan", "detail", "teaser", "read", "highlight") if k in q}
     return out
 
 
@@ -624,6 +643,13 @@ class Renderer:
             sh.canvas, sh.depth, sh.color, sh.full_bleed = self.cache[key]
             if sh.color is None:
                 sh.colorize = False
+            if sh.hl:
+                hk = ("h", f, sh.hl)
+                if hk not in self.cache:
+                    rgb = load_rgb(path)
+                    L = layout(rgb.shape[1], rgb.shape[0], CW, CH)
+                    self.cache[hk] = cv2.cvtColor(photo_canvas(highlighted(rgb, sh.hl), L, CW, CH), cv2.COLOR_RGB2BGR)
+                sh.color = self.cache[hk]
         elif sh.kind == "quote":
             sh.canvas = cv2.cvtColor(quote_canvas(CW, CH, sh.quote["text"], sh.quote.get("source", "")), cv2.COLOR_RGB2BGR)
         elif sh.kind == "map":
@@ -641,6 +667,8 @@ class Renderer:
 
     def color_mix(self, sh: Shot, t: float) -> float:
         """0 = authentic original, 1 = colorized. Original holds for ~45% of the shot first."""
+        if sh.hl and sh.color is not None:     # marker highlight: page first, then the quoted lines light up
+            return float(smooth(np.clip((t - sh.start - 1.2) / 1.0, 0, 1)))
         if not sh.colorize:
             return 0.0
         d = sh.end - sh.start
@@ -884,7 +912,9 @@ def render(ep_dir: Path, episode: dict, preview: bool = False, parallax: bool = 
             fin = float(np.clip(min(t - s_.start - 0.6, s_.end - t - 0.2) / 0.6, 0, 1)) * a_
             c = R.color_mix(s_, t)
             overlay(frame, credit_img(s_.credit), fin * (1 - c))
-            if c > 0:
+            if c > 0 and s_.hl:
+                overlay(frame, credit_img(s_.credit), fin * c)
+            elif c > 0:
                 overlay(frame, credit_img(s_.credit + " · Digitally colorized"), fin * c)
         fade = min(1.0, t / 0.8, (total - t) / 1.5)
         if fade < 1:

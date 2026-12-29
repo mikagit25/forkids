@@ -112,7 +112,7 @@ def fetch(ep_dir: Path, episode: dict, refresh: bool = False):
         sid = scene["id"]
         _scale_counts(scene, later_chapters(si))
         # framing keys (frame/zoom/pan/detail) only matter to render: changing them must not re-download
-        sig_imgs = [{k: v for k, v in q.items() if k not in ("frame", "zoom", "pan", "detail")}
+        sig_imgs = [{k: v for k, v in q.items() if k not in ("frame", "zoom", "pan", "detail", "highlight")}
                     for q in (scene.get("images") or []) or []]
         sig = hashlib.md5(json.dumps(sig_imgs, sort_keys=True).encode()).hexdigest()[:12]
         manifest.setdefault("sig", {})[sid] = sig
