@@ -230,6 +230,18 @@ def _resumable_insert(yt, body, mp4: Path, chunk_mb: int = 32, tries: int = 12) 
         time.sleep(min(10 * 2 ** (fails - 1), 300))
     return resp["id"]
 
+def fit_tags(tags, limit: int = 500) -> list:
+    """YouTube rejects the upload (invalidTags) if tags exceed 500 chars; a tag with a space counts with quotes (+2)
+    and every tag adds a separator. Drop tags from the end until it fits."""
+    out, total = [], 0
+    for tag in tags or []:
+        tag = str(tag).replace("<", "").replace(">", "").strip()[:100]
+        cost = len(tag) + (2 if " " in tag else 0) + (1 if out else 0)
+        if not tag or total + cost > limit:
+            continue
+        out.append(tag); total += cost
+    return out
+
 def upload(ep_dir: Path, episode: dict, client_secret: str = "client_secret.json", publish_at: str | None = None,
            public: bool = False):
     """Uploads as PRIVATE with captions + thumbnail, scheduled to go public at publish_at (default: next free slot,
@@ -240,7 +252,7 @@ def upload(ep_dir: Path, episode: dict, client_secret: str = "client_secret.json
     b = ep_dir / "build"
     body = {
         "snippet": {"title": episode["title"][:100], "description": (b / "description.txt").read_text()[:5000],
-                    "tags": episode.get("tags", []), "categoryId": "27", "defaultLanguage": episode.get("language", "en"),
+                    "tags": fit_tags(episode.get("tags", [])), "categoryId": "27", "defaultLanguage": episode.get("language", "en"),
                     "defaultAudioLanguage": episode.get("language", "en")},
         "status": {"privacyStatus": "public" if public else "private", "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": False},
