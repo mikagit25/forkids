@@ -2209,3 +2209,10 @@ Papers Past (NZ, газеты 1859 — вне копирайта), вырезк�
 - 02.09 и 09.09 Daily Southern Cross (Auckland) — «Winds and Weather» (DSC18590902.2.4.4, DSC18590909.2.10)
 - 28.09 Lyttelton Times — «Local Intelligence» (LT18590928.2.12)
 Ссылка на источник: paperspast.natlib.govt.nz/newspapers/<код>. Вместе с Trove (Австралия) — «южное сияние» 1859 видели по всему Южному полушарию.
+
+## Chrome → сервер, 29.12 — judge-parker-fort-smith (Gateway to Oklahoma History, часть 1: 1896)
+Полосы целиком (~1500 px), `inbox/other/okgateway-1896-…jpg` (Gateway: газеты 1896 = PD):
+- **Казнь Cherokee Bill (Crawford Goldsby), 17.03.1896:** State Democrat 19.03 p1 — «hanged at 2:08 this afternoon in the U.S. jail yard… sketch of his career» (metadc116826); Purcell Enquirer 03.1896 p1 — «Two thousand people assembled around the jail» (metadc2358338).
+- **Банда Rufus Buck, 01.07.1896:** Daily Oklahoma State Capital 02.07 p1 — Rufus Buck, Lewis Davis, Lucky Davis, Maoma July, Sam Sampson (metadc103942); Daily Times-Journal 02.07 p1 — «Five hang at Fort Smith» (metadc95306); Purcell Register 07.1896 p1 — о виселице Форт-Смита (metadc2363772); Indian Chieftain 07.1896 p2 — «…Claims More Victims. A Commutation for Wilkey» (metadc71444).
+- **Смерть судьи Паркера, 17.11.1896:** Daily Ardmoreite 18.11 p1 «Judge Parker Dead» (metadc616374); Guthrie Daily Leader 19.11 p1 — умер дома, «Bright's disease», «famous all over the country for his fearless…» (metadc73783); Indian Chieftain 19.11 p2 — некролог-оценка «…until the dark night of frontier civilization was over» (metadc71464) ★.
+Фото тел/казней на полосах нет (только текст/гравюры — проверьте). Дальше: 1875 (первые казни, 6 сразу), Supreme Court отмены 1890-х, конец юрисдикции 1.09.1896, Bass Reeves уже был.
