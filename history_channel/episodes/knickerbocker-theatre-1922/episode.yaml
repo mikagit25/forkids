@@ -18,6 +18,20 @@ music:
   seed: 1922
   mood: somber
 content_warning: true
+thumbnail:
+  scene: cold-open
+  style: color
+  image: commons:67620968
+  center:
+  - 0.5
+  - 0.45
+  text: left
+  big: KNICKERBOCKER
+  small: WASHINGTON · 1922
+  hook: 'WHEN THE
+
+    ROOF FELL'
+  small_hook: Knickerbocker Theatre, 1922
 tags:
 - Knickerbocker Theatre
 - Knickerbocker Theatre disaster
@@ -81,7 +95,7 @@ scenes:
     rights: No known restrictions on publication.
     title: Crowds in line at Crandall's Metropolitan, Washington, 1918
     date: '1918'
-  - file: loc:npcc15137
+  - file: loc:npcc15137#portrait
     image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
     page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
     rights: No known restrictions on publication.
@@ -406,8 +420,8 @@ scenes:
     - 0.75
     detail:
     - 0.5
-    - 0.3
-    - 1.6
+    - 0.22
+    - 3.2
   - file: curid:67620968
     detail: *id001
 - id: city
@@ -497,18 +511,28 @@ scenes:
     - 0.62
     detail:
     - 0.5
-    - 0.6
-    - 1.6
+    - 0.3
+    - 2.6
+  - file: curid:67622191
+    detail:
+    - 0.4
+    - 0.5
+    - 2.2
   - file: curid:67450228
     match: the Tivoli
-  - file: curid:160108528
-    match: Thomas Lamb
   - file: curid:67450228
     detail:
     - 0.5
     - 0.45
     - 1.6
-  - file: loc:npcc15137
+  - file: curid:160108528
+    match: Thomas Lamb
+  - file: curid:160108528
+    detail:
+    - 0.5
+    - 0.35
+    - 1.6
+  - file: loc:npcc15137#ad
     image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
     page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
     rights: No known restrictions on publication.
@@ -520,21 +544,21 @@ scenes:
     - 0.92
     - 0.93
     match: Stanley
-  - file: loc:npcc15137
+  - file: loc:npcc15137#ad
     image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
     page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
     rights: No known restrictions on publication.
     title: Crandall theatres advertisement, 1925 (National Photo Company, Library of Congress)
     date: '1925'
     crop:
-    - 0.43
-    - 0.12
-    - 0.65
-    - 0.31
+    - 0.1
+    - 0.05
+    - 0.92
+    - 0.93
     detail:
-    - 0.5
-    - 0.45
-    - 1.3
+    - 0.47
+    - 0.38
+    - 2.2
 - id: lesson
   chapter: XIII. What Engineers Learned
   date: after 1922
@@ -560,7 +584,7 @@ scenes:
   images:
   - file: curid:67861829
   - file: curid:67861820
-  - file: loc:npcc15137
+  - file: loc:npcc15137#ambassador
     image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
     page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
     rights: No known restrictions on publication.
@@ -568,9 +592,9 @@ scenes:
     date: '1925'
     crop:
     - 0.39
-    - 0.68
+    - 0.705
     - 0.62
-    - 0.87
+    - 0.875
     match: Ambassador
   - file: curid:100429899
   - file: curid:67861809

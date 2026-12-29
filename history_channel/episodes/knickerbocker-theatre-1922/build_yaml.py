@@ -20,9 +20,9 @@ def c(n, detail=None, **kw):
 D = [0.5, 0.45, 1.6]
 
 
-def npc(n, title, date, crop=None, detail=None, **kw):
+def npc(n, title, date, crop=None, detail=None, key=None, **kw):
     """LoC National Photo Company Collection, picked by Chrome into loc_exchange/inbox (29.12.2026)."""
-    d = {"file": f"loc:npcc{n}", "image": f"https://tile.loc.gov/storage-services/service/pnp/npcc/{n // 1000 * 1000:05d}/{n:05d}v.jpg",
+    d = {"file": f"loc:npcc{n}" + (f"#{key}" if key else ""), "image": f"https://tile.loc.gov/storage-services/service/pnp/npcc/{n // 1000 * 1000:05d}/{n:05d}v.jpg",
          "page_url": f"https://www.loc.gov/pictures/search/?q=npcc.{n:05d}", "rights": "No known restrictions on publication.",
          "title": title, "date": date}
     if crop: d["crop"] = crop
@@ -66,7 +66,7 @@ IMAGES = {
     "cold-open": [c(67862022), c(67620956), ABILENE([0.0, 0.0, 1.0, 0.14], "Abilene Daily Reporter, 29 January 1922: 'Snow crushes roof of theater and many die'", "head"),
                   c(67620968), c(67740532)],
     "palace": [npc(33213, "Crowds in line at Crandall's Metropolitan, Washington, 1918", "1918"),
-               npc(15137, "Harry M. Crandall, from a 1925 advertisement for his theatres", "1925", crop=[0.43, 0.12, 0.65, 0.31], match="Harry Crandall"),
+               npc(15137, "Harry M. Crandall, from a 1925 advertisement for his theatres", "1925", crop=[0.43, 0.12, 0.65, 0.31], match="Harry Crandall", key="portrait"),
                npc(33037, "Crandall's Theater, 9th and E Streets, Washington, 1918", "1918", match="first small theatre"),
                npc(33082, "Crandall's Apollo, Washington, 1918", "1918", match="bought and rebuilt"),
                npc(33035, "Crandall's Savoy, Washington, 1918", "1918"),
@@ -91,7 +91,7 @@ IMAGES = {
              paper("1406873", "Marshall Morning News, 31 January 1922: 'Senate investigation begins'", "1922-01-31", [0.78, 0.10, 1.0, 0.27]),
              c(140608570)],
     "victims": [HOUSTON([0.585, 0.22, 0.785, 0.75], "Houston Post, 30 January 1922: the first list of the dead", "list"),
-                HOUSTON([0.585, 0.22, 0.785, 0.75], "Houston Post, 30 January 1922: the first list of the dead", "list", detail=[0.5, 0.3, 1.6]),
+                HOUSTON([0.585, 0.22, 0.785, 0.75], "Houston Post, 30 January 1922: the first list of the dead", "list", detail=[0.5, 0.22, 3.2]),
                 c(67620968, D)],
     "city": [c(67862122), c(67862122, D), c(67861855), c(67861876)],
     "why": [FWP([0.55, 0.14, 1.0, 0.27], "Fort Worth Press, 30 January 1922: 'Fraud by builders held as cause of catastrophe'", "fraud"),
@@ -99,11 +99,11 @@ IMAGES = {
             c(67620978), c(67620978, D)],
     "blame": [c(67622191), c(67622191, D),
               paper("1546822", "Fort Worth Press, 15 February 1922: 'Indict nine in Knickerbocker movie disaster'", "1922-02-15", [0.275, 0.37, 0.41, 0.62]),
-              paper("1546822", "Fort Worth Press, 15 February 1922: 'Indict nine in Knickerbocker movie disaster'", "1922-02-15", [0.275, 0.37, 0.41, 0.62], detail=[0.5, 0.6, 1.6]),
-              c(67450228, match="the Tivoli"), c(160108528, match="Thomas Lamb"), c(67450228, [0.5, 0.45, 1.6]),
-              npc(15137, LAYOUT, "1925", crop=[0.1, 0.05, 0.92, 0.93], match="Stanley"), npc(15137, LAYOUT, "1925", crop=[0.43, 0.12, 0.65, 0.31], detail=[0.5, 0.45, 1.3])],
+              paper("1546822", "Fort Worth Press, 15 February 1922: 'Indict nine in Knickerbocker movie disaster'", "1922-02-15", [0.275, 0.37, 0.41, 0.62], detail=[0.5, 0.3, 2.6]),
+              c(67622191, [0.4, 0.5, 2.2]), c(67450228, match="the Tivoli"), c(67450228, [0.5, 0.45, 1.6]), c(160108528, match="Thomas Lamb"), c(160108528, [0.5, 0.35, 1.6]),
+              npc(15137, LAYOUT, "1925", crop=[0.1, 0.05, 0.92, 0.93], match="Stanley", key="ad"), npc(15137, LAYOUT, "1925", crop=[0.1, 0.05, 0.92, 0.93], key="ad", detail=[0.47, 0.38, 2.2])],
     "lesson": [c(43911350, match="Pemberton Mill"), c(43911350, [0.5, 0.5, 1.5]), c(34101501), c(34101501, D)],
-    "closing": [c(67861829), c(67861820), npc(15137, "Crandall's Ambassador, 18th Street and Columbia Road, on the site of the Knickerbocker (1925 advertisement)", "1925", crop=[0.39, 0.68, 0.62, 0.87], match="Ambassador"),
+    "closing": [c(67861829), c(67861820), npc(15137, "Crandall's Ambassador, 18th Street and Columbia Road, on the site of the Knickerbocker (1925 advertisement)", "1925", crop=[0.39, 0.705, 0.62, 0.875], match="Ambassador", key="ambassador"),
                 c(100429899), c(67861809), c(30735149, match="Every winter")],
 }
 
@@ -119,6 +119,8 @@ meta = {
     "voice": {"backend": "kokoro", "name": "bm_george", "lang": "en-gb", "speed": 0.9},
     "music": {"generate": True, "seed": 1922, "mood": "somber"},
     "content_warning": True,
+    "thumbnail": {"scene": "cold-open", "style": "color", "image": "commons:67620968", "center": [0.5, 0.45], "text": "left",
+                  "big": "KNICKERBOCKER", "small": "WASHINGTON · 1922", "hook": "WHEN THE\nROOF FELL", "small_hook": "Knickerbocker Theatre, 1922"},
     "tags": ["Knickerbocker Theatre", "Knickerbocker Theatre disaster", "Knickerbocker storm", "1922 blizzard",
              "Washington DC history", "roof collapse", "snow load", "building codes", "engineering failure",
              "Harry Crandall", "Reginald Geare", "1922", "disaster history", "history documentary", "Archive Tales"],

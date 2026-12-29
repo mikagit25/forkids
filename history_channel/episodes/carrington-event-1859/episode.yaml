@@ -66,16 +66,12 @@ scenes:
     - 0.5
     - 0.45
     - 1.6
-  - file: curid:18311669
-  - file: curid:18311669
+  - file: curid:93363317
+  - file: curid:93363317
     detail: *id001
-  - file: curid:93336031
-  - file: curid:159456805
-    detail:
-    - 0.5
-    - 0.5
-    - 1.3
-  - file: curid:18311897
+  - file: curid:18314778
+  - file: curid:18311826
+  - file: curid:93501695
 - id: flare
   chapter: II. A Flash on the Sun
   date: Thursday, 1 September 1859
@@ -97,13 +93,17 @@ scenes:
     - 0.45
     - 0.4
     - 2.6
+  - file: curid:159456805
+    detail:
+    - 0.5
+    - 0.5
+    - 1.3
   - file: curid:18311669
     detail:
     - 0.4
     - 0.5
     - 2.0
-  - file: curid:93336031
-    detail: *id001
+  - file: curid:18311669
 - id: kew
   chapter: III. A Needle at Kew
   date: Kew Observatory, 1 September 1859
@@ -180,9 +180,13 @@ scenes:
   - file: curid:43349606
     detail: *id001
   - file: curid:53469757
-  - file: curid:30867250
-  - file: curid:30867250
+  - file: curid:53469757
     detail: *id001
+  - file: curid:43349606
+    detail:
+    - 0.3
+    - 0.5
+    - 2.0
 - id: battery
   chapter: VIII. The Auroral Current
   date: Boston and Portland, 2 September 1859
@@ -192,16 +196,12 @@ scenes:
     without the batteries. Suppose we work without batteries while we are affected by this trouble. Portland: very well. Shall I go ahead with business? Boston: yes, go ahead. For about two hours, the two
     men worked their line with no batteries at all, powered only by the electricity that the storm on the Sun had pushed into the wire.'
   images:
-  - file: curid:53469757
+  - file: curid:30867250
+  - file: curid:30867250
     detail: *id001
   - file: curid:30867250
     detail:
     - 0.4
-    - 0.5
-    - 2.0
-  - file: curid:43349606
-    detail:
-    - 0.3
     - 0.5
     - 2.0
 - id: south
@@ -282,8 +282,6 @@ scenes:
     - 0.3
   - file: curid:39720524
   - file: curid:39695598
-  - file: curid:5400123
-    detail: *id001
 - id: loomis
   chapter: X. Collecting the Sky
   date: New York, 1859-1861
@@ -297,10 +295,8 @@ scenes:
   - file: curid:67711863
   - file: curid:12206236
     match: Smithsonian
-  - file: curid:109867498
-    detail: *id001
-  - file: curid:2597311
-    detail: *id001
+  - file: curid:43877974
+  - file: curid:66211270
 - id: meaning
   chapter: XI. One Swallow
   date: 1859-1900
@@ -310,10 +306,11 @@ scenes:
     and that when they hit the Earth, they shake its magnetic field and light up the upper air. Today we call the flash Carrington saw a solar flare, and the cloud that followed a coronal mass ejection.
     The storm of 1859 still has no equal in the records. It is the measure for all the others.'
   images:
-  - file: curid:18311669
+  - file: curid:18311897
   - file: curid:18311897
     detail: *id001
   - file: curid:93336031
+  - file: curid:93363810
   - file: curid:151644710
     match: Today we call
 - id: devils-jump
@@ -325,15 +322,11 @@ scenes:
     called the Middle Devil''s Jump. In November 1875 his young wife was found dead in her bed, from an overdose of a sleeping drug. Days later Carrington himself was found dead in a locked room of his
     house. The doctors said a blood vessel had burst in his brain. He was forty nine years old.'
   images:
-  - file: curid:159456805
-    detail: *id001
-  - file: curid:93291931
-    detail:
-    - 0.3
-    - 0.6
-    - 1.8
-  - file: curid:18311897
-  - file: curid:65495008
+  - file: curid:64087396
+  - file: curid:88881525
+  - file: curid:48182904
+  - file: curid:1113375
+  - file: curid:64087396
     detail: *id001
 - id: today
   chapter: XIII. If It Happened Today
@@ -348,8 +341,9 @@ scenes:
   - file: curid:145757028
   - file: curid:187619263
     match: In July 2012
-  - file: curid:151644710
   - file: curid:92401783
+  - file: curid:149674311
+    detail: *id001
 - id: closing
   date: '1859'
   narration: Richard Carrington spent seven years drawing spots on a white screen, hoping only to measure how the Sun turns. For five minutes one September morning he saw something no one had seen before,
@@ -358,9 +352,7 @@ scenes:
     us that the storm of 1859 can come again.
   images:
   - file: curid:65495008
-  - file: curid:18311640
-    detail:
-    - 0.5
-    - 0.6
-    - 1.5
-  - file: curid:159456805
+  - file: curid:65495008
+    detail: *id001
+  - file: curid:193154060
+  - file: curid:64702817

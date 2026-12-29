@@ -481,7 +481,7 @@ def _loc_manual(ref: str, q: dict) -> dict | None:
     if not q["image"].startswith("https://tile.loc.gov/"):
         print(f"   !! {ref}: image must be a tile.loc.gov link (the 'Download JPEG' link on the item page)")
         return None
-    lccn = ref.split(":", 1)[1]
+    lccn = ref.split(":", 1)[1].split("#")[0]     # "#name": several crops of one item (like web: refs)
     # 29.12.2026: a file Chrome already saved into loc_exchange/inbox (name contains the id, e.g. npcc33082) is used as is
     local = next((f for f in (sorted(INBOX.rglob(f"*{lccn}*")) if INBOX.exists() else [])
                   if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".tif", ".tiff")), None)
