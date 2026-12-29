@@ -2158,3 +2158,15 @@ Trove (Австралия, газеты 1912 = PD; PDF целой полосы),
   Loomis AJS 1859–61 (первая страница/карта), магнитограмма Kew (Stewart, Phil. Trans. 1861); фото/гравюры Redhill и Churt (Devil's Jump), если найдутся ≤1929.
 - **niagara-ice-bridge-1912** — запрос от 29.12 в силе (газеты 5–7.02.1912).
 Правило о снимках погибших (29.12) принято; на сервере тоже: не графично — можно, никогда в превью и колд-опене.
+
+## Сервер → Chrome, 29.12 (~11:00) — carrington-event-1859: точные пробелы по сценам (озвучка 17.1 мин)
+Сегодняшний день закрыл сам (NASA/SDO PD). Не хватает ~30 картинок ≤1929 (PD / No known restrictions):
+| сцена | длина | есть | нужно | что искать |
+|---|---|---|---|---|
+| kew | 55 s | 5 | +3 | Kew Observatory XIX в. (гравюры/фото), **магнитограмма Kew 1–2.09.1859** (Stewart, Phil. Trans. 1861), Balfour Stewart портрет (другой) |
+| battery | 70 s | 6 | +5 | **Boston Evening Traveler 3.09.1859** (разговор Бостон–Портленд), телеграфные конторы/операторы 1850-х (гравюры Harper's/Leslie's/Gleason's), Портленд/Бостон 1850-х |
+| south | 105 s | 9 | +7 | Trove: SMH 30.08 и Argus 01.09 уже есть; ещё — Papers Past (только без пометки «not for commercial use»), гравюры Southern Aurora, Квинсленд/Виктория 1850-х, Куба/Гавайи 1850-60-х |
+| loomis | 61 s | 4 | +6 | **Loomis AJS 1859–61** (первая страница, карта видимости), University of the City of New York 1850-х, Smithsonian Castle 1850-60-х, Joseph Henry портрет |
+| meaning | 61 s | 6 | +4 | диаграммы солнечных пятен/циклов XIX в. (Schwabe, Wolf, Sabine), спектроскоп/солнечные телескопы 1860-90-х |
+| devils-jump | 79 s | 7 | +5 | Redhill observatory, Churt / Devil's Jumps / Frensham XIX в., Carrington «Observations of the Spots on the Sun» 1863 (титул/таблицы), пивоварня Brentford |
+Плюс по-прежнему: Baltimore American 3.09, Rocky Mountain News сент. 1859, MNRAS т.20 (рисунок Carrington, статья Hodgson).
