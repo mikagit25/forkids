@@ -1,0 +1,299 @@
+title: 'The Carrington Event, 1859: The Day the Sun Set the Telegraph on Fire'
+intro_chapter: 1-2 September 1859
+subtitle: The greatest solar storm in recorded history
+slug: carrington-event-1859
+language: en
+era:
+- 1849
+- 1910
+visual_context: 1859 aurora borealis solar storm telegraph
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1859
+  mood: mysterious
+tags:
+- Carrington Event
+- solar storm
+- '1859'
+- Richard Carrington
+- solar flare
+- geomagnetic storm
+- northern lights
+- aurora borealis
+- telegraph
+- Elias Loomis
+- space weather
+- history of science
+- Archive Tales
+references:
+- R. C. Carrington, 'Description of a Singular Appearance seen in the Sun on September 1, 1859', Monthly Notices RAS 20 (1859)
+- E. Loomis, 'The great auroral exhibition of Aug. 28th to Sept. 4th, 1859', American Journal of Science (1859-1861)
+- 'Wikipedia: Carrington Event; Richard Christopher Carrington; Elias Loomis; March 1989 geomagnetic storm; May 2024 solar storms'
+summary: On 1 September 1859 the astronomer Richard Carrington saw the first solar flare ever recorded. Within a day the greatest geomagnetic storm in history lit the sky from Canada to Colombia, woke gold
+  miners in the Rockies and set telegraph offices sparking, while two operators in Boston and Portland talked for two hours on current sent by the Sun. The story of the storm, the scientists who studied
+  it, and what it would mean today.
+scenes:
+- id: cold-open
+  date: 1-2 September 1859
+  narration: 'At the beginning of September 1859, the night sky over half the world turned red, green and purple. In Boston and Baltimore people stood in the streets at midnight and read their newspapers
+    by the light. In the Rocky Mountains, gold miners woke up and began to cook breakfast, because they thought the dawn had come. In telegraph offices across America and Europe, the wires began to spark,
+    operators felt electric shocks, and messages went through with the batteries switched off. And a day earlier, in a garden near London, a quiet astronomer had seen something no one had ever seen before:
+    a flash of white light on the face of the Sun. This is the story of the greatest solar storm in recorded history, the Carrington Event.'
+  images:
+  - file: curid:20603856
+  - file: curid:18311640
+  - file: curid:202979364
+  - file: curid:43349606
+  - file: curid:159456805
+  montage: true
+- id: redhill
+  chapter: I. The Man Who Drew the Sun
+  date: Redhill, Surrey, 1853-1859
+  narration: Richard Carrington was the son of a wealthy brewer. His father wanted him to become a clergyman, but at Cambridge the young man fell in love with astronomy. After a few unhappy years at the
+    small observatory of Durham University, he decided to work on his own. In 1852 he chose a site at Redhill, in Surrey, south of London, and built a house with his own observatory. By night he measured
+    the positions of thousands of faint stars near the North Pole, and his catalogue of three thousand seven hundred and thirty five stars won the Gold Medal of the Royal Astronomical Society. By day he
+    studied the Sun. Every clear day he pointed his telescope at it, threw its image onto a white screen in a darkened room, a disc about a foot across, and drew the dark sunspots, measuring where each
+    one stood and how it moved. Over seven and a half years he recorded nine hundred and fifty four groups of spots. It was patient, quiet work. No one expected it to be exciting.
+  images:
+  - file: curid:93291931
+  - file: curid:93291931
+    detail: &id001
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: curid:18311669
+  - file: curid:18311669
+    detail: *id001
+  - file: curid:93336031
+  - file: curid:159456805
+    detail:
+    - 0.5
+    - 0.5
+    - 1.3
+  - file: curid:18311897
+- id: flare
+  chapter: II. A Flash on the Sun
+  date: Thursday, 1 September 1859
+  narration: On the morning of Thursday, the first of September 1859, Carrington was drawing an unusually large group of sunspots. A little after eleven o'clock, two points of intensely bright white light
+    suddenly appeared inside the group, brighter than the surface of the Sun itself. At first he thought that a ray of light was leaking into his instrument through a hole in the screen. But the light was
+    on the Sun. Carrington understood that he was watching something rare, and he hurried out of the room to find someone to witness it. When he came back, about a minute later, the brightness was already
+    fading, and within about five minutes it had gone. All he could do was mark on his drawing where the patches had appeared and how they had moved. By coincidence, another English amateur astronomer,
+    Richard Hodgson, saw the same flash at the same moment from his own telescope in London. It was the first solar flare ever recorded.
+  images:
+  - file: curid:159456805
+  - file: curid:159456805
+    detail:
+    - 0.55
+    - 0.5
+    - 2.0
+    match: two points
+  - file: curid:159456805
+    detail:
+    - 0.45
+    - 0.4
+    - 2.6
+  - file: curid:18311669
+    detail:
+    - 0.4
+    - 0.5
+    - 2.0
+  - file: curid:93336031
+    detail: *id001
+- id: kew
+  chapter: III. A Needle at Kew
+  date: Kew Observatory, 1 September 1859
+  narration: At the same moment something happened a few miles away, at the observatory at Kew, by the Thames. There, delicate magnetic needles hung inside instruments that recorded every movement onto
+    photographic paper. Earth's magnetic field is never perfectly still, and the needles tremble slightly all the time. But at the moment of the flash, the needles at Kew jumped. The scientist in charge,
+    Balfour Stewart, later studied the traces. For several days the needles had already been restless. Now, within hours of Carrington's flash, they swung so far that the light spots ran off the edge of
+    the recording paper. Carrington noticed the coincidence. He wondered whether the light on the Sun and the disturbance at Kew were connected. But he was a careful man. One swallow, he wrote, does not
+    make a summer.
+  images:
+  - file: curid:88936338
+  - file: curid:88936338
+    detail: *id001
+  - file: curid:11021849
+    match: Balfour Stewart
+  - file: curid:109867498
+- id: sky
+  chapter: IV. The Sky on Fire
+  date: 28 August - 2 September 1859
+  narration: In fact the storm had begun days before. On Sunday night, the twenty eighth of August, a great aurora had already spread over North America and Europe. Many people had never seen the northern
+    lights at all, because in most places they appear only rarely, low on the northern horizon. That night the sky was full of moving curtains and columns of light, red and green, rising from the horizon
+    toward the overhead point. Then, in the night after Carrington's flash, from the first to the second of September, came a second display, even brighter. Scientists now believe that a huge cloud of electrified
+    gas, thrown out from the Sun, reached the Earth in about seventeen and a half hours. Such clouds usually take several days. This one was so fast that it may have travelled along a path already cleared
+    by an earlier eruption, the one that had caused the first aurora.
+  images:
+  - file: curid:18311640
+  - file: curid:18311640
+    detail: *id001
+  - file: curid:93363319
+  - file: curid:2597309
+  - file: curid:2597311
+  - file: curid:40921234
+  - file: curid:26543110
+- id: cities
+  chapter: V. Brighter Than the Full Moon
+  date: Baltimore and Boston, September 1859
+  narration: Newspapers across America described the scene. On Saturday, the third of September, the Baltimore American wrote that those who were out late on Thursday night had witnessed another magnificent
+    display of the auroral lights. The light appeared to cover the whole sky, like a luminous cloud, through which only the brighter stars could be seen. It was greater than that of the moon at its full,
+    the paper said, but had an indescribable softness and delicacy that seemed to envelop everything it touched. Between twelve and one o'clock, the quiet streets of the city lay under this strange light,
+    beautiful and singular. In the north east of the United States, people said that one could read a newspaper by the aurora alone.
+  images:
+  - file: curid:7485628
+  - file: curid:7485628
+    detail: *id001
+  - file: curid:5400123
+  - file: curid:1113712
+  - file: curid:1176982
+- id: miners
+  chapter: VI. Breakfast at Midnight
+  date: Rocky Mountains, September 1859
+  narration: In 1859 thousands of people were rushing to the Rocky Mountains, where gold had been found near Pike's Peak, in what would soon become Colorado. They lived in tents and rough cabins along the
+    creeks. In the night of the storm, the glow over the mountains was so bright that some of the miners woke up, thought it was morning, and began to prepare breakfast. Far away, on the other side of the
+    world, the same storm lit up the southern sky. Fifty years later, in 1909, an old Australian gold digger named C. F. Herbert wrote to a newspaper in Perth about that night in Victoria. He and two friends,
+    he remembered, looked out of their tent and saw a scene of almost unspeakable beauty. Lights of every imaginable colour were rising from the southern horizon, one colour fading only to give way to another,
+    even more beautiful. It was a sight, he wrote, never to be forgotten.
+  images:
+  - file: curid:202979364
+  - file: curid:202979364
+    detail: *id001
+  - file: curid:202975518
+  - file: curid:12459168
+  - file: curid:202974055
+  - file: curid:36573708
+    match: Far away
+- id: telegraph
+  chapter: VII. Sparks on the Wire
+  date: September 1859
+  narration: 'For thousands of years, auroras had been only a wonder in the sky. But in 1859 the world had something new: the electric telegraph. In just fifteen years, wires on wooden poles had spread
+    across America and Europe, carrying news, prices and private messages in minutes instead of days. A telegraph line was a long wire, and when Earth''s magnetic field shook, it pushed electric currents
+    through every long wire on the planet. During the storm, the telegraph systems of America and Europe failed. Operators could not send or receive. Instruments clicked by themselves. Sparks jumped from
+    the equipment, and some operators received electric shocks. In some offices, sparks even set fire to the equipment. For the first time in history, a storm on the Sun had reached into the machines of
+    human beings.'
+  images:
+  - file: curid:43349606
+  - file: curid:43349606
+    detail: *id001
+  - file: curid:53469757
+  - file: curid:30867250
+  - file: curid:30867250
+    detail: *id001
+- id: battery
+  chapter: VIII. The Auroral Current
+  date: Boston and Portland, 2 September 1859
+  narration: 'But the strangest scene happened on the line between Boston, Massachusetts, and Portland, Maine. On the second of September, as the Boston Evening Traveler reported, the Boston operator sent
+    a message to his colleague: please cut off your battery entirely for fifteen minutes. Portland answered: will do so, it is now disconnected. Boston: mine is disconnected, and we are working with the
+    auroral current. How do you receive my writing? Portland: better than with our batteries on. The current comes and goes gradually. Boston: my current is very strong at times, and we can work better
+    without the batteries. Suppose we work without batteries while we are affected by this trouble. Portland: very well. Shall I go ahead with business? Boston: yes, go ahead. For about two hours, the two
+    men worked their line with no batteries at all, powered only by the electricity that the storm on the Sun had pushed into the wire.'
+  images:
+  - file: curid:53469757
+    detail: *id001
+  - file: curid:30867250
+    detail:
+    - 0.4
+    - 0.5
+    - 2.0
+  - file: curid:43349606
+    detail:
+    - 0.3
+    - 0.5
+    - 2.0
+- id: south
+  chapter: IX. Under the Same Sky
+  date: September 1859
+  narration: Normally the northern lights belong to places like Norway, Canada and Alaska. In September 1859 they were seen almost everywhere. Reports came from Cuba, Mexico and Hawaii, from southern Japan
+    and China, from Queensland and New Zealand, and even from Colombia, close to the equator. In the far south, the southern lights rose at the same time. People reacted in different ways. Some simply admired
+    the most beautiful sky of their lives. Others were afraid. The old Australian miner remembered that some thoughtful people saw in it the beauty of nature and its unchanging laws, while the superstitious
+    had dark forebodings, and believed it was a sign of the end of the world.
+  images:
+  - file: curid:51642290
+  - file: curid:39720524
+  - file: curid:39695598
+  - file: curid:5400123
+    detail: *id001
+- id: loomis
+  chapter: X. Collecting the Sky
+  date: New York, 1859-1861
+  narration: In New York, a professor of mathematics named Elias Loomis decided that this one aurora, carefully studied, could teach science more than a hundred others observed in passing. He began to collect
+    every report he could find, from newspapers, ships, telegraph offices and observers across America, Europe, Asia and the southern hemisphere. The Smithsonian Institution gave him all the accounts sent
+    in by its volunteer weather observers. Over the next two years Loomis published nine long papers about the great auroral exhibition of 1859. He mapped how far south it was seen, and calculated that
+    the bottom of the glowing curtains was about fifty miles above the ground, while the highest streamers reached hundreds of miles into space. He showed that great auroras in the north and in the south
+    happen together, and that the storm had produced electric currents, light and heat, just like electricity in a laboratory.
+  images:
+  - file: curid:16293539
+  - file: curid:67711863
+  - file: curid:12206236
+    match: Smithsonian
+  - file: curid:109867498
+    detail: *id001
+  - file: curid:2597311
+    detail: *id001
+- id: meaning
+  chapter: XI. One Swallow
+  date: 1859-1900
+  narration: 'What Carrington had seen, and what Stewart''s needles had recorded, pointed to an idea that was still hard to believe: that the Sun, ninety three million miles away, could reach out and touch
+    the Earth with something more than light and heat. Astronomers had already noticed that the number of sunspots rises and falls in a cycle of about eleven years, and that magnetic storms follow the same
+    rhythm. The storm of 1859 came at a peak of that cycle. But it took decades before scientists understood how the connection worked, that the Sun throws out clouds of charged particles and magnetic fields,
+    and that when they hit the Earth, they shake its magnetic field and light up the upper air. Today we call the flash Carrington saw a solar flare, and the cloud that followed a coronal mass ejection.
+    The storm of 1859 still has no equal in the records. It is the measure for all the others.'
+  images:
+  - file: curid:18311669
+  - file: curid:18311897
+    detail: *id001
+  - file: curid:93336031
+  - file: curid:151644710
+    match: Today we call
+- id: devils-jump
+  chapter: XII. The Devil's Jump
+  date: Churt, Surrey, 1858-1875
+  narration: 'Carrington himself never followed up his discovery. In 1858 his father had died suddenly, and he had to take over the family brewery. In 1861 he closed his series of sunspot observations,
+    and in 1863 he published them in a great volume, which showed for the first time that the Sun does not turn like a solid ball: its equator turns faster than the regions near its poles. Scientists still
+    use his system for measuring the Sun today. In 1865 he fell seriously ill and never fully recovered. He married, sold the brewery, and built a new observatory on top of a lonely conical hill in Surrey
+    called the Middle Devil''s Jump. In November 1875 his young wife was found dead in her bed, from an overdose of a sleeping drug. Days later Carrington himself was found dead in a locked room of his
+    house. The doctors said a blood vessel had burst in his brain. He was forty nine years old.'
+  images:
+  - file: curid:159456805
+    detail: *id001
+  - file: curid:93291931
+    detail:
+    - 0.3
+    - 0.6
+    - 1.8
+  - file: curid:18311897
+  - file: curid:65495008
+    detail: *id001
+- id: today
+  chapter: XIII. If It Happened Today
+  date: 1989 - today
+  narration: In 1859 the storm cost a few days of telegraph service. Today almost everything depends on electricity and long wires. In March 1989, a much smaller storm struck Canada. In less than ninety
+    seconds, the power grid of Quebec collapsed, and millions of people were without electricity for nine hours. In July 2012, the Sun threw out a cloud as powerful as the one of 1859. It crossed the orbit
+    of the Earth, but the Earth had passed that point about nine days earlier. In May 2024, during the latest peak of the eleven year cycle, people saw the northern lights from Mexico, Florida and the south
+    of Europe. Today satellites watch the Sun day and night, and forecasters give power companies a warning of a day or more, so they can protect their networks. Engineers still use the storm of 1859 as
+    the worst case they must plan for.
+  images:
+  - file: curid:149674311
+  - file: curid:145757028
+  - file: curid:187619263
+    match: In July 2012
+  - file: curid:151644710
+  - file: curid:92401783
+- id: closing
+  date: '1859'
+  narration: Richard Carrington spent seven years drawing spots on a white screen, hoping only to measure how the Sun turns. For five minutes one September morning he saw something no one had seen before,
+    and he was careful enough not to claim more than he knew. Within a day the whole sky had answered him. People read newspapers by its light, miners cooked breakfast at midnight, and two telegraph operators
+    talked for two hours on electricity sent by the Sun. Today his name is attached to the greatest storm in the records. And every few years, when the northern lights appear far to the south, the Sun reminds
+    us that the storm of 1859 can come again.
+  images:
+  - file: curid:65495008
+  - file: curid:18311640
+    detail:
+    - 0.5
+    - 0.6
+    - 1.5
+  - file: curid:159456805
