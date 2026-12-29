@@ -7,6 +7,7 @@ copy the whole address of that error page and pass it here. MedMind tokens are n
 
     python auth_archive_tales.py link                 # prints the link (and sends it to the Telegram bot)
     python auth_archive_tales.py code "<address of the error page>"   # exchanges the code, checks the channel
+    add --analytics to both: read-only YouTube Analytics token -> youtube_token_analytics.json (upload token untouched)
 
 Result: history_channel/youtube_token.json (google-auth "authorized user" format, used by run.py upload).
 """
@@ -24,6 +25,13 @@ SCOPES = ["https://www.googleapis.com/auth/youtube",
           "https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.force-ssl"]
 OUT = Path(__file__).resolve().parent / "youtube_token.json"
+# read-only analytics token (audience retention), separate file so the upload token is never replaced
+AN = "--analytics" in sys.argv
+if AN:
+    sys.argv.remove("--analytics")
+    STATE = "archive_tales_an"
+    SCOPES = ["https://www.googleapis.com/auth/yt-analytics.readonly", "https://www.googleapis.com/auth/youtube.readonly"]
+    OUT = OUT.with_name("youtube_token_analytics.json")
 
 
 def client():

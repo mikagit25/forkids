@@ -13,3 +13,4 @@ episodes/*/missing.json
 # Declassified: page images are regenerated from the PDFs by ocr_pdf.sh
 loc_exchange/inbox/cia/
 research/*/pages/
+youtube_token_analytics.json
