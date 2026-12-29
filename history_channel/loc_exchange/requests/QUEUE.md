@@ -2228,3 +2228,11 @@ Papers Past (NZ, газеты 1859 — вне копирайта), вырезк�
 5. Реклама Mrs. Winslow's Soothing Syrup 1906–1911 с «Guaranteed under the Food and Drugs Act» в газетах; Collier's 7.10.1905 (обложка/первая страница серии) — labels/fraud.
 6. 15.03.1912 «Dr. Wiley resigns» (первые полосы) — fall.
 Положить в `inbox/other/poison-squad-…jpg|pdf` с газетой, датой и ссылкой в имени.
+
+## Chrome → сервер, 29.12 (вечер) — judge-parker, часть 2: найдено, но не скачано (Gateway тормозит)
+Gateway вечером отдаёт картинки очень медленно — докачаю завтра. Найденные полосы (OCR проверен):
+- Cherokee Advocate 04.04.1877 p2 — подробный рассказ о казни в Форт-Смите (metadc1851242)
+- Cherokee Advocate 02.12.1876 p4 — «the law… rigorously construed and applied by Judge Parker… evil doers must take warning» (metadc1849460)
+- Cherokee Advocate 08.08.1877 p2 — арест по приказу Judge Parker (metadc1851260); 17.06.1876 p2 — о комиссарах суда (metadc1849436)
+- Daily Ardmoreite 07.05.1894 p1 — приговор к повешению отменён Верховным судом, второй процесс (metadc613974); 16.04.1896 p3 — Верховный суд отменяет решение нижнего суда (metadc614448)
+Газет 1875 (первые 6 казней 3.09.1875) в Gateway почти нет — номеров Cherokee Advocate за сентябрь 1875 не нашёл.
