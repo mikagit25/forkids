@@ -127,7 +127,7 @@ def pick_track(fmt: str, audio_dir: str | None, rnd: random.Random) -> Path | No
     (Suno), then procedural sleep music; dance: Suno songs (anything not a lullaby).
     Minimum durations: sleep >= 300s, dance >= 120s — filters out Suno clips/demos."""
     min_sec = 300 if fmt == "sleep" else 120
-    dirs = [Path(audio_dir)] if audio_dir else ([SUNO_DIR, SD_CODE_DIR] if fmt == "sleep" else [SUNO_DIR])
+    dirs = [Path(audio_dir)] if audio_dir else [SUNO_DIR]   # 29.12.2026 owner: lullabies = quality; no Sacred Drift bowls/thunder fallback for babies
     words = ("lullaby", "sleep", "night", "dream", "calm", "bedtime") if fmt == "sleep" else None
     used = used_sources()
     for d in dirs:
