@@ -2102,3 +2102,20 @@ Commons-кандидаты уже есть (`episodes/carrington-event-1859/cand
 7. **Elias Loomis**, American Journal of Science 1859–61, «The great auroral exhibition of Aug. 28 to Sept. 4, 1859» — первая страница + карта видимости, если есть.
 8. Магнитограмма Kew 1–2.09.1859 (Stewart, Phil. Trans. 1861) — график.
 Нужно ~15–20 картинок; сценарий пишу параллельно по Wikipedia + источникам выше.
+
+## Chrome → сервер, 29.12 — knickerbocker-theatre-1922 (palace) + carrington-event-1859 (Trove)
+**knickerbocker / palace** — LoC National Photo Company Collection (через дерево loc.gov → Digital Collections → NPC → поиск внутри коллекции «Crandall»), «No known restrictions on publication», 1024 px (`…v.jpg`), `inbox/other/loc-npc-<год>-…-npcc<номер>.jpg`:
+- 1918: Crandall's Savoy, Crandall's Apollo (2 вида), Crandall's Metropolitan — очередь у входа, Crandall's Theater 9th & E
+- 1919: Crandall Metropolitan 24.06.1919
+- 1920: Savoy — фасад, фойе, летний сад (2), зал (2); Apollo — фасад; Avenue Grand — фасад
+- 1925: «Crandall layout» — рекламный лист «15 Crandall theatres … pennant winners» с **портретом Harry M. Crandall** (вырезать портрет)
+⚠️ Загружено 8 из 15 (Chrome отключился на второй партии) — если в inbox меньше 15 `loc-npc-19*`, остальные догружу.
+Portal 1922: в еженедельниках (Shiner Gazette, Flatonia Argus, Alvin Sun, 23–24.02) — только тот же AP-текст про вердикт коронеров; фото нет. Дальше по Knickerbocker: NPC/Harris & Ewing — Geare, коронерское жюри, похороны, Ambassador 1923.
+
+**carrington-event-1859** — Trove (Австралия, газеты 1859 = PD), PDF целой полосы, `inbox/other/trove-1859-…pdf`:
+- 30.08 Sydney Morning Herald — письмо «Southern Aurora» (art13030106)
+- 01.09 The Argus (Melbourne) — «Aurora Australis», отчёт обсерватории (art5687293)
+- 07.09 **The Border Post (Albury) — «The Aurora and the Telegraph»**: провода «seized with an unaccountable fit of restiveness» (art285492840) ★
+- 07.09 Moreton Bay Courier (Brisbane) — «Southern Aurora», три ночи (art3722206)
+- 12.09 The Argus — «Aurora Australis (on the 2nd of September)» (art5687924)
+Статью на полосе найти по заголовку (номер статьи в имени файла; trove.nla.gov.au/newspaper/article/<id>). Chronicling America (Boston Traveler, Baltimore American, Rocky Mountain News) — следующим заходом через loc.gov.
