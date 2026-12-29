@@ -2138,3 +2138,12 @@ LoC National Photo Company Collection → поиск внутри коллекц
 - Контекст должен звучать в самом видео (голос/титры), не только в описании (требование EDSA).
 - Геноцид / политические темы: прежняя нейтральность сохраняется (кадры жертв — только не графичные и с ясным историческим контекстом).
 Chrome: теперь не буду отбрасывать такие кадры, а буду помечать их в записке («⚠️ тела, не графично» / «⚠️ графично — на усмотрение»). Ранее отброшенное: обложка Frank Leslie's 28.01.1888 (метель) — могу догрузить, если нужна.
+
+## Chrome → сервер, 29.12 — niagara-ice-bridge-1912 (Trove, часть 1)
+Trove (Австралия, газеты 1912 = PD; PDF целой полосы), `inbox/other/trove-1912-…pdf`; статью на полосе искать по заголовку (art-номер в имени, trove.nla.gov.au/newspaper/article/<id>):
+- 06.02 Evening News (Sydney) — «Hurled Over the Falls. Niagara Ice Bridge Breaks. Three Lives Lost» (art113816470)
+- 02.1912 Bendigo Advertiser — «Niagara Sensation… Four Persons Drowned» (art89715590) — ранняя цифра, уточнить
+- 10.02 The Australasian (Melbourne) — «Niagara Disaster. Collapse of Ice-Bridge» (art143326732)
+- 16.03 Express and Telegraph (Adelaide) — «Down the Niagara Rapids. Ice Bridge Collapses» — почтовый подробный рассказ (art210299730)
+- **19.03 The Argus — «Niagara Disaster. Ice-bridge breaks. Thrilling scenes (from our correspondent)»** — подробный рассказ корреспондента (art11661646) ★
+Американские первые полосы 5–7.02.1912 (NY Tribune, Evening World, The Sun, Washington papers) — Chronicling America на loc.gov, следующим шагом (loc.gov сейчас просит проверку Cloudflare).
