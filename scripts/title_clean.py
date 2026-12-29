@@ -13,7 +13,7 @@ _SEP = r"[•|—–\-·:]"
 # Arabic 'one hour' / 'two hours' without digits
 _AR_WORDS = r"(?:ساعة واحدة|ساعتان|ساعتين|دقيقة واحدة)"
 # channel name (and its machine translations) as a separate last segment: '... | Sacred Drift', '... | Священный дрейф #shorts'
-_CHANNEL = (r"(?:Sacred Drift|Священный дрейф|Священный дрифт|Священный покой|神圣漂流|神圣漂移|神聖な漂流|神聖な流れ|성스러운 드리프트|신성한 드라이브|신성한 드리프트|"
+_CHANNEL = (r"(?:Sacred Drift|Happy Bear Kids|هابي بير كيدز|Urso Feliz para Crianças|Священный дрейф|Священный дрифт|Священный покой|神圣漂流|神圣漂移|神聖な漂流|神聖な流れ|성스러운 드리프트|신성한 드라이브|신성한 드리프트|"
             r"Sacro Drift|Drift Sacro|Drift Sagrado|Sagrado Drift|Deriva Sagrada|Flujo sagrado|Som Sagrado|Heilige Drift|Heiliger Drift|"
             r"Heilige Entspannung|Drift sacré|Dérive sacrée|Glissement Sacré|Harmonie sacrée|Drift Suci|"
             r"الانجراف المقدس|انجراف مقدس|انحراف مقدس|انحلال مقدس|انحناء مقدس|تدفق مقدس)")
@@ -32,6 +32,12 @@ def strip_duration(title: str) -> str:
     t = re.sub(rf"(?:(?<=^)|(?<={_SEP}\s)){_DUR}\s+", "", t, flags=re.I)
     # duration right before a separator without one of its own: 'Autumn Forest 🍂 4h 4min | Classical'
     t = re.sub(rf"\s*(?<![\w#]){_DUR}(?=\s*{_SEP})", " ", t, flags=re.I)
+    # 29.12: a spelled-out length in the middle of a phrase: 'Sleepy Train 🌙 2 hours Sleep Video' (digits + full unit only)
+    t = re.sub(r"(?<=\s)\d+(?:[.,]\d+)?\s*(?:hours?|hrs|minutes?|mins?|horas?|minutos?|heures?|stunden?|minuten|jam|menit|"
+               r"ore|ora|minuti|час(?:а|ов)?|минут[аы]?)(?![a-zа-яё])\s+", "", t, flags=re.I)
+    # '(25 min)', '25 Min. animation', '| 25 min, animation' (French translations)
+    t = re.sub(rf"\s*\(\s*{_DUR}\s*\)", "", t, flags=re.I)
+    t = re.sub(r"(?<=\s)\d+\s*min\.?,?\s+(?=\w)", "", t, flags=re.I)
     # duration at the very end without a separator: 'Meditación 🔮 3min'
     t = re.sub(rf"\s+{_DUR}\s*$", "", t, flags=re.I)
     t = re.sub(r"\s{2,}", " ", t)

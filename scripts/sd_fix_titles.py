@@ -18,13 +18,17 @@ from sd_enable_embed import client, SD_CHANNEL, ROOT
 from title_clean import strip_duration, strip_channel
 from sd_fix_handle import fix as fix_handle
 
-STATE = ROOT / "data" / "sd_title_fix_done.json"
-LOG = ROOT / "data" / "sd_title_fix_log.jsonl"
+EN_CHANNEL = "UCIOerrKr02oTAAk2_oOg0Xg"   # Happy Bear Kids (owner 29.12: same cleanup «там где осталось»)
+KIDS_NAME = re.compile(r"\s*(?:[|•—–\-]\s*)?(?:🐻\s*)?(?:Happy Bear Kids|هابي بير كيدز|هابي بير|Urso Feliz Kids|Urso Feliz para Crianças|Oso Feliz Kids|Beruang Bahagia Kids)\s*(?=#|$)", re.I)
+STATE = LOG = None
+CH = "sd"
 SNIP = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
 
 
 def clean(t: str) -> str:
     t = strip_duration(strip_channel(strip_duration((t or "").strip())))
+    if CH == "en":
+        t = strip_duration(KIDS_NAME.sub(" ", t).strip())
     return t[:100]
 
 
@@ -40,17 +44,18 @@ def add_vol(t: str, n: int) -> str:
 def new_values(v, vol=1):
     sn = {k: v["snippet"][k] for k in SNIP if k in v["snippet"]}
     sn["title"] = add_vol(clean(sn["title"]) or sn["title"], vol)
-    sn["description"] = fix_handle(sn.get("description"))
+    fh = fix_handle if CH == "sd" else (lambda d: d or "")
+    sn["description"] = fh(sn.get("description"))
     loc = {}
     for lang, l in (v.get("localizations") or {}).items():
         lt = clean(l.get("title", "")) or l.get("title", "")
         loc[lang] = {"title": add_vol(lt, vol) if lt != l.get("title", "") or vol > 1 else lt,
-                     "description": fix_handle(l.get("description"))}
+                     "description": fh(l.get("description"))}
     return sn, loc
 
 
 def changed(v, sn, loc):
-    if sn["title"] != v["snippet"]["title"] or sn["description"] != v["snippet"].get("description", ""):
+    if sn["title"] != v["snippet"]["title"] or (sn["description"] or "") != (v["snippet"].get("description") or ""):
         return True
     old = v.get("localizations") or {}
     return any(loc[k]["title"] != old[k].get("title", "") or loc[k]["description"] != old[k].get("description", "") for k in loc)
@@ -61,10 +66,28 @@ def main():
     ap.add_argument("--max", type=int, default=90)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--out", help="dry-run: write all old->new titles here (tsv)")
+    ap.add_argument("--channel", choices=["sd", "en"], default="sd")
+    ap.add_argument("--after-sd", action="store_true", help="en: do nothing while Sacred Drift still has videos to fix (shared quota)")
     a = ap.parse_args()
-    yt = client()
-    ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
-    assert ch["id"] == SD_CHANNEL, f"token is not Sacred Drift: {ch['id']}"
+    global CH, STATE, LOG
+    CH = a.channel
+    STATE = ROOT / "data" / f"{CH}_title_fix_done.json"
+    LOG = ROOT / "data" / f"{CH}_title_fix_log.jsonl"
+    if a.after_sd:
+        last = (ROOT / "logs" / "sd_title_fix.log")
+        tail = last.read_text().strip().splitlines()[-1:] if last.exists() else []
+        if not tail or "left 0" not in tail[0]:
+            print(time.strftime("%Y-%m-%d %H:%M"), "Sacred Drift not finished yet — skip (shared quota)")
+            return
+    if CH == "sd":
+        yt = client()
+        want = SD_CHANNEL
+    else:
+        from backfill_playlists import get_service
+        yt = get_service("en")
+        want = EN_CHANNEL
+    ch = yt.channels().list(part="id,contentDetails", mine=True).execute()["items"][0]
+    assert ch["id"] == want, f"token is for {ch['id']}, expected {want}"
     up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, tok = [], None
     while True:
