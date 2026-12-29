@@ -75,6 +75,70 @@ scenes:
     movie house in Washington. It seated about seventeen hundred people, with a large balcony, an orchestra to accompany the silent films, and ballrooms and lounges for the well dressed audience. It was
     a place where congressmen, diplomats and government officials came with their families.'
   images:
+  - file: loc:npcc33213
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/33000/33213v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.33213
+    rights: No known restrictions on publication.
+    title: Crowds in line at Crandall's Metropolitan, Washington, 1918
+    date: '1918'
+  - file: loc:npcc15137
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
+    rights: No known restrictions on publication.
+    title: Harry M. Crandall, from a 1925 advertisement for his theatres
+    date: '1925'
+    crop:
+    - 0.43
+    - 0.12
+    - 0.65
+    - 0.31
+    match: Harry Crandall
+  - file: loc:npcc33037
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/33000/33037v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.33037
+    rights: No known restrictions on publication.
+    title: Crandall's Theater, 9th and E Streets, Washington, 1918
+    date: '1918'
+    match: first small theatre
+  - file: loc:npcc33082
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/33000/33082v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.33082
+    rights: No known restrictions on publication.
+    title: Crandall's Apollo, Washington, 1918
+    date: '1918'
+    match: bought and rebuilt
+  - file: loc:npcc33035
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/33000/33035v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.33035
+    rights: No known restrictions on publication.
+    title: Crandall's Savoy, Washington, 1918
+    date: '1918'
+  - file: loc:npcc33346
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/33000/33346v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.33346
+    rights: No known restrictions on publication.
+    title: Crandall's Metropolitan, 24 June 1919
+    date: '1919-06-24'
+    match: eighteen theatres
+  - file: loc:npcc29249
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/29000/29249v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.29249
+    rights: No known restrictions on publication.
+    title: Crandall's Savoy, interior, 1920
+    date: '1920'
+    match: community centres
+  - file: loc:npcc29250
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/29000/29250v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.29250
+    rights: No known restrictions on publication.
+    title: Crandall's Savoy summer garden, 1920
+    date: '1920'
+  - file: loc:npcc29244
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/29000/29244v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.29244
+    rights: No known restrictions on publication.
+    title: Crandall's Savoy, lobby, 1920
+    date: '1920'
   - file: web:commons:67740553
     image: https://upload.wikimedia.org/wikipedia/commons/b/bd/Knickerbocker_Theatre%2C_Wash.%2C_D.C.%2C_Oct.%2C_1917_LCCN2016852565.tif
     page_url: https://commons.wikimedia.org/wiki/File:Knickerbocker_Theatre,_Wash.,_D.C.,_Oct.,_1917_LCCN2016852565.tif
@@ -444,6 +508,33 @@ scenes:
     - 0.5
     - 0.45
     - 1.6
+  - file: loc:npcc15137
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
+    rights: No known restrictions on publication.
+    title: Crandall theatres advertisement, 1925 (National Photo Company, Library of Congress)
+    date: '1925'
+    crop:
+    - 0.1
+    - 0.05
+    - 0.92
+    - 0.93
+    match: Stanley
+  - file: loc:npcc15137
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
+    rights: No known restrictions on publication.
+    title: Crandall theatres advertisement, 1925 (National Photo Company, Library of Congress)
+    date: '1925'
+    crop:
+    - 0.43
+    - 0.12
+    - 0.65
+    - 0.31
+    detail:
+    - 0.5
+    - 0.45
+    - 1.3
 - id: lesson
   chapter: XIII. What Engineers Learned
   date: after 1922
@@ -469,6 +560,18 @@ scenes:
   images:
   - file: curid:67861829
   - file: curid:67861820
+  - file: loc:npcc15137
+    image: https://tile.loc.gov/storage-services/service/pnp/npcc/15000/15137v.jpg
+    page_url: https://www.loc.gov/pictures/search/?q=npcc.15137
+    rights: No known restrictions on publication.
+    title: Crandall's Ambassador, 18th Street and Columbia Road, on the site of the Knickerbocker (1925 advertisement)
+    date: '1925'
+    crop:
+    - 0.39
+    - 0.68
+    - 0.62
+    - 0.87
+    match: Ambassador
   - file: curid:100429899
   - file: curid:67861809
   - file: curid:30735149

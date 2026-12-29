@@ -209,10 +209,77 @@ scenes:
   date: September 1859
   narration: Normally the northern lights belong to places like Norway, Canada and Alaska. In September 1859 they were seen almost everywhere. Reports came from Cuba, Mexico and Hawaii, from southern Japan
     and China, from Queensland and New Zealand, and even from Colombia, close to the equator. In the far south, the southern lights rose at the same time. People reacted in different ways. Some simply admired
-    the most beautiful sky of their lives. Others were afraid. The old Australian miner remembered that some thoughtful people saw in it the beauty of nature and its unchanging laws, while the superstitious
-    had dark forebodings, and believed it was a sign of the end of the world.
+    the most beautiful sky of their lives. Others were afraid. In Australia the storm reached the telegraph too. On the seventh of September, the Border Post of Albury reported that the wires of the electric
+    telegraph had been seized with an unaccountable fit of restiveness. Everywhere the instruments were jammed, on all the lines of Victoria. In the evening a bright red light appeared in the south west,
+    and many at first suspected that a great fire had broken out somewhere. Then the changing colours revealed the Aurora Australis, and when it faded, the wires returned to their usual regularity. There
+    was evidently some connection, the paper wrote, between the aurora and the electricity of the earth, though the nature of that connection was a puzzle for the scientific. The old Australian miner remembered
+    that some thoughtful people saw in it the beauty of nature and its unchanging laws, while the superstitious had dark forebodings, and believed it was a sign of the end of the world.
   images:
   - file: curid:51642290
+  - file: web:trove:art285492840#head
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/285492840
+    rights: Public domain (published 1859)
+    credit: Trove, National Library of Australia
+    title: 'The Border Post (Albury), 7 September 1859: ''The Aurora and the Telegraph'''
+    date: '1859-09-07'
+    crop:
+    - 0.79
+    - 0.665
+    - 1.0
+    - 0.8
+    detail:
+    - 0.5
+    - 0.3
+    - 1.5
+  - file: web:trove:art285492840#head2
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/285492840
+    rights: Public domain (published 1859)
+    credit: Trove, National Library of Australia
+    title: 'The Border Post (Albury), 7 September 1859: ''The Aurora and the Telegraph'''
+    date: '1859-09-07'
+    crop:
+    - 0.79
+    - 0.665
+    - 1.0
+    - 0.8
+  - file: web:trove:art285492840#fire
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/285492840
+    rights: Public domain (published 1859)
+    credit: Trove, National Library of Australia
+    title: 'The Border Post (Albury), 7 September 1859: ''The Aurora and the Telegraph'' (continued)'
+    date: '1859-09-07'
+    crop:
+    - 0.79
+    - 0.79
+    - 1.0
+    - 0.95
+  - file: web:trove:art3722206#head
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/3722206
+    rights: Public domain (published 1859)
+    credit: Trove, National Library of Australia
+    title: 'The Moreton Bay Courier (Brisbane), 7 September 1859: ''Southern Aurora'''
+    date: '1859-09-07'
+    crop:
+    - 0.68
+    - 0.262
+    - 0.815
+    - 0.36
+  - file: web:trove:art5687924#log
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/5687924
+    rights: Public domain (published 1859)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 12 September 1859: the Observatory''s log of the Aurora Australis, 2 September'
+    date: '1859-09-12'
+    crop:
+    - 0.52
+    - 0.18
+    - 0.64
+    - 0.3
   - file: curid:39720524
   - file: curid:39695598
   - file: curid:5400123

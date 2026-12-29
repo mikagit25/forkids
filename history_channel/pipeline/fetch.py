@@ -482,8 +482,12 @@ def _loc_manual(ref: str, q: dict) -> dict | None:
         print(f"   !! {ref}: image must be a tile.loc.gov link (the 'Download JPEG' link on the item page)")
         return None
     lccn = ref.split(":", 1)[1]
+    # 29.12.2026: a file Chrome already saved into loc_exchange/inbox (name contains the id, e.g. npcc33082) is used as is
+    local = next((f for f in (sorted(INBOX.rglob(f"*{lccn}*")) if INBOX.exists() else [])
+                  if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".tif", ".tiff")), None)
     return {"source": "loc", "id": ref, "title": q.get("title", ref), "description": q.get("note", ""),
-            "date": q.get("date", ""), "page_url": f"https://www.loc.gov/item/{lccn}/", "download_url": q["image"],
+            "date": q.get("date", ""), "page_url": q.get("page_url") or f"https://www.loc.gov/item/{lccn}/",
+            "download_url": f"file://{local}" if local else q["image"],
             "license": "No known restrictions on publication (Library of Congress)",
             "credit": f"Library of Congress, LCCN {lccn}", "width": q.get("width"), "height": q.get("height")}
 

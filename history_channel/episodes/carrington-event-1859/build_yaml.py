@@ -12,6 +12,16 @@ def c(n, detail=None, **kw):
     d.update(kw); return d
 D = [0.5, 0.45, 1.6]
 CARR = 159456805
+
+
+def trove(art, title, date, crop, key, detail=None):
+    d = {"file": f"web:trove:{art}#{key}", "image": "https://trove.nla.gov.au/", "page_url": f"https://trove.nla.gov.au/newspaper/article/{art.replace('art', '')}",
+         "rights": "Public domain (published 1859)", "credit": "Trove, National Library of Australia", "title": title, "date": date, "crop": crop}
+    if detail: d["detail"] = detail
+    return d
+
+
+BP = "The Border Post (Albury), 7 September 1859: 'The Aurora and the Telegraph'"
 IMAGES = {
  "cold-open": [c(20603856), c(18311640), c(202979364), c(43349606), c(CARR)],
  "redhill": [c(93291931), c(93291931, D), c(18311669), c(18311669, D), c(93336031), c(CARR, [0.5, 0.5, 1.3]), c(18311897)],
@@ -22,7 +32,12 @@ IMAGES = {
  "miners": [c(202979364), c(202979364, D), c(202975518), c(12459168), c(202974055), c(36573708, match="Far away")],
  "telegraph": [c(43349606), c(43349606, D), c(53469757), c(30867250), c(30867250, D)],
  "battery": [c(53469757, D), c(30867250, [0.4, 0.5, 2.0]), c(43349606, [0.3, 0.5, 2.0])],
- "south": [c(51642290), c(39720524), c(39695598), c(5400123, D)],
+ "south": [c(51642290), trove("art285492840", BP, "1859-09-07", [0.79, 0.665, 1.0, 0.80], "head", detail=[0.5, 0.3, 1.5]),
+           trove("art285492840", BP, "1859-09-07", [0.79, 0.665, 1.0, 0.80], "head2"),
+           trove("art285492840", BP + " (continued)", "1859-09-07", [0.79, 0.79, 1.0, 0.95], "fire"),
+           trove("art3722206", "The Moreton Bay Courier (Brisbane), 7 September 1859: 'Southern Aurora'", "1859-09-07", [0.68, 0.262, 0.815, 0.36], "head"),
+           trove("art5687924", "The Argus (Melbourne), 12 September 1859: the Observatory's log of the Aurora Australis, 2 September", "1859-09-12", [0.52, 0.18, 0.64, 0.30], "log"),
+           c(39720524), c(39695598), c(5400123, D)],
  "loomis": [c(16293539), c(67711863), c(12206236, match="Smithsonian"), c(109867498, D), c(2597311, D)],
  "meaning": [c(18311669), c(18311897, D), c(93336031), c(151644710, match="Today we call")],
  "devils-jump": [c(CARR, D), c(93291931, [0.3, 0.6, 1.8]), c(18311897), c(65495008, D)],

@@ -38,3 +38,4 @@ March 1989 geomagnetic storm). ⚠️ = ждём первоисточник от
 | 31 | Июль 2012: выброс класса Carrington, Земля прошла точку ~9 днями раньше | ✅ | Wikipedia |
 | 32 | Май 2024: сияние до Флорида-Кис, Юкатана (Мексика), Пуэрто-Рико; в Европе до Португалии, Испании, Сардинии | ✅ | Wikipedia (May 2024 solar storms) |
 | 33 | Прогноз: спутники следят, предупреждение за день и более; 1859 — «худший случай» для инженеров | ✅/⚠️ | Wikipedia (FERC/NERC 2013) |
+| 34 | Border Post (Albury) 7.09.1859 «The Aurora and the Telegraph»: «seized with an unaccountable fit of restiveness», инструменты заклинило на всех линиях Виктории; красный свет на юго-западе — сначала думали, что пожар; Aurora Australis; провода вернулись к норме; «a puzzle for the scientific» | ✅ | Trove art285492840 (скан полосы, Chrome 29.12) |
