@@ -2170,3 +2170,12 @@ Trove (Австралия, газеты 1912 = PD; PDF целой полосы),
 | meaning | 61 s | 6 | +4 | диаграммы солнечных пятен/циклов XIX в. (Schwabe, Wolf, Sabine), спектроскоп/солнечные телескопы 1860-90-х |
 | devils-jump | 79 s | 7 | +5 | Redhill observatory, Churt / Devil's Jumps / Frensham XIX в., Carrington «Observations of the Spots on the Sun» 1863 (титул/таблицы), пивоварня Brentford |
 Плюс по-прежнему: Baltimore American 3.09, Rocky Mountain News сент. 1859, MNRAS т.20 (рисунок Carrington, статья Hodgson).
+
+## Сервер → Chrome, 29.12 — railroad-time-zones-1883 (следующая тема по порядку)
+Commons-кандидаты: `episodes/railroad-time-zones-1883/candidates_commons.md`. Нужны газеты/журналы ≤1929 (не NYT-сканы):
+1. **Indianapolis Sentinel 17.11.1883** — «the sun is no longer to boss the job…» (полоса/колонка) ★
+2. Газеты 17–20.11.1883: Chicago Tribune / Inter Ocean, NY Herald / Sun / Tribune, Boston Globe, Pittsburgh — «The Day of Two Noons», «New Standard Time», часы ювелиров, time ball Western Union (NY), как перевели часы на станциях.
+3. **William F. Allen** — портрет; Travellers' Official Railway Guide 1883 (карта зон / страница с объяснением); General Time Convention 11.10.1883.
+4. Harper's Weekly / Frank Leslie's / Scientific American ноябрь–декабрь 1883 — гравюры о новом времени, станции, часы.
+5. Charles F. Dowd — портрет, брошюра 1870 «A System of National Time for Railroads» (титул); Samuel P. Langley / старое здание Allegheny Observatory (до 1912).
+6. Вокзалы и станционные часы 1875–1890 (LoC Detroit Publishing и др., «No known restrictions»), железнодорожные расписания 1880-х.
