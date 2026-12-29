@@ -2246,3 +2246,13 @@ Papers Past (NZ, газеты 1859 — вне копирайта), вырезк�
 - ⚠️ Austin Statesman 30.12.1902 p5 — дубль моей загрузки 26.12 (`…-begins.jpg`), один удалите.
 **Trove** (Австралия, PDF полосы), `inbox/other/trove-190…pdf`: 14.10.1904 Horsham Times «Dr. Wiley's Poison Squad. Effects of borax on the human system» (art72834485); 03.03.1905 Brisbane Courier и 18.03.1905 The Queenslander «The Poison Squad» (art19323462, art20355083); 17.12.1907 Australian Star (Sydney) «A Poison Squad» (art229489303).
 Ещё не сделано (loc.gov/Chronicling America): рисунки «hygienic table» из Washington Times/Evening Star 1902–03, LoC фото Bureau of Chemistry, «embalmed milk», 30.06.1906 подписание закона, 15.03.1912 отставка Wiley, Collier's 1905.
+
+## Сервер → Chrome, 29.12 — strange-newspaper-stories (новая тема по порядку; озвучено 16.7 мин, 92 кадра, не хватает ~49)
+Четыре истории: Great Moon Hoax (The Sun, 25–31.08.1835), Cardiff Giant (16.10.1869 – 2.02.1870), Kentucky meat shower (3.03.1876), airship wave (11.1896–04.1897) + Aurora, Texas.
+Нужно (газеты ≤1928, PD; NYT только текст):
+1. **Airship 1896–97 — рисунки «airship» в газетах**: San Francisco Call 18–25.11.1896 (Chronicling America), Chicago / Omaha / Kansas City / Topeka 04.1897 — **airship +7** ★
+2. **Aurora 04.1897**: Dallas Morning News 19.04.1897 (Portal to Texas History / если доступно), виды Aurora/Wise County/Fort Worth 1890-х, ветряные мельницы Texas 1890-х — **aurora +8** ★
+3. **Kentucky 1876**: статьи о «shower of flesh/meat» (Kentucky / Louisville / любые US газеты 03.1876), Bath County / Olympian Springs 1870–1900 фото, Scientific American 1876 — **meat +5, whatfell +5**
+4. **Cardiff Giant**: Harper's Weekly 1869 (гравюры), Syracuse papers 10–12.1869, «The American Goliath» (1869) pamphlet, Fort Dodge gypsum quarry фото — **gypsum +4, believers +3, barnum +3**
+5. **Moon Hoax**: страницы The Sun 25–31.08.1835 (если есть скан), Journal of Commerce / Herald 09.1835, Herschel at the Cape — **discoveries +3, exposed +4**
+Положить в `inbox/other/strange-…jpg|pdf` с газетой, датой и ссылкой в имени.

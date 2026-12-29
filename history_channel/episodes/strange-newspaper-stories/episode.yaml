@@ -1,0 +1,404 @@
+title: 'The Strangest Stories Ever Printed: Men on the Moon, a Stone Giant, Meat From the Sky and a Texas Airship'
+intro_chapter: American newspapers, 1835 - 1897
+subtitle: The Great Moon Hoax, the Cardiff Giant, the Kentucky meat shower and the airship of 1897
+slug: strange-newspaper-stories
+language: en
+era:
+- 1830
+- 1905
+visual_context: 19th century American newspapers engravings hoax
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1835
+  mood: curious
+thumbnail:
+  scene: manbats
+  style: color
+  image: commons:66196003
+  center:
+  - 0.4
+  - 0.45
+  text: left
+  big: MEN ON THE MOON
+  small: NEW YORK · 1835
+  hook: 'THEY
+
+    BELIEVED IT'
+  small_hook: The strangest stories ever printed
+tags:
+- Great Moon Hoax
+- Cardiff Giant
+- Kentucky meat shower
+- mystery airship 1897
+- Aurora Texas
+- newspaper hoaxes
+- The Sun 1835
+- P. T. Barnum
+- Richard Adams Locke
+- 19th century history
+- strange history
+- history documentary
+- Archive Tales
+references:
+- 'Frank M. O''Brien, The Story of the Sun (Munsey''s Magazine / book, 1918); R. A. Locke, The Moon Hoax (New York: W. Gowans, 1859)'
+- 'Autobiography of Andrew Dickson White, vol. 2 (1905): The Cardiff Giant, a chapter in the history of human folly'
+- 'New York Times, 10 March 1876: Flesh Descending in a Shower (text via Wikisource)'
+- 'Wikipedia: Great Moon Hoax; Cardiff Giant; Kentucky meat shower; Mystery airship; Aurora, Texas UFO incident; The Sun (New York City)'
+summary: 'Four of the strangest stories ever printed in American newspapers: the Sun''s 1835 report of winged men on the Moon, the stone giant dug up in Cardiff, New York in 1869, the meat that fell from
+  a clear sky in Kentucky in 1876, and the airship that hit a windmill in Aurora, Texas in 1897. Who was behind them, how they were exposed, and why so many people believed.'
+scenes:
+- id: cold-open
+  date: 1835 - 1897
+  narration: In 1835 a New York newspaper reported that a great astronomer had seen winged men on the Moon. In 1869 farmers digging a well in upstate New York found a stone giant, ten feet tall, and thousands
+    of people paid to look at him. In 1876 a Kentucky paper reported that fresh meat had fallen from a clear blue sky. And in 1897 a Texas newspaper announced that an airship had crashed into a windmill,
+    and that its pilot was not of this world. People read these stories, argued about them, and travelled for miles to see for themselves. This is the story of four of the strangest stories ever printed
+    in American newspapers, of who was behind them, and of why so many people believed.
+  images:
+  - file: curid:66196003
+  - file: curid:12431100
+  - file: curid:67129761
+  - file: curid:65689927
+  - file: curid:87676344
+  - file: curid:67083049
+  montage: true
+- id: sun
+  chapter: I. A Newspaper for a Penny
+  date: New York, 1833 - 1835
+  narration: 'In September 1833 a young printer named Benjamin Day started a newspaper in New York called the Sun. It cost one cent. Most papers then cost six cents and were written for merchants and politicians.
+    The Sun was written for everyone else: it printed crime, fires, courts and curiosities, and it lived on the number of its readers. In the summer of 1835 one of its writers was Richard Adams Locke, a
+    descendant of the family of the philosopher John Locke, educated at Cambridge, paid twelve dollars a week. Locke knew that the most famous astronomer in the world, Sir John Herschel, had gone to South
+    Africa at the start of 1834 and set up an observatory near Cape Town to map the southern sky. In South Africa, Herschel was months away from New York by sea. Nobody could ask him anything quickly.'
+  images:
+  - file: curid:12431385
+  - file: smithsonian:CHSDM-2EB4DD21C47F2-000001
+  - file: met:380725
+    match: Benjamin Day
+  - file: met:339856
+  - file: curid:65678634
+  - file: curid:14686205
+  - file: smithsonian:CHSDM-119CACB7C6462-000001
+  - file: curid:12425746
+    match: Richard Adams Locke
+  - file: curid:2316453
+    match: Sir John Herschel
+  - file: curid:12431622
+  - file: wellcome:svrvve43
+    match: near Cape Town
+  candidates:
+  - New York City 1830s street
+  - Benjamin Day The Sun newspaper
+  - penny press newspaper 1835
+  - New York City Hall Park 1830s
+- id: discoveries
+  chapter: II. Great Astronomical Discoveries
+  date: 21 - 25 August 1835
+  narration: 'On the twenty first of August 1835 the Sun printed a short notice. Sir John Herschel, it said, quoting an Edinburgh paper, had made astronomical discoveries of the most wonderful description,
+    by means of an immense telescope of an entirely new principle. Four days later the front page carried the headline Great Astronomical Discoveries, lately made by Sir John Herschel at the Cape of Good
+    Hope, said to be taken from a supplement to the Edinburgh Journal of Science. That journal had in fact stopped publishing years before. The articles described Herschel''s telescope, with a lens twenty
+    four feet across, so powerful that it could bring the Moon''s surface to an apparent distance of about eighty yards. Day after day the discoveries grew: forests, seas and beaches; herds of small bison;
+    blue goats with a single horn; and beavers that walked on two legs and seemed to know the use of fire.'
+  images:
+  - file: curid:71049508
+    match: On the twenty first
+  - file: curid:71049508
+    detail:
+    - 0.5
+    - 0.2
+    - 2.2
+    match: Great Astronomical Discoveries
+  - file: curid:43901654
+  - file: wellcome:b5tpt52w
+    match: lens twenty four feet
+  - file: met:349861
+  - file: curid:12437346
+  - file: curid:11516836
+    match: herds of small bison
+  - file: curid:36196765
+  candidates:
+  - large telescope 1830s
+  - moon map 1830s engraving
+  - Cape of Good Hope 1830s
+- id: manbats
+  chapter: III. The Man-Bats
+  date: 28 August 1835
+  narration: 'On the twenty eighth of August came the greatest discovery of all. Through the telescope, the article said, the astronomers had watched parties of creatures walking upright near a wood. They
+    averaged four feet in height. They were covered, except on the face, with short and glossy copper coloured hair, and had wings composed of a thin membrane, lying snugly upon their backs. When they spread
+    their wings they flew. Herschel''s imaginary assistant gave them a scientific name: Vespertilio homo, the man bat. The same issue announced that the Sun now had the largest circulation of any daily
+    newspaper in the world: nineteen thousand three hundred and sixty copies, against seventeen thousand for the London Times. Its press ran ten hours a day, and people waited in the afternoon for the next
+    part. Printers in Paris, London and Italy soon made pictures of the winged lunar people.'
+  images:
+  - file: curid:12431100
+    match: They averaged four feet
+  - file: curid:66196003
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: curid:67937159
+  - file: curid:12431858
+  - file: curid:67991817
+    match: largest circulation
+  - file: curid:67937145
+  - file: curid:65673416
+- id: exposed
+  chapter: IV. I Wrote It Myself
+  date: September 1835
+  narration: Not everyone believed, but many people did. According to the Sun's own historian, a party from Yale College came to New York to see the Edinburgh supplement, and was sent politely from one
+    printing shop to another until it was time to go home. The secret came out in a tavern. Locke met a friend who worked for a rival paper, the Journal of Commerce, and heard that the Journal was about
+    to reprint the moon story. Don't print it, Locke said. I wrote it myself. The next day the Journal called the discoveries a hoax. The Sun never really confessed. On the sixteenth of September it printed
+    a long, sly editorial suggesting that the story might be a satire and inviting every reader to enjoy his own opinion. Herschel learned of it at the Cape. He was amused at first, and later annoyed, when
+    he had to keep answering questions about the men on the Moon.
+  images:
+  - file: met:388214
+  - file: curid:14685306
+  - file: curid:68181006
+    match: Journal called the discoveries
+  - file: europeana:2059209/7306_11306437596_79f247a1e4_o_jpg
+  - file: curid:62656470
+    match: Herschel learned
+  - file: curid:9464463
+  - file: curid:62656470
+    detail:
+    - 0.5
+    - 0.35
+    - 1.7
+    match: I wrote it myself
+  candidates:
+  - New York Herald 1835
+  - James Gordon Bennett
+  - New York newspaper office 1830s
+- id: giant
+  chapter: V. A Giant in a Well
+  date: Cardiff, New York, 16 October 1869
+  narration: Thirty four years later, on the sixteenth of October 1869, two workmen were digging a well behind the barn of a farmer named William Newell, near the village of Cardiff in central New York.
+    About five feet down their shovels struck stone. They uncovered a huge figure of a man, ten feet long, lying with its limbs drawn up as if in pain. By the next day Newell had put up a tent and was charging
+    fifty cents to look. Andrew Dickson White, the president of the new Cornell University, drove down from Syracuse with his brother. He found the roads crowded with buggies, carriages and farm wagons,
+    and a gathering at the farm that looked like a county fair. Inside the tent, he wrote, the giant lay in its grave in a dim light. An air of great solemnity pervaded the place. Visitors hardly spoke
+    above a whisper.
+  images:
+  - file: curid:67129761
+    match: huge figure
+  - file: curid:14692876
+  - file: curid:65689927
+    match: fifty cents
+  - file: curid:53652918
+    match: Andrew Dickson White
+  - file: curid:10081688
+    crop: &id001
+    - 0.03
+    - 0.08
+    - 0.5
+    - 0.92
+  - file: curid:67129761
+    detail:
+    - 0.45
+    - 0.55
+    - 1.7
+    match: An air of great solemnity
+  - file: curid:65689927
+    detail:
+    - 0.5
+    - 0.35
+    - 1.8
+    match: hardly spoke
+  candidates:
+  - Cardiff Giant
+  - petrified man 1869
+  - Cardiff New York
+- id: believers
+  chapter: VI. The Believers
+  date: October - November 1869
+  narration: 'White thought it was a hoax at once. There was no reason to dig a well in that spot, he said: it was close to neither the house nor the barn, and there was already a good spring. But he was
+    almost alone. A respected deacon in Syracuse told him that this was no laughing matter. A pastor of one of the largest churches in the city asked how anyone could deny the evidence of his senses, and
+    suggested that this was one of the giants mentioned in the Bible. A lady declared that nothing in the world could make her believe he had not been a living being: you could see the veins in his legs.
+    Even the state geologist, James Hall, called it the most remarkable object brought to light in this country. White wrote that he had never been more discouraged about the possibility of making right
+    reason prevail among men, and that people seemed to think that truth is a matter of majorities.'
+  images:
+  - file: smithsonian:NPG-NPG_78_173
+  - file: curid:10081731
+    crop: *id001
+  - file: curid:10081654
+    crop: *id001
+  - file: curid:78164479
+    match: James Hall
+  - file: curid:47494436
+    match: never been more discouraged
+  - file: curid:14613262
+  candidates:
+  - Syracuse New York 1860s
+  - James Hall geologist
+  - Andrew Dickson White
+- id: gypsum
+  chapter: VII. A Soft Stone
+  date: November - December 1869
+  narration: 'The answer came in a pocket. An old schoolmate of White''s brought him a small piece that he had managed to chip from the giant. It was not the hard local limestone at all. It was soft enough
+    to mark with a fingernail: gypsum, which must have come from somewhere else. The Yale paleontologist Othniel Marsh examined the figure and called it of very recent origin, and a most decided humbug:
+    the tool marks were still fresh. Farmers remembered a tall stranger who had brought an enormous box down the valley a year before, and told them it was tobacco machinery. The stranger was George Hull,
+    a tobacconist, and a relative of Newell''s. Hull had argued with a travelling preacher about the giants in the Book of Genesis. He had a block of gypsum quarried in Fort Dodge, Iowa, carved in Chicago,
+    pitted with needles to look like pores, stained, and buried on the farm. In December 1869 he admitted everything.'
+  images:
+  - file: curid:1550228
+    match: Othniel Marsh
+  - file: curid:11091171
+  - file: curid:49413942
+    crop: *id001
+    match: Fort Dodge
+  - file: curid:48713117
+    match: carved in Chicago
+  - file: curid:47171464
+  - file: curid:49413952
+  candidates:
+  - gypsum quarry Iowa
+  - Fort Dodge Iowa 1870s
+  - Chicago 1868
+- id: barnum
+  chapter: VIII. Two Giants
+  date: 1869 - 1870
+  narration: By then the giant had a life of its own. Hull had sold most of his share to a group of businessmen led by a banker named David Hannum, and the figure was taken to Syracuse and shown to great
+    crowds. The showman P. T. Barnum offered to buy it. When the owners refused, Barnum had a copy made and exhibited his own Cardiff Giant in New York, announcing that his was the real one and theirs a
+    fake. Newspapers quoted Hannum as saying, of the crowds paying to see Barnum's copy, that there's a sucker born every minute, a line later remembered as Barnum's own. Hannum went to court against Barnum.
+    The judge suggested he bring his giant to swear to its own genuineness. In February 1870 both giants were declared fakes, and Barnum could not be punished for calling a fake a fake. The original giant
+    still lies today in a museum in Cooperstown, New York.
+  images:
+  - file: curid:11193390
+    match: P. T. Barnum
+  - file: curid:47588143
+  - file: curid:60860243
+    match: sucker born
+  - file: curid:48340141
+  - file: met:2961
+  - file: smithsonian:NPG-NPG_78_227Barnum-000001
+  - file: curid:175708683
+    match: Cooperstown
+  candidates:
+  - P. T. Barnum
+  - Barnum's American Museum
+  - Barnum circus poster
+- id: meat
+  chapter: IX. Meat From a Clear Sky
+  date: Bath County, Kentucky, 3 March 1876
+  narration: Six years later, the strangest story came not from a hoaxer but from a farm. On Friday, the third of March 1876, Mrs. Allen Crouch was in her yard in Bath County, Kentucky, a few miles from
+    Olympian Springs, making soap. The sky, the local paper said, was perfectly clear. Then meat which looked like beef began to fall around her. It fell like large snowflakes, most pieces not much bigger,
+    though one was three or four inches square. It covered a strip of ground about a hundred yards long and fifty wide. A neighbour who came the next day saw pieces of meat sticking to the fences and scattered
+    over the ground. Two men tasted it and said it was either mutton or venison. The Bath County News printed the report; papers in Louisville and New York reprinted it under headlines like Flesh Descending
+    in a Shower.
+  images:
+  - file: curid:194437683
+  - file: curid:31905257
+  - file: curid:43954063
+  - file: curid:69655281
+    match: Louisville
+  candidates:
+  - Kentucky farm 1870s
+  - Bath County Kentucky
+  - soap making farm 19th century
+  - Kentucky 1876
+- id: whatfell
+  chapter: X. What Fell
+  date: '1876'
+  narration: 'This time the meat was real, and samples were sent to scientists. One chemist suggested it was a kind of jelly-like algae that swells in rain, but the sky that day had been perfectly clear.
+    Under the microscope, doctors in New York and elsewhere found lung tissue, muscle and cartilage, from some animal. A New York humorist suggested cosmic meat from an exploded planet. A Kentucky doctor,
+    writing in the Louisville Medical News, proposed the explanation that local people preferred: vultures. When one vulture in a flock throws up its last meal, the others often follow, and a flock passing
+    overhead could have dropped exactly this kind of shower. Nobody has ever proved it. One sample, preserved in alcohol in a small jar labelled Olympia Springs, was found again in 2004 in storage at Transylvania
+    University in Lexington.'
+  images:
+  - file: curid:43343204
+    match: Under the microscope
+  - file: curid:43780658
+  - file: curid:41808825
+  - file: curid:43330820
+    match: vultures
+  candidates:
+  - turkey vulture engraving
+  - black vulture illustration
+  - microscope 1870s
+  - Louisville 1876
+- id: airship
+  chapter: XI. Lights in the Sky
+  date: November 1896 - April 1897
+  narration: 'Twenty years later, the strange stories moved into the sky. On the evening of the seventeenth of November 1896, people in Sacramento, California, saw a light moving slowly across the clouds.
+    The next day the papers ran headlines like Claim They Saw a Flying Airship and What Was It? Through the winter and spring the reports spread east: Kansas, Nebraska, Iowa, Illinois, Michigan, Texas.
+    Thousands of people reported lights, searchlights, and cigar shaped craft. In Evanston, near Chicago, five hundred citizens, the local paper said, saw a light in the west as bright as fifty electric
+    street lamps. Popular stories about secret inventors and their flying machines, like Jules Verne''s Robur the Conqueror, had prepared readers for exactly this. Some editors took the reports seriously;
+    others printed obvious jokes and expected their readers to laugh.'
+  images:
+  - file: smithsonian:SIL-SIL40-0151-01_crop
+  - file: curid:67083049
+    match: secret inventors
+  - file: curid:162265931
+  candidates:
+  - airship 1896 newspaper drawing
+  - mystery airship 1897
+  - airship 1890s
+  - Sacramento 1890s
+  - Frank Reade airship
+- id: aurora
+  chapter: XII. The Crash at Aurora
+  date: Aurora, Texas, April 1897
+  narration: In April 1897 the Dallas Morning News printed a report from S. E. Haydon of Aurora, a small town near Fort Worth. Early one morning, he wrote, at about six o'clock, the airship had sailed over
+    the town, struck the windmill on Judge Proctor's farm, and gone to pieces. The pilot had been killed. The pilot, the report said, was not an inhabitant of this world; an officer of the Army Signal Service
+    from Fort Worth thought he was probably a native of Mars. He was buried, with Christian rites, in the town cemetery. More than eighty years later, an eighty six year old woman of Aurora, Etta Pegues,
+    told Time magazine that Haydon wrote it as a joke, to bring interest to the town. The railroad had bypassed Aurora, and the town was dying. Today a state historical marker at the cemetery mentions the
+    airship and calls it a legend.
+  images:
+  - file: curid:87676344
+  - file: curid:38110685
+  candidates:
+  - Texas windmill 1890s
+  - Fort Worth 1890s
+  - Dallas 1897
+  - Texas small town 1890s
+- id: why
+  chapter: XIII. Why They Believed
+  date: 1835 - 1897
+  narration: None of these readers were fools. They lived in a century of real wonders. The telegraph sent words across oceans, the camera fixed faces on glass, and scientists in their own lifetime had
+    found the bones of giant reptiles in the ground. An astronomer had seriously argued that the Moon might be inhabited. Many people knew the verse in Genesis, There were giants in the earth in those days.
+    Inventors in Europe and America were trying to build flying machines. A story about men on the Moon, a stone giant, or a ship in the sky was strange, but it did not seem impossible. And the papers that
+    printed such stories sold more copies. The penny press had discovered that the most valuable thing in a newspaper was a reader who could not wait for tomorrow's issue.
+  images:
+  - file: met:662131
+    match: sold more copies
+  - file: curid:60851495
+    match: telegraph
+  - file: curid:86184895
+  - file: met:368962
+  - file: europeana:9200579/y8hk9829
+  - file: curid:15804856
+    match: flying machines
+  candidates:
+  - telegraph 19th century
+  - dinosaur skeleton 1880s
+  - flying machine 1890s
+  - Lilienthal glider
+- id: today
+  chapter: XIV. After the Hoaxes
+  date: today
+  narration: The Sun became one of the great newspapers of New York and lasted until 1950. The Cardiff Giant lies in a museum in Cooperstown, and a copy said to be Barnum's in a museum in Michigan. The
+    jar from Kentucky has been shown in exhibitions, and Bath County holds a festival in memory of the meat shower. In Aurora, visitors still look for the airship pilot's grave. Six years after the airship
+    wave, in December 1903, two brothers from Ohio really did fly a powered machine, and the newspapers were slow to believe them.
+  images:
+  - file: curid:50025105
+    crop: *id001
+  - file: curid:75148209
+    match: two brothers from Ohio
+  - file: curid:33893832
+    match: slow to believe
+  candidates:
+  - Wright brothers 1903 first flight
+  - Cooperstown New York
+  - The Sun newspaper building New York
+- id: closing
+  date: 1835 - 1897
+  narration: The man-bats on the Moon were written for money and for fun. The Cardiff Giant was carved to prove a point about believers. The meat that fell on a Kentucky farm was real, and still not fully
+    explained. The airship that hit a windmill in Texas was probably a joke to save a dying town. What they have in common is not that they were true or false, but that people wanted to read them, and wanted,
+    at least for a few days, to believe. The newspapers of the nineteenth century learned that lesson early. Every age since has had to learn it again.
+  images:
+  - file: curid:90269390
+  - file: curid:12437388
+  - file: curid:183045763
+    match: Every age since
