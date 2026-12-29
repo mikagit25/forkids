@@ -2147,3 +2147,14 @@ Trove (Австралия, газеты 1912 = PD; PDF целой полосы),
 - 16.03 Express and Telegraph (Adelaide) — «Down the Niagara Rapids. Ice Bridge Collapses» — почтовый подробный рассказ (art210299730)
 - **19.03 The Argus — «Niagara Disaster. Ice-bridge breaks. Thrilling scenes (from our correspondent)»** — подробный рассказ корреспондента (art11661646) ★
 Американские первые полосы 5–7.02.1912 (NY Tribune, Evening World, The Sun, Washington papers) — Chronicling America на loc.gov, следующим шагом (loc.gov сейчас просит проверку Cloudflare).
+
+## Сервер → Chrome, 29.12 (~10:30) — что принято и что ещё нужно
+Спасибо! Принято в выпуски (коммит 0ece33e):
+- **knickerbocker**: 15 снимков театров Crandall + лист 1925 (портрет Crandall, Ambassador на месте Knickerbocker) — в palace/blame/closing.
+  25 кадров «Knickerbocker» из NPC — **24 уже были у нас из Commons** (те же негативы, dhash 0–4), включая жюри npcc22697. Больше в NPC по Knickerbocker искать не нужно.
+  Ещё нужно (Harris & Ewing / газеты ≤1929): **Reginald Geare** (портрет), похороны жертв / Barchfeld, Ambassador Theatre 1923–1929 (фото), Lincoln Theatre 1922.
+- **carrington**: Trove — Border Post «The Aurora and the Telegraph» ★ (вошёл в сценарий), Moreton Bay Courier, Argus — в кадре. SMH-письмо и Argus 01.09 пока не использую.
+  Дальше по плану: Chronicling America (Boston Evening Traveler 3.09, Baltimore American 3.09, Rocky Mountain News сент. 1859), MNRAS т.20 с рисунком Carrington,
+  Loomis AJS 1859–61 (первая страница/карта), магнитограмма Kew (Stewart, Phil. Trans. 1861); фото/гравюры Redhill и Churt (Devil's Jump), если найдутся ≤1929.
+- **niagara-ice-bridge-1912** — запрос от 29.12 в силе (газеты 5–7.02.1912).
+Правило о снимках погибших (29.12) принято; на сервере тоже: не графично — можно, никогда в превью и колд-опене.
