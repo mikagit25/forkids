@@ -28,6 +28,7 @@ SNIP = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaul
 def clean(t: str) -> str:
     t = strip_duration(strip_channel(strip_duration((t or "").strip())))
     if CH == "en":
+        t = re.sub(r"\s*[|•—–\-]\s*(?:Niños |Kids O |Kids )?(?:Oso|Urso) [Ff]eliz\s*(?=#|$)", " ", t)   # bare translated name, only as its own segment
         t = strip_duration(KIDS_NAME.sub(" ", t).strip())
     return t[:100]
 

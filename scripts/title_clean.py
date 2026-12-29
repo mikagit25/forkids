@@ -8,10 +8,10 @@ _UNIT = (r"(?:hours?|hrs?|h|minutes?|mins?|min|seconds?|secs?|s|"
          r"ora|час(?:а|ов)?|ч|минут[аы]?|мин|секунд[аы]?|сек|с|"
          r"時間|分|秒|시간|분|초|小时|小時|分钟|分鐘|"
          r"ساعة|ساعات|ساعتان|ساعتين|دقيقة|دقائق|ثانية|ثوان)")
-_DUR = rf"{_NUM}\s*\+?\s*{_UNIT}(?![a-zа-яё])(?:\s*(?:and\s+|و\s*)?(?:{_NUM}\s*{_UNIT}(?![a-zа-яё]))?)?"
+_DUR = rf"{_NUM}\s*\+?\s*{_UNIT}(?![a-zа-яё])(?:\s*(?:(?:and|e|y|et|und|и|dan|ve|i)\s+|و\s*)?{_NUM}\s*{_UNIT}(?![a-zа-яё]))?"
 _SEP = r"[•|—–\-·:]"
 # Arabic 'one hour' / 'two hours' without digits
-_AR_WORDS = r"(?:ساعة واحدة|ساعتان|ساعتين|دقيقة واحدة)"
+_AR_WORDS = r"(?:ساعة واحدة|ساعتان|ساعتين|دقيقة واحدة|ساعة|دقيقة)"
 # channel name (and its machine translations) as a separate last segment: '... | Sacred Drift', '... | Священный дрейф #shorts'
 _CHANNEL = (r"(?:Sacred Drift|Happy Bear Kids|هابي بير كيدز|Urso Feliz para Crianças|Священный дрейф|Священный дрифт|Священный покой|神圣漂流|神圣漂移|神聖な漂流|神聖な流れ|성스러운 드리프트|신성한 드라이브|신성한 드리프트|"
             r"Sacro Drift|Drift Sacro|Drift Sagrado|Sagrado Drift|Deriva Sagrada|Flujo sagrado|Som Sagrado|Heilige Drift|Heiliger Drift|"
@@ -40,6 +40,9 @@ def strip_duration(title: str) -> str:
     t = re.sub(r"(?<=\s)\d+\s*min\.?,?\s+(?=\w)", "", t, flags=re.I)
     # duration at the very end without a separator: 'Meditación 🔮 3min'
     t = re.sub(rf"\s+{_DUR}\s*$", "", t, flags=re.I)
+    # 29.12: a preposition left hanging where the length was: 'Animación infantil de 25 min |' -> 'Animación infantil |'
+    if t != (title or ""):
+        t = re.sub(rf"\s+(?:de|of|von|du|di|da|do|des)\s*(?={_SEP}|#|$)", " ", t, flags=re.I)
     t = re.sub(r"\s{2,}", " ", t)
     t = re.sub(rf"(\s*{_SEP}\s*){{2,}}", lambda m: " " + m.group(0).strip()[0] + " ", t)
     return re.sub(rf"[\s•|—–\-·:]+$", "", t).strip()
