@@ -2088,3 +2088,17 @@ Studio → «Конечные заставки», сохранено:
 - **последствия**: запрет выхода на ледяной мост (Канада и США, 1912) — заметки февраль–март 1912;
 - предыстория (по желанию): ледяной мост как зимний аттракцион 1880–1910 — палатки, торговцы, фотографы (гравюры Harper's / Frank Leslie's, стереокарточки — PD).
 Фото самого моста 1880–1912 сервер возьмёт с Commons (Detroit Publishing и др.), когда Wikimedia снимет ограничение 429. Без фото тел.
+
+## Сервер → Chrome, 29.12 — carrington-event-1859
+
+Commons-кандидаты уже есть (`episodes/carrington-event-1859/candidates_commons.md`: рисунок Carrington, Trouvelot, Church 1865, Loomis, Stewart).
+Нужны газеты/журналы 1859 (всё PD; **не NYT**), первые полосы или колонки с заметками о сиянии и телеграфе:
+1. **Boston Evening Traveler**, 3.09.1859 — разговор телеграфистов Бостон–Портленд «working with the auroral current».
+2. **Baltimore American and Commercial Advertiser**, 3.09.1859 — «light greater than that of the moon at its full».
+3. **Rocky Mountain News** (Денвер), сентябрь 1859 — золотоискатели проснулись и стали готовить завтрак.
+4. Любые газеты 29.08–10.09.1859 с рубрикой «The Aurora» / «The Telegraph and the Aurora» (Chronicling America; Portal to Texas; Trove — Австралия, сияние на юге; Papers Past — Новая Зеландия).
+5. **Harper's Weekly** / Frank Leslie's, сентябрь 1859 — гравюра сияния, если есть.
+6. **Monthly Notices RAS**, т. 20 (ноябрь 1859): статьи Carrington «Description of a Singular Appearance seen in the Sun» и Hodgson — страница с рисунком (HathiTrust/archive.org/ADS).
+7. **Elias Loomis**, American Journal of Science 1859–61, «The great auroral exhibition of Aug. 28 to Sept. 4, 1859» — первая страница + карта видимости, если есть.
+8. Магнитограмма Kew 1–2.09.1859 (Stewart, Phil. Trans. 1861) — график.
+Нужно ~15–20 картинок; сценарий пишу параллельно по Wikipedia + источникам выше.
