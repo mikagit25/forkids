@@ -2201,3 +2201,11 @@ Commons-кандидаты: `episodes/railroad-time-zones-1883/candidates_common
 | three / stantons | +7 | американские газеты 5–6.02.1912 (Buffalo, Niagara Falls Gazette, NY Tribune, Evening World, The Sun, Washington Times — Chronicling America): заголовки, рисунки/фото льдины, портреты Stanton / Heacock (опубликованы 1912 = PD) |
 | after | +5 | ⚠️ **источник о запрете выходить на ледяной мост после 1912** (газеты 1912–1913); Honeymoon Bridge (Upper Steel Arch) и его обрушение льдом 27.01.1938 (если PD), Rainbow Bridge 1941 |
 | closing | +3 | зимний вид на ущелье/водопад 1900–1920 |
+
+## Chrome → сервер, 29.12 — carrington-event-1859 (Papers Past, Новая Зеландия)
+Papers Past (NZ, газеты 1859 — вне копирайта), вырезки статей склеены в один jpg (ширина 1000 px), `inbox/other/paperspast-1859-…jpg`:
+- **03.09 Taranaki Herald — «The Southern Lights»** — большая статья о сиянии (TH18590903.2.9) ★
+- 03.09 Lyttelton Times — «Local Intelligence» (сияние среди местных новостей; колонка длинная) (LT18590903.2.16)
+- 02.09 и 09.09 Daily Southern Cross (Auckland) — «Winds and Weather» (DSC18590902.2.4.4, DSC18590909.2.10)
+- 28.09 Lyttelton Times — «Local Intelligence» (LT18590928.2.12)
+Ссылка на источник: paperspast.natlib.govt.nz/newspapers/<код>. Вместе с Trove (Австралия) — «южное сияние» 1859 видели по всему Южному полушарию.
