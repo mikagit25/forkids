@@ -344,9 +344,9 @@ scenes:
   images:
   - file: curid:32271910
     detail:
-    - 0.75
-    - 0.5
-    - 1.7
+    - 0.8
+    - 0.45
+    - 2.2
   - file: curid:40594138
     detail:
     - 0.5

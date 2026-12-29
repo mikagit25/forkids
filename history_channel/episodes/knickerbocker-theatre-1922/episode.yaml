@@ -226,6 +226,8 @@ scenes:
     detail: *id001
   - file: curid:67018462
   - file: curid:67018334
+  - file: curid:66659336
+    match: Christian Science church
 - id: news
   chapter: VIII. The First Reports
   date: 29 to 31 January 1922
@@ -388,6 +390,9 @@ scenes:
     - 1.0
     - 0.27
     detail: *id001
+  - file: curid:67620978
+  - file: curid:67620978
+    detail: *id001
 - id: blame
   chapter: XII. No One Responsible
   date: 1922 to 1927
@@ -430,6 +435,15 @@ scenes:
     - 0.5
     - 0.6
     - 1.6
+  - file: curid:67450228
+    match: the Tivoli
+  - file: curid:160108528
+    match: Thomas Lamb
+  - file: curid:67450228
+    detail:
+    - 0.5
+    - 0.45
+    - 1.6
 - id: lesson
   chapter: XIII. What Engineers Learned
   date: after 1922
@@ -437,6 +451,13 @@ scenes:
     Regency walkway in 1981. It taught a lesson that still matters: a roof has to be designed for the worst snow it may ever carry, and every beam must be firmly anchored, so that a small movement in one
     wall cannot bring the whole structure down. Building rules around the country came to require that roofs be calculated for the weight of snow in their region.'
   images:
+  - file: curid:43911350
+    match: Pemberton Mill
+  - file: curid:43911350
+    detail:
+    - 0.5
+    - 0.5
+    - 1.5
   - file: curid:34101501
   - file: curid:34101501
     detail: *id001
@@ -448,4 +469,7 @@ scenes:
   images:
   - file: curid:67861829
   - file: curid:67861820
+  - file: curid:100429899
   - file: curid:67861809
+  - file: curid:30735149
+    match: Every winter
