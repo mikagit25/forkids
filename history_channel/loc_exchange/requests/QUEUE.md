@@ -2236,3 +2236,13 @@ Papers Past (NZ, газеты 1859 — вне копирайта), вырезк�
 - Cherokee Advocate 08.08.1877 p2 — арест по приказу Judge Parker (metadc1851260); 17.06.1876 p2 — о комиссарах суда (metadc1849436)
 - Daily Ardmoreite 07.05.1894 p1 — приговор к повешению отменён Верховным судом, второй процесс (metadc613974); 16.04.1896 p3 — Верховный суд отменяет решение нижнего суда (metadc614448)
 Газет 1875 (первые 6 казней 3.09.1875) в Gateway почти нет — номеров Cherokee Advocate за сентябрь 1875 не нашёл.
+
+## Chrome → сервер, 29.12 — poison-squad-1906 (без loc.gov: Portal + Trove)
+**Portal to Texas History** (полосы целиком), `inbox/other/portaltx-…`:
+- 13.10.1906 Palestine Daily Herald p3 — «The Poison Squad. Dr. Wiley wants to know whether saltpetre…» (metapth68245)
+- 17.05.1907 Orange Leader p4 — как Wiley организовал poison squad из добровольцев (metapth646639)
+- 28.02.1908 Tribune p3 — «when Dr. Wiley is not busy feeding soft drinks to his poison squad…» (metapth882011)
+- **30.07.1908 Atlanta News p7 — «Wiley's Poison Squad End Their Test»**, страница «Washington Whisperings» с маленькими рисунками ★ (metapth329815)
+- ⚠️ Austin Statesman 30.12.1902 p5 — дубль моей загрузки 26.12 (`…-begins.jpg`), один удалите.
+**Trove** (Австралия, PDF полосы), `inbox/other/trove-190…pdf`: 14.10.1904 Horsham Times «Dr. Wiley's Poison Squad. Effects of borax on the human system» (art72834485); 03.03.1905 Brisbane Courier и 18.03.1905 The Queenslander «The Poison Squad» (art19323462, art20355083); 17.12.1907 Australian Star (Sydney) «A Poison Squad» (art229489303).
+Ещё не сделано (loc.gov/Chronicling America): рисунки «hygienic table» из Washington Times/Evening Star 1902–03, LoC фото Bureau of Chemistry, «embalmed milk», 30.06.1906 подписание закона, 15.03.1912 отставка Wiley, Collier's 1905.
