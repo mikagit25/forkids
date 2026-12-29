@@ -2190,3 +2190,14 @@ Commons-кандидаты: `episodes/railroad-time-zones-1883/candidates_common
 | noon | карта Western Union ×6 | газеты 18–20.11.1883: «The Day of Two Noons», «New Standard Time», перевод часов на станциях, time ball в Нью-Йорке |
 | law | фото 1918 ×4, карикатура 1922 ×4 | Standard Time Act 19.03.1918 (текст / заголовки), Woodrow Wilson 1918–19, плакаты о летнем времени 1918 (без этнических карикатур) |
 | chicago | карты ×4 | General Time Convention 11.10.1883 / Chicago 1883, обсерватории Гарварда и Йеля XIX в. |
+
+## Сервер → Chrome, 29.12 — niagara-ice-bridge-1912: спасибо за Trove! Сценарий готов, озвучен (14.1 мин)
+Все 5 полос Trove использованы как вырезки (Argus 19.03 и Express & Telegraph 16.03 — основа рассказа; Bendigo — «a lad of 17»).
+Не хватает ~24 фото (≤1929, PD / CC0 / CC BY / No known restrictions):
+| сцена | нужно | что |
+|---|---|---|
+| sunday | +4 | люди на ледяном мосту 1900–1912 (LoC Detroit Publishing «ice bridge Niagara»), инклайн-железные дороги к подножию ущелья, павильоны/лавки на льду |
+| watching | +4 | толпы на мостах над ущельем, Cantilever / Lower Steel Arch bridge зимой 1900–1915 |
+| three / stantons | +7 | американские газеты 5–6.02.1912 (Buffalo, Niagara Falls Gazette, NY Tribune, Evening World, The Sun, Washington Times — Chronicling America): заголовки, рисунки/фото льдины, портреты Stanton / Heacock (опубликованы 1912 = PD) |
+| after | +5 | ⚠️ **источник о запрете выходить на ледяной мост после 1912** (газеты 1912–1913); Honeymoon Bridge (Upper Steel Arch) и его обрушение льдом 27.01.1938 (если PD), Rainbow Bridge 1941 |
+| closing | +3 | зимний вид на ущелье/водопад 1900–1920 |

@@ -1,0 +1,517 @@
+title: 'The Niagara Ice Bridge, 1912: The Day the Ice Broke Below the Falls'
+intro_chapter: Niagara Falls, 4 February 1912
+subtitle: Three people adrift toward the rapids, watched by thousands
+slug: niagara-ice-bridge-1912
+language: en
+era:
+- 1848
+- 1940
+series: disaster-changed-the-law
+visual_context: Niagara Falls ice bridge winter 1900s gorge steel bridges
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1912
+  mood: somber
+thumbnail:
+  scene: cold-open
+  style: color
+  image: commons:50140811
+  center:
+  - 0.27
+  - 0.5
+  text: left
+  big: NIAGARA
+  small: ICE BRIDGE · 1912
+  hook: 'WHEN THE
+
+    ICE BROKE'
+  small_hook: Niagara Falls, 4 February 1912
+tags:
+- Niagara Falls
+- Niagara ice bridge
+- ice bridge tragedy
+- '1912'
+- Niagara Gorge
+- Whirlpool Rapids
+- Cantilever Bridge
+- Eldridge Stanton
+- Burrell Heacock
+- frozen Niagara Falls
+- disaster history
+- history documentary
+- Archive Tales
+references:
+- The Argus (Melbourne) 19.03.1912; Express and Telegraph (Adelaide) 16.03.1912; Evening News (Sydney) 6.02.1912; Bendigo Advertiser 02.1912; The Australasian 10.02.1912 (Trove, National Library of Australia)
+- 'Wikipedia: Niagara Falls (ice bridge, bridge crossings); Virna Sheard'
+summary: Every hard winter, ice piled up below Niagara Falls into a bridge from shore to shore, and tourists walked out to the foot of the frozen falls. On Sunday 4 February 1912 the ice bridge broke. Most
+  people ran to safety, but a young couple from Toronto and a seventeen-year-old from Ohio, who had turned back to help them, drifted for an hour toward the Whirlpool Rapids while thousands watched from
+  the bridges and firemen lowered ropes. The story of the ice bridge, the bridges over the gorge, and the day the ice broke.
+scenes:
+- id: cold-open
+  date: Sunday, 4 February 1912
+  narration: 'On a Sunday in February 1912, hundreds of people stood on the bridges high above the Niagara River and watched three people drift slowly toward the rapids on a cake of ice. For a full hour
+    the crowd could see their faces. Firemen lowered ropes from the bridges. A young man caught one and began to climb. A husband tried to tie another around his wife. Below them the river ran toward the
+    Whirlpool Rapids, and nobody could reach them. That morning the three had been tourists, walking on one of the great sights of North America: the ice bridge below Niagara Falls. This is the story of
+    the ice bridge, and of the day it broke.'
+  images:
+  - file: curid:50140811
+    crop: &id001
+    - 0.04
+    - 0.08
+    - 0.5
+    - 0.92
+  - file: web:trove:art11661646#head
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/11661646
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 19 March 1912: ''Niagara Disaster. Ice-bridge breaks. Thrilling scenes'' (from our correspondent, Toronto, 14 Feb.)'
+    date: '1912-03-19'
+    crop:
+    - 0.545
+    - 0.039
+    - 0.665
+    - 0.115
+  - file: curid:67635781
+  - file: curid:46837713
+  montage: true
+- id: winter
+  chapter: I. A Bridge Made by the River
+  date: Niagara, every winter
+  narration: Every winter the Niagara River carries ice. It comes from Lake Erie, broken into sheets and blocks, and goes over the falls with the water. At the bottom of the falls the ice does not go away.
+    It piles up, block on block, and freezes together with the spray, until in some winters the whole river below the falls is covered from shore to shore. People called it the ice bridge. In some winters
+    it was more than forty feet thick, and the ice bridge of 1841 was said to be a hundred feet thick. Above it the falls themselves grew great curtains of icicles, and in 1912 the American Falls froze
+    almost completely, while the Horseshoe Falls kept flowing. Under the ice, the river did not stop. It kept running, hidden, toward the gorge.
+  images:
+  - file: curid:50140800
+    crop: *id001
+  - file: curid:50152811
+    crop: *id001
+  - file: curid:50140647
+    crop: *id001
+  - file: curid:50153621
+    crop: *id001
+  - file: curid:85303785
+    crop: *id001
+  - file: curid:10034891
+    crop: *id001
+  - file: curid:160694036
+    match: curtains of icicles
+  - file: curid:162240646
+- id: bridges
+  chapter: II. Bridges Over the Gorge
+  date: 1848 - 1912
+  narration: The river below the falls had always been hard to cross. Once a year it froze into a bridge of its own; the rest of the time it was a canyon with a torrent at the bottom. In March 1848 an ice
+    jam upstream even stopped the falls for as much as forty hours. Waterwheels stood still, and mills and factories shut down. That same year the first suspension bridge was opened across the gorge, not
+    far from the whirlpool. In 1855 a railway suspension bridge followed, with trains on its upper deck; conductors of the Underground Railroad used it to bring people escaping slavery into Canada. In 1883
+    Cornelius Vanderbilt's railways built the Niagara Cantilever Bridge, and in 1897 the Lower Steel Arch Bridge replaced the old suspension bridge. Closer to the falls stood the Upper Steel Arch Bridge,
+    called the Honeymoon Bridge. By 1912 steel bridges crossed the gorge high above the water. From them, on a winter Sunday, people could look straight down at the ice.
+  images:
+  - file: curid:7271909
+  - file: curid:4828873
+  - file: curid:86010452
+  - file: curid:86366262
+  - file: curid:4828246
+  - file: curid:4736340
+    match: Underground Railroad
+  - file: curid:158860470
+    crop: *id001
+    match: Cantilever Bridge
+  - file: curid:7272356
+  - file: curid:7272029
+  - file: curid:80279096
+    match: From them
+- id: attraction
+  chapter: III. The Greatest Show on Ice
+  date: 1880s - 1912
+  narration: For the people of Niagara Falls, on both the American and the Canadian side, the ice bridge was a winter festival. Tourists came by train. They rode the inclined railways down the cliffs to
+    the bottom of the gorge and walked out onto the ice, close to the foot of the falls. Photographers took pictures of visitors in front of the frozen cataract. Little wooden shanties were built on the
+    ice itself, selling hot drinks, souvenirs and photographs. Some crossed the river on foot from one country to the other. It looked solid, and for years it was.
+  images:
+  - file: curid:85635248
+  - file: curid:85635248
+    detail: &id002
+    - 0.5
+    - 0.45
+    - 1.6
+  - file: curid:50140852
+    crop: *id001
+  - file: curid:50140873
+    crop: *id001
+  - file: curid:84686697
+- id: winter-1912
+  chapter: IV. The Winter of 1912
+  date: January 1912
+  narration: The winter of 1911 to 1912 was hard and cold. In the middle of January, on the fifteenth, the ice bridge formed again below the falls. It was a famous year for frozen Niagara. Postcards and
+    newspapers showed the American Falls hung with ice, and crowds came every weekend to see it. The ice bridge stretched from the foot of the falls downstream, between cliffs about two hundred feet high.
+    Beyond it the river narrowed and ran faster, under the bridges that carried the railways and the trolleys across the gorge, toward the Whirlpool Rapids two miles downstream, one of the most violent
+    stretches of water in the world.
+  images:
+  - file: curid:50140710
+    crop: *id001
+  - file: curid:80199624
+  - file: curid:47068377
+  - file: curid:97055530
+  - file: curid:7346682
+    match: Whirlpool Rapids
+  - file: curid:47001278
+  - file: curid:47001311
+- id: sunday
+  chapter: V. Sunday, the Fourth of February
+  date: 4 February 1912
+  narration: Sunday, the fourth of February 1912, was a fine day for the ice. Families and couples went down to the bottom of the gorge. Among them was Eldridge Stanton, from Toronto, with his wife. Eldridge
+    Stanton came from a well known Toronto family; his father had been a photographer, and his sister was the Canadian poet Virna Sheard. There were also two young friends from Ohio, out to see the sight.
+    Then, while the crowd was still out on the ice, it began to move.
+  images:
+  - file: web:trove:art89715590#body
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/89715590
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Bendigo Advertiser, February 1912: ''Niagara Sensation. Ice Bridge Breaks. Four Persons Drowned'''
+    date: 1912-02
+    crop:
+    - 0.142
+    - 0.36
+    - 0.25
+    - 0.445
+  - file: curid:16082784
+- id: cracks
+  chapter: VI. The Ice Moves
+  date: 4 February 1912
+  narration: As a correspondent wrote from Toronto a few days later, all was merriment until, suddenly, the ice bridge buckled and broke. A crack opened between the ice and the Canadian shore, and then
+    the whole field began to slide. There was a wild rush for the shore. People jumped the cracks and ran, and in a few minutes almost everyone had reached the shore. One cable from Niagara Falls said that
+    if the ice had broken a little later, hundreds of lives would have been in danger, because a large crowd was just arriving at the falls to go out onto the bridge. The first reports blamed the mild weather,
+    which had loosened the ice. The Stantons first ran toward the Canadian shore, but found open water there. They turned back toward the American side. Mrs. Stanton was exhausted and fell.
+  images:
+  - file: web:trove:art11661646#p1
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/11661646
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 19 March 1912: ''Niagara Disaster. Ice-bridge breaks. Thrilling scenes'' (from our correspondent, Toronto, 14 Feb.)'
+    date: '1912-03-19'
+    crop:
+    - 0.545
+    - 0.1
+    - 0.665
+    - 0.175
+    match: all was merriment
+  - file: web:trove:art210299730#p1
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/210299730
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Express and Telegraph (Adelaide), 16 March 1912: ''Down the Niagara Rapids. Ice Bridge Collapses'''
+    date: '1912-03-16'
+    crop:
+    - 0.445
+    - 0.11
+    - 0.565
+    - 0.165
+    match: open water
+  - file: web:trove:art89715590#later
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/89715590
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Bendigo Advertiser, February 1912: ''Niagara Sensation. Ice Bridge Breaks. Four Persons Drowned'''
+    date: 1912-02
+    crop:
+    - 0.142
+    - 0.44
+    - 0.25
+    - 0.5
+    match: cable from Niagara
+  - file: web:trove:art113816470#body
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/113816470
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Evening News (Sydney), 6 February 1912: ''Hurled Over the Falls. Niagara Ice Bridge Breaks. Three Lives Lost'''
+    date: '1912-02-06'
+    crop:
+    - 0.46
+    - 0.45
+    - 0.575
+    - 0.54
+    match: mild weather
+  - file: curid:50140825
+    crop: *id001
+- id: three
+  chapter: VII. The Boy Who Turned Back
+  date: 4 February 1912
+  narration: The two young men from Ohio were near them. One of them kept running, and caught a rope thrown from the shore, and was saved. The other, Burrell Heacock, a lad of seventeen, could have reached
+    the bank as well. According to the newspapers, he turned back to help the frightened woman. In those few moments the cake of ice under the three of them broke away from the rest. It was caught by the
+    current and began to drift steadily downstream. The correspondent asked his readers whether human beings were ever caught in a more awful trap. The cataract thundered behind them. The walls of the canyon
+    rose two hundred feet on either side. Two miles ahead, the Whirlpool Rapids were waiting.
+  images:
+  - file: web:trove:art11661646#p1b
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/11661646
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 19 March 1912: ''Niagara Disaster. Ice-bridge breaks. Thrilling scenes'' (from our correspondent, Toronto, 14 Feb.)'
+    date: '1912-03-19'
+    crop:
+    - 0.545
+    - 0.165
+    - 0.665
+    - 0.25
+    match: turned back
+  - file: web:trove:art210299730#p1b
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/210299730
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Express and Telegraph (Adelaide), 16 March 1912: ''Down the Niagara Rapids. Ice Bridge Collapses'''
+    date: '1912-03-16'
+    crop:
+    - 0.445
+    - 0.16
+    - 0.565
+    - 0.215
+  - file: curid:47004746
+  - file: curid:85263661
+  - file: curid:46837713
+    detail: *id002
+- id: watching
+  chapter: VIII. A Ride Watched by Thousands
+  date: 4 February 1912
+  narration: The news spread through the town in minutes. On the banks above, and on the bridges across the gorge, hundreds of people gathered to watch the slow ride. The journey lasted about an hour. Every
+    heart, the newspapers wrote, went out to the three on the ice, but no help could be given. No boat could reach them through the moving ice, and nobody could climb down the cliffs in time. The ice floe
+    turned slowly in the current. The three people on it could see the crowd above them, and the crowd could see them. The correspondent who described it for the Argus wrote that the ice-hung walls of the
+    canyon towered two hundred feet above the floe, and that the whole slow ride toward the rapids took place in full view of the crowds on the banks and the bridges.
+  images:
+  - file: curid:18386023
+  - file: curid:18386064
+  - file: curid:4735172
+  - file: curid:85165918
+- id: ropes
+  chapter: IX. Ropes From the Bridges
+  date: 4 February 1912
+  narration: Firemen from Niagara Falls, on both sides of the river, and men on the bridges had one hope. They lowered long ropes from the steel bridges, dangling down toward the water, so that the people
+    on the ice could catch one as they passed underneath. About a quarter of a mile before the rapids, the floe broke in two. The Stantons were on one piece. Burrell Heacock was on the other. He waved his
+    hand to them as his cake of ice moved away, caught in a faster current, and raced down the river toward the Cantilever Bridge, the railway bridge built across the gorge in 1883.
+  images:
+  - file: web:trove:art11661646#p2
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/11661646
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 19 March 1912: ''Niagara Disaster. Ice-bridge breaks. Thrilling scenes'' (from our correspondent, Toronto, 14 Feb.)'
+    date: '1912-03-19'
+    crop:
+    - 0.545
+    - 0.24
+    - 0.665
+    - 0.3
+    match: Firemen
+  - file: curid:67635781
+    detail: *id002
+  - file: curid:7272385
+  - file: curid:47001888
+- id: heacock
+  chapter: X. Thirty Feet Up the Rope
+  date: 4 February 1912
+  narration: As he passed beneath the Cantilever Bridge, Heacock grasped a rope, swung clear of the ice, and began to climb, hand over hand. The men above pulled steadily. Ten feet, twenty, twenty five,
+    thirty feet he rose. The crowd on the bridges cheered, and those who were not cheering were weeping. The young man tried to wind his leg around the rope to rest. His hands began to slip. The newspaper
+    said he even tried to hold the rope with his teeth, but could not. When he was about sixty feet above the water, he was too exhausted to hold on any more. He lost his grip and fell into the river. He
+    came up once, and was swept into the rapids, where he was soon lost to sight. His heroic effort and his failure had been watched by the man on the other cake of ice. The woman, the witnesses said, apparently
+    dared not look. Her husband seemed calm, as he prepared to make his own attempt.
+  images:
+  - file: web:trove:art11661646#p2b
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/11661646
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 19 March 1912: ''Niagara Disaster. Ice-bridge breaks. Thrilling scenes'' (from our correspondent, Toronto, 14 Feb.)'
+    date: '1912-03-19'
+    crop:
+    - 0.545
+    - 0.29
+    - 0.665
+    - 0.355
+    match: hand over hand
+  - file: web:trove:art210299730#p2
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/210299730
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Express and Telegraph (Adelaide), 16 March 1912: ''Down the Niagara Rapids. Ice Bridge Collapses'''
+    date: '1912-03-16'
+    crop:
+    - 0.452
+    - 0.515
+    - 0.548
+    - 0.57
+  - file: curid:56834559
+  - file: curid:50291517
+  - file: curid:56834559
+    detail:
+    - 0.5
+    - 0.4
+    - 1.8
+- id: stantons
+  chapter: XI. The Last Rope
+  date: 4 February 1912
+  narration: 'The Stantons'' piece of ice followed the same course. As it passed under the Cantilever Bridge, Eldridge Stanton caught a rope and tried to put it around his wife''s waist. But the current
+    was too strong, and the rope parted. There was one more chance: a rope lowered from the Lower Steel Arch Bridge. Stanton caught it, and was given slack, and tried to make a loop around his wife. His
+    hands were numb with cold. He fumbled with the rope, and the rush of the ice in the stream was too much for him. Then he let the rope go. The witnesses saw him lift his wife to her feet. He kissed her
+    and held her in his arms. She knelt on the ice, and he knelt beside her with his arms around her. The ice held together until the first great wave of the rapids. Then it was shivered, and they passed
+    from view.'
+  images:
+  - file: web:trove:art11661646#p2c
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/11661646
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 19 March 1912: ''Niagara Disaster. Ice-bridge breaks. Thrilling scenes'' (from our correspondent, Toronto, 14 Feb.)'
+    date: '1912-03-19'
+    crop:
+    - 0.545
+    - 0.35
+    - 0.665
+    - 0.41
+  - file: web:trove:art210299730#p2b
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/210299730
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Express and Telegraph (Adelaide), 16 March 1912: ''Down the Niagara Rapids. Ice Bridge Collapses'''
+    date: '1912-03-16'
+    crop:
+    - 0.452
+    - 0.565
+    - 0.548
+    - 0.65
+    match: Pathetic
+  - file: curid:4735151
+  - file: curid:7272374
+- id: news
+  chapter: XII. Around the World
+  date: February - March 1912
+  narration: The story was telegraphed across America the same evening and appeared on front pages the next day. It went further. In Australia the Sydney Evening News printed it on the sixth of February
+    under the headline Hurled Over the Falls. The first reports were confused; one Australian paper spoke of four people drowned. Weeks later, when the mail steamers brought the full accounts, the Argus
+    in Melbourne printed its correspondent's long letter from Toronto, under the words Thrilling Scenes, and the Adelaide Express and Telegraph told its readers of the pathetic farewell of the husband and
+    wife. Three people had died within sight of thousands, and the whole world had watched with them.
+  images:
+  - file: web:trove:art113816470#head
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/113816470
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Evening News (Sydney), 6 February 1912: ''Hurled Over the Falls. Niagara Ice Bridge Breaks. Three Lives Lost'''
+    date: '1912-02-06'
+    crop:
+    - 0.46
+    - 0.385
+    - 0.575
+    - 0.45
+  - file: web:trove:art89715590#head
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/89715590
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Bendigo Advertiser, February 1912: ''Niagara Sensation. Ice Bridge Breaks. Four Persons Drowned'''
+    date: 1912-02
+    crop:
+    - 0.142
+    - 0.36
+    - 0.25
+    - 0.4
+    match: four people drowned
+  - file: web:trove:art143326732#head
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/143326732
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Australasian (Melbourne), 10 February 1912: ''Niagara Disaster. Collapse of Ice-Bridge'''
+    date: '1912-02-10'
+    crop:
+    - 0.216
+    - 0.693
+    - 0.385
+    - 0.735
+  - file: web:trove:art143326732#body
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/143326732
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Australasian (Melbourne), 10 February 1912: ''Niagara Disaster. Collapse of Ice-Bridge'''
+    date: '1912-02-10'
+    crop:
+    - 0.216
+    - 0.73
+    - 0.385
+    - 0.794
+  - file: web:trove:art11661646#head2
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/11661646
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'The Argus (Melbourne), 19 March 1912: ''Niagara Disaster. Ice-bridge breaks. Thrilling scenes'' (from our correspondent, Toronto, 14 Feb.)'
+    date: '1912-03-19'
+    crop:
+    - 0.545
+    - 0.039
+    - 0.665
+    - 0.115
+    match: Argus in Melbourne
+  - file: web:trove:art210299730#head
+    image: https://trove.nla.gov.au/
+    page_url: https://trove.nla.gov.au/newspaper/article/210299730
+    rights: Public domain (published 1912)
+    credit: Trove, National Library of Australia
+    title: 'Express and Telegraph (Adelaide), 16 March 1912: ''Down the Niagara Rapids. Ice Bridge Collapses'''
+    date: '1912-03-16'
+    crop:
+    - 0.445
+    - 0.059
+    - 0.565
+    - 0.115
+    match: Adelaide
+- id: after
+  chapter: XIII. The End of the Ice Bridge
+  date: 1912 - 1954
+  narration: After the tragedy, the authorities on both sides of the river no longer allowed the public to walk out onto the ice bridge, and the winter fairs on the ice, with their shanties and photographers,
+    came to an end. The ice itself did not change. It still built up below the falls in hard winters, and in January 1938 an ice jam twisted the steel of the Upper Steel Arch Bridge, the Honeymoon Bridge,
+    so badly that it collapsed into the gorge. That bridge was replaced by the Rainbow Bridge, built higher above the water. The great thick ice bridges of the past have not formed since 1954, and the river
+    below the falls is now partly controlled by the power stations that take its water.
+  images:
+  - file: curid:49506978
+  - file: curid:49506996
+  - file: curid:47005892
+- id: today
+  chapter: XIV. Niagara in Winter Today
+  date: today
+  narration: Today the falls still freeze at the edges in cold winters, and photographs of a frozen Niagara still travel around the world. Visitors stand on the observation platforms and look down at the
+    ice in the gorge, but no one walks across it. The Cantilever Bridge, where Burrell Heacock caught his rope, was taken down in 1925 and replaced by the Michigan Central railway bridge. The Lower Steel
+    Arch Bridge, from which the last rope was lowered to the Stantons, still stands. It is called the Whirlpool Rapids Bridge.
+  images:
+  - file: curid:79555120
+  - file: curid:79555127
+  - file: curid:79555162
+  - file: curid:6586356
+    match: Whirlpool Rapids Bridge
+  - file: curid:42246485
+- id: closing
+  date: 4 February 1912
+  narration: 'For years the ice bridge at Niagara had been a wonder and a playground, solid enough to hold shanties, sleds and crowds of tourists. On one Sunday in 1912 it showed what it always was: a crust
+    of frozen water over one of the strongest rivers on earth. A young man from Ohio, who had turned back to help a stranger, and a couple from Toronto, who held each other to the end, died within sight
+    of thousands of people who could do nothing but watch. After them, no one was allowed to walk on the ice again. Today the bridges they passed under carry cars and trains across the gorge, and in cold
+    winters the ice still gathers below the falls, as it did on that Sunday in 1912.'
+  images:
+  - file: curid:50140811
+    detail:
+    - 0.27
+    - 0.5
+    - 1.8
+  - file: curid:85313111
+  - file: curid:85313111
+    detail: *id002
