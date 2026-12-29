@@ -3,15 +3,29 @@ strip_duration() removes '• 4 Minutes', '| 1 Hour', '— 3 Hours', '| 25 min C
 import re
 
 _NUM = r"(?:\d+(?:[.,]\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|forty-five|fifty|sixty|half an?|an?)"
-_UNIT = (r"(?:hours?|hrs?|h|minutes?|mins?|min|seconds?|secs?|"
+_UNIT = (r"(?:hours?|hrs?|h|minutes?|mins?|min|seconds?|secs?|s|"
          r"horas?|minutos?|minuti|ore|segundos?|heures?|minutes|stunden?|minuten|std|jam|menit|detik|"
-         r"ساعة|ساعات|دقيقة|دقائق)")
-_DUR = rf"{_NUM}\s*\+?\s*{_UNIT}(?![a-z])(?:\s*(?:and\s+|و\s*)?(?:{_NUM}\s*{_UNIT}(?![a-z]))?)?"
+         r"ora|час(?:а|ов)?|ч|минут[аы]?|мин|секунд[аы]?|сек|с|"
+         r"時間|分|秒|시간|분|초|小时|小時|分钟|分鐘|"
+         r"ساعة|ساعات|ساعتان|ساعتين|دقيقة|دقائق|ثانية|ثوان)")
+_DUR = rf"{_NUM}\s*\+?\s*{_UNIT}(?![a-zа-яё])(?:\s*(?:and\s+|و\s*)?(?:{_NUM}\s*{_UNIT}(?![a-zа-яё]))?)?"
 _SEP = r"[•|—–\-·:]"
+# Arabic 'one hour' / 'two hours' without digits
+_AR_WORDS = r"(?:ساعة واحدة|ساعتان|ساعتين|دقيقة واحدة)"
+# channel name (and its machine translations) as a separate last segment: '... | Sacred Drift', '... | Священный дрейф #shorts'
+_CHANNEL = (r"(?:Sacred Drift|Священный дрейф|Священный дрифт|Священный покой|神圣漂流|神圣漂移|神聖な漂流|神聖な流れ|성스러운 드리프트|신성한 드라이브|신성한 드리프트|"
+            r"Sacro Drift|Drift Sacro|Drift Sagrado|Sagrado Drift|Deriva Sagrada|Flujo sagrado|Som Sagrado|Heilige Drift|Heiliger Drift|"
+            r"Heilige Entspannung|Drift sacré|Dérive sacrée|Glissement Sacré|Harmonie sacrée|Drift Suci|"
+            r"الانجراف المقدس|انجراف مقدس|انحراف مقدس|انحلال مقدس|انحناء مقدس|تدفق مقدس)")
+
+
+def strip_channel(title: str) -> str:
+    """'Cosmic Meditation 🌌 | Sacred Drift' -> 'Cosmic Meditation 🌌'; keeps 'Sacred Drift Sleep #3: ...' (series name)."""
+    return re.sub(rf"\s*[|•—–\-]\s*{_CHANNEL}\s*(?=#|$|[•|]\s*\d{{4}}-\d\d-\d\d)", " ", title or "", flags=re.I).strip()
 
 
 def strip_duration(title: str) -> str:
-    t = title or ""
+    t = re.sub(rf"\s*{_SEP}\s*{_AR_WORDS}\s*(?={_SEP}|#|$)", " ", title or "")
     # separator + duration (+ optional 'long'/'of') before the end, another separator or a hashtag
     t = re.sub(rf"\s*{_SEP}\s*{_DUR}(?:\s+(?:long|of\s+\w+))?\s*(?={_SEP}|#|$)", " ", t, flags=re.I)
     # duration at the very start of a segment: '| 25 min Classical for Babies' -> '| Classical for Babies'

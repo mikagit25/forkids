@@ -145,8 +145,8 @@ STAGE_CHECK_CHANNELS = {"id", "sd"}  # channels where staged copyright check is 
 
 def upload_video(mp4_path: Path, metadata: dict, schedule: bool = True,
                  dry_run: bool = False, channel: str = "en") -> bool:
-    from title_clean import strip_duration   # owner 27.12.2026: no length in titles on any channel
-    title       = strip_duration(metadata.get("title", mp4_path.stem))
+    from title_clean import strip_duration, strip_channel   # owner 27.12.2026: no length in titles on any channel
+    title       = strip_duration(strip_channel(strip_duration(metadata.get("title", mp4_path.stem))))  # 29.12: no '| Sacred Drift' tail
     theme       = metadata.get("theme", "animals")
     video_type  = metadata.get("video_type", "dance")
     tags        = metadata.get("tags", [])
@@ -285,8 +285,8 @@ def _push_localizations_inline(video_id: str, localizations: dict, channel: str)
         pushed = 0
         retry_langs = {}
         def _fit(t: str) -> str:          # YouTube title limit is 100 chars (4.12.2026: es/fr/pt titles ran over)
-            from title_clean import strip_duration
-            t = strip_duration((t or "").strip())
+            from title_clean import strip_duration, strip_channel
+            t = strip_duration(strip_channel(strip_duration((t or "").strip())))
             while len(t) > 100 and " • " in t:
                 t = t[:t.rindex(" • ")].strip()
             return t if len(t) <= 100 else t[:100].rsplit(" ", 1)[0]
