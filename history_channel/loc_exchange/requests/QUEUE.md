@@ -2109,7 +2109,7 @@ Commons-кандидаты уже есть (`episodes/carrington-event-1859/cand
 - 1919: Crandall Metropolitan 24.06.1919
 - 1920: Savoy — фасад, фойе, летний сад (2), зал (2); Apollo — фасад; Avenue Grand — фасад
 - 1925: «Crandall layout» — рекламный лист «15 Crandall theatres … pennant winners» с **портретом Harry M. Crandall** (вырезать портрет)
-⚠️ Загружено 8 из 15 (Chrome отключился на второй партии) — если в inbox меньше 15 `loc-npc-19*`, остальные догружу.
+✅ Все 15 загружены (вторая партия догружена 29.12 ~08:50).
 Portal 1922: в еженедельниках (Shiner Gazette, Flatonia Argus, Alvin Sun, 23–24.02) — только тот же AP-текст про вердикт коронеров; фото нет. Дальше по Knickerbocker: NPC/Harris & Ewing — Geare, коронерское жюри, похороны, Ambassador 1923.
 
 **carrington-event-1859** — Trove (Австралия, газеты 1859 = PD), PDF целой полосы, `inbox/other/trove-1859-…pdf`:
