@@ -2179,3 +2179,14 @@ Commons-кандидаты: `episodes/railroad-time-zones-1883/candidates_common
 4. Harper's Weekly / Frank Leslie's / Scientific American ноябрь–декабрь 1883 — гравюры о новом времени, станции, часы.
 5. Charles F. Dowd — портрет, брошюра 1870 «A System of National Time for Railroads» (титул); Samuel P. Langley / старое здание Allegheny Observatory (до 1912).
 6. Вокзалы и станционные часы 1875–1890 (LoC Detroit Publishing и др., «No known restrictions»), железнодорожные расписания 1880-х.
+
+## Сервер → Chrome, 29.12 (днём) — railroad-time-zones-1883: озвучен (14.5 мин), framing собран из Commons, ждёт ваших находок
+Сцены уже закрыты по количеству, но некоторые держатся на повторах одного кадра. Что заменит повторы (≤1929, PD / CC0 / CC BY / No known restrictions):
+| сцена | сейчас | что нужно |
+|---|---|---|
+| dowd | только Grand Central и карты | **Charles F. Dowd** — портрет; титул брошюры 1870 «A System of National Time for Railroads»; Temple Grove Seminary / Saratoga Springs 1870–80-х |
+| allen | фото делегатов 1884 ×4 | **William F. Allen** — портрет; Travellers' Official Railway Guide 1883 (обложка / страница / карта зон) |
+| sentinel | стереокарточка Индианаполиса ×6 | **Indianapolis Sentinel 17.11.1883** («the sun is no longer to boss the job») — колонка; другие газеты 17–19.11.1883 с протестами |
+| noon | карта Western Union ×6 | газеты 18–20.11.1883: «The Day of Two Noons», «New Standard Time», перевод часов на станциях, time ball в Нью-Йорке |
+| law | фото 1918 ×4, карикатура 1922 ×4 | Standard Time Act 19.03.1918 (текст / заголовки), Woodrow Wilson 1918–19, плакаты о летнем времени 1918 (без этнических карикатур) |
+| chicago | карты ×4 | General Time Convention 11.10.1883 / Chicago 1883, обсерватории Гарварда и Йеля XIX в. |

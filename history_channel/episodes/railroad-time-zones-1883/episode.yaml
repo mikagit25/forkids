@@ -1,0 +1,383 @@
+title: 'Railroad Time, 1883: The Day of Two Noons'
+intro_chapter: 18 November 1883
+subtitle: How the railroads gave America its time zones
+slug: railroad-time-zones-1883
+language: en
+era:
+- 1850
+- 1920
+visual_context: 1880s American railroad station clock telegraph timetable
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1883
+  mood: curious
+thumbnail:
+  scene: cold-open
+  style: color
+  image: commons:31118675
+  center:
+  - 0.5
+  - 0.4
+  text: left
+  big: RAILROAD TIME
+  small: AMERICA · 1883
+  hook: 'THE DAY OF
+
+    TWO NOONS'
+  small_hook: Standard time, 18 November 1883
+tags:
+- railroad time
+- standard time
+- time zones
+- '1883'
+- day of two noons
+- Sandford Fleming
+- Charles Dowd
+- William F. Allen
+- General Time Convention
+- International Meridian Conference
+- Greenwich
+- Standard Time Act 1918
+- history of time
+- railroad history
+- history documentary
+- Archive Tales
+references:
+- W. F. Allen, 'History of the Adoption of Standard Time', Proceedings of the American Metrological Society (1884)
+- 'International Conference held at Washington for the purpose of fixing a Prime Meridian and a Universal Day, October 1884: Protocols of the Proceedings (Washington, 1884)'
+- C. F. Dowd, A System of National Time for Railroads (1870)
+- 'Wikipedia: Standard time; History of time in the United States; Charles F. Dowd; Sandford Fleming; International Meridian Conference; Standard Time Act'
+summary: Until 1883 every American town kept its own time by its own sun, and the railroads ran on some fifty times of their own. On Sunday 18 November 1883, without any law, the railroads of the United
+  States and Canada set their clocks to four standard zones, and in many towns the clocks struck noon twice. The story of the schoolteacher, the engineer and the timetable editor behind standard time, the
+  protests that the sun had lost its job, the 1884 meridian conference, and the law that came 35 years later.
+scenes:
+- id: cold-open
+  date: Sunday, 18 November 1883
+  narration: On a quiet Sunday in November 1883, all over the United States and Canada, men stood in railroad stations and jewelers' shops with their eyes on the clock and their hands on the telegraph.
+    At noon on the ninetieth meridian a signal went out along the wires, and hundreds of local times disappeared at once. In some towns the clocks struck twelve, were stopped or set back a few minutes,
+    and struck twelve again. Newspapers called it the day of two noons. There was no law behind it, no vote in Congress and no order from the president. The time of day on a whole continent was changed
+    by the railroads. This is the story of how railroad time became our time.
+  images:
+  - file: curid:31118675
+  - file: curid:23987812
+  - file: curid:14674787
+  - file: curid:1358625
+  - file: curid:17057506
+  montage: true
+- id: sun-time
+  chapter: I. Every Town Its Own Noon
+  date: Before 1883
+  narration: For most of history, time was simple. It was noon when the sun stood highest in the sky. Each town kept its own time from its own sun, and set a well known clock by it, on a church steeple,
+    on the town hall, or in the window of the local jeweler. Because the earth turns, noon arrives a little later for every mile you travel west. A town a few miles away had a slightly different time, but
+    nobody noticed. A journey by horse or by coach took hours or days, and a traveler simply set his watch again when he arrived. In the United States there were more than three hundred local times. Boston,
+    New York, Philadelphia and Washington all disagreed by a few minutes. As long as people travelled slowly, it did not matter.
+  images:
+  - file: curid:194392418
+  - file: curid:194392418
+    detail:
+    - 0.5
+    - 0.5
+    - 2.0
+  - file: curid:14674787
+    detail:
+    - 0.5
+    - 0.5
+    - 1.7
+  - file: curid:14693187
+  - file: curid:62625521
+  - file: curid:99571582
+  - file: curid:45984947
+- id: railroads
+  chapter: II. Fifty Railroad Times
+  date: 1850-1883
+  narration: Then came the railroads, and with them the telegraph. A train could cross a hundred miles in a few hours, and a timetable had to say exactly when it would leave and arrive. But by whose clock?
+    Every railroad chose its own answer. Almost all lines out of New York ran on New York time. Lines west of Chicago mostly used Chicago time. Between Chicago and Pittsburgh many ran on the time of Columbus,
+    Ohio, even if they never went through Columbus. The Santa Fe railroad used the time of Jefferson City, Missouri, all the way to New Mexico. The Northern Pacific had seven different times between Saint
+    Paul and the end of its line in Washington Territory. In all, the railroads used about fifty different times. A station serving several companies could have several clocks on its wall, each showing
+    a different hour, and passengers had to work out which one was theirs.
+  images:
+  - file: curid:88196236
+  - file: curid:88196236
+    detail:
+    - 0.35
+    - 0.4
+    - 1.8
+  - file: curid:88196240
+  - file: curid:171086844
+  - file: curid:138210606
+  - file: curid:22883120
+  - file: curid:37787719
+  - file: curid:90056097
+  - file: curid:90056255
+  - file: curid:329015
+- id: tables
+  chapter: III. Tables of Confusion
+  date: 1857-1883
+  narration: 'Publishers printed comparative time tables to help. One, from 1857, listed the principal cities of the United States and how far their time was ahead of or behind Washington, minute by minute.
+    Others drew rows of little clock faces around the edge of a map, each showing the hour in a different city when it was noon in Washington. For a traveler, a long journey could mean changing his watch
+    again and again, and missing a connection because two companies disagreed about the time. Some help came from science. From 1869 the Allegheny Observatory in Pittsburgh, under the astronomer Samuel
+    Langley, sold accurate time signals by telegraph to the Pennsylvania Railroad and to cities. By 1870 its service reached over two thousand five hundred miles of line and three hundred telegraph offices.
+    But a correct clock did not solve the real problem: there were simply too many times.'
+  images:
+  - file: curid:23987812
+    detail:
+    - 0.5
+    - 0.3
+    - 2.0
+  - file: curid:23987812
+    detail:
+    - 0.5
+    - 0.65
+    - 2.2
+  - file: curid:54477349
+  - file: curid:18056806
+  - file: curid:18236966
+    match: Allegheny Observatory
+  - file: curid:11434828
+    match: Samuel Langley
+  - file: curid:151843079
+- id: dowd
+  chapter: IV. A Schoolteacher's Idea
+  date: Saratoga Springs, 1863-1872
+  narration: 'The first person to propose a cure was not a railroad man at all. Charles Dowd ran a seminary for young women in Saratoga Springs, New York, together with his wife. Around 1863 he first explained
+    his idea to the girls he was teaching: instead of hundreds of local times, divide the country into a few broad bands, each fifteen degrees wide, with exactly one hour between them. In 1869 he presented
+    the plan to a committee of railroad superintendents in New York, and in 1870 he published it as a pamphlet, A System of National Time for Railroads. At first his zones were centred on the meridian of
+    Washington. In 1872 he changed them to count from Greenwich, in England. The railroad managers listened politely. Then they did nothing. Dowd had no railroad behind him, and every company was used to
+    its own clock.'
+  images:
+  - file: curid:99109147
+  - file: curid:12006636
+  - file: curid:49821497
+  - file: curid:75088125
+  - file: curid:223821
+  - file: curid:223821
+    detail:
+    - 0.5
+    - 0.5
+    - 2.0
+  - file: curid:1770940
+  - file: curid:32854169
+  - file: curid:32854169
+    detail:
+    - 0.5
+    - 0.5
+    - 1.8
+  - file: curid:22622179
+  - file: curid:12006582
+- id: fleming
+  chapter: V. A Missed Train in Ireland
+  date: 1876-1879
+  narration: In Canada, an engineer named Sandford Fleming came to the same problem from another side. Born in Scotland, he had built railways across Canada, including much of the Intercolonial Railway.
+    In 1876, travelling in Ireland, he missed a train because a printed timetable said p.m. instead of a.m. The mistake set him thinking. That year he wrote a paper proposing one twenty four hour clock
+    for the whole world, and later twenty four time zones, each one hour wide, all linked to a single prime meridian. On the eighth of February 1879 he presented his plans in Toronto, and suggested Greenwich
+    as the meridian, because most of the world's shipping already used it. The British government sent copies of his papers to eighteen countries. In the United States, the weather scientist Cleveland Abbe
+    argued for zones too, so that weather reports from distant stations could be compared at the same moment.
+  images:
+  - file: curid:18450852
+  - file: curid:199445159
+  - file: curid:92207321
+    match: Intercolonial
+  - file: curid:148026290
+    match: built railways
+  - file: curid:66616098
+  - file: curid:66616098
+    detail:
+    - 0.45
+    - 0.45
+    - 2.0
+  - file: curid:11488098
+    match: Cleveland Abbe
+  - file: curid:6517702
+  - file: curid:18461441
+- id: allen
+  chapter: VI. The Man With the Railway Guide
+  date: New York, 1881-1883
+  narration: The idea finally moved because of one man inside the railroad world. William Frederick Allen was the secretary of the General Time Convention, the association of railroad companies that agreed
+    their timetables, and the editor of the Travellers' Official Guide to the Railways, the thick monthly book that listed every train in the country. In 1881 the railroad managers asked him to study the
+    question. Allen proposed to replace the fifty railroad times with five zones based on Greenwich. Unlike Dowd, he did not draw his borders along straight lines of longitude. He drew them through railroad
+    terminals, so that trains would change time where they already stopped, in cities like Detroit, Buffalo, Pittsburgh, Atlanta and Charleston. He also warned the railroads that if they did not act, state
+    legislatures and the government might impose a more cumbersome system of their own.
+  images:
+  - file: curid:85125230
+    match: William Frederick Allen
+  - file: curid:85125230
+    detail:
+    - 0.5
+    - 0.5
+    - 1.8
+  - file: curid:44281862
+  - file: curid:90056447
+  - file: curid:202825
+    detail:
+    - 0.5
+    - 0.5
+    - 1.6
+  - file: curid:223824
+  - file: curid:64877871
+  - file: curid:90056499
+  - file: curid:15266272
+- id: chicago
+  chapter: VII. Chicago, October 1883
+  date: 11 October 1883
+  narration: On the eleventh of October 1883, the General Time Convention met in Chicago and accepted Allen's plan. The railroads of the United States and Canada would set their clocks to the new standard
+    time on Sunday, the eighteenth of November. The zones would be called Intercolonial, Eastern, Central, Mountain and Pacific, each an hour apart, all measured from Greenwich. Allen's work was not finished.
+    He still had to persuade the cities, many of which had several railroad stations and their own local time. The great observatories, at Harvard, at Yale, at the Naval Observatory in Washington and at
+    Allegheny in Pittsburgh, agreed to send telegraph time signals on the new standard. Most large cities agreed to change their public clocks along with the railroads, because a town that kept its own
+    time while its trains ran on another would only create more confusion.
+  images:
+  - file: curid:17057506
+    match: Chicago
+  - file: curid:69780201
+  - file: curid:69780201
+    detail:
+    - 0.5
+    - 0.5
+    - 1.8
+  - file: curid:1358625
+    detail:
+    - 0.35
+    - 0.5
+    - 2.0
+    match: Intercolonial
+  - file: curid:1358625
+    detail:
+    - 0.65
+    - 0.5
+    - 2.0
+  - file: curid:61144935
+  - file: curid:61142226
+  - file: curid:12006546
+- id: sentinel
+  chapter: VIII. The Sun Is No Longer Boss
+  date: Indianapolis, 17 November 1883
+  narration: Not everyone was pleased. Many small towns and cities protested that the railroads were taking away their own time, given to them by the sun itself. On the seventeenth of November, the day
+    before the change, the Indianapolis Sentinel complained that the sun was no longer to boss the job. People, the paper wrote, must now eat, sleep and work by railroad time. They would have to marry by
+    railroad time. Ministers would be required to preach by railroad time. It was said with humour, but the complaint was real. For centuries, noon had belonged to the sky above each town. Now it would
+    be decided by a convention of railroad managers, and sent along a wire from an observatory hundreds of miles away. And no law required anyone to follow it.
+  images:
+  - file: curid:7305263
+  - file: curid:7305263
+    detail:
+    - 0.5
+    - 0.5
+    - 1.6
+  - file: curid:61144940
+  - file: curid:34057005
+  - file: curid:105163631
+  - file: curid:105163631
+    detail: &id002
+    - 0.5
+    - 0.45
+    - 1.6
+- id: noon
+  chapter: IX. The Day of Two Noons
+  date: Sunday, 18 November 1883
+  narration: On Sunday, the eighteenth of November 1883, station masters and telegraph operators waited at their instruments. At exactly noon on the ninetieth meridian, the time of the new Central zone,
+    the signal went out by telegraph from the Allegheny Observatory in Pittsburgh. Along thousands of miles of line, clocks were stopped, moved forward or set back, and started again on standard time. In
+    towns east of the middle of their new zone, the clocks first struck twelve by the old local time, and a few minutes later struck twelve again by the new. Not every railroad changed on that day. A few
+    had moved early, on the seventh of October, and some waited until the second of December. The Intercolonial Railway in eastern Canada decided to use Eastern time, so in practice only four zones were
+    adopted.
+  images:
+  - file: curid:31118675
+    match: Sunday
+  - file: curid:31118675
+    detail:
+    - 0.5
+    - 0.75
+    - 2.2
+  - file: curid:31118675
+    detail:
+    - 0.5
+    - 0.3
+    - 1.8
+  - file: curid:67987732
+  - file: curid:43349606
+  - file: curid:12006628
+  - file: curid:67635781
+- id: greenwich
+  chapter: X. A Prime Meridian for the World
+  date: Washington, October 1884
+  narration: The North American railroads had acted alone, but the world was moving in the same direction. In October 1884, less than a year later, forty one delegates from twenty six countries met in Washington
+    for the International Meridian Conference. They agreed that the meridian passing through the Royal Observatory at Greenwich, in England, would be the prime meridian for longitude and time, and that
+    there would be a universal day beginning at midnight at Greenwich. Sandford Fleming was among the delegates, and proposed that all nations adopt standard time. Other delegates objected that this was
+    outside the purpose of the conference, and it was never put to a vote. Zones remained a local matter for each country, and the universal day should not interfere with local or standard time where people
+    preferred them. Fleming kept campaigning for the rest of his life, through papers, letters and conferences.
+  images:
+  - file: curid:262140
+  - file: curid:85126534
+  - file: curid:262144
+  - file: curid:35828325
+    crop: &id001
+    - 0.22
+    - 0.2
+    - 0.8
+    - 0.78
+  - file: curid:35828327
+    crop: *id001
+  - file: curid:35828348
+    crop: *id001
+  - file: curid:32463991
+  - file: curid:62413538
+  - file: curid:35828352
+    crop: *id001
+- id: law
+  chapter: XI. Thirty Five Years Without a Law
+  date: 1883-1918
+  narration: For thirty five years, railroad time had no legal force in the United States. Most of the country followed it anyway, because the trains did. Some towns kept their local time for years after
+    1883, so that the station clock and the town clock disagreed. Only in March 1918, during the First World War, did Congress pass the Standard Time Act. It made the time zones law, gave the Interstate
+    Commerce Commission the power to fix their borders, and at the same time introduced daylight saving time. The daylight saving part was repealed in 1919, over the veto of President Woodrow Wilson. The
+    time zones stayed.
+  images:
+  - file: curid:67258482
+  - file: curid:67258559
+  - file: curid:67258559
+    detail:
+    - 0.6
+    - 0.45
+    - 2.0
+  - file: curid:192028430
+  - file: curid:192028430
+    detail: *id002
+- id: today
+  chapter: XII. Railroad Time Today
+  date: 1929 - today
+  narration: By 1929, every major country in the world had accepted time zones based on Greenwich. Sandford Fleming's idea of lettered zones lives on in the military time zones, where Greenwich is still
+    the letter Z, and in the twenty four hour clock. In the United States, the borders that William Allen drew through railroad terminals were moved in 1918 to quieter country, and they have kept moving
+    ever since, mostly westward, as towns ask to change zones for longer evenings or for the convenience of business. Every phone and computer now keeps time automatically, counted from Greenwich, and almost
+    no one has to set a watch when crossing the country. But when we say that a meeting starts at nine Eastern, or a show begins at eight Central, we are still speaking the language of the railroads of
+    1883.
+  images:
+  - file: curid:121672852
+  - file: curid:121672852
+    detail:
+    - 0.5
+    - 0.5
+    - 1.8
+  - file: curid:112397099
+  - file: curid:109924925
+  - file: curid:146425893
+  - file: curid:6878131
+- id: closing
+  date: '1883'
+  narration: Before the railroads, every town owned its own noon, given to it by the sun. On one Sunday in November 1883, without a law and without a vote, a few railroad managers and an editor with a timetable
+    book gave a whole continent a handful of clocks instead. People complained that the sun had lost its job, and in a way it had. The time we live by today is not the time of the sky above our heads, but
+    an agreement, sent along a wire, that lets millions of people meet the same train at the same minute. It began on the day of two noons.
+  images:
+  - file: curid:84283
+  - file: curid:10088775
+  - file: curid:10088775
+    detail:
+    - 0.3
+    - 0.6
+    - 1.8
+  - file: curid:10244500
+  - file: curid:10244500
+    detail:
+    - 0.5
+    - 0.35
+    - 1.8
