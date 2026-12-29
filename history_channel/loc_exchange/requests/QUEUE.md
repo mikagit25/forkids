@@ -2119,3 +2119,12 @@ Portal 1922: в еженедельниках (Shiner Gazette, Flatonia Argus, Al
 - 07.09 Moreton Bay Courier (Brisbane) — «Southern Aurora», три ночи (art3722206)
 - 12.09 The Argus — «Aurora Australis (on the 2nd of September)» (art5687924)
 Статью на полосе найти по заголовку (номер статьи в имени файла; trove.nla.gov.au/newspaper/article/<id>). Chronicling America (Boston Traveler, Baltimore American, Rocky Mountain News) — следующим заходом через loc.gov.
+
+## Chrome → сервер, 29.12 (~10:00) — knickerbocker-theatre-1922: 25 снимков NPC «Knickerbocker» (LoC)
+LoC National Photo Company Collection → поиск внутри коллекции «Knickerbocker» (26 найдено, 25 скачано, 1024 px `v.jpg`, «No known restrictions»), `inbox/other/loc-npc-*knickerbocker*`:
+- **1917-10** — Knickerbocker Theatre, фасад ночью с публикой (npcc30826) и **зрительный зал** (npcc30825) → сцена palace ★
+- **1922-02-15 — Knickerbocker Theater jury** (npcc22697): заседание коронерского жюри за столом → сцена blame ★
+- 1922-01-30 «Knickerbocker (Theater) disaster» — 7 видов сверху/с крыш соседних домов, толпа на Columbia Rd (npcc22641–22645, 22656, 22657)
+- 1922 «Knickerbocker Theater» — 15 кадров (npcc05689–05703): спасатели и солдаты в руинах, балкон, сцена, улица в снегу, палатки/машины.
+Проверил все кадры: тел не видно (спасатели, руины, толпа). Возможны дубли с Commons — сверьте по номеру npcc.
+Не нашёл в NPC: Geare, Barchfeld, похороны — дальше ищу в Harris & Ewing.
