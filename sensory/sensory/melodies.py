@@ -63,9 +63,15 @@ TUNES = {
         harmony=["I", "I", "I", "V", "I", "I", "V", "I"], harmony_beats=6),
 }
 
-DEG = {"I": (0, 4, 7), "IV": (5, 9, 12), "V": (7, 11, 14), "vi": (9, 12, 16)}
+DEG = {"D": (0, 7, 12), "I": (0, 4, 7), "ii": (2, 5, 9), "IV": (5, 9, 12), "V": (7, 11, 14), "vi": (9, 12, 16)}
+
+# + traditional lullabies compiled from Wikipedia score blocks with LilyPond (pd_trad/, owner 30.12.2026: more melodies)
+from .melodies_trad import TRAD as _TRAD  # noqa: E402
+TUNES.update(_TRAD)
 # one "verse" = the tune once; each tune is played several times, each time with a different voice
-VOICES = [("musicbox", None), ("felt", "flute"), ("musicbox", "felt"), ("flute", None)]
+VOICES = [("musicbox", None), ("felt", "flute"), ("harp", None), ("celesta", "felt"), ("kalimba", None),
+          ("musicbox", "felt"), ("flute", "harp")]
+ACCOMP = ["pad", "arp", "pad+arp"]   # accompaniment changes from verse to verse (30.12.2026)
 
 
 def tune_beats(tune: dict) -> float:
@@ -90,12 +96,12 @@ def render_medley(order: list[str], out_wav: Path, seed: int, bpm: float = 76, r
             tune = TUNES[name]
             start = t
             for r in range(repeats):
-                v = VOICES[(r + cycle) % len(VOICES)]
+                v = VOICES[(r + 2 * cycle + seed) % len(VOICES)]
                 cb = beat * CYCLE_TEMPO[cycle % len(CYCLE_TEMPO)]          # each round of the medley a little slower
-                plan.append((name, t, v, cycle))
+                plan.append((name, t, v, cycle, ACCOMP[(r + cycle + seed) % len(ACCOMP)]))
                 t += tune_beats(tune) * cb + tune["beats_per_bar"] * cb
             plan_title = (tune["title"], round(start, 2), round(t, 2))
-            plan.append(("__mark__", plan_title, None, None))
+            plan.append(("__mark__", plan_title, None, None, None))
         cycle += 1
         if not target_min or t >= target_min * 60:
             break
@@ -111,7 +117,7 @@ def render_medley(order: list[str], out_wav: Path, seed: int, bpm: float = 76, r
         W[i:i + len(sig)] += sig * send
 
     marks = []
-    for name, at, v, cyc in plan:
+    for name, at, v, cyc, acc in plan:
         if name == "__mark__":
             marks.append(at)
             continue
@@ -131,8 +137,14 @@ def render_medley(order: list[str], out_wav: Path, seed: int, bpm: float = 76, r
         for k, deg in enumerate(tune["harmony"]):
             if hstart + k * hb >= tt:
                 break
-            for iv in DEG[deg]:
-                add(M.pad(M.hz(key - 12 + iv), hb * 0.97), hstart + k * hb, 0.07, 0.0, 0.6)
+            if "pad" in acc:
+                for iv in DEG[deg]:
+                    add(M.pad(M.hz(key - 12 + iv), hb * 0.97), hstart + k * hb, 0.07 if acc == "pad" else 0.045, 0.0, 0.6)
+            if "arp" in acc:                                   # gentle broken chord on the harp, one note per beat
+                r0, r1, r2 = DEG[deg]
+                pat = [r0 - 12, r2 - 12, r1, r2 - 12, r0, r2 - 12]
+                for j in range(int(round(tune["harmony_beats"]))):
+                    add(M.harp(M.hz(key - 12 + 12 + pat[j % len(pat)] - 12), beat * 1.5), hstart + k * hb + j * beat, 0.085, -0.25, 0.7)
             add(M.bass(M.hz(key - 24 + DEG[deg][0]), hb * 0.8, 0.7), hstart + k * hb, 0.16, 0.0, 0.0)
     irl, irr = M.hall_ir(rng, 2.6, 3200, (60.0 / bpm * 0.75, 0.35, 4))
     L = L + 0.5 * fftconvolve(W, irl)[:n]

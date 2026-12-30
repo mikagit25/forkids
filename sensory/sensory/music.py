@@ -175,8 +175,33 @@ def shaker(vel=1.0):
     return (sosfilt(_SOS_HH, _rng.standard_normal(len(t))) * np.sin(np.pi * t / 0.08) * vel * 0.5).astype(np.float32)
 
 
+
+def harp(f, dur, vel=1.0):
+    """Plucked harp: bright attack, warm body, long ring (lullaby accompaniment / melody)."""
+    t = _t(2.6)
+    y = sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * k ** 0.8 / 1.3) for k, a in ((1, 1.0), (2, 0.45), (3, 0.2), (4, 0.08)))
+    env = np.minimum(1, t / 0.004)
+    return (y * env * vel * 0.55).astype(np.float32)
+
+
+def celesta(f, dur, vel=1.0):
+    """Celesta: soft bell, quick shimmer that fades into a pure tone (gentler than glock/bell)."""
+    t = _t(2.0)
+    y = np.sin(2 * np.pi * f * t) * np.exp(-t / 0.8) + 0.22 * np.sin(2 * np.pi * f * 4.0 * t) * np.exp(-t / 0.12) \
+        + 0.1 * np.sin(2 * np.pi * f * 2.0 * t) * np.exp(-t / 0.35)
+    return (y * np.minimum(1, t / 0.003) * vel * 0.55).astype(np.float32)
+
+
+def kalimba(f, dur, vel=1.0):
+    """Kalimba / thumb piano: woody pluck with a faint inharmonic overtone."""
+    t = _t(1.8)
+    y = np.sin(2 * np.pi * f * t) * np.exp(-t / 0.7) + 0.16 * np.sin(2 * np.pi * f * 5.95 * t) * np.exp(-t / 0.05) \
+        + 0.08 * np.sin(2 * np.pi * f * 3.0 * t) * np.exp(-t / 0.2)
+    return (y * np.minimum(1, t / 0.006) * vel * 0.6).astype(np.float32)
+
 LEADS = {"marimba": marimba, "bell": bell, "glock": glock, "steel": steel, "square": square,
-         "musicbox": musicbox, "piano": piano, "felt": felt, "flute": flute}
+         "musicbox": musicbox, "piano": piano, "felt": felt, "flute": flute,
+         "harp": harp, "celesta": celesta, "kalimba": kalimba}
 
 
 def hall_ir(rng, secs, lp, echo=None):
