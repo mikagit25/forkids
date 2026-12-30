@@ -42,6 +42,29 @@ def dance_pose(beat: int, phase: float, move: str = "bounce", amp: float = 1.0) 
         pose["dx"] = 38 * sway * amp
         pose["tilt"] = 14 * sway * amp
         pose["look"] = (side * 0.8, 0.0)
+    elif move == "shimmy":                                    # fast side shake at double tempo, little hop (30.12.2026)
+        pose["dy"] *= 0.25
+        pose["dx"] = 22 * math.sin(4 * math.pi * phase) * amp
+        pose["tilt"] = 6 * math.sin(4 * math.pi * phase) * amp
+        pose["look"] = (0.5 * math.sin(4 * math.pi * phase), 0.0)
+    elif move == "jump":                                      # big jump on beats 2 and 4, small bounce on 1 and 3
+        big = beat % 2 == 1
+        pose["dy"] = -abs(math.sin(math.pi * phase)) * (120 if big else 30) * amp
+        if big:
+            s = math.sin(math.pi * phase)
+            pose["sy"], pose["sx"] = 1 + 0.10 * s * amp, 1 - 0.06 * s * amp    # stretched in the air
+        pose["look"] = (0.0, -0.4 * math.sin(math.pi * phase))
+    elif move == "spin":                                      # turns around (flat flip) once every 4 beats
+        if beat % 4 == 3:
+            pose["sx"] *= math.cos(2 * math.pi * ease_in_out(phase))
+            pose["dy"] = -abs(math.sin(math.pi * phase)) * 70 * amp
+        else:
+            pose["tilt"] = 9 * sway * amp
+    elif move == "twirl":                                     # trick: jump + full turn in one beat
+        pose["dy"] = -abs(math.sin(math.pi * phase)) * 150 * amp
+        pose["tilt"] = 360 * ease_in_out(phase)
+        pose["center_pivot"] = True                           # compose() turns it around the body centre, not the feet
+        pose["happy"] = True
     elif move == "stretch":                                   # tall-short pump
         s = math.sin(math.pi * phase)
         pose["sy"], pose["sx"] = 1 - 0.16 * k * amp + 0.12 * s * amp, 1 + 0.11 * k * amp - 0.07 * s * amp

@@ -22,10 +22,12 @@ from dataclasses import dataclass
 from .characters import CHARACTERS
 from .easing import dance_pose, elastic_out
 
-SECTION_TEMPLATE = {"intro": ["solo"], "A": ["trio", "duet"], "A2": ["duet", "trio"], "B": ["wave", "conga"],
-                    "B2": ["conga", "wave"], "break": ["rest"], "outro": ["party"]}
+# 30.12.2026 (owner: more variety): + circle (a ring turning in depth), follow (leader + 2 copycats), peek (pop up in turn)
+SECTION_TEMPLATE = {"intro": ["solo"], "A": ["trio", "duet", "follow"], "A2": ["duet", "trio", "peek"], "B": ["wave", "conga", "circle"],
+                    "B2": ["conga", "wave", "circle", "follow"], "break": ["rest", "peek"], "outro": ["party"]}
 SECTION_ENERGY = {"intro": 0.55, "A": 1.0, "A2": 1.05, "B": 1.2, "B2": 1.2, "break": 0.45, "outro": 0.8}
-MOVES = ["bounce", "sway", "stretch"]
+MOVES = ["bounce", "sway", "stretch", "shimmy", "jump", "spin"]
+TRICK_EVERY = 16          # beats: once every 4 bars one dancer does a twirl
 
 
 @dataclass
@@ -65,6 +67,12 @@ def formation(template: str, cast: list[str], rnd: random.Random) -> list[Slot]:
         return [Slot(c, i * 530.0, 600, 165, "bounce", i * 0.5) for i, c in enumerate(cast[:4])]
     if template == "rest":
         return [Slot(cast[0], 960, 540, 280, "stretch", 0.0)]
+    if template == "circle":                                  # positions are set per frame in frame_items()
+        return [Slot(c, 960, 560, 170, rnd.choice(MOVES), (i % 2) * 0.5) for i, c in enumerate(cast[:6])]
+    if template == "follow":                                  # leader in front, three copycats behind (one bar later)
+        return [Slot(cast[0], 960, 600, 270, mv, 0.0)] + [Slot(c, 360 + i * 1200, 520, 190, mv, 0.0) for i, c in enumerate(cast[1:3])]
+    if template == "peek":                                    # four friends pop up from the bottom in turn
+        return [Slot(c, 300 + i * 440, 620, 210, "bounce", 0.0) for i, c in enumerate(cast[:4])]
     # party: two rows, everybody
     out = []
     for i, c in enumerate(cast[:6]):
@@ -76,7 +84,7 @@ def formation(template: str, cast: list[str], rnd: random.Random) -> list[Slot]:
 def build(bmap: dict, pool: list[str], seed: int) -> list[Scene]:
     rnd = random.Random(seed)
     scenes, last = [], set()
-    need = {"solo": 1, "duet": 2, "trio": 3, "wave": 5, "conga": 4, "rest": 1, "party": 6}
+    need = {"solo": 1, "duet": 2, "trio": 3, "wave": 5, "conga": 4, "rest": 1, "party": 6, "circle": 6, "follow": 3, "peek": 4}
     for k, sec in enumerate(bmap["sections"]):
         options = SECTION_TEMPLATE.get(sec["name"], ["trio"])
         prev = scenes[-1].template if scenes else None
@@ -130,11 +138,37 @@ def frame_items(scenes, bmap: dict, t: float, phase_fn, energy: float, w=1920, h
             pose["look"] = (0.9, 0.0)
         if sc.template == "rest":
             pose["happy"] = (b % 4) >= 2
+        y, r_mul = s.y, 1.0
+        if sc.template == "circle":                           # ring turning slowly: far = small and high, near = big and low
+            a = 2 * math.pi * ((t - sc.start) / (beat * 32) + i / len(sc.slots))
+            depth = (1 + math.sin(a)) / 2
+            x = 960 + 620 * math.cos(a); y = 470 + 170 * depth; r_mul = 0.7 + 0.5 * depth
+        if sc.template == "follow":                           # copycats repeat the leader's move one bar (4 beats) later
+            if i > 0:
+                b2, ph2 = phase_fn(t - 4 * beat, s.offset)
+                pose = dance_pose(b2, ph2, s.move, energy * 0.9) if t - sc.start > 4 * beat else dance_pose(b, ph, "bounce", 0.3)
+        if sc.template == "peek":                             # one pops up per bar, everybody on the 4th bar
+            pos = (t - sc.start) / (beat * 4)
+            bar, u = int(pos), pos - int(pos)
+
+            def is_up(bb):
+                return bb % 4 == 3 or bb % 4 == (i if (bb // 4) % 2 == 0 else 3 - i)
+            now, before = is_up(bar), is_up(bar - 1) if bar > 0 else False
+            e = 0.5 - 0.5 * math.cos(math.pi * min(1.0, u / 0.25))          # quarter bar to slide
+            vis = (e if now else 1 - e) if now != before else (1.0 if now else 0.0)
+            pose["dy"] = pose.get("dy", 0) * vis + 640 * (1 - vis)             # hidden: only the ears peek above the bottom edge
+            pose["happy"] = now
+        # trick: once every TRICK_EVERY beats one dancer twirls (never during rest / peek)
+        if sc.template not in ("rest", "peek") and b % TRICK_EVERY == TRICK_EVERY - 1 and \
+                i == (b // TRICK_EVERY + sc.slots[0].seed) % len(sc.slots):
+            pose = dance_pose(b, ph, "twirl", energy)
         stagger = min(1.0, max(0.0, enter * 1.0 - i * 0.04)) if sc.template in ("wave", "party") else enter
         scale = stagger * leave
         if scale < 0.02:
             continue
-        items.append((ch, x * k, s.y * k, s.r * k * scale, pose))
+        items.append((ch, x * k, y * k, s.r * k * scale * r_mul, pose))
+    if sc.template == "circle":
+        items.sort(key=lambda it: it[3])                      # small (far) first
     return items
 
 

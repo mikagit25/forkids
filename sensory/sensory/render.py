@@ -13,11 +13,16 @@ from .easing import beat_phase, dance_pose
 from .style import add_glow, flatten, over, surface, to_array
 
 
-def compose(items, w=1920, h=1080, t=0.0, rgba=False) -> np.ndarray:
-    """items = [(character, cx, cy, r, pose), ...] → RGB uint8 frame."""
+def compose(items, w=1920, h=1080, t=0.0, rgba=False, glow=True) -> np.ndarray:
+    """items = [(character, cx, cy, r, pose), ...] → RGB uint8 frame. glow=False: no per-character halo (the dance
+    stage draws its own spotlights — 30.12.2026, ~3x faster)."""
     canvas = np.zeros((h, w, 4), np.float32)
     for ch, cx, cy, r, pose in items:
         x, y = cx + pose.get("dx", 0), cy + pose.get("dy", 0)
+        if pose.get("center_pivot"):                          # rotation pivot is the feet → shift so the centre stays put
+            import math as _m
+            a = _m.radians(pose.get("tilt", 0))
+            x -= r * _m.sin(a); y -= r * (1 - _m.cos(a))
         half = int(r * 1.9)                                   # box: body + crown + squash + glow margin
         x0, y0 = int(x) - half, int(y) - int(r * 2.0)
         bw, bh = half * 2, int(r * 3.9)
@@ -26,7 +31,8 @@ def compose(items, w=1920, h=1080, t=0.0, rgba=False) -> np.ndarray:
                 pose.get("look", (0, 0)), pose.get("smile", 1.0), pose.get("happy", False),
                 pose.get("sleepy", False))
         layer = to_array(s)
-        layer = over(add_glow(layer, ch.glow_color, radius=r * 0.12, strength=0.6), layer)
+        if glow:
+            layer = over(add_glow(layer, ch.glow_color, radius=r * 0.12, strength=0.6), layer)
         # paste the box into the frame (clipped at the edges)
         cx0, cy0, cx1, cy1 = max(x0, 0), max(y0, 0), min(x0 + bw, w), min(y0 + bh, h)
         if cx1 > cx0 and cy1 > cy0:
@@ -130,11 +136,23 @@ def _render_range(args):
            str(path)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     ph = lambda t, off: beatmap_phase(bmap, t, off)        # noqa: E731
+    from .stage import Stage
+    from .style import over
+    stage = None if high_contrast else Stage(scenes, bmap, len(scenes) * 31 + int(bmap["duration"]), w, h)
     for f in range(f0, f1):
         t = f / fps
-        frame = compose(frame_items(scenes, bmap, t, ph, energy_at(bmap, t), w, h), w, h, t)
-        if high_contrast:
-            frame = _high_contrast(frame)
+        en = energy_at(bmap, t)
+        items = frame_items(scenes, bmap, t, ph, en, w, h)
+        if stage is None:
+            frame = compose(items, w, h, t)
+            frame = _high_contrast(frame) if high_contrast else frame
+        else:                                                  # stage v2 (30.12.2026): bokeh, spotlights, confetti, sparkles
+            canvas = over(stage.back(t, en), stage.glow(items))
+            canvas = over(canvas, compose(items, w, h, t, rgba=True, glow=False))
+            fr = stage.front(t, items)
+            if fr is not None:
+                canvas = over(canvas, fr)
+            frame = (np.clip(canvas[..., :3], 0, 1) * 255).astype(np.uint8)
         p.stdin.write(frame.tobytes())
     p.stdin.close()
     if p.wait():

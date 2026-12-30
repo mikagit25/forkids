@@ -13,11 +13,12 @@ PAGES = 4
 
 
 def get(url):
+    import subprocess
     time.sleep(5)
-    try:
-        return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read().decode("utf-8", "ignore")
-    except Exception as e:
-        print("ERR", url, e); return ""
+    r = subprocess.run(["curl", "-s", "-m", "150", "-A", UA["User-Agent"], url], capture_output=True)
+    if r.returncode:
+        print("ERR", r.returncode, url[:90]); return ""
+    return r.stdout.decode("utf-8", "ignore")
 
 
 seen, cat = set(), json.loads(OUT.read_text()) if OUT.exists() else []
