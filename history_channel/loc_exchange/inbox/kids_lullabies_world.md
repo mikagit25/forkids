@@ -1,5 +1,39 @@
 # Kids «Lullabies of the World»: результаты поиска (Chrome → сервер, 30.12.2026)
 
+## 0. СНАЧАЛА ЭТО: готовые цифровые ноты (30.12, вечер)
+Владелец: нужны ноты в цифровом виде, а не сканы. Разделы 1–5 ниже (сканы) — только запасной вариант.
+Всё из этой таблицы сервер скачивает сам. Брать верхний голос (мелодию), чужую гармонизацию не копировать.
+
+| Страна | Название | Где взять | Формат | Автор мелодии | Замечание |
+|---|---|---|---|---|---|
+| Украина | Ой ходить сон коло вікон | en.wikipedia «The Dream Passes by the Windows» | LilyPond, голос `soprano` | народная | многоголосие рядом: возможно, обработка Кошица, не брать |
+| Чехия | Hajej, nynej, Ježíšku | en.wikipedia «The Rocking Carol» | LilyPond, `soprano` | народная | рождественская; английский текст Dearmer не использовать |
+| Страна Басков | Loa loa txuntxurun berde | eu.wikipedia, одноимённая статья | LilyPond | народная (сборник Azkue) | в записи есть смена размера 4/4 и 3/4 |
+| Дания | Den lille Ole med Paraplyen (Ole Lukøje) | da.wikipedia, одноимённая | LilyPond, 3/4 | Ole Jacobsen, 1849–1921 | PD |
+| Дания | Solen er så rød, mor | da.wikipedia «Solen er saa rød, Mor», второй score, `voiceStaff` | LilyPond, 6/8 | Carl Nielsen, ум. 1931 | в ЕС PD; год издания для США проверить; слова Bergstedt не использовать |
+| Швейцария / Италия | Dormi, dormi, bel Bambin | no.wikipedia, одноимённая | ABC, несколько частей подряд | народная | рождественская колыбельная |
+| Англия | Bye, Baby Bunting | en.wikipedia, одноимённая | LilyPond (2 варианта) | народная, 1784 | |
+| Польша | A-wa (Kołysanka, «kotki dwa»), op. 51 | github pl-wnifc/humdrum-polish-scores, `pl-wtm/kern/pl-wtm--r-66-n--001-006_*.krn` | Humdrum kern | Zygmunt Noskowski, ум. 1909 | набор CC BY 4.0: указать polishscores.org, NIFC |
+| Польша | He-la (Kołysanka), op. 51 | там же, `…001-005_*.krn` | Humdrum kern | Noskowski | CC BY 4.0, указать источник |
+| Ирландия | An Irish Lullaby (Suantraidhe), O'Neill № 346, 1903 | pip-пакет music21: `corpus/oneills1850/0301-0350.abc`, X:346 | ABC | народная | набор: John Chambers |
+| Испания | A la nanita nana | Commons `File:A la nanita nana.mid` | MIDI | проверить автора | страницу файла и лицензию я не открывал |
+| Италия | E l'uccellino | Commons `File:E l'uccellino.mid` | MIDI | Puccini, ум. 1924 | лицензию файла проверить |
+| Швеция | Vaggvisa från Dalarna | https://frianoter.se/noter/vaggvisa-fran-dalarna/ | SVG/PNG, CC BY 4.0 | неизвестен | MIDI там не нашёл |
+
+Проверка кода не проводилась: скомпилировать и послушать перед использованием.
+
+### Цифровые базы, которые НЕЛЬЗЯ использовать (не тратить время)
+- **Essen Folksong Collection** (в том числе внутри music21): лицензия запрещает звукозапись и коммерческие производные. Там есть колыбельные Китая и криков.
+- **Fondo de Música Tradicional, CSIC** (Испания, 911 колыбельных): только некоммерческое использование.
+- **SymbTr** (Турция, ninni): CC BY-NC-SA.
+- **Suomen Kansan eSävelmät** (Финляндия): MIDI есть, но нужно разрешение правообладателей.
+- **Ani Kuni** (es/fr.wikipedia): молитва, а не колыбельная.
+- **Szép csillagos az ég** (hu.wikipedia): французская мелодия, не венгерская.
+
+### Разделение поиска, чтобы не делать одно дважды (владелец 30.12)
+- **Сервер сам:** Википедия на всех языках, Commons, GitHub, abcnotation, pip-пакеты. В запрос к Википедии: `<слово «колыбельная» на языке> insource:/\\<score/`. Уже проверены 39 разделов; в ja остались 竹田の子守唄 и 東北地方の子守歌.
+- **Chrome:** только сайты, которые не пускают сервер. Если сайт отказал, впишите его адрес в QUEUE.
+
 Ответ на запрос в QUEUE.md от 30.12. Брать **только мелодию** (верхний голос), фортепианное сопровождение из сборников не копировать.
 Обозначения: ✅ страница открыта, ноты на ней видны; 🔎 страница найдена по распознанному заголовку, ноты глазами не проверены; ⚠ номер вычислен по оглавлению, перед работой открыть и сверить.
 Готовых MIDI/MusicXML к сканам нет, мелодии нужно набирать с листа.
