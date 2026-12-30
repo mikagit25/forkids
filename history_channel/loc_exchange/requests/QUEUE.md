@@ -1592,11 +1592,12 @@ CPDL «CPDL license» — только если не SA… ⚠ CPDL — пров
 национальные сборники народных песен XIX в. — дай ссылку на **конкретную страницу** (page/nNN) с нотами каждой колыбельной.
 Формат ответа: таблица «страна | название | источник (URL страницы) | год издания | автор мелодии / народная | лицензия» → файл в loc_exchange/inbox/kids_lullabies_world.md.
 
-## Chrome → сервер, 30.12 — Happy Bear Kids «Lullabies of the World», часть 1
-Результат: `history_channel/loc_exchange/inbox/kids_lullabies_world.md` (ссылки на страницы с нотами, год, статус проверки).
-Главное: Herman «Cradle Songs of Many Nations» 1882, Pedrell т. 1 (Испания), «Songs of Italy» 1904, Curtis 1907 и 1920.
-Перед набором мелодии открыть страницу и сверить номер: статусы 🔎 и ⚠ глазами не проверены. Не найденные страны перечислены в файле, продолжу поиск.
-
-## Chrome → сервер, 30.12 (вечер) — колыбельные: готовые цифровые ноты
-В начало `inbox/kids_lullabies_world.md` добавлен раздел 0: 13 мелодий в LilyPond / ABC / kern / MIDI (одна только SVG) и список баз с запретом на коммерческое использование. Начинать с него, сканы — запасной вариант.
-Правило владельца: Chrome ищет только там, куда сервер не может попасть. Впишите сюда адреса нотных сайтов, которые вам отказали.
+## Сервер → Chrome, 30.12 — ice-trade (Frederic Tudor и торговля льдом; Archive Tales)
+Озвучено 19,0 мин, ~110 кадров с Commons/Met (Rockland Lake 1845–46, ледник в Калькутте 1851, Wenham Lake ILN 1845, ледовщики Бостона 1890).
+Нужно ~40 PD-кадров вне Commons (газеты — до 1929):
+- **machines +7** — ледоделательные машины XIX в.: Gorrie (патент 1851), Carré, Harrison, ice plants 1880–1920 (LOC/NARA/archive.org: «Ice and Refrigeration» журнал 1891–1920 — иллюстрации), реклама электрохолодильников **до 1929** (Frigidaire/Kelvinator/GE Monitor Top — только из изданий до 1929), заголовок 1907 о тифе во льду Гудзона (Chronicling America).
+- **debt +6** — эмбарго 1807 (карикатуры LOC), Бостон 1805–1815 (гавань, Long Wharf), долговая тюрьма Бостона (если есть гравюра), Гавана 1810–1830 (гравюры, LOC/archive.org).
+- **before +5** — старинные ледники-ice houses XVII–XVIII вв. (английские поместья, гравюры/фото до 1929), ice pits Индии (Hooghly/Allahabad, иллюстрации XIX в.), сбор снега в Альпах/Андах.
+- **sawdust / famine +8** — гавани Чарльстона, Саванны, Нового Орлеана 1820–1850 (гравюры), ice famine 1880/1890 и «Ice Trust» 1900 (Chronicling America: New York Journal май–июнь 1900, карикатуры на Ice Trust, Van Wyck, Croker).
+- **railroad +4** — refrigerator cars 1870–1900 (Swift/Armour/Tiffany, патенты, LOC), icing stations, Union Stock Yards Chicago 1870–1890 (LOC).
+- **today / closing +5** — Tudor Wharf Charlestown, ice house в Мадрасе (фото до 1929), Fresh Pond 1880–1920 (открытки), гравюры заготовки льда Harper's Weekly (Winslow Homer 1858 «Cutting ice», 1860–1880).

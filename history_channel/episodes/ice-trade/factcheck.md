@@ -44,6 +44,8 @@ Sources:
 | 35 | 1907 NY specialists: Hudson ice may contain typhoid; plant-ice ads used fears; 1914 26 M t plant vs 24 M t natural; refrigerators common by 1930s; ice houses abandoned/converted | IT |
 | 36 | Tudor died 6 Feb 1864 at house Beacon & Joy Streets, Boston (age 80) | WT |
 | 37 | Madras ice house 1842 facing Bay of Bengal; sold 1880, Castle Kernan; Vivekananda Feb 1897; Vivekanandar Illam, exhibition | VI |
+| 39 | «Slaves unloading ice in Cuba», woodcut in S. G. Goodrich, A Pictorial Geography of the World (1832), reproduced in Cummings, The American Ice Harvests p. 10 | Commons curid 18998761 |
+| 40 | Austin + William Rogers partners (1833); trophy «presented to Boston merchant William C. Rogers after he delivered the first shipment of American ice to India», Hamilton & Co., Kolkata, 1833, gilt silver, Peabody Essex Museum | IT; Commons curid 86412438 |
 | 38 | Fresh Pond city reservoir; Walden Pond State Reservation | FP; common knowledge |
 
 Removed as unsourced (from draft): Favorite purchase price, «no shipowner would carry it», ice cream demonstration in Martinique, Wenham shop-window/newspaper-through-ice and royal household, «poor suffered most».
