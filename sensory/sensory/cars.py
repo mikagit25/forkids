@@ -67,7 +67,7 @@ def build_plan(seed: int, beat_s: float, label: str = "CAR", kinds_list=None) ->
         P.whistles.append(b - 0.5)                       # beep as it stops
         P.cues.append(Cue(b + 0.5, f"car{k}"))
         P.labels.append((b, b + 2.5, f"{label} {k}", WAGON_COLORS[k - 1]))
-        b += 2.5
+        b += 3                                  # "Car number seven!" must finish before "One!"
         for i in range(k):
             P.pops[(k, i)] = b + 1
             P.cues.append(Cue(b + 1, f"n{i + 1}"))
@@ -75,10 +75,10 @@ def build_plan(seed: int, beat_s: float, label: str = "CAR", kinds_list=None) ->
         b += 1
         P.cues.append(Cue(b, f"total_{k}_{f}"))
         P.labels.append((b, b + 3, str(k), WAGON_COLORS[k - 1]))
-        b += 3
+        b += 3.5
         if k >= 2:
             P.cues.append(Cue(b, "together", 1.3))
-            b += 3.5                            # let "Let\'s count together!" finish before "One!"
+            b += 4                              # let "Let's count together!" finish before "One!"
             for i in range(k):
                 P.cues.append(Cue(b + RECOUNT_STEP * i, f"n{i + 1}"))
             P.segs.append(("recount", b, b + RECOUNT_STEP * k, {"k": k}))

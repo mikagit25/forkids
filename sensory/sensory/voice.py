@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 VOICE_ROOT = ROOT / "assets" / "audio" / "voiceover" / "en"
 HC = ROOT / "history_channel"
-VOICE, SPEED = "af_heart", 0.80      # 30.12.2026 owner: 0.92 was too fast for toddlers (~5 syllables/s)
+VOICE, SPEED = "af_heart", 0.72      # 30.12.2026 owner: 0.92 too fast for toddlers (~5 syllables/s); owner chose 0.72
 
 _SCRIPT = r"""
 import json, sys

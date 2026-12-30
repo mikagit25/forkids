@@ -66,7 +66,7 @@ def build_plan(seed: int, beat_s: float) -> Plan:
         b += TURN_BEATS
         P.cues.append(Cue(b, f"wagon{k}"))
         P.labels.append((b, b + 2, f"SEAT {k}", WAGON_COLORS[k - 1]))
-        b += 2
+        b += 2.5                                # "Seat number seven!" must finish before "One!"
         for i in range(k):
             P.pops[(k, i)] = b + 1
             P.cues.append(Cue(b + 1, f"n{i + 1}"))
@@ -74,10 +74,10 @@ def build_plan(seed: int, beat_s: float) -> Plan:
         b += 1
         P.cues.append(Cue(b, f"total_{k}_{f}"))
         P.labels.append((b, b + 3, str(k), WAGON_COLORS[k - 1]))
-        b += 3
+        b += 3.5
         if k >= 2:
             P.cues.append(Cue(b, "together", 1.3))
-            b += 3.5                            # let "Let\'s count together!" finish before "One!"
+            b += 4                              # let "Let's count together!" finish before "One!"
             for i in range(k):
                 P.cues.append(Cue(b + RECOUNT_STEP * i, f"n{i + 1}"))
             P.segs.append(("recount", b, b + RECOUNT_STEP * k, {"k": k}))
@@ -87,7 +87,7 @@ def build_plan(seed: int, beat_s: float) -> Plan:
     # spin: one revolution + one seat, so seat 1 is in front again at the end, at counting speed
     P.segs.append(("spin", b, b + SPIN_BEATS, {}))
     P.whistles.append(b + 0.5)
-    P.cues += [Cue(b + 2, "go"), Cue(b + 14, "whee"), Cue(b + 28, "choo"), Cue(b + SPIN_BEATS - 3.5, "wagons")]
+    P.cues += [Cue(b + 2, "go"), Cue(b + 14, "whee"), Cue(b + 28, "choo"), Cue(b + SPIN_BEATS - 4, "wagons")]
     b += SPIN_BEATS
     P.segs.append(("count", b, b + COUNT_BEATS * N + 4, {}))
     for k in range(1, N + 1):
