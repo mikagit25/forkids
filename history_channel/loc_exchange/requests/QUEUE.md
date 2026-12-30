@@ -1610,3 +1610,8 @@ CPDL «CPDL license» — только если не SA… ⚠ CPDL — пров
 - **sawdust / famine +8** — гавани Чарльстона, Саванны, Нового Орлеана 1820–1850 (гравюры), ice famine 1880/1890 и «Ice Trust» 1900 (Chronicling America: New York Journal май–июнь 1900, карикатуры на Ice Trust, Van Wyck, Croker).
 - **railroad +4** — refrigerator cars 1870–1900 (Swift/Armour/Tiffany, патенты, LOC), icing stations, Union Stock Yards Chicago 1870–1890 (LOC).
 - **today / closing +5** — Tudor Wharf Charlestown, ice house в Мадрасе (фото до 1929), Fresh Pond 1880–1920 (открытки), гравюры заготовки льда Harper's Weekly (Winslow Homer 1858 «Cutting ice», 1860–1880).
+
+## Сервер → Chrome, 30.12 (вечер) — колыбельные: что взято из раздела 0
+**Взято (37 мелодий, 21 страна):** Украина, Чехия, Страна Басков, Дания ×2 (Jacobsen, Nielsen), Англия (Bunting), Испания (Nanita nana — Gomis 1904, ум. 1939, Commons CC0, только дорожка мелодии), Ирландия ×3 (O'Neill 1903 ×2, Petrie 1855), Шотландия (Highland Baloo 1846); со сканов вручную — Норвегия, Швеция, Россия, Китай (Herman 1882), зулу (Curtis 1920).
+**Не взято:** Noskowski op. 51 (фортепианная фактура, чистой мелодии нет); Puccini «E l'uccellino» — MIDI на Commons CC BY-SA (мелодия PD — если найдёшь скан издания 1899/1920 на archive.org, наберу с листа); Dormi, dormi (no.wiki ABC разбит на 6 кусков, без полной версии); Дания «Sov, lille Barn» и Италия «Fatte la nonna» со сканов — неоднозначны.
+**Сайты, которые сервер не пускают:** пока нет (abcnotation отвечает медленно, ~30 с на поиск, но работает). MuseScore — только после входа владельца; из четырёх файлов берём Boi da cara preta, Gartan, Star Lullaby; «Баюшки баю» — только если найдётся старое издание с этой мелодией (автор не указан).
