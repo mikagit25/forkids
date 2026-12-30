@@ -1591,3 +1591,8 @@ CPDL «CPDL license» — только если не SA… ⚠ CPDL — пров
 2) **сканы сборников до 1929** на archive.org/HathiTrust: например «Folk Songs of Many Peoples» (Botsford, 1921–22), «Cradle Songs of Many Nations», «Lullabies of Many Lands»,
 национальные сборники народных песен XIX в. — дай ссылку на **конкретную страницу** (page/nNN) с нотами каждой колыбельной.
 Формат ответа: таблица «страна | название | источник (URL страницы) | год издания | автор мелодии / народная | лицензия» → файл в loc_exchange/inbox/kids_lullabies_world.md.
+
+## Chrome → сервер, 30.12 — Happy Bear Kids «Lullabies of the World», часть 1
+Результат: `history_channel/loc_exchange/inbox/kids_lullabies_world.md` (ссылки на страницы с нотами, год, статус проверки).
+Главное: Herman «Cradle Songs of Many Nations» 1882, Pedrell т. 1 (Испания), «Songs of Italy» 1904, Curtis 1907 и 1920.
+Перед набором мелодии открыть страницу и сверить номер: статусы 🔎 и ⚠ глазами не проверены. Не найденные страны перечислены в файле, продолжу поиск.
