@@ -23,6 +23,8 @@ from .render import compose
 from .style import over, to_array
 
 W, H, FPS = 1920, 1080, 30
+RECOUNT_STEP = 2      # beats per number when counting together (30.12.2026 owner: counting was too fast)
+
 TRACK_Y = 880                      # rail top on screen (constant for every zoom)
 ENG_L, WW, GAP = 780, 860, 48      # engine length, wagon length, coupling gap (train units = px at zoom 1)
 WAGON_H = 190                      # wagon body height
@@ -124,7 +126,7 @@ def build_plan(seed: int, beat_s: float) -> Plan:
         b += 4
         P.cues.append(Cue(b, f"wagon{k}"))
         P.labels.append((b, b + 2, f"WAGON {k}", WAGON_COLORS[k - 1]))
-        b += 2
+        b += 2.5                                # "Wagon number seven!" must finish before "One!"
         for i in range(k):                      # one fruit every 2 beats, counted aloud as it lands
             P.pops[(k, i)] = b + 1
             P.cues.append(Cue(b + 1, f"n{i + 1}"))
@@ -135,11 +137,11 @@ def build_plan(seed: int, beat_s: float) -> Plan:
         b += 3
         if k >= 2:                              # count again, faster, every fruit hops on its number
             P.cues.append(Cue(b, "together", 1.3))
-            b += 2
+            b += 3.5                            # let "Let\'s count together!" finish before "One!"
             for i in range(k):
-                P.cues.append(Cue(b + i, f"n{i + 1}"))
-            P.segs.append(("recount", b, b + k, {"k": k}))
-            b += k
+                P.cues.append(Cue(b + RECOUNT_STEP * i, f"n{i + 1}"))
+            P.segs.append(("recount", b, b + RECOUNT_STEP * k, {"k": k}))
+            b += RECOUNT_STEP * k
         b += 3                                  # a little dance
         P.segs.append(("wagon", start + 4, b, {"k": k}))
     return journey(P, b)
@@ -578,7 +580,7 @@ class Renderer:
                 pose = dance_pose(b_i, ph, "bounce" if (i + k) % 2 else "sway", 0.55)
                 pose["dx"] *= s
                 pose["dy"] *= s
-                if recount and int(beat - recount[1]) == i:      # the fruit being counted jumps high
+                if recount and int((beat - recount[1]) / RECOUNT_STEP) == i:      # the fruit being counted jumps high
                     pose["dy"] -= 60 * s
                     pose["happy"] = True
                 if beat < land:

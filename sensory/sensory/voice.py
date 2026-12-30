@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 VOICE_ROOT = ROOT / "assets" / "audio" / "voiceover" / "en"
 HC = ROOT / "history_channel"
-VOICE, SPEED = "af_heart", 0.92
+VOICE, SPEED = "af_heart", 0.80      # 30.12.2026 owner: 0.92 was too fast for toddlers (~5 syllables/s)
 
 _SCRIPT = r"""
 import json, sys
@@ -30,7 +30,7 @@ for text, out in jobs:
 
 
 def ensure(lines: dict[str, str], folder: str) -> dict[str, Path]:
-    d = VOICE_ROOT / folder
+    d = VOICE_ROOT / (folder if SPEED == 0.92 else f"{folder}_s{round(SPEED * 100)}")   # old 0.92 cache stays for old videos
     d.mkdir(parents=True, exist_ok=True)
     out = {k: d / f"{k}.wav" for k in lines}
     todo = [(lines[k], str(p)) for k, p in out.items() if not p.exists()]

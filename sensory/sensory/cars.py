@@ -21,6 +21,8 @@ from .train import (FRUITS, NUM_WORDS, SEAT_R, WAGON_COLORS, Cue, Plan, Scenery,
                     draw_clouds_trees, ease)
 
 W, H, FPS = 1920, 1080, 30
+RECOUNT_STEP = 2      # beats per number when counting together (30.12.2026 owner: counting was too fast)
+
 ROAD_Y = 900                      # where the wheels touch the road (screen, every zoom)
 CL = 1400                         # car length (world px at zoom 1)
 SP = 1800                         # spacing of cars in the convoy
@@ -76,11 +78,11 @@ def build_plan(seed: int, beat_s: float, label: str = "CAR", kinds_list=None) ->
         b += 3
         if k >= 2:
             P.cues.append(Cue(b, "together", 1.3))
-            b += 2
+            b += 3.5                            # let "Let\'s count together!" finish before "One!"
             for i in range(k):
-                P.cues.append(Cue(b + i, f"n{i + 1}"))
-            P.segs.append(("recount", b, b + k, {"k": k}))
-            b += k
+                P.cues.append(Cue(b + RECOUNT_STEP * i, f"n{i + 1}"))
+            P.segs.append(("recount", b, b + RECOUNT_STEP * k, {"k": k}))
+            b += RECOUNT_STEP * k
         b += 2
         if k < 10:
             P.segs.append(("leave", b, b + 4, {"k": k}))
@@ -483,7 +485,7 @@ class Renderer:
                 pose = dance_pose(b_i, ph, "bounce" if (i + k) % 2 else "sway", 0.55)
                 pose["dx"] *= s
                 pose["dy"] *= s
-                if recount and int(beat - recount[1]) == i:
+                if recount and int((beat - recount[1]) / RECOUNT_STEP) == i:
                     pose["dy"] -= 60 * s
                     pose["happy"] = True
                 if beat < land:

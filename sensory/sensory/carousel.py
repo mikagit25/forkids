@@ -19,6 +19,8 @@ from .style import add_glow, over, to_array
 from .train import FRUITS, NUM_WORDS, SEAT_R, WAGON_COLORS, Cue, Plan, bounce_in, ease
 
 W, H, FPS = 1920, 1080, 30
+RECOUNT_STEP = 2      # beats per number when counting together (30.12.2026 owner: counting was too fast)
+
 N = 10
 CX, PY = 960.0, 700.0              # carousel axis x, seat ring centre y (world = screen at zoom 1)
 RX, RY = 790.0, 150.0              # seat ring ellipse (perspective)
@@ -75,17 +77,17 @@ def build_plan(seed: int, beat_s: float) -> Plan:
         b += 3
         if k >= 2:
             P.cues.append(Cue(b, "together", 1.3))
-            b += 2
+            b += 3.5                            # let "Let\'s count together!" finish before "One!"
             for i in range(k):
-                P.cues.append(Cue(b + i, f"n{i + 1}"))
-            P.segs.append(("recount", b, b + k, {"k": k}))
-            b += k
+                P.cues.append(Cue(b + RECOUNT_STEP * i, f"n{i + 1}"))
+            P.segs.append(("recount", b, b + RECOUNT_STEP * k, {"k": k}))
+            b += RECOUNT_STEP * k
         b += 3
         P.segs.append(("seat", start + TURN_BEATS, b, {"k": k}))
     # spin: one revolution + one seat, so seat 1 is in front again at the end, at counting speed
     P.segs.append(("spin", b, b + SPIN_BEATS, {}))
     P.whistles.append(b + 0.5)
-    P.cues += [Cue(b + 2, "go"), Cue(b + 14, "whee"), Cue(b + 28, "choo"), Cue(b + SPIN_BEATS - 3, "wagons")]
+    P.cues += [Cue(b + 2, "go"), Cue(b + 14, "whee"), Cue(b + 28, "choo"), Cue(b + SPIN_BEATS - 3.5, "wagons")]
     b += SPIN_BEATS
     P.segs.append(("count", b, b + COUNT_BEATS * N + 4, {}))
     for k in range(1, N + 1):
@@ -208,7 +210,6 @@ class Renderer:
         self.P, self.bmap = P, bmap
         self.bg = background(seed)
         self.fr = {f: CHARACTERS[f](seed=i + 3) for i, f in enumerate(P.fruits)}
-        self.bear = CHARACTERS["bear"](seed=1)
 
     def _beat(self, t):
         from .render import beatmap_phase
@@ -259,13 +260,7 @@ class Renderer:
         if not col_drawn:
             self._column(canvas, S, z, th)
         self._canopy(canvas, S, z, th, b_i, ph)
-        # Happy Bear, the carousel keeper, waves from the left
-        bx, by = S(230, 1010)                                 # in the foreground, in front of the platform
-        if bx > -300 and z < 1.2:
-            pose = dance_pose(b_i, ph, "sway", 0.5)
-            pose["dx"] *= z
-            pose["dy"] *= z
-            _chars(canvas, [(self.bear, bx, by - 230 * z, 260 * z, pose)], t)
+        # (30.12.2026 owner) no Happy Bear on the platform: he covered seats 7-8 and vanished abruptly when the camera zoomed in
         _paint(canvas, 0, 0, W, 330, lambda ctx: self._labels(ctx, beat))
         fade = min(1.0, t / 0.8, (P.total_beats * P.beat_s - t) / 1.2)
         rgb = np.clip(canvas[..., :3] * max(0.0, fade), 0, 1)
@@ -334,7 +329,7 @@ class Renderer:
             pose = dance_pose(b_i, ph, "bounce" if (i + k) % 2 else "sway", 0.45)
             pose["dx"] *= sc
             pose["dy"] *= sc
-            if recount and int(beat - recount[1]) == i:
+            if recount and int((beat - recount[1]) / RECOUNT_STEP) == i:
                 pose["dy"] -= 50 * sc
                 pose["happy"] = True
             if beat < land:
