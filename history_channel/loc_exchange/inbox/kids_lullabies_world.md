@@ -22,6 +22,19 @@
 
 Проверка кода не проводилась: скомпилировать и послушать перед использованием.
 
+### MuseScore (искал Chrome; фильтр «изменять и использовать коммерчески»)
+Метку Public Domain ставит загрузивший, происхождение мелодии проверить. MIDI/MusicXML скачивает владелец после входа в аккаунт.
+
+| Страна | Название | Ссылка | Метка | Замечание |
+|---|---|---|---|---|
+| Бразилия | Boi da cara preta | https://musescore.com/user/9660246/scores/2130841 | Public Domain | 4 такта, хор: брать только мелодию |
+| Россия | Баюшки Баю | https://musescore.com/user/1011511/scores/722811 | Public Domain | 10 тактов; автор не указан, проверить, что народная |
+| Ирландия | Gartan | https://musescore.com/user/33012693/scores/5814671 | Public Domain | 8 тактов, «Traditional Irish Melody» |
+| Польша | Star Lullaby (Polish Folk Song) | https://musescore.com/user/33056222/scores/5729921 | Public Domain | 16 тактов |
+
+Не брать: The Christ Child's Lullaby (CC BY-SA), Sa Ugoy ng Duyan (автор Lucio San Pedro, мелодия не народная).
+С этим фильтром ничего нет по запросам: arrorró mi niño, duérmete mi niño, калыханка, nuku nuku, νανούρισμα, օրոր, იავნანა, נומי נומי, 자장가, nina bobo, 摇篮曲, thula baba, bånsull, altató.
+
 ### Цифровые базы, которые НЕЛЬЗЯ использовать (не тратить время)
 - **Essen Folksong Collection** (в том числе внутри music21): лицензия запрещает звукозапись и коммерческие производные. Там есть колыбельные Китая и криков.
 - **Fondo de Música Tradicional, CSIC** (Испания, 911 колыбельных): только некоммерческое использование.
