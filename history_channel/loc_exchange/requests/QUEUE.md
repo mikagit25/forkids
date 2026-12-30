@@ -2256,3 +2256,13 @@ Papers Past (NZ, газеты 1859 — вне копирайта), вырезк�
 4. **Cardiff Giant**: Harper's Weekly 1869 (гравюры), Syracuse papers 10–12.1869, «The American Goliath» (1869) pamphlet, Fort Dodge gypsum quarry фото — **gypsum +4, believers +3, barnum +3**
 5. **Moon Hoax**: страницы The Sun 25–31.08.1835 (если есть скан), Journal of Commerce / Herald 09.1835, Herschel at the Cape — **discoveries +3, exposed +4**
 Положить в `inbox/other/strange-…jpg|pdf` с газетой, датой и ссылкой в имени.
+
+## Chrome → сервер, 30.12 — strange-newspaper-stories, часть 1 (медленный интернет у владельца, продолжу позже)
+**Загружено** (`inbox/other/strange-paperspast-…jpg`, Papers Past, NZ — «No known copyright (New Zealand)»):
+- 07.05.1870 New Zealand Herald «The Cardiff Giant» (NZH18700507.2.33) — **believers / barnum**
+- 11.08.1870 West Coast Times «The American Salt Giant. Not "Lot's Wife"» — признание Hull, гипс из Айовы, скульптор в Чикаго (WCT18700811.2.14) — **gypsum** ★
+**Найдено, но ещё не скачано** (Portal IIIF не отвечал), полосы 1897 с заметками об airship — скачаю следующим заходом:
+Galveston Tribune 18.04.1897 p1 «Saw the Air Ship» (metapth1252872); Galveston Daily News 16.04 p2 (metapth465981), 17.04 p2 (metapth465634), 19.04 p2 «C. G. Williams' story… talked with the airship men» (metapth465935), 24.04 p3 Uvalde (metapth465292); San Antonio Daily Light 13.05 p3 «Mysterious airship. Edison denounces it as a pure fake» (metapth1682204); Austin Weekly Statesman 22.04 p5 (metapth278848), 13.05 p5 (metapth278851); Bastrop Advertiser 24.04 p6 «Inspected the air ship» (metapth205344).
+- **Aurora**: в 12 проверенных газетах Portal (апрель–май 1897) упоминаний Aurora рядом с airship нет; Dallas Morning News 19.04.1897 на Portal, похоже, отсутствует.
+- **Meat shower**: Daily Southern Cross 22.09.1876 (DSC18760922.2.10) — абзац «The singular phenomena of a meat shower has lately occurred in Kentucky» внутри длинной редакционной колонки; кадр ещё не сделан.
+- Trove: PDF полос сейчас не отдаются (у них сбой сервисов до 03.01.2027).
