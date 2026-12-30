@@ -16,6 +16,36 @@ from .base import Character
 from ..style import hex2rgb
 
 
+def _rim_if_dark(arr: np.ndarray) -> np.ndarray:
+    """Dark sprites (penguin, crow…) vanish on the black/starry backgrounds (owner 30.12.2026):
+    bake a soft pale-moonlight outline around them. Bright sprites are returned unchanged."""
+    from scipy.ndimage import binary_dilation, binary_erosion, gaussian_filter
+    a = arr[..., 3] > 127
+    if not a.any():
+        return arr
+    rgb = arr[..., :3].astype(np.float32) / 255
+    lum = 0.2126 * rgb[..., 0] + 0.7152 * rgb[..., 1] + 0.0722 * rgb[..., 2]
+    edge = a & ~binary_erosion(a, iterations=max(3, arr.shape[0] // 60))
+    if (lum[a] < 0.35).mean() < 0.28:              # measured: penguin 0.30, panda 0.53, crow 0.74; monkey 0.25, fox 0.23
+        return arr
+    w = max(4, arr.shape[0] // 80)
+    ring = binary_dilation(a, iterations=w) & ~a
+    soft = gaussian_filter(ring.astype(np.float32), w * 0.35)
+    soft = np.clip(soft * 1.6, 0, 1) * (~a)
+    out = arr.astype(np.float32)
+    rim = np.array([200, 222, 255], np.float32)     # pale moonlight blue
+    al = out[..., 3:4] / 255
+    ra = soft[..., None] * 0.9
+    new_a = al + ra * (1 - al)
+    out[..., :3] = np.where(new_a > 0, (out[..., :3] * al + rim * ra * (1 - al)) / np.maximum(new_a, 1e-6), 0)
+    out[..., 3:4] = new_a * 255
+    # light inner edge so the dark body itself reads (thin, inside the outline)
+    inner = edge & (lum < 0.35)
+    k = gaussian_filter(inner.astype(np.float32), 1.5)[..., None] * 0.45
+    out[..., :3] = out[..., :3] * (1 - k) + rim * k
+    return np.clip(out, 0, 255).astype(np.uint8)
+
+
 class PngCharacter(Character):
     """Base for characters drawn from a pre-made PNG sprite."""
     png_path: str = ""
@@ -30,7 +60,7 @@ class PngCharacter(Character):
         if self._surface is not None:
             return
         img = Image.open(self.png_path).convert("RGBA")
-        arr = np.array(img, dtype=np.uint8)
+        arr = _rim_if_dark(np.array(img, dtype=np.uint8))
         # Cairo ARGB32 (little-endian: B G R A in memory)
         argb = np.empty_like(arr)
         a = arr[:, :, 3].astype(np.float32) / 255.0
@@ -102,7 +132,7 @@ Lion      = _make("lion",       "#DAA520", "#FFD700")
 Monkey    = _make("monkey",     "#8B4513", "#CD853F")
 Owl       = _make("owl",        "#8B7355", "#D2B48C")
 Panda     = _make("panda",      "#E8E8E8", "#FFFFFF")
-Penguin   = _make("penguin",    "#2C3E50", "#5D6D7E")
+Penguin   = _make("penguin",    "#2C3E50", "#A9CCE3")     # brighter halo: dark body on dark backgrounds
 Rabbit    = _make("rabbit",     "#F5F5F5", "#FFDEE9")
 Tiger     = _make("tiger",      "#FF8C00", "#FFB347")
 
