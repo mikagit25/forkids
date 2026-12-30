@@ -45,6 +45,7 @@ SPEC = {
     "oneill346": ("oneill346.midi", "An Irish Lullaby", "Irish air, O'Neill's Music of Ireland, 1903", 7, 2, 2, 0.5),
     "oneill233": ("oneill233.midi", "A Lullaby (Irish air)", "Irish air, O'Neill's Music of Ireland, 1903", 2, 3, 3, 0),
     "petrie": ("petrie.midi", "Ancient Lullaby", "Irish, George Petrie Collection, 1855", 3, 3, 3, 0.5),
+    "nanita": ("nanita.midi", "A la nanita nana", "Spanish, melody José Ramón Gomis, 1904", 2, 3, 3, 0, "drone"),
     "highland_baloo": ("highland_baloo.midi", "The Highland Baloo", "Scottish, Hamilton's Universal Tune-Book, 1846", 5, 3, 3, 0),
 }
 COUNTRY = {"suo_gan": "Wales", "sternlein": "Germany", "guter_mond": "Germany", "schlaf": "Germany", "au_clair": "France",
@@ -52,7 +53,7 @@ COUNTRY = {"suo_gan": "Wales", "sternlein": "Germany", "guter_mond": "Germany", 
            "prinzchen": "Germany", "schaefchen": "Germany", "dumpa": "Austria", "rockabye": "USA", "skye": "Scotland",
            "norway": "Norway", "sweden": "Sweden", "china_snail": "China", "russia": "Russia", "zulu": "South Africa (Zulu)",
            "ukraine": "Ukraine", "czech": "Czech Republic", "basque": "Basque Country", "ole": "Denmark", "solen": "Denmark",
-           "bunting": "England", "oneill346": "Ireland", "oneill233": "Ireland", "petrie": "Ireland", "highland_baloo": "Scotland"}
+           "bunting": "England", "oneill346": "Ireland", "oneill233": "Ireland", "petrie": "Ireland", "highland_baloo": "Scotland", "nanita": "Spain"}
 CH = {"I": (0, 4, 7), "ii": (2, 5, 9), "IV": (5, 9, 0), "V": (7, 11, 2), "vi": (9, 0, 4)}
 CH_MINOR = {"i": (0, 3, 7), "iv": (5, 8, 0), "V": (7, 11, 2), "VI": (8, 0, 3), "III": (3, 7, 10), "VII": (10, 2, 5)}
 

@@ -96,7 +96,7 @@ def render_medley(order: list[str], out_wav: Path, seed: int, bpm: float = 76, r
         for name in order:
             tune = TUNES[name]
             start = t
-            for r in range(repeats):
+            for r in range(1 if tune_beats(tune) > 120 else repeats):     # long songs (all verses written out) once
                 v = VOICES[(r + 2 * cycle + seed) % len(VOICES)]
                 cb = beat * CYCLE_TEMPO[cycle % len(CYCLE_TEMPO)]          # each round of the medley a little slower
                 plan.append((name, t, v, cycle, ACCOMP[(r + cycle + seed) % len(ACCOMP)]))
