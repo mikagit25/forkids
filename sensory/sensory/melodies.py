@@ -63,7 +63,8 @@ TUNES = {
         harmony=["I", "I", "I", "V", "I", "I", "V", "I"], harmony_beats=6),
 }
 
-DEG = {"D": (0, 7, 12), "I": (0, 4, 7), "ii": (2, 5, 9), "IV": (5, 9, 12), "V": (7, 11, 14), "vi": (9, 12, 16)}
+DEG = {"D": (0, 7, 12), "i": (0, 3, 7), "iv": (5, 8, 12), "VI": (8, 12, 15), "III": (3, 7, 10), "VII": (10, 14, 17),
+       "I": (0, 4, 7), "ii": (2, 5, 9), "IV": (5, 9, 12), "V": (7, 11, 14), "vi": (9, 12, 16)}
 
 # + traditional lullabies compiled from Wikipedia score blocks with LilyPond (pd_trad/, owner 30.12.2026: more melodies)
 from .melodies_trad import TRAD as _TRAD  # noqa: E402

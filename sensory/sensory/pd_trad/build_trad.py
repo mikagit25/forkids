@@ -29,11 +29,19 @@ SPEC = {
     "dumpa": ("dumpa.midi", "Es wird scho glei dumpa (Night Is Falling)", "Austrian folk tune, words 1884", 8, 3, 3, 1),
     "rockabye": ("rockabye.midi", "Rock-a-bye Baby", "American, Effie Crockett, 1870s", 0, 3, 3, 0),
     "skye": ("skye.midi", "The Skye Boat Song", "Scottish air, published 1884", 7, 3, 3, 0),
+    # 30.12.2026, transcribed by hand from scans Chrome found (Herman 1882, Botsford/Curtis 1920)
+    "norway": ("norway.midi", "Ro, ro til Baltanskjær (Row to Baltanrock)", "Norwegian folk cradle-song, printed 1882", 4, 2, 2, 0),
+    "sweden": ("sweden.midi", "Rö, rö, barnen (Hush, Hush, Baby Mine)", "Swedish folk cradle-song, printed 1882", 7, 4, 2, 0, "minor"),
+    "china_snail": ("china_snail.midi", "Snail, Snail, Come Out", "Chinese baby-song, printed 1882", 2, 2, 2, 0, "drone"),
+    "russia": ("russia.midi", "Spi, mladenets moi prekrasny (Cossack Lullaby)", "Russian, words M. Lermontov 1838, tune printed 1882", 7, 4, 2, 0, "minor"),
+    "zulu": ("zulu.midi", "O tula, mntwana (Hush Thee, Baby)", "Zulu lullaby, recorded by Natalie Curtis, 1920", 4, 3, 3, 0.5),
 }
 COUNTRY = {"suo_gan": "Wales", "sternlein": "Germany", "guter_mond": "Germany", "schlaf": "Germany", "au_clair": "France",
            "edo": "Japan", "hine": "New Zealand (Māori)", "dodo": "France", "fais_dodo": "France", "lulajze": "Poland",
-           "prinzchen": "Germany", "schaefchen": "Germany", "dumpa": "Austria", "rockabye": "USA", "skye": "Scotland"}
+           "prinzchen": "Germany", "schaefchen": "Germany", "dumpa": "Austria", "rockabye": "USA", "skye": "Scotland",
+           "norway": "Norway", "sweden": "Sweden", "china_snail": "China", "russia": "Russia", "zulu": "South Africa (Zulu)"}
 CH = {"I": (0, 4, 7), "ii": (2, 5, 9), "IV": (5, 9, 0), "V": (7, 11, 2), "vi": (9, 0, 4)}
+CH_MINOR = {"i": (0, 3, 7), "iv": (5, 8, 0), "V": (7, 11, 2), "VI": (8, 0, 3), "III": (3, 7, 10), "VII": (10, 2, 5)}
 
 
 def notes(path):
@@ -56,7 +64,9 @@ def notes(path):
     return out
 
 
-def harmonize(mel, tonic_pc, bpb, hb, pickup):
+def harmonize(mel, tonic_pc, bpb, hb, pickup, minor=False):
+    chords = CH_MINOR if minor else CH
+    tonic = "i" if minor else "I"
     total = sum(b for _, b in mel)
     nwin = int(round((total - pickup) / hb))
     seq, t = [], 0.0
@@ -66,17 +76,17 @@ def harmonize(mel, tonic_pc, bpb, hb, pickup):
     for w in range(nwin):
         w0, w1 = pickup + w * hb, pickup + (w + 1) * hb
         score = {}
-        for c, pcs in CH.items():
+        for c, pcs in chords.items():
             s = 0.0
             for t0, b, pc in seq:
                 ov = max(0.0, min(t0 + b, w1) - max(t0, w0))
                 if ov and pc is not None and pc in pcs:
                     s += ov * (2 if abs(t0 - w0) < 1e-6 else 1)
-            score[c] = s + (0.3 if c in ("I", "V") else 0.15 if c == "IV" else 0)     # prefer the main chords
+            score[c] = s + (0.3 if c in ("I", "i", "V") else 0.15 if c in ("IV", "iv") else 0)     # prefer the main chords
         out.append(max(score, key=score.get))
     if out:
-        out[-1] = "I"
-        if len(out) > 1 and out[-2] not in ("V", "IV"):
+        out[-1] = tonic
+        if len(out) > 1 and out[-2] not in ("V", "IV", "iv"):
             out[-2] = "V"
     return out
 
@@ -91,7 +101,8 @@ for key, (f, title, origin, tpc, bpb, hb, pickup, *mode) in SPEC.items():
     mel = [(None if n is None else n - tonic, round(b, 4)) for n, b in raw]
     while mel and mel[-1][0] is None:
         mel.pop()
-    harm = harmonize([(None if n is None else n + tonic, b) for n, b in mel], tonic % 12, bpb, hb, pickup)
+    harm = harmonize([(None if n is None else n + tonic, b) for n, b in mel], tonic % 12, bpb, hb, pickup,
+                     minor=bool(mode and mode[0] == "minor"))
     if mode and mode[0] == "drone":                     # modal tune (Japanese scale): soft tonic + fifth drone, no triads
         harm = ["D"] * len(harm)
     beats = sum(b for _, b in mel)
