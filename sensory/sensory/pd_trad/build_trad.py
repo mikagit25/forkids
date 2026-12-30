@@ -35,11 +35,24 @@ SPEC = {
     "china_snail": ("china_snail.midi", "Snail, Snail, Come Out", "Chinese baby-song, printed 1882", 2, 2, 2, 0, "drone"),
     "russia": ("russia.midi", "Spi, mladenets moi prekrasny (Cossack Lullaby)", "Russian, words M. Lermontov 1838, tune printed 1882", 7, 4, 2, 0, "minor"),
     "zulu": ("zulu.midi", "O tula, mntwana (Hush Thee, Baby)", "Zulu lullaby, recorded by Natalie Curtis, 1920", 4, 3, 3, 0.5),
+    # 30.12.2026 from digital scores Chrome listed (Wikipedia score blocks) + abcnotation (old printed collections)
+    "ukraine": ("ukraine.midi", "Oi khodyt son kolo vikon (The Dream Passes by the Windows)", "Ukrainian folk lullaby", 4, 3, 3, 0, "minor"),
+    "czech": ("czech.midi", "Hajej, nynej (The Rocking Carol)", "Czech traditional", 5, 2, 2, 0),
+    "basque": ("basque.midi", "Loa loa txuntxurun berde", "Basque traditional lullaby (Azkue collection)", 11, 4, 2, 0, "minor"),
+    "ole": ("ole.midi", "Ole Lukøje (Little Ole with the Umbrella)", "Danish, melody Ole Jacobsen (1849-1921)", 5, 3, 3, 1.5),
+    "solen": ("solen.midi", "Solen er så rød, mor (The Sun Is So Red, Mother)", "Danish, melody Carl Nielsen, 1915", 5, 3, 3, 0),
+    "bunting": ("bunting.midi", "Bye, Baby Bunting", "English nursery rhyme, 1784", 0, 3, 3, 0),
+    "oneill346": ("oneill346.midi", "An Irish Lullaby", "Irish air, O'Neill's Music of Ireland, 1903", 7, 2, 2, 0.5),
+    "oneill233": ("oneill233.midi", "A Lullaby (Irish air)", "Irish air, O'Neill's Music of Ireland, 1903", 2, 3, 3, 0),
+    "petrie": ("petrie.midi", "Ancient Lullaby", "Irish, George Petrie Collection, 1855", 3, 3, 3, 0.5),
+    "highland_baloo": ("highland_baloo.midi", "The Highland Baloo", "Scottish, Hamilton's Universal Tune-Book, 1846", 5, 3, 3, 0),
 }
 COUNTRY = {"suo_gan": "Wales", "sternlein": "Germany", "guter_mond": "Germany", "schlaf": "Germany", "au_clair": "France",
            "edo": "Japan", "hine": "New Zealand (Māori)", "dodo": "France", "fais_dodo": "France", "lulajze": "Poland",
            "prinzchen": "Germany", "schaefchen": "Germany", "dumpa": "Austria", "rockabye": "USA", "skye": "Scotland",
-           "norway": "Norway", "sweden": "Sweden", "china_snail": "China", "russia": "Russia", "zulu": "South Africa (Zulu)"}
+           "norway": "Norway", "sweden": "Sweden", "china_snail": "China", "russia": "Russia", "zulu": "South Africa (Zulu)",
+           "ukraine": "Ukraine", "czech": "Czech Republic", "basque": "Basque Country", "ole": "Denmark", "solen": "Denmark",
+           "bunting": "England", "oneill346": "Ireland", "oneill233": "Ireland", "petrie": "Ireland", "highland_baloo": "Scotland"}
 CH = {"I": (0, 4, 7), "ii": (2, 5, 9), "IV": (5, 9, 0), "V": (7, 11, 2), "vi": (9, 0, 4)}
 CH_MINOR = {"i": (0, 3, 7), "iv": (5, 8, 0), "V": (7, 11, 2), "VI": (8, 0, 3), "III": (3, 7, 10), "VII": (10, 2, 5)}
 
@@ -101,6 +114,8 @@ for key, (f, title, origin, tpc, bpb, hb, pickup, *mode) in SPEC.items():
     mel = [(None if n is None else n - tonic, round(b, 4)) for n, b in raw]
     while mel and mel[-1][0] is None:
         mel.pop()
+    while mel and mel[0][0] is None:               # leading rests (abc2midi pickups)
+        mel.pop(0)
     harm = harmonize([(None if n is None else n + tonic, b) for n, b in mel], tonic % 12, bpb, hb, pickup,
                      minor=bool(mode and mode[0] == "minor"))
     if mode and mode[0] == "drone":                     # modal tune (Japanese scale): soft tonic + fifth drone, no triads

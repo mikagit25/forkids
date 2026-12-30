@@ -25,7 +25,8 @@ from sensory import mobile as MOB                             # noqa: E402
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 WORLD = ["suo_gan", "edo", "au_clair", "hine", "lulajze", "skye", "prinzchen", "dumpa", "rockabye", "fais_dodo",
          "sternlein", "guter_mond", "schaefchen", "dodo", "schlaf", "brahms", "twinkle",
-         "norway", "sweden", "china_snail", "russia", "zulu"]
+         "norway", "sweden", "china_snail", "russia", "zulu",
+         "ukraine", "czech", "basque", "ole", "solen", "bunting", "oneill346", "petrie", "highland_baloo"]
 COUNTRY_EXTRA = {"brahms": "Germany", "twinkle": "France / England", "frere": "France", "mary": "USA", "london": "England",
                  "rowboat": "USA"}
 CASTS = [["bear", "rabbit", "panda", "elephant", "owl"], ["koala", "lion", "penguin", "cat", "monkey"],
