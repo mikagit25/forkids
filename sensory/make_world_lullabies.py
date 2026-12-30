@@ -21,6 +21,7 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from sensory.melodies import TUNES, render_medley            # noqa: E402
 from sensory import mobile as MOB                             # noqa: E402
+from sensory import nightscenes as NS                         # noqa: E402
 
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 WORLD = ["suo_gan", "edo", "au_clair", "hine", "lulajze", "skye", "prinzchen", "dumpa", "rockabye", "fais_dodo",
@@ -39,9 +40,8 @@ def country(k):
 
 def thumb(path: Path, cast, seed):
     w, h = 1920, 1080
-    img, st, cl = MOB._bg(w, h, seed)
-    P = {"bg": img, "stars": st, "clouds": cl, "cast": cast, "chars": {}, "kern": {}}
-    fr = Image.fromarray(MOB.frame(7.0, w, h, P)).resize((1280, 720))
+    N = NS.Night("sky", "orbit", cast, seed, w, h)
+    fr = Image.fromarray(N.frame(7.0)).resize((1280, 720))
     d = ImageDraw.Draw(fr)
     for text, size, y, col in (("LULLABIES", 118, 470, (255, 236, 140)), ("OF THE WORLD", 84, 590, (255, 255, 255))):
         f = ImageFont.truetype(FONT, size)
@@ -52,12 +52,64 @@ def thumb(path: Path, cast, seed):
     fr.save(path, "PNG", optimize=True)
 
 
+def render_night(out: Path, wav: Path, songs, seed: int, fps=15, w=1280, h=720):
+    """Owner 30.12.2026 (after the mobile pilot): no ring/threads, more variety. Each lullaby gets its own night clip
+    (background x motion x cast), 1.5 s fade to dark between lullabies, caption «Country · Title» for 9 s."""
+    import subprocess, tempfile
+    from sensory.characters import FAMILIES
+    rnd = random.Random(seed)
+    combos = [(b, m) for m in ("orbit", "drift") for b in NS.BACKGROUNDS]
+    rnd.shuffle(combos)
+    combos += [(b, "sway") for b in NS.BACKGROUNDS[:2]]
+    pool = [a for a in FAMILIES["animals"]]
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav)],
+                               capture_output=True, text=True).stdout.strip())
+    with tempfile.TemporaryDirectory() as td:
+        td = Path(td); clips = []
+        n_clips = min(len(combos), max(4, len(songs)))
+        for c in range(n_clips):
+            bg, mo = combos[c]
+            cast = rnd.sample(pool, 3 if mo == "sway" else 5)
+            N = NS.Night(bg, mo, cast, seed * 10 + c, w, h)
+            path = td / f"clip{c}.mp4"
+            p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}",
+                                  "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                                  "-pix_fmt", "yuv420p", str(path)], stdin=subprocess.PIPE)
+            for f in range(int(NS.LOOP * fps)):
+                p.stdin.write(N.frame(f / fps).tobytes())
+            p.stdin.close(); p.wait()
+            clips.append(path); print(f"  clip {c + 1}/{n_clips}: {bg} / {mo} / {cast}", flush=True)
+        bounds = [0.0] + [s for _, s, _ in songs[1:]] + [dur]
+        segs = []
+        for i, (k, s0, _) in enumerate(songs):
+            a, b = bounds[i], bounds[i + 1]
+            L = b - a
+            cap = f"{country(k)}  ·  {TUNES[k]['title'].split(' (')[0]}".replace("\\", "").replace(":", "\\:").replace("'", "\u2019")
+            st = (s0 - a) + 1.0
+            al = f"if(lt(t,{st + 1:.2f}),(t-{st:.2f}),if(lt(t,{st + 8:.2f}),1,({st + 9:.2f}-t)))"
+            vf = (f"fade=in:st=0:d=1.5,fade=out:st={max(0, L - 1.5):.2f}:d=1.5,"
+                  f"drawtext=fontfile={MOB.FONT}:text='{cap}':fontsize=30:fontcolor=0xF4ECD8:x=(w-text_w)/2:y=h-80:"
+                  f"alpha='{al}':enable='between(t,{st:.2f},{st + 9:.2f})'")
+            seg = td / f"seg{i:03d}.mp4"
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-stream_loop", "-1", "-i", str(clips[i % len(clips)]),
+                            "-t", f"{L:.3f}", "-vf", vf, "-r", str(fps), "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+                            "-pix_fmt", "yuv420p", str(seg)], check=True)
+            segs.append(seg)
+        lst = td / "list.txt"; lst.write_text("".join(f"file '{x}'\n" for x in segs))
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav),
+                        "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                        "-af", f"afade=in:d=3,afade=out:st={max(0, dur - 6):.2f}:d=6", "-t", f"{dur:.2f}",
+                        "-movflags", "+faststart", str(out)], check=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--audio")
-    ap.add_argument("--minutes", type=float, default=34)
+    ap.add_argument("--minutes", type=float, default=30)
     ap.add_argument("--seed", type=int, default=11)
+    ap.add_argument("--scene", choices=["night", "mobile"], default="night")
+    ap.add_argument("--tunes", type=int, default=14, help="how many different lullabies in one video")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     rnd = random.Random(a.seed)
@@ -65,14 +117,17 @@ def main():
     if a.audio:
         wav = Path(a.audio); info = json.loads(wav.with_suffix(".json").read_text())
     else:
-        order = WORLD[:]; rnd.shuffle(order)
+        order = rnd.sample(WORLD, min(len(WORLD), a.tunes))    # every video its own selection of lullabies
         wav = out / f"{stem}.wav"
         info = render_medley(order, wav, a.seed, bpm=rnd.choice([68, 70, 72]), repeats=3, target_min=a.minutes)
     title2key = {v["title"]: k for k, v in TUNES.items()}
     songs = [(title2key[t], s, e) for t, s, e in info["songs"]]
-    caps = [(s + 1.0, f"{country(k)}  ·  {TUNES[k]['title'].split(' (')[0]}") for k, s, e in songs]
     cast = CASTS[a.seed % len(CASTS)]
-    MOB.render_mobile(out / f"{stem}.mp4", str(wav), cast, a.seed, captions=caps)
+    if a.scene == "mobile":
+        caps = [(s + 1.0, f"{country(k)}  ·  {TUNES[k]['title'].split(' (')[0]}") for k, s, e in songs]
+        MOB.render_mobile(out / f"{stem}.mp4", str(wav), cast, a.seed, captions=caps)
+    else:
+        render_night(out / f"{stem}.mp4", wav, songs, a.seed)
     thumb(out / f"thumb_{stem}.png", cast, a.seed)
     minutes = info["duration"] / 60
     seen, uniq = set(), []
@@ -84,7 +139,7 @@ def main():
     lands = list(dict.fromkeys(country(k) for k, _ in uniq))
     origins = "\n".join(f"• {TUNES[k]['title']} — {TUNES[k].get('origin', 'traditional / public domain')}"
                         for k in dict.fromkeys(k for k, _ in uniq))
-    desc = f"""🌍🌙 Lullabies from around the world for babies and toddlers: gentle cradle songs from {', '.join(lands[:-1])} and {lands[-1]}, played softly on music box, harp, celesta, kalimba, felt piano and flute while a little animal mobile turns slowly under the moon.
+    desc = f"""🌍🌙 Lullabies from around the world for babies and toddlers: gentle cradle songs from {', '.join(lands[:-1])} and {lands[-1]}, played softly on music box, harp, celesta, kalimba, felt piano and flute while sleepy animal friends float and circle under the moon: in a starry sky, over the night sea, among fireflies and in softly falling snow.
 
 For hundreds of years parents everywhere have sung their children to sleep. Each country has its own lullabies, and many of them are still sung today: a Welsh mother's Suo Gân, the Japanese Edo Komoriuta, the French Au clair de la lune, the Māori Hine e Hine. In this bedtime video every lullaby is played three times, each time with a different instrument and a softer accompaniment, and a small caption shows where it comes from. The picture stays dark, slow and calm, with nothing sudden or bright, so it can be part of a quiet bedtime routine.
 
@@ -99,7 +154,7 @@ How families use it:
 • Hum along, or tell your child which country each lullaby comes from
 • For naps, car rides and quiet time
 
-All melodies are traditional or by composers who died long ago (public domain). The arrangements and the recording are our own: every note is synthesized in code by Happy Bear Kids, and the mobile is drawn in code too.
+All melodies are traditional or by composers who died long ago (public domain). The arrangements and the recording are our own: every note is synthesized in code by Happy Bear Kids, and every night scene is drawn in code too.
 
 🎵 Original arrangements composed and synthesized by Happy Bear Kids — every note made in code, © 2026.
 🎨 Original characters and animation by Happy Bear Kids.
@@ -112,7 +167,7 @@ Subscribe for more lullabies, counting songs and calm videos every week! 🐻�
             "tags": ["lullabies of the world", "world lullabies", "lullaby", "lullabies for babies", "baby sleep music",
                      "cradle song", "bedtime music", "music box lullaby", "suo gan", "edo komoriuta", "au clair de la lune",
                      "hine e hine", "skye boat song", "rock a bye baby", "brahms lullaby", "sleep music for babies",
-                     "crib mobile", "happy bear kids"],
+                     "night sky", "happy bear kids"],
             "video_type": "sensory_world_lullabies", "seed": a.seed, "genre": "lullaby", "duration_sec": int(minutes * 60),
             "songs": [TUNES[k]["title"] for k, _ in uniq], "countries": lands,
             "music_note": "Public-domain / traditional melodies (Wikipedia score blocks compiled with LilyPond, see sensory/sensory/pd_trad); arrangement and recording synthesized in code",
