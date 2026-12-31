@@ -194,6 +194,12 @@ scenes:
     match: Cleveland Abbe
   - file: curid:6517702
   - file: curid:18461441
+  - file: curid:44289345
+  - file: curid:41889733
+    match: Born in Scotland
+  - file: curid:44289317
+    match: built railways across Canada
+  - file: curid:41889650
 - id: allen
   chapter: VI. The Man With the Railway Guide
   date: New York, 1881-1883
@@ -299,6 +305,10 @@ scenes:
   - file: curid:43349606
   - file: curid:12006628
   - file: curid:67635781
+  - file: curid:16632014
+    match: telegraph operators waited at their instruments
+  - file: curid:11409618
+    match: started again on standard time
 - id: greenwich
   chapter: X. A Prime Meridian for the World
   date: Washington, October 1884
@@ -325,6 +335,8 @@ scenes:
   - file: curid:62413538
   - file: curid:35828352
     crop: *id001
+  - file: curid:15212340
+    match: the world was moving in the same direction
 - id: law
   chapter: XI. Thirty Five Years Without a Law
   date: 1883-1918
@@ -343,6 +355,8 @@ scenes:
   - file: curid:192028430
   - file: curid:192028430
     detail: *id002
+  - file: curid:1943027
+    match: introduced daylight saving time
 - id: today
   chapter: XII. Railroad Time Today
   date: 1929 - today
@@ -362,6 +376,8 @@ scenes:
   - file: curid:109924925
   - file: curid:146425893
   - file: curid:6878131
+  - file: curid:132560573
+    match: every major country in the world
 - id: closing
   date: '1883'
   narration: Before the railroads, every town owned its own noon, given to it by the sun. On one Sunday in November 1883, without a law and without a vote, a few railroad managers and an editor with a timetable

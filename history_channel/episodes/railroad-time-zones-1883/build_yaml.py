@@ -40,6 +40,16 @@ IMAGES = {
  "today": [c(121672852), c(121672852, [0.5, 0.5, 1.8]), c(112397099), c(109924925), c(146425893), c(6878131)],
  "closing": [c(84283), c(10088775), c(10088775, [0.3, 0.6, 1.8]), c(10244500), c(10244500, [0.5, 0.35, 1.8])],
 }
+
+# 31.12.2026: Commons pool review (pool-time) — Fleming 1915 biography plates, PSM 1884 standard-time map, 1893 German
+# switch-over notice, 1918 Standard Time / daylight saving cartoon, 1926 world-clock atlas page, 1906 telegraph office
+IMAGES["fleming"] += [c(44289345), c(41889733, match="Born in Scotland"), c(44289317, match="built railways across Canada"),
+                      c(41889650)]
+IMAGES["noon"] += [c(16632014, match="telegraph operators waited at their instruments"),
+                   c(11409618, match="started again on standard time")]
+IMAGES["greenwich"] += [c(15212340, match="the world was moving in the same direction")]
+IMAGES["law"] += [c(1943027, match="introduced daylight saving time")]
+IMAGES["today"] += [c(132560573, match="every major country in the world")]
 meta = {
  "title": "Railroad Time, 1883: The Day of Two Noons",
  "intro_chapter": "18 November 1883",
