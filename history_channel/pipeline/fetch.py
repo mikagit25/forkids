@@ -248,6 +248,8 @@ def fetch(ep_dir: Path, episode: dict, refresh: bool = False):
             continue
         for it in sc.get("images") or []:
             ref = it.get("file") if isinstance(it, dict) else None
+            if ref and it.get("crop"):                    # a crop of another part of the page/picture is another shot
+                ref = f"{ref}#crop{list(it['crop'])}"
             if ref and ref in seen and seen[ref] != sc["id"]:
                 missing.append((sc["id"], ref, f"DUPLICATE: also picked in scene {seen[ref]}"))
             elif ref:

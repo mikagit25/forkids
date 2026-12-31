@@ -32,6 +32,7 @@ scenes:
       - {file: "web:ia:sim_harpers-weekly_1871-10-28_15_774-p8", image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n7.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n7", rights: "Public domain (published 1871)", title: "Harper's Weekly double-page 'Chicago in flames' (left half)", date: "1871-10-28", note: "suggested: chicago (same night). join with p9"}   # LoC via Chrome
       - {file: "web:ia:sim_harpers-weekly_1871-10-28_15_774-p9", image: "https://archive.org/download/sim_harpers-weekly_1871-10-28_15_774/page/n8.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-10-28_15_774/page/n8", rights: "Public domain (published 1871)", title: "Harper's Weekly double-page 'Chicago in flames' (right half)", date: "1871-10-28", note: "suggested: chicago (same night). join with p8"}   # LoC via Chrome
       - {file: "web:ia:sim_illustrated-london-news_1871-10-28_59_1676-n15", image: "https://archive.org/download/sim_illustrated-london-news_1871-10-28_59_1676/page/n15.jpg", page_url: "https://archive.org/details/sim_illustrated-london-news_1871-10-28_59_1676/page/n15", rights: "Public domain (published 1871)", title: "Illustrated London News 'The Burning of Chicago' - city in flames seen from the lake, boats in the foreground", date: "1871-10-28", note: "printed sideways - rotate 90 deg; also chicago", rotate: 90}   # LoC via Chrome
+      - {file: "curid:69970203", crop: [0.38, 0.88, 0.64, 0.985], match: "swept over a lumber town called Peshtigo", note: "1871 bird's-eye view of Peshtigo, caption: Destroyed by Fire Night of October 8th 1871"}
 
   - id: forest
     chapter: "I. A Town Made of Wood"
@@ -57,8 +58,8 @@ scenes:
       - {file: "loc:2016797787", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04212v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "Menominee, Mich., logging on the river", date: "c1898.", note: "log jam, men on the logs; v.jpg checked"}   # LoC via Chrome
       - {file: "loc:2026169166", image: "https://tile.loc.gov/storage-services/service/pnp/stereo/1s60000/1s60000/1s60300/1s60337v.jpg", rights: "stereograph 1878 - no known restrictions", title: "Chopping fire-wood (stereograph, men felling trees)", date: "[1878]", note: "use one half of the stereo pair; v.jpg checked"}   # LoC via Chrome
       - {file: "curid:69970203", match: "Peshtigo stood on a river of the same name"}
-      - {file: "curid:49646456", match: "It ran sawmills"}
-      - {file: "curid:49646472"}
+      - {file: "curid:49646456", crop: [0.135, 0.31, 0.475, 0.79], match: "It ran sawmills"}
+      - {file: "curid:49646472", crop: [0.135, 0.31, 0.475, 0.79]}
       - {file: "curid:11538955"}
       - {file: "curid:11539784"}
       - {file: "curid:97072197"}
@@ -96,8 +97,9 @@ scenes:
       - {file: "loc:2016795467", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17800/4a17886v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "[Bay View, Mich., the steamer landing]", date: "[between 1890 and 1901]", note: "steamer smoke over the bay; v.jpg checked"}   # LoC via Chrome
       - {file: "loc:2016797804", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04232v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "[Green Lake, Wis., from Pleasant Point]", date: "c1898.", note: "Green Lake, Wisconsin, from Pleasant Point, c1890s; v.jpg 1024x800"}   # LoC via Chrome
       - {file: "loc:2016797812", image: "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a04000/4a04200/4a04242v.jpg", rights: "Detroit Publishing Co. - no known restrictions", title: "[Green Lake, Wis., old mill at railway station]", date: "[between 1880 and 1899]", note: "Green Lake, Wisconsin - old mill at the railway station, c1890s; v.jpg 1024x800"}   # LoC via Chrome
-      - {file: "curid:49646503", match: "Pernin waited for hours at the wharf"}
+      - {file: "curid:49646503", crop: [0.135, 0.31, 0.475, 0.79], match: "Pernin waited for hours at the wharf"}
       - {file: "curid:73317673", match: "The smoke over the bay was so thick"}
+      - {file: "curid:69970203", crop: [0.58, 0.17, 0.95, 0.40], match: "Young people strolled in the street", note: "Peshtigo east of the river, bird's-eye view Sept. 1871"}
 
   - id: roar
     chapter: "IV. The Roar"
@@ -115,6 +117,7 @@ scenes:
       - {file: "web:ia:cihm_04805-p1", image: "https://archive.org/download/cihm_04805/page/n0.jpg", page_url: "https://archive.org/details/cihm_04805/page/n0", rights: "Public domain (published 1874)", title: "Portrait of Rev. Peter Pernin, missionary priest of Peshtigo and Marinette - frontispiece of his 'The Finger of God Is There!' (Montreal, 1874)", date: "1874"}   # LoC via Chrome
       - {file: "web:ia:sim_harpers-weekly_1881-09-17_25_1291-n12", image: "https://archive.org/download/sim_harpers-weekly_1881-09-17_25_1291/page/n12.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1881-09-17_25_1291/page/n12", rights: "Public domain (published 1881)", title: "Harper's Weekly 'Destructive Fires - Panic in a Frontier Village' (night scene, people running)", date: "1881-09-17", note: "Michigan Thumb fire 1881; engraving is the bottom half of the page", crop: [0, 0.5, 1, 0.97]}   # LoC via Chrome
       - {file: "curid:54987516"}   # forest fires in the turpentine region, engraving 1884 (flat pine country)
+      - {file: "curid:16052543", match: "like many railway cars and locomotives", note: "J. C. Dahl, Forest Fire, 1846 (painting; atmosphere)"}
 
   - id: firestorm
     chapter: "V. The Firestorm"
@@ -149,6 +152,7 @@ scenes:
     images:
       - {file: "web:hathi:1871-burning-of-peshtigo-right-crop", image: "https://babel.hathitrust.org/cgi/pt?id=iau.31858029244450&seq=353", page_url: "https://babel.hathitrust.org/cgi/pt?id=iau.31858029244450&seq=353", rights: "Public domain (published 1871)", title: "The Burning of Peshtigo (right half: families fleeing), Harper's Weekly, 25 Nov 1871, p.1105", date: "1871", credit: "Harper's Weekly 1871 via HathiTrust"}   # Chrome peshtigo-3
       - {file: "web:ia:sim_harpers-weekly_1871-11-04_15_775-p13", image: "https://archive.org/download/sim_harpers-weekly_1871-11-04_15_775/page/n12.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-04_15_775/page/n12", rights: "Public domain (published 1871)", title: "Harper's Weekly 'The Great Fire at Peshtigo' - from a sketch by G. J. Tisdale (bottom half of the page; top half has two unrelated portraits)", date: "1871-11-04", note: "suggested: peshtigo. crop bottom half approx. [0, 0.5, 1, 0.97]. Shows people fleeing and falling in the flames - check tone", crop: [0.0, 0.5, 1.0, 0.97]}   # LoC via Chrome
+      - {file: "curid:69970203", crop: [0.55, 0.31, 0.85, 0.48], detail: [0.6, 0.59, 1.8], match: "though the bridge itself was on fire", note: "the Peshtigo bridge and dam, bird's-eye view Sept. 1871"}
 
   - id: river
     chapter: "VII. Five Hours in the River"
@@ -167,6 +171,7 @@ scenes:
       - {file: "web:ia:sim_harpers-weekly_1871-11-25_15_778-p8", image: "https://archive.org/download/sim_harpers-weekly_1871-11-25_15_778/page/n7.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-11-25_15_778/page/n7", rights: "Public domain (published 1871)", title: "Harper's Weekly double-page engraving 'Forest Fires in the West - Burning of Peshtigo' (LEFT half): families escape in a boat on the river with cattle, forest in flames", date: "1871-11-25", note: "suggested: peshtigo / river refuge. Double-page spread with p9 - join p8+p9 for the full picture"}   # LoC via Chrome
       - {file: "web:ia:sim_illustrated-london-news_1871-10-28_59_1676-n11", image: "https://archive.org/download/sim_illustrated-london-news_1871-10-28_59_1676/page/n11.jpg", page_url: "https://archive.org/details/sim_illustrated-london-news_1871-10-28_59_1676/page/n11", rights: "Public domain (published 1871)", title: "Illustrated London News double-page 'A Forest Fire in America' (LEFT half): settlers escape in a boat with cattle, forest and houses burning", date: "1871-10-28", note: "ILN illustration of the Oct 1871 Michigan/Wisconsin fires; join with n12; also firestorm / cold-open"}   # LoC via Chrome
       - {file: "curid:73317882", match: "They went into the water"}
+      - {file: "curid:69970203", crop: [0.22, 0.22, 0.60, 0.46], match: "The river was brighter than by day", note: "the Peshtigo River above the bridge, bird's-eye view Sept. 1871"}
 
   - id: sugar-bush
     chapter: "VIII. The Farms"
@@ -231,6 +236,8 @@ scenes:
       - {file: "web:ia:sim_leslies-weekly_1871-11-04_33_840-n7", image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n7.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n7", rights: "Public domain (published 1871)", title: "Leslie's double-page: homeless citizens in camp on the lake shore after the fire (LEFT half)", date: "1871-11-04", note: "join with n8; survivors, no bodies"}   # LoC via Chrome
       - {file: "web:ia:sim_leslies-weekly_1871-11-04_33_840-n8", image: "https://archive.org/download/sim_leslies-weekly_1871-11-04_33_840/page/n8.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-04_33_840/page/n8", rights: "Public domain (published 1871)", title: "Leslie's double-page: homeless citizens in camp on the lake shore (RIGHT half)", date: "1871-11-04", note: "join with n7"}   # LoC via Chrome
       - {file: "web:ia:sim_leslies-weekly_1881-10-01_53_1357-n8", image: "https://archive.org/download/sim_leslies-weekly_1881-10-01_53_1357/page/n8.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1881-10-01_53_1357/page/n8", rights: "Public domain (published 1881)", title: "Leslie's full page 'The Moment of Despair - an incident of the fatal conflagrations in the Saginaw Valley of Michigan'", date: "1881-10-01", note: "family in a burned forest; also ruins"}   # LoC via Chrome
+      - {file: "curid:167091083", match: "like men after a battle", note: "burnt forest after the 1910 fires (Idaho/Montana, US Forest Service) - atmosphere, not Peshtigo"}
+      - {file: "curid:79301054", note: "A. Gallen-Kallela, Burnt Forest, 1904 (painting; atmosphere)"}
 
   - id: ruins
     chapter: "XI. What Was Left"
@@ -248,6 +255,9 @@ scenes:
       - {file: "web:ia:sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98-n24", image: "https://archive.org/download/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n24.jpg", page_url: "https://archive.org/details/sim_every-saturday-a-journal-of-choice-reading_1871-11-11_3_98/page/n24", rights: "Public domain (published 1871)", title: "Every Saturday double-page: burned Chicago panorama (RIGHT half), 1871", date: "1871-11-11", note: "join with n23"}   # LoC via Chrome
       - {file: "web:ia:sim_leslies-weekly_1871-11-11_33_841-n11", image: "https://archive.org/download/sim_leslies-weekly_1871-11-11_33_841/page/n11.jpg", page_url: "https://archive.org/details/sim_leslies-weekly_1871-11-11_33_841/page/n11", rights: "Public domain (published 1871)", title: "Leslie's: 'Chicago as it is' - panoramic view of the ruins from the Michigan Avenue Hotel", date: "1871-11-11"}   # LoC via Chrome
       - {file: "web:ia:sim_harpers-weekly_1871-12-02_15_779-n12", image: "https://archive.org/download/sim_harpers-weekly_1871-12-02_15_779/page/n12.jpg", page_url: "https://archive.org/details/sim_harpers-weekly_1871-12-02_15_779/page/n12", rights: "Public domain (published 1871)", title: "Harper's Weekly 'The Western Fires': burned forest, smoke, cattle and a settler's cabin", date: "1871-12-02", note: "also drought / morning"}   # LoC via Chrome
+      - {file: "curid:201353743", match: "nothing was left except a few blackened posts", note: "the ruins of Peshtigo after the fire, 1871"}
+      - {file: "curid:167091455", match: "only holes in the ground", note: "burned-out stump hole after the 1910 fires (US Forest Service) - atmosphere"}
+      - {file: "curid:167091126", note: "fallen burnt trees after the 1910 fires (US Forest Service) - atmosphere"}
 
   - id: relief
     chapter: "XII. Help"
