@@ -27,6 +27,8 @@ def compose(items, w=1920, h=1080, t=0.0, rgba=False, glow=True) -> np.ndarray:
         x0, y0 = int(x) - half, int(y) - int(r * 2.0)
         bw, bh = half * 2, int(r * 3.9)
         s, ctx = surface(bw, bh)
+        if hasattr(ch, "blink"):
+            ch.blink = pose.get("blink", 0.0)
         ch.draw(ctx, x - x0, y - y0, r, t, pose.get("sx", 1), pose.get("sy", 1), pose.get("tilt", 0),
                 pose.get("look", (0, 0)), pose.get("smile", 1.0), pose.get("happy", False),
                 pose.get("sleepy", False))

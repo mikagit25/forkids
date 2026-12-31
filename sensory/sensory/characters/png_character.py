@@ -46,6 +46,27 @@ def _rim_if_dark(arr: np.ndarray) -> np.ndarray:
     return np.clip(out, 0, 255).astype(np.uint8)
 
 
+# Eye boxes on the 1024 px sprites (cx, cy, w, h as fractions) for blinking — auto-detected dark pupils,
+# bear/fox/panda marked by hand (31.12.2026). Lid colour is sampled from the fur just around each eye.
+EYES = {
+    "bear": [[0.32, 0.383, 0.035, 0.045], [0.458, 0.388, 0.05, 0.055]],
+    "cat": [[0.336, 0.397, 0.146, 0.142], [0.635, 0.397, 0.146, 0.143]],
+    "dog": [[0.389, 0.45, 0.056, 0.064], [0.557, 0.42, 0.068, 0.077]],
+    "elephant": [[0.462, 0.416, 0.062, 0.058], [0.632, 0.4, 0.035, 0.043]],
+    "fox": [[0.60, 0.42, 0.07, 0.09], [0.76, 0.41, 0.045, 0.08]],
+    "frog": [[0.363, 0.215, 0.098, 0.091], [0.637, 0.23, 0.099, 0.092]],
+    "koala": [[0.417, 0.387, 0.054, 0.061], [0.612, 0.367, 0.054, 0.062]],
+    "lion": [[0.403, 0.398, 0.088, 0.076], [0.608, 0.413, 0.083, 0.072]],
+    "monkey": [[0.38, 0.41, 0.086, 0.095], [0.598, 0.392, 0.101, 0.098]],
+    "owl": [[0.37, 0.339, 0.101, 0.121], [0.595, 0.324, 0.154, 0.151]],
+    "panda": [[0.368, 0.286, 0.08, 0.085], [0.596, 0.256, 0.075, 0.085]],
+    "penguin": [[0.426, 0.287, 0.041, 0.046], [0.559, 0.291, 0.045, 0.052]],
+    "rabbit": [[0.334, 0.451, 0.076, 0.08], [0.559, 0.445, 0.096, 0.082]],
+    "tiger": [[0.377, 0.391, 0.113, 0.115], [0.641, 0.411, 0.113, 0.115]],
+}
+LID_COLOR = {"panda": (0.13, 0.13, 0.15), "owl": (0.95, 0.60, 0.32), "tiger": (0.93, 0.58, 0.24)}   # where the fur ring is two-coloured
+
+
 class PngCharacter(Character):
     """Base for characters drawn from a pre-made PNG sprite."""
     png_path: str = ""
@@ -55,6 +76,8 @@ class PngCharacter(Character):
     def __init__(self, seed: int = 1):
         super().__init__(seed)
         self._surface: cairo.ImageSurface | None = None
+        self.blink = 0.0                       # 0 = open … 1 = closed (set per frame by the scene)
+        self._lids = []
 
     def _load(self):
         if self._surface is not None:
@@ -75,6 +98,14 @@ class PngCharacter(Character):
         )
         self._surf_w = w
         self._surf_h = h
+        key = Path(self.png_path).stem.replace("_3d", "")
+        for cx, cy, ew, eh in EYES.get(key, []):
+            ex, ey, rx, ry = cx * w, cy * h, ew * w * 0.62, eh * h * 0.62
+            yy, xx = np.mgrid[0:h, 0:w]
+            d = ((xx - ex) / rx) ** 2 + ((yy - ey) / ry) ** 2
+            ring = (d > 1.6) & (d < 3.2) & (yy < ey) & (arr[:, :, 3] > 200)
+            col = np.median(arr[ring][:, :3], axis=0) / 255 if ring.any() else np.array([0.5, 0.4, 0.3])
+            self._lids.append((ex, ey, rx, ry, LID_COLOR.get(key, tuple(col))))
 
     def body(self, ctx: cairo.Context, r: float):
         self._load()
@@ -87,6 +118,32 @@ class PngCharacter(Character):
         ctx.scale(scale, scale)
         ctx.set_source_surface(self._surface, 0, 0)
         ctx.paint()
+        if self.blink > 0.02:
+            for ex, ey, rx, ry, col in self._lids:
+                ctx.save()
+                ctx.translate(ex, ey); ctx.scale(rx, ry)
+                ctx.arc(0, 0, 1.0, 0, 2 * math.pi); ctx.restore()
+                ctx.save(); ctx.clip()
+                mid = ey + 0.15 * ry                          # lids meet a little below the centre
+                up = ey - ry * 1.1 + (mid - (ey - ry * 1.1)) * self.blink
+                lo = ey + ry * 1.1 - (ey + ry * 1.1 - mid) * self.blink
+                g = cairo.LinearGradient(0, ey - ry, 0, up + 1)
+                g.add_color_stop_rgb(0, *col)
+                g.add_color_stop_rgb(1, *[c * 0.8 for c in col])  # soft shade at the lid edge
+                ctx.set_source(g)
+                ctx.rectangle(ex - rx * 1.1, ey - ry * 1.1, rx * 2.2, up - (ey - ry * 1.1)); ctx.fill()
+                ctx.set_source_rgb(*col)
+                ctx.rectangle(ex - rx * 1.1, lo, rx * 2.2, ey + ry * 1.1 - lo); ctx.fill()
+                ctx.restore()
+                if self.blink > 0.55:                          # closed: a gentle lash curve
+                    ctx.save()
+                    ctx.set_source_rgba(0.14, 0.09, 0.07, min(1.0, (self.blink - 0.55) * 3))
+                    ctx.set_line_width(max(2.0, ry * 0.14))
+                    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+                    ctx.move_to(ex - rx * 0.92, mid - ry * 0.05)
+                    ctx.curve_to(ex - rx * 0.45, mid + ry * 0.32, ex + rx * 0.45, mid + ry * 0.32, ex + rx * 0.92, mid - ry * 0.05)
+                    ctx.stroke()
+                    ctx.restore()
         ctx.restore()
 
     def face_pos(self, r):

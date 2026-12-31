@@ -78,6 +78,20 @@ class Night:
         self.base = base
         self.kern = {}
         self.chars = {n: CHARACTERS[n](seed=i + 1) for i, n in enumerate(cast)}
+        # owner 31.12.2026: bigger animals that blink and do small things. Every animal has its own schedule
+        # inside one LOOP (seamless): blinks every 3-7 s (some double, some slow and sleepy), and every 14-26 s
+        # a little action — a hop, a stretch or a nod.
+        self.blinks, self.acts = [], []
+        for i in range(len(cast)):
+            r2 = random.Random(seed * 101 + i * 7 + 3)
+            bl, t = [], r2.uniform(0.5, 4.0)
+            while t < LOOP - 2.5:
+                kind = r2.choices(["one", "double", "slow"], [8, 1, 1])[0]
+                bl.append((t, kind)); t += r2.uniform(3.0, 7.0) + (1.5 if kind == "slow" else 0)
+            ac, t = [], r2.uniform(4.0, 14.0)
+            while t < LOOP - 3.0:
+                ac.append((t, r2.choice(["hop", "stretch", "nod"]))); t += r2.uniform(14.0, 26.0)
+            self.blinks.append(bl); self.acts.append(ac)
 
     def _glow(self, img, x, y, r, col, b):
         R = int(r * 4); x0, y0 = int(x) - R, int(y) - R
@@ -110,6 +124,49 @@ class Night:
                 self._glow(img, fx, fy, r * 0.5, (255, 255, 255), 0.85)
         return img
 
+    @staticmethod
+    def _lid(u, close, hold, open_):
+        if u < 0 or u > close + hold + open_:
+            return 0.0
+        if u < close:
+            return u / close
+        if u < close + hold:
+            return 1.0
+        return 1.0 - (u - close - hold) / open_
+
+    def life(self, i, t, r):
+        """Pose extras for animal i at time t: blink, breathing and the small actions."""
+        tl = t % LOOP
+        b = 0.0
+        for t0, kind in self.blinks[i]:
+            u = tl - t0
+            if -0.1 < u < 2.0:
+                if kind == "slow":
+                    b = max(b, self._lid(u, 0.5, 0.7, 0.5))
+                else:
+                    b = max(b, self._lid(u, 0.09, 0.06, 0.12))
+                    if kind == "double":
+                        b = max(b, self._lid(u - 0.4, 0.09, 0.06, 0.12))
+        br = 0.018 * math.sin(2 * math.pi * tl / 4.0 + i * 1.3)       # slow breathing
+        sx, sy, dy, dtilt = 1 + br, 1 - br * 0.6, 0.0, 0.0
+        for t0, kind in self.acts[i]:
+            dur = {"hop": 0.9, "stretch": 1.8, "nod": 1.6}[kind]
+            u = (tl - t0) / dur
+            if 0 <= u <= 1:
+                e = math.sin(math.pi * u)
+                if kind == "hop":
+                    dy -= 0.22 * r * e; sy *= 1 + 0.05 * e; sx *= 1 - 0.03 * e
+                elif kind == "stretch":
+                    sy *= 1 + 0.08 * e; sx *= 1 - 0.04 * e
+                else:
+                    dtilt += 9 * math.sin(2 * math.pi * u) * e
+        return {"blink": b, "sx": sx, "sy": sy, "dy": dy, "_dtilt": dtilt}
+
+    def _pose(self, i, t, r, tilt, smile):
+        p = self.life(i, t, r)
+        p["tilt"] = tilt + p.pop("_dtilt"); p["sleepy"] = True; p["smile"] = smile
+        return p
+
     def items(self, t):
         w, h, n = self.w, self.h, len(self.cast)
         k = h / 720
@@ -120,8 +177,8 @@ class Night:
                 depth = (1 + math.sin(a)) / 2
                 x = w / 2 + w * 0.34 * math.cos(a)
                 y = h * 0.6 + h * 0.13 * depth + 10 * k * math.sin(2 * math.pi * t / 8.0 + i)
-                r = 95 * k * (0.62 + 0.5 * depth)
-                out.append((depth, (self.chars[name], x, y + 0.75 * r, r, {"tilt": 5 * math.sin(2 * math.pi * t / 12.0 + i), "sleepy": True, "smile": 0.35})))
+                r = 125 * k * (0.62 + 0.5 * depth)
+                out.append((depth, (self.chars[name], x, y + 0.75 * r, r, self._pose(i, t, r, 5 * math.sin(2 * math.pi * t / 12.0 + i), 0.35))))
         elif self.motion == "drift":
             for i, name in enumerate(self.cast):
                 laps = 1 if i % 2 else 2                              # 1 or 2 crossings per LOOP (seamless)
@@ -129,8 +186,8 @@ class Night:
                 x = (i / n * span + t / LOOP * laps * span) % span - 150 * k
                 y = h * (0.3 + 0.45 * ((i * 0.37) % 1)) + 22 * k * math.sin(2 * math.pi * t / 15.0 + i * 1.7)
                 depth = 0.35 + 0.65 * ((i * 0.53) % 1)
-                r = 85 * k * (0.7 + 0.5 * depth)
-                out.append((depth, (self.chars[name], x, y + 0.75 * r, r, {"tilt": 7 * math.sin(2 * math.pi * t / 20.0 + i), "sleepy": True, "smile": 0.35})))
+                r = 115 * k * (0.7 + 0.5 * depth)
+                out.append((depth, (self.chars[name], x, y + 0.75 * r, r, self._pose(i, t, r, 7 * math.sin(2 * math.pi * t / 20.0 + i), 0.35))))
         elif self.motion == "pose":                                   # thumbnail: a gentle arc in the upper half, text goes below
             for i, name in enumerate(self.cast):
                 off = i - (n - 1) / 2
@@ -142,8 +199,8 @@ class Night:
             for i, name in enumerate(self.cast[:3]):
                 x = w * (0.25 + 0.25 * i) + 20 * k * math.sin(2 * math.pi * t / 24.0 + i)
                 y = h * 0.55 + 26 * k * math.sin(2 * math.pi * t / (8.0 + 4 * i) + i * 1.7)
-                r = 130 * k * (1 + 0.03 * math.sin(2 * math.pi * t / 10.0 + i))
-                out.append((0.5 + 0.1 * i, (self.chars[name], x, y + 0.75 * r, r, {"tilt": 6 * math.sin(2 * math.pi * t / 15.0 + i), "sleepy": True, "smile": 0.3})))
+                r = 165 * k
+                out.append((0.5 + 0.1 * i, (self.chars[name], x, y + 0.75 * r, r, self._pose(i, t, r, 6 * math.sin(2 * math.pi * t / 15.0 + i), 0.3))))
         out.sort(key=lambda d: d[0])
         return [it for _, it in out]
 
