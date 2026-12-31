@@ -27,11 +27,12 @@ from sensory import voice as V                                   # noqa: E402
 
 FONT = ROOT / "assets" / "fonts" / "BebasNeue-Regular.ttf"
 GENRE = "march"
+THEME = "classic"          # set from --theme (forked render workers inherit it)
 
 
 def setup(seed: int, estimate=False):
     rnd = random.Random(seed)
-    pics = C.pictures(rnd)
+    pics = C.pictures(rnd, THEME)
     L = C.lines(pics)
     if estimate:              # preview without TTS: ~2.6 words/s
         files, dur = {}, {k: 0.4 + len(v.split()) / 2.6 for k, v in L.items()}
@@ -124,6 +125,11 @@ Subscribe for counting, colours, coloring games, lullabies and dance videos ever
 #coloringforkids #learncolors #coloringgame #colorsfortoddlers #toddlerlearning #preschool #happybearkids #kidsvideo #colours #educationalvideo"""
 
 
+TITLES = {   # no duration in titles (owner 27.12.2026)
+    "fruits": "Coloring Game with Happy Bear 🎨 Fruits & Veggies • Learn Colors for Toddlers • Banana, Strawberry & Rainbow",
+}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=None)
@@ -131,7 +137,10 @@ def main():
     ap.add_argument("--preview", default=None, help="comma separated seconds: render stills only")
     ap.add_argument("--procs", type=int, default=2)
     ap.add_argument("--no-voice", action="store_true", help="preview only: estimate line lengths, no TTS")
+    ap.add_argument("--theme", default="classic", help="classic | " + " | ".join(__import__("sensory.coloring_sets", fromlist=["x"]).THEMES))
     a = ap.parse_args()
+    global THEME
+    THEME = a.theme
     seed = a.seed if a.seed is not None else int(datetime.datetime.now().timestamp()) % 100000
     P, files = setup(seed, estimate=a.no_voice and bool(a.preview))
     print(f"plan: {P.total / 60:.1f} min, pictures {[p.name for p in P.pics]}")
@@ -149,7 +158,7 @@ def main():
     q.mkdir(parents=True, exist_ok=True)
     work = q / f"_coloring_work_{seed}"
     work.mkdir(exist_ok=True)
-    stem = f"sensory_coloring_{datetime.date.today():%Y%m%d}_{seed}"
+    stem = f"sensory_coloring_{'' if THEME == 'classic' else THEME + '_'}{datetime.date.today():%Y%m%d}_{seed}"
     silent = work / "video.mp4"
     print(f"🎬 rendering {P.total:.0f}s with {a.procs} processes …")
     if silent.exists() and silent.stat().st_size > 1_000_000:
@@ -164,16 +173,18 @@ def main():
     thumbnail(q / f"thumb_{stem}.png", P, seed)
     names = [p.name for p in P.pics if p.name != "rainbow"]
     nice = {"apple": "a red apple", "sun": "a sunny day", "fish": "a little fish", "house": "a house",
-            "balloons": "balloons", "bear": "Happy Bear himself"}
+            "balloons": "balloons", "bear": "Happy Bear himself", "banana": "a yellow banana", "strawberry": "a strawberry",
+            "carrot": "a crunchy carrot", "grapes": "grapes", "pumpkin": "a big pumpkin", "watermelon": "a watermelon slice",
+            "cherries": "two cherries", "eggplant": "an eggplant"}
     pics = ", ".join(nice[n] for n in names[:-1]) + " and " + nice[names[-1]]
     import yaml
     meta = {
-        "title": f"Coloring Game with Happy Bear 🎨 Learn Colors for Toddlers • Apple, Balloons & Rainbow • {round(P.total / 60)} Minutes",
+        "title": TITLES.get(THEME, "Coloring Game with Happy Bear 🎨 Learn Colors for Toddlers • Apple, Balloons & Rainbow"),
         "description": DESC.format(pics=pics),
         "tags": ["coloring for kids", "learn colors", "coloring game", "colors for toddlers", "colours for kids",
                  "toddler learning", "preschool", "learn colours", "rainbow colors", "happy bear kids", "kids coloring",
                  "educational video", "color names", "baby learning"],
-        "video_type": "sensory_coloring", "language": "en", "is_short": False, "status": "public",
+        "video_type": "sensory_coloring", "theme": THEME, "language": "en", "is_short": False, "status": "public",
         "made_for_kids": True, "ai_generated": False, "music_source": "procedural",
         "voice": "Kokoro af_heart (synthetic)", "seed": seed, "genre": GENRE, "duration_sec": int(P.total),
     }

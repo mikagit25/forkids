@@ -238,7 +238,13 @@ def _strings(ctx, t, alive):
     ctx.restore()
 
 
-def pictures(rnd: random.Random) -> list[Picture]:
+def pictures(rnd: random.Random, theme: str = "classic") -> list[Picture]:
+    if theme != "classic":                                   # series sets (coloring_sets.py), rainbow finale stays
+        from .coloring_sets import THEMES
+        P = THEMES[theme][1]()
+        first, rest = P[:1], P[1:]
+        rnd.shuffle(rest)
+        return first + rest + [_rainbow()]
     P = [
         Picture("apple", "What's this? It's an apple!", [
             Region("body", "red", apple_body, (420, 520), ask="What colour is the apple?"),
@@ -280,10 +286,14 @@ def pictures(rnd: random.Random) -> list[Picture]:
     first = P[:1]
     rest = P[1:]
     rnd.shuffle(rest)
-    return first + rest + [Picture("rainbow", "And now... a rainbow! Let's say the colours together!", [
+    return first + rest + [_rainbow()]
+
+
+def _rainbow():
+    return Picture("rainbow", "And now... a rainbow! Let's say the colours together!", [
         Region(f"r{k}", c, rainbow_band(k), (500 - (418 - k * 44), 640), quick=f"{c.capitalize()}!")
         for k, c in enumerate(["red", "orange", "yellow", "green", "blue", "purple"])
-    ], None, "Red, orange, yellow, green, blue, purple! A beautiful rainbow!", extra=lambda ctx, t, a: _rb_clouds(ctx))]
+    ], None, "Red, orange, yellow, green, blue, purple! A beautiful rainbow!", extra=lambda ctx, t, a: _rb_clouds(ctx))
 
 
 def _rb_clouds(ctx):
