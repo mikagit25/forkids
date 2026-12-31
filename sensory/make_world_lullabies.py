@@ -108,6 +108,7 @@ def main():
     ap.add_argument("--audio")
     ap.add_argument("--minutes", type=float, default=30)
     ap.add_argument("--seed", type=int, default=11)
+    ap.add_argument("--keep-audio", action="store_true", help="keep <stem>.wav/.json (for re-rendering the picture)")
     ap.add_argument("--scene", choices=["night", "mobile"], default="night")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
@@ -116,6 +117,10 @@ def main():
     if a.audio:
         wav = Path(a.audio); info = json.loads(wav.with_suffix(".json").read_text())
     else:
+        if a.seed == 11 and not a.audio:                    # default seed → a fresh one per run (rotation calls without --seed)
+            a.seed = int(__import__("time").time()) % 100000
+            rnd = random.Random(a.seed)
+            stem = f"sensory_world_lullabies_{date.today():%Y%m%d}_{a.seed}"
         order = rnd.sample(WORLD, len(WORLD))    # every video its own order; as many different songs as fit
         wav = out / f"{stem}.wav"
         info = render_medley(order, wav, a.seed, bpm=rnd.choice([68, 70, 72]), repeats=3, target_min=a.minutes, fill=True)
@@ -130,6 +135,9 @@ def main():
     thumb(out / f"thumb_{stem}.png", cast, a.seed)
     minutes = info["duration"] / 60
     write_meta(out, stem, songs, minutes, a.seed)
+    if not a.audio and not a.keep_audio:            # the 300 MB work wav must not stay in the publishing queue
+        wav.unlink(missing_ok=True)
+        wav.with_suffix(".json").unlink(missing_ok=True)
 
 
 def write_meta(out: Path, stem: str, songs, minutes: float, seed: int):
@@ -147,7 +155,11 @@ def write_meta(out: Path, stem: str, songs, minutes: float, seed: int):
     common = {"England", "Scotland", "USA", "United States", "Ireland"}
     clean = list(dict.fromkeys(c.split(" (")[0] for c in lands if "/" not in c))
     pick = [c for c in clean if c not in common] + [c for c in clean if c in common]
-    title = f"Lullabies of the World 🌍🌙 Gentle Cradle Songs from {pick[0]}, {pick[1]}, {pick[2]} & More for Babies"
+    c1, c2, c3 = pick[:3]
+    title = [f"Lullabies of the World 🌍🌙 Gentle Cradle Songs from {c1}, {c2}, {c3} & More for Babies",
+             f"Sleepy Lullabies from {c1}, {c2} and {c3} 🌙 World Cradle Songs for Babies",
+             f"Bedtime Around the World 🌍 Lullabies from {c1}, {c2} & {c3} for Babies & Toddlers",
+             f"{c1}, {c2} & {c3} Lullabies 🌙 Calm Cradle Songs of the World for Baby Sleep"][seed % 4]
     ex = []
     for k in dict.fromkeys(k for k, _ in uniq):
         if country(k) in common:
