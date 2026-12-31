@@ -342,12 +342,22 @@ scenes:
     title: Woman making Turkish Trophy cigarette cases in the kitchen of her East Side Tenement home. Food Scattered abou
     date: 1912 December.
     note: v.jpg checked
+    detail:
+    - 0.3
+    - 0.55
+    - 1.8
+  - file: curid:19781974
+    note: 'Popular Science Monthly 1911: boarding-house kitchen, Minnesota - lodgings of the period, not Mary''s'
   - file: loc:2018677052
     image: https://tile.loc.gov/storage-services/service/pnp/nclc/04200/04201v.jpg
     rights: Lewis Hine / NCLC - no known restrictions
     title: Yetta Leider, making hair-goods for Mowshowitz (of 178 E. 2nd St., N.Y., see photo 2878) 2nd floor front in di
     date: 1912 February.
     note: v.jpg checked
+    detail:
+    - 0.5
+    - 0.45
+    - 1.7
 - id: baker
   title: Doctor Baker
   narration: 'The health department sent one of its own doctors, Sara Josephine Baker. She knew typhoid well: it had killed her father and her brother, and afterwards, at sixteen, she had chosen medicine. On the twentieth of March 1907 she came back with policemen. Mary opened the door with a long fork in her hand, then fled out of the back of the house. They found her hiding in a shed. She came out fighting and swearing, Baker wrote, both of which she could do with appalling efficiency and vigour. In the ambulance to the Willard Parker Hospital, Baker had to sit on her to hold her down.
@@ -398,6 +408,30 @@ scenes:
   - file: curid:183921376
   - file: curid:69467752
   - file: curid:67736542
+    crop:
+    - 0.1
+    - 0.25
+    - 0.5
+    - 0.77
+  - file: curid:67736516
+    match: General Slocum
+    crop:
+    - 0.1
+    - 0.25
+    - 0.5
+    - 0.77
+  - file: curid:67736575
+    crop:
+    - 0.1
+    - 0.25
+    - 0.5
+    - 0.77
+  - file: curid:67736419
+    crop:
+    - 0.1
+    - 0.25
+    - 0.5
+    - 0.77
   - file: curid:689801
 - id: court
   title: The Most Dangerous Woman in America
@@ -462,11 +496,25 @@ scenes:
     page_url: https://wellcomecollection.org/works/waqewpnq
     rights: Public Domain Mark
     title: Nursery and Child's Hospital, New York. Coloured wood engraving.
+    detail:
+    - - 0.5
+      - 0.42
+      - 1.8
+    - - 0.68
+      - 0.55
+      - 1.8
   - file: web:wellcome:V0013993
     image: https://iiif.wellcomecollection.org/image/V0013993/full/max/0/default.jpg
     page_url: https://wellcomecollection.org/works/nq3drqht
     rights: Public Domain Mark
     title: Asylum for Lying-in-Women. Coloured wood engraving.
+    detail:
+    - - 0.42
+      - 0.42
+      - 1.8
+    - - 0.65
+      - 0.55
+      - 1.8
 - id: second-exile
   title: Twenty Three Years
   narration: 'Mary lived on the island for the rest of her life. She baked cakes and made jewellery from beads to sell to the staff and patients. In 1918 she was given a job in the hospital, and by 1925 she was working in its laboratory, washing bottles, recording results and helping with the tests, the same kind of tests that had condemned her. A young doctor, Alexandra Plavska, became her friend. Later, Mary was allowed day trips to the city, and she visited the Plavska family at home. Her colleagues remembered her as a dependable worker who was always on time.
@@ -493,6 +541,13 @@ scenes:
     page_url: https://wellcomecollection.org/works/fbw677c8
     rights: 'CC BY 4.0 (credit: Wellcome Collection)'
     title: 'World War One: interior of mobile bacteriological laboratory'
+  - file: curid:146496117
+    note: typhoid vaccine laboratory, Netherlands, 1915
+  - file: curid:146496121
+    match: washing bottles
+    note: Netherlands, 1915
+  - file: curid:146496127
+    note: Netherlands, 1915
   - file: web:nlm:101395469
     image: https://collections.nlm.nih.gov/jpg/nlm:nlmuid-101395469-img
     page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101395469-img
@@ -599,6 +654,16 @@ scenes:
     page_url: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101448238-img
     rights: NLM believes this item to be in the public domain
     title: '[Interior of hospital ward]'
+    detail:
+    - - 0.35
+      - 0.55
+      - 1.7
+    - - 0.7
+      - 0.55
+      - 1.7
+    - - 0.5
+      - 0.35
+      - 2.0
 - id: baker-later
   title: Saving the Babies
   narration: 'Josephine Baker went on to become one of the great figures of American public health. In Hell''s Kitchen, then the worst slum in New York, she and her nurses taught mothers how to feed, clothe and clean their babies, and set up a station that gave out clean milk. She made single doses of eye drops that protected newborns from blindness, and the number of babies blinded each year fell from about three hundred to three. In 1917 she pointed out that a baby born in the United States was more likely to die than a soldier fighting in the First World War.
@@ -733,9 +798,21 @@ scenes:
   - Riverside Hospital ruins
   images:
   - file: curid:133189787
+    detail:
+    - 0.5
+    - 0.5
+    - 1.7
   - file: curid:96235362
+    detail:
+    - 0.6
+    - 0.5
+    - 1.7
   - file: curid:90539603
   - file: curid:96235541
+    detail:
+    - 0.5
+    - 0.5
+    - 1.7
 tags:
 - Typhoid Mary
 - Mary Mallon
