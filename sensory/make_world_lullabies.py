@@ -129,6 +129,10 @@ def main():
         render_night(out / f"{stem}.mp4", wav, songs, a.seed)
     thumb(out / f"thumb_{stem}.png", cast, a.seed)
     minutes = info["duration"] / 60
+    write_meta(out, stem, songs, minutes, a.seed)
+
+
+def write_meta(out: Path, stem: str, songs, minutes: float, seed: int):
     seen, uniq = set(), []
     for k, s, e in songs:
         if (k, s) not in seen:
@@ -138,9 +142,23 @@ def main():
     lands = list(dict.fromkeys(country(k) for k, _ in uniq))
     origins = "\n".join(f"• {TUNES[k]['title']} — {TUNES[k].get('origin', 'traditional / public domain')}"
                         for k in dict.fromkeys(k for k, _ in uniq))
+    # title from the countries really in this video (owner rule: titles must match the content); English-speaking
+    # countries last so the title shows the variety
+    common = {"England", "Scotland", "USA", "United States", "Ireland"}
+    clean = list(dict.fromkeys(c.split(" (")[0] for c in lands if "/" not in c))
+    pick = [c for c in clean if c not in common] + [c for c in clean if c in common]
+    title = f"Lullabies of the World 🌍🌙 Gentle Cradle Songs from {pick[0]}, {pick[1]}, {pick[2]} & More for Babies"
+    ex = []
+    for k in dict.fromkeys(k for k, _ in uniq):
+        if country(k) in common:
+            continue
+        ex.append(f"{TUNES[k]['title'].split(' (')[0]} from {country(k)}")
+        if len(ex) == 4:
+            break
+    examples = ", ".join(ex[:-1]) + " and " + ex[-1]
     desc = f"""🌍🌙 Lullabies from around the world for babies and toddlers: gentle cradle songs from {', '.join(lands[:-1])} and {lands[-1]}, played softly on music box, harp, celesta, kalimba, felt piano and flute while sleepy animal friends float and circle under the moon: in a starry sky, over the night sea, among fireflies and in softly falling snow.
 
-For hundreds of years parents everywhere have sung their children to sleep. Each country has its own lullabies, and many of them are still sung today: a Welsh mother's Suo Gân, the Japanese Edo Komoriuta, the French Au clair de la lune, the Māori Hine e Hine. In this bedtime video every lullaby is played three times, each time with a different instrument and a softer accompaniment, and a small caption shows where it comes from. The picture stays dark, slow and calm, with nothing sudden or bright, so it can be part of a quiet bedtime routine.
+For hundreds of years parents everywhere have sung their children to sleep. Each country has its own lullabies, and many of them are still sung today. In this video you will hear {examples}, and more. In this bedtime video every lullaby is played three times, each time with a different instrument and a softer accompaniment, and a small caption shows where it comes from. The picture stays dark, slow and calm, with nothing sudden or bright, so it can be part of a quiet bedtime routine.
 
 Lullabies:
 {chapters}
@@ -161,13 +179,12 @@ All melodies are traditional or by composers who died long ago (public domain). 
 Subscribe for more lullabies, counting songs and calm videos every week! 🐻💛
 
 #lullaby #lullabiesforbabies #worldlullabies #babysleep #bedtimemusic #musicbox #happybearkids"""
-    meta = {"title": "Lullabies of the World 🌍🌙 Gentle Cradle Songs from Japan, Wales, France & More for Babies",
+    meta = {"title": title,
             "description": desc,
-            "tags": ["lullabies of the world", "world lullabies", "lullaby", "lullabies for babies", "baby sleep music",
-                     "cradle song", "bedtime music", "music box lullaby", "suo gan", "edo komoriuta", "au clair de la lune",
-                     "hine e hine", "skye boat song", "rock a bye baby", "brahms lullaby", "sleep music for babies",
-                     "night sky", "happy bear kids"],
-            "video_type": "sensory_world_lullabies", "seed": a.seed, "genre": "lullaby", "duration_sec": int(minutes * 60),
+            "tags": (["lullabies of the world", "world lullabies", "lullaby", "lullabies for babies", "baby sleep music",
+                      "cradle song", "bedtime music", "music box lullaby", "sleep music for babies", "night sky", "happy bear kids"]
+                     + [TUNES[k]["title"].split(" (")[0].lower() for k in dict.fromkeys(k for k, _ in uniq)])[:40],
+            "video_type": "sensory_world_lullabies", "seed": seed, "genre": "lullaby", "duration_sec": int(minutes * 60),
             "songs": [TUNES[k]["title"] for k, _ in uniq], "countries": lands,
             "music_note": "Public-domain / traditional melodies (Wikipedia score blocks compiled with LilyPond, see sensory/sensory/pd_trad); arrangement and recording synthesized in code",
             "language": "en", "is_short": False, "status": "public", "made_for_kids": True, "ai_generated": False,
@@ -175,6 +192,7 @@ Subscribe for more lullabies, counting songs and calm videos every week! 🐻�
     assert len(desc.split()) >= 200, len(desc.split())
     (out / f"meta_{stem}.yaml").write_text(yaml.dump(meta, allow_unicode=True, sort_keys=False))
     print(out / f"{stem}.mp4", f"{minutes:.1f} min", len(uniq), "lullabies from", len(lands), "countries")
+    print("  ", title)
 
 
 if __name__ == "__main__":
