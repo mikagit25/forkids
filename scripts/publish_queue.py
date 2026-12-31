@@ -433,7 +433,8 @@ def _save_type_history(history: dict):
 
 
 # 8.12.2026 owner: alternate THEMES between slots (not a week of peek-a-boo / colours in a row).
-EN_THEMES = (("colors", ("sensory_coloring", "sensory_sorting", "sensory_colors", "color_")),
+EN_THEMES = (("opposites", ("sensory_opposites", "sensory_bigsmall")),     # 31.12.2026 Opposites with Happy Bear
+             ("colors", ("sensory_coloring", "sensory_sorting", "sensory_colors", "color_")),
              ("letters", ("abctrain", "alphabet", "abc_")),
              ("counting", ("counting", "sensory_train", "carousel", "sensory_cars_", "sensory_planes_", "number")),
              ("sleep", ("sensory_sleep", "lullab", "sleep")),
@@ -621,7 +622,7 @@ def main():
                 rank = 6
                 # 25.12.2026 analytics (Dec): lullabies 743 views/7 d, 1164/14 d; Number Train 513/4 d, 1080/18 d; colours 1211/16 d;
                 # 12-min Bounce 1221/30 d; short "Count 1 to 10 with X & Y" only 4-377 -> lullabies up to 0, Bounce 1, short counting down to 2
-                for pat, r in (("sensory_coloring", 0), ("sensory_sorting", 0), ("sensory_train", 0), ("sensory_carousel", 0), ("sensory_cars_", 0), ("sensory_planes_", 0), ("sensory_abctrain", 0), ("sensory_colors", 0), ("sensory_sleep", 0), ("lullab", 0),
+                for pat, r in (("sensory_opposites", 0), ("sensory_bigsmall", 0), ("sensory_coloring", 0), ("sensory_sorting", 0), ("sensory_train", 0), ("sensory_carousel", 0), ("sensory_cars_", 0), ("sensory_planes_", 0), ("sensory_abctrain", 0), ("sensory_colors", 0), ("sensory_sleep", 0), ("lullab", 0),
                                ("_bounce_", 1), ("sensory_vehicles", 1), ("sensory_stars", 1), ("counting", 2), ("highcontrast", 2), ("peekaboo", 2),
                                ("aquarium", 3), ("_march_", 4),
                                ("_calypso_", 5), ("_disco_", 8)):

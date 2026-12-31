@@ -3,7 +3,7 @@
 them, not necessarily tied to days").
 
 Target mix per 16 long videos (= 4 weeks at 4 slots/week), from the December analytics:
-    sleep 5 · coloring 3 · counting 3 · colors 2 · variety 3
+    sleep 5 · coloring 3 · counting 3 · opposites 2 · colors 2 · variety 1   (opposites added 31.12.2026)
 Every run looks at the stock of each category (unscheduled videos in output/queue + videos already uploaded ahead
 in data/schedule_ahead.json with a future slot). If the useful stock is below STOCK_MAX it makes ONE video of the
 category with the biggest shortfall (ties → order above), rotating sub-formats inside the category.
@@ -31,12 +31,13 @@ STATE = ROOT / "data" / "kids_rotation.json"
 SENS = ROOT / "sensory"
 STOCK_MAX = 18                 # ≈ 4.5 weeks of useful videos (schedule_ahead keeps 4 weeks uploaded)
 
-TARGET = {"sleep": 5, "coloring": 3, "counting": 3, "colors": 2, "variety": 3}
+TARGET = {"sleep": 5, "coloring": 3, "counting": 3, "opposites": 2, "colors": 2, "variety": 1}
 PATTERNS = {
     "sleep": ("sensory_sleep", "lullab", "world_lullabies"),
     "coloring": ("sensory_coloring",),
     "counting": ("sensory_train", "sensory_carousel", "sensory_planes", "sensory_cars_", "sensory_counting"),
     "colors": ("sensory_colors",),
+    "opposites": ("sensory_opposites", "sensory_bigsmall"),
     "variety": ("sensory_stars", "sensory_sorting", "sensory_vehicles", "sensory_abctrain", "sensory_dance_bounce"),
 }
 SUBS = {
@@ -97,6 +98,14 @@ def coloring_theme(state) -> str | None:
     return min(free, key=lambda t: used.get(t, "2000-01-01")) if free else None
 
 
+def opposites_pair(state) -> str:
+    """Least recently made pair (pilots of 31.12.2026 count as made)."""
+    sys.path.insert(0, str(SENS))
+    from sensory.opposites import PAIRS
+    used = state.setdefault("opposites_used", {k: "2026-12-31" for k in ("big", "tall", "long", "one", "full", "up", "fast")})
+    return min(PAIRS, key=lambda k: used.get(k, "2000-01-01"))
+
+
 def plan(state, st) -> list[tuple[str, list[str], str]]:
     """Candidates in order of shortfall: (category, command, sub-label)."""
     total = sum(st.values())
@@ -114,6 +123,9 @@ def plan(state, st) -> list[tuple[str, list[str], str]]:
             th = coloring_theme(state)
             if th:
                 out.append((cat, ["python3", "make_coloring_video.py", "--theme", th, *q], th))
+        elif cat == "opposites":
+            pr = opposites_pair(state)
+            out.append((cat, ["python3", "make_opposites_video.py", "--pair", pr, *q], pr))
         elif cat == "colors":
             out.append((cat, ["python3", "make_colors_video.py", *q], "colors"))
         else:
@@ -155,6 +167,8 @@ def main():
             state["last_sub"][cat] = sub
             if cat == "coloring":
                 state.setdefault("coloring_used", {})[sub] = dt.date.today().isoformat()
+            if cat == "opposites":
+                state.setdefault("opposites_used", {})[sub] = dt.date.today().isoformat()
             STATE.write_text(json.dumps(state, indent=1))
             print(f"   done: {cat} / {sub}")
             return

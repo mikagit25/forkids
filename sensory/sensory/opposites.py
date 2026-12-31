@@ -503,7 +503,279 @@ class FastSlow(Pair):
             R.text(ctx, "slow", x, y, 100 * (0.5 + 0.5 * a), (0.35, 0.75, 0.3))
 
 
-PAIRS = {p.key: p for p in (BigSmall, TallShort, LongShort, OneMany, FullEmpty, UpDown, FastSlow)}
+class OpenClosed(Pair):
+    key, a, b = "open", "open", "closed"
+    rounds = 12
+    ITEMS = {"door": ("door", "doors"), "box": ("box", "boxes"), "book": ("book", "books"),
+             "umbrella": ("umbrella", "umbrellas"), "window": ("window", "windows"), "eyes": ("bear", "bears")}
+
+    def items(self): return list(self.ITEMS)
+    def spoken(self, item): return self.ITEMS[item]
+    def q(self, s, pl, w): return f"Which {s} has open eyes?" if s == "bear" and w == "open" else (
+        f"Which {s} has closed eyes?" if s == "bear" else f"Which {s} is {w}?")
+    def ans(self, s, pl, w): return f"This one! Eyes {w}!" if s == "bear" else f"This one! This {s} is {w}!"
+    def other(self, s, pl, w): return f"And these eyes are {w}!" if s == "bear" else f"And this {s} is {w}!"
+    def wrong(self, s, pl, w): return f"No, no! These eyes are {w}!" if s == "bear" else f"No, no! This {s} is {w}!"
+
+    def draw(self, ctx, item, side, slot, t, var):
+        x, f = SLOT_X[slot], FLOOR
+        op = side == "a"
+        if item == "door":
+            _shape(ctx, _rr(x - 200, f - 520, 400, 520, 10), COL["yellow"] if var % 2 else COL["pink"])
+            _shape(ctx, _rr(x - 130, f - 430, 260, 430, 10), (0.25, 0.2, 0.3) if op else COL["brown"])
+            if op:
+                _shape(ctx, _poly([(x - 130, f - 430), (x - 230, f - 470), (x - 230, f + 30), (x - 130, f)]), COL["brown"])
+                _shape(ctx, _circ(x - 210, f - 210, 12), COL["yellow"], 6)
+            else:
+                _shape(ctx, _circ(x + 90, f - 210, 16), COL["yellow"], 6)
+            _shape(ctx, _poly([(x - 240, f - 520), (x, f - 660), (x + 240, f - 520)]), COL["red"])
+            return x, f - 680
+        if item == "box":
+            c = COL["blue"] if var % 2 else COL["orange"]
+            if op:
+                _shape(ctx, _poly([(x - 170, f - 300), (x + 170, f - 300), (x + 130, f - 360), (x - 130, f - 360)]), (0.3, 0.22, 0.2))
+                _shape(ctx, _poly([(x - 170, f - 300), (x - 170, f - 560), (x - 130, f - 600), (x - 130, f - 360)]), c)
+                for k, cc in enumerate(("red", "yellow", "green")):
+                    _shape(ctx, _circ(x - 60 + k * 60, f - 330 - 12 * math.sin(t * 3 + k), 38), COL[cc], 7)
+            else:
+                _shape(ctx, _poly([(x - 185, f - 300), (x + 185, f - 300), (x + 185, f - 340), (x - 185, f - 340)]), c)
+            _shape(ctx, _rr(x - 170, f - 300, 340, 300, 10), c)
+            _shape(ctx, _rr(x - 25, f - 300, 50, 300, 4), COL["red"], 7)
+            return x, f - (620 if op else 370)
+        if item == "book":
+            if op:
+                _shape(ctx, _poly([(x - 300, f - 260), (x, f - 230), (x + 300, f - 260), (x + 300, f - 20), (x, f), (x - 300, f - 20)]), COL["red"])
+                _shape(ctx, _poly([(x - 280, f - 270), (x - 5, f - 245), (x - 5, f - 25), (x - 280, f - 45)]), (1, 1, 1), 8)
+                _shape(ctx, _poly([(x + 280, f - 270), (x + 5, f - 245), (x + 5, f - 25), (x + 280, f - 45)]), (1, 1, 1), 8)
+                ctx.save(); ctx.set_source_rgb(0.6, 0.6, 0.7); ctx.set_line_width(6)
+                for k in range(4):
+                    yy = f - 215 + k * 40
+                    ctx.move_to(x - 240, yy - 5); ctx.line_to(x - 40, yy + 10); ctx.move_to(x + 40, yy + 10); ctx.line_to(x + 240, yy - 5)
+                ctx.stroke(); ctx.restore()
+                return x, f - 300
+            _shape(ctx, _rr(x - 170, f - 90, 340, 90, 12), COL["red"])
+            _shape(ctx, _rr(x - 150, f - 70, 300, 50, 6), (1, 1, 1), 6)
+            _shape(ctx, _rr(x - 170, f - 110, 340, 40, 12), COL["red"])
+            return x, f - 140
+        if item == "umbrella":
+            c = COL["purple"] if var % 2 else COL["blue"]
+            _shape(ctx, _rr(x - 8, f - 520, 16, 470, 6), COL["brown"], 7)
+            ctx.save(); ctx.set_source_rgb(*OUT); ctx.set_line_width(14); ctx.arc_negative(x - 40, f - 50, 40, 0, math.pi); ctx.stroke(); ctx.restore()
+            if op:
+                ctx2 = lambda c_: (c_.move_to(x - 300, f - 440), c_.curve_to(x - 260, f - 720, x + 260, f - 720, x + 300, f - 440),
+                                   c_.curve_to(x + 250, f - 470, x + 200, f - 470, x + 150, f - 440),
+                                   c_.curve_to(x + 100, f - 470, x + 50, f - 470, x, f - 440),
+                                   c_.curve_to(x - 50, f - 470, x - 100, f - 470, x - 150, f - 440),
+                                   c_.curve_to(x - 200, f - 470, x - 250, f - 470, x - 300, f - 440))
+                _shape(ctx, ctx2, c)
+                return x, f - 680
+            _shape(ctx, lambda c_: (c_.move_to(x, f - 600), c_.curve_to(x + 60, f - 500, x + 50, f - 330, x + 15, f - 250),
+                                    c_.line_to(x - 15, f - 250), c_.curve_to(x - 50, f - 330, x - 60, f - 500, x, f - 600)), c)
+            return x, f - 620
+        if item == "window":
+            _shape(ctx, _rr(x - 190, f - 560, 380, 380, 12), COL["brown"])
+            _shape(ctx, _rr(x - 160, f - 530, 320, 320, 8), (0.65, 0.85, 1.0))
+            ctx.save(); C._rrect(ctx, x - 160, f - 530, 320, 320, 8); ctx.clip()
+            _shape(ctx, _circ(x + 70, f - 450, 45), COL["yellow"], 7)
+            ctx.restore()
+            if op:
+                _shape(ctx, _poly([(x - 160, f - 530), (x - 280, f - 560), (x - 280, f - 180), (x - 160, f - 210)]), COL["green"])
+                _shape(ctx, _poly([(x + 160, f - 530), (x + 280, f - 560), (x + 280, f - 180), (x + 160, f - 210)]), COL["green"])
+            else:
+                _shape(ctx, _rr(x - 160, f - 530, 160, 320, 4), COL["green"])
+                _shape(ctx, _rr(x, f - 530, 160, 320, 4), COL["green"])
+            _shape(ctx, _rr(x - 210, f - 190, 420, 30, 8), COL["brown"], 8)
+            return x, f - 590
+        # bear eyes
+        y = f - 260
+        for dx in (-150, 150):
+            _shape(ctx, _circ(x + dx, y - 160, 70), COL["brown"])
+        _shape(ctx, _circ(x, y, 230), COL["brown"])
+        _shape(ctx, _ell(x, y + 70, 100, 75), (1, 1, 1))
+        ctx.save(); ctx.set_source_rgb(*OUT); C._ellipse(ctx, x, y + 40, 32, 22); ctx.fill(); ctx.restore()
+        for dx in (-85, 85):
+            if op:
+                F.eye(ctx, x + dx, y - 50, 34, (0, 0), F.blink_amount(t, 3))
+            else:
+                F.sleepy_eye(ctx, x + dx, y - 50, 34)
+        return x, y - 260
+
+    def label_pos(self, side, slot, anchor, t):
+        return SLOT_X[slot], FLOOR + 150
+
+    def label(self, R, ctx, side, x, y, a):
+        if side == "a":
+            R.text(ctx, "OPEN", x, y, 140 * (0.5 + 0.5 * a), (1.0, 0.45, 0.2))
+        else:
+            R.text(ctx, "closed", x, y, 110 * (0.5 + 0.5 * a), (0.4, 0.4, 0.75))
+
+
+class InOut(Pair):
+    key, a, b = "in", "in", "out"
+
+    def __init__(self):
+        self.pics = pool(); self.bb = {k: _bbox(p) for k, p in self.pics.items()}
+
+    def items(self): return [k for k in self.pics if k in (
+        "pig", "chick", "cow", "duck", "frog", "crab", "octopus", "turtle", "bear", "apple", "banana", "strawberry",
+        "pumpkin", "fish", "starfish", "ladybug", "carrot", "jellyfish")]
+    def spoken(self, item): return NAMES[item]
+    def q(self, s, pl, w): return f"Which {s} is in the box?" if w == "in" else f"Which {s} is out of the box?"
+    def ans(self, s, pl, w): return f"This one! The {s} is in the box!" if w == "in" else f"This one! The {s} is out of the box!"
+    def other(self, s, pl, w): return f"And this {s} is in the box!" if w == "in" else f"And this {s} is out of the box!"
+    def wrong(self, s, pl, w): return f"No, no! This {s} is in the box!" if w == "in" else f"No, no! This {s} is out of the box!"
+
+    def _box_back(self, ctx, x, c):
+        _shape(ctx, _poly([(x - 190, FLOOR - 280), (x + 190, FLOOR - 280), (x + 150, FLOOR - 340), (x - 150, FLOOR - 340)]), (0.32, 0.24, 0.2))
+
+    def _box_front(self, ctx, x, c):
+        _shape(ctx, _rr(x - 190, FLOOR - 280, 380, 280, 12), c)
+        _shape(ctx, _poly([(x - 190, FLOOR - 280), (x - 250, FLOOR - 380), (x - 150, FLOOR - 340)]), c, 9)
+        _shape(ctx, _poly([(x + 190, FLOOR - 280), (x + 250, FLOOR - 380), (x + 150, FLOOR - 340)]), c, 9)
+
+    def draw(self, ctx, item, side, slot, t, var):
+        x = SLOT_X[slot]
+        c = COL["orange"] if var % 2 else (0.85, 0.65, 0.42)
+        pic, bb = self.pics[item], self.bb[item]
+        self._box_back(ctx, x, c)
+        if side == "a":
+            peek = 10 * math.sin(t * 2.2)
+            draw_pic(ctx, pic, bb, x, FLOOR - 190 + peek, 300, t)
+            self._box_front(ctx, x, c)
+            return x, FLOOR - 520 + peek
+        self._box_front(ctx, x, c)
+        ox = x + (300 if slot == 1 else 300)
+        hop = 12 * abs(math.sin(t * 2.5))
+        draw_pic(ctx, pic, bb, ox, FLOOR - hop, 230, t)
+        return ox, FLOOR - 260 - hop
+
+    def label_pos(self, side, slot, anchor, t):
+        return (SLOT_X[slot], FLOOR + 150) if side == "a" else (anchor[0], FLOOR + 150)
+
+    def label(self, R, ctx, side, x, y, a):
+        if side == "a":
+            R.text(ctx, "IN", x, y, 150 * (0.5 + 0.5 * a), (1.0, 0.45, 0.2))
+        else:
+            R.text(ctx, "OUT", x, y, 130 * (0.5 + 0.5 * a), (0.3, 0.55, 0.95))
+
+
+class HotCold(Pair):
+    """Different things on each side: (hot thing, cold thing). spoken() returns (hot name, cold name)."""
+    key, a, b = "hot", "hot", "cold"
+    rounds = 12
+    ITEMS = {"fire_ice": ("fire", "ice cube"), "sun_snow": ("sun", "snowflake"), "soup_icecream": ("soup", "ice cream"),
+             "tea_snowman": ("teapot", "snowman"), "cocoa_lolly": ("cocoa", "ice lolly")}
+
+    def items(self): return list(self.ITEMS)
+    def spoken(self, item): return self.ITEMS[item]
+    def intro(self, s, pl): return f"Look! The {s} and the {pl}!"
+    def q(self, s, pl, w): return f"Which one is {w}?"
+    def ans(self, s, pl, w): return f"This one! The {s if w == 'hot' else pl} is {w}!"
+    def other(self, s, pl, w): return f"And the {s if w == 'hot' else pl} is {w}!"
+    def wrong(self, s, pl, w): return f"No, no! The {s if w == 'hot' else pl} is {w}!"
+
+    def _steam(self, ctx, x, y, t):
+        ctx.save(); ctx.set_source_rgba(0.62, 0.68, 0.80, 0.9); ctx.set_line_width(14); ctx.set_line_cap(1)
+        for k in range(3):
+            xx = x - 60 + k * 60
+            ph = t * 2 + k
+            ctx.move_to(xx, y)
+            ctx.curve_to(xx + 25 * math.sin(ph), y - 50, xx - 25 * math.sin(ph), y - 100, xx + 15 * math.sin(ph), y - 150)
+        ctx.stroke()
+        ctx.set_source_rgba(*OUT, 0.35); ctx.set_line_width(3)
+        ctx.restore()
+
+    def draw(self, ctx, item, side, slot, t, var):
+        x, f = SLOT_X[slot], FLOOR
+        hot = side == "a"
+        if item == "fire_ice":
+            if hot:
+                for a_ in (-0.4, 0.4):
+                    _shape(ctx, _rr(x - 170, f - 60, 340, 55, 25), COL["brown"])
+                fl = 1 + 0.1 * math.sin(t * 8)
+                _shape(ctx, lambda c: (c.move_to(x, f - 60 - 330 * fl), c.curve_to(x + 190, f - 250, x + 150, f - 60, x, f - 60),
+                                       c.curve_to(x - 150, f - 60, x - 190, f - 250, x, f - 60 - 330 * fl)), COL["orange"])
+                _shape(ctx, lambda c: (c.move_to(x, f - 60 - 190 / fl), c.curve_to(x + 90, f - 150, x + 70, f - 70, x, f - 70),
+                                       c.curve_to(x - 70, f - 70, x - 90, f - 150, x, f - 60 - 190 / fl)), COL["yellow"], 8)
+                return x, f - 420
+            _shape(ctx, _rr(x - 150, f - 300, 300, 290, 40), (0.75, 0.9, 1.0))
+            _shape(ctx, _rr(x - 110, f - 260, 90, 50, 20), (0.95, 0.99, 1.0), 0.1)
+            F.face(ctx, x, f - 150, 90, t=t, seed=12, smile=0.6)
+            return x, f - 340
+        if item == "sun_snow":
+            if hot:
+                for k in range(12):
+                    a_ = k * math.pi / 6 + t * 0.4
+                    _shape(ctx, _poly([(x + 170 * math.cos(a_ - 0.13), f - 300 + 170 * math.sin(a_ - 0.13)),
+                                       (x + 250 * math.cos(a_), f - 300 + 250 * math.sin(a_)),
+                                       (x + 170 * math.cos(a_ + 0.13), f - 300 + 170 * math.sin(a_ + 0.13))]), COL["orange"], 8)
+                _shape(ctx, _circ(x, f - 300, 160), COL["yellow"])
+                F.face(ctx, x, f - 295, 120, t=t, seed=13)
+                return x, f - 560
+            ctx.save(); ctx.translate(x, f - 280); ctx.rotate(t * 0.3)
+            for k in range(6):
+                ctx.save(); ctx.rotate(k * math.pi / 3)
+                _shape(ctx, _rr(-18, -230, 36, 230, 14), (0.82, 0.93, 1.0), 8)
+                for d in (-1, 1):
+                    _shape(ctx, _poly([(0, -150), (d * 70, -200), (d * 80, -185), (0, -120)]), (0.82, 0.93, 1.0), 7)
+                ctx.restore()
+            _shape(ctx, _circ(0, 0, 50), (0.82, 0.93, 1.0), 8)
+            ctx.restore()
+            return x, f - 530
+        if item == "soup_icecream":
+            if hot:
+                _shape(ctx, lambda c: (c.move_to(x - 250, f - 230), c.curve_to(x - 230, f + 10, x + 230, f + 10, x + 250, f - 230), c.close_path()),
+                       COL["red"])
+                _shape(ctx, _ell(x, f - 230, 250, 40), COL["orange"])
+                self._steam(ctx, x, f - 290, t)
+                return x, f - 460
+            _shape(ctx, _poly([(x - 90, f - 260), (x + 90, f - 260), (x, f)]), COL["orange"])
+            for k, cc in enumerate(("pink", "brown")):
+                _shape(ctx, _circ(x, f - 300 - k * 120, 95), COL[cc])
+            F.face(ctx, x, f - 295, 70, t=t, seed=14, smile=0.6)
+            return x, f - 530
+        if item == "tea_snowman":
+            if hot:
+                _shape(ctx, _ell(x + 200, f - 250, 90, 30, -0.7), COL["pink"])
+                _shape(ctx, _ell(x, f - 190, 200, 180), COL["pink"])
+                _shape(ctx, lambda c: (c.new_sub_path(), c.arc(x - 210, f - 200, 70, math.pi * 0.5, math.pi * 1.5)), COL["pink"])
+                _shape(ctx, _ell(x, f - 360, 110, 30), COL["red"])
+                _shape(ctx, _circ(x, f - 400, 26), COL["red"], 8)
+                F.face(ctx, x, f - 190, 110, t=t, seed=15)
+                self._steam(ctx, x + 250, f - 300, t)
+                return x + 120, f - 470
+            for k, r in enumerate((160, 120, 85)):
+                yy = f - 160 - (0, 250, 440)[k]
+                _shape(ctx, _circ(x, yy, r), (1, 1, 1))
+            _shape(ctx, _poly([(x - 10, f - 595), (x + 90, f - 585), (x - 10, f - 575)]), COL["orange"], 7)
+            _shape(ctx, _rr(x - 75, f - 700, 150, 30, 8), COL["blue"], 8)
+            _shape(ctx, _rr(x - 50, f - 790, 100, 95, 10), COL["blue"], 8)
+            _eyes(ctx, [(x - 35, f - 620), (x + 35, f - 620)], 16, t)
+            return x, f - 810
+        # cocoa / ice lolly
+        if hot:
+            _shape(ctx, _rr(x - 150, f - 330, 300, 330, 40), COL["purple"] if var % 2 else COL["red"])
+            ctx.save(); ctx.set_source_rgb(*OUT); ctx.set_line_width(22); ctx.arc(x + 160, f - 170, 70, -math.pi / 2, math.pi / 2); ctx.stroke(); ctx.restore()
+            _shape(ctx, _ell(x, f - 330, 150, 30), COL["brown"])
+            F.face(ctx, x, f - 170, 95, t=t, seed=16)
+            self._steam(ctx, x, f - 380, t)
+            return x, f - 560
+        _shape(ctx, _rr(x - 20, f - 200, 40, 200, 12), (0.96, 0.85, 0.6), 8)
+        _shape(ctx, _rr(x - 110, f - 560, 220, 380, 100), COL["pink"] if var % 2 else COL["blue"])
+        F.face(ctx, x, f - 390, 85, t=t, seed=17, smile=0.6)
+        return x, f - 590
+
+    def label_pos(self, side, slot, anchor, t):
+        return SLOT_X[slot], FLOOR + 150
+
+    def label(self, R, ctx, side, x, y, a):
+        if side == "a":
+            R.text(ctx, "HOT", x, y, 150 * (0.5 + 0.5 * a), (0.95, 0.25, 0.15))
+        else:
+            R.text(ctx, "COLD", x, y, 130 * (0.5 + 0.5 * a), (0.55, 0.82, 1.0))
+
+
+PAIRS = {p.key: p for p in (BigSmall, TallShort, LongShort, OneMany, FullEmpty, UpDown, FastSlow, OpenClosed, InOut, HotCold)}
 
 
 # ================================================================ script & timeline
@@ -627,7 +899,8 @@ def _ease(u):
 BG = {"big": ((0.99, 0.90, 0.72), (1.0, 0.96, 0.86)), "tall": ((0.80, 0.90, 1.0), (0.93, 0.97, 1.0)),
       "long": ((0.95, 0.88, 1.0), (0.99, 0.96, 1.0)), "one": ((1.0, 0.88, 0.90), (1.0, 0.96, 0.96)),
       "full": ((0.86, 0.97, 0.90), (0.95, 1.0, 0.96)), "up": ((0.70, 0.86, 1.0), (0.90, 0.96, 1.0)),
-      "fast": ((1.0, 0.93, 0.75), (1.0, 0.98, 0.90))}
+      "fast": ((1.0, 0.93, 0.75), (1.0, 0.98, 0.90)), "open": ((0.92, 0.88, 1.0), (0.98, 0.96, 1.0)),
+      "in": ((1.0, 0.92, 0.80), (1.0, 0.97, 0.92)), "hot": ((0.85, 0.92, 1.0), (1.0, 0.92, 0.85))}
 
 
 class Renderer:
