@@ -131,6 +131,13 @@ class Night:
                 depth = 0.35 + 0.65 * ((i * 0.53) % 1)
                 r = 85 * k * (0.7 + 0.5 * depth)
                 out.append((depth, (self.chars[name], x, y + 0.75 * r, r, {"tilt": 7 * math.sin(2 * math.pi * t / 20.0 + i), "sleepy": True, "smile": 0.35})))
+        elif self.motion == "pose":                                   # thumbnail: a gentle arc in the upper half, text goes below
+            for i, name in enumerate(self.cast):
+                off = i - (n - 1) / 2
+                x = w / 2 + off * w * 0.155
+                y = h * (0.25 + 0.05 * off * off)
+                r = 82 * k
+                out.append((0.5, (self.chars[name], x, y + 0.75 * r, r, {"tilt": 4 * off, "sleepy": True, "smile": 0.4})))
         else:                                                         # sway: three friends side by side
             for i, name in enumerate(self.cast[:3]):
                 x = w * (0.25 + 0.25 * i) + 20 * k * math.sin(2 * math.pi * t / 24.0 + i)

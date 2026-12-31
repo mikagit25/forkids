@@ -40,7 +40,7 @@ def country(k):
 
 def thumb(path: Path, cast, seed):
     w, h = 1920, 1080
-    N = NS.Night("sky", "orbit", cast, seed, w, h)
+    N = NS.Night("sky", "pose", list(cast)[:5], seed, w, h)
     fr = Image.fromarray(N.frame(7.0)).resize((1280, 720))
     d = ImageDraw.Draw(fr)
     for text, size, y, col in (("LULLABIES", 118, 470, (255, 236, 140)), ("OF THE WORLD", 84, 590, (255, 255, 255))):
@@ -109,7 +109,6 @@ def main():
     ap.add_argument("--minutes", type=float, default=30)
     ap.add_argument("--seed", type=int, default=11)
     ap.add_argument("--scene", choices=["night", "mobile"], default="night")
-    ap.add_argument("--tunes", type=int, default=14, help="how many different lullabies in one video")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     rnd = random.Random(a.seed)
@@ -117,9 +116,9 @@ def main():
     if a.audio:
         wav = Path(a.audio); info = json.loads(wav.with_suffix(".json").read_text())
     else:
-        order = rnd.sample(WORLD, min(len(WORLD), a.tunes))    # every video its own selection of lullabies
+        order = rnd.sample(WORLD, len(WORLD))    # every video its own order; as many different songs as fit
         wav = out / f"{stem}.wav"
-        info = render_medley(order, wav, a.seed, bpm=rnd.choice([68, 70, 72]), repeats=3, target_min=a.minutes)
+        info = render_medley(order, wav, a.seed, bpm=rnd.choice([68, 70, 72]), repeats=3, target_min=a.minutes, fill=True)
     title2key = {v["title"]: k for k, v in TUNES.items()}
     songs = [(title2key[t], s, e) for t, s, e in info["songs"]]
     cast = CASTS[a.seed % len(CASTS)]

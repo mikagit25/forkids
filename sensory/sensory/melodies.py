@@ -84,16 +84,21 @@ CYCLE_TEMPO = [1.0, 1.06, 1.12]  # beat length factor: each round slower, calmer
 
 
 def render_medley(order: list[str], out_wav: Path, seed: int, bpm: float = 76, repeats: int = 3, key0: int = 60,
-                  target_min: float | None = None) -> dict:
+                  target_min: float | None = None, fill: bool = False) -> dict:
     """Play the tunes in `order`, each `repeats` times with changing instruments, soft pad chords and a bass
     note per chord; 1 bar of rest between verses. If target_min is set the whole medley repeats until the
-    length is reached (with new voicings — never a copied loop). Returns a map of (title, start, end)."""
+    length is reached (with new voicings — never a copied loop). fill=True: `order` is a long list and play
+    stops after the first tune that reaches target_min (more different songs instead of a second round). Returns a map of (title, start, end)."""
     rng = np.random.default_rng(seed)
     beat = 60.0 / bpm
     plan, t = [], 1.5
     cycle = 0
+    done = False
     while True:
         for name in order:
+            if fill and target_min and t >= target_min * 60:      # fill mode: stop as soon as the length is reached
+                done = True
+                break
             tune = TUNES[name]
             start = t
             for r in range(1 if tune_beats(tune) > 120 else repeats):     # long songs (all verses written out) once
@@ -104,7 +109,7 @@ def render_medley(order: list[str], out_wav: Path, seed: int, bpm: float = 76, r
             plan_title = (tune["title"], round(start, 2), round(t, 2))
             plan.append(("__mark__", plan_title, None, None, None))
         cycle += 1
-        if not target_min or t >= target_min * 60:
+        if done or not target_min or t >= target_min * 60:
             break
     n = int((t + 4) * M.SR)
     L = np.zeros(n, np.float32); R = np.zeros(n, np.float32); W = np.zeros(n, np.float32)
