@@ -464,7 +464,7 @@ class FastSlow(Pair):
     """Two lanes; both copies drive/run left to right and wrap round — one zooms, one crawls."""
     key, a, b = "fast", "fast", "slow"
     LANE = (500, 880)
-    V = {"a": 620.0, "b": 95.0}
+    V = {"a": 430.0, "b": 95.0}       # fast object off screen only ~10 % of the time
 
     def __init__(self):
         self.pics = pool(); self.bb = {k: _bbox(p) for k, p in self.pics.items()}
@@ -475,8 +475,8 @@ class FastSlow(Pair):
     def spoken(self, item): return NAMES[item]
 
     def _x(self, side, t):
-        span = W + 500
-        return (300 + self.V[side] * (t - self.t0)) % span - 250
+        span = W + 300
+        return (300 + self.V[side] * (t - self.t0)) % span - 150
 
     def draw(self, ctx, item, side, slot, t, var):
         x = self._x(side, t)
