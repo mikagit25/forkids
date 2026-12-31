@@ -127,6 +127,9 @@ Subscribe for counting, colours, coloring games, lullabies and dance videos ever
 
 TITLES = {   # no duration in titles (owner 27.12.2026)
     "fruits": "Coloring Game with Happy Bear 🎨 Fruits & Veggies • Learn Colors for Toddlers • Banana, Strawberry & Rainbow",
+    "farm": "Coloring Game with Happy Bear 🎨 Farm Animals • Learn Colors for Toddlers • Pig, Duck, Cow & Rainbow",
+    "sea": "Coloring Game with Happy Bear 🎨 Under the Sea • Learn Colors for Toddlers • Crab, Whale, Octopus & Rainbow",
+    "vehicles": "Coloring Game with Happy Bear 🎨 Things That Go • Learn Colors for Toddlers • Bus, Fire Truck & Rainbow",
 }
 
 
@@ -175,7 +178,13 @@ def main():
     nice = {"apple": "a red apple", "sun": "a sunny day", "fish": "a little fish", "house": "a house",
             "balloons": "balloons", "bear": "Happy Bear himself", "banana": "a yellow banana", "strawberry": "a strawberry",
             "carrot": "a crunchy carrot", "grapes": "grapes", "pumpkin": "a big pumpkin", "watermelon": "a watermelon slice",
-            "cherries": "two cherries", "eggplant": "an eggplant"}
+            "cherries": "two cherries", "eggplant": "an eggplant",
+            "pig": "a pink pig", "chick": "a little chick", "cow": "a brown cow", "duck": "a duck in the pond",
+            "ladybug": "a ladybug", "frog": "a green frog", "barn": "a big red barn", "sunflower": "a sunflower",
+            "crab": "a red crab", "octopus": "an octopus", "whale": "a blue whale", "starfish": "a starfish",
+            "turtle": "a sea turtle", "jellyfish": "a jellyfish", "submarine": "a yellow submarine", "boat": "a sailing boat",
+            "bus": "a school bus", "firetruck": "a fire truck", "police": "a police car", "train": "a little train",
+            "tractor": "a tractor", "plane": "an airplane", "hotair": "a hot air balloon", "rocket": "a rocket"}
     pics = ", ".join(nice[n] for n in names[:-1]) + " and " + nice[names[-1]]
     import yaml
     meta = {
