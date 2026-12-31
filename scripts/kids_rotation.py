@@ -102,7 +102,7 @@ def opposites_pair(state) -> str:
     """Least recently made pair (pilots of 31.12.2026 count as made)."""
     sys.path.insert(0, str(SENS))
     from sensory.opposites import PAIRS
-    used = state.setdefault("opposites_used", {k: "2026-12-31" for k in ("big", "tall", "long", "one", "full", "up", "fast")})
+    used = state.setdefault("opposites_used", {k: "2026-12-31" for k in ("big", "tall", "long", "one", "full", "up", "fast", "open", "in", "hot")})
     return min(PAIRS, key=lambda k: used.get(k, "2000-01-01"))
 
 
