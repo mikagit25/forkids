@@ -163,6 +163,8 @@ def main():
         "made_for_kids": True, "ai_generated": False, "music_source": "procedural",
         "voice": "Kokoro af_heart (synthetic)", "seed": seed, "duration_sec": int(P.total),
     }
+    while len(meta["title"]) > 95 and " • " in meta["title"]:     # YouTube limit 100 (emoji may count double): drop the last part
+        meta["title"] = meta["title"].rsplit(" • ", 1)[0]
     (q / f"meta_{stem}.yaml").write_text(yaml.dump(meta, allow_unicode=True, sort_keys=False))
     print(f"✅ {mp4}\n   {meta['title']} ({len(meta['title'])} chars, {len(meta['description'].split())} words)")
 

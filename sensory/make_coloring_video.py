@@ -126,10 +126,10 @@ Subscribe for counting, colours, coloring games, lullabies and dance videos ever
 
 
 TITLES = {   # no duration in titles (owner 27.12.2026)
-    "fruits": "Coloring Game with Happy Bear 🎨 Fruits & Veggies • Learn Colors for Toddlers • Banana, Strawberry & Rainbow",
-    "farm": "Coloring Game with Happy Bear 🎨 Farm Animals • Learn Colors for Toddlers • Pig, Duck, Cow & Rainbow",
-    "sea": "Coloring Game with Happy Bear 🎨 Under the Sea • Learn Colors for Toddlers • Crab, Whale, Octopus & Rainbow",
-    "vehicles": "Coloring Game with Happy Bear 🎨 Things That Go • Learn Colors for Toddlers • Bus, Fire Truck & Rainbow",
+    "fruits": "Coloring Game with Happy Bear 🎨 Fruits & Veggies • Learn Colors for Toddlers • Banana & Strawberry",
+    "farm": "Coloring Game with Happy Bear 🎨 Farm Animals • Learn Colors for Toddlers • Pig, Duck & Cow",
+    "sea": "Coloring Game with Happy Bear 🎨 Under the Sea • Learn Colors for Toddlers • Crab, Whale & Octopus",
+    "vehicles": "Coloring Game with Happy Bear 🎨 Things That Go • Learn Colors for Toddlers • Bus & Fire Truck",
 }
 
 
@@ -197,6 +197,8 @@ def main():
         "made_for_kids": True, "ai_generated": False, "music_source": "procedural",
         "voice": "Kokoro af_heart (synthetic)", "seed": seed, "genre": GENRE, "duration_sec": int(P.total),
     }
+    while len(meta["title"]) > 95 and " • " in meta["title"]:     # YouTube limit 100 (emoji may count double): drop the last part
+        meta["title"] = meta["title"].rsplit(" • ", 1)[0]
     (q / f"meta_{stem}.yaml").write_text(yaml.dump(meta, allow_unicode=True, sort_keys=False))
     print(f"✅ {mp4}\n   {meta['title']} ({len(meta['title'])} chars, {len(meta['description'].split())} words)")
 
