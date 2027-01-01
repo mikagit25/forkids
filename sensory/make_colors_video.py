@@ -212,13 +212,81 @@ Subscribe for more counting, colours, lullabies and sensory dance videos every w
 #learncolors #colorsfortoddlers #babysensory #toddlerlearning #kidsmusic #happybearkids #sensoryvideo #preschool #earlylearning #colorsong"""
 
 
+def _known_titles() -> list[str]:
+    """Titles already used on the channel (registry), waiting in the queue, or uploaded ahead (1.01.2027)."""
+    import json, yaml
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    try:
+        out += [e.get("title", "") for e in json.loads((root / "data/upload_registry.json").read_text()).get("en", [])]
+    except Exception:
+        pass
+    try:
+        out += [v.get("title", "") for v in json.loads((root / "data/schedule_ahead.json").read_text()).get("en", {}).values()]
+    except Exception:
+        pass
+    for m in (root / "output/queue").glob("meta_sensory_colors_*.yaml"):
+        try:
+            out.append((yaml.safe_load(m.read_text()) or {}).get("title", ""))
+        except Exception:
+            pass
+    return [x for x in out if x]
+
+
+TITLES = [
+    "Learn Colors with {a} & {b} 🌈 {c1}, {c2}, {c3} & More for Babies & Toddlers",
+    "Colors for Toddlers with {a}, {b} & {c} 🌈 Learn {c1}, {c2} & {c3}",
+    "{a}, {b} & {c} Color Dance 🌈 Learn Colors for Babies & Toddlers",
+    "Which Color Is It? 🌈 Learn Colors with {a}, {b} & {c} for Toddlers",
+    "Rainbow Color Party with {a} & {b} 🌈 Learn {c1}, {c2} & {c3} for Babies",
+]
+
+
+def pick_title(plan, seed: int, exclude: str = ""):
+    """1.01.2027: the old title always used the red and yellow friends + red/orange/yellow, so titles repeated
+    ('Tomato & Lion' twice) and failed the duplicate check. Try every friend of the 1st/3rd/5th colour (the ones on
+    the thumbnail) and every template; keep the title least similar to anything used. Reorders the casts so the
+    named friends come first (thumbnail and first entrance). Returns the title."""
+    import itertools, sys as _s
+    _s.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    from duplicate_check import title_similarity
+    known = [k for k in _known_titles() if k != exclude]
+    nm = lambda n: n.replace("_", " ").title()
+    cl = [c.title() for c, _ in plan]
+    best = None
+    rnd = random.Random(seed)
+    tmpl = TITLES[:]
+    rnd.shuffle(tmpl)
+    for ti, (i, j, k) in itertools.product(range(len(tmpl)), itertools.product(range(3), repeat=3)):
+        casts = [plan[0][1], plan[2][1], plan[4][1]]
+        if i >= len(casts[0]) or j >= len(casts[1]) or k >= len(casts[2]):
+            continue
+        title = tmpl[ti].format(a=nm(casts[0][i]), b=nm(casts[1][j]), c=nm(casts[2][k]), c1=cl[0], c2=cl[2], c3=cl[4])
+        if len(title) > 100:
+            continue
+        score = max((title_similarity(title, x) for x in known), default=0.0)
+        if best is None or score < best[0]:
+            best = (score, title, (i, j, k))
+        if score < 0.6:
+            break
+    score, title, (i, j, k) = best
+    for pos, idx in zip((0, 2, 4), (i, j, k)):
+        cast = plan[pos][1]
+        cast.insert(0, cast.pop(idx))
+    print(f"   title similarity to past titles: {score:.2f}")
+    return title
+
+
 def main():
     import yaml
     ap = argparse.ArgumentParser()
     ap.add_argument("--genre", choices=sorted(set(GENRES)))
     ap.add_argument("--seed", type=int)
     ap.add_argument("--queue-dir", default=str(QUEUE))
+    ap.add_argument("--retitle", help="existing stem: rebuild plan from its seed, new title + thumbnail, no render")
     a = ap.parse_args()
+    if a.retitle:
+        a.seed = int(a.retitle.rsplit("_", 1)[1])
     seed = a.seed if a.seed is not None else int(datetime.datetime.now().timestamp()) % 100000
     rnd = random.Random(seed)
     genre = a.genre or rnd.choice(GENRES)
@@ -231,6 +299,15 @@ def main():
         rnd.shuffle(cast)
         plan.append((c, cast[:3]))
     q = Path(a.queue_dir)
+    if a.retitle:
+        m = q / f"meta_{a.retitle}.yaml"
+        meta = yaml.safe_load(m.read_text())
+        meta["title"] = pick_title(plan, seed, exclude=meta["title"])
+        thumbnail(q / f"thumb_{a.retitle}.png", plan, seed)
+        m.write_text(yaml.dump(meta, allow_unicode=True, sort_keys=False))
+        print(f"✅ retitled: {meta['title']}")
+        return
+    new_title = pick_title(plan, seed)
     q.mkdir(parents=True, exist_ok=True)
     stem = f"sensory_colors_{genre}_{datetime.date.today():%Y%m%d}_{seed}"
     beat_guess = 60 / 108
@@ -251,7 +328,7 @@ def main():
     thumbnail(q / f"thumb_{stem}.png", plan, seed)
     names = [n.replace("_", " ").title() for _, cast in plan for n in cast[:1]]
     cl = [c for c, _ in plan]
-    title = f"Learn Colors with {names[0]} & {names[2]} 🌈 {cl[0].title()}, {cl[1].title()}, {cl[2].title()} & More for Babies & Toddlers • {int(round(total / 60))} Minutes"
+    title = new_title
     meta = {
         "title": title[:100],
         "description": DESC.format(intro=f"{names[0]}, {names[1]}, {names[2]} and friends are here to help.",
