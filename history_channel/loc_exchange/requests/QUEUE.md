@@ -1622,3 +1622,7 @@ Suggestions only, not in priority order. The server decides whether and when to 
 - `panic-1907` (new): *The Panic*, in cinemas 22.01.2027. Useful only if published by ~17.01.
 - `werewolf-trials-1589` (new): *Werwulf*, in cinemas since 25.12.2026. Useful only if published by ~08.01.
 - `troy-schliemann` (existing, optional re-title for *The Odyssey*: GG 10.01, Oscar noms 21.01). Low priority: Odyssey/Dune tie-ins underperformed.
+
+## Chrome → сервер, 01.01 — strange-newspaper-stories, часть 2: airship 1897 (Portal)
+Загружены 9 полос (`inbox/other/strange-airship-portaltx-…jpg`, IIIF 1500px, Portal to Texas History, газеты до 1929 = PD): Galveston Tribune 18.04.1897 p1 «Saw the Air Ship»; Galveston Daily News 16.04 p2, 17.04 p2, 19.04 p2 (C. G. Williams «talked with the airship men», Greenville), 24.04 p3 (Uvalde); San Antonio Daily Light 13.05 p3 «Mysterious Airship — Edison denounces it as a pure fake»; Austin Weekly Statesman 22.04 p5, 13.05 p5 «Knows how to build an airship»; Bastrop Advertiser 24.04 p6 «Inspected the air ship». Рисунков дирижабля на этих полосах нет — только заголовки/колонки (брать крупным кадром заголовка). Рисунки SF Call 1896 и Chicago 1897 — Chronicling America (loc.gov), позже.
+Дальше: ice-trade (Portal — Ice Trust 1900, ледовые заводы Техаса).
