@@ -89,6 +89,9 @@ scenes:
     match: The Second Clinic was used to train midwives
   - file: curid:4545042
     match: Every morning the students and their teachers
+  - file: curid:5742871
+    match: dead house
+    note: 'Die Gartenlaube 1863: the old dead house (post-mortem rooms) of the Vienna General Hospital'
 - id: fever
   chapter: III. Childbed Fever
   narration: 'The disease was puerperal fever, or childbed fever. A few days after giving birth, a mother would develop a high fever, terrible pain in the abdomen and a racing pulse. Very often, she died within days. In the six years from 1841 to 1846, about one mother in ten died of it in the First Clinic, the doctors'' clinic. In the Second Clinic, run by the midwives, it was fewer than one in twenty five. Everyone in Vienna knew it. Semmelweis later described women arriving on the First Clinic''s days and begging on their knees to be sent to the other one. Some made sure they gave birth on the way, in the street or in a cab, because a woman who arrived having already delivered still received free care. These street births, he noticed, were far less likely to end in fever than births in his own ward. Whatever was killing the women, it was happening inside his clinic.
@@ -243,6 +246,10 @@ scenes:
     text: mothers who died of childbed fever in his Saint Rochus ward, 1851–1855
     match: In the next five years
   images:
+  - file: curid:174010020
+    note: Austrian troops entering Pest, 5 January 1849 (lithograph)
+  - file: curid:54051799
+    note: Pest, Danube embankment, 1847
   - file: curid:40173291
     match: Pest was a city recovering from war
   - file: curid:4272690
@@ -254,6 +261,10 @@ scenes:
   - file: curid:123825211
     match: In 1857 he married Maria Weidenhofer
   - file: curid:11053689
+  - file: curid:80407466
+    note: Josephsplatz, Pest, 1845 (Rudolf Alt)
+  - file: curid:201598838
+    note: Chain Bridge and Buda, c. 1865
   candidates:
   - Pest 1850s
   - Budapest 19th century
@@ -301,6 +312,13 @@ scenes:
     - 1.6
   - file: curid:4550851
     match: By 1865 his behaviour
+  - file: curid:182943467
+    note: the Narrenturm, Vienna's old asylum tower, 1819 - not the 1853 asylum where he died
+  - file: curid:35953885
+    match: straitjacket
+    note: patient in a strait-jacket, French asylum, 19th c. (Wellcome CC BY)
+  - file: curid:35953887
+    note: French asylum, 19th c. (Wellcome CC BY)
   - file: curid:121653593
     match: On the thirtieth of July his old friend Hebra
   - file: curid:195816224
