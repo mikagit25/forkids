@@ -1615,3 +1615,9 @@ CPDL «CPDL license» — только если не SA… ⚠ CPDL — пров
 **Взято (37 мелодий, 21 страна):** Украина, Чехия, Страна Басков, Дания ×2 (Jacobsen, Nielsen), Англия (Bunting), Испания (Nanita nana — Gomis 1904, ум. 1939, Commons CC0, только дорожка мелодии), Ирландия ×3 (O'Neill 1903 ×2, Petrie 1855), Шотландия (Highland Baloo 1846); со сканов вручную — Норвегия, Швеция, Россия, Китай (Herman 1882), зулу (Curtis 1920).
 **Не взято:** Noskowski op. 51 (фортепианная фактура, чистой мелодии нет); Puccini «E l'uccellino» — MIDI на Commons CC BY-SA (мелодия PD — если найдёшь скан издания 1899/1920 на archive.org, наберу с листа); Dormi, dormi (no.wiki ABC разбит на 6 кусков, без полной версии); Дания «Sov, lille Barn» и Италия «Fatte la nonna» со сканов — неоднозначны.
 **Сайты, которые сервер не пускают:** пока нет (abcnotation отвечает медленно, ~30 с на поиск, но работает). MuseScore — только после входа владельца; из четырёх файлов берём Boi da cara preta, Gartan, Star Lullaby; «Баюшки баю» — только если найдётся старое издание с этой мелодией (автор не указан).
+
+## Film watch 2027-01 (scheduled task)
+Report: `history_channel/loc_exchange/requests/trends/film-watch-2027-01.md`
+1. `troy-schliemann` (existing): re-title for *The Odyssey*. GG 10.01, Oscar noms 21.01. Publish by 08.01.
+2. `panic-1907` (new): *The Panic*, in cinemas 22.01.2027. Publish by 17.01.
+3. `werewolf-trials-1589` (new): *Werwulf*, in cinemas since 25.12.2026. Publish by 08.01.
