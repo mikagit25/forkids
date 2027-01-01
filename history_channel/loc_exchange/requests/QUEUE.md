@@ -1618,6 +1618,7 @@ CPDL «CPDL license» — только если не SA… ⚠ CPDL — пров
 
 ## Film watch 2027-01 (scheduled task)
 Report: `history_channel/loc_exchange/requests/trends/film-watch-2027-01.md`
-1. `troy-schliemann` (existing): re-title for *The Odyssey*. GG 10.01, Oscar noms 21.01. Publish by 08.01.
-2. `panic-1907` (new): *The Panic*, in cinemas 22.01.2027. Publish by 17.01.
-3. `werewolf-trials-1589` (new): *Werwulf*, in cinemas since 25.12.2026. Publish by 08.01.
+Suggestions only, not in priority order. The server decides whether and when to take them, alongside its own tasks (started episodes in PIPELINE.md come first). A film tie-in only makes sense if it can be published by its date; otherwise skip it.
+- `panic-1907` (new): *The Panic*, in cinemas 22.01.2027. Useful only if published by ~17.01.
+- `werewolf-trials-1589` (new): *Werwulf*, in cinemas since 25.12.2026. Useful only if published by ~08.01.
+- `troy-schliemann` (existing, optional re-title for *The Odyssey*: GG 10.01, Oscar noms 21.01). Low priority: Odyssey/Dune tie-ins underperformed.
