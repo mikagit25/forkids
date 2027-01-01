@@ -115,7 +115,18 @@ scenes:
   - file: curid:161936607
   - file: wellcome:sny3c92v
     match: Very often, she died within days
+    detail:
+    - 0.3
+    - 0.45
+    - 1.8
   - file: wellcome:ff3m45j2
+    detail:
+    - - 0.38
+      - 0.5
+      - 2.0
+    - - 0.62
+      - 0.45
+      - 2.0
 - id: theories
   chapter: IV. Every Theory But One
   narration: 'Semmelweis began to rule out the explanations one by one. Was it overcrowding? The Second Clinic was actually more crowded. Was it the weather, or the air, the miasma that most doctors blamed for disease? Both clinics stood in the same building and breathed the same air. Was it the way the women lay during birth? He had them deliver lying on their side, as the midwives did. Nothing changed. Was it fear? A priest bringing the last rites to a dying woman walked through the First Clinic behind an attendant ringing a bell. Semmelweis thought the sound might be terrifying the new mothers, and persuaded the priest to come by another way, in silence. Nothing changed. He was close to despair.
@@ -197,12 +208,27 @@ scenes:
     match: In Boston, Oliver Wendell Holmes
   - file: europeana:9200579/fyffdt2b
     match: In Britain, James Young Simpson
+    detail:
+    - 0.47
+    - 0.35
+    - 2.2
   - file: europeana:9200579/aaz2vr5p
   - file: wellcome:cztarq6r
   - file: curid:11829567
   - file: curid:38476348
   - file: curid:48985770
+    detail:
+    - - 0.6
+      - 0.25
+      - 2.0
+    - - 0.3
+      - 0.85
+      - 2.2
   - file: europeana:9200579/jb4rj88a
+    detail:
+    - 0.47
+    - 0.35
+    - 2.2
 - id: revolution
   chapter: VIII. 1848
   date: 1848–1850
@@ -279,12 +305,33 @@ scenes:
   images:
   - file: curid:4550375
     match: he at last published his book
-  - file: curid:123232658
+    detail:
+    - - 0.5
+      - 0.2
+      - 3.0
+    - - 0.5
+      - 0.5
+      - 3.0
   - file: curid:4550387
     match: Semmelweis answered with a series of open letters
+    detail:
+    - - 0.5
+      - 0.2
+      - 3.0
+    - - 0.5
+      - 0.55
+      - 3.0
   - file: curid:68165258
     match: An obstetrician in Prague
+    detail:
+    - 0.5
+    - 0.4
+    - 2.0
   - file: curid:45739137
+    detail:
+    - 0.5
+    - 0.6
+    - 2.4
   candidates:
   - Semmelweis Etiology
   - open letter 1862
@@ -342,13 +389,28 @@ scenes:
   - file: curid:16540896
     match: Joseph Lister began
   - file: curid:41169703
+    detail:
+    - - 0.3
+      - 0.5
+      - 1.8
+    - - 0.65
+      - 0.4
+      - 1.8
   - file: curid:36316995
+    detail:
+    - 0.5
+    - 0.35
+    - 1.8
   - file: curid:36198497
   - file: dpla:cf562a067828965f91bb71ee340cc921
     match: In France, Louis Pasteur
   - file: dpla:474503d2a9d3fa03cbebe89aca2e9e55
   - file: europeana:9200579/mbcqb84p
     match: Robert Koch and others found the bacteria
+    detail:
+    - 0.47
+    - 0.35
+    - 2.0
 - id: closing
   chapter: Epilogue
   narration: 'He was buried in Vienna. In 1891 his remains were brought home to Budapest, and in 1964 they were laid to rest once more in the house where he was born, in the Tabán. That house is now the Semmelweis Museum of Medical History. The medical university of Budapest carries his name. In 1924 a young French doctor wrote his thesis on Semmelweis''s life. He later became famous as the novelist Louis-Ferdinand Céline. Every time a doctor or nurse washes their hands between patients, they follow the rule a young assistant put at the door of a Vienna maternity ward in 1847. It took the world decades to listen to him. Thousands of mothers died while it argued.
