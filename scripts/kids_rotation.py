@@ -3,7 +3,8 @@
 them, not necessarily tied to days").
 
 Target mix per 16 long videos (= 4 weeks at 4 slots/week), from the December analytics:
-    sleep 5 · coloring 3 · counting 3 · opposites 2 · colors 2 · variety 1   (opposites added 31.12.2026)
+    sleep 5 · coloring 3 · colors 3 · counting 2 · opposites 2 · variety 1   (opposites added 31.12.2026;
+    1.01.2027 owner "strong topics earlier": views/day Oct-Dec colors 106, lullabies 60, coloring 42, counting 34)
 Every run looks at the stock of each category (unscheduled videos in output/queue + videos already uploaded ahead
 in data/schedule_ahead.json with a future slot). If the useful stock is below STOCK_MAX it makes ONE video of the
 category with the biggest shortfall (ties → order above), rotating sub-formats inside the category.
@@ -18,6 +19,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import math
 import subprocess
 import sys
 from pathlib import Path
@@ -31,7 +33,7 @@ STATE = ROOT / "data" / "kids_rotation.json"
 SENS = ROOT / "sensory"
 STOCK_MAX = 18                 # ≈ 4.5 weeks of useful videos (schedule_ahead keeps 4 weeks uploaded)
 
-TARGET = {"sleep": 5, "coloring": 3, "counting": 3, "opposites": 2, "colors": 2, "variety": 1}
+TARGET = {"sleep": 5, "coloring": 3, "colors": 3, "counting": 2, "opposites": 2, "variety": 1}
 PATTERNS = {
     "sleep": ("sensory_sleep", "lullab", "world_lullabies"),
     "coloring": ("sensory_coloring",),
@@ -144,7 +146,8 @@ def main():
     a = ap.parse_args()
     state = load_state()
     st = stock()
-    total = sum(st.values())
+    # 1.01.2027: an overstocked category (7 opposites) must not block the others - count at most 1.5x its share
+    total = sum(min(v, math.ceil(TARGET[k] / 16 * STOCK_MAX * 1.5)) for k, v in st.items())
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%F %T")
     print(f"[{stamp}] stock {st} total {total}/{STOCK_MAX}")
     if total >= STOCK_MAX and not a.force:
