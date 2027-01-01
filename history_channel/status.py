@@ -87,6 +87,18 @@ PLANNED = [
     ("fox-sisters-spiritualism", "owner 28.12 #18, strange story", "the Fox sisters' rappings and the spiritualism craze"),
     ("telegraph-operator-life", "owner 28.12 #19, what life was like", "a telegraph operator's life"),
     ("mail-order-catalog", "owner 28.12 #20, everyday things", "Sears and Montgomery Ward catalogues"),
+    # owner 1.01.2027: series "Inventions That Changed the World" (from the 100 Years Ago title "first phone call to London");
+    # radio's invention stays in tesla-radio-marconi, this series takes broadcasting
+    ("transatlantic-telephone-1927", "owner 1.01.2027, inventions #1", "the first New York-London telephone call, 7.01.1927 (radio link, AT&T + GPO)"),
+    ("radio-broadcasting-1920s", "owner 1.01.2027, inventions #2", "KDKA 1920 and the radio craze of the 1920s"),
+    ("bell-telephone-1876", "owner 1.01.2027, inventions #3", "Bell, Elisha Gray and the patent race; the Centennial Exhibition"),
+    ("atlantic-cable-1858-1866", "owner 1.01.2027, inventions #4", "Cyrus Field, the failed 1858 cable and the Great Eastern 1866"),
+    ("wright-brothers-1903", "owner 1.01.2027, inventions #5", "Kitty Hawk 1903 and the years nobody believed them"),
+    ("edison-electric-light-1879", "owner 1.01.2027, inventions #6", "the light bulb race and Pearl Street 1882"),
+    ("roentgen-x-rays-1895", "owner 1.01.2027, inventions #7", "X-rays: the discovery and the craze of 1896"),
+    ("television-baird-1926", "owner 1.01.2027, inventions #8", "Baird's 1926 demonstration and the first television"),
+    ("ford-assembly-line-1913", "owner 1.01.2027, inventions #9", "Highland Park, the moving line and the $5 day"),
+    ("daguerre-photography-1839", "owner 1.01.2027, inventions #10", "the daguerreotype and the first photographs of people"),
 ]
 
 
