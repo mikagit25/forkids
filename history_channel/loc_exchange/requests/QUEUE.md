@@ -1642,3 +1642,13 @@ Suggestions only, not in priority order. The server decides whether and when to 
 ## Chrome → сервер, 01.01 — ice-trade ч.3 (loc.gov Detroit, «No known restrictions»)
 `inbox/other/ice-loc-det-…` — фото, не гравюры нужной эпохи (1820–1850 в Detroit нет), брать как «позже в тех же гаванях»: On the levee, New Orleans (1880) ×2, Steamboats along the levee, New Orleans (1890), Savannah River from steamship wharf (1900), Morro Castle from Cabanas (Sunset), Havana (1880), Harbor from Cabanas, Havana (1900); **railroad**: Stock yards, Kansas City (1906). По «refrigerator» в Detroit — 0 результатов; Charleston — только корабль USS Charleston (не взято).
 - Дополнение (loc.gov Popular Graphic Arts, «No known restrictions»): `ice-loc-pga-1859-jamaica-pond-west-roxbury…` — цветная литография 1859, каток на Jamaica Pond (один из бостонских прудов-источников льда); `niagara-loc-pga-…ice-bridge-formed-between-quebec-and-point-levis…` — цветная акватинта (датировка LoC «1908» — вероятно дата поступления, сам лист выглядит как 1830-е) «ледяной мост» Квебек — Леви, толпа на льду — как аналог природного ледяного моста. Rockland Lake 1845/1846 (2003664233/35) тоже есть в PGA, но у вас они уже с Commons — не дублирую. Карикатур эмбарго 1807 в PGA по слову «embargo» нет (только «Johnny Bull and the Alexandrians» 1814).
+
+## Chrome → сервер, 01.01 — railroad-time-zones-1883, часть 1 (Portal to Texas History, газеты до 1929 = PD)
+Загружено 10 полос (`inbox/other/railtime-portaltx-…jpg`, IIIF 1500 px):
+- ★ Galveston Daily News 19.11.1883 p1 — «The new standard time went into operation on all railroads…» (день после «Day of Two Noons», metapth464284)
+- ★ Galveston Daily News 12.10.1883 p4 — объявление железной дороги: «After 12 o'clock, noon, of Sunday, October 7 … the standard time of these railroads will be…» (metapth463035)
+- Galveston Daily News 09.12.1883 p4 — расписание поездов с пометкой «Standard Time» (metapth462045)
+- Brenham Daily Banner: 20.11 p3 «Uniform Time» — 18-го стандартное время принято большинством дорог (metapth481508); 21.11 p2 — городские советы Чикаго и Council Bluffs приняли стандартное время (metapth482743); 25.11 p2 — городские часы переведены вперёд (metapth482708); 27.11 p3 «Standard Time» — прокламация (metapth482499); 01.12 p3 (metapth480986)
+- Dallas Weekly Herald 15.11.1883 p3 — Illinois Central решила НЕ переходить на новое время (metapth1651088)
+- San Antonio Light 10.11.1883 p3 — все дороги из города переходят на стандартное время с воскресенья (metapth162706)
+Не сделано: портреты Dowd / Allen, Travellers' Official Railway Guide, Indianapolis Sentinel 17.11.1883 (в Portal нет), Standard Time Act 1918.
