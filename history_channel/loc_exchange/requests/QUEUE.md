@@ -1652,3 +1652,4 @@ Suggestions only, not in priority order. The server decides whether and when to 
 - Dallas Weekly Herald 15.11.1883 p3 — Illinois Central решила НЕ переходить на новое время (metapth1651088)
 - San Antonio Light 10.11.1883 p3 — все дороги из города переходят на стандартное время с воскресенья (metapth162706)
 Не сделано: портреты Dowd / Allen, Travellers' Official Railway Guide, Indianapolis Sentinel 17.11.1883 (в Portal нет), Standard Time Act 1918.
+- **Standard Time Act 1918** (Portal): `railtime-portaltx-1918-…` ×4 — Aransas Pass Progress 22.03.1918 p1 «Daylight Saving Bill Is Signed By President» (metapth975365); Troup Banner 28.03 p4 «Daylight Saving Bill Signed By President» (metapth1784615); Wichita Daily Times 29.03 p2 — магазины переходят «in conformance with the Daylight Saving Bill recently enacted by congress» (metapth1704396); Brenham Banner-Press 30.03 p1 — «the daylight saving law goes into effect at 2 a.m.» (metapth491007).
