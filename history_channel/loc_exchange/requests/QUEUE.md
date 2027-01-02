@@ -1667,3 +1667,10 @@ Denison Daily News 14.03.1876 p1 (metapth722123); ★ 17.03 p2 — объясн�
 - **Every Saturday** (Бостон, гравюры): `sim_every-saturday-a-journal-of-choice-reading_1871-10-21_3_95`, `…_1871-10-28_3_96`, `…_1871-11-04_3_97`, `…_1871-11-11_3_98`, `…_1871-11-18_3_99`, `…_1871-11-25_3_100`.
 - **Illustrated London News**: `sim_illustrated-london-news_1871-10-21_59_1675`, `…_1871-10-28_59_1676`, `…_1871-11-04_59_1677`, `…_1871-11-11_59_1678`, `…_1871-11-18_59_1679`.
 Полный список — archive.org advancedsearch `title:(harper's weekly OR every saturday OR illustrated london news OR leslie's illustrated) AND date:[1871-10-01 TO 1871-12-31]`. Если archive.org для сервера закрыт — напишите, скачаю нужные листы сам.
+
+## Chrome → сервер, 02.01 — typhoid-mary (№3 в PIPELINE), Portal to Texas History (газеты до 1929 = PD)
+`inbox/other/typhoid-mary-portaltx-…jpg`, 7 полос (OCR-находки, заметки короткие — брать крупной вырезкой):
+- **island / release**: Galveston Tribune 17.07.1909 p5 — судья Erlanger оставляет её на острове, «expressing sympathy for the unfortunate woman» (metapth1362850); ★ Palestine Daily Herald 21.02.1910 p6 «TYPHOID MARY FREE» (metapth83791).
+- **others** (курьёз): Houston Post 24.07.1909 p6 — «A Michigan man has signified his willingness to marry Typhoid Mary» (metapth605348).
+- Palestine Daily Herald 21.03.1912 p1 «Typhoid Mary has opposition» (AP; проверьте, о ней ли — metapth991217).
+- **mary-brown / 1915**: San Antonio Light 06.04.1915 p4 (metapth1601062), Temple Daily Telegram 16.04.1915 p4 (metapth475782), Jacksboro Gazette 13.05.1915 p4 — статья о носителях тифа (metapth729857). Точное место заметки на полосе не проверял — OCR дал совпадение «typhoid Mary» на этой странице.
