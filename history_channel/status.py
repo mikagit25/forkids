@@ -20,6 +20,7 @@ EP = ROOT / "episodes"
 
 # Order of work agreed with the owner (recognisable topics first, then the rest). Edit here, not in PIPELINE.md.
 PRIORITY = [
+    "bogd-khan-living-buddha",   # owner 2.01.2027: special case, free slot 9.01.2027
     "troy-schliemann", "eastland-1915", "britannic-1916", "jack-the-ripper",
     "azorian", "lindbergh-1927", "tesla-life", "mahdi-sudan-1885", "peshtigo-1871",
 ]
@@ -99,6 +100,11 @@ PLANNED = [
     ("television-baird-1926", "owner 1.01.2027, inventions #8", "Baird's 1926 demonstration and the first television"),
     ("ford-assembly-line-1913", "owner 1.01.2027, inventions #9", "Highland Park, the moving line and the $5 day"),
     ("daguerre-photography-1839", "owner 1.01.2027, inventions #10", "the daguerreotype and the first photographs of people"),
+    # owner 2.01.2027: reincarnated lamas. The Mongolian episode (bogd-khan-living-buddha) goes out of order into the free
+    # slot of 9.01.2027 while the 10th Bogd's enthronement is in the news; the rest of the series strictly in order here.
+    ("thirteenth-dalai-lama", "owner 2.01.2027, reincarnated lamas #2", "the 13th Dalai Lama: flight to Urga 1904, exile in India 1910, Tibet's 1913 proclamation"),
+    ("dalai-lama-search-1933", "owner 2.01.2027, reincarnated lamas #3", "the Lhamo Latso vision, Taktser, Ma Bufang and the enthronement of 22.02.1940"),
+    ("golden-urn-panchen-lama", "owner 2.01.2027, reincarnated lamas #4", "the Qing Golden Urn of 1793 and the Panchen Lamas"),
 ]
 
 
