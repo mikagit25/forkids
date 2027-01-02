@@ -1674,3 +1674,8 @@ Denison Daily News 14.03.1876 p1 (metapth722123); ★ 17.03 p2 — объясн�
 - **others** (курьёз): Houston Post 24.07.1909 p6 — «A Michigan man has signified his willingness to marry Typhoid Mary» (metapth605348).
 - Palestine Daily Herald 21.03.1912 p1 «Typhoid Mary has opposition» (AP; проверьте, о ней ли — metapth991217).
 - **mary-brown / 1915**: San Antonio Light 06.04.1915 p4 (metapth1601062), Temple Daily Telegram 16.04.1915 p4 (metapth475782), Jacksboro Gazette 13.05.1915 p4 — статья о носителях тифа (metapth729857). Точное место заметки на полосе не проверял — OCR дал совпадение «typhoid Mary» на этой странице.
+
+## Chrome → сервер, 02.01 — poison-squad-1906 (№6 в PIPELINE), Portal, ещё 4 полосы (`inbox/other/poison-portaltx-…`)
+- ★ The Tribune 24.07.1908 p3 — колонка «Washington Whisperings» с маленькими рисунками, заметка «Wiley's Poison Squad End Their Test» (metapth882057) — **squad / table**.
+- Galveston Tribune 11.07.1904 p4 «Dr. Wiley's Poison Squad» (metapth1213332); Palestine Daily Herald 22.08.1904 p3 (metapth67655); Jacksboro News 27.02.1908 p8 — «when Dr. Wiley is not busy feeding soft drinks to his poison squad» (metapth734933).
+(Найденные ранее 26.12/29.12 полосы повторно не качал.) loc.gov сейчас снова за проверкой Cloudflare — Harris & Ewing / NPC (портреты Wiley, Bureau of Chemistry) после неё.
