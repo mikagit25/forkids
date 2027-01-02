@@ -186,10 +186,29 @@ scenes:
     '
   images:
   - file: curid:139160450
+    detail:
+    - 0.5
+    - 0.42
+    - 1.6
   - file: curid:47616923
+    detail:
+    - 0.5
+    - 0.35
+    - 2.0
   - file: curid:190587935
   - file: curid:10006685
+    detail:
+    - 0.5
+    - 0.4
+    - 1.8
   - file: curid:162270352
+    colorize: true
+  - file: curid:44217965
+    match: travelled to the Congo
+  - file: curid:125011788
+  - file: curid:43904043
+    match: shocked by what he found
+    colorize: false
 - id: conrad
   chapter: VII. Heart of Darkness
   date: 1890–1899
@@ -214,6 +233,10 @@ scenes:
   - file: curid:30893199
   - file: curid:131778653
   - file: curid:42623470
+  - file: curid:52006509
+    match: Morel had been born
+  - file: curid:104442428
+    match: Elder Dempster
   maps:
   - match: the Liverpool shipping firm that held the contract
     sentences: 1
@@ -257,6 +280,10 @@ scenes:
   - file: curid:30893256
   - file: curid:30895802
   - file: curid:94072381
+  - file: curid:59117042
+  - file: curid:42490684
+  - file: curid:42699847
+    match: Mark Twain wrote
 - id: commission
   chapter: XI. The Commission
   date: 1904–1906
@@ -267,6 +294,23 @@ scenes:
   - file: curid:30893610
   - file: curid:30895851
   - file: curid:143542931
+  - file: curid:154557478
+    match: Emile Vandervelde
+  - file: curid:22523034
+  - file: curid:42490683
+    match: were arrested and punished
+  - file: web:texashistory:waxahachie-1908-08-21-congo-taken
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1908)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Waxahachie Daily Light, 21 August 1908: ''Congo taken from Leopold'''
+    date: '1908-08-21'
+    detail:
+    - 0.58
+    - 0.17
+    - 2.6
+    match: who would take the Congo
 - id: sale
   chapter: XII. The Sale
   date: 1908–1909
@@ -280,6 +324,18 @@ scenes:
   - file: curid:988098
   - file: curid:166777424
   - file: curid:28629758
+  - file: web:texashistory:houstonpost-1909-12-17-leopold-dead
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1909)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Houston Post, 17 December 1909: ''King Leopold II dead at Brussels'''
+    date: '1909-12-17'
+    detail:
+    - 0.655
+    - 0.15
+    - 2.5
+    match: Leopold died at Laeken
 - id: toll
   chapter: XIII. How Many
   date: 1885–1924
@@ -288,9 +344,23 @@ scenes:
     '
   images:
   - file: curid:30893061
+    detail:
+    - 0.5
+    - 0.5
+    - 1.7
   - file: curid:30895642
   - file: curid:126683352
   - file: curid:53657476
+    detail:
+    - 0.5
+    - 0.55
+    - 1.7
+  - file: curid:66070490
+  - file: curid:107066137
+  - file: curid:122010698
+  - file: curid:121247786
+  - file: curid:27255764
+    match: rubber regions
 - id: after
   chapter: XIV. Afterwards
   date: 1910–1970
@@ -310,9 +380,24 @@ scenes:
 
     '
   images:
-  - file: curid:30893554
   - file: curid:202014147
-  - file: curid:30893866
+    detail:
+    - 0.5
+    - 0.5
+    - 1.6
+  - file: curid:27231813
+    match: what one man
+  - file: web:texashistory:elpaso-1909-12-18-leopold-fortune
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/
+    rights: Public domain (published 1909)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'El Paso Morning Times, 18 December 1909: ''Leopold left immense fortune'''
+    date: '1909-12-18'
+    detail:
+    - 0.37
+    - 0.2
+    - 3.0
 summary: 'From 1885 to 1908 the Congo Free State, a territory more than seventy times the size of Belgium, was the private property of King Leopold II. The real story: the Brussels conference of 1876, Henry Morton Stanley''s treaties, the Berlin Conference, the rubber boom and the quotas, the Force Publique, George Washington Williams''s open letter and the phrase crimes against humanity, Joseph Conrad and Heart of Darkness, the shipping clerk E. D. Morel, Roger Casement''s report, the Congo Reform Association, Alice Seeley Harris, William Sheppard, Mark Twain and Arthur Conan Doyle, the annexation of 1908 and the burned archives, and the long argument over the death toll. Told with photographs, maps and cartoons of the time; no photographs of mutilations are shown.'
 localizations:
   es:
