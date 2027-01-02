@@ -3,9 +3,7 @@ intro_chapter: Washington, December 1902
 subtitle: Harvey Wiley, patent medicines, and the Pure Food and Drug Act of 1906
 slug: poison-squad-1906
 language: en
-era:
-- 1845
-- 1938
+era: [1845, 1938]
 series: disaster-changed-the-law
 visual_context: United States 1900s Bureau of Chemistry laboratory patent medicine advertisements Washington
 voice:
@@ -21,9 +19,7 @@ thumbnail:
   scene: cold-open
   style: color
   image: commons:51272647
-  center:
-  - 0.5
-  - 0.5
+  center: [0.5, 0.5]
   text: left
   big: POISON SQUAD
   small: WASHINGTON · 1902
@@ -63,17 +59,11 @@ scenes:
     follow. Then, with the meal, they were given small capsules of a chemical that was being added, without any label, to the food of millions of Americans. The newspapers soon had a name for them: the
     Poison Squad. This is the story of those young men, of the chemist who fed them, and of the bottles and cans that changed America''s first great food and drug law.'
   images:
-  - file: curid:51272647
-  - file: curid:51272748
-    crop:
-    - 0.0
-    - 0.0
-    - 0.62
-    - 1.0
-  - file: curid:51272782
-  - file: curid:51272700
-  - file: curid:43498915
-  - file: curid:90013862
+  - file: curid:67099614
+    detail: [0.5, 0.35, 2.0]
+    match: the chemist who fed them
+  - file: curid:41905884
+  - file: curid:41905870
   montage: true
 - id: cities
   chapter: I. Food Without a Label
@@ -86,14 +76,9 @@ scenes:
   images:
   - file: curid:4865538
   - file: curid:58945933
+    detail: [[0.35, 0.5, 1.8]]
   - file: curid:30886509
   - file: curid:68026578
-  - file: dpla:aa1e00664e50a9d87f66ef58d21a8ade
-    crop:
-    - 0.03
-    - 0.08
-    - 0.5
-    - 0.92
   - file: web:ia:influenceoffoodp84wile-10
     image: https://archive.org/download/influenceoffoodp84wile/page/n10.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n10/mode/1up
@@ -103,11 +88,6 @@ scenes:
     date: '1904'
     match: almost without taste or odor
   - file: curid:529995
-  - file: curid:58945933
-    detail:
-    - 0.35
-    - 0.5
-    - 1.8
   - file: curid:107250344
   - file: curid:43472009
     match: Formaldehyde went into milk
@@ -161,16 +141,15 @@ scenes:
   images:
   - file: curid:67377733
   - file: curid:23063801
+    detail: [&id001 [0.5, 0.45, 1.6]]
   - file: curid:33628033
   - file: curid:21013598
   - file: curid:68098229
   - file: curid:33628044
   - file: curid:66943659
-  - file: curid:23063801
-    detail: &id001
-    - 0.5
-    - 0.45
-    - 1.6
+  - file: curid:21937883
+  - file: curid:44096138
+  - file: curid:66919853
 - id: table
   chapter: IV. The Hygienic Table
   date: '1902'
@@ -181,6 +160,7 @@ scenes:
     from the first of December 1902, and not to hold the Department of Agriculture responsible for any illness or accident.'
   images:
   - file: web:ia:influenceoffoodp84wile-4
+    detail: [[0.5, 0.35, 1.8], [0.5, 0.65, 1.8]]
     image: https://archive.org/download/influenceoffoodp84wile/page/n4.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n4/mode/1up
     rights: Public domain (US Government publication, 1904)
@@ -188,6 +168,7 @@ scenes:
     title: H. W. Wiley, 'Influence of Food Preservatives and Artificial Colors on Digestion and Health. I. Boric Acid and Borax', USDA Bureau of Chemistry Bulletin 84, Part I
     date: '1904'
   - file: web:ia:influenceoffoodp84wile-6
+    detail: [0.5, 0.4, 1.8]
     image: https://archive.org/download/influenceoffoodp84wile/page/n6.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n6/mode/1up
     rights: Public domain (US Government publication, 1904)
@@ -195,6 +176,7 @@ scenes:
     title: H. W. Wiley, 'Influence of Food Preservatives and Artificial Colors on Digestion and Health. I. Boric Acid and Borax', USDA Bureau of Chemistry Bulletin 84, Part I
     date: '1904'
   - file: web:ia:influenceoffoodp84wile-14
+    detail: [0.5, 0.5, 1.8]
     image: https://archive.org/download/influenceoffoodp84wile/page/n14.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n14/mode/1up
     rights: Public domain (US Government publication, 1904)
@@ -212,18 +194,9 @@ scenes:
     title: H. W. Wiley, 'Influence of Food Preservatives and Artificial Colors on Digestion and Health. I. Boric Acid and Borax', USDA Bureau of Chemistry Bulletin 84, Part I
     date: '1904'
     match: Twelve were chosen
-  - file: web:ia:influenceoffoodp84wile-16
-    image: https://archive.org/download/influenceoffoodp84wile/page/n16.jpg
-    page_url: https://archive.org/details/influenceoffoodp84wile/page/n16/mode/1up
-    rights: Public domain (US Government publication, 1904)
-    credit: U.S. Department of Agriculture, via Internet Archive
-    title: H. W. Wiley, 'Influence of Food Preservatives and Artificial Colors on Digestion and Health. I. Boric Acid and Borax', USDA Bureau of Chemistry Bulletin 84, Part I
-    date: '1904'
-    detail:
-    - 0.5
-    - 0.15
-    - 2.0
-    match: first of December 1902
+    detail: [[0.5, 0.15, 2.0]]
+  - file: curid:66831942
+    match: Wiley decided to test
 - id: basement
   chapter: V. Dinner in the Basement
   date: December 1902
@@ -234,6 +207,7 @@ scenes:
     was tested. The first substance on trial was the most common preservative in American meat and butter: borax.'
   images:
   - file: curid:51272647
+    detail: [*id001, [0.25, 0.45, 1.9]]
   - file: web:ia:influenceoffoodp84wile-17
     image: https://archive.org/download/influenceoffoodp84wile/page/n17.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n17/mode/1up
@@ -243,19 +217,7 @@ scenes:
     date: '1904'
     match: The menu changed
   - file: curid:65903121
-  - file: curid:65903121
-    detail:
-    - 0.6
-    - 0.45
-    - 1.8
-  - file: curid:51272647
-    detail: *id001
-    match: Everything the men ate
-  - file: curid:51272647
-    detail:
-    - 0.25
-    - 0.45
-    - 1.9
+    detail: [[0.6, 0.45, 1.8]]
   - file: web:ia:influenceoffoodp84wile-22
     image: https://archive.org/download/influenceoffoodp84wile/page/n22.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n22/mode/1up
@@ -264,6 +226,9 @@ scenes:
     title: H. W. Wiley, 'Influence of Food Preservatives and Artificial Colors on Digestion and Health. I. Boric Acid and Borax', USDA Bureau of Chemistry Bulletin 84, Part I
     date: '1904'
     match: A doctor from
+  - file: curid:53476408
+    detail: [[0.5, 0.45, 1.6]]
+  - file: curid:11302162
 - id: squad
   chapter: VI. The Poison Squad
   date: '1903'
@@ -274,25 +239,32 @@ scenes:
     of their own, painted on a sign: None but the brave can eat the fare.'
   images:
   - file: curid:51272748
-    crop:
-    - 0.0
-    - 0.0
-    - 0.62
-    - 1.0
-  - file: curid:51272748
-    crop:
-    - 0.47
-    - 0.6
-    - 1.0
-    - 1.0
-    match: Philadelphia
+    crop: [0.0, 0.0, 0.62, 1.0]
   - file: curid:51272782
     match: None but the brave
-  - file: curid:51272782
-    detail:
-    - 0.5
-    - 0.3
-    - 2.0
+    detail: [[0.5, 0.3, 2.0]]
+  - file: curid:67562415
+    match: borax was hidden
+  - file: curid:36262176
+    detail: [[0.5, 0.4, 1.8]]
+  - file: curid:51272812
+    detail: [[0.3, 0.5, 2.2], [0.7, 0.5, 2.2]]
+    match: took the capsules
+  - file: web:texashistory:metapth329815
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth329815/
+    rights: Public domain (published 1908)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Atlanta News, 30 July 1908: ''Wiley''s Poison Squad End Their Test'''
+    date: '1908-07-30'
+    detail: [0.365, 0.42, 3.0]
+    highlight: [0.0, 0.345, 0.33, 0.52]
+    match: newspapers had found
+  - file: curid:51272757
+    detail: [[0.3, 0.5, 2.0], [0.7, 0.5, 2.0]]
+    match: Wiley received letters
+  - file: curid:51272771
+    detail: [[0.35, 0.45, 1.7], [0.7, 0.4, 1.8]]
 - id: borax
   chapter: VII. What the Borax Did
   date: 1903 - 1904
@@ -317,7 +289,6 @@ scenes:
     credit: U.S. Department of Agriculture, via Internet Archive
     title: H. W. Wiley, 'Influence of Food Preservatives and Artificial Colors on Digestion and Health. I. Boric Acid and Borax', USDA Bureau of Chemistry Bulletin 84, Part I
     date: '1904'
-  - file: dpla:4a0c070bf71dc14592745104f949f08c
   - file: web:ia:influenceoffoodp84wile-256
     image: https://archive.org/download/influenceoffoodp84wile/page/n256.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n256/mode/1up
@@ -327,11 +298,7 @@ scenes:
     date: '1904'
     match: lost their appetite
   - file: curid:51272845
-  - file: curid:51272845
-    detail:
-    - 0.5
-    - 0.65
-    - 1.9
+    detail: [[0.5, 0.65, 1.9]]
   - file: web:ia:influenceoffoodp84wile-258
     image: https://archive.org/download/influenceoffoodp84wile/page/n258.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile/page/n258/mode/1up
@@ -342,6 +309,19 @@ scenes:
     match: disturbances of appetite
   - file: wellcome:a2sahwbs
     match: Over the next years
+  - file: curid:30878327
+    match: five series
+  - file: curid:30869486
+  - file: curid:36251870
+  - file: web:texashistory:metapth68245
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth68245/
+    rights: Public domain (published 1906)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Palestine Daily Herald, 13 October 1906: ''A new stunt for the Poison Squad'' (saltpetre)'
+    date: '1906-10-13'
+    detail: [0.53, 0.13, 3.2]
+    highlight: [0.49, 0.065, 0.655, 0.2]
   candidates:
   - Bureau of Chemistry laboratory 1900s
   - chemistry laboratory 1905
@@ -354,13 +334,11 @@ scenes:
     while the organisms that could cause disease went on multiplying. The danger signal, Wiley wrote, is thus removed. The milk looked fresh. It was simply no longer able to tell the truth.
   images:
   - file: curid:164190284
+    detail: [[0.7, 0.45, 1.8]]
   - file: curid:43976970
+    detail: [0.5, 0.5, 1.8]
   - file: curid:42516557
-  - file: curid:164190284
-    detail:
-    - 0.7
-    - 0.45
-    - 1.8
+    detail: [0.5, 0.5, 1.8]
   - file: web:ia:influenceoffoodp84wile_3-4
     image: https://archive.org/download/influenceoffoodp84wile_3/page/n4.jpg
     page_url: https://archive.org/details/influenceoffoodp84wile_3/page/n4/mode/1up
@@ -370,7 +348,10 @@ scenes:
     date: '1908'
     match: issued in December 1908
   - file: curid:66724530
+    detail: [0.5, 0.45, 1.7]
     match: infants and children
+  - file: curid:121107508
+    match: especially in summer
   candidates:
   - milk delivery wagon 1905
   - dairy milk bottles 1900s
@@ -403,6 +384,7 @@ scenes:
     date: '1907'
     match: Gullible America
   - file: curid:52183982
+    detail: [[0.5, 0.4, 1.8]]
   - file: curid:36561826
   - file: curid:77763912
   - file: web:ia:greatamericanfra00adamiala-45
@@ -415,6 +397,7 @@ scenes:
     match: lay like the dead
   - file: curid:47456884
     match: Adams named
+  - file: curid:35998881
 - id: press
   chapter: X. The Red Clause
   date: '1905'
@@ -439,7 +422,9 @@ scenes:
     title: Samuel Hopkins Adams, 'The Great American Fraud' (reprinted from Collier's Weekly, 1905-1907)
     date: '1907'
     match: facsimile
+    detail: [[0.5, 0.45, 1.8]]
   - file: curid:20017479
+    detail: [[0.5, 0.4, 1.8]]
   - file: curid:33585144
   - file: web:ia:greatamericanfra00adamiala-14
     image: https://archive.org/download/greatamericanfra00adamiala/page/n14.jpg
@@ -448,17 +433,8 @@ scenes:
     credit: American Medical Association / Collier's, via Internet Archive
     title: Samuel Hopkins Adams, 'The Great American Fraud' (reprinted from Collier's Weekly, 1905-1907)
     date: '1907'
-  - file: web:ia:greatamericanfra00adamiala-11
-    image: https://archive.org/download/greatamericanfra00adamiala/page/n11.jpg
-    page_url: https://archive.org/details/greatamericanfra00adamiala/page/n11/mode/1up
-    rights: Public domain (published 1905-1907, US)
-    credit: American Medical Association / Collier's, via Internet Archive
-    title: Samuel Hopkins Adams, 'The Great American Fraud' (reprinted from Collier's Weekly, 1905-1907)
-    date: '1907'
-    detail:
-    - 0.5
-    - 0.45
-    - 1.8
+  - file: curid:203734206
+  - file: curid:44132237
 - id: jungle
   chapter: XI. The Jungle
   date: 1905 - 1906
@@ -522,18 +498,7 @@ scenes:
     title: Samuel Hopkins Adams, 'The Great American Fraud' (reprinted from Collier's Weekly, 1905-1907)
     date: '1907'
     match: Piso's
-  - file: web:ia:greatamericanfra00adamiala-162
-    image: https://archive.org/download/greatamericanfra00adamiala/page/n162.jpg
-    page_url: https://archive.org/details/greatamericanfra00adamiala/page/n162/mode/1up
-    rights: Public domain (published 1905-1907, US)
-    credit: American Medical Association / Collier's, via Internet Archive
-    title: Samuel Hopkins Adams, 'The Great American Fraud' (reprinted from Collier's Weekly, 1905-1907)
-    date: '1907'
-    detail:
-    - 0.5
-    - 0.35
-    - 1.8
-    match: cannabis and chloroform
+    detail: [[0.5, 0.35, 1.8]]
   - file: web:ia:greatamericanfra00adamiala-163
     image: https://archive.org/download/greatamericanfra00adamiala/page/n163.jpg
     page_url: https://archive.org/details/greatamericanfra00adamiala/page/n163/mode/1up
@@ -545,8 +510,14 @@ scenes:
   - file: curid:43498915
     match: guaranteed under
   - file: wellcome:f235etkf
+    detail: [[0.5, 0.4, 1.8]]
   - file: wellcome:vsvtde7y
     match: parents could now read
+    detail: [[0.5, 0.4, 1.8]]
+  - file: curid:116102061
+  - file: curid:155757601
+    detail: [[0.5, 0.4, 1.7]]
+  - file: curid:155588230
 - id: fall
   chapter: XIV. The Chemist and His Enemies
   date: 1907 - 1930
@@ -599,15 +570,6 @@ scenes:
     what was in its medicine and a novelist showed what was in its meat. The answer became a simple rule that we still live by: let the label tell.'
   images:
   - file: curid:65902276
-  - file: curid:65902276
-    detail:
-    - 0.5
-    - 0.3
-    - 1.8
+    detail: [[0.5, 0.3, 1.8]]
   - file: curid:31224088
-  - file: curid:31224088
-    detail:
-    - 0.5
-    - 0.3
-    - 1.8
-    match: young government clerks
+    detail: [[0.5, 0.3, 1.8]]
