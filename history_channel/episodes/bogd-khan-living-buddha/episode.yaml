@@ -1,0 +1,515 @@
+title: 'The Living Buddha King: Mongolia''s Bogd Khan and the Search for Reincarnated Lamas'
+intro_chapter: Urga, 29 December 1911
+subtitle: Zanabazar, the eighth Bogd Gegeen, the independence of 1911 and the search for the Dalai Lama
+slug: bogd-khan-living-buddha
+language: en
+era: [1630, 1945]
+visual_context: Mongolia Urga 1900s 1910s 1920s lamas monasteries Tibet Lhasa 1900s 1930s Buddhist art
+voice:
+  backend: kokoro
+  name: bm_george
+  lang: en-gb
+  speed: 0.9
+music:
+  generate: true
+  seed: 1911
+  mood: solemn
+tags:
+- Bogd Khan
+- Bogd Gegeen
+- Jebtsundamba Khutughtu
+- Mongolia
+- Urga
+- Zanabazar
+- Dalai Lama
+- reincarnation
+- Tibetan Buddhism
+- Mongolian history
+- '1911'
+- Golden Urn
+- Ungern-Sternberg
+- Panchen Lama
+- history documentary
+scenes:
+- id: cold-open
+  date: Urga, 29 December 1911
+  narration: On the twenty ninth of December 1911, in the monastery town of Urga, in the heart of Mongolia, a man who was believed to be a living Buddha was raised to a throne. He was the eighth in a line
+    of reincarnated lamas, and on that day he also became a king, the Bogd Khan, ruler of a Mongolia that had just declared itself independent of China. Exactly one hundred and fifteen years later, on the
+    twenty ninth of December 2026, a new head of the same line was enthroned in the same city. How does a religious office pass from one life to the next? Who decides who has been reborn? And how did a
+    line of monks come to rule a country, and then lose it? This is the story of the Bogd Gegeen of Mongolia, and of the search for reincarnated lamas across Inner Asia.
+  images:
+  - file: curid:193326778
+  - file: curid:193316691
+  - file: curid:28608738
+  - file: curid:193340801
+  - file: curid:193315157
+  - file: curid:107316888
+  candidates:
+  - Bogd Khan Mongolia
+  - Urga Mongolia 1910s
+  - Mongolian lama 1910s
+  montage: true
+- id: zanabazar
+  chapter: I. The Boy Who Became a Saint
+  date: 1635 - 1723
+  narration: The story begins in 1635, with the birth of a son to one of the great princes of the Khalkha Mongols, the Tushiyetu Khan. The boy was named Zanabazar. A year earlier a famous Tibetan scholar,
+    Taranatha, had died far away in Tibet, and the Mongol nobles came to believe that the child was his rebirth. By the Tibetan Buddhist custom, a great teacher could choose to be born again, to go on with
+    his work. At the age of four, Zanabazar was made head of the Buddhist faith among the Khalkha. At fourteen he travelled to Tibet, where he studied with the fifth Dalai Lama and the Panchen Lama, the
+    two highest teachers of the Gelug school. He came home with a title, Jebtsundamba Khutughtu, venerable holy lord, and the Mongols called him the Bogd Gegeen, the holy bright one. Zanabazar was also
+    an artist. The gilded bronze Buddhas and Taras from his workshop are still thought among the finest ever made in Asia, and in 1686 he designed a new alphabet for the Mongol language, the Soyombo script,
+    whose sign is on the flag of Mongolia today.
+  images:
+  - file: curid:49882216
+  - file: aic:158101
+    title: Vairocana Buddha, Mongolia, late 17th - early 18th century, gilt bronze (Art Institute of Chicago, CC0)
+  - file: cleveland:150468
+  - file: aic:154481
+  - file: met:39181
+  - file: met:39267
+  - file: met:39141
+  - file: smithsonian:FS-6332_07
+  - file: curid:32343670
+  - file: curid:24013302
+  - file: curid:193326967
+  - file: curid:193340330
+  - file: curid:193336480
+  - file: curid:193339007
+  - file: met:40250
+  - file: aic:11695
+    match: designed a new alphabet
+  candidates:
+  - Tara gilt bronze Mongolia
+  - Zanabazar
+  - Maitreya gilt bronze
+  - Vajradhara gilt bronze
+  - Tibetan Buddhist bronze 17th century
+- id: emperor
+  chapter: II. Under the Emperor
+  date: 1691 - 1868
+  narration: Zanabazar lived in dangerous times. The Khalkha were caught between the western Mongols, the Dzungars, and the Manchu emperors of the Qing dynasty, who had conquered China. In 1691, at Dolon
+    Nor, the Khalkha princes, with their Bogd Gegeen, submitted to the Kangxi Emperor. For the next two centuries Mongolia was part of the Qing empire, and the emperors watched its reincarnated lamas closely.
+    A living Buddha who was also the son of a Mongol prince could unite the Mongols. The second Bogd Gegeen, too, was born into a noble Khalkha family. But after a Mongol rising against the Qing in the
+    1750s, the Qianlong Emperor ordered that future rebirths were to be found in Tibet, far from the Mongol princes. From then on, every Bogd Gegeen was a Tibetan child, brought across the mountains and
+    the Gobi to Mongolia. In 1793 the same emperor sent a golden urn to Lhasa, and another to the Yonghe temple in Beijing. The names of candidates were to be written on slips and one drawn from the urn,
+    a lottery overseen by the emperor's officials. It was a religious ceremony, and it was also a way for the empire to have a say in who was reborn.
+  images:
+  - file: met:53526
+  - file: curid:773934
+  - file: curid:74829954
+  - file: curid:192075112
+  - file: curid:10352816
+  - file: cleveland:144689
+  - file: curid:30353721
+  - file: curid:67627018
+    match: another to the Yonghe temple
+    title: Gate of the Lama Temple (Yonghe Gong), Peking, 1900
+  - file: curid:204658007
+  - file: curid:204658013
+  - file: europeana:90402/RP_F_00_5343_8
+  - file: europeana:9200579/a7mspcb7
+  - file: curid:193336576
+  - file: curid:193315815
+  - file: curid:68260830
+  - file: web:loc:2018687408
+    image: https://www.loc.gov/pictures/item/2018687408/
+    page_url: https://www.loc.gov/item/2018687408/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: A Chinese-style gate, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+  candidates:
+  - Kangxi Emperor portrait
+  - Qianlong Emperor portrait
+  - Lama Temple Peking
+  - Yonghegong
+  - Qing dynasty court painting
+- id: search
+  chapter: III. How a Child Is Found
+  date: 18th - 20th century
+  narration: 'How was a rebirth recognised? The methods were old, and much the same for the Dalai Lamas, the Panchen Lamas and the Bogd Gegeens. After a great lama died, senior monks looked for signs: the
+    direction his body turned in death, the words he had spoken, the dreams of holy men, visions in sacred lakes. Oracles were consulted in trance. Search parties went out to the places the signs pointed
+    to, looking for children born around the time of the death, and for unusual stories about them. A promising child was tested. He was shown objects that had belonged to the dead lama, a rosary, a drum,
+    a walking stick, mixed with copies, and asked to choose. The final word belonged to the highest lamas, and, under the Qing, to the emperor. Once recognised, a boy was taken from his family and brought
+    up in a monastery by tutors, with the wealth, the land and the servants of his office. Many of these children lived very short lives. Of the five Bogd Gegeens who died between 1773 and 1868, four did
+    not live to the age of thirty.'
+  images:
+  - file: web:loc:2018687410
+    image: https://www.loc.gov/pictures/item/2018687410/
+    page_url: https://www.loc.gov/item/2018687410/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: The Tsam festival, masked religious dances, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+  - file: web:loc:2018687409
+    image: https://www.loc.gov/pictures/item/2018687409/
+    page_url: https://www.loc.gov/item/2018687409/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: A group of Buddhist monks at a datsan, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+    detail: [[0.35, 0.45, 1.6], [0.7, 0.45, 1.6]]
+  - file: web:loc:2018687405
+    image: https://www.loc.gov/pictures/item/2018687405/
+    page_url: https://www.loc.gov/item/2018687405/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: A Buddhist icon set in stone, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+  - file: curid:193354362
+  - file: curid:193352698
+  - file: curid:193317016
+  - file: curid:193314802
+  - file: curid:28608651
+  - file: met:502009
+  - file: met:503348
+  - file: met:39392
+  - file: met:37970
+  - file: met:37983
+  - file: curid:28608669
+  - file: wellcome:n75qwjrz
+  - file: aic:158102
+  - file: aic:158107
+  candidates:
+  - Tibetan prayer wheel
+  - Tibetan ritual bell vajra
+  - Tibetan rosary
+  - Tibetan monks
+  - Tibetan Buddhist ritual
+- id: urga
+  chapter: IV. The Town of Monks
+  date: 1778 - 1900s
+  narration: 'The seat of the Bogd Gegeen was Urga, called by the Mongols Ikh Khuree, the great camp. For more than a century it was a monastery on the move, a city of felt tents that was taken down and
+    set up again along the rivers of the steppe. From 1778 it stayed in one place, in the valley of the Tuul river, where the capital of Mongolia stands today. Travellers at the beginning of the twentieth
+    century found a strange and crowded town: temples with golden roofs, thousands of red robed monks, prayer wheels, caravans of camels from China and Russia, and Chinese traders'' quarters, with a Russian
+    consulate on the hill. Monks made up a large part of the male population of Mongolia. The Bogd Gegeen''s estate, the Great Shabi, had its own herds and its own subjects, tens of thousands of people
+    who served the living Buddha instead of a prince.'
+  images:
+  - file: curid:40772583
+  - file: curid:31392194
+  - file: curid:28608630
+  - file: curid:193312029
+  - file: curid:193340539
+  - file: curid:193316206
+  - file: curid:193318509
+  - file: curid:193367794
+  - file: curid:193316826
+  - file: curid:193316902
+  - file: curid:193183957
+  - file: curid:193339566
+  - file: curid:193193543
+  - file: curid:193352207
+  - file: curid:193355220
+  - file: curid:28608603
+  - file: web:loc:2018687404
+    image: https://www.loc.gov/pictures/item/2018687404/
+    page_url: https://www.loc.gov/item/2018687404/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: A datsan (monastery temple) and five men, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+  - file: web:loc:2018687406
+    image: https://www.loc.gov/pictures/item/2018687406/
+    page_url: https://www.loc.gov/item/2018687406/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: Traders in front of a datsan, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+    detail: [0.5, 0.55, 1.6]
+  - file: web:loc:2018687407
+    image: https://www.loc.gov/pictures/item/2018687407/
+    page_url: https://www.loc.gov/item/2018687407/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: A religious gathering in the open steppe, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+  - file: web:loc:2018687412
+    image: https://www.loc.gov/pictures/item/2018687412/
+    page_url: https://www.loc.gov/item/2018687412/
+    rights: Public domain (photograph 1880); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: Portrait of a Mongol man, 1880 (from a Russian photograph album of Kyakhta, Urga and the Buddhist monasteries of the region)
+    date: '1880'
+  - file: web:loc:2018693302
+    image: https://www.loc.gov/pictures/item/2018693302/
+    page_url: https://www.loc.gov/item/2018693302/
+    rights: Public domain (photograph 1899); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: The trading lama Jamse of the Barin banner, 1899 (Library of Congress)
+    date: '1899'
+  - file: web:loc:2018687397
+    image: https://www.loc.gov/pictures/item/2018687397/
+    page_url: https://www.loc.gov/item/2018687397/
+    rights: Public domain (photograph 1900); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: Chinese merchants in Maimachen, the Chinese trading town by Kyakhta, 1900 (Library of Congress)
+    date: '1900'
+    match: Chinese traders' quarters
+  candidates:
+  - Urga
+  - Ulaanbaatar history
+  - Gandan monastery
+  - Mongolian yurt 1900s
+  - Mongolian camel caravan 1900s
+- id: eighth
+  chapter: V. The Eighth Bogd
+  date: 1869 - 1904
+  narration: 'The eighth Bogd Gegeen was born in Lhasa, in Tibet, in 1869 or 1870, the son of a family in the service of the Dalai Lama''s government. He was recognised as a child and arrived in Urga in
+    1874, at the age of about five. He never went back. He grew up to be a very different living Buddha from his short lived predecessors. He was clever, stubborn and worldly. He took a wife, Dondogdulam,
+    whom the faithful came to honour as an incarnation of the goddess Tara. In his palaces by the Tuul river he collected European curiosities and animals, and the Mongol nobles found that he had become
+    a political leader in his own right. In 1904 an unexpected guest arrived in Urga: the thirteenth Dalai Lama, who had fled Lhasa before the British expedition to Tibet. He stayed in Mongolia for more
+    than a year. The two incarnations, the Tibetan and the Tibetan born ruler of the Mongols, did not get on well. It was the first time the heads of two of these lines had met in Mongolia.'
+  images:
+  - file: curid:2943021
+  - file: curid:2943077
+    match: He took a wife
+  - file: curid:76460882
+  - file: curid:47603661
+  - file: curid:114280798
+  - file: curid:30474438
+  - file: curid:193358038
+  - file: curid:193321631
+  - file: curid:193313609
+  - file: curid:193342854
+  - file: curid:193315494
+  - file: curid:63222089
+    match: before the British expedition
+  - file: curid:96772517
+  - file: web:texashistory:metapth1446442
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1446442/
+    rights: Public domain (published 1924)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Cleburne Morning Review, 15 January 1924: ''Mongolian Princess Has Silver Headdress'''
+    date: '1924-01-15'
+    detail: [0.43, 0.54, 3.0]
+  candidates:
+  - Bogd Khan
+  - Dondogdulam
+  - Bogd Khan Palace
+  - 13th Dalai Lama
+  - Thubten Gyatso
+- id: independence
+  chapter: VI. A Living Buddha Becomes King
+  date: 1911 - 1915
+  narration: In the autumn of 1911 revolution broke out in China. The Qing dynasty, which had ruled Mongolia for two centuries, was falling. In Urga, Mongol nobles and lamas had already been preparing.
+    In December 1911 they declared Mongolia independent, and on the twenty ninth of December the Bogd Gegeen was enthroned as Bogd Khan, the holy king, with a new reign title, Elevated by All. For the first
+    time in centuries, the Mongols had a state of their own, and at its head was a reincarnated lama. The new state sought help from Russia. In 1913, Mongolia and Tibet, whose Dalai Lama had also broken
+    with China, signed a treaty recognising each other. But the great powers would not recognise Mongolia as fully independent. In 1915, at Kyakhta on the Russian border, Russia, China and Mongolia agreed
+    that Outer Mongolia would be autonomous, under Chinese suzerainty. The Bogd Khan kept his throne, but his kingdom was not the country he had hoped for.
+  images:
+  - file: curid:19333692
+    match: declared Mongolia independent
+  - file: curid:193324572
+  - file: curid:193322692
+  - file: curid:193330458
+  - file: curid:193318432
+  - file: curid:193347321
+  - file: curid:22024618
+  - file: curid:193313964
+  - file: curid:193193077
+  - file: curid:193169834
+  - file: curid:151595106
+  - file: curid:128910582
+    match: Mongolia and Tibet
+  - file: curid:193314246
+  - file: curid:57942415
+  - file: web:texashistory:metapth1533740
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1533740/
+    rights: Public domain (published 1911)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'The Austin Statesman, 28 December 1911: ''Mongolia Becomes Independent Today'''
+    date: '1911-12-28'
+    detail: [0.552, 0.1, 3.0]
+    highlight: [0.54, 0.045, 0.69, 0.125]
+    match: on the twenty ninth of December the Bogd Gegeen was enthroned
+  - file: web:texashistory:metapth582989
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth582989/
+    rights: Public domain (published 1911)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'El Paso Morning Times, 29 December 1911: ''Russia Asks Chinese Action in the Matter of Exercising Control Over Mongolia'''
+    date: '1911-12-29'
+    detail: [0.557, 0.16, 3.0]
+    highlight: [0.56, 0.1, 0.71, 0.22]
+    match: The new state sought help from Russia
+  - file: web:loc:2018687390
+    image: https://www.loc.gov/pictures/item/2018687390/
+    page_url: https://www.loc.gov/item/2018687390/
+    rights: Public domain (photograph 1897); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: The trading settlement of Kyakhta on the Russian-Mongolian border, 1897 (Library of Congress)
+    date: '1897'
+    match: at Kyakhta on the Russian border
+  - file: web:loc:2018687394
+    image: https://www.loc.gov/pictures/item/2018687394/
+    page_url: https://www.loc.gov/item/2018687394/
+    rights: Public domain (photograph 1887); Library of Congress Prints and Photographs
+    credit: Library of Congress, Prints & Photographs Division
+    title: Troitskosavsk, the Russian town beside Kyakhta, central part, 1887 (Library of Congress)
+    date: '1887'
+  candidates:
+  - Bogd Khanate
+  - Kyakhta 1915
+  - Mongolia 1911
+  - Mongolian soldiers 1910s
+- id: turmoil
+  chapter: VII. The Baron and the Revolution
+  date: 1919 - 1924
+  narration: The years that followed were violent. In 1919, with Russia in civil war, a Chinese army under General Xu Shuzheng marched into Urga and ended Mongolian autonomy. The Bogd Khan was made to bow
+    before a portrait of the Chinese president. In February 1921, a White Russian cavalry commander, Baron Roman von Ungern Sternberg, drove the Chinese out of Urga and put the Bogd Khan back on his throne,
+    while his own men ruled the town by terror. A few months later Mongol revolutionaries, led by Damdin Sukhbaatar and backed by the Red Army, defeated the Baron. In July 1921 they took Urga. They too
+    kept the Bogd Khan as king, but with almost no power. He was nearly blind now, and in 1923 his wife died. On the twentieth of May 1924 the eighth Bogd Gegeen died in Urga. He was about fifty four. He
+    was the last king of Mongolia.
+  images:
+  - file: curid:79705298
+  - file: curid:7178257
+    match: Damdin Sukhbaatar
+  - file: curid:200735653
+  - file: curid:19133205
+  - file: curid:81115748
+  - file: curid:193320111
+  - file: curid:193319212
+  - file: curid:122185637
+    match: General Xu Shuzheng
+    title: General Xu Shuzheng, photographed in 1925
+  - file: curid:84953905
+    match: bow before a portrait
+    title: Envoys of the Chinese government in front of the great temple, Urga, 1920
+  - file: curid:193340921
+  - file: curid:193347134
+  - file: curid:193341258
+  - file: curid:193272544
+  - file: web:texashistory:metapth1940497
+    image: https://texashistory.unt.edu/
+    page_url: https://texashistory.unt.edu/ark:/67531/metapth1940497/
+    rights: Public domain (published 1921)
+    credit: The Portal to Texas History (UNT Libraries)
+    title: 'Laredo Weekly Times, 15 May 1921: ''Capture of Urga'' by Baron Ungern-Sternberg'
+    date: '1921-05-15'
+    detail: [0.348, 0.29, 3.5]
+    highlight: [0.12, 0.245, 0.22, 0.33]
+    match: drove the Chinese out of Urga
+  candidates:
+  - Ungern-Sternberg
+  - Damdin Sukhbaatar
+  - Urga 1921
+  - Mongolian revolution 1921
+  - Xu Shuzheng
+- id: ban
+  chapter: VIII. No More Rebirths
+  date: 1924 - 1940
+  narration: In November 1924 Mongolia was proclaimed a People's Republic, the second communist state in the world after the Soviet Union, and Urga was renamed Ulaanbaatar, red hero. The question of the
+    next Bogd Gegeen was a problem for the new government. Rumours spread that he had already been reborn. In 1925 the party even asked the Dalai Lama in Lhasa. But in 1929 the government forbade the search
+    for a new incarnation. In the late 1930s, under Stalin's influence, came the purges. Monasteries across the country were closed and most were destroyed, and many thousands of lamas were killed; later
+    estimates put the number at about seventeen thousand. The great Gandan monastery in Ulaanbaatar was allowed to reopen in 1944, with a few monks, as a showpiece. For more than sixty years, there was
+    officially no Bogd Gegeen.
+  images:
+  - file: curid:17530804
+  - file: curid:193325726
+  - file: curid:193382235
+  - file: curid:193325695
+  - file: curid:193322869
+  - file: curid:193343150
+  - file: curid:22861105
+    match: under Stalin
+    title: Khorloogiin Choibalsan, later the leader of the purges, around 1925
+  - file: curid:200735666
+  - file: curid:193319948
+  - file: curid:193334588
+  - file: curid:193330272
+  candidates:
+  - Mongolian People's Republic 1920s
+  - Ulaanbaatar 1930s
+  - Gandan monastery
+  - Choibalsan
+- id: dalai
+  chapter: IX. The Search in the East
+  date: 1933 - 1940
+  narration: In Tibet, meanwhile, the old methods were about to be used on the most famous search of all. The thirteenth Dalai Lama, the same man who had visited Urga, died in Lhasa in December 1933. His
+    body, it was said, turned its head towards the northeast. The regent, Reting Rinpoche, went to the sacred lake of Lhamo Latso, and saw in its waters three Tibetan letters, a monastery with a roof of
+    gold and jade green, and a house with turquoise tiles. Search parties went out. One, led by the lama Kewtsang Rinpoche, travelled northeast to Amdo, near the Chinese border. In the village of Taktser
+    they found a farmhouse that fitted the vision, and a two year old boy, Lhamo Thondup, born in July 1935. The lama came disguised as a servant. The child, the story goes, picked out the rosary and the
+    objects of the thirteenth Dalai Lama from among copies. The local Chinese Muslim warlord, Ma Bufang, would not let the boy go without a large payment. In October 1939 he reached Lhasa, and on the twenty
+    second of February 1940, at the age of four, he was enthroned as the fourteenth Dalai Lama. China's government at the time, the Nationalists, sent an envoy and claimed the Golden Urn had been set aside
+    by its own permission.
+  images:
+  - file: curid:30044549
+    match: The thirteenth Dalai Lama, the same man
+  - file: curid:107160212
+  - file: curid:71205867
+  - file: curid:75835745
+  - file: curid:77505815
+  - file: europeana:9200579/ue55rra3
+  - file: europeana:9200579/fvmjv2fm
+  - file: europeana:2059209/2813_11261965843_637c729efa_o_jpg
+  - file: curid:107344566
+  - file: curid:107317310
+  - file: curid:22506308
+  - file: curid:84464529
+  - file: curid:149348030
+  - file: curid:78831798
+  - file: curid:148637645
+  - file: curid:87030868
+  candidates:
+  - Kumbum monastery
+  - Lhasa
+  - Potala
+  - Amdo Tibet
+  - Tibetan village
+- id: ninth
+  chapter: X. The Return
+  date: 1932 - 2012
+  narration: In Tibet, too, there had been a quiet search for the next Bogd Gegeen. A boy born in Lhasa in 1932 was secretly recognised as the ninth, but with Mongolia closed to religion, nothing could
+    be said. He grew up as a monk, later gave up his robes, and in 1959, like the Dalai Lama, fled to India after the Chinese army put down the Tibetan uprising. He lived for decades in exile as an ordinary
+    man. Then the world changed again. In 1990 Mongolia threw off one party rule, and religion returned to public life. In 1991 the Dalai Lama publicly announced who the ninth Bogd Gegeen was. He first
+    came to Mongolia in 1999, and in November 2011, aged almost eighty, he was enthroned at the Gandan monastery as head of the Buddhists of Mongolia. A few months later, on the first of March 2012, he
+    died in Ulaanbaatar.
+  images:
+  - file: curid:124147592
+  - file: europeana:91609/SMVK_VKM_fotografi_113882
+  - file: curid:24007271
+  - file: met:37817
+  - file: curid:193327660
+  - file: curid:193336211
+  - file: curid:193322714
+  - file: curid:193334997
+  candidates:
+  - Lhasa 1950s
+  - Tibet monastery
+  - Tibetan refugees
+- id: closing
+  chapter: XI. Who Decides
+  date: 1995 - today
+  narration: The old question of who decides had never gone away. In 1995 the Dalai Lama recognised a six year old boy as the new Panchen Lama, the second highest lama of Tibet. The Chinese government rejected
+    the choice, and used the Golden Urn to choose another boy. The child named by the Dalai Lama has not been seen in public since. China's rules of 2007 say that no reincarnation may be recognised without
+    the approval of the state. The Dalai Lama, now ninety one, has said that his own line will continue, and that only his own trust, the Gaden Phodrang, will have the authority to recognise his successor.
+    The Mongolian line, broken in 1924, was taken up again. In December 2026, in a ceremony in Ulaanbaatar, a new Bogd Gegeen was enthroned, one hundred and fifteen years to the day after the eighth became
+    king. The Chinese government said it had noted the event, and asked Mongolia to respect its position. What began in the seventeenth century as the story of a gifted boy and a sculptor's workshop is
+    still, four centuries later, a question of faith, and a question of power.
+  images:
+  - file: europeana:91619/SMVK_EM_objekt_1241446
+  - file: europeana:9200579/r7e5p7m6
+  - file: wellcome:hfb9ups3
+  - file: wellcome:nj2jznua
+  - file: curid:193366321
+  - file: curid:193313714
+  - file: curid:193339700
+  - file: curid:193375347
+  candidates:
+  - thangka
+  - Tashilhunpo
+  - Panchen Lama
+  - Tibetan painting
+thumbnail:
+  scene: eighth
+  style: color
+  image: commons:2943021
+  center: [0.5, 0.35]
+  text: left
+  big: BOGD KHAN
+  small: MONGOLIA · 1911
+  hook: 'THE LIVING
+
+    BUDDHA KING'
+  small_hook: A reincarnated lama who ruled a country
